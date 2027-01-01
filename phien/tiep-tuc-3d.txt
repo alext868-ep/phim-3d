@@ -1,0 +1,5 @@
+Đọc và làm theo .claude/skills/phim-3d/SKILL.md (luật 0 KHÔNG render; 1a trung thành nguyên tác; 1c càng làm càng đẹp). TIẾP TỤC việc shot + giọng (phiên phim-3d), làm liên tục, không hỏi.
+- git pull. Tập nào "KỊCH BẢN XONG" mà chưa có shot → viết shot theo thư viện kiểu shot/ tư thế/ ánh sáng của phim-my-thuat (thu-3d/ENGINE.md), giọng edge-tts, tự chấm thẩm mỹ vài khung nhỏ Idle, commit + push, TIEN-DO "SẴN ĐỂ MAC RENDER (nháp)".
+- Đọc xuat/TIEN-DO.md mục "## Mac" + xuat/REVIEW-THAM-MY.md: lỗi Mac báo → sửa, ghi shot Mac render lại.
+- Rảnh thì nâng cấp tập cũ theo công cụ mới của phim-my-thuat.
+Báo cáo ngắn khi hết lượt: tập nào đã sẵn cho Mac.

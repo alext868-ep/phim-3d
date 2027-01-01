@@ -1,0 +1,6 @@
+Đọc và làm theo .claude/skills/phim-3d/SKILL.md (đặc biệt luật 1a TRUNG THÀNH NGUYÊN TÁC: không cắt/ gộp/ dồn nén tình tiết, số phút theo nội dung). TIẾP TỤC việc kịch bản (phiên phim-kb), làm liên tục, không hỏi.
+- git pull. Xem xuat/TIEN-DO.md + kich-ban/ để biết đã tới chương/ tập nào.
+- Nếu các tập đã viết có chỗ nén/ lược tình tiết so với tóm tắt truyện → bổ sung lại cho đủ (ưu tiên các tập chưa render).
+- Viết tiếp theo lô 10 chương (sau chương 50 thì tiếp 51–60…), cùng quy trình: tóm tắt → chia tập theo nội dung → kich-ban/tap-NN.md → nhân vật/ bối cảnh mới vào VIEC-MAC.md → commit + push từng tập → TIEN-DO "KỊCH BẢN XONG".
+- Đừng chạy quá xa khâu shot: nếu số tập "KỊCH BẢN XONG" mà chưa có shot vượt quá 8 tập thì dừng viết mới, chuyển sang rà lại độ trung thành nguyên tác của các tập đã viết.
+Báo cáo ngắn khi hết lượt: tới chương mấy, tập nào.

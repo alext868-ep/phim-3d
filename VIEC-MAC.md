@@ -1,3 +1,5 @@
+> 📌 02/01/2027: Chủ dự án KHÔNG nhắn trực tiếp cho Mac nữa — mọi việc giao qua git (tệp này + xuat/TIEN-DO.md + skill). Mac chạy vòng lặp liên tục: git pull mỗi khi xong một việc, làm việc mới nhất theo thứ tự ưu tiên (nhân vật tập sắp render → render nháp → tự review thẩm mỹ + TRUNG THÀNH NGUYÊN TÁC (skill luật 1a, 1c) → sửa → bản nét → upload Releases). Không dừng để hỏi.
+
 # Hàng đợi việc cho Mac — tạo nhân vật VRoid (.vrm)
 
 Cách làm mỗi nhân vật: VRoid Studio, theo tờ mẫu trong `nhan-vat/*.jpg` và mô tả trong `01-nhan-vat.md` (hoặc mô tả ở dòng dưới). Giữ cùng phong cách với `thu-3d/nhan-vat/vuong-lam-15t.vrm`. Xuất VRM, cho phép thương mại. Lưu `thu-3d/nhan-vat/<mã>.vrm` + `<mã>.vroid` + ảnh xem thử `<mã>-xem.jpg` (thẳng + nghiêng + cận mặt). Làm xong đánh `[x]`, commit + push, rồi làm mục tiếp theo. Hết mục thì `git pull` chờ mục mới (phiên kịch bản sẽ thêm nhân vật chương 2–10).

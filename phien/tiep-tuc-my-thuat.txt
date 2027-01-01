@@ -1,0 +1,4 @@
+Đọc và làm theo .claude/skills/phim-3d/SKILL.md (luật 0 KHÔNG render; 1c càng làm càng đẹp). TIẾP TỤC việc giám đốc hình ảnh (phiên phim-my-thuat) theo đề bài phien/my-thuat-2027-01-02.txt, làm liên tục, không hỏi.
+- git pull. Xem các bản nháp mới nhất trên Releases phim-moi-nhat (trích vài khung, Idle) → tìm điểm xấu lớn nhất còn lại → nâng cấp engine (ánh sáng/ hậu kỳ/ máy quay/ tư thế/ hiệu ứng/ vải) → ghi API vào thu-3d/ENGINE.md → commit + push → TIEN-DO ghi Mac render nháp lại gì.
+- Giữ mốc chất lượng tăng dần qua từng tập.
+Báo cáo ngắn khi hết lượt: đã nâng cấp gì.
