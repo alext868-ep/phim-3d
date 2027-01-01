@@ -68,6 +68,7 @@ export class ThuVat {
       const mats = [].concat(m.material).map(x => {
         const c = L.mau?.[x.name] ? new THREE.Color(...L.mau[x.name]) : (x.color ? x.color.clone() : new THREE.Color(1, 1, 1));
         const n = new THREE.MeshToonMaterial({ color: c, map: x.map || null, gradientMap: _grad, vertexColors: !!x.vertexColors, name: x.name });
+        if (L.mat && /^Eyes?(_Black)?$/i.test(x.name)) { n.color.set(0x000000); n.emissive = new THREE.Color(L.mat); n.emissiveIntensity = 1.2; } // mắt rực đúng chỗ con mắt (hạt sáng đặt theo xương đầu rơi vào sống mũi)
         if (L.soc && /^Main$/.test(x.name)) { m.geometry.computeBoundingBox(); const gb = m.geometry.boundingBox, gs = gb.getSize(V()), gc = gb.getCenter(V());
           const ax = gs.x >= gs.y && gs.x >= gs.z ? V(1, 0, 0) : gs.z >= gs.y ? V(0, 0, 1) : V(0, 1, 0); const up = ax.y ? V(0, 0, 1) : (Math.abs(gs.y) > 0 ? V(0, 1, 0) : V(0, 0, 1));
           socHo(n, ax, Math.max(gs.x, gs.y, gs.z), up, gc); }
@@ -111,7 +112,6 @@ export class ThuVat {
     this.g.updateMatrixWorld(true);
     // bạch hổ: mắt đỏ rực + khí trắng quanh thân
     if (this.matDo && this.dau && this.k.FX) { const hp = this.dau.getWorldPosition(V()); const fw = V(Math.sin(this.huong), 0, Math.cos(this.huong)), sd = V(Math.cos(this.huong), 0, -Math.sin(this.huong)); const S = this.kich.z > this.kich.x ? this.kich.z : this.kich.x;
-      for (const sx of [-1, 1]) this.k.FX.emit(hp.clone().addScaledVector(fw, 0.085 * S).addScaledVector(sd, sx * 0.035 * S).add(V(0, 0.02 * S, 0)), 0.09, [1, 0.12, 0.05], 0.95);
       if (this.khi !== false) for (let i = 0; i < 10; i++) { const a = hash(i, 5) * 6.283, r = 0.35 + hash(i, 6) * 0.35; const yy = ((t * 0.35 + hash(i, 7)) % 1); this.k.FX.emit(this.vi.clone().add(V(Math.cos(a + t * 0.3) * r * S * 0.4, yy * this.kich.y * 1.2, Math.sin(a + t * 0.3) * r * S * 0.4)), 0.35 * (1 - yy), [0.92, 0.95, 1], 0.12 * (1 - yy)); } }
   }
 }
