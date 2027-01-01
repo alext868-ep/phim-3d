@@ -59,7 +59,8 @@
    ],
    "bieucam_co": {
     "angry": 0.4
-   }
+   },
+   "co": 1.15
   },
   "tnb": {
    "ma": "trung-nien-huyen-dao",
@@ -79,9 +80,23 @@
  "may": [
   {
    "t": 0,
-   "kieu": "ots",
-   "nv": "tc",
-   "doi": "tnb"
+   "vi": {
+    "nv": "tc",
+    "bo": "dau",
+    "goc": -24,
+    "xa": 1.6,
+    "cao": 0.05
+   },
+   "nhin": {
+    "nv": "tc",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 36
   }
  ],
  "thoai": [
