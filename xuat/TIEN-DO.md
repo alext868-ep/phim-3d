@@ -42,3 +42,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - tap-06: xong 01/01/2027 21:03, 5'30", 69MB, 1080p. Cần máy chủ xem lại (không phải lỗi render, CPU và GPU ra giống nhau): da mặt cháy trắng do đèn ở s05–s09, s31–s33, s45–s47; s52 tay áo hở, cổ tay rời; s12, s25, s48 giữa shot gần như trống hình.
 - tap-01: xong 01/01/2027 21:09, 5'13", 88MB, 1080p. Xem lại nếu rảnh: s05b đuôi tóc xuyên qua cổ; s10c quá cận, chỉ thấy má.
 - tap-02: xong 01/01/2027 21:14, 5'31", 65MB, 1080p. Xem lại nếu rảnh: s16 Vương Hạo đang nói mà khung hình trống; s53 phụ đề 5 dòng che nhân vật.
+- tap-03: xong 01/01/2027 21:19, 5'19", 48MB, 1080p. Xem lại nếu rảnh: s09c lời dẫn 'cậu vẫn đứng dậy' và s02 mà giữa shot không có ai; s27 nền tối trống; s23 người nằm lơ lửng trên bậc; tán cây lơ lửng cạnh bậc đá (s01, s07b); s09 'hai ngày sau' lại đứng trước s09c 'sáng ngày thứ hai'.
