@@ -2,6 +2,11 @@
 
 Cách làm mỗi nhân vật: VRoid Studio, theo tờ mẫu trong `nhan-vat/*.jpg` và mô tả trong `01-nhan-vat.md` (hoặc mô tả ở dòng dưới). Giữ cùng phong cách với `thu-3d/nhan-vat/vuong-lam-15t.vrm`. Xuất VRM, cho phép thương mại. Lưu `thu-3d/nhan-vat/<mã>.vrm` + `<mã>.vroid` + ảnh xem thử `<mã>-xem.jpg` (thẳng + nghiêng + cận mặt). Làm xong đánh `[x]`, commit + push, rồi làm mục tiếp theo. Hết mục thì `git pull` chờ mục mới (phiên kịch bản sẽ thêm nhân vật chương 2–10).
 
+## 🐢➡️🐇 RENDER 2 BƯỚC: NHÁP THẤP → DUYỆT → BẢN NÉT (chủ dự án yêu cầu 01/01/2027)
+1. Lần đầu mỗi tập/ mỗi lần sửa: render NHÁP 480p (`--w 854 --h 480`, hoặc 640x360 nếu cần nhanh hơn) → `xuat/tap-NN-nhap.mp4`, KHÔNG phóng lên 1080 khi ghép bản nháp. Review + tự sửa trên bản nháp (theo mục TỰ REVIEW).
+2. Chỉ khi bản nháp ổn (và chủ dự án không chê khi xem bản nháp trên Releases) mới render BẢN NÉT 1080p → `xuat/tap-NN.mp4` → upload Releases (--clobber).
+3. Cache khung/ clip shot phải tách theo độ phân giải (vd thư mục ra-854x480/ và ra-1920x1080/) để bản nháp không lẫn bản nét; sửa dung_tap.mjs nếu cần (pull trước, push ngay sau). Upload cả bản nháp lên Releases để chủ dự án xem nhanh.
+
 ## 🧹 GỌN NHẸ DUNG LƯỢNG (chủ dự án chốt 01/01/2027)
 - **Video KHÔNG commit vào git nữa** (đã chặn trong .gitignore). Render xong: `gh release upload phim-moi-nhat xuat/tap-NN.mp4 --clobber -R alext868-ep/phim-3d` (bản mới ghi đè bản cũ). Xem/tải: https://github.com/alext868-ep/phim-3d/releases/tag/phim-moi-nhat. Bản tổng cũng upload như vậy. Sau lần pull này các tệp xuat/*.mp4 trên máy sẽ bị git gỡ khỏi theo dõi — bản gốc đã có trên Releases.
 - **.vroid chỉ giữ trên Mac**: chép toàn bộ thu-3d/nhan-vat/**/*.vroid ra thư mục ngoài repo (vd ~/phim-vroid/) TRƯỚC, rồi `git rm --cached` các .vroid + thêm `thu-3d/nhan-vat/**/*.vroid` vào .gitignore, commit + push. Thỉnh thoảng nén ~/phim-vroid thành zip và `gh release upload phim-moi-nhat vroid-sao-luu.zip --clobber`.
