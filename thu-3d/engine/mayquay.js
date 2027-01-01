@@ -167,3 +167,26 @@ export function tienCanh(k, list) {
     truocDo = iMoc;
   };
 }
+
+// ---------- TỰ CHIA GÓC MÁY cho cảnh thoại (phim-my-thuat) ----------
+// shot: "may": {"tu_dong": "doi-thoai", "nv": ["vl", "th"], "mo": "hai-nguoi" | "toan-canh" | "can", "ong": 60, "ben": 1, "tien_canh": "la"}
+// → mở bằng cú thiết lập, mỗi câu thoại cắt sang OTS người nói (qua vai người nghe), câu dài cắt giữa sang cận phản ứng người nghe,
+//   thỉnh thoảng đổi sang cận người nói; giữ trục 180° (cùng `ben`); cú cuối là phản ứng. Mốc nào cần tay thì viết danh sách như cũ.
+export function phuMay(cfg, LINES, dai) {
+  const [A, B] = cfg.nv || []; const ben = cfg.ben ?? 1; const ong = cfg.ong ?? 60; const out = [];
+  const moc = (t, m) => { if (out.length && t - out[out.length - 1].t < 1.1) { if (t - out[out.length - 1].t < 0.4) out.pop(); else return; } out.push({ t: +Math.max(0, t).toFixed(2), ben, ...m }); };
+  const L = LINES.filter(l => l.nv === A || l.nv === B).sort((x, y) => x.at - y.at);
+  const dau = L[0]?.nv || A, nghe0 = dau === A ? B : A;
+  const mo = cfg.mo || 'hai-nguoi';
+  if (mo === 'toan-canh') moc(0, { kieu: 'toan-canh', nv: dau, doi: nghe0, goc: 50, xa: 7, cao: 1.6, ong: 28, tien_canh: cfg.tien_canh });
+  else if (mo === 'can') moc(0, { kieu: 'can', nv: dau, doi: nghe0 });
+  else moc(0, { kieu: 'hai-nguoi', nv: nghe0, doi: dau, tien_canh: cfg.tien_canh });
+  L.forEach((l, i) => {
+    const noi = l.nv, nghe = noi === A ? B : A, D = l.dur || 2;
+    const t0 = i === 0 && (out[0].t === 0) && l.at < 1.8 ? null : l.at - 0.12; // câu đầu nói ngay trong cú mở thì giữ
+    if (t0 != null) moc(t0, i % 3 === 2 ? { kieu: 'can', nv: noi, doi: nghe, ong: 85 } : { kieu: 'ots', nv: noi, doi: nghe, ong });
+    if (D > 3.2) moc(l.at + D * 0.6, { kieu: 'can', nv: nghe, doi: noi, ong: 85, den: { ong: 95 }, em: 'lin' }); // phản ứng người nghe giữa câu dài
+  });
+  const last = L[L.length - 1]; if (last) { const het = last.at + (last.dur || 2); if (dai - het > 1.0) moc(het + 0.1, { kieu: 'can', nv: last.nv === A ? B : A, doi: last.nv, ong: 85, den: { ong: 100 }, em: 'lin' }); }
+  return out;
+}

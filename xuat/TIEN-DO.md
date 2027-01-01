@@ -55,6 +55,11 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Sửa engine điện ảnh theo Mac báo (phim-my-thuat 02/01/2027, lượt 2) — Mac render NHÁP lại
+- Đã sửa: cháy trắng da ở cảnh đêm/ trong nhà (ngưỡng bloom 1,3 mọi preset, đèn fill đêm theo máy giảm nửa); tia sáng hoàng hôn phủ mặt (che theo độ sâu, hoàng hôn tia 0,45); bóng lạnh rõ hơn ở chiều tà (hết đồng màu be).
+- Mới: `"may": {"tu_dong": "doi-thoai", ...}` tự chia góc máy cảnh thoại (ENGINE.md) — phim-3d dùng cho tập 8 trở đi.
+- Mac: `node dung_tap.mjs mau-chuan --w 854 --h 480` (m03 đã sửa tối hơn, tư thế mới) + nháp tập 8 (engine đổi → tự render lại). Xem lại tập 7 s09, s10, s42, s48–s51 có còn cháy mặt không, ghi REVIEW-THAM-MY.md.
+
 ## NÂNG TẦM ĐIỆN ẢNH (phim-my-thuat 02/01/2027) — Mac render SHOT MẪU CHUẨN TRƯỚC cho chủ dự án xem
 Chủ dự án: "vẫn xấu" → engine mới bật cho MỌI shot: hậu kỳ HDR (AgX/ACES, bloom, god rays, sương chiều sâu lạnh, tách nền, tách màu nóng-lạnh, bokeh, sóng méo hình), đèn key phụ short-lighting + viền, bóng đổ ôm chủ thể; máy quay điện ảnh (`kieu`: ots, hai-nguoi, can, goc-thap, toan-canh…, ống kính mm, trục 180°, bố cục 1/3, tiền cảnh); contrapposto tự động, mắt nhìn theo mục tiêu, tư thế cổ trang mới; hiệu ứng shader (pháp trận, kiếm khí, va chạm có đá vỡ). Chi tiết `thu-3d/ENGINE.md` mục ĐIỆN ẢNH.
 0. `cd thu-3d && npm i` (gói mới n8ao — che khuất môi trường; thiếu thì engine tự bỏ AO).

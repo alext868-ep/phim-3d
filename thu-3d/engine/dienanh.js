@@ -13,37 +13,37 @@ import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
 export const PRESET = {
   'chieu-ta': { troi: [0.5, 0.62, 1.0], keyNv: 0.6, phoi: 1.05, tm: 'agx', tp: 1.22, bh: 1.12, key: 1.35, fill: 0.75, rim: [0xffb070, 1.6], vien: [0.55, 0.35, 0.18, 3.2], bong: [0.62, 0.66, 0.9],
     suong: { mau: [0.55, 0.62, 0.85], dac: 0.018, tu: 9, max: 0.55 }, nen: { lanh: 0.55, nhat: 0.18, toi: 0.08 }, tach: { bong: [0.012, 0.03, 0.06], sang: [0.06, 0.03, -0.012], can: 0.5 },
-    bloom: { manh: 0.55, nguong: 1.1, rong: 0.55 }, tia: 0.55, gian: 0.03, vignette: 0.42 },
+    bloom: { manh: 0.55, nguong: 1.3, rong: 0.55 }, tia: 0.55, gian: 0.03, vignette: 0.42 },
   'hoang-hon': { troi: [0.5, 0.5, 0.95], phoi: 1.0, tm: 'agx', tp: 1.25, bh: 1.05, keyNv: 0.7, key: 1.3, fill: 0.8, rim: [0xff8a5a, 1.8], vien: [0.6, 0.3, 0.2, 3.0], bong: [0.55, 0.55, 0.85],
     suong: { mau: [0.45, 0.42, 0.7], dac: 0.02, tu: 8, max: 0.6 }, nen: { lanh: 0.4, nhat: 0.2, toi: 0.12 }, tach: { bong: [0.018, 0.012, 0.072], sang: [0.072, 0.024, -0.018], can: 0.45 },
-    bloom: { manh: 0.65, nguong: 1.0, rong: 0.6 }, tia: 0.7, gian: 0.03, vignette: 0.48 },
-  'dem-trang': { ao: 3.0, troi: [0.35, 0.45, 0.95], keyNv: 0.5, keyNvMau: 0xffc890, den: 0.045, troi_toi: 0.2, phoi: 0.92, tm: 'agx', tp: 1.35, bh: 1.0, key: 1.25, fill: 0.6, rim: [0x9ab8ff, 2.0], vien: [0.25, 0.35, 0.62, 3.5], bong: [0.5, 0.58, 0.95],
+    bloom: { manh: 0.65, nguong: 1.3, rong: 0.6 }, tia: 0.45, gian: 0.03, vignette: 0.48 },
+  'dem-trang': { ao: 3.0, troi: [0.35, 0.45, 0.95], keyNv: 0.7, keyNvMau: 0xffc890, den: 0.045, troi_toi: 0.2, phoi: 0.92, tm: 'agx', tp: 1.35, bh: 1.0, key: 1.25, fill: 0.6, rim: [0x9ab8ff, 2.0], vien: [0.25, 0.35, 0.62, 3.5], bong: [0.5, 0.58, 0.95],
     suong: { mau: [0.12, 0.17, 0.32], dac: 0.03, tu: 6, max: 0.6 }, nen: { lanh: 0.3, nhat: 0.25, toi: 0.2 }, tach: { bong: [0, 0.018, 0.06], sang: [0.048, 0.03, 0], can: 0.6 },
-    bloom: { manh: 0.9, nguong: 0.8, rong: 0.6 }, tia: 0.25, gian: 0.035, vignette: 0.55 },
+    bloom: { manh: 0.9, nguong: 1.3, rong: 0.6 }, tia: 0.25, gian: 0.035, vignette: 0.55 },
   'hang': { ao: 4.5, phoi: 1.15, tm: 'agx', tp: 1.35, bh: 0.95, key: 1.5, fill: 0.5, rim: [0x9fd0ff, 1.5], vien: [0.3, 0.45, 0.55, 3.0], bong: [0.45, 0.55, 0.7],
     suong: { mau: [0.16, 0.22, 0.26], dac: 0.05, tu: 3, max: 0.65 }, nen: { lanh: 0.3, nhat: 0.3, toi: 0.3 }, tach: { bong: [0, 0.024, 0.042], sang: [0.06, 0.042, 0], can: 0.55 },
-    bloom: { manh: 0.75, nguong: 0.9, rong: 0.5 }, tia: 0.9, gian: 0.035, vignette: 0.6 },
+    bloom: { manh: 0.75, nguong: 1.3, rong: 0.5 }, tia: 0.9, gian: 0.035, vignette: 0.6 },
   'trong-nha': { ao: 4.0, phoi: 1.1, tm: 'agx', tp: 1.2, bh: 1.05, key: 1.2, fill: 0.7, rim: [0xbcd4ff, 1.3], vien: [0.35, 0.4, 0.55, 3.2], bong: [0.6, 0.62, 0.85],
     suong: { mau: [0.35, 0.3, 0.28], dac: 0.03, tu: 4, max: 0.35 }, nen: { lanh: 0.25, nhat: 0.2, toi: 0.2 }, tach: { bong: [0, 0.018, 0.048], sang: [0.06, 0.03, -0.006], can: 0.5 },
-    bloom: { manh: 0.7, nguong: 0.95, rong: 0.55 }, tia: 0.55, gian: 0.03, vignette: 0.5 },
+    bloom: { manh: 0.7, nguong: 1.3, rong: 0.55 }, tia: 0.55, gian: 0.03, vignette: 0.5 },
   'le-hoi': { ao: 3.0, phoi: 1.1, tm: 'agx', tp: 1.2, bh: 1.2, key: 1.15, fill: 0.7, rim: [0x88aaff, 1.6], vien: [0.3, 0.38, 0.65, 3.2], bong: [0.55, 0.55, 0.9],
     suong: { mau: [0.2, 0.2, 0.38], dac: 0.022, tu: 8, max: 0.5 }, nen: { lanh: 0.3, nhat: 0.15, toi: 0.12 }, tach: { bong: [0, 0.012, 0.06], sang: [0.072, 0.03, -0.012], can: 0.5 },
-    bloom: { manh: 1.0, nguong: 0.85, rong: 0.65 }, tia: 0.2, gian: 0.03, vignette: 0.5 },
+    bloom: { manh: 1.0, nguong: 1.3, rong: 0.65 }, tia: 0.2, gian: 0.03, vignette: 0.5 },
   'nui-tien': { troi: [0.6, 0.72, 1.0], phoi: 1.05, troi_toi: 0.3, tm: 'aces', tp: 1.2, den: 0.03, bh: 1.25, key: 1.3, fill: 0.75, rim: [0xfff0d8, 1.5], vien: [0.45, 0.45, 0.4, 3.4], bong: [0.6, 0.7, 0.95],
     suong: { mau: [0.6, 0.7, 0.9], dac: 0.012, tu: 14, max: 0.45 }, nen: { lanh: 0.3, nhat: 0.15, toi: 0.0 }, tach: { bong: [0, 0.024, 0.06], sang: [0.048, 0.03, 0], can: 0.5 },
-    bloom: { manh: 0.35, nguong: 1.1, rong: 0.6 }, tia: 0.35, gian: 0.03, vignette: 0.35 },
+    bloom: { manh: 0.35, nguong: 1.3, rong: 0.6 }, tia: 0.35, gian: 0.03, vignette: 0.35 },
   'sang': { troi: [0.62, 0.74, 1.0], phoi: 1.05, troi_toi: 0.3, tm: 'aces', tp: 1.2, den: 0.03, bh: 1.22, key: 1.3, fill: 0.8, rim: [0xfff4e0, 1.3], vien: [0.4, 0.42, 0.45, 3.4], bong: [0.62, 0.7, 0.92],
     suong: { mau: [0.6, 0.7, 0.9], dac: 0.01, tu: 14, max: 0.35 }, nen: { lanh: 0.25, nhat: 0.12, toi: 0.0 }, tach: { bong: [0, 0.018, 0.048], sang: [0.042, 0.024, 0], can: 0.5 },
-    bloom: { manh: 0.3, nguong: 1.1, rong: 0.5 }, tia: 0.3, gian: 0.03, vignette: 0.35 },
+    bloom: { manh: 0.3, nguong: 1.3, rong: 0.5 }, tia: 0.3, gian: 0.03, vignette: 0.35 },
   'suong-som': { phoi: 1.02, tm: 'agx', tp: 1.12, bh: 0.95, key: 1.2, fill: 0.85, rim: [0xfff0dc, 1.4], vien: [0.45, 0.45, 0.45, 3.0], bong: [0.65, 0.72, 0.9],
     suong: { mau: [0.78, 0.82, 0.88], dac: 0.03, tu: 5, max: 0.75 }, nen: { lanh: 0.2, nhat: 0.2, toi: 0.0 }, tach: { bong: [0, 0.018, 0.042], sang: [0.042, 0.024, 0], can: 0.5 },
-    bloom: { manh: 0.5, nguong: 1.1, rong: 0.7 }, tia: 0.75, gian: 0.03, vignette: 0.35 },
+    bloom: { manh: 0.5, nguong: 1.3, rong: 0.7 }, tia: 0.75, gian: 0.03, vignette: 0.35 },
   'tran-dau': { keyNv: 0.45, phoi: 1.0, tm: 'aces', tp: 1.32, bh: 1.05, key: 1.4, fill: 0.55, rim: [0xa8c8ff, 2.0], vien: [0.35, 0.45, 0.75, 3.0], bong: [0.5, 0.55, 0.85],
     suong: { mau: [0.25, 0.3, 0.45], dac: 0.02, tu: 8, max: 0.55 }, nen: { lanh: 0.3, nhat: 0.35, toi: 0.18 }, tach: { bong: [0, 0.018, 0.06], sang: [0.06, 0.024, -0.012], can: 0.5 },
-    bloom: { manh: 0.7, nguong: 1.0, rong: 0.6 }, tia: 0.4, gian: 0.035, vignette: 0.55 },
+    bloom: { manh: 0.7, nguong: 1.3, rong: 0.6 }, tia: 0.4, gian: 0.035, vignette: 0.55 },
   'may-xam': { phoi: 1.05, tm: 'agx', tp: 1.2, bh: 0.9, key: 1.2, fill: 0.8, rim: [0xdde6ff, 1.3], vien: [0.38, 0.42, 0.5, 3.2], bong: [0.6, 0.66, 0.85],
     suong: { mau: [0.55, 0.6, 0.68], dac: 0.02, tu: 8, max: 0.6 }, nen: { lanh: 0.2, nhat: 0.25, toi: 0.05 }, tach: { bong: [0, 0.018, 0.042], sang: [0.036, 0.024, 0], can: 0.5 },
-    bloom: { manh: 0.45, nguong: 1.2, rong: 0.5 }, tia: 0.2, gian: 0.035, vignette: 0.45 },
+    bloom: { manh: 0.45, nguong: 1.3, rong: 0.5 }, tia: 0.2, gian: 0.035, vignette: 0.45 },
 };
 // chọn preset theo giờ + bối cảnh khi shot không ghi
 export function tuChonPreset(gio, boicanh = '') {
@@ -106,7 +106,8 @@ void main(){
       c = s/ws; }
   }
   // tia sáng
-  c += texture2D(tTia, vUv).rgb * tiaMau * tiaManh;
+  float cheTia = troi ? 1. : smoothstep(nenTu*1.3, nenTu*3.5 + 4., d)*.85 + .15; // nhân vật đứng trước nắng: tia chỉ viền quanh, không phủ mặt
+  c += texture2D(tTia, vUv).rgb * tiaMau * tiaManh * cheTia;
   // sương chiều sâu (phối cảnh khí quyển): xa dần pha màu sương lạnh
   if (!troi) { float f = (1. - exp(-max(d - suongTu, 0.)*suongDac)) * suongMax; c = mix(c, suongMau * (0.35 + 0.65*dot(c, vec3(.33))/max(dot(suongMau, vec3(.33)), .05)) * .9, f);
     // tách nền: phía sau chủ thể lạnh hơn, nhạt hơn, tối hơn → chủ thể nổi
@@ -212,7 +213,7 @@ export class DienAnh {
   _tuyenTinh() {
     this.k.scene.traverse(o => { const ms = o.material ? [].concat(o.material) : []; for (const m of ms) {
       if (!m || m.userData._tt || !(m.isShaderMaterial) || m.isRawShaderMaterial || m.isMToonMaterial || /MToon/.test(m.type || '') || m.uniforms?.litFactor) continue;
-      m.userData._tt = 1; const sang = m.blending === THREE.AdditiveBlending ? (this.p.hat_sang ?? 1.0) : 1.0;
+      m.userData._tt = 1; const sang = m.blending === THREE.AdditiveBlending ? (this.p.hat_sang ?? 1.5) : 1.0;
       m.onBeforeCompile = (sh) => { sh.fragmentShader = sh.fragmentShader.replace(/}\s*$/, `  gl_FragColor.rgb = pow(max(gl_FragColor.rgb, 0.), vec3(2.2)) * ${sang.toFixed(2)};\n}`); };
       m.customProgramCacheKey = () => 'tt' + sang; m.needsUpdate = true; } });
   }

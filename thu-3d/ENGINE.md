@@ -57,6 +57,7 @@ tương phản đường cong S, điểm đen, trời tối dần ở mép trên
 ```
 Preset: `chieu-ta` `hoang-hon` `dem-trang` `hang` `trong-nha` `le-hoi` `nui-tien` `sang` `suong-som` `tran-dau` `may-xam` (tham số trong `PRESET`, sửa một chỗ đổi cả phim).
 Tự chọn: hang/ đáy vực → hang; trong nhà → trong-nha (đêm → dem-trang); đêm → dem-trang; chạng vạng/ hoàng hôn → hoang-hon; sáng sương → suong-som; núi/ Hằng Nhạc chiều → chieu-ta, sáng → nui-tien.
+Ngưỡng bloom mọi preset 1,3 (da/ áo trắng dưới đèn không loé; chỉ hiệu ứng phép, đèn, mặt trời toả). Tia sáng tự che theo độ sâu: nhân vật đứng trước nắng chỉ có viền, không bị phủ trắng.
 Che khuất môi trường **N8AO** (CC0, gói `n8ao` — Mac chạy `npm i` trong `thu-3d/` một lần): mặc định 2.5, `hang` 4.5, `trong-nha` 4, đêm/ lễ hội 3; đổi/ tắt: `"dienanh": {"ao": 0}`. Thiếu gói thì tự bỏ (in `KIEM`).
 Nhép miệng theo âm tiết tiếng Việt: khi `giong.json` có `vis` (chạy `python de-xuat/viseme_vi.py tap-NN --ghi` sau `giong.py`) engine tự dùng, không thì nhép sin như cũ.
 Đèn hiệu ứng tự thêm nên đánh dấu `userData.khongTinh = 1` để bộ chống cháy mặt không hạ đèn cảnh.
@@ -84,6 +85,9 @@ Tham số chung: `nv`, `doi`, `ong` (mm), `co` (toan/trung/can/dac-ta), `goc` (�
 {"t": 7.5, "kieu": "can", "nv": "vl", "doi": "th", "den": {"ong": 105}, "em": "lin"},
 {"t": 0,   "kieu": "toan-canh", "nv": "vl", "goc": 205, "den": {"cao": 3.6, "xa": 10.5}, "em": "mem", "tien_canh": {"loai": "la", "ben": "trai"}}
 ```
+**Tự chia góc máy cảnh thoại** (nhanh, đúng ngữ pháp điện ảnh): thay danh sách `may` bằng
+`"may": {"tu_dong": "doi-thoai", "nv": ["vl", "th"], "mo": "hai-nguoi" | "toan-canh" | "can", "ong": 60, "ben": 1, "tien_canh": "la"}`
+→ cú mở thiết lập; mỗi câu cắt sang OTS người nói qua vai người nghe (câu thứ 3, 6… là cận người nói); câu > 3,2 s cắt giữa sang cận phản ứng người nghe; cuối là phản ứng. Cùng trục 180°. Cảnh đặc biệt (hành động, cảm xúc đinh) vẫn viết tay.
 Mốc kiểu cũ (`vi`/`nhin`/`fov`) vẫn chạy; thêm được `ong`, `dof`, `tay`, `em`, `tien_canh`.
 
 ### Tư thế tự nhiên — `engine/hanhdong.js`
