@@ -1,0 +1,125 @@
+{
+ "dai": 3.0,
+ "boicanh": "nha-vuong",
+ "gio": "dem",
+ "nv": {
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.95,
+      0.42,
+      0.6
+     ],
+     "huong": 90,
+     "tay": "tau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ct"
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.9
+   },
+   "khong_chop": true,
+   "cam": [
+    [
+     "tau",
+     "rightHand",
+     {
+      "rot": [
+       1.5,
+       0,
+       0
+      ],
+      "khoi": 0.3,
+      "khoi_dung": [
+       0.3,
+       3.0
+      ]
+     }
+    ]
+   ]
+  },
+  "ct": {
+   "ma": "chu-tu",
+   "cam": [
+    [
+     "chen",
+     "rightHand",
+     {
+      "den": 0.5
+     }
+    ]
+   ],
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.95,
+      0.42,
+      0.6
+     ],
+     "huong": -90,
+     "tay": "ban"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "cha",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 0.9
+   },
+   "nhin": {
+    "nv": "cha",
+    "bo": "dau"
+   },
+   "fov": 30,
+   "den": {
+    "fov": 27.6
+   }
+  },
+  {
+   "t": 0.18,
+   "vi": {
+    "nv": "cha",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 0.9
+   },
+   "nhin": {
+    "nv": "cha",
+    "bo": "dau"
+   },
+   "fov": 27.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "cha",
+   "nv": "cha",
+   "at": 0.9,
+   "text": "Môn phái… của tiên nhân?!"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "tach",
+    0.6,
+    0.5
+   ]
+  ]
+ },
+ "ma": "s09"
+}

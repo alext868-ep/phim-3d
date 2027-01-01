@@ -1,0 +1,66 @@
+{
+ "dai": 2.6,
+ "boicanh": "duong-lang",
+ "gio": "chieu",
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    6,
+    9,
+    14
+   ],
+   "nhin": [
+    -6,
+    -1,
+    -22
+   ],
+   "fov": 40,
+   "den": {
+    "vi": [
+     6,
+     8.4,
+     14
+    ]
+   }
+  }
+ ],
+ "hu": [
+  {
+   "loai": "la-bay",
+   "n": 20,
+   "tam": [
+    0,
+    1,
+    0
+   ],
+   "r": 10
+  }
+ ],
+ "chu": [
+  {
+   "text": "Triệu quốc — một ngôi làng nhỏ",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 2.6
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.35
+ },
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.15
+   ],
+   [
+    "chim",
+    0.08
+   ]
+  ],
+  "nhac": "lang",
+  "nhac_to": 0.55
+ },
+ "ma": "s02a"
+}

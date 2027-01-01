@@ -1,0 +1,97 @@
+{
+ "dai": 3.2,
+ "boicanh": "duong-lang",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0,
+      0.42,
+      1.5
+     ],
+     "huong": 25,
+     "tay": "sach-dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0.2,
+      0.5,
+      2.0
+     ]
+    ],
+    [
+     1.0,
+     [
+      9,
+      3.5,
+      -12
+     ]
+    ]
+   ],
+   "cam": [
+    [
+     "sach",
+     "leftHand",
+     {
+      "pos": [
+       0.06,
+       -0.02,
+       0.05
+      ],
+      "rot": [
+       0,
+       0,
+       1.5
+      ]
+     }
+    ]
+   ],
+   "gio_toc": [
+    0.6,
+    0,
+    0.3
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -40,
+    "xa": 0.85,
+    "cao": -0.02
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "at": 0.9,
+   "nghi": true,
+   "text": "Bên kia núi… là thế giới thế nào?"
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.12
+   ]
+  ]
+ },
+ "ma": "s03a"
+}

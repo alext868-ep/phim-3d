@@ -1,0 +1,107 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">
+{"imports":{
+ "three":"/node_modules/three/build/three.module.js",
+ "three/addons/":"/node_modules/three/examples/jsm/",
+ "@pixiv/three-vrm":"/node_modules/@pixiv/three-vrm/lib/three-vrm.module.js"
+}}
+</script>
+</head><body>
+<script type="module">
+// Chạy một shot từ tệp mô tả JSON: node render.mjs --shot shot/tap-01/s04.json
+import { THREE, V, V3, clamp, seg, lin, lerp, deg, taoKhung, makePoints, HauKy } from './engine/core.js';
+import { NhanVat, datTuThe, daDungTam } from './engine/nhanvat.js';
+import { tuThe, giaTri } from './engine/hanhdong.js';
+import { BOICANH, anhSang, ghe, banGhe, denDau, khoi, xeNgua, denLong } from './engine/boicanh.js';
+import { phiKiem, vetSang, laBay, buiNang, domSang, camDo, doVat, duong } from './engine/hieuung.js';
+import { datMay } from './engine/mayquay.js';
+
+const P = new URLSearchParams(location.search);
+const W = +(P.get('w') || 1920), H = +(P.get('h') || 1080), FPS = +(P.get('fps') || 24);
+const shotUrl = '/' + P.get('shot');
+const S = await (await fetch(shotUrl)).json();
+const tapDir = shotUrl.replace(/\/[^/]+$/, '');
+let G = {}; try { const r = await fetch(tapDir + '/giong.json'); if (r.ok) G = (await r.json())[S.ma] || {}; } catch { }
+const DAI = G.dai || S.dai || 4;
+const LINES = G.thoai || S.thoai || [];
+
+const k = taoKhung(W, H); k.fps = FPS; k.gio = S.gio || 'chieu'; k.capNhat = []; k.tatDen = S.tat_den;
+k.FX = makePoints(k.scene, k.camera, H, 12000, true); k.DUST = makePoints(k.scene, k.camera, H, 4000, false);
+const AS = anhSang(k, k.gio);
+const diem = (BOICANH[S.boicanh] || BOICANH['nha-vuong'])(k, S.bc || {});
+
+// hiệu ứng / vật dựng thêm
+const xe = {};
+for (const [i, h] of (S.hu || []).entries()) {
+  if (h.loai === 'phi-kiem') phiKiem(k, h);
+  else if (h.loai === 'vet-sang') vetSang(k, h);
+  else if (h.loai === 'la-bay') laBay(k, h);
+  else if (h.loai === 'bui-nang') buiNang(k, h);
+  else if (h.loai === 'dom-sang') domSang(k, h);
+  else if (h.loai === 'khoi') khoi(k, h.vi, h);
+  else if (h.loai === 'ghe') ghe(k.scene, h.vi, h.cao || 0.42, deg(h.huong || 0));
+  else if (h.loai === 'ban') banGhe(k.scene, h.vi, deg(h.huong || 0), h);
+  else if (h.loai === 'den-dau') denDau(k, k.scene, h.vi);
+  else if (h.loai === 'den-long') denLong(k, k.scene, h.vi, h.co || 1);
+  else if (h.loai === 'vat') { const o = doVat(h.ten); o.position.set(...h.vi); if (h.rot) o.rotation.set(...h.rot); if (h.co) o.scale.setScalar(h.co); k.scene.add(o); }
+  else if (h.loai === 'xe-ngua') {
+    const pts = h.duong; const dfn = t => { const p = duong(pts.map(q => [q[0], q[1], 0, q[2]]), t); const a = duong(pts.map(q => [q[0], q[3], 0, 0]), t); return { pos: p, huong: deg(a.x) }; };
+    xe[h.ten || 'xe'] = xeNgua(k, k.scene, { ...h, duong: dfn });
+  }
+  else if (h.loai === 'anh-sang') { const l = new THREE.PointLight(h.mau || 0xffa050, h.manh || 3, h.xa || 8, 1.5); l.position.set(...h.vi); k.scene.add(l); }
+}
+// nhân vật
+const NV = {}; const defs = S.nv || {};
+await Promise.all(Object.entries(defs).map(async ([id, d]) => {
+  const nv = await NhanVat.nap(k.scene, d.ma || id, { tam: d.tam, batTam: d.batTam }); NV[id] = nv; nv.id = id;
+  if (d.toi) nv.vrm.scene.traverse(m => { if (m.isMesh) { const ms = Array.isArray(m.material) ? m.material : [m.material]; ms.forEach(x => { x.color?.multiplyScalar(d.toi); x.shadeColorFactor?.multiplyScalar(d.toi); }); } });
+  for (const c of d.cam || []) camDo(k, nv, c[0], c[1] || 'rightHand', c[2] || {});
+}));
+const ctx = { nv: NV, camera: k.camera, seed: (S.ma || 'x').length };
+ctx.mieng = (id, t) => {
+  for (const l of LINES) if (l.nv === id && t >= l.at && t < l.at + (l.dur || 0)) { const e = l.env || []; return e[Math.floor((t - l.at) * FPS)] ?? 0.3; }
+  return 0;
+};
+const hk = new HauKy(k);
+let lastFrame = -1, lastShot = -1;
+window._frames = Math.round(DAI * FPS);
+window._rig = { shot: S.ma, dai: DAI, frames: window._frames, tam: [...daDungTam] };
+window._meshInfo = []; window.setEnv = () => { };
+
+window.renderFrame = (frame) => {
+  const t = frame / FPS, dt = 1 / FPS;
+  for (const [id, d] of Object.entries(defs)) {
+    const nv = NV[id]; const p = tuThe(nv, d, t, ctx);
+    if (d.theo && xe[d.theo]) { const g = xe[d.theo]; g.updateMatrixWorld(true); p.pos = g.localToWorld(p.pos.clone()); p.heading += g.rotation.y; if (g.userData.chay) p.pos.y += 0.012 * Math.abs(Math.sin(t * 9)); }
+    datTuThe(nv, p);
+    nv.vrm.scene.visible = !(d.an && giaTri(d.an, t));
+  }
+  const cam = datMay(k.camera, S.may || [{ t: 0, vi: [0, 1.6, 6], nhin: [0, 1, 0] }], t, ctx, DAI);
+  const cut = cam !== lastShot; lastShot = cam;
+  for (const [id, d] of Object.entries(defs)) {
+    const nv = NV[id]; if (nv.vrm.lookAt) { const lk = giaTri(d.mat, t) ?? giaTri(d.nhin, t); nv.vrm.lookAt.target = lk === 'may' ? k.camera : null; nv.vrm.lookAt.autoUpdate = lk === 'may'; }
+    const n = lastFrame < 0 ? 40 : 1; for (let i = 0; i < n; i++) nv.vrm.update(dt);
+  }
+  k.FX.begin(); k.DUST.begin();
+  for (const f of k.capNhat) f(t, frame);
+  k.FX.end(); k.DUST.end();
+  lastFrame = frame;
+  k.renderer.render(k.scene, k.camera);
+  // hậu kỳ
+  const o = { bars: S.hk?.bars ?? 0.06, vignette: S.hk?.vignette ?? 0.4, loc: S.hk?.loc };
+  const fv = S.hk?.fade_vao, fr = S.hk?.fade_ra; o.fade = 0;
+  if (fv) o.fade = Math.max(o.fade, 1 - lin(t, 0, fv)); if (fr) o.fade = Math.max(o.fade, lin(t, DAI - fr, DAI));
+  for (const [ti, s] of S.hk?.rung || []) if (t >= ti) o.shake = (o.shake || 0) + s * 28 * Math.exp(-(t - ti) * 9);
+  for (const [ti, s] of S.hk?.loe || []) if (t >= ti) o.flash = Math.max(o.flash || 0, s * Math.exp(-(t - ti) * 6));
+  if (S.hk?.tint) o.tint = S.hk.tint;
+  if (S.hk?.toc) { const [a, b, x, y] = S.hk.toc; if (t >= a && t <= b) o.speed = [x ?? 0.5, y ?? 0.5, 1 - lin(t, a, b)]; }
+  o.ghost = (S.hk?.tan_anh || []).some(([a, b]) => t >= a && t <= b);
+  o.sub = []; for (const l of LINES) if (l.text && t >= l.at && t <= l.at + (l.dur || 2) + 0.25) o.sub.push({ text: l.text, nghi: l.nghi, mau: l.vai === 'dan' ? '#ffe9c0' : null, a: clamp((t - l.at) / 0.12) * clamp((l.at + (l.dur || 2) + 0.25 - t) / 0.15) });
+  o.chu = []; for (const c of S.chu || []) if (t >= c.tu && t <= c.den) o.chu.push({ ...c, a: clamp((t - c.tu) / 0.4) * clamp((c.den - t) / 0.4) });
+  hk.ve(o, frame, cut && frame > 0);
+  return hk.out.toDataURL('image/jpeg', 0.92);
+};
+window.ready = true;
+</script></body></html>

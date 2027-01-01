@@ -6,13 +6,14 @@ import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
 
 const A = Object.fromEntries(process.argv.slice(2).join(' ').split('--').filter(Boolean).map(s => { const [k, ...v] = s.trim().split(' '); return [k, v.join(' ')]; }));
-const W = +(A.w || 1920), H = +(A.h || 1080), FPS = +(A.fps || 24), N = +(A.frames || 240);
+const W = +(A.w || 1920), H = +(A.h || 1080), FPS = +(A.fps || 24); let N = +(A.frames || 240);
+if (A.shot) A.page = 'shot.html?shot=' + A.shot.split(String.fromCharCode(92)).join('/');
 const OUT = path.resolve(A.out || 'khung');
 const only = A.only ? A.only.split(',').map(Number) : null;
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 fs.mkdirSync(OUT, { recursive: true });
 
-const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.jpg': 'image/jpeg', '.png': 'image/png', '.vrm': 'application/octet-stream' };
+const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.jpg': 'image/jpeg', '.png': 'image/png', '.vrm': 'application/octet-stream', '.json': 'application/json' };
 const srv = http.createServer((q, r) => {
   const p = path.join(ROOT, decodeURIComponent(q.url.split('?')[0]));
   if (!p.startsWith(ROOT) || !fs.existsSync(p) || fs.statSync(p).isDirectory()) { r.writeHead(404); return r.end(); }
@@ -47,6 +48,7 @@ console.log('rig', JSON.stringify(await page.evaluate(() => window._rig)));
 if (A.info) console.log(await page.evaluate(() => window._meshInfo.join('\n')));
 if (!A.page && fs.existsSync(path.join(ROOT, 'env.json'))) await page.evaluate(a => window.setEnv(a), JSON.parse(fs.readFileSync(path.join(ROOT, 'env.json'))));
 
+if (A.shot && !A.frames) N = await page.evaluate(() => window._frames);
 const t0 = Date.now();
 const list = only || [...Array(N).keys()];
 // lò xo tóc cần chạy tuần tự: với --only vẫn chạy mọi khung trước đó nhưng chỉ lưu khung được chọn

@@ -1,0 +1,102 @@
+{
+ "dai": 3.5,
+ "boicanh": "bien-may",
+ "gio": "chieu",
+ "nv": {
+  "tien": {
+   "ma": "truong-su-huynh",
+   "toi": 0.12,
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -8,
+       1.5,
+       -12
+      ],
+      [
+       4.5,
+       8,
+       9,
+       -20
+      ]
+     ],
+     "lech": 60
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "phi-kiem",
+   "duong": [
+    [
+     0,
+     -8,
+     1.45,
+     -12
+    ],
+    [
+     4.5,
+     8,
+     8.95,
+     -20
+    ]
+   ],
+   "mau": "vang",
+   "nam": true,
+   "co": 1.5
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.0,
+    6
+   ],
+   "nhin": [
+    -4,
+    3,
+    -14
+   ],
+   "fov": 44,
+   "den": {
+    "nhin": [
+     3,
+     6,
+     -17
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.5,
+  "fade_ra": 0.4,
+  "loc": "sepia(0.25) brightness(1.08)",
+  "vignette": 0.2
+ },
+ "thoai": [
+  {
+   "vai": "ct",
+   "at": 0.4,
+   "text": "Là người bay lượn trên trời, thần thông quảng đại."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "huyen-ao",
+    0,
+    0.35,
+    3.5
+   ]
+  ],
+  "nhac": "huyen",
+  "nhac_to": 0.5
+ },
+ "ma": "s10b"
+}

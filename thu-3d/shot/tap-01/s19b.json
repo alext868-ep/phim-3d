@@ -1,0 +1,140 @@
+{
+ "dai": 4.2,
+ "boicanh": "quang-truong",
+ "gio": "chang-vang",
+ "bc": {
+  "vang": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.3,
+      -5.5
+     ],
+     "huong": 90,
+     "tay": "nam-tay"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      11.3,
+      0.8,
+      -5.5
+     ]
+    ],
+    [
+     1.0,
+     "nv:cha"
+    ]
+   ],
+   "gat": [
+    [
+     2.55,
+     0.3
+    ]
+   ],
+   "bieucam": [
+    [
+     1.0,
+     {
+      "angry": 0.35
+     }
+    ]
+   ]
+  },
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      11.35,
+      -5.5
+     ],
+     "huong": -90,
+     "tay": "cam"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "cam": [
+    [
+     "tau",
+     "rightHand",
+     {
+      "rot": [
+       1.5,
+       0,
+       0
+      ],
+      "khoi": 0.15
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    12.05,
+    1.5,
+    -5.05
+   ],
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.08,
+     0
+    ]
+   },
+   "fov": 30
+  },
+  {
+   "t": 1.9,
+   "vi": [
+    12.05,
+    1.5,
+    -5.05
+   ],
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.08,
+     0
+    ]
+   },
+   "fov": 30,
+   "den": {
+    "fov": 28.2
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 1.1,
+   "text": "Cha yên tâm. Con nhất định sẽ được chọn!"
+  }
+ ],
+ "am": {
+  "nhac": "dang",
+  "nhac_to": 0.45
+ },
+ "ma": "s19b"
+}

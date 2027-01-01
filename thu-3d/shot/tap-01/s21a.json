@@ -1,0 +1,43 @@
+{
+ "dai": 1.2,
+ "boicanh": "nha-vuong",
+ "gio": "sang-suong",
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    15.5,
+    1.6,
+    5.5
+   ],
+   "nhin": [
+    8.5,
+    1.2,
+    1.2
+   ],
+   "fov": 42
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.8
+ },
+ "chu": [
+  {
+   "text": "Nửa tháng sau",
+   "kieu": "giua",
+   "tu": 0.1,
+   "den": 1.2
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "ga-gay",
+    0.2,
+    0.3
+   ]
+  ],
+  "nhac": "im"
+ },
+ "ma": "s21a"
+}

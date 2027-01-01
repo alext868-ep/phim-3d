@@ -1,0 +1,44 @@
+// Dựng cả tập: render từng shot (song song) -> mp4 từng shot -> ghép + âm thanh + thẻ ghi công -> ../xuat/tap-NN.mp4
+//   node dung_tap.mjs tap-01 [--w 1920 --h 1080] [--chi s04,s05] [--lai] [--song 3] [--chi-ghep]
+import fs from 'node:fs'; import path from 'node:path'; import { spawn, spawnSync } from 'node:child_process'; import { fileURLToPath } from 'node:url';
+const ROOT = path.dirname(fileURLToPath(import.meta.url)); const FF = 'C:/ProgramData/chocolatey/bin/ffmpeg.exe';
+const tap = process.argv[2]; const A = Object.fromEntries(process.argv.slice(3).join(' ').split('--').filter(Boolean).map(s => { const [k, ...v] = s.trim().split(' '); return [k, v.join(' ') || true]; }));
+const W = +(A.w || 1920), H = +(A.h || 1080), SONG = +(A.song || 3);
+const SD = path.join(ROOT, 'shot', tap), KD = path.join(ROOT, 'khung-' + tap); fs.mkdirSync(KD, { recursive: true });
+const T = JSON.parse(fs.readFileSync(path.join(SD, 'tap.json'), 'utf8')); const G = JSON.parse(fs.readFileSync(path.join(SD, 'giong.json'), 'utf8'));
+const chi = A.chi ? String(A.chi).split(',') : null;
+const mt = f => fs.existsSync(f) ? fs.statSync(f).mtimeMs : 0;
+const engineT = Math.max(...fs.readdirSync(path.join(ROOT, 'engine')).map(f => mt(path.join(ROOT, 'engine', f))), mt(path.join(ROOT, 'shot.html')));
+const can = T.shots.filter(m => (!chi || chi.includes(m)) && (A.lai || mt(path.join(KD, m + '.mp4')) < Math.max(mt(path.join(SD, m + '.json')), mt(path.join(SD, 'giong.json')), A['ke-engine'] ? 0 : engineT)));
+console.log('can render', can.join(' ') || '(không)');
+function chay(ma) {
+  return new Promise(res => {
+    const out = path.join(KD, ma); fs.rmSync(out, { recursive: true, force: true });
+    const t0 = Date.now(); const p = spawn('node', ['render.mjs', '--shot', `shot/${tap}/${ma}.json`, '--w', W, '--h', H, '--out', out], { cwd: ROOT });
+    let log = ''; p.stdout.on('data', d => log += d); p.stderr.on('data', d => log += d);
+    p.on('close', () => {
+      const tam = (log.match(/"tam":\[(.*?)\]/) || [])[1] || '';
+      const r = spawnSync(FF, ['-v', 'error', '-framerate', '24', '-i', path.join(out, 'f%04d.jpg'), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-y', path.join(KD, ma + '.mp4')]);
+      fs.writeFileSync(path.join(KD, ma + '.tam'), tam);
+      console.log(ma, 'xong', ((Date.now() - t0) / 1000).toFixed(0) + 's', r.status === 0 ? '' : 'LỖI MÃ HOÁ', (log.match(/lỗi trang.*$/m) || [''])[0]);
+      fs.rmSync(out, { recursive: true, force: true }); res();
+    });
+  });
+}
+if (!A['chi-ghep']) { const q = [...can]; await Promise.all(Array.from({ length: SONG }, async () => { while (q.length) await chay(q.shift()); })); }
+if (chi && !A.ghep) process.exit(0);
+// âm thanh
+spawnSync('python', [path.join(ROOT, 'am_tap.py'), tap], { stdio: 'inherit' });
+// thẻ ghi công cuối
+const tam = new Set(T.shots.flatMap(m => (fs.existsSync(path.join(KD, m + '.tam')) ? fs.readFileSync(path.join(KD, m + '.tam'), 'utf8') : '').split(',').map(s => s.replace(/"/g, '')).filter(Boolean)));
+const credit = [T.tieu_de || tap, 'Dựng 3D: three.js + @pixiv/three-vrm · Giọng: Microsoft Edge TTS · Nhạc, tiếng động tự tạo'];
+credit.push('Nhân vật Vương Lâm: VRoid Studio (phim-3d)');
+if (tam.size) credit.push('Nhân vật tạm: Seed-san model by VirtualCast, Inc. (VRM Public License 1.0)', 'VRM1_Constraint_Twist_Sample (c) pixiv Inc. (VRM Public License 1.0)');
+fs.writeFileSync(path.join(KD, 'credit.txt'), credit.join('\n'));
+const card = path.join(KD, 'credit.mp4');
+spawnSync(FF, ['-v', 'error', '-f', 'lavfi', '-i', `color=c=black:s=${W}x${H}:d=${T.them_cuoi || 3}:r=24`, '-vf', `drawtext=fontfile='C\\:/Windows/Fonts/arial.ttf':textfile='${path.join(KD, 'credit.txt').replace(/\\/g, '/').replace(':', '\\:')}':fontsize=${Math.round(H * 0.03)}:fontcolor=white:line_spacing=${Math.round(H * 0.02)}:x=(w-tw)/2:y=(h-th)/2,fade=t=in:st=0:d=0.5`, '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-y', card]);
+const list = path.join(KD, 'list.txt'); fs.writeFileSync(list, [...T.shots.map(m => `file '${path.join(KD, m + '.mp4').replace(/\\/g, '/')}'`), `file '${card.replace(/\\/g, '/')}'`].join('\n'));
+const XD = path.join(ROOT, '..', 'xuat'); fs.mkdirSync(XD, { recursive: true });
+const dst = path.join(XD, tap + '.mp4');
+const r = spawnSync(FF, ['-v', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-i', path.join(KD, 'am.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', String(A.crf || 21), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', '-y', dst], { stdio: 'inherit' });
+console.log('GHÉP', r.status === 0 ? 'xong' : 'lỗi', dst, (fs.statSync(dst).size / 1e6).toFixed(1) + 'MB');

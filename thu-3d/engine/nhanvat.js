@@ -1,0 +1,139 @@
+// NhanVat: nạp .vrm theo mã (thiếu thì dùng tạm Seed-san/Twist đổi màu), tư thế bằng IK, biểu cảm, nhép miệng, cầm đồ
+import { THREE, V, clamp, lerp, hash } from './core.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { VRMLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
+
+const loader = new GLTFLoader(); loader.register(p => new VRMLoaderPlugin(p));
+// Vai dùng tạm khi chưa có .vrm của Mac: mẫu gốc + màu áo/tóc + cỡ người
+export const TAM = {
+  'vuong-lam-15t': { goc: 'seed', cloth: [0.48, 0.43, 0.37], hair: [0.2, 0.2, 0.24], scale: 1.0 },
+  'cha': { goc: 'seed', cloth: [0.42, 0.3, 0.2], hair: [0.18, 0.17, 0.17], scale: 1.1, trim: [0.3, 0.22, 0.15] },
+  'me': { goc: 'twist', cloth: [0.55, 0.68, 0.72], bottom: [0.3, 0.32, 0.35], hair: [0.12, 0.1, 0.1], scale: 1.0 },
+  'chu-tu': { goc: 'seed', cloth: [0.16, 0.24, 0.34], hair: [0.12, 0.12, 0.14], scale: 1.1, trim: [0.35, 0.25, 0.15] },
+  'bac-ca': { goc: 'seed', cloth: [0.36, 0.16, 0.34], hair: [0.35, 0.33, 0.32], scale: 1.08, trim: [0.8, 0.62, 0.2] },
+  'vuong-trac': { goc: 'seed', cloth: [1.0, 0.98, 0.93], hair: [0.3, 0.2, 0.13], scale: 1.05, trim: [0.85, 0.65, 0.2] },
+  'tien-nhan': { goc: 'seed', cloth: [0.95, 0.97, 1.0], hair: [0.1, 0.1, 0.12], scale: 1.12, trim: [0.6, 0.8, 1.0] },
+  'tam-to': { goc: 'seed', cloth: [0.42, 0.36, 0.3], hair: [0.75, 0.74, 0.72], scale: 1.02, trim: [0.3, 0.25, 0.2] },
+  'truong-su-huynh': { goc: 'seed', cloth: [0.95, 0.97, 1.0], hair: [0.1, 0.1, 0.12], scale: 1.12, trim: [0.6, 0.8, 1.0] },
+  'dan-lang-1': { goc: 'seed', cloth: [0.45, 0.38, 0.3], hair: [0.15, 0.14, 0.14], scale: 1.08 },
+  'dan-lang-2': { goc: 'twist', cloth: [0.55, 0.45, 0.35], bottom: [0.3, 0.26, 0.22], hair: [0.15, 0.12, 0.1], scale: 1.0 },
+  'dan-lang-3': { goc: 'seed', cloth: [0.3, 0.36, 0.3], hair: [0.2, 0.18, 0.16], scale: 1.1 },
+  'dan-lang-4': { goc: 'twist', cloth: [0.62, 0.42, 0.38], bottom: [0.28, 0.24, 0.24], hair: [0.1, 0.09, 0.09], scale: 0.98 },
+};
+const GOC = { seed: '/tai-ve/Seed-san.vrm', twist: '/tai-ve/VRM1_Constraint_Twist_Sample.vrm' };
+const HIDE = /arm_mat|arm_plastic|armgear|backpack|robo_face|green_emit|anim_logo|glass/;
+export const daDungTam = new Set();
+
+async function coTep(url) { try { const r = await fetch(url, { method: 'HEAD' }); return r.ok; } catch { return false; } }
+
+export class NhanVat {
+  static async nap(scene, ma, o = {}) {
+    const nv = new NhanVat(); nv.ma = ma; const cfg = { ...(TAM[ma] || TAM['dan-lang-1']), ...(o.tam || {}) };
+    let url = `/nhan-vat/${ma}.vrm`; nv.tam = false;
+    if (o.batTam || !(await coTep(url))) { url = GOC[cfg.goc]; nv.tam = true; daDungTam.add(ma); }
+    const gltf = await loader.loadAsync(url); const vrm = gltf.userData.vrm; VRMUtils.removeUnnecessaryVertices(gltf.scene);
+    nv.vrm = vrm; nv.root = new THREE.Group(); nv.root.add(vrm.scene); scene.add(nv.root);
+    vrm.scene.traverse(m => {
+      if (!m.isMesh) return; m.castShadow = true; m.frustumCulled = false;
+      const ms = Array.isArray(m.material) ? m.material : [m.material];
+      if (ms.every(x => HIDE.test(x.name))) m.visible = false;
+      if (!nv.tam) return;
+      for (const x of ms) {
+        const sh = (c, k = 0.55) => x.shadeColorFactor?.setRGB(c[0] * k, c[1] * k, c[2] * k);
+        if (/huku|Tops/.test(x.name)) { x.color?.setRGB(...cfg.cloth); sh(cfg.cloth); }
+        if (/Bottoms/.test(x.name) && cfg.bottom) { x.color?.setRGB(...cfg.bottom); sh(cfg.bottom); }
+        if (/hair|HAIR/.test(x.name)) { x.color?.setRGB(...cfg.hair); sh(cfg.hair, 0.45); }
+        if (/armgear|arm_plastic|green_emit|wear_metal|body_nm/.test(x.name)) { const t = cfg.trim || [cfg.cloth[0] * 0.7, cfg.cloth[1] * 0.7, cfg.cloth[2] * 0.7]; x.color?.setRGB(...t); sh(t); x.emissive?.setRGB(0, 0, 0); }
+        if (cfg.toi) { x.color?.multiplyScalar(cfg.toi); x.shadeColorFactor?.multiplyScalar(cfg.toi); }
+      }
+    });
+    nv.root.scale.setScalar(nv.tam ? cfg.scale : (o.scale || 1));
+    const B = n => vrm.humanoid.getNormalizedBoneNode(n); nv.B = B;
+    nv.root.updateMatrixWorld(true);
+    const s0 = nv.root.scale.x; const wp = n => B(n).getWorldPosition(new THREE.Vector3()).divideScalar(s0);
+    nv.restHips = B('hips').position.clone();
+    nv.footH = wp('leftFoot').y; nv.s = nv.restHips.y / 0.796; // tỉ lệ so với Seed-san (các số tư thế viết theo Seed-san)
+    nv.L1 = wp('leftUpperLeg').distanceTo(wp('leftLowerLeg')); nv.L2 = wp('leftLowerLeg').distanceTo(wp('leftFoot'));
+    nv.hipJ = wp('leftUpperLeg'); nv.headY = wp('head').y;
+    nv.joints = [...(vrm.springBoneManager?.joints || [])];
+    for (const j of nv.joints) { j._g0 = j.settings.gravityPower; }
+    nv.props = {}; return nv;
+  }
+  // gắn đồ vào xương (tay, đầu...)
+  gan(ten, obj, xuong, pos = [0, 0, 0], rot = [0, 0, 0]) {
+    const b = this.B(xuong); obj.position.set(...pos); obj.rotation.set(...rot); b.add(obj); this.props[ten] = obj; return obj;
+  }
+  diem(bo) { // vị trí thế giới của một bộ phận
+    const map = { dau: 'head', nguc: 'upperChest', hong: 'hips', tayP: 'rightHand', tayT: 'leftHand', vaiP: 'rightShoulder', vaiT: 'leftShoulder', chanP: 'rightFoot', chanT: 'leftFoot', co: 'neck' };
+    const b = this.B(map[bo] || bo) || this.B('chest'); const p = b.getWorldPosition(new THREE.Vector3());
+    if (bo === 'dau') p.y += 0.07 * this.root.scale.x; if (bo === 'mat') p.y += 0.05;
+    return p;
+  }
+}
+
+// ---------- IK ----------
+const _q = new THREE.Quaternion(), _a = new THREE.Vector3();
+function aim(bone, restLocal, worldDir) {
+  bone.parent.getWorldQuaternion(_q); _q.invert();
+  const ld = worldDir.clone().applyQuaternion(_q).normalize();
+  bone.quaternion.setFromUnitVectors(restLocal.clone().normalize(), ld); bone.updateMatrixWorld(true);
+}
+function ik2(up, lo, end, T, Pole) {
+  up.updateWorldMatrix(true, false);
+  const A = up.getWorldPosition(new THREE.Vector3()); const sc = up.getWorldScale(_a).x;
+  const L1 = lo.position.length() * sc, L2 = end.position.length() * sc;
+  const D = T.clone().sub(A); const len = D.length() || 1e-4; const d = clamp(len, 0.02, L1 + L2 - 1e-3); const dir = D.divideScalar(len);
+  const a = (L1 * L1 - L2 * L2 + d * d) / (2 * d), h = Math.sqrt(Math.max(0, L1 * L1 - a * a));
+  const n = Pole.clone().sub(A); n.addScaledVector(dir, -n.dot(dir)); if (n.lengthSq() < 1e-8) n.set(0, 0, 1); n.normalize();
+  const E = A.clone().addScaledVector(dir, a).addScaledVector(n, h); const Tc = A.clone().addScaledVector(dir, d);
+  aim(up, lo.position, E.clone().sub(A)); aim(lo, end.position, Tc.sub(E));
+}
+const FING = ['Index', 'Middle', 'Ring', 'Little'];
+const CURL = { relax: [0.35, 0.35, 0.35, 0.4], fist: [1.4, 1.5, 1.5, 1.5], sword: [0, 0, 1.5, 1.5], palm: [0.05, 0.05, 0.08, 0.1], seal: [0, 0, 1.4, 1.4], cam: [0.9, 1.0, 1.05, 1.1], om: [0.5, 0.5, 0.55, 0.6] };
+function fingers(nv, side, kind) {
+  const s = side === 'left' ? -1 : 1; const curl = CURL[kind] || CURL.relax;
+  FING.forEach((f, i) => { for (const k of ['Proximal', 'Intermediate', 'Distal']) { const b = nv.B(side + f + k); if (b) b.rotation.set(0, 0, s * curl[i] * (k === 'Proximal' ? 1 : 0.9)); } });
+  const th = ['fist', 'sword', 'seal', 'cam'].includes(kind) ? 0.8 : 0.2;
+  for (const k of ['Metacarpal', 'Proximal', 'Distal']) { const b = nv.B(side + 'Thumb' + k); if (b) b.rotation.set(0, -s * th * 0.6, 0); }
+}
+const EXPR = ['blink', 'angry', 'happy', 'surprised', 'aa', 'oh', 'ih', 'ou', 'ee', 'sad', 'relaxed'];
+
+// p: tư thế (toạ độ hệ nhân vật kiểu Seed-san: x = bên trái nhân vật, z = phía trước, y lên)
+export function datTuThe(nv, p) {
+  const { B, root } = nv; const s = nv.s;
+  for (const n of ['hips', 'spine', 'chest', 'upperChest', 'neck', 'head', 'leftShoulder', 'rightShoulder', 'leftHand', 'rightHand']) B(n)?.rotation.set(0, 0, 0);
+  root.position.copy(p.pos); root.rotation.set(p.rootX || 0, p.heading || 0, p.rootZ || 0, p.rotOrder || 'YXZ');
+  B('hips').position.set(nv.restHips.x + (p.hipX || 0) * s, nv.restHips.y - (p.drop || 0) * s, nv.restHips.z + (p.hipZ || 0) * s);
+  B('hips').rotation.set(p.hipPitch || 0, p.hipYaw || 0, p.hipRoll || 0);
+  B('spine').rotation.set(...(p.spine || [0, 0, 0])); B('chest').rotation.set(...(p.chest || [0, 0, 0]));
+  B('neck').rotation.set(...(p.neck || [0, 0, 0])); B('head').rotation.set(...(p.head || [0, 0, 0]));
+  root.updateMatrixWorld(true);
+  const L = v => root.localToWorld(v.clone().multiplyScalar(s));
+  for (const sd of ['left', 'right']) {
+    const f = p[sd === 'left' ? 'footL' : 'footR']; const up = B(sd + 'UpperLeg'), lo = B(sd + 'LowerLeg'), ft = B(sd + 'Foot');
+    if (f) {
+      const kp = p[sd === 'left' ? 'kneeL' : 'kneeR'] || V(sd === 'left' ? 0.15 : -0.15, 0.45, 1.0);
+      ik2(up, lo, ft, L(f), L(f.clone().add(kp)));
+      ft.parent.getWorldQuaternion(_q); _q.invert();
+      const want = root.getWorldQuaternion(new THREE.Quaternion()).multiply(new THREE.Quaternion().setFromEuler(new THREE.Euler(p.toe || 0, 0, 0)));
+      ft.quaternion.copy(_q.multiply(want)); ft.updateMatrixWorld(true);
+    } else { up.rotation.set(...(p.legRot?.[sd] || [0, 0, 0])); lo.rotation.set(p.legRot?.[sd + 'K'] || 0, 0, 0); ft.rotation.set(0, 0, 0); }
+  }
+  for (const sd of ['left', 'right']) {
+    const k = sd === 'left' ? 1 : -1; const hT = p[sd === 'left' ? 'handL' : 'handR'];
+    const up = B(sd + 'UpperArm'), lo = B(sd + 'LowerArm'), hd = B(sd + 'Hand');
+    if (hT) {
+      const pole = p[sd === 'left' ? 'elbowL' : 'elbowR'] || V(k * 0.6, -0.5, -0.4);
+      const T = hT.isWorld ? hT : L(hT); const rq = root.getWorldQuaternion(new THREE.Quaternion());
+      ik2(up, lo, hd, T, T.clone().add(pole.clone().multiplyScalar(s * root.scale.x).applyQuaternion(rq)));
+    }
+    else { up.rotation.set(0.05, 0, -k * 1.3); lo.rotation.set(0, -k * 0.25, 0); }
+    const wr = p[sd === 'left' ? 'wristL' : 'wristR'];
+    if (wr) hd.rotation.set(wr[0], wr[1] * k, wr[2] * k); else hd.rotation.set(0, 0, 0);
+    fingers(nv, sd, p[sd === 'left' ? 'fingL' : 'fingR'] || 'relax');
+  }
+  const em = nv.vrm.expressionManager; if (em) for (const k of EXPR) em.setValue(k, clamp((p.expr || {})[k] || 0));
+  const wind = p.wind || V(-0.3, 0, 0.2);
+  const wdir = wind.clone().add(V(0, -0.35, 0)); const wpow = wdir.length(); wdir.normalize();
+  for (const j of nv.joints) { j.settings.gravityDir.copy(wdir); j.settings.gravityPower = j._g0 + wpow * 0.9; }
+}

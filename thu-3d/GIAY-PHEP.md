@@ -48,3 +48,10 @@
 - **Tác phẩm phái sinh từ Seed-san** (VirtualCast, Inc., VRM Public License 1.0; meta gốc cho `modification: allowModificationRedistribution`, `commercialUsage: corporation`, `creditNotation: required`). Giữ nguyên điều khoản đó; **bắt buộc ghi công**: `Seed-san model by VirtualCast, Inc. (VRM Public License 1.0), modified`. Dòng ghi công cũng đã ghi vào meta của tệp .vrm.
 - Sửa bằng script `blender/tao_vuong_lam.py`: bỏ tay máy, ba lô, kính, logo; nhuộm áo/quần/tóc/mắt; nới tay áo rộng; thêm cổ chéo, thắt lưng vải, dải lưng, giày vải, dây buộc tóc; đuôi tóc dài, dày hơn, rủ xuống lưng.
 - Công cụ: Blender 4.5.18 LTS (GPL, tải từ download.blender.org, để ngoài repo tại `..\cong-cu\blender\`); VRM Add-on for Blender v4.10.8 (saturday06, tải từ GitHub releases) — giấy phép: "MIT License / Copyright (c) 2018 iCyP / Copyright (c) 2022 saturday06" (tệp `LICENSE_(OPTION1)_MIT.txt`). Công cụ chỉ dùng để dựng, không kèm theo sản phẩm.
+
+## Phim Tập 1–… (engine `engine/`, `shot.html`)
+- Nhân vật tạm khi chưa có .vrm của Mac: **Seed-san** (VirtualCast, VRM Public License 1.0, cho thương mại, **bắt buộc ghi công**) và **VRM1_Constraint_Twist_Sample** (`tai-ve/`, tải 01/01/2027 từ https://github.com/vrm-c/vrm-specification/tree/master/samples/VRM1_Constraint_Twist_Sample — README gốc: "[VRM Public License 1.0](https://vrm.dev/licenses/1.0/) (c) 2022 pixiv Inc."; meta: `commercialUsage: corporation`, `modification: allowModificationRedistribution`, `creditNotation: unnecessary`, `allowAntisocialOrHateUsage: false`). Dùng cho vai Mẹ và dân làng nữ (đổi màu áo/tóc).
+- Vương Lâm: `nhan-vat/vuong-lam-15t.vrm` của Mac (VRoid). **Lưu ý: meta hiện để `commercialUsage: personalNonProfit`** → trước khi đăng kiếm tiền phải xuất lại cho phép thương mại (đã ghi vào `VIEC-MAC.md`).
+- Bối cảnh, nhà, mái ngói, xe ngựa, ngựa, đạo cụ, hiệu ứng: tự dựng bằng code (không tải tư liệu ngoài). Chữ Hán pháp trận/phông tiêu đề dùng phông có sẵn của Windows (Microsoft YaHei, Arial).
+- Âm thanh: tự tạo bằng numpy (`am_thanh.py`); giọng: edge-tts (xem lưu ý ở trên).
+- Video có dùng nhân vật tạm thì thẻ cuối tự ghi công Seed-san + pixiv (`dung_tap.mjs`).

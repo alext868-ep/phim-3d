@@ -1,7 +1,7 @@
 # Tiếng cho bản thử 3D: gió + chim + bước chân + ghế + nhạc nền nhẹ + thoại (tự tạo bằng numpy)
 import sys, subprocess, os
 import numpy as np
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'dung', 'tap01'))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import am_thanh as A
 from am_thanh import SR, mix_into, nhieu, env, t_
 

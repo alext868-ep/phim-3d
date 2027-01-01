@@ -1,0 +1,155 @@
+{
+ "dai": 2.8,
+ "boicanh": "nha-vuong",
+ "gio": "sang-suong",
+ "nv": {
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7.1,
+      2.4
+     ],
+     "huong": 70,
+     "tay": "tau"
+    },
+    {
+     "hd": "dung",
+     "t0": 1.0,
+     "vi": [
+      7.1,
+      2.4
+     ],
+     "huong": 70,
+     "tay": "cam"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ],
+    [
+     2.1,
+     [
+      5,
+      1.5,
+      4
+     ]
+    ]
+   ],
+   "cam": [
+    [
+     "tau",
+     "rightHand",
+     {
+      "rot": [
+       1.5,
+       0,
+       0
+      ],
+      "khoi": 0.3
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.3,
+      "angry": 0.2
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      7.95,
+      1.5
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.05,
+       0.98,
+       0.3
+      ],
+      "handL": [
+       0.05,
+       0.98,
+       0.3
+      ],
+      "fingR": "cam",
+      "fingL": "cam"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:cha"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.4
+     }
+    ]
+   ],
+   "cam": [
+    [
+     "tay-nai",
+     "leftHand",
+     {
+      "pos": [
+       0.02,
+       -0.08,
+       0.05
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    8.55,
+    1.5,
+    1.2
+   ],
+   "nhin": {
+    "nv": "cha",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.15,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "cha",
+   "nv": "cha",
+   "at": 1.2,
+   "text": "Không được chọn thì cứ về."
+  }
+ ],
+ "am": {
+  "nhac": "buon",
+  "nhac_to": 0.45
+ },
+ "ma": "s22c"
+}

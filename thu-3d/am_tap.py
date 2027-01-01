@@ -1,0 +1,71 @@
+# Trộn âm thanh cả tập: giọng (giong.json) + nền + tiếng động + nhạc theo từng shot  ->  khung-<tap>/am.wav
+#   python am_tap.py tap-01
+import sys, os, json, subprocess
+import numpy as np
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+import am_thanh as A
+from am_thanh import SR, mix_into, nhieu, t_
+
+FF = r'C:\ProgramData\chocolatey\bin\ffmpeg.exe'
+
+
+def doc(f):
+    raw = subprocess.run([FF, '-v', 'error', '-i', f, '-ac', '1', '-ar', str(SR), '-f', 's16le', '-'], capture_output=True).stdout
+    return np.frombuffer(raw, np.int16).astype(np.float64) / 32768
+
+
+def vang(x, tre=0.18, k=0.35, n=4):  # tiếng vọng (lời nghĩ / vọng lại)
+    y = np.concatenate([x, np.zeros(int(SR * tre * n))])
+    for i in range(1, n + 1): y[int(SR * tre * i):int(SR * tre * i) + len(x)] += x * k ** i
+    return y
+
+
+SFX = {
+    'go': lambda d: A.go(600, 1), 'go-duc': lambda d: A.go(900, 1), 'go-tau': lambda d: A.go(420, 1), 'cop': lambda d: A.cop(1), 'tach': lambda d: A.tach(1),
+    'vut': lambda d: A.vut(d or 1.0, 1), 'vut-nhanh': lambda d: A.vut(d or 0.4, 1, 400, 6000), 'chuong': lambda d: A.chuong(A.hz(3), d or 3, 1), 'chuong-cao': lambda d: A.chuong(A.hz(15), d or 2, 1),
+    'vo-ngua': lambda d: A.vo_ngua(d or 2, 0.45, 1), 'vo-ngua-gap': lambda d: A.vo_ngua(d or 2, 0.3, 1), 'ngua-hi': lambda d: A.ngua_hi(1), 'banh-xe': lambda d: A.banh_xe(d or 2, 1),
+    'bat-dua': lambda d: A.bat_dua(d or 2.5, 1), 'tim': lambda d: A.tim(d or 3, 1), 'cuoi-xa': lambda d: A.cuoi_xa(d or 2, 1), 'huyen-ao': lambda d: A.huyen_ao(d or 3, 1),
+    'ga-gay': lambda d: A.ga_gay(1), 'trong': lambda d: A.trong(90, 45, 1.2, 1), 'trong-nho': lambda d: A.trong(330, 180, 0.25, 1), 'gio-manh': lambda d: A.gio(d or 2, 1),
+}
+NEN = {'gio': lambda d: A.gio(d, 1), 'chim': lambda d: A.chim(d, 1), 'de': lambda d: A.de(d, 1), 'dam-dong': lambda d: A.dam_dong(d, 1), 'lua': lambda d: np.concatenate([A.tach(1) * (i % 7 == 0) for i in range(int(d * 12.5))])[:int(d * SR)] if d > 0.2 else np.zeros(int(d * SR))}
+
+
+def main(tap):
+    sd = os.path.join(HERE, 'shot', tap)
+    T = json.load(open(os.path.join(sd, 'tap.json'), encoding='utf8')); G = json.load(open(os.path.join(sd, 'giong.json'), encoding='utf8'))
+    dais = [G[m]['dai'] for m in T['shots']]; tong = sum(dais) + T.get('them_cuoi', 0)
+    V = np.zeros(int(tong * SR) + SR); N = np.zeros_like(V); M = np.zeros_like(V); X = np.zeros_like(V)
+    off = 0.0; nh = []  # các đoạn nhạc
+    for ma, d in zip(T['shots'], dais):
+        S = json.load(open(os.path.join(sd, ma + '.json'), encoding='utf8')); am = S.get('am', {})
+        for l in G[ma]['thoai']:
+            x = doc(os.path.join(HERE, l['file'])); x = x[int(l.get('cat', 0) * SR * 0.9):]
+            if l.get('nghi'): x = vang(x * 0.85, 0.12, 0.3, 3)
+            if l['vai'] == 'dan': x = vang(x, 0.07, 0.18, 2)
+            sl = next((q for q in S.get('thoai', []) if q.get('text') == l['text']), {})
+            if sl.get('vong'): x = vang(x * 0.7, 0.22, 0.45, 5)
+            mix_into(V, x * sl.get('to', 1.0), off + l['at'] - 0.02)
+        for ten, to in am.get('nen', []):
+            if ten in NEN: mix_into(N, to * NEN[ten](d + 0.4)[:int((d + 0.4) * SR)] * np.clip(np.minimum(t_(d + 0.4) / 0.2, (d + 0.4 - t_(d + 0.4)) / 0.3), 0, 1), off - 0.2)
+        for s in am.get('sfx', []):
+            ten, at, to = s[0], s[1], s[2] if len(s) > 2 else 0.5; dd = s[3] if len(s) > 3 else None
+            if ten in SFX: mix_into(X, to * SFX[ten](dd), off + at)
+        k = am.get('nhac', nh[-1][2] if nh else 'im'); to = am.get('nhac_to', 0.5)
+        if nh and nh[-1][2] == k and abs(nh[-1][3] - to) < 1e-6: nh[-1][1] = off + d
+        else: nh.append([off, off + d, k, to])
+        off += d
+    for a, b, k, to in nh:
+        if k == 'im': continue
+        d = b - a + 0.6; x = A.nhac(k, d) * to; n = len(x); e = np.ones(n); f = int(0.4 * SR); e[:f] = np.linspace(0, 1, f); e[-f:] = np.linspace(1, 0, f)
+        mix_into(M, x * e, a - 0.1)
+    # nhạc/nền nhỏ lại khi có thoại
+    ve = np.abs(V); w = int(0.25 * SR); ve = np.convolve(ve, np.ones(w) / w, 'same'); duck = 1 - 0.45 * np.clip(ve * 12, 0, 1)
+    out = V * 1.0 + (M * 0.9 + N * 0.8) * duck + X * 0.9
+    out = np.tanh(out * 1.1) / np.tanh(1.1); out = out / max(1e-9, np.abs(out).max()) * 0.95
+    od = os.path.join(HERE, 'khung-' + tap); os.makedirs(od, exist_ok=True)
+    subprocess.run([FF, '-v', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-y', os.path.join(od, 'am.wav')], input=(out * 32767).astype(np.int16).tobytes(), check=True)
+    print('ok am.wav', round(tong, 1), 's')
+
+
+if __name__ == '__main__':
+    main(sys.argv[1])

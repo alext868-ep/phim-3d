@@ -1,0 +1,128 @@
+{
+ "dai": 5.4,
+ "boicanh": "quang-truong",
+ "gio": "chieu",
+ "nv": {
+  "tt": {
+   "ma": "tam-to",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      7,
+      3.5
+     ],
+     "den": [
+      3.5,
+      3.0
+     ],
+     "t0": 0,
+     "t1": 5.4,
+     "tay": "cam",
+     "chuky": 1.6
+    }
+   ],
+   "cam": [
+    [
+     "gay",
+     "rightHand",
+     {
+      "rot": [
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   ]
+  },
+  "k1": {
+   "ma": "dan-lang-2",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.4,
+      3.6
+     ],
+     "huong": 100,
+     "tay": "chap",
+     "cui": 0.4
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tt"
+    ]
+   ]
+  },
+  "k2": {
+   "ma": "dan-lang-3",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      2.4
+     ],
+     "huong": 80,
+     "tay": "chap",
+     "cui": 0.3
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tt"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    16,
+    18
+   ],
+   "nhin": [
+    0,
+    0,
+    0
+   ],
+   "fov": 40,
+   "den": {
+    "vi": [
+     -1.0,
+     3.0,
+     9.5
+    ],
+    "nhin": [
+     3.0,
+     1.0,
+     2.5
+    ]
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.6,
+   "text": "Họ hàng từng khinh rẻ, đuổi cha cậu khỏi gia tộc… nay cũng kéo đến."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "dam-dong",
+    0.3
+   ]
+  ],
+  "nhac": "le-hoi",
+  "nhac_to": 0.5
+ },
+ "ma": "s14"
+}

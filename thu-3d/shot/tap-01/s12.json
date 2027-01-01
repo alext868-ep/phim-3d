@@ -1,0 +1,78 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "nam",
+     "vi": [
+      -0.95,
+      -0.3
+     ],
+     "huong": 90,
+     "cao": 0.48,
+     "nghieng": true
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      2.4,
+      1.5,
+      -0.9
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -2.3,
+    1.05,
+    -0.55
+   ],
+   "nhin": [
+    1.6,
+    1.15,
+    -1.3
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "at": 0.4,
+   "nghi": true,
+   "text": "Thế giới bên ngoài… mình sắp được thấy rồi."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "de",
+    0.15
+   ]
+  ],
+  "sfx": [
+   [
+    "cuoi-xa",
+    2.0,
+    0.3,
+    1.6
+   ]
+  ],
+  "nhac": "em",
+  "nhac_to": 0.3
+ },
+ "ma": "s12"
+}

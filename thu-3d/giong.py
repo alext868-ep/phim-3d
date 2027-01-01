@@ -1,0 +1,75 @@
+# Giọng đọc theo vai (edge-tts) cho một tập: đọc shot/tap-NN/tap.json + sNN.json -> giong/tap-NN/*.mp3 + shot/tap-NN/giong.json
+#   python giong.py tap-01
+import sys, os, json, hashlib, subprocess, time, math
+import numpy as np
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+FF = r'C:\ProgramData\chocolatey\bin\ffmpeg.exe'
+FPS = 24
+# vai: (giọng, tốc độ, cao độ, âm lượng)
+VAI = {
+    'dan': ('vi-VN-NamMinhNeural', '-8%', '-12Hz', '+0%'),   # dẫn truyện: trầm, chậm
+    'vl': ('vi-VN-NamMinhNeural', '+4%', '+14Hz', '+0%'),    # Vương Lâm 15 tuổi
+    'cha': ('vi-VN-NamMinhNeural', '-6%', '-18Hz', '+0%'),   # cha: trầm, quê
+    'me': ('vi-VN-HoaiMyNeural', '-6%', '-4Hz', '+0%'),      # mẹ: hiền
+    'ct': ('vi-VN-NamMinhNeural', '+10%', '-4Hz', '+10%'),   # chú Tư: sang sảng
+    'bc': ('vi-VN-NamMinhNeural', '-12%', '-14Hz', '+0%'),   # bác Cả: kẻ cả
+    'vt': ('vi-VN-NamMinhNeural', '-4%', '+6Hz', '+0%'),     # Vương Trác: kiêu
+    'dl1': ('vi-VN-HoaiMyNeural', '+10%', '+6Hz', '+0%'),    # dân làng nữ
+    'dl2': ('vi-VN-NamMinhNeural', '-2%', '-8Hz', '-20%'),   # dân làng nam, xì xào
+}
+
+
+def tts(text, vai, out):
+    v, r, p, vol = VAI.get(vai, VAI['dan'])
+    for i in range(6):
+        subprocess.run([sys.executable, '-m', 'edge_tts', '--voice', v, f'--rate={r}', f'--pitch={p}', f'--volume={vol}', '--text', text, '--write-media', out], capture_output=True)
+        if os.path.exists(out) and os.path.getsize(out) > 1000: return True
+        time.sleep(8 + 6 * i)
+    return False
+
+
+def pcm(f, sr=24000):
+    raw = subprocess.run([FF, '-v', 'error', '-i', f, '-ac', '1', '-ar', str(sr), '-f', 's16le', '-'], capture_output=True).stdout
+    return np.frombuffer(raw, np.int16).astype(np.float64) / 32768
+
+
+def main(tap):
+    sd = os.path.join(HERE, 'shot', tap); gd = os.path.join(HERE, 'giong', tap); os.makedirs(gd, exist_ok=True)
+    T = json.load(open(os.path.join(sd, 'tap.json'), encoding='utf8'))
+    old = {}
+    gp = os.path.join(sd, 'giong.json')
+    out = {}
+    for ma in T['shots']:
+        S = json.load(open(os.path.join(sd, ma + '.json'), encoding='utf8'))
+        lines = []; end = 0
+        for i, l in enumerate(S.get('thoai', [])):
+            if not l.get('text'): continue
+            vai = l.get('vai', 'dan'); say = l.get('doc', l['text'])
+            h = hashlib.md5((vai + '|' + say + '|' + repr(VAI.get(vai))).encode()).hexdigest()[:10]
+            f = os.path.join(gd, f'{ma}-{i}-{h}.mp3')
+            if not os.path.exists(f) or os.path.getsize(f) < 1000:
+                print('tts', ma, vai, say); ok = tts(say, vai, f)
+                if not ok: print('LOI tts', ma, i); continue
+            a = pcm(f); sr = 24000
+            nz = np.nonzero(np.abs(a) > 0.01)[0]; s0 = nz[0] / sr if len(nz) else 0; s1 = nz[-1] / sr if len(nz) else len(a) / sr
+            dur = s1 - s0
+            per = sr // FPS; env = []
+            for k in range(int(dur * FPS) + 1):
+                seg = a[int(s0 * sr) + k * per: int(s0 * sr) + (k + 1) * per]
+                env.append(float(np.sqrt((seg ** 2).mean())) if len(seg) else 0)
+            mx = max(env) if env else 1
+            env = [round(min(1, max(0, (e / mx - 0.06) * 1.4)), 3) for e in env]
+            env = [round(0.25 * (env[j - 1] if j else e) + 0.5 * e + 0.25 * (env[j + 1] if j + 1 < len(env) else e), 3) for j, e in enumerate(env)]
+            at = max(l.get('at', 0), end + 0.15 if lines else 0)
+            lines.append({'at': round(at, 3), 'dur': round(dur, 3), 'cat': round(s0, 3), 'env': env, 'file': os.path.relpath(f, HERE).replace('\\', '/'), 'vai': vai, 'nv': l.get('nv'), 'text': l['text'], 'nghi': l.get('nghi', False)})
+            end = at + dur
+        dai = max(S.get('dai', 4), end + S.get('du', 0.6)); dai = int(-(-dai * FPS // 1)) / FPS
+        out[ma] = {'dai': round(dai, 3), 'thoai': lines}
+        print(ma, 'dai', round(dai, 2), 'thoai', len(lines))
+    json.dump(out, open(gp, 'w', encoding='utf8'), ensure_ascii=False)
+    print('tong', round(sum(v['dai'] for v in out.values()), 1), 's')
+
+
+if __name__ == '__main__':
+    main(sys.argv[1])
