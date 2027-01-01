@@ -3,7 +3,8 @@
  "boicanh": "phong-luu",
  "gio": "chieu",
  "bc": {
-  "cuaMo": false
+  "cuaMo": false,
+  "tuongTruoc": true
  },
  "hu": [
   {
@@ -123,5 +124,11 @@
    "nv": "vh"
   }
  ],
- "ma": "s15"
+ "ma": "s15",
+ "dienanh": {
+  "tia": 0,
+  "bloom": {
+   "manh": 0.2
+  }
+ }
 }

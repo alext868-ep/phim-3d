@@ -126,14 +126,14 @@ BOICANH['dong-mon'] = (k, o) => {
 BOICANH['duong-nui'] = (k, o) => {
   const s = k.scene; const dg = new THREE.PlaneGeometry(80, 60, 80, 60); dg.rotateX(-Math.PI / 2); const P = dg.attributes.position;
   for (let i = 0; i < P.count; i++) { const x = P.getX(i), z = P.getZ(i); P.setY(i, (Math.abs(z) > 1.4 ? (Math.abs(z) - 1.4) * 0.45 + 0.4 * nhieu(x * 0.3, 0, z * 0.3) : 0)); }
-  dg.computeVertexNormals(); const nen = new THREE.Mesh(dg, co(k)); nen.receiveShadow = true; s.add(nen);
+  dg.computeVertexNormals(); const nen = new THREE.Mesh(dg, o.tuyet ? toon(0xdfe5ee) : co(k)); nen.receiveShadow = true; s.add(nen);
   const dat = canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#8a6a48'; g.fillRect(0, 0, w, h); const r = rnd(33); for (let i = 0; i < 500; i++) { g.fillStyle = `rgba(${r() < 0.5 ? '60,45,30' : '170,140,100'},${0.2 + r() * 0.3})`; g.fillRect(r() * w, r() * h, 2 + r() * 5, 1 + r() * 3); } }); dat.wrapS = dat.wrapT = THREE.RepeatWrapping; dat.repeat.set(30, 1);
   const lo = new THREE.Mesh(new THREE.PlaneGeometry(60, 2.4, 60, 2), toon(0xffffff, dat)); lo.rotation.x = -Math.PI / 2; const LP = lo.geometry.attributes.position; for (let i = 0; i < LP.count; i++) LP.setZ(i, 0.02); lo.geometry.computeVertexNormals(); s.add(lo);
   for (let i = 0; i < 18; i++) { const x = -20 + i * 2.2; box(s, 0.45, 0.14, 1.8, daMat('#7a7468', 0.3, 1), [x, 0.05, (hash(i, 1) - 0.5) * 0.3], { rot: [0, (hash(i, 2) - 0.5) * 0.3, 0], outline: 0.004, cast: false }); }
   for (let i = 0; i < 24; i++) { const x = -20 + hash(i, 3) * 40, z = (hash(i, 4) > 0.5 ? 1 : -1) * (1.6 + hash(i, 5) * 2.5); daKhoi(s, [x, (Math.abs(z) - 1.4) * 0.45, z], 0.25 + hash(i, 6) * 0.6, i + 110, { reu: 0.7 }); }
   // khe đá vắng (chỗ ngâm châu): hai tảng lớn + bụi cây che phía đường
   daKhoi(s, [-3.8, -0.4, -2.6], 1.1, 201, { reu: 0.8, cao: 1.2 }); daKhoi(s, [-2.0, -0.3, -2.8], 0.9, 202, { reu: 0.8, cao: 1.3 });
-  for (let i = 0; i < 5; i++) mesh(new THREE.IcosahedronGeometry(0.45 + hash(i, 7) * 0.2, 1), toon(i % 2 ? 0x4f7a2c : 0x3f6a24), s, [-3.6 + i * 0.5, -0.1, -1.55], { scale: [1, 0.8, 1], outline: 0.01 });
+  for (let i = 0; i < 5; i++) mesh(new THREE.IcosahedronGeometry(0.45 + hash(i, 7) * 0.2, 1), toon(o.tuyet ? 0xd5dce6 : i % 2 ? 0x4f7a2c : 0x3f6a24), s, [-3.6 + i * 0.5, -0.1, -1.55], { scale: [1, 0.8, 1], outline: 0.01 });
   for (let i = 0; i < 40; i++) { const x = -25 + hash(i, 8) * 50, z = (hash(i, 9) > 0.5 ? 1 : -1) * (4 + hash(i, 10) * 14); cay(s, [x, (Math.abs(z) - 1.4) * 0.45, z], 1.3 + hash(i, 11) * 1.1, i + 400); }
   nuiXa(k, { lop: [[120, 40, '#7a8aa0', 3], [170, 60, '#98a8bc', 5]] });
   return { khe: [-3, -0.2, -2.0] };

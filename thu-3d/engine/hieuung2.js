@@ -255,9 +255,11 @@ export function hoiNuoc(k, o) {
 export function suongDen(k, ctx, o) {
   k.capNhat.push(t => { const nv = ctx.nv[o.nv]; if (!nv) return; const d = t - (o.tu ?? 0); if (d < 0) return; const day = clamp(d / 0.9, 0, 1); const an = t >= (o.an ?? (o.tu ?? 0) + 0.9);
     nv.vrm.scene.visible = !an; if (an && !nv._anTay && o.tay != null && t >= o.tay) { nv.vrm.scene.visible = true; nv.vrm.scene.traverse(m => { if (m.isMesh) m.visible = false; }); nv._anTay = true; }
+    if (an && o.tay == null) { const q = nv.root.position; veBong(k, { x: q.x, y0: q.y, z: q.z, s: Math.max(0.8, (nv.diem('dau').y - q.y + 0.1) / 1.66), j: 40 + (o.nv.charCodeAt(1) || 0), dam: 1 }, t); return; }
+    { const R = V().setFromMatrixColumn(k.camera.matrixWorld, 0), U = V().setFromMatrixColumn(k.camera.matrixWorld, 1); for (let j = 0; j < BO_THAN.length; j++) { const A = xuong(nv, BO_THAN[j]); if (!A) continue; for (let i = 0; i < 10; i++) { const a = i / 10 * 6.283; const r = (j < 5 ? 0.2 : 0.13) * (0.6 + 0.4 * day); k.DUST.emit(A.clone().addScaledVector(R, Math.cos(a) * r).addScaledVector(U, Math.sin(a) * r), 0.17, Math.cos(a) > 0 ? [0.42, 0.5, 0.72] : [0.24, 0.29, 0.46], 0.4 * day); } } } // viền trăng (vẽ trước, thân đen đè lên)
     for (let j = 0; j < BO_THAN.length; j++) { const A = xuong(nv, BO_THAN[j]); if (!A) continue; const n = j < 5 ? 16 : 9;
       for (let i = 0; i < n; i++) { const ph = (t * 0.35 + hash(i, j)) % 1; const r = (0.06 + hash(i, j + 1) * 0.16) * (0.4 + day * 0.8) + (d < 1 ? (1 - day) * ph * 0.6 : 0); const a = hash(i, j + 2) * 6.283 + t * 0.6;
-        k.DUST.emit(A.clone().add(V(Math.cos(a) * r, (hash(i, j + 3) - 0.5) * 0.18 + ph * 0.08, Math.sin(a) * r)), 0.14 + day * 0.14, [0.03, 0.03, 0.04], 0.65 + day * 0.3); } }
+        k.DUST.emit(A.clone().add(V(Math.cos(a) * r, (hash(i, j + 3) - 0.5) * 0.18 + ph * 0.08, Math.sin(a) * r)), 0.12 + day * 0.1, [0.03 + hash(i, j + 7) * 0.05, 0.035 + hash(i, j + 7) * 0.055, 0.05 + hash(i, j + 7) * 0.09], 0.65 + day * 0.3); } }
     for (const f of ['leftFoot', 'rightFoot']) { const F = xuong(nv, f); if (F) for (let i = 0; i < 5; i++) k.DUST.emit(F.clone().add(V((hash(i, 60) - 0.5) * 0.3, 0.05, (hash(i, 61) - 0.5) * 0.3)), 0.2, [0.04, 0.04, 0.05], 0.5 * day); } });
 }
 // ma trơi: đốm lửa xanh nhạt lơ lửng trôi chậm: o {vi: [[x,y,z],...]}
@@ -272,11 +274,23 @@ export function ngocGian(k, ctx, o) {
     k.FX.emit(T, 0.2, [0.6, 1, 0.75], 0.6); });
 }
 // đám bóng đen (người đã uống hoá hình hoá thanh đan, không cần mô hình): khối sương đen hình người đứng yên, thở nhẹ; o.rung [t0,t1]: rung lên (cười khẩy); o.chom [t0,t1]: chồm tới + giơ tay
+// nửa bề rộng bóng theo độ cao (1.7 m): áo choàng loe dưới, thắt eo, vai rộng, cổ thắt, đầu trùm mũ
+const MOC_BONG = [[0.05, 0.31], [0.5, 0.25], [0.95, 0.2], [1.2, 0.235], [1.36, 0.19], [1.43, 0.1], [1.52, 0.125], [1.62, 0.125], [1.72, 0.07]];
+const rongBong = y => { for (let q = 1; q < MOC_BONG.length; q++) if (y <= MOC_BONG[q][0]) { const [a, wa] = MOC_BONG[q - 1], [b, wb] = MOC_BONG[q]; return wa + (wb - wa) * clamp((y - a) / (b - a), 0, 1); } return 0.06; };
+const _pb = V(), _rb = V();
+// một bóng người: b {x, y0, z, s (cỡ), j (hạt giống), beo, dx, lean, gio, dam (0–1)}
+function veBong(k, b, t) {
+  const R = _rb.setFromMatrixColumn(k.camera.matrixWorld, 0); const { s, j, dx = 0, lean = 0, dam = 1 } = b; const bw = b.beo ?? 1, tho = Math.sin(t * 1.3 + j) * 0.008, ng = (hash(j, 21) - 0.5) * 0.05; // ng: nghiêng riêng từng người
+  const dat = (y, w, r, m, a) => { const u = w * s + ng * y; _pb.set(b.x + dx + lean * y + R.x * u, (b.y0 || 0) + (y + tho) * s, b.z + R.z * u); k.DUST.emit(_pb, r * s, m, a * dam); };
+  for (let i = 0; i < 34; i++) { const y = 0.08 + (i / 33) * 1.64; const w = rongBong(y) * (y < 1.4 ? bw : 1) + 0.03; for (const c of [-1, 1]) dat(y, c * w + (hash(i, j + 30) - 0.5) * 0.03, 0.15, c > 0 ? [0.42, 0.5, 0.72] : [0.22, 0.27, 0.44], 0.22 + 0.3 * hash(i, j + 31)); } // viền trăng đứt đoạn
+  for (let i = 0; i < 30; i++) { const y = 0.06 + (i / 29) * 1.62; const w = rongBong(y) * (y < 1.4 ? bw : 1); const n = w > 0.15 ? 4 : 3; for (let q = 0; q < n; q++) { const u = (q / (n - 1) - 0.5) * (w > 0.15 ? 1.35 : 0.9); const la = 0.03 + 0.05 * (0.5 + 0.5 * Math.sin(y * 9 + u * 5 + j + t * 0.7)); dat(y, u * w + Math.sin(t * 0.9 + i + j) * 0.01, 0.13 + w * 0.55, [la, la * 1.1, la * 1.7], 0.85); } }
+  for (let i = 0; i < 9; i++) { const ph = (t * 0.35 + hash(i, j + 9)) % 1; dat(0.1 + ph * 1.8, (hash(i, j + 3) - 0.5) * 0.8, 0.34 * (1 - ph * 0.6), [0.09, 0.1, 0.16], 0.4 * Math.sin(Math.PI * ph)); } // khói vờn
+  if (b.gio) for (let q = 0; q < 6; q++) dat(1.2 + q * 0.1, 0.24 + q * 0.03, 0.13, [0.06, 0.07, 0.11], 0.85);
+}
 export function damBong(k, o) {
-  const L = (o.vi || []).map(q => ({ x: q[0], z: q[1], h: q[2] ?? 1.7 }));
-  k.capNhat.push(t => { const rung = o.rung && t >= o.rung[0] && t <= o.rung[1]; const chom = o.chom && t >= o.chom[0] && t <= o.chom[1];
-    L.forEach((b, j) => { const s = b.h / 1.7; const dx = rung ? Math.sin(t * 22 + j) * 0.02 : 0; const lean = chom ? 0.12 * Math.sin(Math.PI * clamp((t - o.chom[0]) / 0.6, 0, 1)) : 0;
-      for (let i = 0; i < 34; i++) { const y = (i / 34) * 1.4 * s; const w = (y > 1.15 * s ? 0.1 : 0.22 - y * 0.05) * s; const a = hash(i, j) * 6.283 + t * 0.5; k.DUST.emit(V(b.x + dx + Math.cos(a) * w * 0.5 + lean * y, y + 0.12 + Math.sin(t * 1.3 + j) * 0.01, b.z + Math.sin(a) * w * 0.45), 0.55 * s, [0.03, 0.03, 0.04], 0.85); }
-      k.DUST.emit(V(b.x + dx + lean * 1.5, 1.55 * s, b.z), 0.42 * s, [0.02, 0.02, 0.03], 0.95); for (let i = 0; i < 6; i++) { const ph = (t * 0.4 + hash(i, j + 9)) % 1; k.DUST.emit(V(b.x + dx + (hash(i, j + 3) - 0.5) * 0.4, 0.3 + ph * 1.6 * s, b.z + (hash(i, j + 4) - 0.5) * 0.3), 0.5 * (1 - ph), [0.05, 0.05, 0.06], 0.4 * (1 - ph)); }
-      if (chom && j % 2 === 0) k.DUST.emit(V(b.x + 0.2 + lean * 2, 1.7 * s, b.z + 0.1), 0.12, [0.05, 0.05, 0.06], 0.8); }); });
+  const dong = (o.vi || []).length > 4; // đám đông: lệch chỗ, cao thấp, béo gầy khác nhau
+  const L = (o.vi || []).map((q, j) => ({ x: q[0] + (dong ? (hash(j, 11) - 0.5) * 0.35 : 0), z: q[1] + (dong ? (hash(j, 12) - 0.6) * 0.9 : 0), s: (q[2] ?? 1.7) / 1.7 * (dong ? 0.88 + hash(j, 13) * 0.2 : 1), beo: dong ? 0.85 + hash(j, 14) * 0.45 : 1, j }));
+  k.capNhat.push(t => { const rung = o.rung && t >= o.rung[0] && t <= o.rung[1]; const chom = o.chom && t >= o.chom[0] && t <= o.chom[1]; const C = k.camera.position;
+    L.sort((a, b) => Math.hypot(b.x - C.x, b.z - C.z) - Math.hypot(a.x - C.x, a.z - C.z)); // vẽ xa trước, gần sau → viền sáng người gần tách khỏi người xa
+    for (const b of L) { b.dx = rung ? Math.sin(t * 22 + b.j) * 0.02 : 0; b.lean = chom ? 0.12 * Math.sin(Math.PI * clamp((t - o.chom[0]) / 0.6, 0, 1)) : 0; b.gio = chom && b.j % 2 === 0; veBong(k, b, t); } });
 }
