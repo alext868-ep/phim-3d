@@ -55,6 +55,10 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 5 (phim-my-thuat 02/01/2027) — sau khi xem bản nét tập 7–9
+- Nhận xét: máy quay/ OTS/ tương phản đã lên rõ; xấu nhất còn lại là bối cảnh (cây khối tròn, trời trơn, sân trống) và cảnh đông người còn dàn hàng (tập 7 cảnh năm phó viện — phim-3d xếp lại theo chiều sâu).
+- Đã làm: cây tán nhiều cụm loang màu, mây tích trên trời. Mac: nháp tập đang mở tiếp theo (10+) dùng luôn; tập 7–9 không cần render lại ngay.
+
 ## Engine lượt 4 (phim-my-thuat 02/01/2027)
 - `huong: "nv:<id>"`/`[x,z]` tự quay mặt (hết lỗi quay lưng Mac báo ở tập 9); nhân vật không ghi `nhin` tự nhìn người đang nói. Áp cho mọi tập → nháp tập đang mở tự render lại; chấm tiêu chí 4 + 13 (diễn, tư thế).
 

@@ -31,12 +31,16 @@ function troi(k, g) {
     vertexShader: `varying vec3 vpTho; void main(){ vpTho = position; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
     fragmentShader: `varying vec3 vpTho; uniform vec3 top, mid, hor, sd; uniform float moon;
       float h2(vec2 p){ return fract(sin(dot(p, vec2(127.1,311.7)))*43758.5453); }
+      float n2(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.-2.*f); return mix(mix(h2(i), h2(i+vec2(1.,0.)), f.x), mix(h2(i+vec2(0.,1.)), h2(i+vec2(1.,1.)), f.x), f.y); }
       void main(){ vec3 vp = normalize(vpTho); /* chuẩn hoá từng điểm ảnh: quầng trăng/nắng không gãy thành ô vuông theo lưới vòm */ float h = vp.y; vec3 c = mix(hor, mid, smoothstep(-0.02, .18, h)); c = mix(c, top, smoothstep(.15, .65, h));
         float s = max(0., dot(vp, sd)); c += (moon > .5 ? vec3(.5,.6,.9)*pow(s, 60.)*.6 : vec3(1.,.65,.35)*pow(s, 18.)*.7);
         if (moon > .5) { vec2 q = floor(vp.xz/(vp.y+1.2)*380.); float st = step(.9965, h2(q)); c += vec3(st)*smoothstep(.1,.4,h)*.9; }
-        // mây dải mỏng
-        float cl = sin(vp.x*7. + vp.z*3.)*sin(vp.z*11. - vp.x*2.) * .5 + .5; cl *= smoothstep(.04,.16,h)*(1.-smoothstep(.25,.45,h));
-        c = mix(c, mix(hor, vec3(1.), .35), cl*.25*(moon>.5?.4:1.));
+        // mây tích (fbm) trên vòm: mặt trên sáng theo nắng, đáy xám xanh; gần chân trời mỏng dần (phim-my-thuat)
+        vec2 q = vp.xz/(vp.y + .18)*1.6; float f = 0., a = .5; for (int i = 0; i < 5; i++) { f += a*n2(q); q = q*2.03 + vec2(1.7, 9.2); a *= .5; }
+        float cl = smoothstep(.5, .78, f)*smoothstep(.02, .2, h)*(1. - smoothstep(.55, .9, h));
+        float sang = smoothstep(.5, .95, f + .15*dot(normalize(vec3(vp.x, 0., vp.z)), normalize(vec3(sd.x, 0., sd.z))));
+        vec3 mayC = mix(mix(mid, vec3(.55,.6,.72), .5)*.9, mix(vec3(1.), hor*1.1, .35), sang); if (moon > .5) mayC = mix(vec3(.05,.06,.12), vec3(.35,.4,.55), sang);
+        c = mix(c, mayC, cl*(moon>.5?.55:.85));
         if (h < 0.) c = hor*.6; gl_FragColor = vec4(c,1.); }`
   });
   const sky = new THREE.Mesh(new THREE.SphereGeometry(300, 32, 16), m); k.scene.add(sky);
@@ -183,10 +187,24 @@ export function khoi(k, pos, o = {}) { // cột khói bếp/ khói tẩu
     }
   });
 }
+// cây tán (phim-my-thuat): thân cong + 3 cành, tán gồm nhiều cụm lá gồ ghề (nhiễu), màu loang tối dưới/ sáng trên theo đỉnh, viền lá răng cưa → bóng dáng tự nhiên, không còn khối tròn
+const _laCay = toon(0xffffff, null, { vertexColors: true });
+function cumLa(r, seed, c0, c1) {
+  const g = new THREE.IcosahedronGeometry(r, 2); const P = g.attributes.position; const col = []; const A = new THREE.Color(c0), B = new THREE.Color(c1);
+  for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i), z = P.getZ(i); const n = 0.78 + 0.22 * Math.sin(x * 7.3 / r + seed) * Math.sin(z * 6.1 / r + seed * 2) + 0.12 * Math.sin(y * 11 / r + x * 5 / r + seed * 3) + 0.14 * (hash(i, seed) - 0.5);
+    P.setXYZ(i, x * n, y * n * 0.8, z * n); const h = THREE.MathUtils.clamp((y / r + 1) / 2, 0, 1); const c = A.clone().lerp(B, h * h * (0.85 + 0.3 * hash(i, seed + 5))); col.push(c.r, c.g, c.b); }
+  g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); g.computeVertexNormals(); return g;
+}
 function cay(parent, pos, s = 1, seed = 1) {
-  const m = M(); const g = new THREE.Group(); g.position.set(...pos); parent.add(g);
-  mesh(new THREE.CylinderGeometry(0.12 * s, 0.2 * s, 2.2 * s, 8), m.goToi, g, [0, 1.1 * s, 0], { outline: 0.01 });
-  for (let i = 0; i < 6; i++) { const r = (0.7 + hash(i, seed) * 0.5) * s; mesh(new THREE.IcosahedronGeometry(r, 1), i % 2 ? m.la : m.laToi, g, [(hash(i, seed + 1) - 0.5) * 1.6 * s, (2.2 + hash(i, seed + 2) * 1.2) * s, (hash(i, seed + 3) - 0.5) * 1.6 * s], { scale: [1, 0.75, 1], outline: 0.02 }); }
+  const m = M(); const g = new THREE.Group(); g.position.set(...pos); g.rotation.y = hash(seed, 9) * 6.28; parent.add(g);
+  const nghieng = (hash(seed, 11) - 0.5) * 0.18;
+  const than = mesh(new THREE.CylinderGeometry(0.1 * s, 0.22 * s, 2.3 * s, 9, 4), m.goToi, g, [0, 1.15 * s, 0], { outline: 0.012, rot: [0, 0, nghieng] });
+  { const P = than.geometry.attributes.position; for (let i = 0; i < P.count; i++) { const y = P.getY(i) / s; P.setX(i, P.getX(i) + Math.sin(y * 1.6 + seed) * 0.06 * s); if (y < -0.9) { const k = 1 + (-0.9 - y) * 1.8; P.setX(i, P.getX(i) * k); P.setZ(i, P.getZ(i) * k); } } than.geometry.computeVertexNormals(); }
+  for (let b = 0; b < 3; b++) { const a = b * 2.1 + hash(seed, b) ; const L = (0.7 + hash(seed, b + 3) * 0.5) * s; const c = mesh(new THREE.CylinderGeometry(0.03 * s, 0.07 * s, L, 6), m.goToi, g, [Math.cos(a) * L * 0.35, (1.9 + b * 0.25) * s, Math.sin(a) * L * 0.35], { outline: 0.008 }); c.rotation.set(Math.sin(a) * 0.9, 0, -Math.cos(a) * 0.9); }
+  const c0 = [0x2c4a1e, 0x34502a, 0x3a4a1c][seed % 3], c1 = [0x7fa04a, 0x8aa85a, 0x9aa848][seed % 3];
+  const N = 7 + (seed % 3);
+  for (let i = 0; i < N; i++) { const a = i / N * 6.28 + hash(i, seed) * 0.8, rr = i === 0 ? 0 : (0.45 + hash(i, seed + 1) * 0.55) * s; const r = (i === 0 ? 1.05 : 0.55 + hash(i, seed + 4) * 0.45) * s;
+    const y = (i === 0 ? 3.0 : 2.3 + hash(i, seed + 2) * 1.3) * s; mesh(cumLa(r, seed * 7 + i, c0, c1), _laCay, g, [Math.cos(a) * rr + nghieng * -1.2 * s, y, Math.sin(a) * rr], { outline: 0.018 }); }
   return g;
 }
 const NUI_XA_DINH = [[0, 100, 17, 62, -14], [22, 118, 20, 70, -18], [48, 95, 14, 50, -14], [72, 112, 20, 66, -18], [95, 98, 15, 52, -14], [120, 116, 19, 64, -16], [-24, 110, 16, 58, -14]]; // góc (độ), xa, bán kính, cao, đáy

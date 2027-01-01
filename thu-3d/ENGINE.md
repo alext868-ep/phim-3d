@@ -106,6 +106,10 @@ Mốc kiểu cũ (`vi`/`nhin`/`fov`) vẫn chạy; thêm được `ong`, `dof`, 
 `vet-tay` {nv, bo, tu, den, mau, rong} · `va-cham` {vi, tu, mau, co, tang (tảng đá bị vỡ), n_da} (loé + vòng sóng + tia lửa + đá vụn rơi nảy + méo hình) · `hat-linh` {tam, r, n, mau, cao} · `cot-sang` {a (khe/ cửa sổ/ tán lá), b (điểm chạm đất), r0, r1, manh, mau, bui} — cột sáng có bụi lơ lửng (trong nhà ban ngày, hang, rừng: đặt ít nhất 1 cột sáng cho không khí).
 Màu: `lam` `tim` `vang` `do` `luc` `trang` `bac` `lua` `den` hoặc [r,g,b].
 
+### Bối cảnh dùng chung (lượt 5)
+- `cay()` trong boicanh.js: thân cong + cành, tán nhiều cụm lá gồ ghề loang màu (tối dưới, sáng trên), viền mảnh — mọi bối cảnh dùng `cay` tự đẹp lên.
+- Trời: mây tích fbm trên vòm (sáng theo hướng nắng, đáy xám xanh; đêm mờ tối) thay dải mây sin.
+
 ### Shot mẫu chuẩn — `shot/mau-chuan/` (MỐC CHẤT LƯỢNG MỚI)
 `m01` toàn cảnh núi tiên (cẩu máy + tiền cảnh + góc thấp + cận xoá phông) · `m02` đối thoại OTS chiều tà · `m03` cận mặt đêm trăng · `m04` khối pháp thuật.
 Sinh lại: `python shot/mau-chuan/_viet.py && python giong.py mau-chuan`; Mac: `node dung_tap.mjs mau-chuan --w 854 --h 480` (nháp) → xem → `--w 1920 --h 1080`.
