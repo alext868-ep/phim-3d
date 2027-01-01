@@ -192,6 +192,7 @@ Mô tả: `truyen/tom-tat-chuong-71-80.md`.
 - [ ] tu-si-truc-co-dang — tu sĩ Trúc Cơ ~30 mặt âm trầm (Đằng gia thành): áo bào xám bạc, tay áo rộng
 - Phim-3d lo: hang núi trọc bịt đá phủ dây leo, mặc tinh thú (thú đen có tinh thể trên lưng — tự quyết), đoàn xe ngựa tiêu cục, phi kiếm đổi màu + vỏ kiếm đen, tiên xà (que gỗ đen), ngọc phù chín ký hiệu vàng, Đằng gia thành (thị trấn tu chân).
 - Tập 32 cần: **vuong-lam-24t-toc-dai**, **lich-hai**, **tu-phi**, **tieu-su-de-hd** (làm trước) + cha-gia, me-gia.
+- Tập 33 cần: **lieu-tam**, **duong-sam**, **luu-lao-ngu**, **vuong-tien-sinh**, **tieu-su** (1 mẫu). Phim-3d lo: ngựa ×~20 + xe ngựa ×~12, cờ tiêu "Uy Vũ", lều, lửa trại.
 
 ## Ghi chú từ phim-3d (01/01/2027)
 - [x] (Mac đã xuất lại, giấy phép mới: thương mại doanh nghiệp + cho sửa/phân phối lại + ai cũng dùng được) vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.

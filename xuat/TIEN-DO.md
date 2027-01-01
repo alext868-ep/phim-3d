@@ -215,3 +215,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 31: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-31.md, chương 64–70 rút gọn phần 2 "Về nhà") · **hết lô chương 51–70**
 - Tập 25: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-25.md, chương 49–50 "Tự bạo") · **hết lô chương 41–50 — xong kịch bản chương 11–50 (Tập 7–25)**
 - Tập 32: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-32.md, chương 71–72 + đầu 73 "Bốn năm") · bắt đầu lô chương 71–80 (tóm tắt: truyen/tom-tat-chuong-71-80.md)
+- Tập 33: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-33.md, cuối chương 73–74 "Thiên Thuỷ thành")
