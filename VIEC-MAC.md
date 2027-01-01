@@ -49,7 +49,7 @@ Mô tả chi tiết từng nhân vật: `kich-ban/nhan-vat-c1-10.md` (truyện t
 - [x] ma-truong-lao — (Tập 6) Mã trưởng lão ~65 tuổi, mặt đỏ au, lông mày rậm bạc, râu ngắn bạc, nóng tính, quan vàng nhỏ, áo bào đỏ thẫm viền đen — tự thiết kế → `ma-truong-lao.vrm`/`.vroid`/`-xem.jpg`
 - [x] trung-nien-mat-lanh — (Tập 6) vị trung niên mặt lạnh trong nhóm trưởng lão (người nhận khối tinh thiết của Chú Tư) ~45 tuổi, mặt vuông lạnh, khoé miệng hơi cười, tóc búi quan bạc, áo bào lam sẫm — tự thiết kế → `trung-nien-mat-lanh.vrm`/`.vroid`/`-xem.jpg`
 - [ ] cam-bao-lao — (Tập 6) lão giả áo gấm ~70 tuổi, bụng tròn, mặt hồng hào ung dung, râu bạc chải mượt, áo gấm vàng nâu hoa văn mây, cầm chén trà — tự thiết kế
-- [ ] ly-truong-lao — (Tập 6) Lý trưởng lão ~90 tuổi, mặt đầy nếp nhăn, hay nhắm mắt, tóc + râu bạc dài, áo bào trắng ngà giản dị — tự thiết kế
+- [x] ly-truong-lao — (Tập 6) Lý trưởng lão ~90 tuổi, mặt đầy nếp nhăn, hay nhắm mắt, tóc + râu bạc dài, áo bào trắng ngà giản dị — tự thiết kế → `ly-truong-lao.vrm`/`.vroid`/`-xem.jpg`
 - [ ] hoang-thu-lang — (Tập 6) gã áo vàng coi Tạp Vụ Xứ (biệt danh "Hoàng Thử Lang") ~25 tuổi, mặt nhọn "mắt giặc mũi chuột", mắt ti hí đảo, ria lưa thưa, tóc búi lệch, áo đệ tử VÀNG đất viền nâu — tự thiết kế
 - [ ] hoang-y-de-tu — (Tập 6) đệ tử áo vàng quần chúng: dùng luôn hoang-thu-lang đổi mặt (hoặc bỏ qua — máy chủ đổi màu) — biến thể từ hoang-thu-lang, đổi mặt
 - [ ] truong-ho — (Tập 6) Trương Hổ 15–16 tuổi, ký danh đệ tử, gầy nhom, má hóp, mắt mệt nhưng lanh, tóc búi rối dây vải, áo ký danh XÁM bạc màu có mụn vá — tự thiết kế
