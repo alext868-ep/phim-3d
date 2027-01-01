@@ -86,3 +86,4 @@ Tóm tắt: `truyen/tom-tat-chuong-11-20.md` (…21-30, 31-40, 41-50). Nhân v�
 | 23 | Thiên Nghịch | 46–47a | bọc thần thức quanh bom → soi châu · **mộng cảnh tắt dây chuyền → giọng Tư Đồ Nam** · tu chân quốc cấp 1–6, đốm sáng = nguyên anh tinh hoa, ngũ hành nhận chủ |
 | 24 | Thương Tùng phong | 47b–48 | cầu đá trăng khuyết, **sát ý tám khối bạch ngọc** · **Liễu Phong vs Triệu Long: liên hoa kiếm khí vs thuỷ mạc phản xạ** · Tôn Hạo xin ra trận |
 | 25 | Tự bạo | 49–50 | **"tự bạo đại pháp"** · ba áo tím từ pháp trận · **"thuỷ tổ Hằng Nhạc đều đã chết"** · **Lữ Tung vs Hứa Mộc: huyết long linh bảo** · trường hồng đen bẻ kiếm; "Hằng Nhạc chẳng qua cũng chỉ thế" (hết chương 50) |
+| 26 | Ngưng Khí mười bốn tầng | 51 | Chu Bằng "một người là đủ" · **mãng xà hút riêng Trương Cuồng, bóp cổ ném** · chỉ VL không cúi đầu · Huyền Đạo Tông rời đi, báo Phác Nam Tử sắp tới · Tư Đồ Nam: "ngươi đã tầng mười bốn" · Tôn: "Theo ta!" |

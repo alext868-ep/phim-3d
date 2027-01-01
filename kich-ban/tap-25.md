@@ -285,7 +285,7 @@ Giữ Tập 24: Hằng Nhạc **trái**, Huyền Đạo Tông **phải**; trên 
 - Diễn: hai phái đứng đối diện nhau hai bên vết nứt — **trưởng lão Hằng Nhạc cầm pháp bảo**, khách sau lưng TNB; giữa họ **thạch đài rạn**; tám khối bạch ngọc lặng im; mây xám vần vũ; VL (nhỏ, vác Cự Phú vàng) đứng trong hàng Hằng Nhạc, **mắt nhìn thẳng TNB** không chớp.
 - DẪN: "Năm trăm năm trước — Hằng Nhạc thống lĩnh giới tu chân Triệu quốc. Hôm nay, có người đứng trên chính đất của họ mà nói: **chẳng qua cũng chỉ thế**."
 - ÂT: trống trận dồn → cắt đen.
-- Chữ: **TIÊN NGHỊCH — hết chương 50** · "Tập sau: **Chiến ý**".
+- Chữ: **TIÊN NGHỊCH — hết chương 50** · "Tập sau: **Ngưng Khí mười bốn tầng**".
 
 ---
 **Tổng ≈ 238 s hình + khoảng thở giọng → ~5'00"** (66 mã shot). Máy chuyển động: S25-43 (đẩy tin thuỷ tổ chết), S25-66 (kéo lùi kết lô) → **64/66 shot máy yên**.
