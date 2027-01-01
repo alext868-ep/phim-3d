@@ -116,6 +116,8 @@ Màu: `lam` `tim` `vang` `do` `luc` `trang` `bac` `lua` `den` hoặc [r,g,b].
 - `cay()` trong boicanh.js: thân cong + cành, tán nhiều cụm lá gồ ghề loang màu (tối dưới, sáng trên), viền mảnh — mọi bối cảnh dùng `cay` tự đẹp lên.
 - Trời: mây tích fbm trên vòm (sáng theo hướng nắng, đáy xám xanh; đêm mờ tối) thay dải mây sin.
 
+- **Rải chi tiết mặt đất** (lượt 12, `engine/moitruong.js`): cảnh ngoài trời (hnp-khu, chinh-vien, vườn thuốc, làng, bãi khảo hạch, chợ, đường núi…) tự rải đám cỏ lún phún, sỏi, lá khô, mảng đất loang quanh nhân vật (bán kính 14 m); chỉ trên mặt đất trống (tránh lối đá, đồ vật, chân người). Chỉnh `"rai_dat": {"r": 14, "co": 1, "soi": 1, "la": 1, "loang": 1, "mau_co": [r,g,b], "tam": [x,z]}`; tắt `"rai_dat": false`; bật cho bối cảnh khác: `"rai_dat": {}`.
+
 ### Shot mẫu chuẩn — `shot/mau-chuan/` (MỐC CHẤT LƯỢNG MỚI)
 `m01` toàn cảnh núi tiên (cẩu máy + tiền cảnh + góc thấp + cận xoá phông) · `m02` đối thoại OTS chiều tà · `m03` cận mặt đêm trăng · `m04` khối pháp thuật.
 Sinh lại: `python shot/mau-chuan/_viet.py && python giong.py mau-chuan`; Mac: `node dung_tap.mjs mau-chuan --w 854 --h 480` (nháp) → xem → `--w 1920 --h 1080`.

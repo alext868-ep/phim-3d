@@ -55,6 +55,10 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 12 (phim-my-thuat 02/01/2027) — sau khi xem bản nét tập 15
+- Xấu nhất còn lại: sân đất/ cát phẳng trơn chiếm nửa khung. Đã thêm tự rải cỏ, sỏi, lá khô, đất loang cho cảnh ngoài trời. Thử tập 15 s01: nền có đám cỏ, bớt trống.
+- Mac: nháp tập 18 trở đi dùng luôn; nếu cỏ mọc xuyên đồ vật/ chân người → ghi số shot (tắt bằng `rai_dat: false`).
+
 ## Engine lượt 11 (phim-my-thuat 02/01/2027)
 - Preset mới `ban-ngay` tự chọn cho `hnp-khu`/ `chinh-vien`/ `vuon-thuoc`/ làng/ chợ lúc trưa-sáng = đúng bộ chỉnh tay Mac đã dán vào 78 cảnh (tp 1.17, bh 1.35, fill 1.25, mat_max 0.72, bloom 0.25). Thử tập 14 s22: y hệt bản chỉnh tay.
 - phim-3d/ Mac: shot mới KHÔNG cần dán `dienanh` đó nữa; các cảnh cũ để nguyên cũng được. Tập 18 trở đi tự có.
