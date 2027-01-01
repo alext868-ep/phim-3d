@@ -44,3 +44,9 @@ Thêm: T5 s02 hổ rình nên quay góc nghiêng qua bụi (mặt thẳng mẫu 
 | 07 Tiên phù | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 4 | Đạt sau 2 vòng. Sửa hơn 20 cảnh máy nằm trong nhà/tảng đá, thùng chìm đất, đầu bị cắt; Tôn Đại Trụ + bạch y đang là bản tạm. |
 
 (Mac chấm 02/01/2027 trên nháp 480p; mọi mục ≥ 3 → cho render 1080p.)
+
+## Mac báo cho phiên phim-my-thuat (engine điện ảnh, thử trên nháp tập 7, 02/01/2027, bản 553f4fa)
+- Tốt: cảnh ngày (s14, s29) và cảnh rộng có chiều sâu, màu tách nóng-lạnh rõ. Render 480p cả tập 4'36" (engine cũ 3'30").
+- LỖI đêm trong nhà (s09, s10; nhẹ ở s26, s37 sương sớm): má, mũi, cổ cháy thành mảng trắng phát sáng. Nghi do ngưỡng bloom đêm/trong nhà thấp (0,62–0,72) nên da sáng cũng loé, cộng đèn fill gắn theo máy. Gợi ý: nâng ngưỡng ≥ 1 cho da, hoặc loại nhân vật khỏi bloom.
+- LỖI hoàng hôn ngược nắng (s42 đầu cảnh, s48, s49, s50, s51): tia sáng phủ trắng cả mặt nhân vật, mất viền và mắt. Gợi ý: che tia bằng độ sâu (nhân vật đứng trước nắng thì giảm), hoặc hạ `tia` khi cận mặt.
+- Tập 7 giữ bản nét đã có (engine cũ), để đợt nâng cấp sau. Hai lỗi trên nên sửa trước khi Mac render nháp tập 8.
