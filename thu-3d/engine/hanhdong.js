@@ -336,7 +336,11 @@ export function tuThe(nv, d, t, ctx) {
       if (dung && p.handR && !p.handR.isWorld) { const g = sm(clamp((Math.sin(t * 1.1 + sd) - 0.2) / 0.5)); p.handR = p.handR.clone().lerp(V(-0.2, 1.02, 0.3), g * 0.85); p.elbowR = V(-0.7, -0.5, 0.1); if (g > 0.3) p.fingR = 'palm'; }
     } else { const look = giaTri(d.nhin, t); if (typeof look === 'string' && look.startsWith('nv:')) { const id = look.split(':')[1]; if (ctx.mieng && LINE_ON(ctx, id, t)) p.head[0] += 0.07 * Math.max(0, Math.sin(t * 1.9 + sd)) ** 3; } }
   }
-  if (m > 0) { const vw = Math.sin(t * 24 * 1.7 + nv.ma.length) * 0.5 + 0.5; ex.aa = Math.max(ex.aa || 0, clamp(m * 1.1 * (0.55 + 0.45 * vw))); ex.oh = Math.max(ex.oh || 0, clamp(m * 0.5 * (1 - vw))); ex.ih = Math.max(ex.ih || 0, clamp(m * 0.3 * vw)); }
+  const vs = m > 0 ? ctx.vis?.(nv.id, t) : null; const VIS = { a: 'aa', i: 'ih', u: 'ou', e: 'ee', o: 'oh' };
+  if (vs && vs[0] != null) { const [c, c0] = vs; // nhép theo âm tiết tiếng Việt; '-' = khép môi
+    if (VIS[c]) ex[VIS[c]] = Math.max(ex[VIS[c]] || 0, clamp(m * 1.15 * 0.75));
+    if (VIS[c0] && c0 !== c) ex[VIS[c0]] = Math.max(ex[VIS[c0]] || 0, clamp(m * 1.15 * 0.3));
+  } else if (m > 0) { const vw = Math.sin(t * 24 * 1.7 + nv.ma.length) * 0.5 + 0.5; ex.aa = Math.max(ex.aa || 0, clamp(m * 1.1 * (0.55 + 0.45 * vw))); ex.oh = Math.max(ex.oh || 0, clamp(m * 0.5 * (1 - vw))); ex.ih = Math.max(ex.ih || 0, clamp(m * 0.3 * vw)); }
   for (const [tg, q] of (d.gat || [])) { const x = (t - tg) / 0.4; if (x > 0 && x < 1) p.head[0] += q * Math.sin(Math.PI * x); }
   // chớp mắt tự nhiên
   if (!ex.blink && !d.khong_chop) { const per = 3.1 + hash(nv.ma.length, 7) * 1.8; const ph = (t + hash(nv.ma.length, 9) * per) % per; if (ph < 0.15) ex.blink = Math.sin(Math.PI * ph / 0.15); }

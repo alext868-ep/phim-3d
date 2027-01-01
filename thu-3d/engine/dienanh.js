@@ -17,16 +17,16 @@ export const PRESET = {
   'hoang-hon': { troi: [0.5, 0.5, 0.95], phoi: 1.0, tm: 'agx', tp: 1.25, bh: 1.05, keyNv: 0.7, key: 1.3, fill: 0.8, rim: [0xff8a5a, 1.8], vien: [0.6, 0.3, 0.2, 3.0], bong: [0.55, 0.55, 0.85],
     suong: { mau: [0.45, 0.42, 0.7], dac: 0.02, tu: 8, max: 0.6 }, nen: { lanh: 0.4, nhat: 0.2, toi: 0.12 }, tach: { bong: [0.018, 0.012, 0.072], sang: [0.072, 0.024, -0.018], can: 0.45 },
     bloom: { manh: 0.65, nguong: 1.0, rong: 0.6 }, tia: 0.7, gian: 0.03, vignette: 0.48 },
-  'dem-trang': { troi: [0.35, 0.45, 0.95], phoi: 1.15, tm: 'agx', tp: 1.3, bh: 1.0, key: 1.25, fill: 0.6, rim: [0x9ab8ff, 2.0], vien: [0.25, 0.35, 0.62, 3.5], bong: [0.5, 0.58, 0.95],
+  'dem-trang': { ao: 3.0, troi: [0.35, 0.45, 0.95], phoi: 1.15, tm: 'agx', tp: 1.3, bh: 1.0, key: 1.25, fill: 0.6, rim: [0x9ab8ff, 2.0], vien: [0.25, 0.35, 0.62, 3.5], bong: [0.5, 0.58, 0.95],
     suong: { mau: [0.12, 0.17, 0.32], dac: 0.03, tu: 6, max: 0.6 }, nen: { lanh: 0.3, nhat: 0.25, toi: 0.2 }, tach: { bong: [0, 0.018, 0.06], sang: [0.048, 0.03, 0], can: 0.6 },
     bloom: { manh: 0.9, nguong: 0.8, rong: 0.6 }, tia: 0.25, gian: 0.035, vignette: 0.55 },
-  'hang': { phoi: 1.15, tm: 'agx', tp: 1.35, bh: 0.95, key: 1.5, fill: 0.5, rim: [0x9fd0ff, 1.5], vien: [0.3, 0.45, 0.55, 3.0], bong: [0.45, 0.55, 0.7],
+  'hang': { ao: 4.5, phoi: 1.15, tm: 'agx', tp: 1.35, bh: 0.95, key: 1.5, fill: 0.5, rim: [0x9fd0ff, 1.5], vien: [0.3, 0.45, 0.55, 3.0], bong: [0.45, 0.55, 0.7],
     suong: { mau: [0.16, 0.22, 0.26], dac: 0.05, tu: 3, max: 0.65 }, nen: { lanh: 0.3, nhat: 0.3, toi: 0.3 }, tach: { bong: [0, 0.024, 0.042], sang: [0.06, 0.042, 0], can: 0.55 },
     bloom: { manh: 0.75, nguong: 0.9, rong: 0.5 }, tia: 0.9, gian: 0.035, vignette: 0.6 },
-  'trong-nha': { phoi: 1.1, tm: 'agx', tp: 1.2, bh: 1.05, key: 1.2, fill: 0.7, rim: [0xbcd4ff, 1.3], vien: [0.35, 0.4, 0.55, 3.2], bong: [0.6, 0.62, 0.85],
+  'trong-nha': { ao: 4.0, phoi: 1.1, tm: 'agx', tp: 1.2, bh: 1.05, key: 1.2, fill: 0.7, rim: [0xbcd4ff, 1.3], vien: [0.35, 0.4, 0.55, 3.2], bong: [0.6, 0.62, 0.85],
     suong: { mau: [0.35, 0.3, 0.28], dac: 0.03, tu: 4, max: 0.35 }, nen: { lanh: 0.25, nhat: 0.2, toi: 0.2 }, tach: { bong: [0, 0.018, 0.048], sang: [0.06, 0.03, -0.006], can: 0.5 },
     bloom: { manh: 0.7, nguong: 0.95, rong: 0.55 }, tia: 0.55, gian: 0.03, vignette: 0.5 },
-  'le-hoi': { phoi: 1.1, tm: 'agx', tp: 1.2, bh: 1.2, key: 1.15, fill: 0.7, rim: [0x88aaff, 1.6], vien: [0.3, 0.38, 0.65, 3.2], bong: [0.55, 0.55, 0.9],
+  'le-hoi': { ao: 3.0, phoi: 1.1, tm: 'agx', tp: 1.2, bh: 1.2, key: 1.15, fill: 0.7, rim: [0x88aaff, 1.6], vien: [0.3, 0.38, 0.65, 3.2], bong: [0.55, 0.55, 0.9],
     suong: { mau: [0.2, 0.2, 0.38], dac: 0.022, tu: 8, max: 0.5 }, nen: { lanh: 0.3, nhat: 0.15, toi: 0.12 }, tach: { bong: [0, 0.012, 0.06], sang: [0.072, 0.03, -0.012], can: 0.5 },
     bloom: { manh: 1.0, nguong: 0.85, rong: 0.65 }, tia: 0.2, gian: 0.03, vignette: 0.5 },
   'nui-tien': { troi: [0.6, 0.72, 1.0], phoi: 1.05, troi_toi: 0.3, tm: 'aces', tp: 1.2, den: 0.03, bh: 1.25, key: 1.3, fill: 0.75, rim: [0xfff0d8, 1.5], vien: [0.45, 0.45, 0.4, 3.4], bong: [0.6, 0.7, 0.95],
@@ -157,6 +157,16 @@ export class DienAnh {
         nenLanh: { value: n.lanh }, nenNhat: { value: n.nhat }, nenToi: { value: n.toi }, nenTu: { value: 6 },
         dofTieu: { value: 5 }, dofMo: { value: 0 }, dofBat: { value: 0 }, song: { value: [0, 1, 2, 3].map(() => new THREE.Vector4()) }, songN: { value: 0 } } });
     this.song = []; // [{t, vi:Vector3, manh, toc}]
+    this.aoManh = c.ao === false ? 0 : (typeof c.ao === 'number' ? c.ao : (p.ao ?? 2.5));
+  }
+  // che khuất môi trường N8AO (CC0): góc tường–đất, chân đồ vật, nếp áo tối lại → khối rõ. Thiếu gói n8ao (chưa npm i) thì tự bỏ qua.
+  async khoiAO() {
+    if (!this.aoManh) return;
+    try { const { N8AOPass } = await import('n8ao'); const k = this.k;
+      this.ao = new N8AOPass(k.scene, k.camera, k.W, k.H); this.ao.autosetGamma = false;
+      Object.assign(this.ao.configuration, { aoRadius: 0.9, distanceFalloff: 1.0, intensity: this.aoManh, aoSamples: 16, denoiseSamples: 8, denoiseRadius: 12, halfRes: true, gammaCorrection: false, color: new THREE.Color(0x140c24) });
+      this.rtAO = new THREE.WebGLRenderTarget(k.W, k.H, { type: THREE.HalfFloatType }); this.rtAO.texture.colorSpace = THREE.LinearSRGBColorSpace;
+    } catch (e) { console.warn('KIEM: không nạp được n8ao (chạy npm i trong thu-3d) → bỏ AO: ' + e.message); this.ao = null; }
   }
 
   // ---- ánh sáng 3 điểm + vật liệu nhân vật (gọi 1 lần sau khi dựng bối cảnh + nạp nhân vật) ----
@@ -212,20 +222,21 @@ export class DienAnh {
     const k = this.k, r = k.renderer, cam = k.camera, p = this.p;
     this._tuyenTinh();
     r.setRenderTarget(this.rt); r.clear(); r.render(k.scene, cam);
+    let mau = this.rt; if (this.ao) { this.ao.render(r, this.rtAO, this.rt); mau = this.rtAO; }
     // bloom cộng thẳng vào rt (UnrealBloomPass dùng độc lập: readBuffer = rt)
-    if (p.bloom.manh > 0) { this.bloom.strength = p.bloom.manh; this.bloom.threshold = p.bloom.nguong; this.bloom.radius = p.bloom.rong; this.bloom.render(r, null, this.rt, 0, false); }
+    if (p.bloom.manh > 0) { this.bloom.strength = p.bloom.manh; this.bloom.threshold = p.bloom.nguong; this.bloom.radius = p.bloom.rong; this.bloom.render(r, null, mau, 0, false); }
     // tia sáng: tâm = mặt trời/ trăng chiếu lên màn hình (chỉ khi ở trước máy)
     const tiaManh = p.tia ?? 0; const u = this.mCham.uniforms; u.tiaManh.value = 0;
     if (tiaManh > 0 && this.AS) { const sd = (this.AS.g?.sunDir ? V(...this.AS.g.sunDir).normalize() : this._sunOff.clone().normalize()); const sp = cam.position.clone().addScaledVector(sd, 200).project(cam);
       const f = V(0, 0, -1).applyQuaternion(cam.quaternion); const truoc = f.dot(sd);
-      if (truoc > -0.1) { this.mTia.uniforms.tam.value.set(sp.x * 0.5 + 0.5, sp.y * 0.5 + 0.5); this.mTia.uniforms.tMau.value = this.rt.texture; this.mTia.uniforms.near.value = cam.near; this.mTia.uniforms.far.value = cam.far;
+      if (truoc > -0.1) { this.mTia.uniforms.tam.value.set(sp.x * 0.5 + 0.5, sp.y * 0.5 + 0.5); this.mTia.uniforms.tMau.value = mau.texture; this.mTia.uniforms.near.value = cam.near; this.mTia.uniforms.far.value = cam.far;
         this.mTia.uniforms.manh.value = 2.2; this.mTia.uniforms.nguong.value = 0.55; this.quad.material = this.mTia; r.setRenderTarget(this.rtTia); r.render(this.sc2, this.cam2);
         const lech = Math.hypot(sp.x, sp.y); u.tiaManh.value = tiaManh * clamp((truoc + 0.1) / 0.5) * clamp(1.8 - lech * 0.6); u.tiaMau.value.set(...hexRGB(this.AS.sun.color.getHex())).multiplyScalar(1.2); } }
     // sóng
     let n = 0; for (const s of this.song) { const dt = t - s.t0; if (dt < 0 || dt > 1.2 / s.toc || n >= 4) continue; const q = s.vi.clone().project(cam); if (q.z > 1) continue;
       u.song.value[n++].set(q.x * 0.5 + 0.5, q.y * 0.5 + 0.5, dt * s.toc * 0.9, s.manh * (1 - dt * s.toc / 1.2)); }
     u.songN.value = n;
-    u.tMau.value = this.rt.texture; this.quad.material = this.mCham; r.setRenderTarget(null); r.render(this.sc2, this.cam2);
+    u.tMau.value = mau.texture; this.quad.material = this.mCham; r.setRenderTarget(null); r.render(this.sc2, this.cam2);
   }
 }
 
