@@ -22,3 +22,6 @@ def mac(S):
     s['s26b']['hu'][0]['tam'] = [-0.9, 0, 4.2]
     s['s47']['may'] = [dict(t=0, vi=dict(nv='tam', bo='dau', goc=18, xa=1.35, cao=0.05), nhin=dict(nv='tam', bo='dau', lech=[0, -0.2, 0]), fov=36)]
     for h in s['s47']['nv']['tam']['hd'][1:]: h['p'].update(handR=[-0.1, 1.0, 0.36], handL=[0.12, 0.98, 0.34], elbowL=[0.5, -0.7, 0], elbowR=[-0.5, -0.7, 0])
+    # s56: leo lên không trung cạnh cây (chân núi còn xa) -> đi bộ theo lối đá phẳng dẫn vào núi
+    for k, (a, b, t0) in dict(vl=([12.4, -11.4], [14.6, -19.0], 0), t1=([13.0, -11.0], [13.8, -17.0], 0.5), t2=([14.8, -11.0], [15.2, -16.4], 0.9), t3=([13.8, -10.0], [14.3, -14.6], 1.3)).items():
+        d = s['s56']['nv'][k]; d['hd'] = ([] if t0 == 0 else [dict(hd='dung', vi=a, huong=180, tay='buong')]) + [dict(hd='di', tu=a, den=b, t0=t0, t1=5.2)]

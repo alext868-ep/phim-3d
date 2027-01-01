@@ -34,3 +34,9 @@ def mac(S):
     # s51: đi xuyên giường -> dừng cạnh giường, cắt sang cảnh nằm
     s['s51']['nv']['vl']['hd'] = [dict(hd='di', tu=[0.5, 1.9], den=[0.05, -0.5], t0=0, t1=1.8), dict(hd='dung', t0=1.8, vi=[0.05, -0.5], huong=-90, tay='buong'), dict(hd='nam', t0=2.3, vi=[-0.9, -0.3], huong=0, cao=0.48, cat=True)]
     s['s51']['may'] = [dict(t=0, vi=[1.6, 1.5, 1.6], nhin=[-0.3, 0.8, -0.8], fov=46), dict(t=2.3, vi=[0.7, 1.35, -0.3], nhin=[-0.9, 0.6, -1.2], fov=46)]
+    # s31: mẹ trông như ngồi trong lòng con (hai người thẳng hàng máy) -> nhìn từ phía cha, rồi cận mặt cha đang kể
+    s['s31']['may'] = [dict(t=0, vi=[1.7, 1.45, 0.3], nhin=[-0.4, 0.95, -0.95], fov=40), dict(t=4.2, vi=dict(nv='cha', bo='dau', goc=28, xa=1.3, cao=0.05), nhin=dict(nv='cha', bo='dau', lech=[0, -0.12, 0]), fov=36), dict(t=7.8, vi=[1.7, 1.45, 0.3], nhin=[-0.4, 0.95, -0.95], fov=36)]
+    # s43: ngón tay đâm xuyên khối tinh thiết -> ngửa lòng bàn tay, khối đặt phía trên
+    s['s43']['nv']['ml']['hd'][0]['p'].update(fingL='palm')
+    s['s43']['nv']['ml']['cam'] = [['tinh-thiet', 'leftHand', dict(pos=[0.1, 0.07, 0.0])]]
+    s['s43']['may'] = [dict(t=0, vi=dict(nv='ml', bo='tayT', goc=0, xa=0.6, cao=0.3), nhin=dict(nv='ml', bo='tayT', lech=[0, 0.05, 0]), fov=32)]

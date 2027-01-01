@@ -14,3 +14,4 @@ def mac(S):
     s['s34']['may'] = [dict(t=0, vi=dict(nv='c6', bo='dau', goc=-25, xa=1.25), nhin=dict(nv='c6', bo='dau', lech=[0, -0.04, 0]), fov=34)]
     s['s55']['hu'][2].update(ten='thu', vi=[0.62, 0.665, -1.95])  # lá thư nhỏ xíu -> đúng tờ thư, máy tiến lại gần
     s['s55']['may'] = [dict(t=0, vi=[1.5, 1.35, -0.3], nhin=[0.6, 0.62, -1.95], fov=40, den=dict(vi=[1.0, 1.25, -1.1]))]
+    s['s10']['quan_chung'] = 16  # 'cả họ tề tựu' mà chỉ có 4 khách

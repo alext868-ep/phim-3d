@@ -31,3 +31,7 @@ def mac(S):
     s['s10']['may'] = [dict(t=0, vi=dict(nv='cha', bo='dau', goc=15, xa=1.0, cao=0.02), nhin=dict(nv='cha', bo='dau', lech=[0, -0.08, 0]), fov=34)]
     # s21, s22: gần 1 giây đầu chưa có ai trong khung
     s['s21']['nv']['vl']['hd'][0]['tu'] = [-2.7, 0.5]; s['s22']['nv']['vl']['hd'][0]['tu'] = [-1.5, 2.3]
+    # trong xe: khung từ thắt lưng trở lên (ngồi ghế thấp, đầu gối xuyên lên khỏi sàn xe)
+    s['s09']['may'] = [dict(t=0, vi=[0.05, 1.55, 0.85], nhin=[0, 1.42, -0.8], fov=29, lac=0.2)]
+    s['s13']['may'] = [dict(t=0, vi=[0.15, 1.58, 0.85], nhin=[0, 1.42, -0.8], fov=29, lac=0.2)]
+    s['s10b']['may'] = [dict(t=0, vi=[0.1, 1.55, 0.7], nhin=[-0.22, 1.42, -0.8], fov=29, lac=0.2)]

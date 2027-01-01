@@ -39,3 +39,4 @@ def mac(S):
     for m in ('s26', 's27b'):  # hàng người đứng dưới chân núi (y=0) nên không ai thấy -> đưa lên sân đỉnh
         for h in s[m]['hu']:
             if h['loai'] == 'nguoi': h['cao'] = 17.6
+    s['s25b']['may'] = [dict(t=0, vi=[42.0, 18.2, 3.0], nhin=[40.3, 16.95, 0.3], fov=42)]  # góc từ bàn chân, mất đầu người cho thuốc
