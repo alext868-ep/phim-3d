@@ -1,6 +1,6 @@
 # Tập 9 — "Sư phụ" (Chương 15–17)
 
-~4'50" · 68 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` · tóm tắt `truyen/tom-tat-chuong-11-20.md`.
+~5'05" · 70 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` · tóm tắt `truyen/tom-tat-chuong-11-20.md`.
 Mã: VL = vuong-lam-15t-ao-xam → **vuong-lam-15t-ao-do** từ S09-49 · TON = ton-dai-tru · LUU = hoang-thu-lang · TH = truong-ho · BY = bach-y-de-tu · CHAU (7 mây) · HL = hồ lô nước suối.
 Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
@@ -264,9 +264,14 @@ Tôn (quyền lực) luôn **phải / cao hơn**; VL **trái / thấp hơn**. Tr
 - Diễn: VL dốc túi trữ vật lên giường → rơi ra **một bộ áo đỏ nội môn** và **một cuốn sách đóng chỉ bìa xanh** → VL chộp cuốn sách, tay run, mở trang đầu.
 - DẪN: "**Ngưng Khí tam thiên** — công pháp cơ bản nhất. Ngưng Khí kỳ có mười lăm tầng; luyện tới tầng ba mới được đọc phần sau."
 
+#### S09-57b · 5.6s · TCN VL đọc sách tới khuya · MÁY: YÊN
+- Diễn: VL **đọc say mê** tới khuya, **thắp thêm đèn dầu**, ngón tay dò từng dòng; gấp sách lại, nhắm mắt **lẩm nhẩm học thuộc** tâm pháp ba tầng đầu.
+- DẪN: "Ngưng Khí tam thiên giảng ba tầng — công pháp cơ bản nhất. Ngưng khí — là thổ nạp linh khí trời đất, tích vào trong người, **cải biến thể chất phàm nhân**, đặt nền móng về sau. Đây cũng là chỗ **thử thách thiên tư** nhất: linh căn đầy đủ thì hút linh khí nhanh; còn thiên tư bình thường — rất có thể **cả đời không lên nổi quá tầng ba**… có người **đến tầng một cũng không tới được**."
+- NGHĨ VL: "Như nhặt được báu vật…"
+
 #### S09-58 · 4.6s · TRUNG VL ngồi thiền · MÁY: YÊN
 - Diễn: VL (đã thay **áo đỏ**) **ngồi xếp bằng** trên giường, tay đặt lên gối; hít vào thật dài (ngực nở 4 nhịp đếm) → thở ra ngắn (1 nhịp).
-- DẪN: "Hít vào dài — thở ra chỉ bằng một phần ba. 'Nhất trường đoản tam'. Lần đầu linh khí vào người, sẽ thấy **như kiến bò**."
+- DẪN: "Hít vào dài — thở ra chỉ bằng một phần ba. 'Nhất trường đoản tam' — kiểu thở trái lẽ thường, để hút linh khí vào người nhanh nhất. Sách ghi: lần đầu linh khí vào người, sẽ thấy **như kiến bò** — đừng căng thẳng, thả lỏng thân tâm, **tưởng tượng mình hoá thành hư không**, hoà vào trời đất."
 
 #### S09-59 · 3.2s · CẬN VL · MÁY: YÊN
 - Diễn: mấy nhịp thở → VL **ho sặc**, thở hổn hển, mặt đỏ; nến cháy thấp dần (tua).
@@ -279,6 +284,11 @@ Tôn (quyền lực) luôn **phải / cao hơn**; VL **trái / thấp hơn**. Tr
 #### S09-61 · 4.0s · TOÀN vườn thuốc sớm · MÁY: YÊN
 - Bối cảnh: B34 sương sớm, hơi linh khí là là luống.
 - Diễn: VL (áo đỏ) mắt thâm quầng bước ra, **hít sâu hương thuốc** → dịu mặt → tìm **bãi đất trống giữa vườn**, ngồi xếp bằng.
+
+#### S09-61b · 4.6s · TCN VL nhớ hồ lô · MÁY: YÊN
+- Diễn: VL đứng giữa vườn, **ngáp**, đầu óc nặng trĩu sau một đêm không ngủ; liếm môi, mắt thoáng nhìn về phía **Đông Môn** xa xa.
+- NGHĨ VL: "Giá lúc này được uống mấy ngụm nước suối trong hồ lô… đâu đến nỗi mệt thế này." (ngưng, lắc đầu) "Chưa được khinh suất. Chỗ giấu châu với mấy hồ lô sương — ta **lục gần nửa ngọn núi** mới tìm ra. Có người tình cờ đi ngang… cũng tuyệt đối không phát hiện được."
+- Hình mờ 0.8s: gốc cây cổ thụ rễ trồi, lá khô phủ kín (B32).
 
 #### S09-62 · 4.4s · ĐT tay + da VL · MÁY: YÊN — khối kỳ ảo
 - Diễn: hơi linh khí xanh nhạt từ luống thuốc **trôi về phía VL**, mỏng như tơ → chạm da tay → **những đốm sáng li ti bò trên da** như kiến (CHẬM nhẹ) → ngón tay VL **khẽ giật**.
@@ -313,3 +323,6 @@ Tôn (quyền lực) luôn **phải / cao hơn**; VL **trái / thấp hơn**. Tr
 **Tổng ≈ 235 s hình + khoảng thở giọng → ~4'50"** (68 mã shot). Máy chuyển động: S09-27 (bay cùng), S09-41 (đẩy điểm nhấn) → **66/68 shot máy yên**.
 **Khối đặc sắc:** S09-06 (mưa bị châu hút), S09-23 (ánh nhìn xuyên thấu), S09-26…28 (bị xách bay mây bảy màu), S09-31…48 (**đấu trí tra hỏi** — cắt dồn theo phản ứng), S09-47 (linh áp suýt ra tay), S09-55 (**cấm chế tím nghiền đá**, CHẬM), S09-62 (linh khí "kiến bò" lần đầu).
 **Nhân vật cần:** VL áo xám → VL áo đỏ (mới), TH, LUU, BY, TON. **Bối cảnh:** B29, B32, B26, B27, B33, B34, B35. **Đạo cụ:** HL (cuống mới bẻ), tiên phù của Lưu, khoai, túi trữ vật, áo đỏ gấp, sách Ngưng Khí tam thiên, hòn đá, CHAU (giấu — không xuất hiện ngoài S09-06/08). **Hiệu ứng mới:** giọt mưa bị hút, ánh nhìn thần thức, linh áp tay trắng, màn cấm chế tím + đá tan bụi, pháp ấn mở cấm chế, tơ linh khí + đốm sáng bò trên da.
+
+## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
+- Đối chiếu lại chữ gốc chương 15–17: thêm S09-57b (sách giảng ngưng khí cải biến thể chất, thiên tư — có người cả đời không qua tầng ba/không tới tầng một; VL học thuộc tâm pháp), S09-58 thêm lời dặn "thả lỏng, tưởng mình hoá hư không", S09-61b (VL nhớ hồ lô nước suối, tự tin chỗ giấu tìm khắp nửa ngọn núi).
