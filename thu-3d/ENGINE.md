@@ -41,3 +41,60 @@ Hướng (`huong`, độ): 0 = nhìn +z (nam), 90 = +x (đông), -90 = tây, 180
 
 ## Đề xuất chờ tích hợp (phim-nghien-cuu → phim-my-thuat quyết)
 `de-xuat/README.md`: (1) nhép miệng theo âm tiết tiếng Việt `de-xuat/viseme_vi.py` (thêm `vis` vào giong.json); (2) che khuất môi trường N8AO (gói `n8ao` + `postprocessing` đã cài, thử ở `de-xuat/thu-n8ao.html`); (3) nhịp anime `nhip: 2`; (4) động tác `.vrma` từ mocap CMU.
+
+## ĐIỆN ẢNH (phiên phim-my-thuat, 02/01/2027) — dùng cho MỌI shot từ Tập 7
+Mặc định bật cho mọi shot (tự chọn preset theo `gio` + `boicanh`). Tắt hẳn (giữ hình cũ): `"dienanh": false`.
+
+### Hậu kỳ + ánh sáng — `engine/dienanh.js`
+Dựng HDR tuyến tính → bloom (chỉ vùng sáng > ngưỡng, hiệu ứng phép thuật toả sáng) → tia sáng (god rays quanh mặt trời/ trăng) → chấm màu:
+tone mapping AgX/ACES, sương chiều sâu (xa dần pha màu lạnh), **tách nền** (sau chủ thể lạnh/ nhạt/ tối hơn), **tách màu nóng-lạnh** (bóng xanh, sáng cam),
+tương phản đường cong S, điểm đen, trời tối dần ở mép trên, hạt phim, **bokeh** theo cỡ cảnh, **sóng xung kích** méo hình.
+Ánh sáng nhân vật tự động: nắng chính (key) ôm bóng đổ theo chủ thể; **đèn key phụ short-lighting** (rọi hẹp từ phía mặt xa máy → mặt có khối); đèn ngược (rim) sau chủ thể; viền fresnel MToon; vùng tối nhân vật pha lạnh.
+```json
+"dienanh": "chieu-ta"
+"dienanh": {"preset": "dem-trang", "tuong_phan": 1.3, "phoi_sang": 1.2, "bao_hoa": 1.1, "tia_sang": 0.6, "dof": {"nv": "vl", "mo": 1.2}, "bloom": {"manh": 0.8, "nguong": 1.0}}
+"hk": {"song": [[4.1, [7, 0.8, 0.4], 1.0]]}      // sóng méo hình tại điểm (hoặc "nv:vl"), giây theo thời gian thật
+```
+Preset: `chieu-ta` `hoang-hon` `dem-trang` `hang` `trong-nha` `le-hoi` `nui-tien` `sang` `suong-som` `tran-dau` `may-xam` (tham số trong `PRESET`, sửa một chỗ đổi cả phim).
+Tự chọn: hang/ đáy vực → hang; trong nhà → trong-nha (đêm → dem-trang); đêm → dem-trang; chạng vạng/ hoàng hôn → hoang-hon; sáng sương → suong-som; núi/ Hằng Nhạc chiều → chieu-ta, sáng → nui-tien.
+Đèn hiệu ứng tự thêm nên đánh dấu `userData.khongTinh = 1` để bộ chống cháy mặt không hạ đèn cảnh.
+
+### Máy quay điện ảnh — `engine/mayquay.js` (mốc `may` có `kieu`)
+| kieu | dùng khi | mặc định |
+|---|---|---|
+| `toan-canh` | mở cảnh, thiết lập không gian (nhân vật nhỏ, 1/3 dưới) | 24 mm, xa 14, cao 4.5 |
+| `toan-than` | cả người trong bối cảnh | 35 mm |
+| `trung` | ngang hông, thoại thường | 50 mm, bokeh nhẹ |
+| `can` | cận mặt, phản ứng, cảm xúc | 85 mm, bokeh |
+| `dac-ta` | đặc tả mắt/ miệng, khoảnh khắc đinh | 135 mm, bokeh mạnh |
+| `ots` | qua vai `doi` nhìn `nv` — đối thoại | 60 mm |
+| `hai-nguoi` | hai người theo chiều sâu (nv gần máy mép khung, doi sâu phía sau) | 35 mm |
+| `goc-thap` | góc thấp uy (máy sát đất nhìn lên, trời làm nền) | 28 mm |
+| `goc-cao` | góc cao: nhỏ bé, cô độc, bị áp đảo | 35 mm |
+| `theo-lung` | sau lưng nhìn theo hướng nhân vật (đi, nhìn xa, ra chiêu) | 35 mm |
+| `quay-vong` | vòng quanh chủ thể (dùng `den.goc`) — vận công, giằng co | 35 mm |
+| `duong` | máy bay theo spline `duong: [[x,y,z],…]` | |
+Tham số chung: `nv`, `doi`, `ong` (mm), `co` (toan/trung/can/dac-ta), `goc` (độ quanh mặt/ đường nhìn), `xa`, `cao`, `khung` (`trai`/`phai`/`giua`/số; mặc định tự chừa khoảng nhìn), `ben` (phía trục 180°; mọi ots/can của cùng cặp tự cùng phía), `den` (giá trị cuối mốc: goc/xa/cao/ong → đẩy/ cẩu/ vòng máy mượt), `em` (`sm`/`lin`/`vao`/`ra`/`mem`), `tay` (rung tay máy 0.2–1), `dof` (số hoặc `{mo, nv}`), `tien_canh` (`la`/`canh`/`cot`/`rem`/`da`/`co` hoặc `{loai, ben, xa}` — vật tối che mép khung, tự nhoè).
+```json
+{"t": 0,   "kieu": "hai-nguoi", "nv": "th", "doi": "vl"},
+{"t": 2.6, "kieu": "ots", "nv": "vl", "doi": "th"},
+{"t": 5.2, "kieu": "ots", "nv": "th", "doi": "vl"},
+{"t": 7.5, "kieu": "can", "nv": "vl", "doi": "th", "den": {"ong": 105}, "em": "lin"},
+{"t": 0,   "kieu": "toan-canh", "nv": "vl", "goc": 205, "den": {"cao": 3.6, "xa": 10.5}, "em": "mem", "tien_canh": {"loai": "la", "ben": "trai"}}
+```
+Mốc kiểu cũ (`vi`/`nhin`/`fov`) vẫn chạy; thêm được `ong`, `dof`, `tay`, `em`, `tien_canh`.
+
+### Tư thế tự nhiên — `engine/hanhdong.js`
+- Tay mới (`tay` của `dung`/`di`/`tu-the`): `om-quyen` (bão quyền), `ket-an`, `ket-an-1` (kiếm chỉ + tay sau lưng), `mot-tay-sau`, `vuot-rau`, `tay-cam` (chống cằm), `chi`, `giai-thich`, `om-nguc`, `nam-chuoi`, `cam-kiem`, `vung-tay` (phất tay áo ra chiêu).
+- **Trọng tâm contrapposto tự động** khi đứng (dồn một chân, hông nghiêng, vai nghiêng ngược, đổi chân chậm). Tắt: `"trong_tam": 0` (vd đứng nghiêm vận công); chọn chân: `1`/`-1`.
+- Mắt nhân vật tự nhìn theo mục tiêu `nhin` (không chỉ khi nhìn máy). Tắt: `"mat_theo": false`.
+- DÀN CẢNH: không đứng hàng ngang song song máy — đặt chéo/ tam giác theo chiều sâu, người gần người xa, hướng người lệch nhau 100–140°.
+
+### Hiệu ứng HDR — `engine/hieuung3.js` (loai trong `hu`)
+`phap-tran` {vi | nv, co, mau, tu, den, xoay, dung} · `kiem-khi` {a, b, tu, den, mau, rong, cong} (lõi trắng + viền màu) · `vong-chem` {tam, truc, r, tu, goc0, goc1} ·
+`vet-tay` {nv, bo, tu, den, mau, rong} · `va-cham` {vi, tu, mau, co, tang (tảng đá bị vỡ), n_da} (loé + vòng sóng + tia lửa + đá vụn rơi nảy + méo hình) · `hat-linh` {tam, r, n, mau, cao}.
+Màu: `lam` `tim` `vang` `do` `luc` `trang` `bac` `lua` `den` hoặc [r,g,b].
+
+### Shot mẫu chuẩn — `shot/mau-chuan/` (MỐC CHẤT LƯỢNG MỚI)
+`m01` toàn cảnh núi tiên (cẩu máy + tiền cảnh + góc thấp + cận xoá phông) · `m02` đối thoại OTS chiều tà · `m03` cận mặt đêm trăng · `m04` khối pháp thuật.
+Sinh lại: `python shot/mau-chuan/_viet.py && python giong.py mau-chuan`; Mac: `node dung_tap.mjs mau-chuan --w 854 --h 480` (nháp) → xem → `--w 1920 --h 1080`.

@@ -1,0 +1,144 @@
+{
+ "dai": 9.0,
+ "boicanh": "dinh-nui",
+ "gio": "sang",
+ "dienanh": "nui-tien",
+ "gio_nen": 1.6,
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.4,
+      0.4
+     ],
+     "huong": 118,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      60,
+      14,
+      -32
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     6.2,
+     {
+      "relaxed": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "kieu": "toan-canh",
+   "nv": "vl",
+   "ong": 24,
+   "goc": 205,
+   "xa": 7.5,
+   "cao": 0.6,
+   "y": -0.28,
+   "khung": -0.2,
+   "den": {
+    "cao": 3.6,
+    "xa": 10.5,
+    "goc": 190
+   },
+   "em": "mem",
+   "tien_canh": {
+    "loai": "la",
+    "ben": "trai",
+    "xa": 1.0
+   }
+  },
+  {
+   "t": 3.4,
+   "kieu": "goc-thap",
+   "nv": "vl",
+   "ong": 28,
+   "goc": 35,
+   "xa": 2.4,
+   "tay": 0.4
+  },
+  {
+   "t": 5.8,
+   "kieu": "can",
+   "nv": "vl",
+   "ong": 85,
+   "goc": 75,
+   "dof": 1.2,
+   "den": {
+    "ong": 100
+   },
+   "em": "lin"
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 6.4,
+   "text": "Hằng Nhạc Phái… ta đến rồi.",
+   "nghi": true
+  }
+ ],
+ "hu": [
+  {
+   "loai": "hat-linh",
+   "tam": [
+    2.4,
+    0.2,
+    0.4
+   ],
+   "r": 5,
+   "n": 70,
+   "mau": "vang",
+   "cao": 3.5
+  },
+  {
+   "loai": "la-bay",
+   "tam": [
+    2,
+    1.5,
+    0
+   ],
+   "n": 14
+  }
+ ],
+ "chu": [
+  {
+   "text": "Hằng Nhạc Phái — núi tiên phía bắc Triệu quốc",
+   "kieu": "goc",
+   "tu": 0.6,
+   "den": 3.2
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.6
+ },
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.25
+   ],
+   [
+    "chim",
+    0.08
+   ]
+  ],
+  "nhac": "dang",
+  "nhac_to": 0.45
+ },
+ "ma": "m01"
+}

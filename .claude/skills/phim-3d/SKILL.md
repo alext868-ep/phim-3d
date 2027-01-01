@@ -46,7 +46,7 @@ description: Quy trình DUY NHẤT làm phim Tiên Nghịch 3D toon (three.js + 
 11. Chủ dự án chỉ nêu VÍ DỤ; Claude chịu trách nhiệm nội dung và tự quyết chuyên môn. Chỉ hỏi khi đụng tiền, tài khoản, hoặc đổi hướng lớn.
 
 ## Tiêu chí review thẩm mỹ (chủ dự án yêu cầu 02/01/2027 — Mac và mọi phiên dùng chung)
-Review kỹ thuật (xuyên, lơ lửng, khung trống, cháy sáng) CHƯA ĐỦ. Mỗi tập nháp phải chấm thêm 9 tiêu chí, mỗi tiêu chí 1–5 điểm (xem tờ ảnh tổng: `ffmpeg -i tap-NN-nhap.mp4 -vf "fps=1/10,scale=320:-2,tile=6x6" -frames:v 1 to.jpg`, chạy ưu tiên thấp). **Không đạt ≥ 3 ở MỌI tiêu chí thì không render bản nét** — sửa bối cảnh/ engine/ shot trước.
+Review kỹ thuật (xuyên, lơ lửng, khung trống, cháy sáng) CHƯA ĐỦ. Mỗi tập nháp phải chấm thêm 13 tiêu chí, mỗi tiêu chí 1–5 điểm (xem tờ ảnh tổng: `ffmpeg -i tap-NN-nhap.mp4 -vf "fps=1/10,scale=320:-2,tile=6x6" -frames:v 1 to.jpg`, chạy ưu tiên thấp). **Không đạt ≥ 3 ở MỌI tiêu chí thì không render bản nét** — sửa bối cảnh/ engine/ shot trước.
 
 | # | Tiêu chí | 1–2 điểm (phải sửa) | 3 điểm (đạt) | 4–5 điểm (đẹp) |
 |---|---|---|---|---|
@@ -59,5 +59,11 @@ Review kỹ thuật (xuyên, lơ lửng, khung trống, cháy sáng) CHƯA ĐỦ
 | 7 | Hiệu ứng không khí | sương cháy trắng che mặt, không có gì | có bụi/ sương/ khói vừa phải | không khí làm cảnh sống (bụi trong tia sáng, lá bay, hơi thở) |
 | 8 | Nhịp cắt | một cú máy kéo dài > 8 s khi có thoại dài, cắt giật | cắt theo câu thoại | đổi góc theo cảm xúc, có cận – trung – toàn |
 | 9 | Phụ đề/ chữ | dài > 2 dòng, che mặt, lỗi chữ | ≤ 2 dòng, dễ đọc | chú thích tên/ mốc thời gian gọn, đẹp |
+| 10 | Tương phản màu (02/01) | cả khung một tông (toàn be/ nâu/ cam), nhân vật chìm vào nền | nhân vật tách nền bằng sáng-tối | tách nóng-lạnh rõ: nắng/ đèn ấm, bóng/ trời lạnh; điểm nhấn màu có chủ đích |
+| 11 | Chiều sâu khung (02/01) | nền phông phẳng, mọi thứ cùng độ nét/ độ sáng, nhân vật dàn hàng ngang | có tiền/ trung/ hậu, người đứng chéo | tiền cảnh che mép, xoá phông cận cảnh, sương xa, người xếp tam giác theo chiều sâu |
+| 12 | Ngôn ngữ máy quay điện ảnh (02/01) | khung chính diện ngang tầm mắt mọi cú, lối truyện tranh | đổi cỡ cảnh + góc theo nhịp | tiêu cự có chủ đích (24–35 toàn, 50 trung, 85–135 cận), OTS giữ trục 180°, góc thấp/ cao có lý do, máy chuyển động mượt có động cơ |
+| 13 | Tư thế tự nhiên (02/01) | đứng nghiêm đơ, tay xuôi thẳng, không nhìn nhau | có trọng tâm, cử chỉ theo thoại | diễn bằng cả thân: dồn chân, tay theo vai/ tâm trạng (chắp sau lưng, bão quyền, chống cằm…), mắt nhìn đúng chỗ |
+
+**MỐC CHẤT LƯỢNG MỚI (02/01/2027): `thu-3d/shot/mau-chuan/` m01–m04** (toàn cảnh núi tiên, đối thoại OTS chiều tà, cận đêm trăng, khối pháp thuật). Tập mới phải đạt mức này. Công cụ: hậu kỳ `engine/dienanh.js` (tự bật), kiểu máy `kieu` trong `may`, tư thế/ hiệu ứng mới — xem `thu-3d/ENGINE.md` mục ĐIỆN ẢNH. Viết shot mới: ưu tiên `kieu` (hai-nguoi/ ots/ can/ goc-thap/ toan-canh…) thay vì toạ độ máy tay, mỗi cảnh thoại ít nhất 1 toàn thiết lập + cặp OTS/ cận; không dàn nhân vật hàng ngang.
 
 Ghi điểm + việc sửa theo shot vào `xuat/REVIEW-THAM-MY.md`. Tư liệu thêm chỉ dùng CC0/ CC-BY (ghi `thu-3d/GIAY-PHEP.md`). Chất liệu/ đạo cụ dùng lại: `thu-3d/engine/chatlieu.js` (vân đá, khối đá lồi lõm, nhũ đá, xương/ sọ/ lồng ngực, lá thư có chữ, tia sáng lọt khe).

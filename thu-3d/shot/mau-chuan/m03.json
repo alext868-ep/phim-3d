@@ -1,0 +1,153 @@
+{
+ "dai": 8.5,
+ "boicanh": "hnp-khu",
+ "gio": "trang-dem",
+ "dienanh": {
+  "preset": "dem-trang",
+  "phoi_sang": 1.2
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      9.4,
+      -0.6
+     ],
+     "huong": -158,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "t0": 3.6,
+     "vi": [
+      9.4,
+      -0.6
+     ],
+     "huong": -158,
+     "tay": "om-nguc"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -60,
+      70,
+      -180
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "relaxed": 0.3
+     }
+    ],
+    [
+     5.0,
+     {
+      "sad": 0.35,
+      "relaxed": 0.2
+     }
+    ]
+   ],
+   "gio_toc": [
+    [
+     0,
+     [
+      0.4,
+      0.1,
+      0.3
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "kieu": "trung",
+   "nv": "vl",
+   "ong": 50,
+   "goc": 40,
+   "tien_canh": {
+    "loai": "la",
+    "ben": "phai",
+    "xa": 0.8
+   },
+   "dof": 0.7
+  },
+  {
+   "t": 3.4,
+   "kieu": "can",
+   "nv": "vl",
+   "ong": 85,
+   "goc": 25,
+   "dof": 1.4
+  },
+  {
+   "t": 6.0,
+   "kieu": "dac-ta",
+   "nv": "vl",
+   "ong": 135,
+   "goc": 18,
+   "dof": 1.8,
+   "den": {
+    "ong": 150
+   },
+   "em": "lin"
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 3.8,
+   "text": "Cha, mẹ… con nhất định không để hai người thất vọng.",
+   "nghi": true
+  }
+ ],
+ "hu": [
+  {
+   "loai": "dom-sang",
+   "tam": [
+    9.4,
+    0,
+    -0.6
+   ],
+   "r": 5,
+   "n": 40
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    9.4,
+    0.3,
+    -1.5
+   ],
+   "r": 4,
+   "n": 50,
+   "mau": "bac",
+   "cao": 3
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.5,
+  "fade_ra": 0.8
+ },
+ "am": {
+  "nen": [
+   [
+    "de",
+    0.2
+   ]
+  ],
+  "nhac": "buon",
+  "nhac_to": 0.4
+ },
+ "ma": "m03"
+}

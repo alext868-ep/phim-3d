@@ -55,6 +55,19 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## NÂNG TẦM ĐIỆN ẢNH (phim-my-thuat 02/01/2027) — Mac render SHOT MẪU CHUẨN TRƯỚC cho chủ dự án xem
+Chủ dự án: "vẫn xấu" → engine mới bật cho MỌI shot: hậu kỳ HDR (AgX/ACES, bloom, god rays, sương chiều sâu lạnh, tách nền, tách màu nóng-lạnh, bokeh, sóng méo hình), đèn key phụ short-lighting + viền, bóng đổ ôm chủ thể; máy quay điện ảnh (`kieu`: ots, hai-nguoi, can, goc-thap, toan-canh…, ống kính mm, trục 180°, bố cục 1/3, tiền cảnh); contrapposto tự động, mắt nhìn theo mục tiêu, tư thế cổ trang mới; hiệu ứng shader (pháp trận, kiếm khí, va chạm có đá vỡ). Chi tiết `thu-3d/ENGINE.md` mục ĐIỆN ẢNH.
+1. **TRƯỚC HẾT — shot mẫu chuẩn (36 s, mốc chất lượng mới):**
+```bash
+node dung_tap.mjs mau-chuan --w 854 --h 480     # nháp → xuat/mau-chuan-nhap.mp4 → gửi chủ dự án xem ngay
+node dung_tap.mjs mau-chuan                     # chủ dự án ưng thì bản nét 1080p
+gh release upload phim-moi-nhat ../xuat/mau-chuan-nhap.mp4 --clobber -R alext868-ep/phim-3d
+```
+   Mac kiểm GPU: nếu render > 6 s/khung 1080p thì báo máy chủ (hạ MSAA: `"dienanh": {"msaa": 0}`), không tự tắt hậu kỳ.
+2. **Tập 7 trở đi**: engine đổi → `dung_tap.mjs` tự render lại mọi shot (đúng ý). Render nháp, chấm 13 tiêu chí (skill mục Tiêu chí review thẩm mỹ, thêm 10–13: tương phản màu, chiều sâu khung, máy quay điện ảnh, tư thế tự nhiên).
+3. **Tập 1–6 (đã khoá)**: chưa render lại ngay. Khi rảnh: `node dung_tap.mjs tap-0N --w 854 --h 480` để được hậu kỳ mới (không đổi shot), rồi chấm lại; lỗi màu/ cháy sáng ghi vào `xuat/REVIEW-THAM-MY.md` cho phim-my-thuat sửa preset.
+4. Lỗi hậu kỳ (cháy trắng, tối mù, méo hình sai chỗ) → ghi shot + giây vào `kiem/` hoặc REVIEW-THAM-MY.md; tạm thời một shot có thể đặt `"dienanh": false`.
+
 ## Trạng thái từng tập (máy chủ)
 | Tập | Shot | Giọng | Dài (theo giọng) | Trạng thái |
 |---|---|---|---|---|

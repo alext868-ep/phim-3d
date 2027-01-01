@@ -25,7 +25,7 @@ const TAY = {
   thien: () => ({ handL: V(0.02, 0.0, 0.2), handR: V(-0.02, 0.0, 0.2), elbowL: V(0.7, -0.3, 0.2), elbowR: V(-0.7, -0.3, 0.2), fingL: 'palm', fingR: 'palm' }), // (toạ độ y do 'toa-thien' đặt lại theo hông)
   'lau-mat': () => ({ handL: V(0.2, 0.82, 0.02), handR: V(-0.04, 1.36, 0.1), elbowR: V(-0.5, -0.6, 0.1), fingR: 'om', wristR: [0, 0, 0.6] }),
   // ---- tư thế cổ trang/ tiên hiệp tự nhiên (phim-my-thuat) ----
-  'om-quyen': () => ({ handL: V(0.0, 1.1, 0.24), handR: V(-0.02, 1.08, 0.22), elbowL: V(0.9, -0.3, 0), elbowR: V(-0.9, -0.3, 0), fingL: 'palm', fingR: 'fist', wristL: [0, 0, 1.3], wristR: [0, 0, 0.9] }), // bão quyền: tay trái ốp nắm đấm phải trước ngực
+  'om-quyen': () => ({ handL: V(0.01, 1.06, 0.27), handR: V(-0.02, 1.05, 0.24), elbowL: V(0.9, -0.2, 0), elbowR: V(-0.9, -0.2, 0), fingL: 'om', fingR: 'fist', wristL: [0, 0, 1.0], wristR: [0, 0, 1.0] }), // bão quyền: tay trái ốp nắm đấm phải trước ngực
   'ket-an': (u) => ({ handL: V(0.015, 1.12, 0.2), handR: V(-0.015, 1.12, 0.2), elbowL: V(0.7, -0.5, 0), elbowR: V(-0.7, -0.5, 0), fingL: 'seal', fingR: 'seal', wristL: [0, 0, 1.5], wristR: [0, 0, 1.5] }), // hai tay kết ấn trước ngực
   'ket-an-1': (u) => ({ handL: V(0.03, 0.88, -0.16), handR: V(-0.06, 1.34, 0.24), elbowL: V(0.6, 0, -0.3), elbowR: V(-0.7, -0.6, 0), fingL: 'om', fingR: 'sword', wristR: [0, 0, 1.4] }), // kiếm chỉ trước mặt, tay kia sau lưng
   'mot-tay-sau': () => ({ handL: V(0.04, 0.88, -0.16), handR: V(-0.1, 0.98, 0.16), elbowL: V(0.6, 0, -0.3), elbowR: V(-0.6, -0.4, 0), fingL: 'om', fingR: 'relax', wristR: [0, 0, 0.5] }), // bậc trên: một tay chắp sau lưng, tay kia trước bụng

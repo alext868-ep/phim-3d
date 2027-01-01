@@ -41,7 +41,7 @@ export function phapTran(k, o) {
   const ctxNv = () => o.nv && k._ctx?.nv[o.nv];
   k.capNhat.push(t => {
     const tu = o.tu ?? 0, het = o.den ?? 1e9; const a = clamp((t - tu) / (o.mo ?? 0.6)) * (1 - clamp((t - het) / 0.5));
-    me.visible = a > 0.001; den.intensity = 6 * a;
+    me.visible = a > 0.001; den.intensity = 1.8 * a;
     m.uniforms.t.value = t; m.uniforms.mo.value = a;
     const nv = ctxNv(); const P = nv ? nv.root.position.clone() : V3(o.vi || [0, 0, 0]);
     if (o.dung) { me.position.copy(P); if (nv && !o.vi) me.position.y += 1.2; me.rotation.set(0, Math.atan2(o.dung[0], o.dung[1]), 0); }
@@ -117,12 +117,16 @@ export function vaCham(k, o) {
   // đá vụn: khối nhỏ, quỹ đạo rơi tự do + nảy 1 lần (tính giải tích theo t → đúng khi nhảy khung)
   const da = []; if (o.da !== false) { const mat = new THREE.MeshToonMaterial({ color: o.mau_da ?? 0x6a625a }); for (let i = 0; i < (o.n_da ?? 18); i++) { const s = (0.04 + hash(i, 1) * 0.1) * co; const m = new THREE.Mesh(new THREE.DodecahedronGeometry(s, 0), mat); m.castShadow = true; m.visible = false; k.scene.add(m);
     const an = hash(i, 2) * 6.283, v = (2 + hash(i, 3) * 4) * Math.sqrt(co); da.push({ m, v: V(Math.cos(an) * v * 0.6, 3 + hash(i, 4) * 4 * co, Math.sin(an) * v * 0.6), w: V(hash(i, 5), hash(i, 6), hash(i, 7)).multiplyScalar(12), s }); } }
+  // tảng đá bị đánh vỡ (tang: cỡ m): hiện tới lúc va chạm rồi biến thành đá vụn
+  let tang = null; if (o.tang) { const geo = new THREE.IcosahedronGeometry(o.tang, 2); const pp = geo.attributes.position; for (let i = 0; i < pp.count; i++) { const x = pp.getX(i), y = pp.getY(i), z = pp.getZ(i); const k2 = 0.8 + 0.3 * Math.sin(x * 5.1 + z * 3.7) * Math.cos(y * 4.3) + 0.1 * Math.sin(x * 13 + y * 11); pp.setXYZ(i, x * k2 * 1.2, y * k2 * 0.85, z * k2); } geo.computeVertexNormals();
+    tang = new THREE.Mesh(geo, new THREE.MeshToonMaterial({ color: o.mau_da ?? 0x7a7268 })); tang.position.set(C.x, (o.dat ?? 0) + o.tang * 0.6, C.z); tang.castShadow = tang.receiveShadow = true; k.scene.add(tang);
+    const vien = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: 0x23160e, side: THREE.BackSide })); vien.scale.setScalar(1.03); tang.add(vien); }
   let daSong = false;
-  k.capNhat.push(t => { const d = t - o.tu; if (d < 0) { vong.visible = false; den.intensity = 0; da.forEach(x => x.m.visible = false); return; }
+  k.capNhat.push(t => { const d = t - o.tu; if (tang) tang.visible = d < 0; if (d < 0) { vong.visible = false; den.intensity = 0; da.forEach(x => x.m.visible = false); return; }
     if (!daSong && k.DA) { k.DA.themSong(o.tu, C, o.meo ?? 1.0 * co, 1.3); daSong = true; }
-    const a = Math.exp(-d * 5); den.intensity = 40 * co * a;
-    if (d < 0.6) { vong.visible = true; const r = 0.3 + eOut(d / 0.6) * 4 * co; vong.scale.setScalar(r); vong.material.uniforms.a.value = (1 - d / 0.6) * 1.4; } else vong.visible = false;
-    if (d < 0.35) { k.FX.emit(C, 3.5 * co * (1 - d / 0.35), col, 0.9); k.FX.emit(C, 1.2 * co * (1 - d / 0.35), [1, 1, 1], 1); }
+    const a = Math.exp(-d * 5); den.intensity = 9 * co * a;
+    if (d < 0.6) { vong.visible = true; const r = 0.3 + eOut(d / 0.6) * 4 * co; vong.scale.setScalar(r); vong.material.uniforms.a.value = (1 - d / 0.6) * 0.9; } else vong.visible = false;
+    if (d < 0.35) { k.FX.emit(C, 1.8 * co * (1 - d / 0.35), col, 0.55); k.FX.emit(C, 0.6 * co * (1 - d / 0.35), [1, 1, 1], 0.8); }
     if (d < 0.7) for (let i = 0; i < 60; i++) { const an = hash(i, 11) * 6.283, el = (hash(i, 12) - 0.2) * 1.4, v = (3 + hash(i, 13) * 6) * co; const dd = d; const q = C.clone().add(V(Math.cos(an) * Math.cos(el) * v * dd, Math.sin(el) * v * dd - 4.9 * dd * dd, Math.sin(an) * Math.cos(el) * v * dd));
       k.FX.emit(q, 0.035 * co, hash(i, 14) > 0.5 ? col : [1, 0.85, 0.5], (1 - d / 0.7)); }
     if (d < 1.8) for (let i = 0; i < 30; i++) { const an = hash(i, 21) * 6.283, r = (0.3 + eOut(d / 1.8) * 2.5 * (0.5 + hash(i, 22))) * co; k.DUST.emit(V(C.x + Math.cos(an) * r, (o.dat ?? 0) + 0.15 + hash(i, 23) * 0.5 * d, C.z + Math.sin(an) * r), (0.4 + d * 0.8) * co, [0.62, 0.58, 0.52], 0.4 * (1 - d / 1.8)); }
