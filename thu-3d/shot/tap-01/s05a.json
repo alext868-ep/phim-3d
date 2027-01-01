@@ -33,20 +33,6 @@
      "tay": "tau-nghi"
     }
    ],
-   "cam": [
-    [
-     "tau",
-     "rightHand",
-     {
-      "rot": [
-       1.5,
-       0,
-       0
-      ],
-      "khoi": 0.2
-     }
-    ]
-   ],
    "nhin": [
     [
      0,

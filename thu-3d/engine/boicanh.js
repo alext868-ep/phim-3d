@@ -395,7 +395,7 @@ export const BOICANH = {
   },
   'dem-trang'(k, o) { // móc câu: trăng tròn khổng lồ trên dãy núi đen
     nuiXa(k, { lop: [[60, 16, '#0c0e18', 3], [100, 28, '#151a2a', 5], [160, 44, '#20283e', 7]] });
-    const s = k.scene; const cl = canvasTex(512, 256, (g) => { const r = rnd(4); for (let i = 0; i < 40; i++) { const gr = g.createRadialGradient(0, 0, 0, 0, 0, 1); g.save(); g.translate(r() * 512, 100 + r() * 80); g.scale(60 + r() * 80, 14 + r() * 14); gr.addColorStop(0, 'rgba(200,210,240,0.5)'); gr.addColorStop(1, 'rgba(200,210,240,0)'); g.fillStyle = gr; g.beginPath(); g.arc(0, 0, 1, 0, 7); g.fill(); g.restore(); } });
+    const s = k.scene; const cl = canvasTex(512, 256, (g) => { const r = rnd(4); for (let i = 0; i < 40; i++) { const gr = g.createRadialGradient(0, 0, 0, 0, 0, 1); g.save(); const rw = 50 + r() * 70; g.translate(rw + r() * (512 - 2 * rw), 100 + r() * 80); g.scale(rw, 14 + r() * 14); gr.addColorStop(0, 'rgba(200,210,240,0.5)'); gr.addColorStop(1, 'rgba(200,210,240,0)'); g.fillStyle = gr; g.beginPath(); g.arc(0, 0, 1, 0, 7); g.fill(); g.restore(); } });
     const clouds = []; for (let i = 0; i < 6; i++) { const p = mesh(new THREE.PlaneGeometry(80, 40), new THREE.MeshBasicMaterial({ map: cl, transparent: true, depthWrite: false, fog: false, opacity: 0.6 }), s, [-60 + i * 25, 30 + (i % 3) * 8, -150], { cast: false }); clouds.push(p); }
     k.capNhat.push(t => clouds.forEach((c, i) => { c.position.x = -60 + i * 25 + t * (2 + i); }));
     return {};

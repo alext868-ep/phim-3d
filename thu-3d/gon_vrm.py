@@ -4,7 +4,7 @@ import sys, json, struct, io, hashlib, numpy as np
 from PIL import Image
 T = {5126: 'f4', 5123: 'u2', 5125: 'u4', 5121: 'u1'}; K = {'SCALAR': 1, 'VEC2': 2, 'VEC3': 3, 'VEC4': 4, 'MAT4': 16}
 COT = dict(thuong=(0.085, 0.085), bao=(0.09, 0.115))  # bán kính tay áo (m) ở khuỷu, ở cổ tay
-BAO = 'bac-ca cam-bao-lao ly-truong-lao ma-truong-lao tam-to tam-su-huynh trung-nien-mat-lanh trung-nien-mat-vang vuong-trac truong-su-huynh thanh-nien-kiem-linh-cac'.split()
+BAO = 'bac-ca cam-bao-lao ly-truong-lao ma-truong-lao tam-to tam-su-huynh trung-nien-mat-lanh trung-nien-mat-vang truong-su-huynh thanh-nien-kiem-linh-cac'.split()
 def gon(f):
     d = open(f, 'rb').read(); n = struct.unpack('<I', d[12:16])[0]; J = json.loads(d[20:20 + n]); B = d[28 + n:]
     if J['asset'].get('extras', {}).get('gon'): return print(f, 'đã gọn, bỏ qua')
@@ -24,7 +24,7 @@ def gon(f):
         ao = [lay(p['indices']).ravel() for p in pr if 'Tops' in J['materials'][p['material']]['name']]; P = lay(at['POSITION']).astype(float); NM = lay(at['NORMAL']).astype(float); W = lay(at['WEIGHTS_0']).astype(float); Q = lay(at['JOINTS_0']); dung = np.zeros(len(P), bool); dung[np.concatenate(ao)] = True
         doi = np.zeros(len(P), bool); P0 = P.copy()
         for b in 'LR':
-            a0, a2 = tg(f'J_Bip_{b}_UpperArm'), tg(f'J_Bip_{b}_Hand'); tay = np.array([f'_{b}_UpperArm' in x or f'_{b}_LowerArm' in x or f'_{b}_Hand' in x for x in jn]); w = (W * tay[Q]).sum(1) / np.maximum(W.sum(1), 1e-9)
+            a0, a2 = tg(f'J_Bip_{b}_UpperArm'), tg(f'J_Bip_{b}_Hand'); tay = np.array([any(f'_{b}_{q}' in x for q in ('UpperArm', 'LowerArm', 'Hand', 'Thumb', 'Index', 'Middle', 'Ring', 'Little')) for x in jn]); w = (W * tay[Q]).sum(1) / np.maximum(W.sum(1), 1e-9)
             s = (np.abs(P0[:, 0]) - abs(a0[0])) / (abs(a2[0]) - abs(a0[0])); y, z = P0[:, 1] - a0[1], P0[:, 2] - a0[2]; r = np.hypot(y, z); m = dung & (w > 0.3) & (s > 0.2)
             if not m.any(): continue
             luoi = np.linspace(0.2, 1.2, 21); rm = np.array([r[m & (np.abs(s - g) < 0.08)].max() if (m & (np.abs(s - g) < 0.08)).any() else 0.05 for g in luoi]); rm = np.maximum.accumulate(rm)

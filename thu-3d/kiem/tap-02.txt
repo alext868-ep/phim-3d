@@ -1,0 +1,64 @@
+s01c: người đang nói (tam) mất đầu khỏi khung t=0.5
+s01c: người đang nói (tam) mất đầu khỏi khung t=1.0
+s01b: người đang nói (tam) mất đầu khỏi khung t=0.5
+s01b: người đang nói (tam) mất đầu khỏi khung t=1.0
+s01a: người đang nói (tam) mất đầu khỏi khung t=0.5
+s01a: người đang nói (tam) mất đầu khỏi khung t=1.0
+s07: khung trống (không thấy nhân vật nào) t=3.0
+s07b: người đang nói (vl) mất đầu khỏi khung t=7.5
+s07b: người đang nói (vl) mất đầu khỏi khung t=8.0
+s07b: người đang nói (vl) mất đầu khỏi khung t=8.5
+s08: đèn quá mạnh ở mặt → đã hạ đèn còn 45%
+s08: đèn quá mạnh ở mặt → đã hạ đèn còn 59%
+s08: người đang nói (ct) mất đầu khỏi khung t=1.0
+s08: người đang nói (ct) mất đầu khỏi khung t=1.5
+s08: người đang nói (ct) mất đầu khỏi khung t=2.0
+s08: đèn quá mạnh ở mặt → đã hạ đèn còn 58%
+s08: người đang nói (ct) mất đầu khỏi khung t=2.5
+s10: đèn quá mạnh ở mặt → đã hạ đèn còn 48%
+s10: đèn quá mạnh ở mặt → đã hạ đèn còn 47%
+s11: khung trống (không thấy nhân vật nào) t=0.0
+s12b: ct chìm 0.20m → bù; vl chìm 0.20m → bù
+s13: vt lọt vào đồ vật → đẩy ra 0.21m
+s13: đèn quá mạnh ở mặt → đã hạ đèn còn 49%
+s14: vt lọt vào đồ vật → đẩy ra 0.21m
+s19: vt lọt vào đồ vật → đẩy ra 0.21m
+s32: khung trống (không thấy nhân vật nào) t=8.0 — đang có thoại
+s32: khung trống (không thấy nhân vật nào) t=8.5 — đang có thoại
+s32: khung trống (không thấy nhân vật nào) t=9.0 — đang có thoại
+s32: khung trống (không thấy nhân vật nào) t=9.5 — đang có thoại
+s32: khung trống (không thấy nhân vật nào) t=10.0 — đang có thoại
+s32: khung trống (không thấy nhân vật nào) t=10.5 — đang có thoại
+s32: khung trống (không thấy nhân vật nào) t=11.0
+s32: khung trống (không thấy nhân vật nào) t=11.5
+s45: người đang nói (tam) mất đầu khỏi khung t=1.0
+s45: người đang nói (tam) mất đầu khỏi khung t=1.5
+s45: người đang nói (tam) mất đầu khỏi khung t=2.0
+s48: người đang nói (vh) mất đầu khỏi khung t=5.5
+s48: người đang nói (vh) mất đầu khỏi khung t=6.0
+s48: người đang nói (vh) mất đầu khỏi khung t=6.5
+s48: người đang nói (vh) mất đầu khỏi khung t=7.0
+s51: người đang nói (tam) mất đầu khỏi khung t=1.0
+s51: người đang nói (tam) mất đầu khỏi khung t=1.5
+s49: người đang nói (tam) mất đầu khỏi khung t=0.5
+s49: người đang nói (tam) mất đầu khỏi khung t=1.0
+s49: người đang nói (tam) mất đầu khỏi khung t=1.5
+s49: khung trống (không thấy nhân vật nào) t=2.0
+s49: khung trống (không thấy nhân vật nào) t=2.5
+s49: khung trống (không thấy nhân vật nào) t=3.0
+s53: người đang nói (tam) mất đầu khỏi khung t=6.0
+s53: khung trống (không thấy nhân vật nào) t=6.0 — đang có thoại
+s53: người đang nói (tam) mất đầu khỏi khung t=6.5
+s53: khung trống (không thấy nhân vật nào) t=6.5 — đang có thoại
+s53: người đang nói (tam) mất đầu khỏi khung t=7.0
+s53: khung trống (không thấy nhân vật nào) t=7.0 — đang có thoại
+s53: người đang nói (tam) mất đầu khỏi khung t=7.5
+s53: khung trống (không thấy nhân vật nào) t=7.5 — đang có thoại
+s53: người đang nói (tam) mất đầu khỏi khung t=8.0
+s53: khung trống (không thấy nhân vật nào) t=8.0 — đang có thoại
+s53: người đang nói (tam) mất đầu khỏi khung t=8.5
+s53: khung trống (không thấy nhân vật nào) t=8.5 — đang có thoại
+s53: người đang nói (tam) mất đầu khỏi khung t=9.0
+s53: khung trống (không thấy nhân vật nào) t=9.0 — đang có thoại
+s53: người đang nói (tam) mất đầu khỏi khung t=9.5
+s53: khung trống (không thấy nhân vật nào) t=9.5 — đang có thoại

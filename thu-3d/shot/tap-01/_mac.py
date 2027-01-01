@@ -8,3 +8,10 @@ def mac(S):
     # s24e: xe chạy qua rồi khung trống -> máy lia theo xe, thêm con đường
     s['s24e']['may'] = [dict(t=a, vi=[x + 4, 2.3, 12.8], nhin=[x + 2.6, 1.5, 20], fov=46, tuyen=True, den=dict(vi=[y + 4, 2.3, 12.8], nhin=[y + 2.6, 1.5, 20])) for a, x, y in ((0, -4, 0.6), (2.17, 0.6, 11.2), (4.33, 11.2, 23.3))]
     s['s24e']['hu'].append(dict(loai='duong-dat', a=[-60, 0, 20], b=[90, 0, 20], rong=3.4))
+    # --- vòng 2 (xem nháp 480p) ---
+    for m in ('s05a', 's05c'): s[m]['nv']['cha'].pop('cam', None)  # tẩu dựng đứng giữa bàn như cây gậy
+    s['s05c']['may'] = [dict(t=0, vi=[0.1, 1.5, 3.1], nhin=[-0.6, 1.15, 0.4], fov=40)]  # cha đứng dậy mất đầu
+    s['s07b']['may'] = [dict(t=0, vi=dict(nv='vl', bo='dau', goc=10, xa=1.0, cao=0.0), nhin=dict(nv='vl', bo='dau', lech=[0, -0.1, 0]), fov=36)]
+    s['s22a']['may'] = [dict(t=0, vi=[7.65, 1.55, 3.3], nhin=[7.65, 1.15, 1.5], fov=40)]
+    s['s11']['may'] = [dict(t=0, vi=[2.05, 1.25, 4.9], nhin=[2.05, 0.95, 2.6], fov=54)]
+    s['s22d']['may'] = [dict(t=0, vi=[6.5, 1.45, 5.0], nhin=[7.25, 0.95, 2.0], fov=42)]

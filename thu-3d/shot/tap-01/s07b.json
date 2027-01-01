@@ -61,27 +61,21 @@
    "t": 0,
    "vi": {
     "nv": "vl",
-    "bo": "nguc",
+    "bo": "dau",
     "goc": 10,
-    "xa": 0.8,
-    "cao": 0.05
+    "xa": 1.0,
+    "cao": 0.0
    },
    "nhin": {
     "nv": "vl",
-    "bo": "nguc",
+    "bo": "dau",
     "lech": [
      0,
-     0.08,
+     -0.1,
      0
     ]
    },
-   "fov": 32,
-   "den": {
-    "nhin": {
-     "nv": "vl",
-     "bo": "dau"
-    }
-   }
+   "fov": 36
   }
  ],
  "am": {
