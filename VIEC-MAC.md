@@ -2,6 +2,18 @@
 
 Cách làm mỗi nhân vật: VRoid Studio, theo tờ mẫu trong `nhan-vat/*.jpg` và mô tả trong `01-nhan-vat.md` (hoặc mô tả ở dòng dưới). Giữ cùng phong cách với `thu-3d/nhan-vat/vuong-lam-15t.vrm`. Xuất VRM, cho phép thương mại. Lưu `thu-3d/nhan-vat/<mã>.vrm` + `<mã>.vroid` + ảnh xem thử `<mã>-xem.jpg` (thẳng + nghiêng + cận mặt). Làm xong đánh `[x]`, commit + push, rồi làm mục tiếp theo. Hết mục thì `git pull` chờ mục mới (phiên kịch bản sẽ thêm nhân vật chương 2–10).
 
+## ⚡ LÀM THEO MẪU (hướng đối tượng — chủ dự án yêu cầu): nhân vật sau chỉ ~5 phút
+Không tạo từ đầu mỗi nhân vật. Làm một lần bộ MẪU GỐC, sau đó mọi nhân vật = copy mẫu + sửa vài điểm.
+1. Tạo trước các mẫu gốc (lưu `thu-3d/nhan-vat/mau/`):
+   - `mau-nam-thieu-nien.vroid` (từ vuong-lam-15t: dáng gầy 15–17t), `mau-nam-trung-nien.vroid` (35–50t: vai rộng hơn, mặt già hơn), `mau-nam-gia.vroid` (60–90t), `mau-nu-thieu-nu.vroid`, `mau-nu-trung-nien.vroid`.
+   - Cùng phong cách mặt/tô màu/khung xương/biểu cảm với vuong-lam-15t → cả bộ phim đồng nhất.
+2. Thư viện bộ phận dùng lại (VRoid: lưu thành preset/ item tuỳ chỉnh, ghi danh sách vào `thu-3d/nhan-vat/mau/DANH-MUC-MAU.md`):
+   - Tóc: đuôi ngựa thấp, búi củ tỏi, búi cao + quan, nửa buộc + mũ bạc, búi lỏng, tóc bạc dài; râu: lún phún, râu ngắn, râu dê, râu ba chòm, râu bạc dài, ria.
+   - Áo: áo vải thô thường dân, hanfu lụa (đổi màu/hoa văn), áo đệ tử Hằng Nhạc trắng viền lam, áo ký danh xám, áo đệ tử vàng, áo bào trưởng lão, tạp dề, thắt lưng/đai.
+   - Phụ kiện: trâm gỗ, quan ngọc/bạc, khăn buộc đầu, ngọc bội, gậy.
+3. Nhân vật mới = mở mẫu gần nhất → Lưu thành `<mã>.vroid` → đổi tóc/áo/màu + chỉnh mặt vài thanh trượt (tuổi, mắt, lông mày) → xuất. Nhóm "biến thể từ …" trong danh sách dưới: copy thẳng nhân vật gốc đó.
+4. Mọi lần xuất VRM: Giấy phép = ai cũng dùng được, **cho phép thương mại (doanh nghiệp)**, cho phép chỉnh sửa/phân phối lại. (vuong-lam-15t.vrm hiện đang đặt phi thương mại + cấm sửa → xuất lại, xem Ghi chú từ phim-3d cuối tệp.)
+
 Ưu tiên từ trên xuống.
 
 ## Chương 1
