@@ -1,0 +1,65 @@
+{
+ "dai": 3.2,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.0,
+      2.8
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      4.3,
+      1.4,
+      -5.1
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.85,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.2,
+   "text": "Đệ tử chưa học một chút tiên pháp nào… sao tính là người tu tiên?"
+  }
+ ],
+ "ma": "s50"
+}

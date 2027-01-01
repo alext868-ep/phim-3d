@@ -1,0 +1,67 @@
+{
+ "dai": 3.0,
+ "boicanh": "duong-nui",
+ "gio": "chang-vang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      5,
+      0.1
+     ],
+     "den": [
+      -3,
+      0.1
+     ],
+     "t0": 0,
+     "t1": 3.0,
+     "tay": "ganh",
+     "chuky": 0.9
+    }
+   ],
+   "cam": [
+    [
+     "don-ganh",
+     "rightShoulder",
+     {
+      "pos": [
+       0,
+       0.06,
+       0
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -5,
+    0.9,
+    3.6
+   ],
+   "nhin": [
+    1,
+    1.0,
+    0
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.3,
+   "text": "Hôm ấy, cậu đổ đầy một chum rưỡi."
+  }
+ ],
+ "ma": "s25"
+}

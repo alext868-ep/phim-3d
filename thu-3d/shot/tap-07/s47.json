@@ -1,0 +1,48 @@
+{
+ "dai": 2.6,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.0,
+      2.8
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    3.0,
+    1.6,
+    -3.2
+   ],
+   "nhin": [
+    4.3,
+    1.4,
+    -5.1
+   ],
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "vignette": 0.5
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "at": 0.3,
+   "text": "Đứng ngây ra đó làm gì, còn không báo tên?"
+  }
+ ],
+ "ma": "s47"
+}

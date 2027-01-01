@@ -1,0 +1,93 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#2a3048"
+ },
+ "nv": {
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.4,
+      0.48,
+      -0.8
+     ],
+     "huong": -90,
+     "tay": "dui",
+     "p": {
+      "spine": [
+       0.2,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.5
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.9,
+      0.48,
+      -0.8
+     ],
+     "huong": 90,
+     "tay": "dui"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "th",
+    "bo": "dau",
+    "goc": -35,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "th",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "th",
+   "nv": "th",
+   "at": 0.4,
+   "text": "Huynh đệ… trước đây huynh có thù với hắn à?"
+  },
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "text": "Không. Sao thế?"
+  }
+ ],
+ "ma": "s07"
+}

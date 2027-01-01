@@ -1,0 +1,78 @@
+{
+ "dai": 5.0,
+ "boicanh": "vuon-thuoc",
+ "gio": "chang-vang",
+ "bc": {
+  "heo": true
+ },
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -3.0,
+      1.9
+     ],
+     "huong": 0,
+     "quy": 0.3,
+     "p": {
+      "handR": [
+       -0.05,
+       0.4,
+       0.5
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3.6,
+    0.7,
+    3.0
+   ],
+   "nhin": [
+    -3.2,
+    0.2,
+    2.4
+   ],
+   "fov": 36,
+   "den": {
+    "fov": 33
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "at": 1.8,
+   "text": "Chiều nay… chỉ có một đứa tới đây."
+  }
+ ],
+ "chu": [
+  {
+   "text": "Tập sau: Dị biến",
+   "kieu": "giua",
+   "tu": 3.8,
+   "den": 5.0
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.6
+ },
+ "am": {
+  "nhac": "huyen",
+  "nhac_to": 0.4
+ },
+ "ma": "s56"
+}

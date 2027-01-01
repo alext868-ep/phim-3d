@@ -1,0 +1,49 @@
+{
+ "dai": 4.2,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.0,
+      2.8
+     ],
+     "huong": 160,
+     "tay": "chap",
+     "cui": 0.2
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    3.0,
+    1.6,
+    -3.2
+   ],
+   "nhin": [
+    4.3,
+    1.4,
+    -5.1
+   ],
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "vignette": 0.5
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "at": 0.3,
+   "text": "Ngươi là Vương Lâm? Hoá ra là ngươi. Hừ — người tu tiên phải dứt bỏ trần duyên. Ngươi vướng bận trần tục thế này, cả đời đừng mong bước vào tiên môn!"
+  }
+ ],
+ "ma": "s49"
+}

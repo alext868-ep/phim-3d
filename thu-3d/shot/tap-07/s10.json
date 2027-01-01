@@ -1,0 +1,96 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#2a3048"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.9,
+      0.48,
+      -0.8
+     ],
+     "huong": 90,
+     "tay": "dui"
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.8
+     }
+    ],
+    [
+     2.0,
+     {
+      "sad": 0.5,
+      "angry": 0.2
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0.25,
+      0.7,
+      -2.0
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 60,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.5
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.5,
+   "text": "Nhịn. Vì cha mẹ… nhịn.",
+   "nghi": true
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "vut-nhanh",
+    3.0,
+    0.2,
+    0.3
+   ]
+  ]
+ },
+ "ma": "s10"
+}

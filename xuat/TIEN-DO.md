@@ -93,7 +93,7 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Mac sẵn sàng cho máy chủ dọn lịch sử git (xuat/MAC-SAN-SANG-DON.txt); Mac dừng git tới khi có xuat/DA-DON-LICH-SU.txt.
 
 ## Kịch bản chương 11–50 (phiên kịch bản)
-- Tập 07: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-07.md, chương 11–12 "Tiên phù")
+- Tập 07: **SẴN ĐỂ MAC RENDER (nháp)** — 56 shot, ~314 s (giọng xong). `node dung_tap.mjs tap-07 --song 3 --w 854 --h 480`. Nhân vật tạm: ton-dai-tru (mượn ly-truong-lao nhuộm đen-xanh rêu), bach-y-de-tu (mượn thanh-nien-kiem-linh-cac) — xem CHO-NHAN-VAT.md.
 - Tập 08: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-08.md, chương 13–14 "Dị biến")
 - Tập 09: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-09.md, chương 15–17 "Sư phụ")
 - Tập 10: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-10.md, chương 18–20 "Hồ lô") · **hết lô chương 11–20**

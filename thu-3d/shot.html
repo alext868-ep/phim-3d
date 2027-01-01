@@ -19,7 +19,7 @@ import { phiKiem, vetSang, laBay, buiNang, domSang, camDo, doVat, duong, kiemQua
 import { datMay } from './engine/mayquay.js';
 import { taoHo, nguaXe, taoThu } from './engine/thucanh.js';
 import './engine/boicanh2.js'; // bối cảnh chương 11–20 (tự đăng ký vào BOICANH)
-import { thoNap, mayBay, phuChan, camChe, hutNuoc, suongGia, thanThuc } from './engine/hieuung2.js';
+import { thoNap, mayBay, phuChan, camChe, hutNuoc, suongGia, thanThuc, phuBay } from './engine/hieuung2.js';
 import { chiaPhuDe } from './engine/phude.js';
 import * as kiemTra from './engine/kiemtra.js';
 
@@ -68,6 +68,7 @@ for (const [i, h] of (S.hu || []).entries()) {
   else if (h.loai === 'day-treo') { const A = V3(h.a), B = V3(h.b); const L = A.distanceTo(B); const c = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, L, 5), new THREE.MeshToonMaterial({ color: 0x8a7a60 })); c.position.copy(A.clone().lerp(B, 0.5)); c.quaternion.setFromUnitVectors(V(0, 1, 0), B.clone().sub(A).normalize()); k.scene.add(c); }
   else if (h.loai === 'kiem-quang') kiemQuang(k, h);
   else if (h.loai === 'cam-che') camChe(k, h);
+  else if (h.loai === 'phu-bay') phuBay(k, h, doVat);
   else if (h.loai === 'hut-nuoc') hutNuoc(k, h);
   else if (h.loai === 'than-thuc') thanThuc(k, h);
   else if (h.loai === 'bui-no') buiNo(k, h);
@@ -91,7 +92,7 @@ const KT = kiemTra.lap(k);  // chống z-fighting cho tấm phẳng sát đất 
 // nhân vật
 const NV = {}; const defs = S.nv || {};
 await Promise.all(Object.entries(defs).map(async ([id, d]) => {
-  const nv = await NhanVat.nap(k.scene, d.ma || id, { tam: d.tam, batTam: d.batTam }); NV[id] = nv; nv.id = id;
+  const nv = await NhanVat.nap(k.scene, d.ma || id, { tam: d.tam || (d.mau ? { cloth: d.mau } : undefined), batTam: d.batTam, nhuom: !!d.mau }); NV[id] = nv; nv.id = id; // d.mau = nhuộm áo riêng (vd bảng màu áo môn phái)
   if (d.toi) nv.vrm.scene.traverse(m => { if (m.isMesh) { const ms = Array.isArray(m.material) ? m.material : [m.material]; ms.forEach(x => { x.color?.multiplyScalar(d.toi); x.shadeColorFactor?.multiplyScalar(d.toi); }); } });
   for (const c of d.cam || []) camDo(k, nv, c[0], c[1] || 'rightHand', c[2] || {});
 }));
@@ -192,7 +193,8 @@ window.renderFrame = (frame) => {
   if (S.dong_bang != null) { t = S.dong_bang; rate = 0; }
   const dt = rate / FPS;
   for (const [id, d] of Object.entries(defs)) {
-    const nv = NV[id]; ctx.tt = tt; const p = tuThe(nv, d, t, ctx);
+    const nv = NV[id]; if (!nv) { if (!window._thieuNV) { window._thieuNV = 1; console.warn('KIEM ' + S.ma + ': thiếu nhân vật ' + id + ' (' + (d.ma || id) + ') trong NV — bỏ qua'); } continue; }
+    ctx.tt = tt; const p = tuThe(nv, d, t, ctx);
     if (d.theo && xe[d.theo]) { const g = xe[d.theo]; g.updateMatrixWorld(true); p.pos = g.localToWorld(p.pos.clone()); p.heading += g.rotation.y; if (g.userData.chay) p.pos.y += 0.012 * Math.abs(Math.sin(t * 9)); }
     if (d.theo_nv && NV[d.theo_nv.nv]) { const o = NV[d.theo_nv.nv]; o.root.updateMatrixWorld(true); p.pos = o.root.localToWorld(V3(d.theo_nv.lech || [0, 0, 0])); p.heading += o.root.rotation.y; }
     if (d.nen) { const ph = d.pha || 0; p.spine[2] += 0.035 * Math.sin(t * 0.7 + ph); p.head[1] += 0.18 * Math.sin(t * 0.3 + ph); p.head[0] += 0.05 * Math.sin(t * 0.45 + ph * 2); p.pos.x += 0.015 * Math.sin(t * 0.7 + ph); }
@@ -206,7 +208,7 @@ window.renderFrame = (frame) => {
   const cam = datMay(k.camera, S.may || [{ t: 0, vi: [0, 1.6, 6], nhin: [0, 1, 0] }], t, ctx, DAI);
   const cut = cam !== lastShot; lastShot = cam;
   for (const [id, d] of Object.entries(defs)) {
-    const nv = NV[id]; if (nv.vrm.lookAt) { const lk = giaTri(d.mat, t) ?? giaTri(d.nhin, t); nv.vrm.lookAt.target = lk === 'may' ? k.camera : null; nv.vrm.lookAt.autoUpdate = lk === 'may'; }
+    const nv = NV[id]; if (!nv) continue; if (nv.vrm.lookAt) { const lk = giaTri(d.mat, t) ?? giaTri(d.nhin, t); nv.vrm.lookAt.target = lk === 'may' ? k.camera : null; nv.vrm.lookAt.autoUpdate = lk === 'may'; }
     if (lastFrame < 0) { for (let i = 0; i < 72; i++) nv.vrm.update(1 / FPS / 2); } else { nv.vrm.update(dt / 2); nv.vrm.update(dt / 2); }
   }
   k.FX.begin(); k.DUST.begin();

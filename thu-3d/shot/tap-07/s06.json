@@ -1,0 +1,87 @@
+{
+ "dai": 3.0,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#2a3048"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.9,
+      0.48,
+      -0.8
+     ],
+     "huong": 90,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:th"
+    ]
+   ]
+  },
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.4,
+      0.48,
+      -0.8
+     ],
+     "huong": -90,
+     "tay": "dui"
+    }
+   ],
+   "bieucam": [
+    [
+     1.4,
+     {
+      "surprised": 0.8,
+      "aa": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 40,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.2,
+   "text": "Hôm nay gặp rồi. Hắn bảo từ mai mỗi ngày gánh đầy mười chum, không thì khỏi ăn."
+  }
+ ],
+ "ma": "s06"
+}

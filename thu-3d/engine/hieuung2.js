@@ -52,3 +52,10 @@ export function suongGia(k, ctx, o) {
 export function thanThuc(k, o) {
   const C = V3(o.vi), R = o.r ?? 6; k.capNhat.push(t => { const d = t - (o.tu ?? 0); if (d < 0 || d > 1.6) return; const r = R * d / 1.6; for (let i = 0; i < 90; i++) { const a = i / 90 * 6.283; for (const y of [0.3, 1.2, 2.1]) k.FX.emit(C.clone().add(V(Math.cos(a) * r, y, Math.sin(a) * r)), 0.05, [0.7, 0.85, 1], 0.35 * (1 - d / 1.6)); } });
 }
+// tờ phù bay (ch.12): lượn xoay như lá từ o.a tới o.b trong [tu, den], chạm đất loé viền vàng
+export function phuBay(k, o, doVat) {
+  const g = doVat('bua-vang'); k.scene.add(g); const A = V3(o.a), B = V3(o.b), T0 = o.tu ?? 0, T1 = o.den ?? T0 + 2;
+  k.capNhat.push(t => { const u = clamp((t - T0) / (T1 - T0)); g.visible = t >= T0 - 0.01; const p = A.clone().lerp(B, u); p.x += Math.sin(u * 9) * 0.35 * (1 - u); p.y += Math.sin(u * Math.PI) * 0.6 + Math.sin(u * 14) * 0.06; g.position.copy(p);
+    g.rotation.set(Math.PI / 2 * (1 - u) + Math.sin(u * 11) * 0.6 * (1 - u), u * 7, Math.cos(u * 9) * 0.5 * (1 - u));
+    const d = t - T1; if (d >= 0 && d < 0.8) for (let i = 0; i < 24; i++) { const a = i / 24 * 6.283; k.FX.emit(B.clone().add(V(Math.cos(a) * 0.1 * (1 + d * 2), 0.01, Math.sin(a) * 0.1 * (1 + d * 2))), 0.03, [1, 0.85, 0.35], 0.9 * (1 - d / 0.8)); } });
+}

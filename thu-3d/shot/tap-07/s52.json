@@ -1,0 +1,77 @@
+{
+ "dai": 4.6,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.0,
+      2.8
+     ],
+     "huong": 160,
+     "p": {
+      "handR": [
+       -0.05,
+       1.15,
+       0.3
+      ],
+      "handL": [
+       0.05,
+       1.15,
+       0.3
+      ],
+      "fingR": "cam",
+      "fingL": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "bua-vang",
+     "rightHand",
+     {
+      "rot": [
+       1.4,
+       0,
+       0
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "tayP",
+    "goc": 10,
+    "xa": 0.5,
+    "cao": 0.1
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "tayP",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.3,
+   "text": "Hằng Nhạc phát phù này cho ký danh về quê, để phô tiên thuật, dụ thêm trẻ con tới thi. Phù kém cỏi — nhưng với phàm nhân, đó là phép tiên."
+  }
+ ],
+ "ma": "s52"
+}

@@ -1,0 +1,107 @@
+{
+ "dai": 3.4,
+ "boicanh": "hnp-khu",
+ "gio": "chang-vang",
+ "nv": {
+  "luu": {
+   "ma": "hoang-thu-lang",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -6.0,
+      -2.4
+     ],
+     "den": [
+      -6.0,
+      -1.1
+     ],
+     "t0": 0,
+     "t1": 0.9
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -6.0,
+      -1.1
+     ],
+     "huong": 180,
+     "tay": "sau",
+     "t0": 0.9
+    }
+   ],
+   "nhin": [
+    [
+     0.9,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "blink": 0.45
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.6,
+      0.4
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:luu"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4.2,
+    1.5,
+    1.6
+   ],
+   "nhin": [
+    -6,
+    1.2,
+    -1.3
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "luu",
+   "nv": "luu",
+   "at": 1.0,
+   "text": "Cũng biết đúng giờ đấy. Vào lấy thùng. Ra Đông Môn, trong núi có mạch suối — gánh ở đó."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "go",
+    0.0,
+    0.3
+   ]
+  ]
+ },
+ "ma": "s12",
+ "chu": [
+  {
+   "text": "Lưu sư huynh — 'Hoàng Thử Lang'",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 4.2
+  }
+ ]
+}

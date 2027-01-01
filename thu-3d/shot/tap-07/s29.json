@@ -1,0 +1,150 @@
+{
+ "dai": 5.6,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "nv": {
+  "k1": {
+   "ma": "ky-danh-de-tu",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -8,
+      1.2
+     ],
+     "den": [
+      -2,
+      1.2
+     ],
+     "t0": 0,
+     "t1": 5.6,
+     "tay": "ganh"
+    }
+   ],
+   "cam": [
+    [
+     "don-ganh",
+     "rightShoulder",
+     {
+      "pos": [
+       0,
+       0.06,
+       0
+      ]
+     }
+    ]
+   ]
+  },
+  "k2": {
+   "ma": "ky-danh-de-tu",
+   "mau": [
+    0.55,
+    0.55,
+    0.55
+   ],
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -9.5,
+      2.2
+     ],
+     "den": [
+      -4,
+      2.2
+     ],
+     "t0": 0,
+     "t1": 5.6,
+     "tay": "xach-thung"
+    }
+   ],
+   "cam": [
+    [
+     "thung",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       -0.02,
+       0
+      ]
+     }
+    ]
+   ]
+  },
+  "dt": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      2.5,
+      -1.0
+     ],
+     "huong": 180
+    }
+   ]
+  },
+  "vh": {
+   "ma": "vuong-hao-dong-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.4,
+      -0.6
+     ],
+     "huong": -90,
+     "tay": "sau"
+    }
+   ]
+  },
+  "tam": {
+   "ma": "tam-su-huynh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.4,
+      -0.8
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "tho-nap",
+   "nv": "dt",
+   "tu": 0,
+   "den": 5.6,
+   "manh": 0.4
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.2,
+    7.5
+   ],
+   "nhin": [
+    0,
+    1.0,
+    0
+   ],
+   "fov": 50
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.2,
+   "text": "Ký danh đệ tử phải làm tạp vụ mười năm, ngày nào cũng đủ ba bữa, mới được truyền chút tiên pháp. Nội môn đệ tử có sư phụ, có phòng riêng, chỉ lo tu luyện. Còn đồng tử như Vương Hạo — nói trắng ra là đầy tớ."
+  }
+ ],
+ "ma": "s29"
+}

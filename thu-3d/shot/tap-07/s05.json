@@ -1,0 +1,108 @@
+{
+ "dai": 4.0,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#2a3048"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.9,
+      0.48,
+      -0.8
+     ],
+     "huong": 90,
+     "tay": "an"
+    }
+   ],
+   "cam": [
+    [
+     "khoai",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:th"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.2
+   }
+  },
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.4,
+      0.48,
+      -0.8
+     ],
+     "huong": -90,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     1.0,
+     {
+      "angry": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.25,
+    1.35,
+    1.6
+   ],
+   "nhin": [
+    0.25,
+    0.9,
+    -0.8
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.3,
+   "text": "Hoàng Thử Lang?"
+  },
+  {
+   "vai": "th",
+   "nv": "th",
+   "text": "Cái gã coi việc ký danh đấy! Hắn cũng là ký danh thôi, nhưng được học tiên pháp rồi — mặc áo vàng, mặt như chó sói con. Bọn tôi sau lưng đều gọi thế."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "de",
+    0.1
+   ]
+  ]
+ },
+ "ma": "s05"
+}

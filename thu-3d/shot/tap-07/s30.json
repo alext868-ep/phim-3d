@@ -1,0 +1,89 @@
+{
+ "dai": 4.4,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#2a3048"
+ },
+ "nv": {
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.4,
+      0.48,
+      -0.8
+     ],
+     "huong": -90,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.12,
+       1.55,
+       0.15
+      ],
+      "fingR": "sword"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.9,
+      0.48,
+      -0.8
+     ],
+     "huong": 90,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:th"
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.25,
+    1.35,
+    1.6
+   ],
+   "nhin": [
+    0.25,
+    0.9,
+    -0.8
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "th",
+   "nv": "th",
+   "at": 0.2,
+   "text": "Thiên tư là linh căn, ai cũng có ít nhiều. Người linh căn đủ, một phép tu một năm là xong; người thiếu — mười năm, có khi trăm năm. Đời người được mấy trăm năm?"
+  }
+ ],
+ "ma": "s30"
+}

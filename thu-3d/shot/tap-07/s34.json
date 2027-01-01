@@ -1,0 +1,176 @@
+{
+ "dai": 3.4,
+ "boicanh": "hnp-khu",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      1,
+      0.4
+     ],
+     "den": [
+      -1,
+      0.4
+     ],
+     "t0": 0,
+     "t1": 3.4,
+     "tay": "ganh",
+     "chuky": 1.4
+    }
+   ],
+   "cam": [
+    [
+     "don-ganh",
+     "rightShoulder",
+     {
+      "pos": [
+       0,
+       0.06,
+       0
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:k0"
+    ],
+    [
+     1.0,
+     "nv:k1"
+    ],
+    [
+     2.0,
+     "nv:k2"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  },
+  "k0": {
+   "ma": "ky-danh-de-tu",
+   "mau": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.2,
+      -1.2
+     ],
+     "huong": -100,
+     "tay": "khoanh"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.4,
+    "happy": 0.3
+   }
+  },
+  "k1": {
+   "ma": "ky-danh-de-tu",
+   "mau": [
+    0.45,
+    0.42,
+    0.4
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      -1.2
+     ],
+     "huong": -85,
+     "tay": "chong-hong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.4,
+    "happy": 0.3
+   }
+  },
+  "k2": {
+   "ma": "ky-danh-de-tu",
+   "mau": [
+    0.55,
+    0.52,
+    0.5
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.8,
+      -1.2
+     ],
+     "huong": -70,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.4,
+    "happy": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -40,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.4,
+   "text": "Các người… ta nhớ hết. Đợi ta có sức.",
+   "nghi": true
+  }
+ ],
+ "ma": "s34"
+}

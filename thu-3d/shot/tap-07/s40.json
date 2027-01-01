@@ -1,0 +1,78 @@
+{
+ "dai": 4.4,
+ "boicanh": "hnp-khu",
+ "gio": "hoang-hon",
+ "nv": {
+  "luu": {
+   "ma": "hoang-thu-lang",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -4.0,
+      1.0
+     ],
+     "huong": 180
+    }
+   ],
+   "bieucam_co": {
+    "blink": 0.6
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.6,
+      1.6
+     ],
+     "huong": 110,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:luu"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3.0,
+    1.4,
+    4.2
+   ],
+   "nhin": [
+    -4.8,
+    1.0,
+    1.0
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.3,
+   "text": "Lưu sư huynh, đệ phải về nhà một chuyến, mai không tới."
+  },
+  {
+   "vai": "luu",
+   "nv": "luu",
+   "text": "Ừm."
+  },
+  {
+   "vai": "dan",
+   "at": 2.6,
+   "text": "Ký danh mỗi năm được về thăm nhà ba lần. Sắp tới ngày mừng thọ cha cậu."
+  }
+ ],
+ "ma": "s40"
+}

@@ -1,0 +1,66 @@
+{
+ "dai": 4.4,
+ "boicanh": "chinh-vien",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      12.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.6,
+    0.9,
+    15.5
+   ],
+   "nhin": [
+    0,
+    2.6,
+    9
+   ],
+   "fov": 46,
+   "den": {
+    "nhin": [
+     0,
+     3.2,
+     9
+    ]
+   }
+  }
+ ],
+ "chu": [
+  {
+   "text": "Chính Viện — nơi ở của nội môn đệ tử và trưởng lão",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 4.4
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.4,
+   "text": "Ký danh đệ tử Vương Lâm — cầu kiến Tôn trưởng lão!"
+  },
+  {
+   "vai": "dan",
+   "at": 2.6,
+   "text": "Hằng Nhạc chia năm phó viện Kim, Mộc, Thuỷ, Hoả, Thổ cho ký danh… và một Chính Viện."
+  }
+ ],
+ "ma": "s41"
+}

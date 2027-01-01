@@ -1,0 +1,52 @@
+{
+ "dai": 2.6,
+ "boicanh": "hang",
+ "gio": "sang",
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "hat-chau",
+   "vi": [
+    -1.0,
+    0.1,
+    1.0
+   ]
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    -1.0,
+    0.1,
+    1.0
+   ],
+   "tu": 0
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.75,
+    0.3,
+    1.3
+   ],
+   "nhin": [
+    -0.95,
+    0.06,
+    1.02
+   ],
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.2,
+   "text": "Cậu giữ một bí mật: hạt châu đá cứu mạng mình."
+  }
+ ],
+ "ma": "s02"
+}

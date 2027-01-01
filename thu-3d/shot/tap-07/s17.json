@@ -1,0 +1,90 @@
+{
+ "dai": 4.4,
+ "boicanh": "suoi-nui",
+ "gio": "sang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -7,
+      4.6
+     ],
+     "den": [
+      -1.4,
+      3.6
+     ],
+     "t0": 0,
+     "t1": 3.0,
+     "tay": "ganh"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -1.4,
+      3.6
+     ],
+     "huong": 100,
+     "tay": "ganh",
+     "t0": 3.0
+    }
+   ],
+   "cam": [
+    [
+     "don-ganh",
+     "rightShoulder",
+     {
+      "pos": [
+       0,
+       0.06,
+       0
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "bui-nang"
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2.4,
+    1.5,
+    4.8
+   ],
+   "nhin": [
+    -2.2,
+    0.6,
+    1.6
+   ],
+   "fov": 48
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.3,
+   "text": "Mạch suối rất xa. Cảnh đẹp như tiên cảnh… nhưng Vương Lâm không có thời gian ngắm."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "suoi",
+    0.25
+   ],
+   [
+    "chim",
+    0.08
+   ]
+  ]
+ },
+ "ma": "s17"
+}

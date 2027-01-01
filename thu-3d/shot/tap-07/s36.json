@@ -1,0 +1,65 @@
+{
+ "dai": 4.6,
+ "boicanh": "hoc-giau",
+ "gio": "sang-suong",
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "hat-chau-5",
+   "vi": [
+    0.4,
+    0.05,
+    -0.6
+   ]
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    0.4,
+    0.05,
+    -0.6
+   ],
+   "tu": 0.3
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    0.55,
+    0.0,
+    -0.5
+   ],
+   "rot": [
+    0,
+    0,
+    0.9
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.75,
+    0.35,
+    -0.2
+   ],
+   "nhin": [
+    0.45,
+    0.06,
+    -0.6
+   ],
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.3,
+   "text": "Sương sớm đọng trên chính hạt châu — tốt nhất. Sương đêm kém hơn. Sương lấy nơi khác — càng kém. Máu với mồ hôi… vô dụng.",
+   "nghi": true
+  }
+ ],
+ "ma": "s36"
+}

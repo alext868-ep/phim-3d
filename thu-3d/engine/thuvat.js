@@ -17,6 +17,7 @@ export const LOAI = {
       'FrontUpperLeg.L': [1.3, 0.92, 1.3], 'FrontUpperLeg.R': [1.3, 0.92, 1.3], 'FrontLowerLeg.L': [1.25, 0.9, 1.25], 'FrontLowerLeg.R': [1.25, 0.9, 1.25], 'BackUpperLeg.L': [1.2, 0.92, 1.2], 'BackUpperLeg.R': [1.2, 0.92, 1.2],
       Tail1: [0.75, 1.1, 0.75], Tail2: [0.75, 1.1, 0.75], Tail3: [0.8, 1.1, 0.8] } },
   ngua: { file: '/tai-ve/thu/ngua.glb', dai: 2.3, mac: 'dung' },
+  soi: { file: '/tai-ve/thu/ho.glb', dai: 1.7, mac: 'dung', mau: { Main: [0.36, 0.36, 0.38], Main_Light: [0.6, 0.6, 0.58], Nose: [0.08, 0.08, 0.08] } }, // sói xám: cùng khung, không sọc, không đổi tỉ lệ
   chim: { file: '/tai-ve/thu/chim.glb', dai: 0.32, mac: 'bay', vien: 0.004 },
   ga: { file: '/tai-ve/thu/ga.glb', dai: 0.42, mac: 'dung', vien: 0.005 },
 };

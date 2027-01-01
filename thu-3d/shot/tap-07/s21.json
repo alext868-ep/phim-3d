@@ -1,0 +1,101 @@
+{
+ "dai": 3.4,
+ "boicanh": "duong-nui",
+ "gio": "hoang-hon",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      4,
+      0.1
+     ],
+     "den": [
+      0.5,
+      0.1
+     ],
+     "t0": 0,
+     "t1": 2.0,
+     "tay": "ganh",
+     "chuky": 1.9
+    },
+    {
+     "hd": "tu-the",
+     "t0": 2.0,
+     "vi": [
+      0.5,
+      0.1
+     ],
+     "huong": -90,
+     "p": {
+      "spine": [
+       0.6,
+       0,
+       0
+      ],
+      "handL": [
+       0.15,
+       0.6,
+       0.35
+      ],
+      "handR": [
+       -0.15,
+       0.6,
+       0.35
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "don-ganh",
+     "rightShoulder",
+     {
+      "pos": [
+       0,
+       0.06,
+       0
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3.5,
+    1.2,
+    3.6
+   ],
+   "nhin": [
+    1.5,
+    1.0,
+    0
+   ],
+   "fov": 42
+  }
+ ],
+ "chu": [
+  {
+   "text": "Hoàng hôn",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.4
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.4,
+   "text": "Tới hoàng hôn, cậu mới đổ đầy được một chum."
+  }
+ ],
+ "ma": "s21"
+}

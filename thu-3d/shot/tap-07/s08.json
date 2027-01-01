@@ -1,0 +1,141 @@
+{
+ "dai": 4.2,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#2a3048"
+ },
+ "nv": {
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.4,
+      0.48,
+      -0.8
+     ],
+     "huong": -90,
+     "tay": "dui",
+     "p": {
+      "handL": [
+       0.1,
+       0.9,
+       0.35
+      ],
+      "handR": [
+       -0.1,
+       0.9,
+       0.35
+      ],
+      "fingL": "om",
+      "fingR": "om"
+     }
+    },
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.4,
+      0.48,
+      -0.8
+     ],
+     "huong": -90,
+     "tay": "dui",
+     "t0": 1.6,
+     "p": {
+      "handL": [
+       0.75,
+       1.2,
+       0.2
+      ],
+      "handR": [
+       -0.75,
+       1.2,
+       0.2
+      ],
+      "fingL": "palm",
+      "fingR": "palm"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     1.6,
+     {
+      "happy": 0.3,
+      "sad": 0.4
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.9,
+      0.48,
+      -0.8
+     ],
+     "huong": 90,
+     "tay": "dui"
+    }
+   ],
+   "gat": [
+    [
+     1.0,
+     0.15
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:th"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.25,
+    1.35,
+    1.6
+   ],
+   "nhin": [
+    0.25,
+    0.9,
+    -0.8
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "th",
+   "nv": "th",
+   "at": 0.3,
+   "text": "Huynh tưởng chum ở đây bằng cái vại nhà mình à? Chum của hắn — to bằng cả cái phòng này. Mười chum!"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "tach",
+    3.4,
+    0.2
+   ]
+  ]
+ },
+ "ma": "s08"
+}

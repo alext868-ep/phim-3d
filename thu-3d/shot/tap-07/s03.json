@@ -1,0 +1,77 @@
+{
+ "dai": 2.8,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#2a3048"
+ },
+ "nv": {
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.4,
+      0.48,
+      -0.8
+     ],
+     "huong": -90,
+     "tay": "trao",
+     "p": {
+      "spine": [
+       0.25,
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.9,
+      0.48,
+      -0.8
+     ],
+     "huong": 90,
+     "tay": "an"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.25,
+    1.35,
+    1.6
+   ],
+   "nhin": [
+    0.25,
+    0.9,
+    -0.8
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "thoai": [
+  {
+   "vai": "th",
+   "nv": "th",
+   "at": 0.2,
+   "vong": true,
+   "text": "…'Hoàng Thử Lang' ở Tạp Vụ Xứ chẳng coi bọn ký danh là người!"
+  }
+ ],
+ "ma": "s03"
+}

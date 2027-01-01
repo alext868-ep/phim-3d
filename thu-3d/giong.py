@@ -22,6 +22,11 @@ VAI = {
     'gia': ('vi-VN-NamMinhNeural', '+2%', '-22Hz', '+0%'),  # trưởng lão già
     'dl1': ('vi-VN-HoaiMyNeural', '+26%', '+6Hz', '+0%'),    # dân làng nữ
     'dl2': ('vi-VN-NamMinhNeural', '+16%', '-8Hz', '-20%'),   # dân làng nam, xì xào
+    'th': ('vi-VN-NamMinhNeural', '+22%', '+10Hz', '+0%'),   # Trương Hổ: thật thà, nhanh
+    'luu': ('vi-VN-NamMinhNeural', '+12%', '+4Hz', '+0%'),   # Lưu sư huynh 'Hoàng Thử Lang': âm dương quái khí
+    'ton': ('vi-VN-NamMinhNeural', '+4%', '-20Hz', '+0%'),   # Tôn trưởng lão: già, gắt
+    'by': ('vi-VN-NamMinhNeural', '+10%', '+0Hz', '-5%'),    # đệ tử áo trắng: lười, kiêu
+    'kd': ('vi-VN-NamMinhNeural', '+18%', '-4Hz', '-10%'),   # ký danh quần chúng
 }
 
 

@@ -1,0 +1,124 @@
+{
+ "dai": 4.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#2a3048"
+ },
+ "nv": {
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.4,
+      0.48,
+      -0.8
+     ],
+     "huong": -90,
+     "tay": "trao",
+     "p": {
+      "spine": [
+       0.3,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "hd": "nam",
+     "t0": 2.8,
+     "vi": [
+      1.4,
+      -0.3
+     ],
+     "huong": 180,
+     "cao": 0.48,
+     "nghieng": true
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.5
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.9,
+      0.48,
+      -0.8
+     ],
+     "huong": 90,
+     "tay": "dui"
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "khoai",
+   "vi": [
+    0.35,
+    0.66,
+    -1.9
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "khoai",
+   "vi": [
+    0.15,
+    0.66,
+    -2.05
+   ],
+   "rot": [
+    0,
+    1,
+    0
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "th",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.5,
+    "cao": 0.1
+   },
+   "nhin": {
+    "nv": "th",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "th",
+   "nv": "th",
+   "at": 0.2,
+   "text": "Khoai này tôi không lấy đâu, huynh giữ mà ăn. Tôi đoán huynh bốn năm ngày được một bữa là may. Mấy chỗ có quả dại trong núi bị người cũ chiếm cả rồi… mai tôi ăn quả dại của tôi."
+  }
+ ],
+ "ma": "s09"
+}

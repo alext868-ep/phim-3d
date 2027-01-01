@@ -1,0 +1,53 @@
+{
+ "dai": 3.4,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.0,
+      2.8
+     ],
+     "huong": 160,
+     "tay": "chap",
+     "cui": 0.35
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": -20,
+    "xa": 1.8,
+    "cao": 0.2
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 36
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.3,
+   "text": "Đệ tử Vương Lâm bái kiến Tôn trưởng lão. Mai là mừng thọ cha con, đệ tử xin về nhà một chuyến."
+  }
+ ],
+ "ma": "s48"
+}

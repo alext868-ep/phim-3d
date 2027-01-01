@@ -1,0 +1,113 @@
+{
+ "dai": 3.0,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "nv": {
+  "luu": {
+   "ma": "hoang-thu-lang",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -6.0,
+      0.42,
+      -1.2
+     ],
+     "huong": 0,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.2,
+       1.1,
+       0.35
+      ],
+      "fingR": "sword"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "blink": 0.4
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.8,
+      0.4
+     ],
+     "huong": 180,
+     "tay": "om-sach"
+    }
+   ],
+   "cam": [
+    [
+     "ao-xam",
+     "leftHand",
+     {
+      "pos": [
+       0.05,
+       0.02,
+       0.1
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    -6.0,
+    0,
+    -1.2
+   ],
+   "cao": 0.42
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3.6,
+    1.5,
+    2.6
+   ],
+   "nhin": [
+    -6,
+    1.0,
+    -0.6
+   ],
+   "fov": 42
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.2,
+   "text": "Bị loại khỏi khảo hạch, Vương Lâm nhảy vực… được phá lệ nhận làm ký danh đệ tử — kẻ mà cả phái gọi là 'nhờ tự sát mới vào được'."
+  }
+ ],
+ "ma": "s01"
+}
