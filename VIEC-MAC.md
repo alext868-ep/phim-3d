@@ -101,5 +101,17 @@ Mô tả chi tiết từng nhân vật: `kich-ban/nhan-vat-c1-10.md` (truyện t
   - Ghi chú Mac (vuong-lam-15t-ao-xam): dây hạt châu không nằm trong .vrm (hạt châu là đạo cụ của phim-3d), gắn vào xương neck khi cần lộ.
 - Không làm bằng VRoid (phim-3d tự lo, ghi để biết): bạch hổ (Tập 5), chim bay (Tập 5), hạt châu Thiên Nghịch (đạo cụ, Tập 5–6).
 
+## Chương 11–50
+Mô tả chi tiết: `kich-ban/nhan-vat-c11-50.md`. Sắp theo thứ tự xuất hiện (tập đầu tiên trong ngoặc). Màu áo Hằng Nhạc (truyện): ký danh xám/vàng; nội môn từ cao xuống thấp **tím – đen – trắng – đỏ** (áo trắng viền lam của de-tu-hnp = bậc "trắng"). Quần chúng nội môn áo đỏ/đen/tím: máy chủ nhuộm từ `de-tu-hnp`, KHÔNG cần làm thêm.
+### Lô chương 11–20 (Tập 7–10)
+- [ ] ton-dai-tru — (Tập 7) Tôn trưởng lão — Tôn Đại Trụ ~65 tuổi, gầy, mặt **nhiều nếp nhăn, mắt sáng quắc**, lạnh, keo kiệt tham lam, râu dê bạc ngắn (hay vuốt cằm), tóc bạc búi gọn trâm ngọc xanh, **áo bào đen viền xanh rêu** (bậc trưởng lão nhị đại, hạng bét) — từ mẫu `mau-nam-gia`
+- [ ] bach-y-de-tu — (Tập 7) thanh niên áo trắng gác Chính Viện ~22 tuổi, mặt kiêu lười, mắt nhướng, tóc búi lệch buông vài lọn, áo trắng nội môn — biến thể từ `thanh-nien-kiem-linh-cac` (đổi tóc + mặt)
+- [ ] vuong-lam-15t-ao-do — (Tập 9) Vương Lâm mặc **áo đỏ nội môn** (đỏ son trơn, viền trắng, đai đỏ sẫm) + **túi trữ vật xám** nhỏ đeo hông; hạt châu đựng trong túi khâu trong áo (không lộ) — biến thể từ `vuong-lam-15t`
+- [ ] vuong-trac-ao-do — (Tập 10) Vương Trác mặc áo đỏ nội môn (cùng kiểu VL nhưng vải bóng, viền vàng nhạt), giữ mũ bạc + ngọc bội xanh — biến thể từ `vuong-trac`
+- [ ] tu-su-muoi — (Tập 10) **Từ sư muội** = thiếu nữ đạt linh căn ở Tập 2, giờ nội môn: **tết một bím tóc to đen nhánh** thả trước vai, **mày rậm, mắt to đen láy**, lanh mồm, áo đỏ nội môn — biến thể từ `thieu-nu-linh-can` (đổi tóc + áo)
+- [ ] chu-su-ty — (Tập 10) **Chu sư tỷ** ~17 tuổi, dịu dàng, **mắt to như nho pha lê, hàng mi dài cong**, giọng êm, tóc đen dài búi nửa cài trâm ngọc trắng, áo đỏ nội môn — từ mẫu `mau-nu-thieu-nu`
+- [ ] mat-ngua — (Tập 10) sư huynh mặt ngựa ~28 tuổi, **mặt dài như mặt ngựa, cằm luôn hếch, mắt trợn ngược** khinh người, tóc búi cao dây đỏ, áo đỏ nội môn — từ mẫu `mau-nam-trung-nien` (trẻ lại)
+- [ ] vuong-hao-dong-tu — (Tập 11) Vương Hạo làm đồng tử đan phòng: **áo cộc (tiểu quái) nâu đất** xắn tay, tạp dề vải, mặt lấm muội than — biến thể từ `vuong-hao`
+
 ## Ghi chú từ phim-3d (01/01/2027)
 - [x] (Mac đã xuất lại, giấy phép mới: thương mại doanh nghiệp + cho sửa/phân phối lại + ai cũng dùng được) vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.
