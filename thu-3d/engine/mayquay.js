@@ -117,6 +117,9 @@ export function datMay(cam, list, t, ctx, dai) {
   if (c.kieu && c.kieu !== 'duong') {
     const M = MAC[c.kieu] || {}; const q0 = { ...M, ...c }; if (q0.cao === null) delete q0.cao;
     const q1 = c.den ? { ...q0, ...c.den } : q0;
+    // hai người đứng/ ngồi sát nhau: ống dài cắt đầu → tự mở góc (chỉ khi người viết không ghi ong)
+    if (c.ong == null && (c.kieu === 'ots' || c.kieu === 'hai-nguoi') && ctx.nv[c.nv] && ctx.nv[c.doi]) { const kc2 = ctx.nv[c.nv].root.position.distanceTo(ctx.nv[c.doi].root.position);
+      const ngoi = ctx.nv[c.nv].diem('dau').y - ctx.nv[c.nv].root.position.y < 1.2; if (c.kieu === 'ots') q0.ong = kc2 < 1.0 || ngoi ? 40 : kc2 < 1.6 ? 50 : 60; else if (kc2 < 1.0) q0.ong = 28; }
     const q = { ...q0 }; for (const key of ['goc', 'xa', 'cao', 'ong', 'rong', 'y']) if (typeof q1[key] === 'number' && typeof q0[key] === 'number') q[key] = lerp(q0[key], q1[key], u);
     if (typeof q1.khung === 'number' && typeof q0.khung === 'number') q.khung = lerp(q0.khung, q1.khung, u);
     const r = kieuShot(q, ctx);
@@ -189,7 +192,7 @@ export function tienCanh(k, list) {
 // → mở bằng cú thiết lập, mỗi câu thoại cắt sang OTS người nói (qua vai người nghe), câu dài cắt giữa sang cận phản ứng người nghe,
 //   thỉnh thoảng đổi sang cận người nói; giữ trục 180° (cùng `ben`); cú cuối là phản ứng. Mốc nào cần tay thì viết danh sách như cũ.
 export function phuMay(cfg, LINES, dai) {
-  const [A, B] = cfg.nv || []; const ben = cfg.ben ?? 1; const ong = cfg.ong ?? 60; const out = [];
+  const [A, B] = cfg.nv || []; const ben = cfg.ben ?? 1; const ong = cfg.ong; const out = []; // ong bỏ trống → engine tự chọn theo khoảng cách hai người
   const moc = (t, m) => { if (out.length && t - out[out.length - 1].t < 1.1) { if (t - out[out.length - 1].t < 0.4) out.pop(); else return; } out.push({ t: +Math.max(0, t).toFixed(2), ben, ...m }); };
   const L = LINES.filter(l => l.nv === A || l.nv === B).sort((x, y) => x.at - y.at);
   const dau = L[0]?.nv || A, nghe0 = dau === A ? B : A;

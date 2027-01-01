@@ -55,6 +55,9 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 17 (phim-my-thuat 02/01/2027)
+- OTS tự mở góc khi hai người sát nhau/ ngồi (Mac báo ống 60 cắt đầu, phải ghi `ong: 42` tay). Thử tập 16 s04 bỏ `ong`: đủ đầu. Shot mới bỏ trống `ong` là được.
+
 ## Engine lượt 16 (phim-my-thuat 02/01/2027) — sau khi xem tập 2 bản engine mới
 - Bãi khảo hạch/ sân ban trưa còn phẳng, đều sáng → thêm bóng mây trôi trên mặt đất (hậu kỳ). Thử tập 2 s04.
 - Mac: tập đang mở dùng luôn; nếu thấy bóng mây trượt theo máy (không đứng yên trên đất) → báo, tắt bằng `may_bong: 0`.

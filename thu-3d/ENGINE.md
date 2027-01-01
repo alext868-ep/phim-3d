@@ -90,6 +90,7 @@ Tham số chung: `nv`, `doi`, `ong` (mm), `co` (toan/trung/can/dac-ta), `goc` (�
 {"t": 7.5, "kieu": "can", "nv": "vl", "doi": "th", "den": {"ong": 105}, "em": "lin"},
 {"t": 0,   "kieu": "toan-canh", "nv": "vl", "goc": 205, "den": {"cao": 3.6, "xa": 10.5}, "em": "mem", "tien_canh": {"loai": "la", "ben": "trai"}}
 ```
+**Tự chọn tiêu cự OTS/ hai người** (lượt 17): mốc `ots`/`hai-nguoi` không ghi `ong` → hai người cách < 1 m hoặc đang ngồi: ống 40 (hai-nguoi 28); < 1,6 m: 50; xa hơn: 60. `tu_dong` không ghi `ong` cũng theo luật này (không cần `ong: 42` tay nữa).
 **Tự chia góc máy cảnh thoại** (nhanh, đúng ngữ pháp điện ảnh): thay danh sách `may` bằng
 `"may": {"tu_dong": "doi-thoai", "nv": ["vl", "th"], "mo": "hai-nguoi" | "toan-canh" | "can", "ong": 60, "ben": 1, "tien_canh": "la"}`
 → cú mở thiết lập; mỗi câu cắt sang OTS người nói qua vai người nghe (câu thứ 3, 6… là cận người nói); câu > 3,2 s cắt giữa sang cận phản ứng người nghe; cuối là phản ứng. Cùng trục 180°. Cảnh đặc biệt (hành động, cảm xúc đinh) vẫn viết tay.
