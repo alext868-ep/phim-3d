@@ -89,3 +89,15 @@ Thêm: T5 s02 hổ rình nên quay góc nghiêng qua bụi (mặt thẳng mẫu 
 - Người ở `bo: 'nguc'` với `xa` < 1.2 thì bị cắt đầu; dùng `bo: 'dau'` + `lech` −0.3 nếu muốn thấy cả mặt lẫn tay.
 - Nhân vật rời khung khi còn đang nói: để `t0` của `di` sau khi câu thoại hết (xem `giong.json`).
 - Engine: đã chặn điểm ảnh hỏng (NaN) làm lớp vệt loé kéo thành vạch đen ngang mặt; tán cây suối núi nâng cao hơn cành ngồi; sương `hoc-giau` mỏng bớt.
+
+## Mac → máy chủ: soát nháp tập 13–17 (02/01/2027, đêm)
+Engine đã sửa và đẩy:
+- Máy quay kiểu điện ảnh (ots, can, hai-nguoi, `tu_dong`) rơi ra sau vách → tự đổi sang bên kia, vẫn vướng thì kéo lại gần và mở góc. Trước đó tập 15–16 có 9 cảnh thoại tối đen nửa sau. Muốn xuyên vách thì ghi `xuyen_vach: true` ở mốc.
+- `than-thuc` nhận `nv` (trước chỉ nhận `vi`, thiếu là hỏng cả cảnh). Bóng sương đen vẽ lại thành dáng người trùm mũ, viền trăng. `suong-den` cận mặt chỉ hở đôi mắt.
+- Hạt bụi/sương tối đa 9000 (4000 bị tràn, mất bóng người ở hàng trước). `duong-nui` + `tuyet` có nền trắng.
+Lỗi lặp lại khi viết shot, xin tránh:
+- `huong` quay ngược người đang nói chuyện cùng. Tính `huong` = atan2(dx, dz) tới người nghe (0 = +z, 90 = +x).
+- `hnp-khu`: nhà ở x −9…−3, z −6.2…−2.2 và dãy đối diện x −7…−1, z 4.2…7.8. Đặt máy tay ngoài hai khối này (thường z < 3.9).
+- Ban ngày ở `hnp-khu`, `chinh-vien`, `vuon-thuoc` mặt hay cháy, nền đen: dùng `dienanh: {tm:'agx', tp:1.17, bh:1.35, fill:1.25, mat_max:0.72, den:0.018, bloom:{manh:0.25}}`.
+- Độ dài thật = max(`dai`, `giong.json`). Lời dài hơn `dai` thì `di`/`t0` viết theo `dai` làm người đi mất khi còn đang nói (tập 15 s26, s54; tập 17 s33).
+- Hai người ngồi sát nhau: `tu_dong` nên để `ong: 42`, ống 60 cắt đầu.
