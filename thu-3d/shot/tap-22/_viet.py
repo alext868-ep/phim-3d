@@ -21,7 +21,7 @@ VL, VH, TAM, LS, TH2 = 'vuong-lam-20t-ao-do', 'vuong-hao-20t', 'tam-su-huynh', '
 DA_NGAY = dict(tm='agx', tp=1.17, bh=1.35, fill=1.25, mat_max=0.72, den=0.018, bloom=dict(manh=0.25))
 QT = lambda gio='chieu': dict(boicanh='chinh-vien', gio=gio, dienanh=DA_NGAY)
 CU_PHU = [['cu-phu', 'upperChest', dict(pos=[0, 0.1, -0.16], rot=[0, 0, 0.5])]]
-RET = dict(loai='ret', duong=[[0, 2.6, 0.6, 1.6], [1, 2.6, 0.6, 1.6]], than=[0.15, 1], co=1.2, dot=48, nam=0)  # rết nằm giữa sân, đầu ở (2.6, ·, 1.6) quay về chính điện, thân kéo ra cổng
+RET = dict(loai='ret', duong=[[0, 2.6, 0.6, 1.6], [1, 2.6, 0.6, 1.6]], than=[0.15, 0, 1], co=1.2, dot=48, nam=0)  # rết nằm giữa sân, đầu ở (2.6, ·, 1.6) quay về chính điện, thân kéo ra cổng
 RET_DAU = [2.6, 0.9, 1.6]
 SEPIA = dict(loc='sepia(0.6) brightness(1.02)', vignette=0.35, fade_vao=0.25, fade_ra=0.25)
 BE = lambda **k: dict(ma='vuong-lam-15t-ao-xam', co=0.8, **k)

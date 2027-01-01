@@ -20,7 +20,7 @@ VL, CM, DH, AD, TCL, LP, LM, TNB, ADSM, VT, CHU, TH2 = ('vuong-lam-20t-ao-do', '
 DA_NGAY = dict(tm='agx', tp=1.17, bh=1.35, fill=1.25, mat_max=0.72, den=0.018, bloom=dict(manh=0.25))
 QT = dict(boicanh='chinh-vien', gio='trua', dienanh=DA_NGAY)
 CU_PHU = [['cu-phu', 'upperChest', dict(pos=[0, 0.1, -0.16], rot=[0, 0, 0.5])]]
-RET = dict(loai='ret', duong=[[0, 2.6, 0.6, 1.6], [1, 2.6, 0.6, 1.6]], than=[0.15, 1], co=1.2, dot=48, nam=0)  # rết nằm giữa sân, đầu ở (2.6, ·, 1.6) quay về chính điện, thân kéo ra cổng
+RET = dict(loai='ret', duong=[[0, 2.6, 0.6, 1.6], [1, 2.6, 0.6, 1.6]], than=[0.15, 0, 1], co=1.2, dot=48, nam=0)  # rết nằm giữa sân, đầu ở (2.6, ·, 1.6) quay về chính điện, thân kéo ra cổng
 HN = dict(loai='dam-nguoi', tam=[-3.5, 0.5], n=30, r=2.6, dx=1.0, dz=1.3, huong=60)
 HDT = dict(loai='dam-nguoi', tam=[2.6, 2.6], n=24, r=2.2, dx=1.0, dz=1.0, huong=-100)
 QCH = dict(quan_chung=8, quan_chung_mau=[[0.1, 0.1, 0.12], [0.95, 0.95, 0.97], [0.75, 0.18, 0.14]])
