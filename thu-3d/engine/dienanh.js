@@ -35,6 +35,11 @@ export const PRESET = {
   'sang': { troi: [0.62, 0.74, 1.0], phoi: 1.05, troi_toi: 0.3, tm: 'aces', tp: 1.2, den: 0.03, bh: 1.22, key: 1.3, fill: 0.8, rim: [0xfff4e0, 1.3], vien: [0.4, 0.42, 0.45, 3.4], bong: [0.62, 0.7, 0.92],
     suong: { mau: [0.6, 0.7, 0.9], dac: 0.01, tu: 14, max: 0.35 }, nen: { lanh: 0.25, nhat: 0.12, toi: 0.0 }, tach: { bong: [0, 0.018, 0.048], sang: [0.042, 0.024, 0], can: 0.5 },
     bloom: { manh: 0.3, nguong: 1.3, rong: 0.5 }, tia: 0.3, gian: 0.03, vignette: 0.35 },
+  // tuyết ban ngày (lượt 14): bóng tuyết xanh lạnh, trời sẫm hơn tuyết, bớt phơi để tuyết còn khối (không trắng xoá)
+  'tuyet': { troi: [0.5, 0.62, 1.0], phoi: 0.9, tm: 'agx', tp: 1.3, den: 0.03, bh: 1.15, key: 1.25, fill: 0.7, troi_toi: 0.4, mat_max: 0.75, muc_xam: 0.34, do_max: 1.0,
+    rim: [0xfff0dc, 1.2], vien: [0.35, 0.42, 0.55, 3.2], bong: [0.5, 0.6, 1.0], keyNv: 0.6,
+    suong: { mau: [0.7, 0.78, 0.92], dac: 0.014, tu: 10, max: 0.35 }, nen: { lanh: 0.3, nhat: 0.1, toi: 0.05 }, tach: { bong: [-0.03, 0.03, 0.12], sang: [0.05, 0.025, -0.02], can: 0.55 },
+    bloom: { manh: 0.2, nguong: 1.6, rong: 0.5 }, tia: 0.2, gian: 0.03, vignette: 0.4 },
   // khu nhà/ sân/ vườn ban ngày (Mac chỉnh tay 78 cảnh tập 13–17 → thành preset)
   'ban-ngay': { mat_max: 0.72, troi: [0.62, 0.74, 1.0], phoi: 1.05, troi_toi: 0.3, tm: 'agx', tp: 1.17, den: 0.018, bh: 1.35, key: 1.3, fill: 1.25, rim: [0xfff4e0, 1.3], vien: [0.4, 0.42, 0.45, 3.4], bong: [0.62, 0.7, 0.92],
     suong: { mau: [0.6, 0.7, 0.9], dac: 0.01, tu: 14, max: 0.35 }, nen: { lanh: 0.25, nhat: 0.12, toi: 0.0 }, tach: { bong: [0, 0.018, 0.048], sang: [0.042, 0.024, 0], can: 0.5 },
@@ -50,7 +55,8 @@ export const PRESET = {
     bloom: { manh: 0.45, nguong: 1.3, rong: 0.5 }, tia: 0.2, gian: 0.035, vignette: 0.45 },
 };
 // chọn preset theo giờ + bối cảnh khi shot không ghi
-export function tuChonPreset(gio, boicanh = '') {
+export function tuChonPreset(gio, boicanh = '', tuyet = false) {
+  if (tuyet && !/dem|chang-vang|hoang-hon/.test(gio)) return 'tuyet';
   if (/hang|day-vuc|hoc-|mat-that/.test(boicanh)) return 'hang';
   if (/trong-nha|trong-xe|dai-dien|lo-ren|dan-phong|kho-|phong/.test(boicanh)) return /dem/.test(gio) ? 'dem-trang' : 'trong-nha';
   if (/dem/.test(gio)) return 'dem-trang';
@@ -147,7 +153,8 @@ export class DienAnh {
     this.k = k; const W = k.W, H = k.H;
     let c = typeof cfg === 'string' ? { preset: cfg } : (cfg || {});
     for (const [a, b] of Object.entries(BI_DANH)) if (c[a] != null) c = { ...c, [b]: c[a] };
-    const ten = c.preset || tuChonPreset(ngu.gio, ngu.boicanh); this.ten = ten;
+    if (ngu.tuyet && c.mat_max === 0.72 && c.fill === 1.25) { c = { ...c }; for (const k of ['tm', 'tp', 'bh', 'fill', 'mat_max', 'den', 'bloom']) delete c[k]; } // bộ chỉnh tay 'ban-ngay' dán sẵn → nhường preset tuyết
+    const ten = c.preset || tuChonPreset(ngu.gio, ngu.boicanh, ngu.tuyet); this.ten = ten;
     this.p = tron(PRESET[ten] || PRESET.sang, c); const p = this.p;
     if (c.bloom?.manh != null) p.bloom = { ...p.bloom, ...c.bloom };
     const r = k.renderer; r.toneMapping = THREE.NoToneMapping;

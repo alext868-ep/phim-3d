@@ -127,7 +127,7 @@ const THU_OK = (await Promise.all(THU)).filter(x => x && x.g); // thú có xươ
 // ---- kiểm tra lớp/ vị trí (tự động) ----
 const KT = kiemTra.lap(k);  // chống z-fighting cho tấm phẳng sát đất + danh sách mặt đất/ đồ vật
 // ---- rải chi tiết mặt đất (cỏ, sỏi, lá khô, đất loang) cho cảnh ngoài trời ----
-if (S.rai_dat !== false && (S.rai_dat || nenRai(S.boicanh, k.gio))) { try {
+if (S.rai_dat !== false && (S.rai_dat || (nenRai(S.boicanh, k.gio) && !S.bc?.tuyet))) { try {
   const vt = Object.values(S.nv || {}).map(d => { const a = (d.hd || [])[0] || {}; const v = a.vi || a.tu || (a.ghe ? [a.ghe[0], a.ghe[2]] : null); return v ? [v[0], v.length > 2 && a.hd !== 'dung' ? v[2] : v[1]] : null; }).filter(Boolean);
   const tam = (S.rai_dat && S.rai_dat.tam) || (vt.length ? [vt.reduce((a, b) => a + b[0], 0) / vt.length, vt.reduce((a, b) => a + b[1], 0) / vt.length] : [0, 0]);
   raiDat(k, { ...(typeof S.rai_dat === 'object' ? S.rai_dat : {}), tam }, vt); } catch (e) { console.warn('KIEM ' + S.ma + ': rải đất lỗi ' + e.message); } }
@@ -177,7 +177,7 @@ const gioTai = (pos, t) => { const w = GIO_NHA ? V(0, 0, 0) : V(-0.35, 0, 0.22).
 if (GIO_NHA) { AS.sun.intensity *= 0.45; k.scene.traverse(o => { if (o.isHemisphereLight) o.intensity *= 0.7; }); }
 // ---- đêm: viền sáng lạnh (rim) trên nhân vật + đèn ấm đi theo máy → giữ không khí đêm nhưng mặt rõ ----
 const DEM = /dem/.test(k.gio) || S.hk?.dem;
-const DA = S.dienanh === false ? null : new DienAnh(k, S.dienanh, { gio: k.gio, boicanh: S.boicanh });
+const DA = S.dienanh === false ? null : new DienAnh(k, S.dienanh, { gio: k.gio, boicanh: S.boicanh, tuyet: !!(S.bc?.tuyet || /tuyet/.test(S.boicanh || '')) });
 if (DA) { k.DA = DA; DA.dungAnhSang(AS, NV); await DA.khoiAO(); if (S.hk?.vignette == null) S.hk = { ...(S.hk || {}), vignette: DA.p.vignette };
   for (const [ti, v, m, tc] of S.hk?.song || []) DA.themSong(ti, typeof v === 'string' ? (NV[v.split(':')[1]]?.diem('nguc') || V()) : V3(v), m ?? 1, tc ?? 1.2);
   if (DEM) { const fill = new THREE.PointLight(0xffd2a0, 0.8, 9, 1.3); k.scene.add(fill); k.capNhat.unshift(() => { const c = k.camera, r = V(1, 0, 0).applyQuaternion(c.quaternion), f = V(0, 0, -1).applyQuaternion(c.quaternion); fill.position.copy(c.position).addScaledVector(r, 0.9).add(V(0, 0.6, 0)).addScaledVector(f, 0.8); }); } }

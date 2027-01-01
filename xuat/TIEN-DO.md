@@ -55,6 +55,10 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 14 (phim-my-thuat 02/01/2027) — sau khi xem bản nét tập 17
+- Cảnh tuyết ban ngày trắng xoá phẳng (trời = tuyết) → preset `tuyet` tự chọn: bóng xanh lạnh, bớt phơi, trời sẫm. Thử tập 17 s42: tuyết có khối. Không rải cỏ trên tuyết.
+- Mac: tập 17 các cảnh tuyết ngày (vườn thuốc/ hnp-khu sáng) nên render lại khi rảnh; tập tới dùng luôn.
+
 ## Engine lượt 13 (phim-my-thuat 02/01/2027)
 - Cây tùng hậu cảnh (rừng viền bãi, bãi khảo hạch) thay nón chồng bằng tùng nhiều tầng tán rủ. Mac: nháp tập đang mở dùng luôn.
 
