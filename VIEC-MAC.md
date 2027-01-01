@@ -54,4 +54,4 @@ Mô tả chi tiết từng nhân vật: `kich-ban/nhan-vat-c1-10.md` (truyện t
 - Không làm bằng VRoid (phim-3d tự lo, ghi để biết): bạch hổ (Tập 5), chim bay (Tập 5), hạt châu Thiên Nghịch (đạo cụ, Tập 5–6).
 
 ## Ghi chú từ phim-3d (01/01/2027)
-- [ ] vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.
+- [x] (Mac đã xuất lại, giấy phép mới: thương mại doanh nghiệp + cho sửa/phân phối lại + ai cũng dùng được) vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.
