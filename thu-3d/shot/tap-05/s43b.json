@@ -1,0 +1,53 @@
+{
+ "dai": 6.0,
+ "boicanh": "hang",
+ "gio": "sang",
+ "bc": {
+  "nang": -1.05
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "hat-chau",
+   "vi": [
+    -1.05,
+    0.05,
+    1.15
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -2.0,
+    1.3,
+    1.8
+   ],
+   "nhin": [
+    -1.05,
+    0.1,
+    1.15
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.3,
+   "text": "Tia nắng đầu tiên chạm vào hạt châu đá… và điều kỳ lạ bắt đầu."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "chuong-cao",
+    0.3,
+    0.15,
+    2
+   ]
+  ]
+ },
+ "ma": "s43b"
+}

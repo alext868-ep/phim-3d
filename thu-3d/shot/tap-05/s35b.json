@@ -1,0 +1,70 @@
+{
+ "dai": 7.0,
+ "boicanh": "hang",
+ "gio": "hoang-hon",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-rach",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      -1.35,
+      0.95
+     ],
+     "huong": -30
+    }
+   ],
+   "tay_sung": [
+    [
+     0,
+     1.6
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -3,
+      1.2,
+      0.3
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "blink": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 10,
+    "xa": 0.85
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "at": 0.5,
+   "nghi": true,
+   "text": "Nếu mình chết ở đây… cha mẹ có biết không? Mẹ sẽ đứng ở cổng đợi… đợi mãi."
+  }
+ ],
+ "am": {
+  "nhac": "buon",
+  "nhac_to": 0.35
+ },
+ "ma": "s35b"
+}

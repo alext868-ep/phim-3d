@@ -1,0 +1,121 @@
+{
+ "dai": 7.0,
+ "boicanh": "rung",
+ "gio": "dem",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.8,
+      0.12,
+      -3.6
+     ],
+     "huong": 160,
+     "tay": "om-sach",
+     "p": {
+      "spine": [
+       0.4,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "tay-nai",
+     "leftHand",
+     {
+      "pos": [
+       -0.05,
+       0.02,
+       0.08
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      5,
+      1.5,
+      0
+     ]
+    ],
+    [
+     3.5,
+     [
+      -5,
+      1.5,
+      0
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "surprised": 0.3
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "dom-sang",
+   "tam": [
+    0,
+    0,
+    -2
+   ],
+   "r": 8,
+   "n": 30
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    1.0,
+    -1.6
+   ],
+   "nhin": [
+    0.8,
+    0.5,
+    -3.6
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.5,
+   "text": "Đêm trong rừng, tiếng thú gầm vọng xa. Cậu ôm tay nải ngồi dựa gốc cây, mắt mở tới sáng."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "de",
+    0.12
+   ],
+   [
+    "gio",
+    0.08
+   ]
+  ],
+  "sfx": [
+   [
+    "ngua-hi",
+    3.5,
+    0.08
+   ]
+  ],
+  "nhac": "tram",
+  "nhac_to": 0.3
+ },
+ "ma": "s21b"
+}

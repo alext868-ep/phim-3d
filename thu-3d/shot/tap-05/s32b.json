@@ -1,0 +1,102 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-rach",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      -1.35,
+      0.95
+     ],
+     "huong": -30
+    }
+   ],
+   "tay_sung": [
+    [
+     0,
+     1.6
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      2.75,
+      1.15,
+      -1.35
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0.6,
+     {
+      "surprised": 0.9
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "chim-chet",
+   "vi": [
+    2.6,
+    0.06,
+    -1.1
+   ]
+  },
+  {
+   "loai": "hut",
+   "tu": 0,
+   "den": 1.0
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.3,
+    1.2,
+    1.9
+   ],
+   "nhin": [
+    1.4,
+    0.7,
+    -0.6
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    0.6,
+    0.1
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 1.6,
+   "text": "Một con chim bay ngang miệng hang — bị hút thẳng vào vách đá."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "cop",
+    0.6,
+    0.5
+   ]
+  ]
+ },
+ "ma": "s32b"
+}

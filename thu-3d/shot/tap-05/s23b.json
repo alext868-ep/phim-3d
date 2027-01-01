@@ -1,0 +1,73 @@
+{
+ "dai": 6.0,
+ "boicanh": "dinh-nui",
+ "gio": "sang",
+ "bc": {
+  "r": 4.5
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0,
+      0.42,
+      0
+     ],
+     "huong": 80,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      80,
+      30,
+      -40
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.35
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.9
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "at": 0.4,
+   "nghi": true,
+   "text": "Lần này… ta không đợi ai tiến cử nữa. Tự ta sẽ đi tới cửa."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.12
+   ]
+  ],
+  "nhac": "dang",
+  "nhac_to": 0.3
+ },
+ "ma": "s23b"
+}

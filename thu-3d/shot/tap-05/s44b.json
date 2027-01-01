@@ -1,0 +1,86 @@
+{
+ "dai": 6.0,
+ "boicanh": "hang",
+ "gio": "sang",
+ "bc": {
+  "nang": -1.05
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-rach",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      -1.35,
+      0.6
+     ],
+     "huong": 20,
+     "p": {
+      "handL": [
+       0.0,
+       1.32,
+       0.22
+      ],
+      "fingL": "cam"
+     }
+    }
+   ],
+   "tay_sung": [
+    [
+     0,
+     1.6
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.5,
+    "happy": 0.4
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "hat-chau",
+   "vi": [
+    -1.05,
+    0.05,
+    1.15
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 0,
+    "xa": 1.1
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc"
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.4,
+   "text": "Một luồng ấm nóng lan từ cổ họng xuống khắp người — như vừa uống bát canh gừng giữa mùa đông."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "huyen-ao",
+    0,
+    0.2,
+    6
+   ]
+  ]
+ },
+ "ma": "s44b"
+}

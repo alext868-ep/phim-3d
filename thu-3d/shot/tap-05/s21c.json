@@ -1,0 +1,87 @@
+{
+ "dai": 6.0,
+ "boicanh": "rung",
+ "gio": "sang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.8,
+      0.12,
+      -3.6
+     ],
+     "huong": 160,
+     "tay": "an"
+    }
+   ],
+   "cam": [
+    [
+     "khoai",
+     "rightHand"
+    ],
+    [
+     "tay-nai",
+     "leftHand",
+     {
+      "pos": [
+       0.05,
+       0.02,
+       0.04
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl:tayT"
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.9,
+    "cao": -0.05
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "at": 0.5,
+   "nghi": true,
+   "text": "Lương khô… còn chừng ba ngày nữa. Phải tới được đó trước khi hết."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "chim",
+    0.08
+   ]
+  ]
+ },
+ "ma": "s21c"
+}

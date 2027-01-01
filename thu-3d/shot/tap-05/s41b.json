@@ -1,0 +1,89 @@
+{
+ "dai": 6.5,
+ "boicanh": "hang",
+ "gio": "dem",
+ "bc": {
+  "dem": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-rach",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -1.35,
+      0.12,
+      0.95
+     ],
+     "huong": -30,
+     "tay": "om-sach",
+     "p": {
+      "spine": [
+       0.45,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "tay_sung": [
+    [
+     0,
+     1.6
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.6,
+    "blink": 1
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "hat-chau",
+   "vi": [
+    -1.05,
+    0.05,
+    1.15
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.3,
+    1.1,
+    1.8
+   ],
+   "nhin": [
+    -1.1,
+    0.5,
+    0.9
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "me",
+   "at": 0.6,
+   "nghi": true,
+   "to": 0.6,
+   "text": "…áo mới, khoai nướng… con nhớ ăn."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.12
+   ]
+  ],
+  "nhac": "buon",
+  "nhac_to": 0.3
+ },
+ "ma": "s41b"
+}

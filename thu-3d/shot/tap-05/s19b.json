@@ -1,0 +1,85 @@
+{
+ "dai": 6.5,
+ "boicanh": "nha-vuong",
+ "gio": "dem",
+ "bc": {
+  "cuaCong": false
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.6,
+      -4.0
+     ],
+     "huong": 150,
+     "tay": "tay-nai"
+    }
+   ],
+   "cam": [
+    [
+     "tay-nai",
+     "leftHand",
+     {
+      "pos": [
+       0.03,
+       -0.12,
+       -0.05
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.5,
+      -4
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    11.4,
+    1.5,
+    -6.2
+   ],
+   "nhin": [
+    6,
+    1.5,
+    -2
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "at": 0.5,
+   "nghi": true,
+   "text": "Cha… mẹ… đợi con."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "de",
+    0.1
+   ]
+  ],
+  "nhac": "buon",
+  "nhac_to": 0.3
+ },
+ "ma": "s19b"
+}

@@ -261,3 +261,21 @@ Tập gần như **một mình VL** → diễn bằng cơ thể + lời nghĩ; d
 ---
 **Tổng ≈ 162 s (~2'42").** Máy chuyển động: S05-14 (mơ bay), S05-24 (rơi cùng), S05-48 (đẩy kết) + nảy theo xe S05-09…13 (máy đặt trên xe) + rung S05-05, -26, -32 → **35/48 shot máy yên**.
 **Nhân vật cần:** VL (+ bản rách + bản "tiên nhân trong mơ" tô trắng), CHA, ME, CT (lưng), **bạch hổ**, chim. **Bối cảnh:** B20, B18, B04, B03 (hiên đêm), B05 (nửa đêm), B02 (trăng), B19, B21, B22. **Đạo cụ:** hạt châu (máu đỏ → đá xám 5 mây), tay nải, lương khô, lá thư, bút lông, xác chim, xương. **Hiệu ứng mới:** lực hút phong nhãn (xương trôi, bụi xoáy vào lỗ, người dính vách), máu bắn nhỏ, sương rỉ từ hạt châu, tay xẹp sưng, hình mờ ký ức, khung đóng băng. **Hành động mới:** thú rình–gầm–vồ, nhảy vực, rơi đập cành, dính vách, lăn tránh, ăn sống (che lưng), liếm, lăn hạt châu lên tay.
+
+## BẢN DÀI 5–6 PHÚT — shot bổ sung (bộ sinh `thu-3d/shot/tap-05/_them.py`)
+| Shot (sau) | s | Nội dung |
+|---|---|---|
+| S10b (S10) | 6.5 | trên xe, CHA: "Không thì theo chú Tư ra ngoài cho khuây khoả" (truyện) |
+| S17b (S17) | 8.5 | ĐT lá thư — VL (nghĩ) đọc nội dung thư để lại |
+| S19b (S19) | 6.5 | VL ngoái nhìn nhà lần cuối: "Cha… mẹ… đợi con." |
+| S21b/c (S21) | 7+6 | **đêm trong rừng** ngồi dựa gốc cây tới sáng; sáng đếm lương khô |
+| S22b (S22) | 6 | leo dốc, trượt ngã, đi tiếp về hướng đông |
+| S23b (S23) | 6 | trên đỉnh núi lẻ: "Lần này ta không đợi ai tiến cử nữa." |
+| S32b (S32) | 5 | **chim bay ngang bị hút đập vách** (truyện) |
+| S35b (S35) | 7 | kẹt trong hang: sợ chết mà cha mẹ không hay |
+| S41b (S41) | 6.5 | đêm lạnh, vọng lời mẹ "…con nhớ ăn" |
+| S44b (S44) | 6 | sương thấm — hơi ấm lan khắp người (DẪN) |
+| S47b (S47) | 6.5 | VL ngắm hạt châu: "Sơn Hải Kinh… chẳng lẽ là thật?" |
+| S27b (S27) | 6 | toàn cảnh vách vực, DẪN về khe hang có sức hút |
+| S43b (S43) | 6 | nắng đầu tiên chạm hạt châu (DẪN) |
+| S45b (S45) | 6 | VL cử động ngón tay: "Không đau nữa!" |

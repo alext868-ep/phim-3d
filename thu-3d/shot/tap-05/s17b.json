@@ -1,0 +1,79 @@
+{
+ "dai": 8.5,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.6,
+    0,
+    -2.0
+   ],
+   "w": 0.8,
+   "d": 0.5,
+   "h": 0.6
+  },
+  {
+   "loai": "vat",
+   "ten": "chen",
+   "vi": [
+    0.55,
+    0.65,
+    -2.0
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "thu",
+   "vi": [
+    0.62,
+    0.625,
+    -1.95
+   ],
+   "rot": [
+    0,
+    0.3,
+    0
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.66,
+    0.95,
+    -1.75
+   ],
+   "nhin": [
+    0.62,
+    0.62,
+    -1.96
+   ],
+   "fov": 26
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "at": 0.5,
+   "nghi": true,
+   "text": "Cha, mẹ… con đi tìm đường tu tiên. Cha mẹ đừng lo, cũng đừng đi tìm con. Con nhất định sẽ về. — Con bất hiếu, Thiết Trụ."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "de",
+    0.1
+   ]
+  ],
+  "nhac": "buon",
+  "nhac_to": 0.35
+ },
+ "ma": "s17b"
+}

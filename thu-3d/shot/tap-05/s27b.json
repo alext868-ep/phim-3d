@@ -1,0 +1,44 @@
+{
+ "dai": 6.0,
+ "boicanh": "vach-vuc",
+ "gio": "sang",
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    3,
+    1.5,
+    9
+   ],
+   "nhin": [
+    0,
+    0,
+    0
+   ],
+   "fov": 36,
+   "den": {
+    "vi": [
+     1.5,
+     0.6,
+     5
+    ]
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.3,
+   "text": "Lưng chừng vách đá có một khe hang nhỏ — và một sức hút không ai ngờ tới."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.15
+   ]
+  ]
+ },
+ "ma": "s27b"
+}
