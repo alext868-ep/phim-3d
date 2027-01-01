@@ -101,7 +101,7 @@ BOICANH['kho-chum'] = (k, o) => {
   for (let i = 0; i < 10; i++) { const x = -7 + (i % 5) * 3.5, z = i < 5 ? -2.8 : 1.0, c = 2.6 + hash(i, 3) * 0.2; mesh(new THREE.CircleGeometry(0.185 * c, 20), toon(0x1c130c), s, [x, 0.829 * c, z], { rot: [-Math.PI / 2, 0, 0], cast: false, outline: false }); } // miệng chum tối
   if (o.buc) { const [bx, bz] = o.buc, go = toon(0x7a5436); for (let i = 0; i < 3; i++) box(s, 0.9, 0.3, 0.4, go, [bx, 0.15 + i * 0.3, bz + 0.45 - i * 0.4 + 0.0], { outline: 0.006 }); box(s, 0.9, 0.6, 0.4, go, [bx, 0.3, bz - 0.35], { outline: 0.006 }); } // bục gỗ ba bậc để với tới miệng chum
   for (let i = 0; i < 9; i++) box(s, 18, 0.05, 0.05, toon(0x6a5238), [0, 0.45 + i * 0.45, -4.83], { outline: false, cast: false }); for (let i = 0; i < 7; i++) box(s, 0.22, 4, 0.22, toon(0x5a3c26), [-8.8 + i * 2.93, 2, -4.8], { outline: 0.008 }); // vách gỗ có cột
-  const sun = new THREE.SpotLight(0xffe0b0, 16, 14, 0.45, 0.6, 1.2); sun.position.set(0.5, 3.6, 7); sun.target.position.set(0, 0, 0); sun.castShadow = true; s.add(sun); s.add(sun.target);
+  const sun = new THREE.SpotLight(0xffe0b0, 16, 14, 0.45, 0.6, 1.2); sun.position.set(0.5, 3.6, 7); sun.target.position.set(0, 0, 0); sun.castShadow = true; sun.shadow.mapSize.set(1024, 1024); sun.shadow.bias = -0.002; sun.shadow.normalBias = 0.04; s.add(sun); s.add(sun.target);
   k.capNhat.push(t => { for (let i = 0; i < 50; i++) { const u = hash(i, 91); const p = V(0.5, 3.6, 7).lerp(V(0, 0, 0), u).add(V((hash(i, 92) - 0.5) * 1.4 * u + Math.sin(t * 0.3 + i) * 0.05, Math.sin(t * 0.2 + i) * 0.1, (hash(i, 93) - 0.5) * 0.8)); k.FX.emit(p, 0.03, [1, 0.92, 0.75], 0.5); } });
   return { cua: [0, 0, 5] };
 };

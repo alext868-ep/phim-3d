@@ -66,3 +66,5 @@ def mac(S):
     s['s58']['bc'] = dict(s['s58']['bc'], tuongTruoc=True); may('s58', (0, [2.0, 1.45, -2.0], [0.4, 1.05, -1.3], 50), (3.4, *theo('vl', 12, 1.0, 0, -0.08), 34))
     # cảnh rộng ban đêm: áo đen của Tôn trưởng lão lẫn vào nhà -> nâng phơi sáng riêng
     for m in ('s06', 's07', 's08', 's09', 's12'): s[m]['dienanh'] = dict(s[m].get('dienanh') or {}, phoi=1.25, den=0.02)
+    # s15: nói hết câu (4.8 s) rồi mới hoá vệt sáng bay đi
+    x = s['s15']; x['dai'] = max(x['dai'], 6.6); t = x['nv']['ton']; t['hd'][1]['t0'] = 4.6; t['an'] = [[5.4, True]]; x['hu'] = [dict(h, tu=5.3, den=5.7) if h.get('loai') == 'vet-sang' else h for h in x['hu']]; x['may'][1]['t'] = 4.4

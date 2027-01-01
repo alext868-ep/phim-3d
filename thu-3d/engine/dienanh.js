@@ -174,7 +174,7 @@ export class DienAnh {
   // ---- ánh sáng 3 điểm + vật liệu nhân vật (gọi 1 lần sau khi dựng bối cảnh + nạp nhân vật) ----
   dungAnhSang(AS, NV, ngoai = true) {
     const p = this.p, sc = this.k.scene; this.AS = AS;
-    AS.sun.intensity *= p.key; AS.sun.castShadow = true; AS.sun.shadow.mapSize.set(2048, 2048); AS.sun.shadow.radius = 3; AS.sun.shadow.blurSamples = 12;
+    AS.sun.intensity *= p.key; AS.sun.castShadow = true; AS.sun.shadow.mapSize.set(2048, 2048); AS.sun.shadow.radius = 3; AS.sun.shadow.normalBias = 0.06; /* 0.02 để lại sọc chéo trên mặt khuất sáng */ AS.sun.shadow.blurSamples = 12;
     this._sunOff = AS.sun.position.clone().sub(AS.sun.target.position); this._sunTam = AS.sun.target.position.clone();
     const troi = new THREE.Color(...(p.troi || p.bong)); // ánh trời (fill) lạnh, đất hắt ấm → vùng tối lạnh, vùng nắng ấm: tương phản nóng-lạnh
     sc.traverse(o => { if (o.isHemisphereLight) { o.intensity *= p.fill; o.color.lerp(troi, p.troi_tron ?? 0.8); o.groundColor.multiplyScalar(0.8); } });

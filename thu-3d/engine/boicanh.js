@@ -121,6 +121,8 @@ function nha(parent, o) {
   for (const x of [-w / 2, -w / 6, w / 6, w / 2]) box(g, 0.2, h, 0.2, m.goToi, [x, h / 2 + 0.25, d / 2 + 0.02], { outline: 0.01 });
   box(g, w + 0.2, 0.18, 0.22, m.goToi, [0, h + 0.2, d / 2 + 0.02], { outline: 0.01 });
   // cửa + cửa sổ giấy
+  // nhà hẹp: cửa sổ chồng lên cửa cùng mặt phẳng → ô giấy nhấp nháy; dịch cửa sang bên kia
+  if (o.cua == null && o.cuaSo) { const x = o.cuaSo.find(x => Math.abs(x) < 1.15); if (x != null) o = { ...o, cua: x - 1.25 * Math.sign(x || 1) }; }
   box(g, 1.1, 2.0, 0.08, m.goToi, [o.cua ?? 0, 1.25, d / 2 + 0.03]);
   if (o.mo) box(g, 0.5, 1.9, 0.05, m.go, [(o.cua ?? 0) - 0.3, 1.25, d / 2 + 0.3], { rot: [0, -1.2, 0] });
   for (const x of o.cuaSo || [-w / 3, w / 3]) { box(g, 1.1, 0.8, 0.06, m.giay, [x, 1.6, d / 2 + 0.04], { outline: 0.015 }); if (o.sangDen) { const l = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 0.7), new THREE.MeshBasicMaterial({ color: 0xffc070, transparent: true, opacity: 0.55 })); l.position.set(x, 1.6, d / 2 + 0.08); g.add(l); } }
@@ -346,7 +348,7 @@ export const BOICANH = {
     const cv = document.createElement('canvas'); cv.width = 512; cv.height = 384; const cg = cv.getContext('2d'); const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
     const win = mesh(new THREE.PlaneGeometry(1.6, 1.2), new THREE.MeshBasicMaterial({ map: tex }), s, [2.42, 1.55, -0.9], { rot: [0, -Math.PI / 2, 0], cast: false });
     for (const [dy, dz, h, w] of [[0.63, 0, 0.06, 1.72], [-0.63, 0, 0.06, 1.72], [0, 0.83, 1.32, 0.06], [0, -0.83, 1.32, 0.06]]) box(s, 0.06, h, w, m.goToi, [2.43, 1.55 + dy, -0.9 + dz], { outline: false });
-    const moonL = new THREE.SpotLight(0x9ab8ff, 14, 8, 0.6, 0.6, 1.2); moonL.position.set(2.6, 1.9, -0.9); moonL.target.position.set(-0.9, 0.4, -1.2); moonL.castShadow = true; s.add(moonL); s.add(moonL.target);
+    const moonL = new THREE.SpotLight(0x9ab8ff, 14, 8, 0.6, 0.6, 1.2); moonL.position.set(2.6, 1.9, -0.9); moonL.target.position.set(-0.9, 0.4, -1.2); moonL.castShadow = true; moonL.shadow.mapSize.set(1024, 1024); moonL.shadow.bias = -0.002; moonL.shadow.normalBias = 0.04; s.add(moonL); s.add(moonL.target);
     if (!o.bong) { cg.fillStyle = o.cuaSang || '#e8d8b0'; cg.fillRect(0, 0, 512, 384); cg.strokeStyle = '#3a2a1c'; cg.lineWidth = 8; for (let i = 0; i <= 4; i++) { cg.beginPath(); cg.moveTo(i * 128, 0); cg.lineTo(i * 128, 384); cg.stroke(); cg.beginPath(); cg.moveTo(0, i * 96); cg.lineTo(512, i * 96); cg.stroke(); } tex.needsUpdate = true; }
     if (o.bong) k.capNhat.push(t => {
       cg.fillStyle = '#c9d6f0'; cg.fillRect(0, 0, 512, 384); const gr = cg.createRadialGradient(360, 120, 10, 360, 120, 300); gr.addColorStop(0, 'rgba(255,255,255,0.8)'); gr.addColorStop(1, 'rgba(160,180,230,0)'); cg.fillStyle = gr; cg.fillRect(0, 0, 512, 384);
@@ -632,7 +634,7 @@ export const BOICANH = {
       lop.forEach((m, j) => { g.fillStyle = m; g.beginPath(); g.moveTo(0, h); for (let x = 0; x <= w; x += 4) g.lineTo(x, h * (0.56 + j * 0.1) - Math.abs(Math.sin(x * (0.021 + j * 0.006) + j * 2.1)) * h * (0.16 - j * 0.03) - Math.sin(x * 0.11 + j) * 2.5); g.lineTo(w, h); g.fill(); });
       const may = g.createLinearGradient(0, h * 0.7, 0, h); may.addColorStop(0, o.dem ? 'rgba(40,52,80,0)' : 'rgba(225,233,238,0)'); may.addColorStop(0.7, o.dem ? 'rgba(40,52,80,0.9)' : 'rgba(225,233,238,0.92)'); g.fillStyle = may; g.fillRect(0, h * 0.7, w, h * 0.3); });
     mesh(new THREE.CircleGeometry(1.0, 24), new THREE.MeshBasicMaterial({ map: mieng, fog: false }), s, [-3.15, 1.1, 0.3], { rot: [0, Math.PI / 2, 0], scale: [1, 0.85, 1], cast: false, outline: false });
-    const sun = new THREE.SpotLight(o.dem ? 0x7a90c0 : 0xfff0d0, o.dem ? 3 : 14, 9, 0.5, 0.6, 1.2); sun.position.set(-2.9, 1.9, 0.4); sun.target.position.set(o.nang ?? 0.4, 0, 0.3); sun.castShadow = true; s.add(sun); s.add(sun.target); k.nangHang = sun;
+    const sun = new THREE.SpotLight(o.dem ? 0x7a90c0 : 0xfff0d0, o.dem ? 3 : 14, 9, 0.5, 0.6, 1.2); sun.position.set(-2.9, 1.9, 0.4); sun.target.position.set(o.nang ?? 0.4, 0, 0.3); sun.castShadow = true; sun.shadow.mapSize.set(1024, 1024); sun.shadow.bias = -0.002; sun.shadow.normalBias = 0.04; s.add(sun); s.add(sun.target); k.nangHang = sun;
     if (!o.dem) tiaSang(k, [-2.95, 1.55, 0.3], [o.nang ?? 0.4, 0.02, 0.3], 0.45, 1.1, { manh: 0.16, bui: 70 });
     const doi = new THREE.PointLight(0x9ab0d0, o.dem ? 0.4 : 0.9, 7, 1.6); doi.position.set(1.8, 1.6, 1.2); s.add(doi); // ánh dội lạnh phía trong → có chiều sâu
     // phong nhãn: lỗ đen + viền đá xoáy

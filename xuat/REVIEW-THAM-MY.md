@@ -59,3 +59,6 @@ Thêm: T5 s02 hổ rình nên quay góc nghiêng qua bụi (mặt thẳng mẫu 
 4. **Tay cầm đồ**: `handR` y ≥ 1.15 là ngang mặt, che mặt khi cận. Cầm trước ngực dùng y 0.85–1.0, z 0.3–0.35.
 5. Phòng `trong-nha` máy nhìn ra +z phải thêm `bc.tuongTruoc: true`, không thì thấy khoảng xám trống. `rung` có thêm `bc.quang: [[x0,x1,z0,z1]]` để dọn cỏ trước ống kính. Đồ vật mới: `ao-khau`.
 6. N8AO đã sửa: gói tự vẽ lại cảnh không khử răng cưa → nay dùng thẳng ảnh MSAA.
+7. **Tay áo**: 5 nhân vật (vuong-lam-15t-ao-xam, -ao-do, chu-su-ty, de-tu-huyen-dao-nu, nu-de-tu) có tay áo teo còn ~1 cm và tụt khỏi cẳng tay, bàn tay hở rời. Đã nắn lại ôm cổ tay (`suatay.py`). Các tập 4–7 bản nét cũ còn lỗi này, Mac sẽ render lại khi rảnh.
+8. **Engine**: cửa sổ nhà hẹp chồng cửa ra vào (ô giấy nhấp nháy) → tự dịch cửa; bóng đổ hết sọc chéo (đèn cửa sổ phòng 512 → 1024 + độ lệch).
+9. **Thoại dài hơn cảnh**: `t0`/`an` phải tính theo độ dài giọng thật (mp3), không theo `dai`. Tập 8 s15 và Tập 9 s48 nhân vật biến mất khi mới nói nửa câu (đã sửa).
