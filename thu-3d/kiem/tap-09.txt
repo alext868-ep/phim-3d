@@ -99,3 +99,8 @@ s03: người đang nói (vl) mất đầu khỏi khung t=7.5
 s03: người đang nói (vl) mất đầu khỏi khung t=8.0
 s03: người đang nói (vl) mất đầu khỏi khung t=8.5
 s05: khung trống (không thấy nhân vật nào) t=0.0
+s18: khung trống (không thấy nhân vật nào) t=0.0
+s18: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s30: ton lọt vào đồ vật → đẩy ra 0.16m
+s31: ton lọt vào đồ vật → đẩy ra 0.16m
+s33: ton lọt vào đồ vật → đẩy ra 0.16m
