@@ -327,3 +327,15 @@ Mã: VL · CT (chú Tư) · BC (bác Cả) · VT (Vương Trác) · VH (Vương 
 ---
 **Tổng ≈ 172 s** (57 mã shot; S02-02/03 rất ngắn). Máy chuyển động: S02-11, -28, -30, -32 (điểm nhấn), -57 + rung tiếp đất S02-18, -26, -31 → còn lại **48 shot máy yên**.
 **Nhân vật cần:** vuong-lam-15t, chu-tu, bac-ca, vuong-trac, vuong-hao, truong-su-huynh, tam-su-huynh, thieu-nu-linh-can, thi-sinh (×~20 bản), de-tu-hnp (×4). **Bối cảnh:** B08 (đêm), B10, B11, B12, B13, B14. **Đạo cụ:** tay nải, hộp ngọc + linh chi, ngọc bội VT. **Hiệu ứng mới:** kiếm quang giáng, trường hồng, tay áo cuộn người, loé linh căn (xám / vàng kim), tàn ảnh lướt bậc, ánh bảy màu đại điện.
+
+## BẢN DÀI 5–6 PHÚT — shot bổ sung (bộ sinh `thu-3d/shot/tap-02/_them.py`)
+| Shot (sau) | s | Nội dung |
+|---|---|---|
+| S07b (S07) | 9 | trên xe đêm, CT kể gia tộc họ Vương: ông nội giàu nhất vùng, bác Cả nắm gia sản, cha bị gạt ra — VL: "Thảo nào cha chẳng bao giờ nhắc họ hàng." |
+| S12b (S12) | 8 | hành lang đại trạch: CT giải thích **linh căn** (gốc trời sinh để tu tiên, chỉ tiên nhân đặt tay mới biết) |
+| S27b (S27) | 6 | BC nói với CT sau khi tiên nhân đi: "con ta thì chắc rồi, còn Thiết Trụ… đừng trông mong" |
+| S32b (S32) | 8 | DẪN giải thích tu chân (hút linh khí, sống trăm năm, cưỡi kiếm; mỗi phàm nhân một cơ hội) |
+| S37b (S37) | 6.5 | VL đếm đủ 48 thí sinh (truyện) |
+| S39b (S39) | 6.5 | DẪN: hơn mười người liền không hợp lệ, bên phải trống trơn (truyện) |
+| S52b (S52) | 7 | VL trong hàng trượt, vọng lời cha "không được chọn thì cứ về" — "con không về như thế được" |
+| S55b (S55) | 6 | hai thí sinh ngập ngừng trước bậc đá |

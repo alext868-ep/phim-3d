@@ -1,0 +1,107 @@
+{
+ "dai": 6.5,
+ "boicanh": "bai-khao-hach",
+ "gio": "sang",
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -0.5,
+    -8.5
+   ],
+   "n": 26,
+   "r": 3.2,
+   "dx": 1.4,
+   "dz": 0.7,
+   "huong": 180
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.3,
+      -7.2
+     ],
+     "huong": 170,
+     "tay": "nam-tay"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -3,
+      1.2,
+      -9
+     ]
+    ],
+    [
+     2.0,
+     [
+      0,
+      1.2,
+      -9
+     ]
+    ],
+    [
+     4.0,
+     [
+      3,
+      1.2,
+      -9
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "surprised": 0.2
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.85
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "at": 0.5,
+   "nghi": true,
+   "text": "…bốn mươi sáu, bốn mươi bảy… bốn mươi tám người."
+  },
+  {
+   "vai": "vl",
+   "nghi": true,
+   "text": "Không biết bao nhiêu người được ở lại."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.1
+   ]
+  ]
+ },
+ "ma": "s37b"
+}

@@ -1,0 +1,100 @@
+{
+ "dai": 6.0,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "nv": {
+  "bc": {
+   "ma": "bac-ca",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.2,
+      -0.4
+     ],
+     "huong": 60,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      30,
+      40,
+      -40
+     ]
+    ],
+    [
+     2.4,
+     "nv:ct"
+    ]
+   ],
+   "bieucam": [
+    [
+     2.4,
+     {
+      "happy": 0.5
+     }
+    ]
+   ]
+  },
+  "ct": {
+   "ma": "chu-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.2,
+      1.4
+     ],
+     "huong": 70,
+     "tay": "nam-tay"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      30,
+      40,
+      -40
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -2.0,
+    1.4,
+    4.6
+   ],
+   "nhin": [
+    -2.2,
+    1.35,
+    0.5
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "bc",
+   "nv": "bc",
+   "at": 2.4,
+   "text": "Lão Tứ, con ta thì chắc rồi. Còn thằng Thiết Trụ… chú đừng trông mong quá."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "chim",
+    0.05
+   ]
+  ]
+ },
+ "ma": "s27b"
+}

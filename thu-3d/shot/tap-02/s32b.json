@@ -1,0 +1,58 @@
+{
+ "dai": 8.0,
+ "boicanh": "bai-khao-hach",
+ "gio": "sang",
+ "hu": [
+  {
+   "loai": "bay-mau",
+   "vi": [
+    38,
+    75,
+    -70
+   ],
+   "r": 4,
+   "co": 14
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    20,
+    30,
+    10
+   ],
+   "nhin": [
+    38,
+    60,
+    -70
+   ],
+   "fov": 44,
+   "den": {
+    "vi": [
+     24,
+     36,
+     0
+    ]
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.3,
+   "text": "Người tu chân hút linh khí trời đất vào thân, sống hàng trăm năm, cưỡi kiếm bay lượn. Mỗi phàm nhân chỉ có một cơ hội gõ cửa — và phần lớn, cửa không mở."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.1
+   ]
+  ],
+  "nhac": "huyen",
+  "nhac_to": 0.45
+ },
+ "ma": "s32b"
+}

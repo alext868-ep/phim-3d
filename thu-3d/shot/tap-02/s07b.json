@@ -1,0 +1,161 @@
+{
+ "dai": 9.0,
+ "boicanh": "duong-lang",
+ "gio": "dem",
+ "hu": [
+  {
+   "loai": "xe-ngua",
+   "ten": "xe",
+   "duong": [
+    [
+     0,
+     -12,
+     0,
+     90
+    ],
+    [
+     9,
+     14,
+     0,
+     90
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "ct": {
+   "ma": "chu-tu",
+   "theo": "xe",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0,
+      0.98,
+      1.0
+     ],
+     "huong": 0,
+     "tay": "ban",
+     "p": {
+      "head": [
+       0,
+       -0.5,
+       0
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "theo": "xe",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.2,
+      0.9,
+      -0.5
+     ],
+     "huong": 0,
+     "tay": "om-sach"
+    }
+   ],
+   "cam": [
+    [
+     "tay-nai",
+     "leftHand",
+     {
+      "pos": [
+       -0.05,
+       0.02,
+       0.08
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ct"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "blink": 0.5
+     }
+    ],
+    [
+     1.0,
+     {
+      "blink": 0
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -60,
+    "xa": 1.8,
+    "cao": 0.1
+   },
+   "nhin": {
+    "nv": "ct",
+    "bo": "dau"
+   },
+   "fov": 42,
+   "lac": 0.3
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ct",
+   "nv": "ct",
+   "at": 0.4,
+   "text": "Đại trạch họ Vương ở huyện thành — ông nội cháu ngày xưa giàu nhất vùng. Ông mất, bác Cả nắm hết gia sản; cha cháu… bị gạt ra ngoài."
+  },
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "text": "Thảo nào cha chẳng bao giờ nhắc tới họ hàng."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "de",
+    0.1
+   ]
+  ],
+  "sfx": [
+   [
+    "vo-ngua",
+    0,
+    0.3,
+    9
+   ],
+   [
+    "banh-xe",
+    0,
+    0.25,
+    9
+   ]
+  ],
+  "nhac": "em",
+  "nhac_to": 0.3
+ },
+ "ma": "s07b"
+}

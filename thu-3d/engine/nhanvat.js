@@ -40,13 +40,14 @@ export const TAM = {
   'hoang-y-de-tu': { goc: 'seed', cloth: [0.75, 0.62, 0.22], hair: [0.12, 0.1, 0.1], scale: 1.05, trim: [0.5, 0.4, 0.1] },
   'truong-ho': { goc: 'seed', cloth: [0.5, 0.5, 0.5], hair: [0.12, 0.1, 0.1], scale: 0.98, trim: [0.35, 0.35, 0.35] },
   'ky-danh-de-tu': { goc: 'seed', cloth: [0.5, 0.5, 0.5], hair: [0.12, 0.12, 0.12], scale: 1.05, trim: [0.35, 0.35, 0.35] },
+  'thay-do': { goc: 'seed', cloth: [0.3, 0.32, 0.4], hair: [0.6, 0.58, 0.55], scale: 1.02, trim: [0.2, 0.2, 0.25] },
   'dan-lang-1': { goc: 'seed', cloth: [0.45, 0.38, 0.3], hair: [0.15, 0.14, 0.14], scale: 1.08 },
   'dan-lang-2': { goc: 'twist', cloth: [0.55, 0.45, 0.35], bottom: [0.3, 0.26, 0.22], hair: [0.15, 0.12, 0.1], scale: 1.0 },
   'dan-lang-3': { goc: 'seed', cloth: [0.3, 0.36, 0.3], hair: [0.2, 0.18, 0.16], scale: 1.1 },
   'dan-lang-4': { goc: 'twist', cloth: [0.62, 0.42, 0.38], bottom: [0.28, 0.24, 0.24], hair: [0.1, 0.09, 0.09], scale: 0.98 },
 };
 // vai quần chúng chưa có .vrm riêng: mượn mẫu VRoid cùng loại của Mac (theo thứ tự ưu tiên)
-const MUON = { 'dan-lang-3': ['dan-lang-1'], 'dan-lang-4': ['dan-lang-2'], 'thi-sinh-1': ['dan-lang-1'], 'thi-sinh-2': ['dan-lang-2'], 'thi-sinh-3': ['dan-lang-2'], 'thi-sinh-4': ['dan-lang-1'],
+const MUON = { 'thay-do': ['ngu-thuc'], 'dan-lang-3': ['dan-lang-1'], 'dan-lang-4': ['dan-lang-2'], 'thi-sinh-1': ['dan-lang-1'], 'thi-sinh-2': ['dan-lang-2'], 'thi-sinh-3': ['dan-lang-2'], 'thi-sinh-4': ['dan-lang-1'],
   'ky-danh-de-tu': ['truong-ho', 'dan-lang-1'], 'nu-quyen-1': ['nu-quyen', 'dan-lang-2'], 'nu-quyen-2': ['nu-quyen', 'dan-lang-2'], 'nu-quyen-3': ['nu-quyen', 'dan-lang-2'], 'tam-thuc': ['dan-lang-1'], 'chu-sau': ['dan-lang-1'], 'nu-de-tu': ['de-tu-hnp'], 'thanh-nien-kiem-linh-cac': ['de-tu-hnp'], 'hoang-y-de-tu': ['hoang-thu-lang', 'dan-lang-1'] };
 const GOC = { seed: '/tai-ve/Seed-san.vrm', twist: '/tai-ve/VRM1_Constraint_Twist_Sample.vrm' };
 const HIDE = /arm_mat|arm_plastic|armgear|backpack|robo_face|green_emit|anim_logo|glass/;

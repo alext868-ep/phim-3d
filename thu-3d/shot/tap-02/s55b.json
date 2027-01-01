@@ -1,0 +1,102 @@
+{
+ "dai": 6.0,
+ "boicanh": "bai-khao-hach",
+ "gio": "sang",
+ "nv": {
+  "a": {
+   "ma": "thi-sinh-1",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      12.6,
+      -11.0
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      30,
+      30,
+      -60
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.5
+   }
+  },
+  "b": {
+   "ma": "thi-sinh-2",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      13.2,
+      -10.4
+     ],
+     "huong": -150,
+     "tay": "nam-tay"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:a"
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.3,
+    "angry": 0.2
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    11.5,
+    -10.5
+   ],
+   "n": 14,
+   "r": 2.2,
+   "huong": -140
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    10.6,
+    1.5,
+    -8.4
+   ],
+   "nhin": [
+    13.0,
+    1.3,
+    -10.8
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dl2",
+   "nv": "a",
+   "at": 0.3,
+   "to": 1.3,
+   "text": "Ba ngày… leo tới đỉnh mây kia sao nổi?"
+  },
+  {
+   "vai": "dl2",
+   "nv": "b",
+   "to": 1.3,
+   "text": "Không leo thì về nhà. Mày chọn đi."
+  }
+ ],
+ "ma": "s55b"
+}
