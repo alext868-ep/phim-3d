@@ -19,6 +19,7 @@ description: Quy trình DUY NHẤT làm phim Tiên Nghịch 3D toon (three.js + 
 - Nội dung: `00-tom-tat-chuong.md`, `02-tap01-kich-ban.md` (mạch truyện + thoại đã duyệt), `SO-TAY-DAO-DIEN.md` (luật máy quay/dàn cảnh/diễn xuất — áp dụng cho 3D), `DAN-CANH-TAP01.md`, `02-tap01-kich-ban-ky-thuat.md` (viết cho 2D; lấy ý dàn cảnh/thoại, bỏ phần kỹ thuật 2D).
 
 ## Luật làm việc
+0. **MÁY CHỦ WINDOWS KHÔNG RENDER** (chủ dự án 01/01/2027: render làm máy đơ, gọi điều phối trên Telegram không trả lời được). Render, ghép video, trộn âm = việc của Mac. Máy chủ chỉ làm việc tốn token: viết shot/kịch bản/engine/tài liệu, giọng edge-tts. Cần xem thử thì tối đa vài khung 640x360, chạy ưu tiên thấp (`start /low` hoặc `Start-Process -Priority BelowNormal`/ đặt PriorityClass Idle), không song song.
 1. **Máy quay mặc định đứng yên**; chỉ chuyển động khi có lý do. Đổi nhịp bằng cắt cỡ cảnh/góc, không zoom/lia vô nghĩa. Nhân vật luôn có nhịp sống (thở, chớp mắt), người nghe phải phản ứng.
 2. **Tiên hiệp đúng chất** khi đánh: pháp quyết, phi kiếm, kiếm quang, linh lực toả màu, pháp trận, đạp không, tàn ảnh, linh áp làm áo tóc bay — không đấm đá võ thường.
 3. **Làm đến đâu dựng đến đó**: cảnh cần gì mới làm; tái dùng code/hành động/hiệu ứng đã có trước khi viết mới. Hướng đối tượng: NhanVat / HanhDong / BoiCanh / MayQuay / HieuUng dùng lại được; sửa cảnh = sửa mô tả cảnh, không viết lại code.
