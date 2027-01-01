@@ -1,0 +1,78 @@
+{
+ "dai": 2.6,
+ "boicanh": "trong-nha",
+ "gio": "sang-suong",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#c8ccd4"
+ },
+ "nv": {
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.5,
+      -1.5
+     ],
+     "huong": 30,
+     "tay": "buong"
+    }
+   ],
+   "gat": [
+    [
+     0.3,
+     -0.12
+    ],
+    [
+     0.6,
+     0.12
+    ],
+    [
+     0.9,
+     -0.12
+    ],
+    [
+     1.2,
+     0.12
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "surprised": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "th",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "th",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "th",
+   "nv": "th",
+   "at": 0.3,
+   "text": "Thôi thôi, tôi không nói đâu! Trả lời sai một câu là ăn mắng."
+  }
+ ],
+ "ma": "s04"
+}

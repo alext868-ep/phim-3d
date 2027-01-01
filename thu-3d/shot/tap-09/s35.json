@@ -1,0 +1,72 @@
+{
+ "dai": 3.2,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#f0e0b0"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      2.0,
+      1.4
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.05,
+       1.7,
+       0.05
+      ],
+      "fingR": "relax"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ton"
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.85,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.2,
+   "text": "Trưởng lão, hồ lô này có gì không ổn ạ? Lúc gánh nước con thấy nó trôi từ thượng nguồn xuống, thấy đẹp nên vớt lên."
+  }
+ ],
+ "ma": "s35"
+}

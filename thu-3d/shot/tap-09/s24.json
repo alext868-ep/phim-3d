@@ -1,0 +1,64 @@
+{
+ "dai": 2.4,
+ "boicanh": "vuon-thuoc",
+ "gio": "sang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.6,
+      4.1
+     ],
+     "huong": 104,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ton"
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.5,
+    "sad": 0.3
+   },
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.3,
+   "text": "Như bị nhìn thấu… cả trong lẫn ngoài.",
+   "nghi": true
+  }
+ ],
+ "ma": "s24"
+}

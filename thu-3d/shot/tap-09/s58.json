@@ -1,0 +1,54 @@
+{
+ "dai": 4.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.9,
+      -1.2
+     ],
+     "cao": 0.48,
+     "huong": 90
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 40,
+    "xa": 1.4,
+    "cao": 0.2
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 36
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.3,
+   "text": "Hít vào dài — thở ra chỉ bằng một phần ba. 'Nhất trường đoản tam'. Lần đầu linh khí vào người, sẽ thấy như kiến bò."
+  }
+ ],
+ "ma": "s58"
+}

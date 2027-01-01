@@ -80,3 +80,40 @@ export function toLinhKhi(k, ctx, o) {
       k.FX.emit(p, 0.03, [0.65, 1, 0.8], 0.45 * Math.sin(Math.PI * ph)); }
     for (let i = 0; i < 24; i++) { const b = dich[i % 2]; k.FX.emit(b.clone().add(V((hash(i, 7) - 0.5) * 0.18 + Math.sin(t * 6 + i) * 0.02, (hash(i, 8) - 0.5) * 0.1, (hash(i, 9) - 0.5) * 0.18)), 0.012, [0.8, 1, 0.85], 0.9 * (0.5 + 0.5 * Math.sin(t * 9 + i))); } });
 }
+// khối nội công (ch.19): tơ sáng từ các khối linh thạch chảy vào người, đốm linh khí xanh xoáy tụ thành cầu ở bụng; tới o.vo trọc khí xám bùng ra phá tan: o {nv, tu, den, vo, da:[[x,y,z],...]}
+export function noiCong(k, ctx, o) {
+  const DA = (o.da || []).map(V3);
+  k.capNhat.push(t => { if (t < (o.tu ?? 0) || t > (o.den ?? 1e9)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const b = nv.diem('hong').add(V(0, 0.12, 0)).addScaledVector(V(0, 0, 1).applyQuaternion(nv.root.getWorldQuaternion(new THREE.Quaternion())), 0.08);
+    const vo = o.vo ?? 1e9, d = t - (o.tu ?? 0); const truoc = t < vo;
+    if (truoc) { for (const A of DA) for (let i = 0; i < 18; i++) { const ph = (t * 0.6 + i / 18) % 1; const p = A.clone().lerp(b, ph); p.y += Math.sin(ph * Math.PI) * 0.25; k.FX.emit(p, 0.035, [1, 1, 0.95], 0.7 * Math.sin(Math.PI * ph)); }
+      const R = Math.min(0.11, 0.02 + d * 0.025); for (let i = 0; i < 40; i++) { const a = hash(i, 1) * 6.283 + t * (2 + hash(i, 2) * 3), e = (hash(i, 3) - 0.5) * 2; const r = R * (0.6 + 0.6 * hash(i, 4)) + 0.25 * Math.max(0, 1 - d * 0.5) * hash(i, 5);
+        k.FX.emit(b.clone().add(V(Math.cos(a) * r, e * r * 0.6, Math.sin(a) * r)), 0.03, [0.45, 1, 0.6], 0.85); }
+      k.FX.emit(b, R * 2.4, [0.5, 1, 0.65], 0.35); }
+    else { const dv = t - vo; if (dv < 1.2) for (let i = 0; i < 60; i++) { const a = hash(i, 6) * 6.283, e = (hash(i, 7) - 0.5) * 2; const r = dv * (0.6 + hash(i, 8)); k.DUST.emit(b.clone().add(V(Math.cos(a) * r, e * r * 0.5, Math.sin(a) * r)), 0.15 + dv * 0.4, [0.35, 0.34, 0.33], 0.55 * (1 - dv / 1.2)); if (i < 30) k.FX.emit(b.clone().add(V(Math.cos(a) * r * 1.3, e * r, Math.sin(a) * r * 1.3)), 0.03, [0.45, 1, 0.6], 0.8 * (1 - dv / 1.2)); } } });
+}
+// linh dịch xanh biếc trong bát (ch.21): mặt dịch phát sáng, hương xanh uốn lên; từ o.hut hương bị hút ngược xuống châu: o {vi, tu, den, hut, muc (0..1 mực còn)}
+export function linhDich(k, o) {
+  const C = V3(o.vi); const dia = new THREE.Mesh(new THREE.CircleGeometry(o.r ?? 0.075, 24), new THREE.MeshBasicMaterial({ color: 0x48e890, transparent: true, opacity: 0.85 })); dia.rotation.x = -Math.PI / 2; dia.position.copy(C).add(V(0, 0.02 * (o.muc ?? 1), 0)); dia.visible = false; k.scene.add(dia); // mặt linh dịch xanh biếc
+  k.capNhat.push(t => { dia.visible = t >= (o.tu ?? 0) && t <= (o.den ?? 1e9); if (!dia.visible) return; const mat = C.clone().add(V(0, 0.02 * (o.muc ?? 1), 0)); dia.material.opacity = 0.7 + 0.15 * Math.sin(t * 3);
+    for (let i = 0; i < 16; i++) { const a = i / 16 * 6.283; k.FX.emit(mat.clone().add(V(Math.cos(a) * 0.07, 0, Math.sin(a) * 0.07)), 0.05, [0.35, 1, 0.7], 0.5); }
+    k.FX.emit(mat, 0.22, [0.3, 1, 0.65], 0.35);
+    const hut = o.hut != null && t >= o.hut; for (let i = 0; i < 24; i++) { const ph = (t * 0.3 + hash(i, 1)) % 1; const u = hut ? 1 - ph : ph; const p = mat.clone().add(V(Math.sin(u * 7 + i) * 0.08 * u, u * 0.7, Math.cos(u * 5 + i) * 0.08 * u));
+      k.FX.emit(p, 0.03 + u * 0.05, [0.55, 1, 0.75], 0.5 * (1 - u) * (hut ? 1.2 : 1)); } });
+}
+// tán công (ch.22): tơ sáng xanh lục thoát ra từ khắp người, uốn cong chảy về châu (o.dich); từ o.xam thoát khói xám đục bay lên tan: o {nv, dich, tu, den, xam}
+export function tanCong(k, ctx, o) {
+  const B = V3(o.dich); const BO = ['head', 'chest', 'hips', 'leftUpperArm', 'rightUpperArm', 'leftLowerArm', 'rightLowerArm', 'leftUpperLeg', 'rightUpperLeg'];
+  k.capNhat.push(t => { if (t < (o.tu ?? 0) || t > (o.den ?? 1e9)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const xam = o.xam != null && t >= o.xam;
+    for (let j = 0; j < BO.length; j++) { const bn = nv.vrm.humanoid.getNormalizedBoneNode(BO[j]); if (!bn) continue; const A = bn.getWorldPosition(V());
+      for (let i = 0; i < (xam ? 6 : 10); i++) { const ph = (t * (xam ? 0.35 : 0.55) + hash(i, j + 1)) % 1; const lech = V((hash(i, j + 2) - 0.5) * 0.18, (hash(i, j + 3) - 0.5) * 0.18, (hash(i, j + 4) - 0.5) * 0.18);
+        if (!xam) { const p = A.clone().add(lech).lerp(B, ph * ph); p.y += Math.sin(ph * Math.PI) * 0.15; k.FX.emit(p, 0.025, [0.4, 1, 0.55], 0.75 * Math.sin(Math.PI * Math.min(1, ph * 1.2))); }
+        else { const p = A.clone().add(lech).add(V(Math.sin(ph * 5 + i) * 0.1 * ph, ph * 0.9, Math.cos(ph * 4 + j) * 0.1 * ph)); k.DUST.emit(p, 0.08 + ph * 0.22, [0.42, 0.41, 0.4], 0.45 * (1 - ph)); } } }
+    if (!xam) k.FX.emit(B, 0.18, [0.45, 1, 0.6], 0.5 + 0.2 * Math.sin(t * 9)); });
+}
+// gân xanh nổi (ch.22): đốm sáng xanh giật theo nhịp tim dọc tay/ cổ/ thái dương: o {nv, tu, den}
+export function ganXanh(k, ctx, o) {
+  const BO = [['leftUpperArm', 'leftLowerArm'], ['leftLowerArm', 'leftHand'], ['rightUpperArm', 'rightLowerArm'], ['rightLowerArm', 'rightHand'], ['neck', 'head']];
+  k.capNhat.push(t => { if (t < (o.tu ?? 0) || t > (o.den ?? 1e9)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const nhip = 0.55 + 0.45 * Math.pow(Math.max(0, Math.sin(t * 2 * Math.PI * 2.2)), 3);
+    for (const [a, b] of BO) { const A = nv.vrm.humanoid.getNormalizedBoneNode(a), Bn = nv.vrm.humanoid.getNormalizedBoneNode(b); if (!A || !Bn) continue; const pa = A.getWorldPosition(V()), pb = Bn.getWorldPosition(V());
+      for (let i = 0; i < 12; i++) { const u = i / 11; const p = pa.clone().lerp(pb, u).add(V(Math.sin(u * 17 + a.length) * 0.02, Math.cos(u * 13) * 0.015, Math.sin(u * 11 + 1) * 0.02)); k.FX.emit(p, 0.016 * nhip + 0.006, [0.3, 0.75, 0.45], 0.8 * nhip); } } });
+}

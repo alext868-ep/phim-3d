@@ -1,0 +1,65 @@
+{
+ "dai": 2.4,
+ "boicanh": "chinh-vien",
+ "gio": "sang",
+ "nv": {
+  "by": {
+   "ma": "bach-y-de-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      9.6
+     ],
+     "huong": 180,
+     "tay": "sau"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      9.6
+     ],
+     "huong": 0,
+     "tay": "sau",
+     "t0": 1.4,
+     "tu_huong": 180
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.4,
+    "angry": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "by",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "by",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "ma": "s21"
+}

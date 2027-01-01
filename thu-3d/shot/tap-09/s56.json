@@ -1,0 +1,64 @@
+{
+ "dai": 2.2,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      3.0
+     ],
+     "huong": -100,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -5,
+      1.2,
+      3.8
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.7
+   },
+   "khong_chop": true,
+   "cam": [
+    [
+     "tui",
+     "rightHand"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "ma": "s56"
+}

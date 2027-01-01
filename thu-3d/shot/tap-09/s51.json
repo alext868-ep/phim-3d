@@ -1,0 +1,93 @@
+{
+ "dai": 3.8,
+ "boicanh": "chinh-vien",
+ "gio": "sang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      0,
+      9.4
+     ],
+     "den": [
+      -2.6,
+      4.2
+     ],
+     "t0": 0,
+     "t1": 3.8
+    }
+   ],
+   "cam": [
+    [
+     "tay-nai",
+     "leftHand",
+     {
+      "pos": [
+       0.02,
+       0.1,
+       0.0
+      ]
+     }
+    ]
+   ]
+  },
+  "by": {
+   "ma": "bach-y-de-tu",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -4.6,
+      2.1
+     ],
+     "cao": 2.48,
+     "huong": 60
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.5,
+    "happy": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.5,
+    1.7,
+    8
+   ],
+   "nhin": [
+    -3,
+    1.8,
+    2.5
+   ],
+   "fov": 48
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "by",
+   "nv": "by",
+   "at": 0.6,
+   "text": "Sư phụ rác nhận đệ tử rác — đúng là xứng đôi.",
+   "to": 0.7
+  },
+  {
+   "vai": "dan",
+   "at": 2.4,
+   "text": "Chưởng môn đã ban tin: Tôn sư thúc nhận Vương Lâm làm đệ tử."
+  }
+ ],
+ "ma": "s51"
+}

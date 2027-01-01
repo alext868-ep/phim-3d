@@ -183,3 +183,13 @@ BOICANH['nha-vuong'] = (k, o) => {
   const qua = [0x8a5a3a, 0xb04030, 0xd8b050, 0x6a8a9a, 0xc8a070]; for (let i = 0; i < 12; i++) { const x = 4.2 + (i % 4) * 0.45, z = -2.2 + Math.floor(i / 4) * 0.45, y = (i % 3) * 0.18; mesh(i % 3 ? new THREE.BoxGeometry(0.36, 0.2, 0.3) : new THREE.CylinderGeometry(0.15, 0.13, 0.32, 10), toon(qua[i % 5]), s, [x, 0.12 + y * 0.5, z], { outline: 0.004 }); }
   return r;
 };
+
+// giàn hồ lô dại (ch.18): mấy cây tre đổ gác chéo, dây leo, quả hồ lô treo lủng lẳng: đặt bằng hu {loai:'gian-ho-lo', vi:[x,0,z], huong}
+export function gianHoLo(k, o) {
+  const s = k.scene; const g = new THREE.Group(); g.position.set(...o.vi); g.rotation.y = (o.huong || 0) * Math.PI / 180; s.add(g); const tre = toon(0x8a9a4a), la = toon(0x4f7a2c, null, { side: THREE.DoubleSide }), v = toon(0xb8a050);
+  for (const [x, r] of [[-1.2, 0.25], [0, -0.2], [1.2, 0.3]]) box(g, 0.06, 2.2, 0.06, tre, [x, 1.1, 0], { rot: [0, 0, r * 0.3], outline: 0.004 });
+  box(g, 3.0, 0.06, 0.06, tre, [0, 2.0, 0], { outline: 0.004 }); box(g, 3.0, 0.05, 0.05, tre, [0, 1.5, 0.05], { outline: 0.004 });
+  for (let i = 0; i < 30; i++) { const l = mesh(new THREE.PlaneGeometry(0.22, 0.18), la, g, [-1.4 + hash(i, 1) * 2.8, 1.3 + hash(i, 2) * 0.9, (hash(i, 3) - 0.5) * 0.3], { cast: false, outline: false }); l.rotation.set(hash(i, 4) * 3, hash(i, 5) * 3, 0); }
+  for (let i = 0; i < 7; i++) { const x = -1.2 + i * 0.4, y = 1.75 - hash(i, 6) * 0.25; box(g, 0.008, 0.2, 0.008, tre, [x, y + 0.1, 0.05], { outline: false }); mesh(new THREE.SphereGeometry(0.08, 10, 8), v, g, [x, y - 0.05, 0.05], { outline: 0.003 }); mesh(new THREE.SphereGeometry(0.055, 10, 8), v, g, [x, y + 0.06, 0.05], { outline: 0.003 }); }
+  return g;
+}

@@ -1,0 +1,83 @@
+{
+ "dai": 3.2,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.9,
+      -1.2
+     ],
+     "cao": 0.48,
+     "huong": 90
+    }
+   ],
+   "bieucam": [
+    [
+     1.0,
+     {
+      "sad": 0.6,
+      "aa": 0.4
+     }
+    ],
+    [
+     2.2,
+     {
+      "angry": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 40,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 1.0,
+   "text": "Chẳng thấy gì cả… Nội môn toàn người linh căn đầy đủ — sách này viết cho họ. Không sao. Thử tiếp.",
+   "nghi": true
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "tach",
+    0.8,
+    0.2
+   ]
+  ]
+ },
+ "ma": "s59"
+}

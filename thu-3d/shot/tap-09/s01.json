@@ -1,0 +1,79 @@
+{
+ "dai": 3.2,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#2a3048"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.4,
+      1.4
+     ],
+     "huong": -20,
+     "p": {
+      "handR": [
+       -0.1,
+       1.5,
+       0.4
+      ],
+      "fingR": "cam"
+     }
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "hut-nuoc",
+   "vi": [
+    0.35,
+    1.45,
+    1.75
+   ],
+   "tu": 0,
+   "den": 3.2
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.9,
+    1.7,
+    2.4
+   ],
+   "nhin": [
+    0.4,
+    1.1,
+    0.2
+   ],
+   "fov": 52
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.2
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.2,
+   "text": "Đêm giông, hạt châu hút cạn nước cả căn phòng — suýt làm Trương Hổ chết cóng. Còn ở Chính Viện, một trưởng lão đang tìm Vương Lâm."
+  }
+ ],
+ "ma": "s01"
+}

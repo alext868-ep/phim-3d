@@ -1,0 +1,93 @@
+{
+ "dai": 5.2,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#f0e0b0"
+ },
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -0.5,
+      -0.1
+     ],
+     "huong": 60,
+     "p": {
+      "handR": [
+       -0.05,
+       1.2,
+       0.35
+      ],
+      "handL": [
+       0.05,
+       1.15,
+       0.33
+      ],
+      "fingR": "cam",
+      "fingL": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "ho-lo",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.02
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.5,
+    "happy": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.85,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "at": 0.2,
+   "text": "Linh khí trong hồ lô này dồi dào vô cùng. Phàm nhân uống không hấp thu được, chỉ thấy khoẻ — điểm này nó không nói dối. Đem luyện đan… chắc chắn tốt. Cỏ héo — chắc cũng vì thứ này.",
+   "nghi": true
+  }
+ ],
+ "ma": "s36"
+}

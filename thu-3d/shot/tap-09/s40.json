@@ -1,0 +1,100 @@
+{
+ "dai": 4.6,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#f0e0b0"
+ },
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.4,
+      0.5
+     ],
+     "huong": 60,
+     "p": {
+      "handR": [
+       0.1,
+       1.45,
+       0.55
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "ho-lo",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.02
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.8,
+    "happy": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      1.4
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ton"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.4,
+    1.5,
+    -0.6
+   ],
+   "nhin": [
+    1.0,
+    1.3,
+    0.9
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "at": 0.2,
+   "text": "Còn giả ngốc! Ta hỏi cái hồ lô! Cuống nó rõ ràng mới bị bẻ — ngươi bảo vớt ở suối? Ta cho ngươi cơ hội cuối cùng: nói ra lấy nó ở đâu. Bằng không — hôm nay ta đuổi ngươi khỏi Hằng Nhạc!"
+  }
+ ],
+ "ma": "s40"
+}

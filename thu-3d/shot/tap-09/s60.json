@@ -1,0 +1,52 @@
+{
+ "dai": 2.6,
+ "boicanh": "trong-nha",
+ "gio": "chang-vang",
+ "bc": {
+  "cuaSang": "#f0d8a8"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.9,
+      -1.2
+     ],
+     "cao": 0.48,
+     "huong": 90
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.4,
+    1.5,
+    1.0
+   ],
+   "nhin": [
+    0.2,
+    1.2,
+    -1.0
+   ],
+   "fov": 46
+  }
+ ],
+ "chu": [
+  {
+   "text": "Sáng hôm sau",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 2.6
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.4
+ },
+ "ma": "s60"
+}

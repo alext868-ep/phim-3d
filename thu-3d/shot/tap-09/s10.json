@@ -1,0 +1,108 @@
+{
+ "dai": 4.2,
+ "boicanh": "hnp-khu",
+ "gio": "may-xam",
+ "nv": {
+  "luu": {
+   "ma": "hoang-thu-lang",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -5.9,
+      -1.0
+     ],
+     "den": [
+      -5.8,
+      -0.4
+     ],
+     "t0": 0,
+     "t1": 0.5,
+     "chuky": 0.5
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -5.8,
+      -0.4
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.1,
+       1.0,
+       0.35
+      ],
+      "handL": [
+       0.1,
+       1.0,
+       0.35
+      ],
+      "fingL": "cam",
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "thung",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 1
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.7,
+      0.2
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:luu"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4.0,
+    1.5,
+    0.6
+   ],
+   "nhin": [
+    -5.8,
+    1.2,
+    -0.2
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "luu",
+   "nv": "luu",
+   "at": 0.6,
+   "text": "Ôi, chẳng phải Vương sư đệ đây sao! Cha mẹ ở nhà khoẻ cả chứ? Mấy hôm đệ đi, sư huynh nhớ đệ lắm đấy!"
+  }
+ ],
+ "ma": "s10"
+}

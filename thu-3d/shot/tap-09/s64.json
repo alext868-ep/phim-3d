@@ -1,0 +1,104 @@
+{
+ "dai": 2.6,
+ "boicanh": "vuon-thuoc",
+ "gio": "sang-suong",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      1.0,
+      -0.6
+     ],
+     "huong": 200
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      1.2,
+      -0.2
+     ],
+     "huong": 200,
+     "tay": "buong",
+     "t0": 1.4
+    }
+   ],
+   "bieucam": [
+    [
+     0.3,
+     {
+      "surprised": 0.6
+     }
+    ]
+   ]
+  },
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.3,
+      -4.2
+     ],
+     "huong": -40,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.9,
+    "aa": 0.5
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "to-linh-khi",
+   "nv": "vl",
+   "tu": 0,
+   "den": 0.3,
+   "tu_vung": [
+    -3,
+    4,
+    -4,
+    2
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.2,
+    1.5,
+    2.6
+   ],
+   "nhin": [
+    2.4,
+    1.1,
+    -2.4
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    0.3,
+    0.1
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "at": 0.2,
+   "text": "Vương Lâm! Làm gì đấy? Ra ngay!",
+   "to": 1.2
+  }
+ ],
+ "ma": "s64"
+}

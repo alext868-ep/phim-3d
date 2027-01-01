@@ -100,7 +100,7 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 ## Kịch bản chương 11–50 (phiên kịch bản)
 - Tập 07: MAC ĐÃ RENDER XONG (nháp + nét) — 56 shot, ~314 s (giọng xong). `node dung_tap.mjs tap-07 --song 3 --w 854 --h 480`. Nhân vật tạm: ton-dai-tru (mượn ly-truong-lao nhuộm đen-xanh rêu), bach-y-de-tu (mượn thanh-nien-kiem-linh-cac) — xem CHO-NHAN-VAT.md.
 - Tập 08: **SẴN ĐỂ MAC RENDER (nháp)** — 58 shot, ~297 s (giọng xong). `node dung_tap.mjs tap-08 --song 3 --w 854 --h 480`. Mới: chạy bằng phù (chân loé trắng, tàn ảnh), bầy sói, chợ huyện, nhà mừng thọ (băng 壽), đêm dị biến (nước bay lơ lửng hút vào châu).
-- Tập 09: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-09.md, chương 15–17 "Sư phụ")
+- Tập 09: **SẴN ĐỂ MAC RENDER (nháp)** — 68 shot, ~451 s (giọng xong). `node dung_tap.mjs tap-09 --song 3 --w 854 --h 480`. Mới: mưa bị châu hút, nhìn xuyên thấu, bay mây bảy màu, đấu trí tra hỏi, linh áp, cấm chế nghiền đá, tơ linh khí "kiến bò".
 - Tập 10: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-10.md, chương 18–20 "Hồ lô") · **hết lô chương 11–20**
 - Tập 11: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-11.md, chương 21–22 "Đoạt Linh")
 - Tập 12: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-12.md, chương 23–24 "Mười mây")

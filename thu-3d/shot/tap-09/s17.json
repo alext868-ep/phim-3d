@@ -1,0 +1,135 @@
+{
+ "dai": 4.2,
+ "boicanh": "hnp-khu",
+ "gio": "may-xam",
+ "nv": {
+  "luu": {
+   "ma": "hoang-thu-lang",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -5.8,
+      -0.4
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.08,
+       1.2,
+       0.2
+      ],
+      "fingR": "cam"
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -5.8,
+      -0.4
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       0.05,
+       1.1,
+       0.5
+      ],
+      "fingR": "cam"
+     },
+     "t0": 0.8
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.6,
+    "sad": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.7,
+      0.2
+     ],
+     "huong": 0,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -5.7,
+      0.2
+     ],
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.05,
+       1.1,
+       0.45
+      ],
+      "fingR": "cam"
+     },
+     "t0": 1.2
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:luu"
+    ]
+   ],
+   "cam": [
+    [
+     "bua-vang",
+     "rightHand",
+     {
+      "rot": [
+       1.4,
+       0,
+       0
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4.0,
+    1.5,
+    0.6
+   ],
+   "nhin": [
+    -5.8,
+    1.2,
+    -0.2
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "luu",
+   "nv": "luu",
+   "at": 0.2,
+   "text": "Sư đệ, vừa gặp đệ là ta thấy như quen từ lâu — chút quà mọn, đệ nhất định phải nhận…"
+  },
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "text": "Sư huynh có lòng, đệ xin nhận. Trưởng lão đang đợi — mai đệ lại tới hàn huyên."
+  }
+ ],
+ "ma": "s17"
+}

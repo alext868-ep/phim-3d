@@ -1,0 +1,92 @@
+{
+ "dai": 4.8,
+ "boicanh": "hnp-khu",
+ "gio": "may-xam",
+ "nv": {
+  "luu": {
+   "ma": "hoang-thu-lang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.8,
+      -0.4
+     ],
+     "huong": 200,
+     "tay": "khoanh"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -5.8,
+      -0.4
+     ],
+     "huong": 180,
+     "tay": "buong",
+     "t0": 2.6,
+     "tu_huong": 200
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -3,
+      1.5,
+      2
+     ]
+    ],
+    [
+     2.4,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.3
+     }
+    ],
+    [
+     2.4,
+     {
+      "happy": 0.5,
+      "blink": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "luu",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "luu",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "luu",
+   "nv": "luu",
+   "at": 0.2,
+   "text": "Sư đệ nói thế là khách sáo rồi! Sư huynh là loại người thế à? Hôm nay mưa — nghỉ đi. À phải rồi… mấy hôm trước Tôn trưởng lão tìm đệ đấy. Đệ về rồi thì nên tới chỗ trưởng lão báo một tiếng."
+  }
+ ],
+ "ma": "s14"
+}

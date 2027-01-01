@@ -1,0 +1,74 @@
+{
+ "dai": 4.4,
+ "boicanh": "vuon-thuoc",
+ "gio": "sang-suong",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      1.0,
+      -0.6
+     ],
+     "huong": 200
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "to-linh-khi",
+   "nv": "vl",
+   "tu": 0.3,
+   "den": 4.4,
+   "tu_vung": [
+    -3,
+    4,
+    -4,
+    2
+   ]
+  }
+ ],
+ "cham": [
+  [
+   0.8,
+   3.6,
+   0.6
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 30,
+    "xa": 1.2,
+    "cao": 0.15
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "huyen-ao",
+    0.6,
+    0.2,
+    3.4
+   ]
+  ]
+ },
+ "ma": "s62"
+}

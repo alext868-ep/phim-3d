@@ -1,0 +1,83 @@
+{
+ "dai": 3.4,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -6.2,
+      3.9
+     ],
+     "den": [
+      -3.4,
+      3.2
+     ],
+     "t0": 0,
+     "t1": 1.6,
+     "tay": "sau",
+     "chuky": 0.8
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -3.4,
+      3.2
+     ],
+     "huong": 80,
+     "tay": "sau",
+     "t0": 1.6
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.9
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "may-bay",
+   "nv": "ton",
+   "tu": 0,
+   "den": 0.6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.0,
+    1.5,
+    6.0
+   ],
+   "nhin": [
+    -4.0,
+    1.2,
+    3.4
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "at": 0.5,
+   "text": "Vừa nói chuyện này trước mặt chưởng môn đã bị sư huynh đệ mỉa cho một trận! Đợi lấy hết hồ lô, luyện đan uống, tu vi tăng vọt — xem các ngươi còn cười nổi không!",
+   "nghi": true
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "go-duc",
+    0.2,
+    0.4
+   ]
+  ]
+ },
+ "ma": "s52"
+}

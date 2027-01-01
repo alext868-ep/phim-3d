@@ -1,0 +1,75 @@
+{
+ "dai": 2.4,
+ "boicanh": "vuon-thuoc",
+ "gio": "sang-suong",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      1.0,
+      -0.6
+     ],
+     "huong": 200
+    }
+   ],
+   "bieucam": [
+    [
+     0.6,
+     {
+      "happy": 0.8,
+      "blink": 1
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "to-linh-khi",
+   "nv": "vl",
+   "tu": 0,
+   "den": 2.4,
+   "tu_vung": [
+    -3,
+    4,
+    -4,
+    2
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 15,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.8,
+   "text": "Kiến bò… là đây!",
+   "nghi": true
+  }
+ ],
+ "ma": "s63"
+}

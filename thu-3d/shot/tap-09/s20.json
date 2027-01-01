@@ -1,0 +1,82 @@
+{
+ "dai": 2.6,
+ "boicanh": "chinh-vien",
+ "gio": "sang",
+ "nv": {
+  "by": {
+   "ma": "bach-y-de-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      9.6
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      11.2
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "la-bay",
+   "n": 40,
+   "tam": [
+    -5.5,
+    4,
+    2
+   ],
+   "r": 3,
+   "toc": 3
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    3.0,
+    1.4,
+    14.5
+   ],
+   "nhin": [
+    0,
+    2.4,
+    6
+   ],
+   "fov": 48
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    0.3,
+    0.12
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "at": 0.3,
+   "to": 1.3,
+   "vong": true,
+   "text": "Mau đưa nó tới đây! Không được chậm trễ!"
+  }
+ ],
+ "ma": "s20"
+}

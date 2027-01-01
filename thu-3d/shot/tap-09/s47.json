@@ -1,0 +1,179 @@
+{
+ "dai": 3.0,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#f0e0b0"
+ },
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.15,
+      0.3
+     ],
+     "huong": 60,
+     "p": {
+      "handR": [
+       -0.05,
+       1.2,
+       0.35
+      ],
+      "fingR": "cam"
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.15,
+      0.3
+     ],
+     "huong": 60,
+     "p": {
+      "handR": [
+       -0.05,
+       1.2,
+       0.35
+      ],
+      "handL": [
+       0.25,
+       1.45,
+       0.35
+      ],
+      "fingL": "palm",
+      "fingR": "cam"
+     },
+     "t0": 0.6
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.15,
+      0.3
+     ],
+     "huong": 60,
+     "p": {
+      "handR": [
+       -0.05,
+       1.2,
+       0.35
+      ],
+      "fingR": "cam"
+     },
+     "t0": 1.8
+    }
+   ],
+   "cam": [
+    [
+     "ho-lo",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.02
+      ]
+     }
+    ]
+   ],
+   "gio_toc": [
+    [
+     0.6,
+     [
+      0,
+      2,
+      0
+     ]
+    ],
+    [
+     1.8,
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 1
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.55,
+    1.45,
+    0.55
+   ],
+   "tu": 0.6,
+   "mau": "trang",
+   "co": 0.6
+  },
+  {
+   "loai": "cuon-gio",
+   "tam": [
+    0.15,
+    0,
+    0.3
+   ],
+   "tu": 0.6,
+   "den": 1.8,
+   "r": 1.2,
+   "cao": 0.6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    0.6,
+    0.1
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 1.9,
+   "text": "Ký danh nào mà chẳng tranh nhau làm đồng tử của trưởng lão…"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "gio-manh",
+    0.6,
+    0.3,
+    1.2
+   ]
+  ]
+ },
+ "ma": "s47"
+}

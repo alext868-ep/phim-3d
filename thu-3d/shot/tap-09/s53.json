@@ -1,0 +1,129 @@
+{
+ "dai": 4.6,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.4,
+      3.2
+     ],
+     "huong": 80,
+     "tay": "sau"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -3.4,
+      3.2
+     ],
+     "huong": 80,
+     "p": {
+      "handR": [
+       -0.2,
+       1.2,
+       0.5
+      ],
+      "fingR": "palm"
+     },
+     "t0": 0.6
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      3.0
+     ],
+     "huong": -100,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.6,
+      3.0
+     ],
+     "huong": -100,
+     "p": {
+      "handL": [
+       0.05,
+       1.05,
+       0.35
+      ],
+      "handR": [
+       -0.05,
+       1.05,
+       0.35
+      ],
+      "fingL": "cam",
+      "fingR": "cam"
+     },
+     "t0": 1.0
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ton"
+    ]
+   ],
+   "cam": [
+    [
+     "tui",
+     "rightHand"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -2.4,
+    1.5,
+    5.4
+   ],
+   "nhin": [
+    -2.5,
+    1.2,
+    3.1
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "at": 0.3,
+   "text": "Vương Lâm! Từ hôm nay ngươi là đệ tử của Tôn Đại Trụ ta! Tu tiên cho tử tế, đừng làm mất danh hiệu của sư phụ! Đây là túi trữ vật — thẻ thân phận nội môn. Áo, công pháp đều ở trong."
+  }
+ ],
+ "ma": "s53",
+ "chu": [
+  {
+   "text": "Tôn Đại Trụ — sư phụ của Vương Lâm",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.5
+  }
+ ]
+}

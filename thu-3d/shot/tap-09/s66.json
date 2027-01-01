@@ -1,0 +1,70 @@
+{
+ "dai": 5.2,
+ "boicanh": "vuon-thuoc",
+ "gio": "sang-suong",
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.3,
+      -4.2
+     ],
+     "huong": -7,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      5,
+      1.6,
+      -5
+     ]
+    ],
+    [
+     1.0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.5,
+    "blink": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.85,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "at": 0.6,
+   "text": "Nhưng mà… nếu ngươi kiếm thêm được cho ta một cái hồ lô nữa — ta tuy không cho ngươi tu trong vườn, nhưng sẽ cho ngươi một khối hạ phẩm linh thạch. Có thứ đó, ngưng khí dễ hơn nhiều."
+  }
+ ],
+ "ma": "s66"
+}

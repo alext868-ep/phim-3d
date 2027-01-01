@@ -1,0 +1,139 @@
+{
+ "dai": 4.4,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#f0e0b0"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.5,
+      1.2
+     ],
+     "huong": -100,
+     "p": {
+      "spine": [
+       -0.15,
+       0,
+       0
+      ],
+      "handR": [
+       -0.2,
+       0.9,
+       0.15
+      ],
+      "handL": [
+       0.2,
+       0.9,
+       0.15
+      ],
+      "fingR": "fist",
+      "fingL": "fist"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ton"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.9,
+    "sad": 0.3
+   }
+  },
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.4,
+      0.5
+     ],
+     "huong": 60,
+     "p": {
+      "handR": [
+       -0.05,
+       1.2,
+       0.35
+      ],
+      "fingR": "cam"
+     }
+    },
+    {
+     "hd": "di",
+     "tu": [
+      0.4,
+      0.5
+     ],
+     "den": [
+      0.15,
+      0.3
+     ],
+     "t0": 2.4,
+     "t1": 2.9
+    }
+   ],
+   "cam": [
+    [
+     "ho-lo",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.02
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     2.4,
+     {
+      "surprised": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.0,
+    1.5,
+    2.9
+   ],
+   "nhin": [
+    0.9,
+    1.2,
+    0.7
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.2,
+   "text": "Con vớt được cái hồ lô khó khăn lắm — lão muốn thì cứ cầm lấy! Cuống có hay không thì liên quan gì tới con? Biết đâu ai bẻ rồi vứt xuống suối — lão hỏi con, con biết hỏi ai!"
+  }
+ ],
+ "ma": "s42"
+}

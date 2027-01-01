@@ -1,0 +1,129 @@
+{
+ "dai": 4.0,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#f0e0b0"
+ },
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -0.5,
+      -0.1
+     ],
+     "huong": 60,
+     "p": {
+      "handR": [
+       -0.05,
+       1.2,
+       0.35
+      ],
+      "fingR": "cam"
+     }
+    },
+    {
+     "hd": "di",
+     "t0": 0.6,
+     "tu": [
+      -0.5,
+      -0.1
+     ],
+     "den": [
+      0.4,
+      0.5
+     ],
+     "t1": 1.2
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.4,
+      0.5
+     ],
+     "huong": 60,
+     "p": {
+      "handR": [
+       -0.05,
+       1.2,
+       0.35
+      ],
+      "fingR": "cam"
+     },
+     "t0": 1.2
+    }
+   ],
+   "cam": [
+    [
+     "ho-lo",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.02
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.9
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      1.4
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ton"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    0.8,
+    2.2
+   ],
+   "nhin": [
+    0.2,
+    1.5,
+    0.3
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "at": 1.0,
+   "text": "Vương Lâm, ngươi to gan thật — dám lừa cả trưởng lão! Xem ra ngươi ở Hằng Nhạc chán rồi!"
+  }
+ ],
+ "ma": "s38"
+}

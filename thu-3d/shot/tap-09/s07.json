@@ -1,0 +1,90 @@
+{
+ "dai": 2.2,
+ "boicanh": "hnp-khu",
+ "gio": "may-xam",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -1,
+      0.2
+     ],
+     "den": [
+      -3,
+      0.2
+     ],
+     "t0": 0,
+     "t1": 2.2,
+     "chuky": 0.9,
+     "p": {
+      "handL": [
+       0.08,
+       1.25,
+       0.2
+      ],
+      "fingL": "cam"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl:nguc"
+    ],
+    [
+     1.0,
+     [
+      -6,
+      1.3,
+      0
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.4,
+    "sad": 0.3
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "mua",
+   "manh": 0.8
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.85,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.3,
+   "text": "Có ai thấy thì xong đời.",
+   "nghi": true
+  }
+ ],
+ "ma": "s07"
+}

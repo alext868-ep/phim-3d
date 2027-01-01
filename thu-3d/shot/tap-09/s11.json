@@ -1,0 +1,68 @@
+{
+ "dai": 3.4,
+ "boicanh": "hnp-khu",
+ "gio": "may-xam",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.7,
+      0.2
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:luu"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.2,
+   "text": "Bộ mặt này quen lắm… giống hệt họ hàng nhà ta.",
+   "nghi": true
+  },
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 2.0,
+   "text": "Cha mẹ đệ vẫn khoẻ, không dám phiền sư huynh."
+  }
+ ],
+ "ma": "s11"
+}

@@ -1,0 +1,70 @@
+{
+ "dai": 3.0,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#f0e0b0"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.5,
+      1.2
+     ],
+     "huong": 160,
+     "tay": "khoanh"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      3,
+      1.3,
+      2
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.5,
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.85,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.2,
+   "text": "Không chịu. Đồng tử là đầy tớ. Cha con mà biết con đi làm nô tài cho người ta — cha đánh chết con."
+  }
+ ],
+ "ma": "s46"
+}

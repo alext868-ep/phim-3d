@@ -1,0 +1,85 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#f0e0b0"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.5,
+      1.2
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0.4,
+      1.4,
+      3
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.5
+     }
+    ],
+    [
+     2.0,
+     {
+      "happy": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.3,
+   "text": "Lão già này lòng dạ bất chính. Nói là nhận đệ tử, thực ra muốn moi thêm hồ lô. Hồ lô à… trong núi thiếu gì. Quan trọng là — ta được làm nội môn đệ tử. Ta được tu luyện.",
+   "nghi": true
+  }
+ ],
+ "am": {
+  "nhac": "lang",
+  "nhac_to": 0.35
+ },
+ "ma": "s49"
+}

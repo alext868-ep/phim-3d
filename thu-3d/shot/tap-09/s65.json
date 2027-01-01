@@ -1,0 +1,81 @@
+{
+ "dai": 4.6,
+ "boicanh": "vuon-thuoc",
+ "gio": "sang-suong",
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.3,
+      -4.2
+     ],
+     "huong": -7,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.0,
+      -1.8
+     ],
+     "huong": 173,
+     "tay": "chap",
+     "cui": 0.3
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ton"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    7.4,
+    1.5,
+    -2.4
+   ],
+   "nhin": [
+    5.1,
+    1.2,
+    -3.0
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "at": 0.2,
+   "text": "Ngươi khéo chọn chỗ thật — vườn này linh khí đậm nhất! Ngươi hút hết linh khí, thuốc quý chết thì cái mạng nhỏ của ngươi đền cũng không đủ! Sau này cấm thổ nạp trong vườn thuốc!"
+  },
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "text": "Đệ tử không biết. Sau này không dám nữa."
+  }
+ ],
+ "ma": "s65"
+}

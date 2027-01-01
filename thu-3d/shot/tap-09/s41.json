@@ -1,0 +1,155 @@
+{
+ "dai": 6.0,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#f0e0b0"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      2.0,
+      1.4
+     ],
+     "den": [
+      1.5,
+      1.2
+     ],
+     "t0": 0.3,
+     "t1": 0.9
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.5,
+      1.2
+     ],
+     "huong": -100,
+     "p": {
+      "spine": [
+       -0.15,
+       0,
+       0
+      ],
+      "handR": [
+       -0.2,
+       0.9,
+       0.15
+      ],
+      "handL": [
+       0.2,
+       0.9,
+       0.15
+      ],
+      "fingR": "fist",
+      "fingL": "fist"
+     },
+     "t0": 0.9
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ton"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.9,
+    "sad": 0.3
+   }
+  },
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.4,
+      0.5
+     ],
+     "huong": 60,
+     "p": {
+      "handR": [
+       -0.05,
+       1.2,
+       0.35
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "ho-lo",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.02
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -35,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  },
+  {
+   "t": 2.6,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -35,
+    "xa": 1.2
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 34,
+   "den": {
+    "fov": 32
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.5,
+   "text": "Đuổi thì đuổi! Ở Hằng Nhạc ngoài gánh nước ra chẳng có gì hết! Mười chum nước, cả tuần con không được một bữa cơm — không có khoai mẹ cho thì con chết đói lâu rồi! Đây là tu tiên à — đi chịu tội thì có!"
+  }
+ ],
+ "ma": "s41"
+}

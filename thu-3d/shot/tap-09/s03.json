@@ -1,0 +1,105 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "sang-suong",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#c8ccd4"
+ },
+ "nv": {
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.5,
+      -1.5
+     ],
+     "huong": 30,
+     "p": {
+      "handR": [
+       -0.05,
+       1.1,
+       0.35
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.5
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.2,
+      1.8
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:th"
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    0.3,
+    0.66,
+    -2.0
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    1.5,
+    1.6
+   ],
+   "nhin": [
+    0.2,
+    1.0,
+    -0.2
+   ],
+   "fov": 44
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.12
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.2,
+   "text": "Tôi cũng không biết. Về tới đã thế rồi. Huynh muốn thì đi hỏi các sư huynh — nhưng lọt tới tai trưởng lão, huynh lại phải giải thích, có khi bị tra hỏi một trận."
+  }
+ ],
+ "ma": "s03"
+}

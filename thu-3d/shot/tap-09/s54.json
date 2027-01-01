@@ -1,0 +1,96 @@
+{
+ "dai": 3.4,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.6,
+      3.0
+     ],
+     "huong": -100,
+     "p": {
+      "handL": [
+       0.05,
+       1.05,
+       0.35
+      ],
+      "handR": [
+       -0.05,
+       1.05,
+       0.35
+      ],
+      "fingL": "cam",
+      "fingR": "cam"
+     }
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      3.0
+     ],
+     "huong": -100,
+     "tay": "chap",
+     "t0": 1.6,
+     "cui": 0.55
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ton"
+    ]
+   ],
+   "cam": [
+    [
+     "tui",
+     "rightHand"
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.5,
+    "happy": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.85,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 1.8,
+   "text": "Sư phụ."
+  }
+ ],
+ "am": {
+  "nhac": "lang",
+  "nhac_to": 0.3
+ },
+ "ma": "s54"
+}
