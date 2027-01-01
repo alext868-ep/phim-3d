@@ -18,3 +18,4 @@ def mac(S):
     may('s46', (0, [-4.7, 1.25, -1.5], [-6.3, 0.65, 0.75], 44))
     s['s47']['may'] = [dict(t=0, vi=dict(nv='d1', bo='dau', goc=-12, xa=1.5, cao=0.05), nhin=dict(nv='d1', bo='dau', lech=[0.25, -0.12, 0]), fov=36)]
     s['s47']['hu'] = [dict(h, tam=[7.4, 1.6]) if h['loai'] == 'dam-nguoi' else h for h in s['s47']['hu']]
+    s['s20']['nv']['tl']['hd'] = [dict(hd='di', tu=[-3.8, 0.0], den=[-1.6, 0.0], t0=0, t1=3.0, cao=0.6), dict(hd='dung', vi=[-1.6, 0.0], huong=90, tay='buong', cao=0.6, t0=3.0)]  # trước đi xuyên trong lòng đài

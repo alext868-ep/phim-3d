@@ -30,3 +30,22 @@ s22: qc0 chìm 0.30m → bù
 s24: người đang nói (lp) mất đầu khỏi khung t=3.0
 s24: người đang nói (lp) mất đầu khỏi khung t=3.5
 s24: người đang nói (lp) mất đầu khỏi khung t=4.0
+s30: tay tl che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s32: tay lp che mặt t=0.8 → engine hạ tay (sửa shot cho gọn)
+s35: tay lp che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s34: người đang nói (ad) mất đầu khỏi khung t=6.0
+s34: người đang nói (ad) mất đầu khỏi khung t=6.5
+s34: người đang nói (ad) mất đầu khỏi khung t=7.0
+s34: người đang nói (ad) mất đầu khỏi khung t=7.5
+s34: người đang nói (ad) mất đầu khỏi khung t=8.0
+s34: người đang nói (ad) mất đầu khỏi khung t=8.5
+s34: người đang nói (ad) mất đầu khỏi khung t=9.0
+s37: tay lp che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s43: tay tl che mặt t=2.2 → engine hạ tay (sửa shot cho gọn)
+s49: qc6 chìm 0.30m → bù; qc2 chìm 0.30m → bù
+s54: qc0 chìm 0.30m → bù; qc2 chìm 0.30m → bù
+s54: khung trống (không thấy nhân vật nào) t=1.5 — đang có thoại
+s54: khung trống (không thấy nhân vật nào) t=2.0 — đang có thoại
+s54: khung trống (không thấy nhân vật nào) t=2.5
+s54: khung trống (không thấy nhân vật nào) t=3.0
+s54: khung trống (không thấy nhân vật nào) t=3.5
