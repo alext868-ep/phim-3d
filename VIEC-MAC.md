@@ -16,6 +16,9 @@ node ghep_tong.mjs                        # khi đủ tap-01..06 → xuat/tien-n
 Vòng lặp: git pull → tập "SẴN ĐỂ MAC RENDER" mà chưa có `xuat/tap-NN.mp4` (hoặc CHO-NHAN-VAT ghi cần render lại) → render → tự xem vài khung → commit `xuat/tap-NN.mp4` (>90MB thì nén lại; bản ghép tổng >90MB thì KHÔNG commit, chỉ gửi bản nén) → gửi chủ dự án → ghi 1 dòng vào `xuat/TIEN-DO.md` mục "Mac". Máy chủ không còn tạo tệp khoá `xuat/dang-render-tap-*.txt`.
 Lưu ý: cả 6 tập là **bản dài 5–6 phút** (chủ dự án chốt); bản Tập 1 cũ 2'27" đã xoá — render Tập 1 mới từ đầu. Giọng do máy chủ làm sẵn (`giong/` + `giong.json`), Mac **không chạy `giong.py`**.
 
+## 👘 VẢI ÁO (chủ dự án yêu cầu 01/01/2027)
+Tà áo, vạt áo, tay áo phải cử động và rủ theo trọng lực. Khi rảnh giữa các lượt render: mở từng .vroid → cấu hình xương lắc (Bone/ lắc lư) cho tay áo, vạt áo, tà áo (trọng lực vừa, độ cứng thấp, có va chạm với đùi/tay) → xuất lại .vrm (giữ giấy phép thương mại). Chỗ vải to khó lắc đẹp thì CẮT NGẮN/ THU NHỎ vạt và tay áo. Ưu tiên nhân vật chính: vuong-lam-15t (+rach, +ao-xam), vuong-trac, cha, me, chu-tu, bac-ca. Xong nhân vật nào thì ghi vào xuat/CHO-NHAN-VAT.md để render lại shot có nhân vật đó.
+
 ## ⚡ LÀM THEO MẪU (hướng đối tượng — chủ dự án yêu cầu): nhân vật sau chỉ ~5 phút
 Không tạo từ đầu mỗi nhân vật. Làm một lần bộ MẪU GỐC, sau đó mọi nhân vật = copy mẫu + sửa vài điểm.
 1. Tạo trước các mẫu gốc (lưu `thu-3d/nhan-vat/mau/`):
