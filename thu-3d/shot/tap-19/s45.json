@@ -1,0 +1,97 @@
+{
+ "dai": 3.0,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.4,
+      3.8
+     ],
+     "huong": 90,
+     "tay": "om-quyen"
+    }
+   ]
+  },
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -1.5,
+      2.5
+     ],
+     "huong": -90
+    }
+   ],
+   "bieucam": [
+    [
+     0.6,
+     {
+      "surprised": 0.6
+     }
+    ],
+    [
+     1.4,
+     {
+      "angry": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Đệ tử Vương Lâm — bái kiến sư phụ!",
+   "to": 1.1,
+   "at": 0.1,
+   "nv": "vl"
+  },
+  {
+   "vai": "ton",
+   "text": "Vương Lâm?… À — thằng đệ tử bốn năm trước đi tập huấn… không biết thằng phế vật ấy có tiến bộ gì không.",
+   "nghi": true,
+   "nv": "ton"
+  }
+ ],
+ "ma": "s45"
+}

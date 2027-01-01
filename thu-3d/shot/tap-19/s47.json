@@ -1,0 +1,85 @@
+{
+ "dai": 3.0,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.2,
+      3.7
+     ],
+     "huong": -80,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 1,
+    "aa": 0.4
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "co": 1.0,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.6,
+      4.0
+     ],
+     "huong": 100,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ton"
+    ]
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "ton",
+   "vl"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "text": "Ngươi… tới tầng ba rồi?",
+   "at": 0.2,
+   "nv": "ton"
+  },
+  {
+   "vai": "vl",
+   "text": "Đệ tử khổ tu bốn năm trong thung lũng — may mà vào được tầng ba.",
+   "nv": "vl"
+  }
+ ],
+ "ma": "s47"
+}

@@ -1,0 +1,78 @@
+{
+ "dai": 3.4,
+ "boicanh": "hau-son",
+ "gio": "chang-vang",
+ "bc": {
+  "song": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "mu-nuoc",
+     "vi": [
+      -4.6,
+      2.0
+     ],
+     "huong": -90,
+     "chuky": 1.2
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "to-linh-khi",
+   "nv": "vl",
+   "tu": 1.4,
+   "den": 3.4,
+   "tu_vung": [
+    -5.5,
+    -5.0,
+    1.6,
+    2.4
+   ],
+   "mau": [
+    0.7,
+    1,
+    0.9
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -5.6,
+    0.9,
+    3.6
+   ],
+   "nhin": [
+    -4.8,
+    0.6,
+    2.0
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Không bằng linh tuyền… nhưng ít nhiều vẫn thêm linh khí.",
+   "nghi": true,
+   "at": 1.6,
+   "nv": "vl"
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "suoi",
+    0.35
+   ]
+  ]
+ },
+ "ma": "s13"
+}

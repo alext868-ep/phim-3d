@@ -1,0 +1,85 @@
+{
+ "dai": 4.6,
+ "boicanh": "hau-son",
+ "gio": "may-xam",
+ "bc": {
+  "song": true
+ },
+ "nv": {
+  "tc": {
+   "ma": "truong-cuong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.2,
+      2.1
+     ],
+     "huong": -90,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     2.2,
+     {
+      "happy": 0.4
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.6,
+      2.0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tc",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tc",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tc",
+   "text": "Tôn sư thúc biết chuyện này — cũng phải. Về tu luyện đi. Hai năm đã lên tầng một — xem ra sư đệ quyết tâm lắm. Tốt. Ta mong lần sau gặp — ngươi đã tầng hai.",
+   "at": 2.0,
+   "nv": "tc"
+  }
+ ],
+ "ma": "s20"
+}

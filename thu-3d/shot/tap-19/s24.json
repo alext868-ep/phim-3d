@@ -1,0 +1,61 @@
+{
+ "dai": 5.6,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {
+  "cua": 1
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      -1.2
+     ],
+     "cao": 0.45,
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.2,
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Nói rằng người tu tiên chặt trần duyên là để hết dục vọng, khỏi vướng tu luyện. Nhưng từ khi vào Hằng Nhạc, những tu sĩ ta thấy — có ai thật sự không dục vọng? Họ còn tham hơn phàm nhân gấp mấy lần.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s24"
+}

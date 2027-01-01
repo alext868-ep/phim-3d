@@ -1,0 +1,79 @@
+{
+ "dai": 3.6,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "bc": {
+  "song": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      -1.0
+     ],
+     "huong": -140,
+     "tay": "buong",
+     "p": {
+      "head": [
+       0.25,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     0.3,
+     {
+      "surprised": 0.7
+     }
+    ],
+    [
+     1.4,
+     {
+      "sad": 0.7
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Chặt đứt trần duyên…",
+   "nghi": true,
+   "at": 1.0,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s10"
+}

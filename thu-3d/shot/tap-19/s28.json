@@ -1,0 +1,80 @@
+{
+ "dai": 4.6,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "to-linh-khi",
+   "nv": "vl",
+   "tu": 0,
+   "den": 4.6,
+   "tu_vung": [
+    -5,
+    5,
+    -5,
+    5
+   ],
+   "mau": [
+    0.75,
+    0.85,
+    1
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 2.0,
+    "cao": 0.3
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 38
+  }
+ ],
+ "chu": [
+  {
+   "text": "4 năm ngoài · 25 năm trong mộng · ~28 năm tu luyện",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 4.4
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Bốn năm bên ngoài — hai mươi lăm năm trong mộng cảnh. Cộng cả trước đó, cậu thực ra đã tu luyện hai mươi bảy, hai mươi tám năm. Vẫn dừng ở tầng ba — nhưng linh khí trong người chưa từng ngừng tăng.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s28"
+}

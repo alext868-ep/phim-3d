@@ -1,0 +1,77 @@
+{
+ "dai": 4.6,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "nv": {
+  "m": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "quang-bac",
+   "nv": "m",
+   "tu": 2.2,
+   "den": 4.6
+  },
+  {
+   "loai": "kien-bo",
+   "nv": "m",
+   "tu": 0,
+   "den": 4.6,
+   "day": 2.2,
+   "mau": [
+    0.6,
+    0.8,
+    1
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "m",
+    "bo": "nguc",
+    "goc": 10,
+    "xa": 2.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "m",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 36
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.2)"
+ },
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Còn năm lên sáu — đó là biến đổi về chất của Ngưng Khí. Thân thể được linh khí cải tạo tới tiểu thành, sẽ biến đổi sâu hơn nữa — tốn linh khí khổng lồ. Vì thế thành bình cảnh.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s09"
+}

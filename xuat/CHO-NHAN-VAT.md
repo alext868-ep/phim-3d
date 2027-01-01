@@ -65,5 +65,79 @@ Nhân vật đã có .vrm: au-duong, bac-ca, bach-y-de-tu, cam-bao-lao, cha, cha
 | s55 | vuong-lam-20t-ao-do |  |
 | s56 | vuong-lam-20t-ao-do |  |
 
+## tap-20
+| shot | nhân vật tạm | ghi chú |
+|---|---|---|
+| s02b | vuong-lam-20t-ao-do |  |
+| s03 | beo-kiem-linh-cac, vuong-lam-20t-ao-do |  |
+| s04 | beo-kiem-linh-cac, vuong-lam-20t-ao-do |  |
+| s05 | beo-kiem-linh-cac, vuong-lam-20t-ao-do |  |
+| s06 | beo-kiem-linh-cac |  |
+| s07 | vuong-lam-20t-ao-do |  |
+| s08 | beo-kiem-linh-cac, vuong-lam-20t-ao-do |  |
+| s09 | beo-kiem-linh-cac, vuong-lam-20t-ao-do |  |
+| s10 | vuong-lam-20t-ao-do |  |
+| s11 | beo-kiem-linh-cac |  |
+| s12 | vuong-lam-20t-ao-do |  |
+| s13 | vuong-lam-20t-ao-do |  |
+| s14 | beo-kiem-linh-cac |  |
+| s15 | beo-kiem-linh-cac |  |
+| s16 | beo-kiem-linh-cac |  |
+| s17 | beo-kiem-linh-cac |  |
+| s18 | vuong-lam-20t-ao-do |  |
+| s19 | vuong-lam-20t-ao-do |  |
+| s21 | vuong-lam-20t-ao-do |  |
+| s22 | vuong-lam-20t-ao-do |  |
+| s23 | vuong-lam-20t-ao-do |  |
+| s24 | vuong-lam-20t-ao-do |  |
+| s25 | beo-kiem-linh-cac, vuong-lam-20t-ao-do |  |
+| s26 | vuong-lam-20t-ao-do |  |
+| s27 | vuong-lam-20t-ao-do |  |
+| s28 | vuong-lam-20t-ao-do |  |
+| s41 | vuong-lam-20t-ao-do |  |
+| s45 | vuong-lam-20t-ao-do |  |
+| s54 | vuong-lam-20t-ao-do |  |
+| s55 | vuong-lam-20t-ao-do |  |
+| s56 | vuong-lam-20t-ao-do |  |
+| s58 | vuong-lam-20t-ao-do |  |
+| s60 | vuong-lam-20t-ao-do |  |
+
+## tap-21
+| shot | nhân vật tạm | ghi chú |
+|---|---|---|
+| s03 | vuong-lam-20t-ao-do, vuong-trac-21t |  |
+| s08 | vuong-trac-21t |  |
+| s11 | vuong-lam-20t-ao-do |  |
+| s12 | vuong-lam-20t-ao-do |  |
+| s13 | vuong-lam-20t-ao-do |  |
+| s14 | vuong-lam-20t-ao-do |  |
+| s15 | vuong-lam-20t-ao-do |  |
+| s17 | vuong-lam-20t-ao-do |  |
+| s19 | vuong-lam-20t-ao-do |  |
+| s21 | vuong-lam-20t-ao-do |  |
+| s22 | vuong-lam-20t-ao-do |  |
+| s23 | vuong-lam-20t-ao-do |  |
+| s24 | vuong-trac-21t |  |
+| s25 | vuong-trac-21t |  |
+| s26 | vuong-trac-21t |  |
+| s27 | vuong-trac-21t |  |
+| s31 | vuong-lam-20t-ao-do, vuong-trac-21t |  |
+| s32 | vuong-lam-20t-ao-do |  |
+| s35 | vuong-lam-20t-ao-do |  |
+| s36 | vuong-lam-20t-ao-do |  |
+| s37 | vuong-lam-20t-ao-do |  |
+| s38 | vuong-lam-20t-ao-do |  |
+| s39 | vuong-lam-20t-ao-do |  |
+| s42 | vuong-lam-20t-ao-do |  |
+| s44 | vuong-lam-20t-ao-do |  |
+| s45 | vuong-lam-20t-ao-do |  |
+| s46 | vuong-lam-20t-ao-do |  |
+| s47 | vuong-lam-20t-ao-do |  |
+| s48 | vuong-lam-20t-ao-do |  |
+| s51 | vuong-lam-20t-ao-do |  |
+| s52 | vuong-lam-20t-ao-do |  |
+| s55 | vuong-lam-20t-ao-do |  |
+| s56 | vuong-lam-20t-ao-do |  |
+
 ## Mã nhân vật còn thiếu .vrm
-truong-cuong, vuong-lam-20t-ao-do, vuong-trac-21t
+beo-kiem-linh-cac, truong-cuong, vuong-lam-20t-ao-do, vuong-trac-21t

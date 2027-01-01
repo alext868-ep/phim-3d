@@ -1,0 +1,91 @@
+{
+ "dai": 4.0,
+ "boicanh": "hau-son",
+ "gio": "sang-suong",
+ "bc": {
+  "song": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.4,
+      2.2
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:chu"
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     2.0,
+     {
+      "surprised": 0.5
+     }
+    ],
+    [
+     3.2,
+     {
+      "relaxed": 0.4
+     }
+    ]
+   ]
+  },
+  "chu": {
+   "ma": "chu-su-ty",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.6,
+      1.4
+     ],
+     "huong": 70,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Thần thức ta quét qua — không ai nhận ra. Chu sư tỷ hai năm trước đã tầng ba… giờ vẫn tầng ba, linh khí không tăng chút nào. Người khác — tầng ba có giới hạn. Chỉ mình ta là không…",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s32"
+}

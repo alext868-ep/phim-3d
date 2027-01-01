@@ -1,0 +1,59 @@
+{
+ "dai": 3.0,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "bc": {
+  "song": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      -1.0
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.5
+   }
+  },
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.3,
+      -1.6
+     ],
+     "huong": 30,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "vl",
+   "tsh"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Trương sư huynh — có phải tầng nào đột phá cũng khó thế? Hai lên ba, ba lên bốn… đều vậy?",
+   "at": 0.2,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s04"
+}

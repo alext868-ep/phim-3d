@@ -1,0 +1,66 @@
+{
+ "dai": 3.4,
+ "boicanh": "hau-son",
+ "gio": "may-xam",
+ "bc": {
+  "song": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.6,
+      2.0
+     ],
+     "huong": 90,
+     "tay": "om-quyen",
+     "p": {
+      "spine": [
+       0.25,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.3
+   }
+  },
+  "tc": {
+   "ma": "truong-cuong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.2,
+      2.1
+     ],
+     "huong": -90,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "vl",
+   "tc"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Gia sư có dặn từ trước — nước sông ở đây giúp ích tu luyện, nên đệ chuẩn bị không ít.",
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s19"
+}

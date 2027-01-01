@@ -1,0 +1,125 @@
+{
+ "dai": 4.6,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -2.2,
+      3.7
+     ],
+     "huong": -80,
+     "p": {
+      "handR": [
+       -0.4,
+       1.2,
+       0.4
+      ],
+      "fingR": "palm"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.6,
+      4.0
+     ],
+     "huong": 100,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -3.6,
+      4.0
+     ],
+     "huong": 100,
+     "p": {
+      "handR": [
+       -0.05,
+       1.1,
+       0.4
+      ],
+      "fingR": "cam"
+     },
+     "t0": 0.6
+    }
+   ],
+   "cam": [
+    [
+     "lenh-bai",
+     "rightHand",
+     {
+      "tu": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "vat-bay",
+   "ten": "lenh-bai",
+   "duong": [
+    [
+     0.1,
+     -2.5,
+     1.3,
+     3.75
+    ],
+    [
+     0.55,
+     -3.45,
+     1.15,
+     3.95
+    ]
+   ],
+   "cung": 0.2,
+   "xoay": 6,
+   "hien": 0.1
+  }
+ ],
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "ton",
+   "vl"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "text": "Phi kiếm thì dùng dẫn lực cũng điều khiển được đôi chút. Ta cho ngươi lệnh bài này — cầm tới Kiếm Linh Các, chọn đại một thanh phi kiếm trông cho oai. Tới lúc đó đeo lên người — cho có bề thế!",
+   "at": 0.6,
+   "nv": "ton"
+  }
+ ],
+ "ma": "s54"
+}

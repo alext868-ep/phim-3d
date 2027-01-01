@@ -1,0 +1,79 @@
+{
+ "dai": 5.0,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.2,
+      3.7
+     ],
+     "huong": -80,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "co": 1.0,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.6,
+      4.0
+     ],
+     "huong": 100,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ton"
+    ]
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "ton",
+   "vl"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "text": "Thôi. Đã tới tầng ba — thì là đệ tử thật sự của Tôn Đại Trụ ta. Cả đời ta chỉ nhận mỗi mình ngươi. Từ hôm nay về đây ở. Mấy hôm nữa giao lưu với Huyền Đạo Tông — ngươi theo ta đi mở mắt. À — tầng ba rồi, luyện dẫn lực thuật chưa?",
+   "at": 0.2,
+   "nv": "ton"
+  }
+ ],
+ "ma": "s49"
+}

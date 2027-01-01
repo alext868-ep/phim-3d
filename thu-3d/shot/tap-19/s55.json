@@ -1,0 +1,94 @@
+{
+ "dai": 3.0,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "co": 1.0,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.6,
+      4.0
+     ],
+     "huong": 100,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ton"
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     0.2,
+     {
+      "surprised": 0.8,
+      "aa": 0.4
+     }
+    ],
+    [
+     1.2,
+     {
+      "blink": 1
+     }
+    ],
+    [
+     1.5,
+     {
+      "surprised": 0.7,
+      "aa": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "trong-nho",
+    1.0,
+    0.3
+   ]
+  ]
+ },
+ "ma": "s55"
+}

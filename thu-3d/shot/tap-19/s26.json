@@ -1,0 +1,87 @@
+{
+ "dai": 3.6,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {
+  "cua": 1
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      -1.2
+     ],
+     "cao": 0.45,
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.05,
+       0.85,
+       0.3
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-so",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.02
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl:tayP"
+    ]
+   ],
+   "bieucam_co": {
+    "relaxed": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Tầng ba của ta không lên được — nhưng linh khí vẫn tăng. Không vội. Củng cố tầng ba trước đã.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s26"
+}

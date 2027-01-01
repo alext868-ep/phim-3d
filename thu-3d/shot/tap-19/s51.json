@@ -1,0 +1,86 @@
+{
+ "dai": 4.6,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.2,
+      3.7
+     ],
+     "huong": -80,
+     "tay": "vuot-rau",
+     "p": {
+      "spine": [
+       -0.15,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.8
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "co": 1.0,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.6,
+      4.0
+     ],
+     "huong": 100,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ton"
+    ]
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "ton",
+   "vl"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "text": "Đương nhiên! Phép cơ bản — nói trắng ra là xem độ thuần thục. Năm xưa sư phụ ngươi luyện gần một năm trời — lâu nhất cả phái đấy! Xem đây.",
+   "at": 0.2,
+   "nv": "ton"
+  }
+ ],
+ "ma": "s51"
+}

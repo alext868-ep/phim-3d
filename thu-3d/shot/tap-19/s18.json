@@ -1,0 +1,237 @@
+{
+ "dai": 5.0,
+ "boicanh": "hau-son",
+ "gio": "may-xam",
+ "bc": {
+  "song": true
+ },
+ "nv": {
+  "tc": {
+   "ma": "truong-cuong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.2,
+      2.1
+     ],
+     "huong": -90,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -4.6,
+      0.2,
+      2.5
+     ]
+    ],
+    [
+     1.6,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.6,
+      2.0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -4.9,
+    0.0,
+    2.4
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -4.7,
+    0.0,
+    2.4
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -4.5,
+    0.0,
+    2.4
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -4.300000000000001,
+    0.0,
+    2.4
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -4.1000000000000005,
+    0.0,
+    2.4
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -3.9000000000000004,
+    0.0,
+    2.4
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -4.9,
+    0.0,
+    2.65
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -4.7,
+    0.0,
+    2.65
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -4.5,
+    0.0,
+    2.65
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -4.300000000000001,
+    0.0,
+    2.65
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -4.1000000000000005,
+    0.0,
+    2.65
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -3.9000000000000004,
+    0.0,
+    2.65
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -4.9,
+    0.0,
+    2.9
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -4.7,
+    0.0,
+    2.9
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -4.5,
+    0.0,
+    2.9
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -4.300000000000001,
+    0.0,
+    2.9
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -4.1000000000000005,
+    0.0,
+    2.9
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -3.9000000000000004,
+    0.0,
+    2.9
+   ]
+  }
+ ],
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "tc",
+   "vl"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "tc",
+   "text": "Vương sư đệ — nước sông này có linh khí, uống nhiều tốt cho tu luyện. Nhưng… ta thấy ngươi chuẩn bị nhiều hồ lô quá. Chẳng lẽ trước khi vào thung lũng, ngươi đã biết ở đây sẽ dùng tới?",
+   "at": 0.2,
+   "nv": "tc"
+  }
+ ],
+ "ma": "s18"
+}

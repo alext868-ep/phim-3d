@@ -1,0 +1,96 @@
+{
+ "dai": 4.0,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "bc": {
+  "song": true
+ },
+ "nv": {
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.3,
+      -1.6
+     ],
+     "huong": 30,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ],
+    [
+     0.8,
+     "nv:vl"
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      -1.0
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vt": {
+   "ma": "vuong-trac-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.8,
+      0.5,
+      -2.6
+     ],
+     "huong": 30,
+     "tay": "dui"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.4
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -0.8,
+    -0.15,
+    -2.6
+   ],
+   "co": 0.8
+  }
+ ],
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "tsh",
+   "vl"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Đột phá — thật ra liên quan rất lớn tới thiên tư. Có người một lần là thành, có người cần trăm lần, nghìn lần… cả đời không qua được — cũng có.",
+   "at": 0.8,
+   "nv": "tsh"
+  }
+ ],
+ "ma": "s03"
+}

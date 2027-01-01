@@ -1,0 +1,80 @@
+{
+ "dai": 3.6,
+ "boicanh": "hau-son",
+ "gio": "sang-suong",
+ "bc": {
+  "song": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.4,
+      2.2
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "blink": 1
+     }
+    ],
+    [
+     0.8,
+     {
+      "happy": 0.35
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "hao-quang",
+   "nv": "vl",
+   "tu": 0.6,
+   "den": 2.0,
+   "mau": "lam",
+   "manh": 0.4
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Không cần giấu nữa. Bốn năm ở hậu sơn linh khí dồi dào mà lên được tầng ba — giải thích được. Không ai biết — gần hai mươi năm trong mộng cảnh trước, ta đã tầng ba rồi.",
+   "nghi": true,
+   "at": 0.6,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s34"
+}

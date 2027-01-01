@@ -1,0 +1,78 @@
+{
+ "dai": 3.0,
+ "boicanh": "hau-son",
+ "gio": "chang-vang",
+ "bc": {
+  "song": true
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    1.0,
+    -2.8
+   ],
+   "n": 14,
+   "r": 1.6,
+   "huong": -10
+  }
+ ],
+ "quan_chung": 6,
+ "nv": {
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.3,
+      -1.6
+     ],
+     "huong": 30,
+     "tay": "sau"
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      -1.0
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -5,
+    2.2,
+    5
+   ],
+   "nhin": [
+    1,
+    1.0,
+    -1.5
+   ],
+   "fov": 48
+  }
+ ],
+ "hk": {
+  "toc": [
+   0,
+   3.0,
+   0.5,
+   0.5
+  ],
+  "fade_ra": 0.4
+ },
+ "ma": "s11"
+}

@@ -312,3 +312,43 @@ export function manChan(k, ctx, o) {
     for (let i = 0; i < 70; i++) { const an = hash(i, 1) * 6.283, r = 0.1 + hash(i, 2) * 0.35; const gon = Math.sin(r * 30 - t * 8) * 0.02; k.FX.emit(C.clone().add(V(Math.cos(an) * r, Math.sin(an) * r * 0.8 + gon, 0.06 + gon)), 0.035, [0.75, 0.75, 0.78], 0.5 * a); }
     for (let i = 0; i < 20; i++) { const ph = (t * 1.5 + hash(i, 3)) % 1; const an = hash(i, 4) * 6.283; k.FX.emit(C.clone().add(V(Math.cos(an) * 0.08 * (1 + ph * 3), Math.sin(an) * 0.08 * (1 + ph * 3), 0)), 0.03, [0.5, 0.75, 1], 0.6 * (1 - ph)); } });
 }
+
+// ===== chương 39–40 =====
+// rết nghìn chân trăm trượng đạp mây đen: thân nhiều đốt giáp đen bóng, chân lặp gợn sóng; o {duong: [[t, x,y,z], ...], co, dot, tu, den, nam (đáp xuống nằm im từ giây này)}
+export function retKhong(k, o) {
+  const N = o.dot ?? 48, co = o.co ?? 1, g = new THREE.Group(); k.scene.add(g); const giap = new THREE.MeshStandardMaterial({ color: 0x141418, metalness: 0.6, roughness: 0.3 }), chanM = toon(0x2a1e18), dauM = new THREE.MeshStandardMaterial({ color: 0x3a1010, metalness: 0.4, roughness: 0.4 });
+  const DOT = []; for (let i = 0; i < N; i++) { const d = new THREE.Group(); const m = new THREE.Mesh(new THREE.SphereGeometry(0.9 * co, 12, 8), i === 0 ? dauM : giap); m.scale.set(1, 0.55, 0.8); m.castShadow = true; d.add(m); const L = []; for (const sd of [-1, 1]) { const c = new THREE.Mesh(new THREE.CylinderGeometry(0.06 * co, 0.03 * co, 1.6 * co, 5), chanM); c.geometry.translate(0, -0.8 * co, 0); c.position.set(0.7 * co * sd, 0, 0); d.add(c); L.push([c, sd]); }
+    if (i === 0) for (const sd of [-1, 1]) { const r = new THREE.Mesh(new THREE.ConeGeometry(0.08 * co, 1.4 * co, 6), dauM); r.position.set(0.4 * co * sd, 0.2 * co, 0.9 * co); r.rotation.x = 1.2; d.add(r); const e = new THREE.Mesh(new THREE.SphereGeometry(0.12 * co, 8, 6), new THREE.MeshBasicMaterial({ color: 0xff3010 })); e.position.set(0.35 * co * sd, 0.3 * co, 0.6 * co); d.add(e); }
+    g.add(d); DOT.push([d, L]); }
+  const D = o.duong; const viTri = t => { let i = 0; while (i < D.length - 2 && t > D[i + 1][0]) i++; const a = D[i], b = D[i + 1] || a; const u = clamp((t - a[0]) / ((b[0] - a[0]) || 1), 0, 1); return V(lerp(a[1], b[1], u), lerp(a[2], b[2], u), lerp(a[3], b[3], u)); };
+  k.capNhat.push(t => { const on = t >= (o.tu ?? -1) && t <= (o.den ?? 1e9); g.visible = on; if (!on) return; const nam = o.nam != null && t >= o.nam;
+    for (let i = 0; i < N; i++) { const [d, L] = DOT[i]; const tt = t - i * 0.045; let p = viTri(tt); const h = viTri(tt + 0.05).sub(p); if (h.lengthSq() < 1e-6) h.set(0, 0, 1);
+      if (nam) { const P0 = viTri(o.nam); const dir = viTri(o.nam - 0.3).sub(P0); if (dir.lengthSq() < 1e-6) dir.set(1, 0, 0); dir.y = 0; dir.normalize(); p = P0.clone().addScaledVector(dir, i * 1.5 * co).add(V(0, 0.6 * co, Math.sin(i * 0.3) * 1.5 * co)); h.copy(dir).multiplyScalar(-1); }
+      else p.add(V(0, Math.sin(t * 1.5 + i * 0.25) * 0.4 * co, Math.sin(t * 2 + i * 0.35) * 0.6 * co));
+      d.position.copy(p); d.lookAt(p.clone().add(h)); for (const [c, sd] of L) { c.rotation.z = sd * (0.9 + 0.5 * Math.sin(t * 14 + i * 0.6)); c.rotation.x = 0.4 * Math.cos(t * 14 + i * 0.6); } }
+    if (!nam) { const c0 = viTri(t - N * 0.02); for (let i = 0; i < 60; i++) k.DUST.emit(c0.clone().add(V((hash(i, 1) - 0.5) * N * 1.2 * co, -2 * co - hash(i, 2) * 2 * co, (hash(i, 3) - 0.5) * 12 * co)), 6 * co, [0.12, 0.12, 0.15], 0.5); } });
+}
+// rồng tím hoá từ kiếm quang: dải hạt tím cuộn quanh bầu trời, đầu có sừng, gầm (sóng tím): o {tam:[x,y,z], r, tu, den, gam, thu (giây thu về thành kiếm tới o.ve)}
+export function rongTim(k, o) {
+  const C = V3(o.tam || [0, 30, -20]), R = o.r ?? 25;
+  k.capNhat.push(t => { if (!trong(t, o)) return; const d = t - (o.tu ?? 0); const lon = clamp(d / 1.5, 0, 1); const thu = o.thu != null ? clamp((t - o.thu) / 1.2, 0, 1) : 0; const dau = t * 0.5;
+    for (let i = 0; i < 360; i++) { const u = i / 360; const a = dau - u * 4.5 * lon; const r = R * (0.3 + 0.7 * lon) * (1 - thu); const p = C.clone().add(V(Math.cos(a) * r, Math.sin(a * 2 + u * 3) * R * 0.12, Math.sin(a) * r * 0.5)); if (thu) p.lerp(V3(o.ve || [0, 2, 0]), thu);
+      const w = (1 - u) * 1.8 + 0.4; for (let q = 0; q < 2; q++) k.FX.emit(p.clone().add(V((hash(i, q) - 0.5) * w, (hash(i, q + 5) - 0.5) * w, (hash(i, q + 9) - 0.5) * w)), 0.5 + w * 0.6, i % 7 ? [0.6, 0.3, 1] : [0.9, 0.7, 1], 0.55 * (1 - thu * 0.7)); }
+    if (!thu) { const H = C.clone().add(V(Math.cos(dau) * R * (0.3 + 0.7 * lon), Math.sin(dau * 2) * R * 0.12, Math.sin(dau) * R * (0.3 + 0.7 * lon) * 0.5)); k.FX.emit(H, 4, [0.8, 0.6, 1], 0.6);
+      for (const s of [-1, 1]) { for (let j = 0; j < 8; j++) k.FX.emit(H.clone().add(V(s * (1 + j * 0.4), 1.5 + j * 0.5, 0)), 0.5, [1, 0.9, 1], 0.8); k.FX.emit(H.clone().add(V(s * 0.8, 0.5, 1)), 0.6, [1, 1, 0.6], 1); }
+      if (o.gam != null && t >= o.gam && t < o.gam + 1.5) { const g = (t - o.gam) / 1.5; for (let i = 0; i < 120; i++) { const a = i / 120 * 6.283; k.FX.emit(H.clone().add(V(Math.cos(a) * g * 40, Math.sin(a) * g * 20, -g * 20)), 1.5, [0.7, 0.4, 1], 0.5 * (1 - g)); } } } });
+}
+// sóng cấm chế đập vào người đi qua: gợn lam từ o.tam về phía o.nv, dày dần theo khoảng cách; bụi nổ vòng chân: o {nv, tam, tu, den}
+export function songCamChe(k, ctx, o) {
+  const T = V3(o.tam); k.capNhat.push(t => { if (!trong(t, o)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const P = nv.diem('nguc'); const d = Math.hypot(P.x - T.x, P.z - T.z); const manh = clamp(1 - d / 17, 0, 1); const huong = Math.atan2(P.x - T.x, P.z - T.z);
+    for (let w = 0; w < 4; w++) { const ph = (t * 1.2 + w / 4) % 1; const R = d * (1 - ph) + 0.2; for (let i = 0; i < 50; i++) { const a = (i / 50 - 0.5) * 1.2 + huong; k.FX.emit(V(T.x + Math.sin(a) * R, 0.3 + (i % 5) * 0.45, T.z + Math.cos(a) * R), 0.12 + manh * 0.1, [0.4, 0.7, 1], (0.2 + manh * 0.5) * Math.sin(Math.PI * ph)); } }
+    const F = nv.root.getWorldPosition(V()); for (let i = 0; i < 16 * manh; i++) { const ph = (t * 2 + hash(i, 1)) % 1; const a = hash(i, 2) * 6.283; k.DUST.emit(F.clone().add(V(Math.cos(a) * ph * 1.2, 0.05, Math.sin(a) * ph * 1.2)), 0.2 + ph * 0.3, [0.7, 0.62, 0.5], 0.5 * (1 - ph)); } });
+}
+
+// sợi khí độc đen phun từ o.a tới o.b (rết ăn mồi), tới nơi bốc khói đen che mồi tan chảy; o.hut: cột đỏ sẫm bị hút ngược về miệng: o {a, b, tu, den, hut}
+export function khiDen(k, o) {
+  const A = V3(o.a), B = V3(o.b); k.capNhat.push(t => { if (!trong(t, o)) return; const d = t - (o.tu ?? 0); const u = clamp(d / 0.5, 0, 1);
+    for (let i = 0; i < 60; i++) { const ph = (t * 1.6 + hash(i, 1)) % 1; if (ph > u) continue; const p = A.clone().lerp(B, ph); p.y += Math.sin(ph * Math.PI) * 0.4 + Math.sin(t * 9 + i) * 0.03; k.DUST.emit(p, 0.08 + ph * 0.05, [0.06, 0.05, 0.06], 0.8); }
+    if (u >= 1) for (let i = 0; i < 30; i++) { const ph = (t * 0.6 + hash(i, 2)) % 1; k.DUST.emit(B.clone().add(V((hash(i, 3) - 0.5) * 0.6, ph * 0.7, (hash(i, 4) - 0.5) * 0.6)), 0.25 + ph * 0.4, [0.08, 0.06, 0.07], 0.6 * (1 - ph)); }
+    if (o.hut != null && t >= o.hut) for (let i = 0; i < 40; i++) { const ph = (t * 1.3 + hash(i, 5)) % 1; const p = B.clone().lerp(A, ph); k.DUST.emit(p, 0.06, [0.35, 0.03, 0.04], 0.75); } });
+}

@@ -102,19 +102,10 @@
  ],
  "chu": [
   {
-   "text": "tầng ba",
+   "text": "Vương Trác: tầng ba  ·  Tôn Hạo: tầng bốn — đỉnh",
    "kieu": "nho",
-   "x": 0.36,
-   "y": 0.3,
+   "y": 0.22,
    "tu": 1.0,
-   "den": 4.4
-  },
-  {
-   "text": "tầng bốn — đỉnh",
-   "kieu": "nho",
-   "x": 0.62,
-   "y": 0.3,
-   "tu": 1.2,
    "den": 4.4
   }
  ],

@@ -133,7 +133,7 @@ shot('s46', dai=4.0, **HS, hu=DA_NGOI, nv=dict(th2=dict(VT2['th2'], hd=[ngoi([-1
      thoai=[noi('tsh', 'th2', 0.3, 'Vương Lâm, ngươi vốn không nên tới đây. Ở Tạp Vụ Xứ lẫn với đám ký danh, còn thấy mình cao sang. Ở đây — ngươi là kẻ kém nhất.')])
 S[-1]['thoai'][0]['vai'] = 'kd3'
 shot('s47', dai=4.6, **HS, hu=DA_NGOI + [dict(loai='than-thuc', nv='vl', tu=0.3)], nv=dict(**VT2, vl=VLX()), may=[dict(t=0, vi=[0.4, 1.6, 1.0], nhin=[-1.3, 1.1, -2.3], fov=42)],
-     chu=[dict(text='tầng ba', kieu='nho', x=0.36, y=0.3, tu=1.0, den=4.4), dict(text='tầng bốn — đỉnh', kieu='nho', x=0.62, y=0.3, tu=1.2, den=4.4)],
+     chu=[dict(text='Vương Trác: tầng ba  ·  Tôn Hạo: tầng bốn — đỉnh', kieu='nho', y=0.22, tu=1.0, den=4.4)],
      thoai=[nghi(1.4, 'Ta tầng ba — sao lại nhìn thấu dễ dàng người cao hơn mình? Mà linh lực của gã áo trắng này… hình như còn yếu hơn ta. Chuyện này… có điều kỳ lạ.')])
 shot('s48', dai=4.0, **HS, hu=DA_NGOI, nv=dict(vt=dict(VT2['vt'], bieucam_co=dict(angry=0.6, happy=0.4)), vl=VLX()), may=[cam('vt', goc=-25, xa=1.0, fov=30)],
      thoai=[noi('vt', 'vt', 0.2, 'Vương Lâm, hai năm trước ngươi khôn đấy — biết không địch nổi ta nên bỏ thi. Nhưng phế vật mãi mãi là phế vật. Cả đời ngươi không so được với Vương Trác ta — ta là tân nhân vương!')])

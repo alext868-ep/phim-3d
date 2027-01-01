@@ -1,0 +1,74 @@
+{
+ "dai": 3.6,
+ "boicanh": "hau-son",
+ "gio": "sang-suong",
+ "bc": {
+  "song": true,
+  "nang": 0.6
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -1.5,
+    0.5
+   ],
+   "n": 40,
+   "r": 2.8,
+   "dx": 1.2,
+   "huong": 90
+  }
+ ],
+ "quan_chung": 8,
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -6,
+    2.0,
+    5
+   ],
+   "nhin": [
+    6,
+    8,
+    -2
+   ],
+   "fov": 54
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    0.6,
+    0.2
+   ]
+  ]
+ },
+ "chu": [
+  {
+   "text": "Bốn năm sau",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.4
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tc",
+   "text": "Các sư đệ — bốn năm đã hết! Mau ra — chưởng môn sư bá làm phép ở đại điện đưa các ngươi về!",
+   "to": 1.2,
+   "at": 0.3
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "go-duc",
+    0.6,
+    0.4,
+    2.5
+   ]
+  ]
+ },
+ "ma": "s29"
+}

@@ -1,0 +1,108 @@
+{
+ "dai": 4.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {
+  "ha": [
+   0,
+   0.5
+  ]
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.5,
+      0.1
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.1,
+       1.05,
+       0.35
+      ],
+      "fingR": "fist"
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.6,
+      -0.4
+     ],
+     "huong": 60,
+     "p": {
+      "spine": [
+       -0.15,
+       0,
+       0
+      ],
+      "head": [
+       -0.2,
+       0,
+       0
+      ]
+     },
+     "t0": 0.8
+    }
+   ],
+   "bieucam": [
+    [
+     1.0,
+     {
+      "sad": 0.6,
+      "blink": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.6,
+    1.3,
+    0.8
+   ],
+   "nhin": [
+    -1.4,
+    1.1,
+    -0.3
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "va": [
+   [
+    0.5,
+    0.3
+   ]
+  ]
+ },
+ "am": {
+  "sfx": [
+   [
+    "no",
+    0.5,
+    0.5
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "May mà ta đã quen lúc nào cũng ẩn tu vi. Để hắn thấy ta đã tầng ba — thế nào cũng nghi. Với sức ta bây giờ… hắn giết ta, ta không có chút sức chống.",
+   "nghi": true,
+   "at": 1.2,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s22"
+}

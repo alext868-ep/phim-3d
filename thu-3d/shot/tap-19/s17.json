@@ -1,0 +1,79 @@
+{
+ "dai": 2.6,
+ "boicanh": "hau-son",
+ "gio": "may-xam",
+ "bc": {
+  "song": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.6,
+      2.0
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "p": {
+      "spine": [
+       -0.08,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 10,
+    "xa": 0.65,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "tim",
+    0.1,
+    0.4,
+    2.0
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Thần thức ta quét suốt… mà không hề phát hiện ra hắn!",
+   "nghi": true,
+   "at": 0.6,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s17"
+}

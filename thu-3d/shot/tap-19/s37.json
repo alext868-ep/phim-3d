@@ -1,0 +1,96 @@
+{
+ "dai": 3.0,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "bc": {
+  "song": true
+ },
+ "hu": [
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    0,
+    0.5
+   ],
+   "r": 6,
+   "xoay": true,
+   "tu": -2
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.4,
+      2.2
+     ],
+     "huong": -120,
+     "tay": "buong",
+     "p": {
+      "handR": [
+       -0.2,
+       0.9,
+       0.2
+      ],
+      "fingR": "sword"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      4.5,
+      0
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     1.2,
+     {
+      "happy": 0.3,
+      "angry": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Bốn năm… để lại chút kỷ niệm.",
+   "nghi": true,
+   "at": 1.2,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s37"
+}

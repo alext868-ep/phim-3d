@@ -1,0 +1,69 @@
+{
+ "dai": 1.5,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {
+  "cua": 1
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      -1.2
+     ],
+     "cao": 0.45,
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 80,
+    "xa": 1.6,
+    "cao": 0.05
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "chu": [
+  {
+   "text": "1 năm",
+   "kieu": "goc",
+   "tu": 0,
+   "den": 1.5
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.15
+ },
+ "ma": "s27a",
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Một năm. Hai năm. Thoắt cái — hai năm nữa trôi qua. Cậu đã bế quan ở hậu sơn bốn năm — chỉ ra ngoài một lần để lấy nước sông.",
+   "at": 0.1
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "dai": 3.4,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "bc": {
+  "song": true
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    1.0,
+    -2.8
+   ],
+   "n": 14,
+   "r": 1.6,
+   "huong": -10
+  }
+ ],
+ "quan_chung": 6,
+ "nv": {
+  "chu": {
+   "ma": "chu-su-ty",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      1.2,
+      -3.2
+     ],
+     "den": [
+      0.9,
+      -2.4
+     ],
+     "t0": 0,
+     "t1": 0.8
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0.9,
+      -2.4
+     ],
+     "huong": -30,
+     "tay": "buong",
+     "t0": 0.8,
+     "p": {
+      "head": [
+       0,
+       0,
+       0.15
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tsh"
+    ]
+   ]
+  },
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.3,
+      -1.6
+     ],
+     "huong": 30,
+     "tay": "sau"
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      -1.0
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "chu",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "chu",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "nkd",
+   "text": "Sư huynh — ba lên bốn rốt cuộc khó ở đâu? Muội bây giờ đang tầng ba.",
+   "at": 0.6,
+   "nv": "chu"
+  },
+  {
+   "vai": "vl",
+   "text": "Chu sư tỷ — người mà Vương Trác theo đuổi.",
+   "nghi": true,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s06"
+}

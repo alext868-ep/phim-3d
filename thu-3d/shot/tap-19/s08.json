@@ -1,0 +1,83 @@
+{
+ "dai": 5.6,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "bc": {
+  "song": true
+ },
+ "nv": {
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.3,
+      -1.6
+     ],
+     "huong": 30,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      1,
+      1.5,
+      -2.6
+     ]
+    ],
+    [
+     3.6,
+     "nv:vl"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tsh",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tsh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30,
+   "den": {
+    "fov": 28.2
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Mà ở chỗ — có lĩnh ngộ được câu đại đạo vô tình hay không. Người tu tiên phải chặt đứt trần duyên. Chặt được — ba lên bốn chẳng khó. Không chặt được — thì khó lắm.",
+   "to": 0.9,
+   "at": 0.2,
+   "nv": "tsh"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "chuong",
+    1.6,
+    0.15,
+    2.5
+   ]
+  ]
+ },
+ "ma": "s08"
+}
