@@ -80,7 +80,7 @@ export const HD = {
     return p;
   },
   di(nv, u, a) {
-    const A = W(a.tu[0], a.tu[1]), Bp = W(a.den[0], a.den[1]); const D = (a.t1 ?? 3) - (a.t0 ?? 0);
+    const A = W(a.tu[0], a.tu[1], a.cao || 0), Bp = W(a.den[0], a.den[1], a.cao || 0); const D = (a.t1 ?? 3) - (a.t0 ?? 0); // cao: đi trên đài/ cầu
     const dir = Bp.clone().sub(A); const Ld = dir.length(); dir.normalize();
     const k = unitK(nv); const x = clamp(u / D);
     const g = x => x - Math.sin(2 * Math.PI * x) / (2 * Math.PI) * (a.em ?? 1);
@@ -175,7 +175,7 @@ export const HD = {
     p.wind = V(-dir.x, 0.2, -dir.z).normalize().multiplyScalar(2.2); return p;
   },
   'tu-the'(nv, u, a, ctx) { // tư thế tự do: a.p = {handR:[x,y,z], spine:[...], drop, ...}; a.dao = {handR:[dx,dy,dz,tanSo]} dao động; a.tay = tay dựng sẵn
-    const p = coBan(a); tayPose(p, a.tay, u);
+    const p = coBan({ ...a, cao: a.cao ?? a.p?.cao }); tayPose(p, a.tay, u);
     for (const [key, v] of Object.entries(a.p || {})) p[key] = (Array.isArray(v) && /^(hand|foot|elbow|knee)/.test(key)) ? V(...v) : v;
     if (a.dat_tay && ctx?.nv[a.dat_tay]) { const o = ctx.nv[a.dat_tay]; const T = o.diem('dau'); T.y += (0.12 + (a.nang ? a.nang * clamp(1 - u / 0.4) : 0)) * o.root.scale.x; T.isWorld = true; p.handR = T; p.elbowR = V(-0.7, 0.2, -0.2); p.fingR = 'palm'; p.wristR = [0, 0, 0.9]; }
     for (const [key, v] of Object.entries(a.dao || {})) if (p[key]?.isVector3) { const w = Math.sin(u * v[3] * 2 * Math.PI); p[key] = p[key].clone().add(V(v[0] * w, v[1] * w, v[2] * w)); }
@@ -222,10 +222,10 @@ export const HD = {
   },
   'bi-day'(nv, u, a) { // bị lực vô hình hất lùi: tay che mặt, trượt gót, bay lùi rồi ngã ngồi ở a.den
     const A = V(a.vi[0], 0, a.vi[1]), Bp = V(a.den[0], 0, a.den[1]); const b = a.bay || 0.7; const x = clamp(u / b);
-    const p = coBan({ ...a }); p.pos = A.clone().lerp(Bp, 1 - Math.pow(1 - x, 2)); p.pos.y = 0.5 * Math.sin(Math.PI * Math.min(1, x * 1.1)) * (a.cao ?? 1);
+    const p = coBan({ ...a }); p.pos = A.clone().lerp(Bp, 1 - Math.pow(1 - x, 2)); p.pos.y = (a.nen || 0) * (1 - x * x) + 0.5 * Math.sin(Math.PI * Math.min(1, x * 1.1)) * (a.cao ?? 1); // nen: đứng trên đài cao rồi rơi xuống đất
     p.spine = [-0.45, 0, 0]; p.head = [-0.35, 0, 0]; p.handL = V(0.05, 1.32, 0.18); p.handR = V(-0.05, 1.3, 0.2); p.fingL = p.fingR = 'palm'; p.wristL = [0, 0, 1.0]; p.wristR = [0, 0, 1.0];
     p.footL = V(0.12, F, 0.35); p.footR = V(-0.12, F, 0.25); p.drop = 0.12; p.expr = { surprised: 0.7, blink: 0.6 }; p.wind = V(Math.sin(p.heading), 0.3, Math.cos(p.heading)).multiplyScalar(3);
-    if (x >= 1) { const q = HD['ngoi-bet'](nv, u, { ...a, vi: a.den }); return tron(p, q, seg(u, b, b + 0.3)); }
+    if (x >= 1) { const q = HD['ngoi-bet'](nv, u, { ...a, vi: a.den, cao: 0 }); return tron(p, q, seg(u, b, b + 0.3)); }
     return p;
   },
   'nam-ngat'(nv, u, a) { // từ tư thế bò đổ nghiêng rồi nằm im (ngất)

@@ -41,7 +41,7 @@ export function bu(KT, defs, S) {
     if (d.theo || d.theo_nv) continue; const l = d.hd || []; const a = l[0]; if (!a) continue;
     const r = { dx: 0, dy: 0, dz: 0 };
     const v = a.vi && a.vi.length === 2 ? a.vi : null;
-    if (v && DAT.has(a.hd) && a.cao == null) {
+    if (v && DAT.has(a.hd) && a.cao == null && a.p?.cao == null) {
       const g = KT.matDat(v[0], v[1]); if (g != null && Math.abs(g) > 0.03 && Math.abs(g) < 0.7) { r.dy = g; log.push(`${id} ${g > 0 ? 'chìm' : 'lơ lửng'} ${Math.abs(g).toFixed(2)}m → bù`); }
     }
     if (v && l.every(x => DUNG_YEN.has(x.hd) && (!x.vi || (x.vi[0] === v[0] && x.vi[1] === v[1])))) {

@@ -208,7 +208,7 @@ function cay(parent, pos, s = 1, seed = 1) {
   return g;
 }
 const NUI_XA_DINH = [[0, 100, 17, 62, -14], [22, 118, 20, 70, -18], [48, 95, 14, 50, -14], [72, 112, 20, 66, -18], [95, 98, 15, 52, -14], [120, 116, 19, 64, -16], [-24, 110, 16, 58, -14]]; // góc (độ), xa, bán kính, cao, đáy
-function manSuong(k, s, mau, y) { // màn sương tròn bán kính 140 m, mờ dần ở ngang tầm mắt → che dải chân trời phẳng khi đứng trên cao (y ≈ độ cao máy − 20)
+export function manSuong(k, s, mau, y) { // màn sương tròn bán kính 140 m, mờ dần ở ngang tầm mắt → che dải chân trời phẳng khi đứng trên cao (y ≈ độ cao máy − 20)
   const hx = '#' + new THREE.Color(...mau).multiplyScalar(k.gio === 'dem' ? 1 : 0.93).getHexString(); const tx = canvasTex(8, 256, (c, w, h) => { const g = c.createLinearGradient(0, 0, 0, h); g.addColorStop(0, hx + '00'); g.addColorStop(0.28, hx + 'd0'); g.addColorStop(0.5, hx); g.addColorStop(1, hx); c.clearRect(0, 0, w, h); c.fillStyle = g; c.fillRect(0, 0, w, h); });
   const sm = mesh(new THREE.CylinderGeometry(140, 140, 64, 48, 1, true), new THREE.MeshBasicMaterial({ map: tx, transparent: true, side: THREE.BackSide, fog: false, depthWrite: false }), s, [0, y, 0], { cast: false }); sm.renderOrder = -1;
 }
@@ -220,7 +220,7 @@ function tangTung(r, h, seed, c0, c1) {
   g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); g.computeVertexNormals(); return g;
 }
 const _laTung = toon(0xffffff, null, { vertexColors: true, side: THREE.DoubleSide });
-function tungDep(parent, x, z, sc, seed = 1) { seed = Math.abs(seed | 0) + 1;
+export function tungDep(parent, x, z, sc, seed = 1) { seed = Math.abs(seed | 0) + 1;
   const m = M(); const g = new THREE.Group(); g.position.set(x, 0, z); g.scale.setScalar(sc); g.rotation.y = hash(seed, 3) * 6.28; parent.add(g);
   mesh(new THREE.CylinderGeometry(0.08, 0.2, 3.2, 7), m.goToi, g, [0, 1.6, 0], { outline: 0.01 });
   const N = 5 + (seed % 2); const c0 = [0x1e3324, 0x243a26][seed % 2], c1 = [0x4a6e42, 0x567a48][seed % 2];

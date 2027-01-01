@@ -63,7 +63,7 @@ export function tuChonPreset(gio, boicanh = '', tuyet = false) {
   if (gio === 'chang-vang' || gio === 'hoang-hon') return 'hoang-hon';
   if (gio === 'sang-suong') return 'suong-som';
   if (gio === 'may-xam') return 'may-xam';
-  if (/hnp-khu|chinh-vien|vuon-thuoc|nha-|lang|cho-|quang-truong|san-|bai-khao|dai-trach|bac-da|dinh-nui|vach-vuc/.test(boicanh) && /trua|sang/.test(gio)) return 'ban-ngay'; // khu nhà ban ngày: không cháy mặt, nền không đen
+  if (/hnp-khu|chinh-vien|vuon-thuoc|nha-|lang|cho-|quang-truong|san-|bai-khao|dai-trach|bac-da|dinh-nui|vach-vuc|thuong-tung/.test(boicanh) && /trua|sang/.test(gio)) return 'ban-ngay'; // khu nhà ban ngày: không cháy mặt, nền không đen
   if (/bien-may|dinh-nui|cong-nui|tren-may|dai-trach|vach-vuc|bac-da|kiem-linh|bai-khao-hach|hnp|nui/.test(boicanh)) return gio === 'chieu' ? 'chieu-ta' : 'nui-tien';
   if (gio === 'chieu') return 'chieu-ta';
   if (gio === 'trua') return 'ban-ngay';
