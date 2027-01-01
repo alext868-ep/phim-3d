@@ -61,3 +61,9 @@ Nối tiếp `kich-ban/boi-canh-c1-10.md` (B01–B29 giữ mã). Mã mới từ 
 | B43 (thêm) | mộng cảnh — **trạng thái tối** | mọi vật phát sáng tắt, **bóng tối tuyệt đối**; chỉ viền lam mờ trên người VL + **quầng đỏ thẫm** (Tư Đồ Nam) trên cao; ảo ảnh lửa đỏ / đảo tu chân lơ lửng / tinh không | tối | 23, 24 |
 | B52 | **Thương Tùng phong** | **cầu đá vòm trăng khuyết** nối đỉnh chính giữa biển mây; tùng cổ thụ; **thạch đài** ~20×20 m cao ngang ngực; **tám khối bạch ngọc** cao ~6 m dựng vòng quanh đài, khắc chi chít cảnh tiền nhân đánh trận (khi sát ý bùng: khí trắng lạnh như đao + ảo giác trời đỏ chiến trường); khu đứng hai phái trái/phải | sáng sớm mây trắng → chưởng môn vén mây: nắng vàng | 24, 25 |
 | làng (hồi ức sepia) | bờ suối lật đá bắt rết, núi tuyết đốn gỗ, buồng nhà cũ đèn dầu (cha ốm), hiên nhà **trời mưa** (cha đau khớp) | | sepia | 22 |
+
+## Chương 51–70 (Tập 26 →)
+| Mã | Bối cảnh | Đồ vật chính | Giờ / ánh sáng | Tập |
+|---|---|---|---|---|
+| B53 | gian nhà nội môn cũ của VL | dựng từ B41: phòng gỗ nhỏ lâu không ở — bụi mỏng, mạng nhện góc, giường gỗ, bàn, cửa sổ hướng tây | chiều, nắng xiên | 26, 27 |
+| B52 (thêm) | Thương Tùng phong sau trận | thạch đài **có vết nứt dài** lộ ánh đỏ sẫm; về sau (Tập 28): cầu đá gãy, núi bị ép lún | trời xám | 26 → |
