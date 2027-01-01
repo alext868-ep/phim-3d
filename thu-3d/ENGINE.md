@@ -57,6 +57,8 @@ tương phản đường cong S, điểm đen, trời tối dần ở mép trên
 ```
 Preset: `chieu-ta` `hoang-hon` `dem-trang` `hang` `trong-nha` `le-hoi` `nui-tien` `sang` `suong-som` `tran-dau` `may-xam` (tham số trong `PRESET`, sửa một chỗ đổi cả phim).
 Tự chọn: hang/ đáy vực → hang; trong nhà → trong-nha (đêm → dem-trang); đêm → dem-trang; chạng vạng/ hoàng hôn → hoang-hon; sáng sương → suong-som; núi/ Hằng Nhạc chiều → chieu-ta, sáng → nui-tien.
+Che khuất môi trường **N8AO** (CC0, gói `n8ao` — Mac chạy `npm i` trong `thu-3d/` một lần): mặc định 2.5, `hang` 4.5, `trong-nha` 4, đêm/ lễ hội 3; đổi/ tắt: `"dienanh": {"ao": 0}`. Thiếu gói thì tự bỏ (in `KIEM`).
+Nhép miệng theo âm tiết tiếng Việt: khi `giong.json` có `vis` (chạy `python de-xuat/viseme_vi.py tap-NN --ghi` sau `giong.py`) engine tự dùng, không thì nhép sin như cũ.
 Đèn hiệu ứng tự thêm nên đánh dấu `userData.khongTinh = 1` để bộ chống cháy mặt không hạ đèn cảnh.
 
 ### Máy quay điện ảnh — `engine/mayquay.js` (mốc `may` có `kieu`)
