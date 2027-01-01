@@ -144,7 +144,7 @@ Tạp Vụ Xứ: **VL ngồi ghế trên hiên (cao, phải)**, ký danh đứng
 
 #### S14-28 · 3.0s · CẬN VL · MÁY: YÊN — điểm nhấn nhỏ
 - Diễn: mắt VL **thoáng ngạc nhiên** (0.3s) — rồi mặt **cười khổ ngoan ngoãn**.
-- NGHĨ VL: "Hắn… không nhìn ra?" (chèn ĐT 0.6s: ngực VL — túi châu; hình mờ: quanh VL một lớp khí lam nhạt bao kín như giấu linh khí — gợi ý châu che giấu tu vi)
+- NGHĨ VL: "Hắn… không nhìn ra?" (chèn hình mờ 0.8s: S14-16 — linh khí trong người VL vừa tắt lụi sau lần mở khẩu quyết thất bại) "À — vừa thử khẩu quyết, linh khí tan sạch… tạm thời." (khẽ cười trong bụng) "Thế cũng tốt."
 - VL: "Lời dạy của sư huynh, đệ ghi lòng. Đệ nhất định tu luyện gấp bội."
 
 #### S14-29 · 2.6s · TCN VL lái chuyện · MÁY: YÊN
@@ -272,4 +272,4 @@ Tạp Vụ Xứ: **VL ngồi ghế trên hiên (cao, phải)**, ký danh đứng
 ---
 **Tổng ≈ 222 s hình + khoảng thở giọng → ~4'40"** (58 shot). Máy chuyển động: S14-36 (lia theo phi kiếm) → **57/58 shot máy yên**.
 **Khối đặc sắc:** S14-04 (phù lạ: khí đỏ như rắn), S14-07/09 (xoá dấu — túi trữ vật hút xác, khe núi sương), S14-12 (ghép 10 lần dẫn lực), S14-14…16 (**khẩu quyết tầng hai**: linh khí sôi xanh → đỏ → tắt lụi; chua tê ngứa đau), S14-36 (**phi kiếm pha lê** hiện dưới chân, trường hồng), S14-39…58 (**báo thù hài**: đồ bay ra sân, bố cục đảo ngược, "tăng một nghìn cân", đám đông kéo đi/về, quỳ rạp như sóng).
-**Nhân vật cần:** VL áo đỏ, TSH áo đen (mới), KD ×~30 (nhuộm), KD-BEP, nu-ky-danh (vài người trong đám), đệ tử áo tím (de-tu-hnp nhuộm). **Bối cảnh:** B26 (phòng Lưu đêm; sân ngày), B44, B43, B41 (đêm; ngoài cửa ban ngày), B45. **Đạo cụ:** PHU (tờ phù đỏ), túi trữ vật, giẻ lau, sách Ngưng Khí (trang khẩu quyết), hồ lô tập, phi kiếm pha lê, ghế, đống đồ Lưu (rương, chăn, tranh, bình hoa). **Hiệu ứng mới:** khí đỏ như rắn từ tờ phù, linh khí sôi đổi màu trong người, tàng tu vi (lớp khí lam mờ che), phi kiếm pha lê hiện hình, phất tay áo thổi dạt đám đông.
+**Nhân vật cần:** VL áo đỏ, TSH áo đen (mới), KD ×~30 (nhuộm), KD-BEP, nu-ky-danh (vài người trong đám), đệ tử áo tím (de-tu-hnp nhuộm). **Bối cảnh:** B26 (phòng Lưu đêm; sân ngày), B44, B43, B41 (đêm; ngoài cửa ban ngày), B45. **Đạo cụ:** PHU (tờ phù đỏ), túi trữ vật, giẻ lau, sách Ngưng Khí (trang khẩu quyết), hồ lô tập, phi kiếm pha lê, ghế, đống đồ Lưu (rương, chăn, tranh, bình hoa). **Hiệu ứng mới:** khí đỏ như rắn từ tờ phù, linh khí sôi đổi màu trong người, phi kiếm pha lê hiện hình, phất tay áo thổi dạt đám đông.
