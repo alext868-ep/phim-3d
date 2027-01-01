@@ -1,0 +1,122 @@
+{
+ "dai": 4.4,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#2a3048"
+ },
+ "nv": {
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.4,
+      0.48,
+      -0.8
+     ],
+     "huong": -90,
+     "tay": "an"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "cam": [
+    [
+     "khoai",
+     "rightHand"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.8
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.9,
+      0.48,
+      -0.8
+     ],
+     "huong": 90,
+     "tay": "an"
+    }
+   ],
+   "cam": [
+    [
+     "khoai",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:th"
+    ]
+   ],
+   "bieucam": [
+    [
+     3.0,
+     {
+      "sad": 0.3,
+      "happy": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "th",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.1
+   },
+   "nhin": {
+    "nv": "th",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vh",
+   "nv": "th",
+   "at": 0.2,
+   "text": "Mẹ nó, tiểu gia hai ngày nay chưa có gì vào bụng! Cảm ơn huynh đệ nhé. Huynh tên gì?"
+  },
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "text": "Vương Lâm."
+  },
+  {
+   "vai": "vh",
+   "nv": "th",
+   "text": "Huynh là Vương Lâm? Cái thằng nhờ tự tử mới vào được Hằng Nhạc — thằng phế… Tôi là Trương Hổ. Nói thật, trong phái giờ chẳng ai không biết huynh. Đừng trách nhé — tôi phục huynh thật đấy, nghĩ ra được cách ấy mà vào!"
+  }
+ ],
+ "ma": "s55"
+}

@@ -1,0 +1,72 @@
+{
+ "dai": 2.4,
+ "boicanh": "bac-da",
+ "gio": "trua",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      15.2,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "cao": 6.21
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      20,
+      9,
+      0
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "blink": 1
+     }
+    ],
+    [
+     1.2,
+     {
+      "blink": 0,
+      "angry": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "at": 0.9,
+   "nghi": true,
+   "text": "Đây là cơ hội cuối cùng."
+  }
+ ],
+ "ma": "s08"
+}

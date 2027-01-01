@@ -1,0 +1,49 @@
+{
+ "dai": 3.2,
+ "boicanh": "bac-da",
+ "gio": "sang-suong",
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    40,
+    17,
+    8
+   ],
+   "nhin": [
+    50,
+    24,
+    0
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    0.3,
+    0.15
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "tam",
+   "at": 0.2,
+   "vong": true,
+   "to": 1.2,
+   "text": "Hết giờ. Chỉ ba người hợp lệ. Còn lại… thất bại!"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "trong",
+    0.2,
+    0.6
+   ]
+  ],
+  "nhac": "im"
+ },
+ "ma": "s22"
+}

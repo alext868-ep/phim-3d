@@ -2,7 +2,7 @@
 import { THREE, V, V3, clamp, lerp, sm, lin, eIn, eOut, hash, toon, addOutline, mesh, box, woodTex, deg } from './core.js';
 import { khoi } from './boicanh.js';
 
-export const MAU = { lam: [0.3, 0.65, 1.0], lam2: [0.6, 0.9, 1.0], vang: [1.0, 0.78, 0.3], vang2: [1.0, 0.95, 0.7], trang: [1, 1, 1] };
+export const MAU = { lam: [0.3, 0.65, 1.0], lam2: [0.6, 0.9, 1.0], vang: [1.0, 0.78, 0.3], vang2: [1.0, 0.95, 0.7], trang: [1, 1, 1], tim: [0.45, 0.2, 0.7], tim2: [0.75, 0.55, 1.0], xam: [0.8, 0.82, 0.86], xam2: [1, 1, 1] };
 
 export function kiem(k, mauLuoi = 0xd8f2ff, mauCan = 0x2a5a9a) {
   const g = new THREE.Group();
@@ -75,6 +75,19 @@ export function doVat(ten) {
   else if (ten === 'bua') { mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.26, 8), toon(0x8a6a40), g, [0, 0.1, 0]); box(g, 0.1, 0.05, 0.05, toon(0x4a4a4a), [0, 0.22, 0]); }
   else if (ten === 'hop-ngoc') { mesh(new THREE.BoxGeometry(0.2, 0.09, 0.14), toon(0x3a9a78), g, [0, 0, 0], { outline: 0.005 }); mesh(new THREE.BoxGeometry(0.21, 0.02, 0.15), toon(0x2a7a5a), g, [0, 0.05, 0]); mesh(new THREE.CircleGeometry(0.03, 12), new THREE.MeshBasicMaterial({ color: 0xffd060 }), g, [0, 0.062, 0], { rot: [-Math.PI / 2, 0, 0] }); }
   else if (ten === 'ngoc-boi') { mesh(new THREE.TorusGeometry(0.03, 0.012, 8, 16), toon(0x4ac8a0), g, [0, -0.05, 0.02]); }
+  else if (ten === 'ghe-bang') { box(g, 1.2, 0.06, 0.26, toon(0xa07450), [0, 0, 0]); for (const x of [-0.5, 0.5]) for (const z of [-0.08, 0.08]) box(g, 0.05, 0.42, 0.05, toon(0x6a4a30), [x, 0.22, z], { outline: 0.004 }); }
+  else if (ten === 'quat') { mesh(new THREE.CircleGeometry(0.15, 12, 0, Math.PI), toon(0xe8c8a0, null, { side: THREE.DoubleSide }), g, [0, 0.05, 0]); }
+  else if (ten === 'hat-chau') { mesh(new THREE.SphereGeometry(0.045, 16, 12), toon(0x8a8a86), g, [0, 0, 0], { outline: 0.004 }); for (let i = 0; i < 5; i++) mesh(new THREE.CircleGeometry(0.012, 8), new THREE.MeshBasicMaterial({ color: 0xffffff }), g, [Math.cos(i * 1.26) * 0.046, Math.sin(i * 2.1) * 0.02, Math.sin(i * 1.26) * 0.046], { rot: [0, -i * 1.26 + Math.PI / 2, 0] }); }
+  else if (ten === 'hat-chau-do') { mesh(new THREE.SphereGeometry(0.045, 16, 12), toon(0x8a1a12), g, [0, 0, 0], { outline: 0.004 }); }
+  else if (ten === 'chim-chet') { mesh(new THREE.SphereGeometry(0.1, 10, 8), toon(0x4a4038), g, [0, 0.05, 0], { scale: [1.4, 0.7, 1] }); mesh(new THREE.ConeGeometry(0.02, 0.06, 5), toon(0xc0a040), g, [0.15, 0.06, 0], { rot: [0, 0, -1.57] }); mesh(new THREE.BoxGeometry(0.3, 0.01, 0.1), toon(0x3a3028), g, [-0.05, 0.08, 0.08], { rot: [0.3, 0.3, 0] }); }
+  else if (ten === 'but') { mesh(new THREE.CylinderGeometry(0.006, 0.004, 0.2, 6), toon(0x6a4a2a), g, [0, 0.08, 0]); mesh(new THREE.ConeGeometry(0.008, 0.03, 6), toon(0x1a1a1a), g, [0, -0.03, 0], { rot: [Math.PI, 0, 0] }); }
+  else if (ten === 'thu') { box(g, 0.16, 0.004, 0.11, toon(0xf0e6cc), [0, 0, 0], { outline: 0.002 }); }
+  else if (ten === 'tinh-thiet') { mesh(new THREE.DodecahedronGeometry(0.05), new THREE.MeshToonMaterial({ color: 0x1a2a3a, emissive: 0x2050a0, emissiveIntensity: 0.4 }), g, [0, 0, 0], { outline: 0.003 }); }
+  else if (ten === 'bat-thuoc') { mesh(new THREE.SphereGeometry(0.06, 14, 8, 0, 6.3, Math.PI / 2, Math.PI / 2), toon(0xd8ccb4), g, [0, 0, 0], { outline: 0.004 }); mesh(new THREE.CircleGeometry(0.055, 14), toon(0x4a2a14), g, [0, -0.01, 0], { rot: [-Math.PI / 2, 0, 0] }); }
+  else if (ten === 'khoai') { mesh(new THREE.CapsuleGeometry(0.025, 0.06, 4, 8), toon(0x8a4a3a), g, [0, 0, 0], { rot: [0, 0, 1.4], outline: 0.003 }); }
+  else if (ten === 'ao-xam') { box(g, 0.3, 0.08, 0.25, toon(0x8a8a8a), [0, 0, 0], { outline: 0.004 }); }
+  else if (ten === 'the-bai') { box(g, 0.05, 0.08, 0.008, toon(0xc8a060), [0, 0, 0], { outline: 0.002 }); }
+  else if (ten === 'day') { mesh(new THREE.CylinderGeometry(0.012, 0.012, 1, 5), toon(0x8a7a60), g, [0, 0, 0]); }
   else if (ten === 'chen') { mesh(new THREE.CylinderGeometry(0.03, 0.022, 0.045, 12), toon(0xd8ccb4), g, [0, 0, 0], { outline: 0.003 }); }
   else if (ten === 'qua') { mesh(new THREE.BoxGeometry(0.25, 0.18, 0.18), toon(0xa83020), g, [0, 0, 0], { outline: 0.006 }); mesh(new THREE.BoxGeometry(0.26, 0.04, 0.19), toon(0xd8b040), g, [0, 0.0, 0]); }
   return g;
@@ -136,3 +149,17 @@ export function bayMau(k, o) { const P = V3(o.vi); const bay = [[1, 0.4, 0.4], [
   k.capNhat.push(t => { for (let i = 0; i < 7; i++) { const a = 0.5 + 0.5 * Math.sin(t * 2.2 + i * 0.9); k.FX.emit(P.clone().add(V(Math.cos(i * 0.9 + t * 0.3) * (o.r || 3), Math.sin(i * 1.3) * (o.r || 3) * 0.4, Math.sin(i * 0.9 + t * 0.3) * (o.r || 3))), (o.co || 8) * (0.6 + 0.4 * a), bay[i], 0.35 * a); } k.FX.emit(P, (o.co || 8) * 1.6, [1, 0.95, 0.85], 0.35); }); }
 // loé vàng nhỏ tại điểm (ấn phong trên hộp)
 export function loeDiem(k, o) { const P = V3(o.vi); k.capNhat.push(t => { const d = t - o.tu; if (d < 0 || d > 0.8) return; const a = Math.sin(Math.PI * d / 0.8); k.FX.emit(P, (o.co || 0.4) * (1 + d), MAU[o.mau || 'vang'], a); }); }
+
+// vệt máu dọc bậc (từ a tới b, mỗi bậc một vết)
+export function vetMau(k, o) { const n = o.n || 20; for (let i = 0; i < n; i++) { const u = i / (n - 1); const x = lerp(o.a[0], o.b[0], u); const y = Math.floor(x / 0.5) * 0.2 + 0.215; const m = new THREE.Mesh(new THREE.CircleGeometry(0.12 + hash(i, 1) * 0.1, 8), new THREE.MeshBasicMaterial({ color: 0x5a0a0a, transparent: true, opacity: 0.85 })); m.rotation.x = -Math.PI / 2; m.scale.set(1.6, 0.7, 1); m.position.set(x + (hash(i, 2) - 0.5) * 0.15, y, (o.z || 0) + (hash(i, 3) - 0.5) * 0.3); k.scene.add(m); } }
+// sóng khí bùng từ cửa (lực vô hình đẩy người) + kiếm trong nhà loé lam
+export function songKhi(k, o) { const C = V3(o.vi); const dir = V3(o.huong || [-1, 0, 0]).normalize(); k.capNhat.push(t => { const d = t - o.tu; if (d < 0 || d > 1.2) return;
+  for (let i = 0; i < 120; i++) { const an = (hash(i, 1) - 0.5) * 1.6, r = d * 9 * (0.6 + 0.4 * hash(i, 2)); const q = C.clone().add(V(dir.x * Math.cos(an) * r - dir.z * Math.sin(an) * r, 0.2 + hash(i, 3) * 1.8, dir.z * Math.cos(an) * r + dir.x * Math.sin(an) * r)); k.FX.emit(q, 0.12, MAU.lam2, 0.6 * (1 - d / 1.2)); k.DUST.emit(V(q.x, 0.1 + hash(i, 4) * 0.3, q.z), 0.35, [0.65, 0.58, 0.5], 0.3 * (1 - d / 1.2)); }
+  if (k.kiemTrong) for (let i = 0; i < 9; i++) k.FX.emit(k.kiemTrong.clone().add(V(0, (hash(i, 5) - 0.5) * 0.4, -0.45 + i * 0.11)), 0.35, MAU.lam, (1 - d / 1.2)); k.FX.emit(C.clone().add(V(0, 1.2, 0)), 3 * (1 - d), MAU.lam2, 0.7 * (1 - d / 1.2)); }); }
+
+// lực hút vào lỗ phong nhãn: hạt bụi, lá, xương trôi về phía lỗ trong [tu, den]
+export function hut(k, o) { const C = V3(o.vi || (k.phongNhan ? [k.phongNhan.x, k.phongNhan.y, k.phongNhan.z] : [0, 1, 0]));
+  k.capNhat.push(t => { const on = t >= o.tu && t <= o.den; if (k.xuong && o.xuong) k.xuong.forEach(([b, p0], i) => { const u = on ? clamp((t - o.tu - hash(i, 5) * 0.8) / 1.6) : 0; b.position.copy(p0.clone().lerp(C, eIn(u) * 0.98)); b.rotation.z = u * 8; b.visible = u < 0.95; });
+    if (!on) return; for (let i = 0; i < 120; i++) { const ph = ((t * 1.2 + hash(i, 1)) % 1); const a = V((hash(i, 2) - 0.6) * 5, hash(i, 3) * 2.2, (hash(i, 4) - 0.5) * 3); k.DUST.emit(a.lerp(C, eIn(ph)), 0.05, [0.7, 0.66, 0.6], 0.5 * (1 - ph)); } }); }
+// sương rịn trên hạt châu (giọt lam nhạt lấp lánh)
+export function suong(k, o) { const P = V3(o.vi); k.capNhat.push(t => { const d = t - (o.tu || 0); if (d < 0) return; for (let i = 0; i < 7; i++) { const ph = Math.min(1, (d * 0.6 + hash(i, 1) * 0.3)); const q = P.clone().add(V(Math.cos(i * 0.9) * 0.05, 0.02 + Math.sin(i * 1.3) * 0.03, Math.sin(i * 0.9) * 0.05)); if (o.lan && ph > 0.9) q.y -= (ph - 0.9) * 0.5; k.FX.emit(q, 0.012 + 0.012 * ph, [0.7, 0.9, 1], 0.9 * ph); } k.FX.emit(P, 0.12, [0.6, 0.8, 1], 0.2 * Math.min(1, d)); }); }

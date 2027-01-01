@@ -1,0 +1,87 @@
+{
+ "dai": 4.0,
+ "boicanh": "trong-nha",
+ "gio": "chieu",
+ "bc": {
+  "cuaSang": "#f0d890",
+  "den": false
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    1.2,
+    0,
+    -1.6
+   ],
+   "w": 0.8,
+   "d": 0.6,
+   "h": 0.6
+  },
+  {
+   "loai": "anh-sang",
+   "vi": [
+    1.8,
+    2.0,
+    -0.8
+   ],
+   "mau": 16765056,
+   "manh": 4
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.55,
+      0.48,
+      -0.6
+     ],
+     "huong": 90,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:cha"
+    ]
+   ],
+   "bieucam": [
+    [
+     1.6,
+     {
+      "angry": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.9
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.3,
+   "text": "Hằng Nhạc vốn không thèm để ý. Nhưng nếu đứa trẻ chết gần sơn môn vì bị loại — tin đồn lan ra, sau này còn cha mẹ nào dám gửi con tới thi?"
+  }
+ ],
+ "ma": "s32"
+}

@@ -1,0 +1,93 @@
+{
+ "dai": 2.6,
+ "boicanh": "kiem-linh-cac",
+ "gio": "may-xam",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      -4.6,
+      -0.3
+     ],
+     "huong": 90
+    }
+   ]
+  },
+  "a": {
+   "ma": "thi-sinh-2",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.8,
+      -1.2
+     ],
+     "huong": 60,
+     "tay": "khoanh"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     0.8,
+     {
+      "happy": 0.6
+     }
+    ]
+   ]
+  },
+  "b": {
+   "ma": "thi-sinh-1",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.2,
+      0.2
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     0.5,
+     {
+      "happy": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3.6,
+    1.7,
+    2.5
+   ],
+   "nhin": [
+    -5.2,
+    0.8,
+    -0.3
+   ],
+   "fov": 38
+  }
+ ],
+ "ma": "s39"
+}

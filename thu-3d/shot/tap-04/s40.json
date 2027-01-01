@@ -1,0 +1,161 @@
+{
+ "dai": 4.6,
+ "boicanh": "dai-trach",
+ "gio": "dem",
+ "hu": [
+  {
+   "loai": "den-long",
+   "vi": [
+    -4,
+    3.4,
+    0
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    4,
+    3.4,
+    0
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    0,
+    3.6,
+    3
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    -7,
+    3.2,
+    3
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    7,
+    3.2,
+    3
+   ]
+  },
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    4.6,
+    2.2
+   ],
+   "n": 18,
+   "r": 2.0,
+   "dx": 0.8,
+   "dz": 1.3,
+   "huong": -90
+  }
+ ],
+ "nv": {
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.2,
+      0.95
+     ],
+     "huong": 80,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "t0": 0.5,
+     "vi": [
+      -1.2,
+      0.95
+     ],
+     "huong": 80,
+     "p": {
+      "handR": [
+       -0.35,
+       1.35,
+       0.4
+      ],
+      "fingR": "sword",
+      "elbowR": [
+       -0.6,
+       -0.4,
+       0
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:bc"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 1.0
+     }
+    ]
+   ]
+  },
+  "bc": {
+   "ma": "bac-ca",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      1.5
+     ],
+     "huong": -100,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.2,
+    1.3,
+    2.2
+   ],
+   "nhin": {
+    "nv": "cha",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.15,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.72)"
+ },
+ "thoai": [
+  {
+   "vai": "cha",
+   "nv": "cha",
+   "at": 0.4,
+   "text": "Vương Thiên Sơn, câm miệng! Năm xưa cha lúc lâm chung rõ ràng để lại cho tôi một phần gia sản — anh tìm mọi cách cấu kết họ hàng cướp mất! Hôm nay còn đứng đây mà nói!"
+  }
+ ],
+ "am": {
+  "nhac": "cang",
+  "nhac_to": 0.4
+ },
+ "ma": "s40"
+}

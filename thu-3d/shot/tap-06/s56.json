@@ -1,0 +1,111 @@
+{
+ "dai": 4.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#2a3048"
+ },
+ "nv": {
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.4,
+      0.48,
+      -0.8
+     ],
+     "huong": -90,
+     "tay": "trao",
+     "p": {
+      "spine": [
+       0.25,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ],
+    [
+     0.8,
+     [
+      1.0,
+      1.2,
+      2
+     ]
+    ],
+    [
+     1.6,
+     "nv:vl"
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.9,
+      0.48,
+      -0.8
+     ],
+     "huong": 90,
+     "tay": "an"
+    }
+   ],
+   "cam": [
+    [
+     "khoai",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:th"
+    ],
+    [
+     3.2,
+     [
+      2.4,
+      1.5,
+      -0.9
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.25,
+    1.35,
+    1.6
+   ],
+   "nhin": [
+    0.25,
+    0.9,
+    -0.8
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vh",
+   "nv": "th",
+   "at": 0.2,
+   "text": "Huynh giữ lấy mà ăn. Huynh mới tới, chưa biết đâu — cái thằng \"Hoàng Thử Lang\" ở Tạp Vụ Xứ một bụng nước bẩn. Mai làm việc là huynh biết. Mẹ nó, hắn chẳng coi bọn ký danh chúng ta là người!"
+  }
+ ],
+ "ma": "s56"
+}

@@ -1,0 +1,85 @@
+{
+ "dai": 3.6,
+ "boicanh": "hang",
+ "gio": "dem",
+ "bc": {
+  "dem": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -1.35,
+      0.12,
+      0.95
+     ],
+     "huong": -30,
+     "tay": "om-sach",
+     "p": {
+      "spine": [
+       0.45,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "tay_sung": [
+    [
+     0,
+     1.6
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.7,
+    "blink": 0.7
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "hat-chau",
+   "vi": [
+    -1.05,
+    0.05,
+    1.15
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.6,
+    1.3,
+    1.8
+   ],
+   "nhin": [
+    -1.0,
+    0.4,
+    0.9
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.5,
+   "text": "Đã vào thu. Núi đêm lạnh buốt."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.12
+   ]
+  ]
+ },
+ "ma": "s42"
+}

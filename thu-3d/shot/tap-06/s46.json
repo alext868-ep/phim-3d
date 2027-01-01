@@ -1,0 +1,146 @@
+{
+ "dai": 5.6,
+ "boicanh": "trong-nha",
+ "gio": "trua",
+ "bc": {
+  "cuaSang": "#e0e0d8"
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.6,
+    0,
+    -1.2
+   ],
+   "w": 1.2,
+   "d": 0.6,
+   "h": 0.72
+  },
+  {
+   "loai": "vat",
+   "ten": "ao-xam",
+   "vi": [
+    0.3,
+    0.79,
+    -1.2
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "the-bai",
+   "vi": [
+    0.85,
+    0.78,
+    -1.1
+   ],
+   "rot": [
+    1.5,
+    0,
+    0
+   ]
+  }
+ ],
+ "nv": {
+  "htl": {
+   "ma": "hoang-thu-lang",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.6,
+      0.45,
+      -1.9
+     ],
+     "huong": 0,
+     "tay": "dui",
+     "p": {
+      "spine": [
+       -0.1,
+       0,
+       0
+      ],
+      "handR": [
+       -0.15,
+       0.82,
+       0.45
+      ],
+      "fingR": "sword"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.2,
+    "angry": 0.3,
+    "blink": 0.45
+   },
+   "bieucam": [
+    [
+     5.0,
+     {
+      "blink": 1
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.3,
+      0.1
+     ],
+     "huong": 170,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:htl"
+    ]
+   ],
+   "bieucam_co": {
+    "neutral": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "htl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 1.1
+   },
+   "nhin": {
+    "nv": "htl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vh",
+   "nv": "htl",
+   "at": 0.2,
+   "text": "Nhóc, từ mai mặt trời vừa lên là có mặt ở đây. Việc của mày là gánh nước — chưa đủ mười chum thì khỏi ăn cơm. Bảy ngày liền không xong, ta bẩm trưởng lão đuổi mày khỏi Hằng Nhạc. Áo đây — nhớ cho kỹ: ký danh đệ tử chỉ được mặc áo xám, thành đệ tử chân chính mới được phát màu khác."
+  }
+ ],
+ "ma": "s46"
+}

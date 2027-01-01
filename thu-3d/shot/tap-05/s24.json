@@ -1,0 +1,71 @@
+{
+ "dai": 3.0,
+ "boicanh": "vach-vuc",
+ "gio": "sang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "roi",
+     "tu": [
+      0.5,
+      30,
+      1.5
+     ],
+     "huong": 0,
+     "huong_roi": 0,
+     "toc": 0.0
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1,
+    "sad": 0.6
+   },
+   "gio_toc": [
+    0,
+    3,
+    0
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 0,
+    "xa": 1.6,
+    "cao": -0.6
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 36
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.6,
+   "to": 0.7,
+   "text": "Cha… mẹ… Thiết Trụ bất hiếu. Vĩnh biệt."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "gio-manh",
+    0,
+    0.6,
+    3.0
+   ]
+  ],
+  "nhac": "buon",
+  "nhac_to": 0.35
+ },
+ "ma": "s24"
+}

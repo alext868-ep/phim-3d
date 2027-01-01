@@ -1,0 +1,125 @@
+{
+ "dai": 4.6,
+ "boicanh": "trong-xe",
+ "gio": "dem",
+ "nv": {
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.45,
+      0.92,
+      -0.85
+     ],
+     "huong": 0,
+     "tay": "tau-nghi"
+    }
+   ],
+   "cam": [
+    [
+     "tau",
+     "rightHand",
+     {
+      "rot": [
+       1.5,
+       0,
+       0
+      ],
+      "khoi": 0.0,
+      "lua": 0.0
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -0.2,
+      0.9,
+      0.6
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0,
+      0.92,
+      -0.85
+     ],
+     "huong": 0,
+     "tay": "om-sach"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      0.9,
+      1.5
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "cha",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.8
+   },
+   "nhin": {
+    "nv": "cha",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 32,
+   "lac": 0.2
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "cha",
+   "nv": "cha",
+   "at": 0.3,
+   "text": "Thiết Trụ… có gì đâu. Ngày cha bị đuổi khỏi nhà, cha còn buồn hơn con bây giờ — rồi cũng qua đấy thôi. Nghe cha, về nhà đọc sách cho tốt, sang năm thi huyện."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "vo-ngua",
+    0,
+    0.2,
+    5
+   ],
+   [
+    "banh-xe",
+    0,
+    0.2,
+    5
+   ]
+  ]
+ },
+ "ma": "s10"
+}

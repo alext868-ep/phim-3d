@@ -1,0 +1,73 @@
+{
+ "dai": 2.6,
+ "boicanh": "kiem-linh-cac",
+ "gio": "may-xam",
+ "nv": {
+  "klc": {
+   "ma": "thanh-nien-kiem-linh-cac",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.4,
+      -1.8
+     ],
+     "huong": -60,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "neutral": 1
+   },
+   "nhin": [
+    [
+     0,
+     [
+      -6,
+      1.2,
+      -1
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     1.6,
+     {
+      "aa": 0.6,
+      "blink": 0.8
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "klc",
+    "bo": "dau",
+    "goc": -10,
+    "xa": 1.1
+   },
+   "nhin": {
+    "nv": "klc",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "nv": "klc",
+   "at": 0.2,
+   "text": "Khảo hạch cuối. Vào được căn nhà này — hợp lệ."
+  }
+ ],
+ "ma": "s29"
+}

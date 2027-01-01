@@ -1,0 +1,92 @@
+{
+ "dai": 4.4,
+ "boicanh": "hang",
+ "gio": "hoang-hon",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      -1.35,
+      0.95
+     ],
+     "huong": -30,
+     "p": {
+      "handL": [
+       0.0,
+       1.25,
+       0.3
+      ],
+      "fingL": "cam",
+      "elbowL": [
+       0.5,
+       -0.5,
+       0
+      ]
+     }
+    }
+   ],
+   "tay_sung": [
+    [
+     0,
+     1.6
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl:tayT"
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.6
+   },
+   "cam": [
+    [
+     "hat-chau-do",
+     "leftHand",
+     {
+      "pos": [
+       0.04,
+       0.02,
+       0.05
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.8,
+    "cao": -0.05
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.08,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "at": 0.3,
+   "nghi": true,
+   "text": "Trong bụng chim… sao lại có hạt châu? Sơn Hải Kinh ở chỗ thầy đồ có chép: thú sống lâu năm trong người sẽ kết nội đan — người ăn vào sức mạnh vô cùng!"
+  }
+ ],
+ "ma": "s39"
+}

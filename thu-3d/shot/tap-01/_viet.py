@@ -126,7 +126,7 @@ shot('s11', dai=4.2, boicanh='nha-vuong', gio='dem',
      may=[dict(t=0, vi=[2.05, 0.55, 5.6], nhin=[2.05, 0.6, 2.6], fov=36)],
      thoai=[dict(vai='cha', at=0.5, text='Thiết Trụ, đời này không được quên ơn chú Tư!')], am=dict(nen=[['de', 0.08]], sfx=[['cop', 2.15, 0.35]], nhac='em', nhac_to=0.35))
 # ---------- S12 đêm nằm nhìn cửa sổ ----------
-shot('s12', dai=3.6, boicanh='trong-nha', gio='dem',
+shot('s12', dai=3.6, boicanh='trong-nha', gio='dem', bc=dict(bong=True),
      nv=dict(vl=dict(ma='vuong-lam-15t', hd=[dict(hd='nam', vi=[-0.95, -0.3], huong=90, cao=0.48, nghieng=True)], nhin=[[0, [2.4, 1.5, -0.9]]])),
      may=[dict(t=0, vi=[-2.3, 1.05, -0.55], nhin=[1.6, 1.15, -1.3], fov=44)], hk=dict(fade_vao=0.3),
      thoai=[dict(vai='vl', at=0.4, nghi=True, text='Thế giới bên ngoài… mình sắp được thấy rồi.')], am=dict(nen=[['de', 0.15]], sfx=[['cuoi-xa', 2.0, 0.3, 1.6]], nhac='em', nhac_to=0.3))

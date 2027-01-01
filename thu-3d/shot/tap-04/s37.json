@@ -1,0 +1,154 @@
+{
+ "dai": 2.8,
+ "boicanh": "dai-trach",
+ "gio": "chang-vang",
+ "hu": [
+  {
+   "loai": "den-long",
+   "vi": [
+    -4,
+    3.4,
+    0
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    4,
+    3.4,
+    0
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    0,
+    3.6,
+    3
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    -7,
+    3.2,
+    3
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    7,
+    3.2,
+    3
+   ]
+  }
+ ],
+ "nv": {
+  "kh": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      4.5,
+      0.4
+     ],
+     "den": [
+      2.6,
+      1.0
+     ],
+     "t0": 0,
+     "t1": 1.2,
+     "tay": "cam"
+    },
+    {
+     "hd": "tu-the",
+     "t0": 1.2,
+     "vi": [
+      2.6,
+      1.0
+     ],
+     "huong": -100,
+     "p": {
+      "handR": [
+       -0.1,
+       1.0,
+       0.4
+      ],
+      "fingR": "palm",
+      "handL": [
+       0.2,
+       0.9,
+       0.1
+      ],
+      "fingL": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "qua",
+     "leftHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:cha"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.4
+     }
+    ]
+   ]
+  },
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "om",
+     "vi": [
+      -1.2,
+      0.95
+     ],
+     "huong": 10,
+     "nv": "vl",
+     "bo": "dau"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    1.4,
+    3.8
+   ],
+   "nhin": [
+    2.2,
+    1.2,
+    1.0
+   ],
+   "fov": 38
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.8)"
+ },
+ "thoai": [
+  {
+   "vai": "dl2",
+   "nv": "kh",
+   "at": 1.2,
+   "text": "Lão nhị, quà hôm trước tôi mang sang làng… trả lại đây!"
+  }
+ ],
+ "ma": "s37"
+}

@@ -1,0 +1,68 @@
+{
+ "dai": 2.2,
+ "boicanh": "kiem-linh-cac",
+ "gio": "may-xam",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.4,
+      -0.9
+     ],
+     "huong": 90,
+     "tay": "nam-tay"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      5.9,
+      1.2,
+      0
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.3
+   },
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.5,
+      "happy": 0.2
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.8
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "at": 0.5,
+   "nghi": true,
+   "text": "Còn chút hy vọng cuối cùng…"
+  }
+ ],
+ "ma": "s32"
+}

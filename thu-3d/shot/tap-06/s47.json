@@ -1,0 +1,165 @@
+{
+ "dai": 2.8,
+ "boicanh": "trong-nha",
+ "gio": "trua",
+ "bc": {
+  "cuaSang": "#e0e0d8"
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.6,
+    0,
+    -1.2
+   ],
+   "w": 1.2,
+   "d": 0.6,
+   "h": 0.72
+  },
+  {
+   "loai": "vat",
+   "ten": "ao-xam",
+   "vi": [
+    0.3,
+    0.79,
+    -1.2
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "the-bai",
+   "vi": [
+    0.85,
+    0.78,
+    -1.1
+   ],
+   "rot": [
+    1.5,
+    0,
+    0
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.3,
+      0.1
+     ],
+     "huong": 170,
+     "p": {
+      "handR": [
+       -0.1,
+       0.85,
+       0.35
+      ],
+      "handL": [
+       0.1,
+       0.95,
+       0.2
+      ],
+      "fingR": "cam",
+      "fingL": "om"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:htl"
+    ]
+   ],
+   "bieucam_co": {
+    "neutral": 1
+   },
+   "cam": [
+    [
+     "the-bai",
+     "rightHand"
+    ],
+    [
+     "ao-xam",
+     "leftHand",
+     {
+      "pos": [
+       0.05,
+       0.02,
+       0.1
+      ]
+     }
+    ]
+   ]
+  },
+  "htl": {
+   "ma": "hoang-thu-lang",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.6,
+      0.45,
+      -1.9
+     ],
+     "huong": 0,
+     "tay": "dui",
+     "p": {
+      "spine": [
+       -0.25,
+       0,
+       0
+      ],
+      "head": [
+       0.1,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.8,
+    1.4,
+    0.8
+   ],
+   "nhin": [
+    0.4,
+    1.1,
+    -0.9
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.4,
+   "text": "Tôi ở đâu?"
+  },
+  {
+   "vai": "vh",
+   "nv": "htl",
+   "text": "Đi về phía bắc, thấy một dãy nhà thấp, đưa thẻ cho người ở đó."
+  }
+ ],
+ "ma": "s47"
+}

@@ -1,0 +1,121 @@
+{
+ "dai": 3.4,
+ "boicanh": "bac-da",
+ "gio": "chieu",
+ "nv": {
+  "dt": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      51,
+      1.0
+     ],
+     "huong": -90,
+     "tay": "sau",
+     "cao": 17.6
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tsh"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.4
+   }
+  },
+  "tsh": {
+   "ma": "truong-su-huynh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      50.2,
+      0.9
+     ],
+     "huong": 80,
+     "tay": "sau",
+     "cao": 17.6
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:dt"
+    ]
+   ]
+  },
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      48.4,
+      1.6
+     ],
+     "huong": 80,
+     "tay": "buong",
+     "cao": 17.6
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      47.8,
+      1.2
+     ],
+     "huong": 80,
+     "tay": "buong",
+     "cao": 17.6
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:dt"
+    ],
+    [
+     1.8,
+     [
+      40,
+      16,
+      0
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    48.5,
+    19.0,
+    5.5
+   ],
+   "nhin": [
+    49.6,
+    18.8,
+    1.0
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tam",
+   "nv": "dt",
+   "at": 1.2,
+   "text": "Đã tìm về thì đưa tới khách phòng gặp mẹ nó."
+  }
+ ],
+ "ma": "s29"
+}

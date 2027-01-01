@@ -1,0 +1,102 @@
+{
+ "dai": 3.0,
+ "boicanh": "kiem-linh-cac",
+ "gio": "may-xam",
+ "nv": {
+  "klc": {
+   "ma": "thanh-nien-kiem-linh-cac",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.4,
+      -1.8
+     ],
+     "huong": -20,
+     "tay": "sau"
+    },
+    {
+     "hd": "tu-the",
+     "t0": 0.6,
+     "vi": [
+      1.4,
+      -1.8
+     ],
+     "huong": -20,
+     "tay": "sau",
+     "p": {
+      "spine": [
+       0.25,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     0.3,
+     {
+      "surprised": 0.5
+     }
+    ],
+    [
+     1.0,
+     {
+      "happy": 0.3
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.5,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "klc",
+    "bo": "dau",
+    "goc": -40,
+    "xa": 1.0
+   },
+   "nhin": {
+    "nv": "klc",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "nv": "klc",
+   "at": 0.3,
+   "text": "Ồ? Đừng do dự — cứ đi vào! Vào được nhà, được kiếm linh công nhận, thì dù hai vòng trước trượt cả — cũng được nhận làm đệ tử chân chính!"
+  }
+ ],
+ "ma": "s34"
+}

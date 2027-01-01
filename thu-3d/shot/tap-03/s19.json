@@ -1,0 +1,60 @@
+{
+ "dai": 2.6,
+ "boicanh": "bac-da",
+ "gio": "dem",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "bo",
+     "tu": [
+      32.5,
+      0.0,
+      13.21
+     ],
+     "den": [
+      32.6,
+      0.0,
+      13.21
+     ],
+     "t0": 0,
+     "t1": 2.6,
+     "met": true,
+     "nhip": 0.6
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6,
+    "blink": 0.55
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -40,
+    "xa": 0.6,
+    "cao": -0.05
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.7,
+   "to": 0.5,
+   "text": "…leo… lên…"
+  }
+ ],
+ "ma": "s19"
+}

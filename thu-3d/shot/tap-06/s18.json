@@ -1,0 +1,69 @@
+{
+ "dai": 3.4,
+ "boicanh": "day-vuc",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "nam",
+     "vi": [
+      0.2,
+      1.8
+     ],
+     "huong": 0,
+     "cao": 0
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      20,
+      1
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    3.5,
+    2.5,
+    6
+   ],
+   "nhin": [
+    0.2,
+    0.3,
+    1.2
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "at": 0.5,
+   "nghi": true,
+   "text": "Trời ơi… đừng có thú dữ nào tới… trước khi mình khoẻ lại."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.12
+   ]
+  ],
+  "nhac": "buon",
+  "nhac_to": 0.3
+ },
+ "ma": "s18"
+}

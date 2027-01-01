@@ -1,0 +1,93 @@
+{
+ "dai": 3.2,
+ "boicanh": "bai-khao-hach",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.2,
+      0.6
+     ],
+     "huong": 60,
+     "tay": "nam-tay"
+    }
+   ],
+   "bieucam_co": {
+    "neutral": 1
+   },
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ],
+    [
+     0.6,
+     "nv:tsh"
+    ]
+   ]
+  },
+  "vt": {
+   "ma": "vuong-trac",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.2,
+      0.8
+     ],
+     "huong": -100,
+     "tay": "khoanh"
+    }
+   ]
+  },
+  "tsh": {
+   "ma": "truong-su-huynh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.5,
+      0.3
+     ],
+     "huong": -90,
+     "tay": "chap"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 40,
+    "xa": 0.85
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.8,
+   "text": "Thượng tiên, cha mẹ con đang đợi. Xin ngài đưa con về sớm."
+  }
+ ],
+ "ma": "s07"
+}

@@ -1,0 +1,74 @@
+{
+ "dai": 4.2,
+ "boicanh": "dai-dien",
+ "gio": "dem",
+ "nv": {
+  "ly": {
+   "ma": "ly-truong-lao",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.1,
+      0.9,
+      -3.8
+     ],
+     "huong": 0,
+     "tay": "dui"
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   },
+   "bieucam": [
+    [
+     3.4,
+     {
+      "blink": 0.4
+     }
+    ],
+    [
+     3.8,
+     {
+      "blink": 1
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     3.4,
+     "nv:ml"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.1,
+    1.9,
+    -1.9
+   ],
+   "nhin": {
+    "nv": "ly",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.15,
+     0
+    ]
+   },
+   "fov": 36
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "gia",
+   "nv": "ly",
+   "at": 0.3,
+   "text": "Đứa nhỏ này tự sát được một lần… thì có thể lần hai. Thôi — cho đỡ phiền về sau, phá lệ nhận nó làm ký danh đệ tử."
+  }
+ ],
+ "ma": "s38"
+}

@@ -1,0 +1,83 @@
+{
+ "dai": 3.6,
+ "boicanh": "hang",
+ "gio": "hoang-hon",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      -1.35,
+      0.95
+     ],
+     "huong": -30,
+     "p": {
+      "handL": [
+       0.0,
+       1.0,
+       0.35
+      ],
+      "fingL": "cam",
+      "elbowL": [
+       0.5,
+       -0.5,
+       0
+      ]
+     }
+    }
+   ],
+   "tay_sung": [
+    [
+     0,
+     1.6
+    ]
+   ],
+   "cam": [
+    [
+     "hat-chau-do",
+     "leftHand",
+     {
+      "den": 1.6,
+      "pos": [
+       0.04,
+       0.02,
+       0.05
+      ]
+     }
+    ],
+    [
+     "hat-chau",
+     "leftHand",
+     {
+      "tu": 1.6,
+      "pos": [
+       0.04,
+       0.02,
+       0.05
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "tayT",
+    "goc": 0,
+    "xa": 0.35,
+    "cao": 0.08
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "tayT"
+   },
+   "fov": 30
+  }
+ ],
+ "ma": "s40"
+}

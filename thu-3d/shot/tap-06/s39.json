@@ -1,0 +1,90 @@
+{
+ "dai": 3.6,
+ "boicanh": "dai-dien",
+ "gio": "dem",
+ "nv": {
+  "ma": {
+   "ma": "ma-truong-lao",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -3.2,
+      0.5,
+      -1.2
+     ],
+     "huong": 35,
+     "tay": "ban"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   },
+   "nhin": [
+    [
+     0,
+     "nv:ly"
+    ]
+   ]
+  },
+  "ly": {
+   "ma": "ly-truong-lao",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.1,
+      0.9,
+      -3.8
+     ],
+     "huong": 0,
+     "tay": "dui"
+    }
+   ],
+   "bieucam": [
+    [
+     1.6,
+     {
+      "angry": 0.4
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     1.6,
+     "nv:ma"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.6,
+    1.7,
+    0.8
+   ],
+   "nhin": [
+    -1.4,
+    1.2,
+    -2.6
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "bc",
+   "nv": "ma",
+   "at": 0.2,
+   "text": "Lý trưởng lão! Hằng Nhạc ta hèn tới mức ấy sao — vì sống chết một phàm nhân mà phá lệ?"
+  },
+  {
+   "vai": "gia",
+   "nv": "ly",
+   "text": "Mã trưởng lão, chưởng môn giao việc này cho chúng ta toàn quyền. Xử không xong, thằng phế vật ấy tự sát lần nữa, cha mẹ nó rêu rao Hằng Nhạc bức chết con họ — thế không hèn à? Ông chịu trách nhiệm? Ông chịu thì ta không quản nữa."
+  }
+ ],
+ "ma": "s39"
+}

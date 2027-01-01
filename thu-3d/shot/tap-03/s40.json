@@ -1,0 +1,62 @@
+{
+ "dai": 3.4,
+ "boicanh": "kiem-linh-cac",
+ "gio": "may-xam",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      -4.6,
+      -0.3
+     ],
+     "huong": 90
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      5,
+      0.5,
+      0
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "happy": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 0,
+    "xa": 0.9,
+    "cao": 0.05
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "at": 1.0,
+   "text": "Không hợp lệ. Kế tiếp."
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.6)"
+ },
+ "ma": "s40"
+}

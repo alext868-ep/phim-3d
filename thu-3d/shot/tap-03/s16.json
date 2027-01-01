@@ -1,0 +1,95 @@
+{
+ "dai": 3.6,
+ "boicanh": "bac-da",
+ "gio": "hoang-hon",
+ "nv": {
+  "mv": {
+   "ma": "trung-nien-mat-vang",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      26.9,
+      -0.45
+     ],
+     "cao": 11.01,
+     "huong": -90,
+     "tay": "sau",
+     "dat_tay": "vl",
+     "nang": 0.15,
+     "p": {
+      "spine": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "gat": [
+    [
+     2.0,
+     0.0
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "bo",
+     "tu": [
+      26.5,
+      0.0,
+      10.81
+     ],
+     "den": [
+      26.6,
+      0.0,
+      10.81
+     ],
+     "t0": 0,
+     "t1": 3.6,
+     "met": true
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "loe-dau",
+   "nv": "vl",
+   "tu": 0.6,
+   "dai": 0.4,
+   "mau": "xam"
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    26.2,
+    12.9,
+    1.0
+   ],
+   "nhin": [
+    26.6,
+    10.9,
+    0
+   ],
+   "fov": 36
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "gia",
+   "nv": "mv",
+   "at": 1.2,
+   "text": "Nghị lực tuyệt hảo… đáng tiếc tư chất quá tầm thường. Vô duyên… vô duyên thôi."
+  }
+ ],
+ "ma": "s16"
+}

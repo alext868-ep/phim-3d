@@ -1,0 +1,78 @@
+{
+ "dai": 4.0,
+ "boicanh": "dai-dien",
+ "gio": "dem",
+ "nv": {
+  "ml": {
+   "ma": "trung-nien-mat-lanh",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -1.2,
+      0.5,
+      -2.2
+     ],
+     "huong": 15,
+     "tay": "dui"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4,
+    "blink": 0.4
+   },
+   "nhin": [
+    [
+     0,
+     [
+      -1,
+      0.6,
+      -0.5
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ml",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.85
+   },
+   "nhin": {
+    "nv": "ml",
+    "bo": "dau"
+   },
+   "fov": 30
+  },
+  {
+   "t": 1.8,
+   "vi": {
+    "nv": "ml",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.85
+   },
+   "nhin": {
+    "nv": "ml",
+    "bo": "dau"
+   },
+   "fov": 30,
+   "den": {
+    "fov": 28.2
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "at": 0.3,
+   "nghi": true,
+   "text": "Vương Lâm à Vương Lâm… giúp được gì ta đã giúp cả rồi. Khối tinh thiết chú Tư ngươi đưa ta — ta xin nhận vậy. Lạ thật… một phàm nhân, sao có được thứ này?"
+  }
+ ],
+ "ma": "s41"
+}

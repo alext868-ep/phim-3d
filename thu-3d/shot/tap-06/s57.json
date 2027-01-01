@@ -1,0 +1,56 @@
+{
+ "dai": 5.0,
+ "boicanh": "hnp-khu",
+ "gio": "sang-suong",
+ "bc": {
+  "don_ganh": true
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.5,
+    1.2,
+    3.5
+   ],
+   "nhin": [
+    -5,
+    0.5,
+    -1.7
+   ],
+   "fov": 42
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.6,
+  "fade_ra": 0.6
+ },
+ "chu": [
+  {
+   "text": "TIÊN NGHỊCH",
+   "phu": "Hết phần 1 (Chương 1–10)",
+   "kieu": "tieu-de",
+   "tu": 2.0,
+   "den": 5.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.3,
+   "text": "Mười chum nước mỗi ngày… và một hạt châu không ai được biết."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "ga-gay",
+    0.2,
+    0.3
+   ]
+  ],
+  "nhac": "ket",
+  "nhac_to": 0.5
+ },
+ "ma": "s57"
+}

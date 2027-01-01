@@ -176,6 +176,63 @@ export const HD = {
     const p = coBan(a); p.rootX = 0.9; p.footL = null; p.footR = null; p.legRot = { left: [0.3 + 0.1 * Math.sin(u * 7), 0, 0.1], right: [0.5 + 0.1 * Math.sin(u * 7 + 1), 0, -0.1], leftK: 0.4, rightK: 0.5 };
     p.handL = V(0.35, 1.0, 0.25 + 0.05 * Math.sin(u * 9)); p.handR = V(-0.35, 1.0, 0.25); p.head = [-0.5, 0, 0]; p.wind = V(0, 0.3, -2.5); return p;
   },
+  'bo'(nv, u, a) { // bò lên bậc: a.tu [x,z,y] -> a.den [x,z,y] trong t0..t1 (tay kéo, gối đẩy)
+    const D = (a.t1 ?? 3) - (a.t0 ?? 0); const x = clamp(u / D); const A = V(a.tu[0], a.tu[2] || 0, a.tu[1]), Bp = V(a.den[0], a.den[2] || 0, a.den[1]);
+    const q = HD.quy(nv, 9, { ...a, vi: [0, 0], lay: 0, giu: 99 }); const p = { ...q }; p.pos = A.clone().lerp(Bp, x); p.heading = Math.atan2(Bp.x - A.x, Bp.z - A.z);
+    const w = Math.sin(u * (a.nhip || 1.2) * 2 * Math.PI);
+    p.rootX = -0.35; p.pos.y += 0.1; p.spine = [0.35, 0, 0.05 * w]; p.head = [-0.35, 0, 0]; p.hipPitch = 0.55;
+    p.handL = V(0.14, 0.32 + 0.08 * Math.max(0, w), 0.55 + 0.06 * w); p.handR = V(-0.14, 0.32 + 0.08 * Math.max(0, -w), 0.55 - 0.06 * w); p.fingL = p.fingR = 'cam'; p.wristL = [0, 0, -0.5]; p.wristR = [0, 0, -0.5];
+    if (a.met) p.expr = { sad: 0.5, blink: 0.35 }; return p;
+  },
+  'roi'(nv, u, a) { // rơi khỏi mép: a.tu [x,y,z], bay theo hướng a.huong_roi (độ), xoay người, tay quơ
+    const p = coBan({ ...a, vi: [a.tu[0], a.tu[2]] }); const d = deg(a.huong_roi ?? 0); const v = a.toc || 2.2;
+    p.pos = V(a.tu[0] + Math.sin(d) * v * u, a.tu[1] + 1.5 * u - 4.9 * u * u, a.tu[2] + Math.cos(d) * v * u); p.rootX = -1.2 * u; p.rootZ = 0.8 * Math.sin(u * 3); p.rotOrder = 'XYZ';
+    p.footL = null; p.footR = null; p.legRot = { left: [-0.6 + 0.4 * Math.sin(u * 9), 0, 0.2], right: [0.3 - 0.4 * Math.sin(u * 9), 0, -0.2], leftK: 0.6, rightK: 0.3 };
+    p.handL = V(0.5, 1.5 + 0.2 * Math.sin(u * 11), 0.2); p.handR = V(-0.5, 1.5 + 0.2 * Math.cos(u * 11), 0.2); p.fingL = p.fingR = 'palm'; p.expr = { surprised: 1, aa: 0.8 }; return p;
+  },
+  'ngoi-bet'(nv, u, a) { // ngồi bệt dưới đất, hai tay chống sau
+    const k = unitK(nv); const p = HD.ngoi(nv, u, { ...a, tay: 'dui', ghe: [a.vi[0], 0.1 * k, a.vi[1]] }); p.footL = V(0.14, F, 0.42); p.footR = V(-0.12, F, 0.36); p.spine = [-0.15, 0, 0];
+    p.handL = V(0.2, 0.18, -0.2); p.handR = V(-0.2, 0.18, -0.2); p.elbowL = V(0.5, 0, -0.5); p.elbowR = V(-0.5, 0, -0.5); p.fingL = p.fingR = 'palm'; p.wristL = null; p.wristR = null; return p;
+  },
+  'bi-day'(nv, u, a) { // bị lực vô hình hất lùi: tay che mặt, trượt gót, bay lùi rồi ngã ngồi ở a.den
+    const A = V(a.vi[0], 0, a.vi[1]), Bp = V(a.den[0], 0, a.den[1]); const b = a.bay || 0.7; const x = clamp(u / b);
+    const p = coBan({ ...a }); p.pos = A.clone().lerp(Bp, 1 - Math.pow(1 - x, 2)); p.pos.y = 0.5 * Math.sin(Math.PI * Math.min(1, x * 1.1)) * (a.cao ?? 1);
+    p.spine = [-0.45, 0, 0]; p.head = [-0.35, 0, 0]; p.handL = V(0.05, 1.32, 0.18); p.handR = V(-0.05, 1.3, 0.2); p.fingL = p.fingR = 'palm'; p.wristL = [0, 0, 1.0]; p.wristR = [0, 0, 1.0];
+    p.footL = V(0.12, F, 0.35); p.footR = V(-0.12, F, 0.25); p.drop = 0.12; p.expr = { surprised: 0.7, blink: 0.6 }; p.wind = V(Math.sin(p.heading), 0.3, Math.cos(p.heading)).multiplyScalar(3);
+    if (x >= 1) { const q = HD['ngoi-bet'](nv, u, { ...a, vi: a.den }); return tron(p, q, seg(u, b, b + 0.3)); }
+    return p;
+  },
+  'nam-ngat'(nv, u, a) { // từ tư thế bò đổ nghiêng rồi nằm im (ngất)
+    const p0 = HD.bo(nv, 9, { ...a, tu: [a.vi[0], a.vi[1], a.cao || 0], den: [a.vi[0] + 0.01, a.vi[1], a.cao || 0], t0: 0, t1: 10 }); const q = HD.nam(nv, u, { ...a, nghieng: true, cao: (a.cao || 0) + 0.02 });
+    q.heading = p0.heading + Math.PI / 2; return tron(p0, q, seg(u, 0, 0.45));
+  },
+  'om'(nv, u, a, ctx) { // ôm người khác (a.nv); a.quy = quỳ mà ôm
+    const p = a.quy ? HD.quy(nv, 9, { ...a }) : coBan(a); const o = ctx.nv[a.nv]; if (!o) return p; const k = seg(u, 0, 0.4);
+    o.root.updateMatrixWorld(true); const c = o.diem(a.bo || 'nguc'); const q = o.root.getWorldQuaternion(new THREE.Quaternion());
+    const lx = V(1, 0, 0).applyQuaternion(q), bz = V(0, 0, -1).applyQuaternion(q);
+    const TL = c.clone().addScaledVector(lx, -0.13).addScaledVector(bz, 0.08), TR = c.clone().addScaledVector(lx, 0.13).addScaledVector(bz, 0.08); TL.isWorld = TR.isWorld = true;
+    if (k > 0.3) { p.handL = TR; p.handR = TL; p.elbowL = V(0.7, -0.2, 0); p.elbowR = V(-0.7, -0.2, 0); p.fingL = p.fingR = 'om'; }
+    p.spine = [(p.spine?.[0] || 0) + 0.2, 0, 0]; p.expr = { sad: 0.7, blink: 0.4 }; return p;
+  },
+  'vac-ghe'(nv, u, a) { const p = coBan(a); const k = seg(u, 0, 0.5); p.handL = V(0.25, lerp(0.7, 1.75, k), 0.15); p.handR = V(-0.25, lerp(0.7, 1.75, k), 0.15); p.elbowL = V(0.6, -0.3, 0); p.elbowR = V(-0.6, -0.3, 0); p.fingL = p.fingR = 'cam'; p.wristL = [0, 0, 1.3]; p.wristR = [0, 0, 1.3]; p.spine = [0.3 * (1 - k) - 0.1 * k, 0, 0]; p.expr = { angry: 1, aa: 0.5 }; return p; },
+  'tut-day'(nv, u, a) { // tụt dây sát vách (mặt quay vào vách, a.huong), từ a.tu [x,y,z] xuống a.den [x,y,z]
+    const D = (a.t1 ?? 3) - (a.t0 ?? 0); const x = clamp(u / D); const p = coBan({ ...a, vi: [a.tu[0], a.tu[2]] }); p.pos = V3(a.tu).lerp(V3(a.den), x);
+    const w = Math.sin(u * 5); p.footL = null; p.footR = null; p.legRot = { left: [-0.5 - 0.3 * w, 0, 0.15], right: [-0.5 + 0.3 * w, 0, -0.15], leftK: 0.7 + 0.2 * w, rightK: 0.7 - 0.2 * w };
+    p.handL = V(0.03, 1.55 + 0.08 * w, 0.18); p.handR = V(-0.03, 1.35 - 0.08 * w, 0.18); p.fingL = p.fingR = 'fist'; p.spine = [-0.2, 0, 0]; p.head = [0.2, 0, 0]; return p;
+  },
+  'treo'(nv, u, a) { // treo một tay trên cành (a.vi [x,y,z] = điểm nắm)
+    const k = unitK(nv); const p = coBan({ ...a, vi: [a.vi[0], a.vi[2]] }); p.pos = V(a.vi[0], a.vi[1] - 1.9 * k, a.vi[2]); p.footL = null; p.footR = null;
+    p.legRot = { left: [0.1 * Math.sin(u * 2), 0, 0.05], right: [-0.1 * Math.sin(u * 2), 0, -0.05], leftK: 0.15, rightK: 0.3 };
+    const T = V(a.vi[0], a.vi[1], a.vi[2]); T.isWorld = true; p.handR = T; p.elbowR = V(-0.3, 0, -0.3); p.fingR = 'fist'; p.handL = a.tay_kia ? V(0.15, 1.0, 0.2) : V(0.3, 1.0, 0.1); p.fingL = a.tay_kia ? 'cam' : 'relax';
+    p.expr = { sad: 0.5, angry: 0.3 }; return p;
+  },
+  'lan'(nv, u, a) { // tiếp đất cuộn tròn lăn 2 vòng theo hướng a.huong, từ a.vi
+    const k = unitK(nv); const p = coBan(a); const x = clamp(u / (a.lan || 0.9)); const d = V(Math.sin(p.heading), 0, Math.cos(p.heading));
+    p.pos.addScaledVector(d, x * 1.6 * k); p.pos.y = 0.35 * k; p.rootX = x * Math.PI * 4; p.rotOrder = 'YXZ'; p.footL = null; p.footR = null;
+    p.legRot = { left: [-1.8, 0, 0.1], right: [-1.8, 0, -0.1], leftK: 2.2, rightK: 2.2 }; p.handL = V(0.15, 0.9, 0.35); p.handR = V(-0.15, 0.9, 0.35); p.fingL = p.fingR = 'fist'; p.spine = [0.6, 0, 0]; p.head = [0.5, 0, 0];
+    if (x >= 1) { const q = HD.nam(nv, u, { ...a, vi: [p.pos.x, p.pos.z], cao: 0, nghieng: true }); return tron(p, q, seg(u, a.lan || 0.9, (a.lan || 0.9) + 0.3)); }
+    return p;
+  },
   'nhin-xa'(nv, u, a) { const p = coBan(a); tayPose(p, a.tay); p.head = [-0.15, 0, 0]; return p; },
 };
 

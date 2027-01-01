@@ -40,5 +40,5 @@ spawnSync(FF, ['-v', 'error', '-f', 'lavfi', '-i', `color=c=black:s=${W}x${H}:d=
 const list = path.join(KD, 'list.txt'); fs.writeFileSync(list, [...T.shots.map(m => `file '${path.join(KD, m + '.mp4').replace(/\\/g, '/')}'`), `file '${card.replace(/\\/g, '/')}'`].join('\n'));
 const XD = path.join(ROOT, '..', 'xuat'); fs.mkdirSync(XD, { recursive: true });
 const dst = path.join(XD, tap + '.mp4');
-const r = spawnSync(FF, ['-v', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-i', path.join(KD, 'am.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', String(A.crf || 21), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', '-y', dst], { stdio: 'inherit' });
+const r = spawnSync(FF, ['-v', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-i', path.join(KD, 'am.wav'), '-map', '0:v', '-map', '1:a', ...(W !== 1920 ? ['-vf', 'scale=1920:1080:flags=lanczos'] : []), '-c:v', 'libx264', '-preset', 'medium', '-crf', String(A.crf || 21), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', '-y', dst], { stdio: 'inherit' });
 console.log('GHÉP', r.status === 0 ? 'xong' : 'lỗi', dst, (fs.statSync(dst).size / 1e6).toFixed(1) + 'MB');

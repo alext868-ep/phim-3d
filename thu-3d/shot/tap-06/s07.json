@@ -1,0 +1,57 @@
+{
+ "dai": 3.2,
+ "boicanh": "hang",
+ "gio": "sang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      -1.35,
+      0.6
+     ],
+     "huong": 20,
+     "p": {
+      "handL": [
+       0.05,
+       1.2,
+       0.25
+      ],
+      "handR": [
+       -0.05,
+       1.2,
+       0.25
+      ],
+      "fingL": "cam",
+      "fingR": "cam"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl:tayT"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.95
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc"
+   },
+   "fov": 32
+  }
+ ],
+ "ma": "s07"
+}

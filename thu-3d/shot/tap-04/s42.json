@@ -1,0 +1,116 @@
+{
+ "dai": 2.8,
+ "boicanh": "dai-trach",
+ "gio": "dem",
+ "hu": [
+  {
+   "loai": "den-long",
+   "vi": [
+    -4,
+    3.4,
+    0
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    4,
+    3.4,
+    0
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    0,
+    3.6,
+    3
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    -7,
+    3.2,
+    3
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    7,
+    3.2,
+    3
+   ]
+  }
+ ],
+ "nv": {
+  "bc": {
+   "ma": "bac-ca",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      1.5
+     ],
+     "huong": -100,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:cha"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "surprised": 0.4
+     }
+    ],
+    [
+     0.5,
+     {
+      "angry": 0.7
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "bc",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.0
+   },
+   "nhin": {
+    "nv": "bc",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.7)"
+ },
+ "thoai": [
+  {
+   "vai": "bc",
+   "nv": "bc",
+   "at": 0.3,
+   "text": "Chuyện cũ nhắc làm gì! Con chú vốn không phải cái số, ta có lòng khuyên, chú không cảm ơn lại còn nổi đoá — hừ! Thượng bất chính hạ tắc loạn!"
+  }
+ ],
+ "ma": "s42"
+}

@@ -1,0 +1,113 @@
+{
+ "dai": 3.6,
+ "boicanh": "hang",
+ "gio": "hoang-hon",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      -1.35,
+      0.95
+     ],
+     "huong": -30,
+     "p": {
+      "handL": [
+       0.0,
+       1.35,
+       0.15
+      ],
+      "fingL": "cam"
+     }
+    },
+    {
+     "hd": "ngoi-bet",
+     "t0": 1.6,
+     "vi": [
+      -1.35,
+      0.95
+     ],
+     "huong": -30
+    }
+   ],
+   "tay_sung": [
+    [
+     0,
+     1.6
+    ]
+   ],
+   "cam": [
+    [
+     "hat-chau",
+     "leftHand",
+     {
+      "den": 2.2,
+      "pos": [
+       0.04,
+       0.02,
+       0.05
+      ]
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     0.3,
+     {
+      "angry": 0.5
+     }
+    ],
+    [
+     1.0,
+     {
+      "happy": 0.4,
+      "sad": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "hat-chau",
+   "vi": [
+    -1.05,
+    0.05,
+    1.15
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 15,
+    "xa": 0.9
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 1.2,
+   "text": "Thiết Trụ à, mày mơ hão quá rồi. Trên đời làm gì có chuyện trùng hợp thế — con chim rơi chết trước mặt lại có nội đan."
+  }
+ ],
+ "ma": "s41"
+}

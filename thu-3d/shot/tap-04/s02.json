@@ -1,0 +1,100 @@
+{
+ "dai": 2.6,
+ "boicanh": "tren-may",
+ "gio": "chieu",
+ "nv": {
+  "tsh": {
+   "ma": "truong-su-huynh",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -14,
+       2,
+       0
+      ],
+      [
+       3.2,
+       14,
+       3,
+       0
+      ]
+     ],
+     "lech": 80
+    }
+   ],
+   "gio_toc": [
+    -3,
+    0,
+    0
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "theo_nv": {
+    "nv": "tsh",
+    "lech": [
+     0.32,
+     0.55,
+     0
+    ]
+   },
+   "hd": [
+    {
+     "hd": "bi-kep",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "sad": 0.2
+   },
+   "gio_toc": [
+    -3,
+    0.5,
+    0
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -60,
+    "xa": 0.9
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.2,
+   "text": "Đi thì mang hy vọng. Về — chỉ còn tuyệt vọng."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "gio-manh",
+    0,
+    0.6,
+    2.6
+   ]
+  ],
+  "nhac": "im"
+ },
+ "ma": "s02"
+}

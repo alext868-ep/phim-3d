@@ -1,0 +1,106 @@
+{
+ "dai": 3.2,
+ "boicanh": "rung",
+ "gio": "sang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -4,
+      0.5
+     ],
+     "den": [
+      1.2,
+      0.2
+     ],
+     "t0": 0,
+     "t1": 2.2,
+     "tay": "tay-nai"
+    },
+    {
+     "hd": "dung",
+     "t0": 2.2,
+     "vi": [
+      1.2,
+      0.2
+     ],
+     "huong": 90,
+     "tay": "tay-nai"
+    }
+   ],
+   "nhin": [
+    [
+     2.2,
+     [
+      30,
+      20,
+      -10
+     ]
+    ]
+   ],
+   "cam": [
+    [
+     "tay-nai",
+     "leftHand",
+     {
+      "pos": [
+       0.03,
+       -0.12,
+       -0.05
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "chu": [
+  {
+   "text": "Ba ngày sau",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.2
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1,
+    1.2,
+    4.2
+   ],
+   "nhin": [
+    -1,
+    0.9,
+    0
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "at": 0.4,
+   "nghi": true,
+   "text": "Hôm ấy bị kẹp bay qua… ta nhớ láng máng — cứ đi mãi về phía đông."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "chim",
+    0.1
+   ],
+   [
+    "gio",
+    0.08
+   ]
+  ],
+  "nhac": "lang",
+  "nhac_to": 0.3
+ },
+ "ma": "s21"
+}

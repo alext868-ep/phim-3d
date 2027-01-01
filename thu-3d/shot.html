@@ -14,8 +14,8 @@
 import { THREE, V, V3, clamp, seg, lin, lerp, deg, hash, taoKhung, makePoints, HauKy } from './engine/core.js';
 import { NhanVat, datTuThe, daDungTam } from './engine/nhanvat.js';
 import { tuThe, giaTri } from './engine/hanhdong.js';
-import { BOICANH, anhSang, ghe, banGhe, denDau, khoi, xeNgua, denLong, nguoiDon } from './engine/boicanh.js';
-import { phiKiem, vetSang, laBay, buiNang, domSang, camDo, doVat, duong, kiemQuang, truongHong, cuonGio, loeDau, bayMau, loeDiem } from './engine/hieuung.js';
+import { BOICANH, anhSang, ghe, banGhe, denDau, khoi, xeNgua, denLong, nguoiDon, bachHo } from './engine/boicanh.js';
+import { phiKiem, vetSang, laBay, buiNang, domSang, camDo, doVat, duong, kiemQuang, truongHong, cuonGio, loeDau, bayMau, loeDiem, vetMau, songKhi, hut, suong } from './engine/hieuung.js';
 import { datMay } from './engine/mayquay.js';
 
 const P = new URLSearchParams(location.search);
@@ -52,7 +52,14 @@ for (const [i, h] of (S.hu || []).entries()) {
   }
   else if (h.loai === 'nguoi') { const mau = [0x6a5a48, 0x4a5a6a, 0x7a4a3a, 0x5a6a4a, 0x8a7a5a, 0x5a5048]; (h.vi || []).forEach((q, j) => nguoiDon(k.scene, [q[0], 0, q[1]], mau[(j * 7 + 3) % mau.length], 0.95 + hash(j, 2) * 0.12, deg(q[2] ?? h.huong ?? 0))); }
   else if (h.loai === 'dam-nguoi') { const mau = [0x6a5a48, 0x4a5a6a, 0x7a4a3a, 0x5a6a4a, 0x8a7a5a, 0x5a5048]; for (let j = 0; j < h.n; j++) { const a = hash(j, 1) * 6.283, r = Math.sqrt(hash(j, 2)) * (h.r || 2); nguoiDon(k.scene, [h.tam[0] + Math.cos(a) * r * (h.dx || 1), 0, h.tam[1] + Math.sin(a) * r * (h.dz || 1)], mau[j % mau.length], 0.93 + hash(j, 3) * 0.14, deg((h.huong ?? 0) + (hash(j, 4) - 0.5) * 30)); } }
+  else if (h.loai === 'ban-tron') { for (const q of h.vi) { const g = new THREE.Group(); g.position.set(q[0], q[2] || 0, q[1]); k.scene.add(g); const top = new THREE.Mesh(new THREE.CylinderGeometry(0.75, 0.75, 0.06, 24), new THREE.MeshToonMaterial({ color: 0x8a5a38 })); top.position.y = 0.74; top.castShadow = top.receiveShadow = true; g.add(top); const chan = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.2, 0.72, 10), new THREE.MeshToonMaterial({ color: 0x5a3a24 })); chan.position.y = 0.36; g.add(chan); for (let i = 0; i < 5; i++) { const b = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.07, 0.05, 12), new THREE.MeshToonMaterial({ color: [0xd8ccb4, 0xc09060, 0x8a3a2a][i % 3] })); b.position.set(Math.cos(i * 1.26) * 0.35, 0.8, Math.sin(i * 1.26) * 0.35); g.add(b); } if (h.nguoi) for (let i = 0; i < (h.nguoi || 0); i++) { const a = i / h.nguoi * 6.283 + q[0]; nguoiDon(k.scene, [q[0] + Math.cos(a) * 1.15, q[2] || 0, q[1] + Math.sin(a) * 1.15], [0x6a5a48, 0x4a5a6a, 0x7a4a3a, 0x5a6a4a, 0x8a7a5a][i % 5], 0.95, -a - Math.PI / 2); } } }
+  else if (h.loai === 'day-treo') { const A = V3(h.a), B = V3(h.b); const L = A.distanceTo(B); const c = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, L, 5), new THREE.MeshToonMaterial({ color: 0x8a7a60 })); c.position.copy(A.clone().lerp(B, 0.5)); c.quaternion.setFromUnitVectors(V(0, 1, 0), B.clone().sub(A).normalize()); k.scene.add(c); }
   else if (h.loai === 'kiem-quang') kiemQuang(k, h);
+  else if (h.loai === 'bach-ho') bachHo(k, h);
+  else if (h.loai === 'hut') hut(k, h);
+  else if (h.loai === 'suong') suong(k, h);
+  else if (h.loai === 'vet-mau') vetMau(k, h);
+  else if (h.loai === 'song-khi') songKhi(k, h);
   else if (h.loai === 'truong-hong') truongHong(k, h);
   else if (h.loai === 'cuon-gio') cuonGio(k, h);
   else if (h.loai === 'bay-mau') bayMau(k, h);
@@ -79,13 +86,14 @@ window._rig = { shot: S.ma, dai: DAI, frames: window._frames, tam: [...daDungTam
 window._meshInfo = []; window.setEnv = () => { };
 
 window.renderFrame = (frame) => {
-  const t = frame / FPS, dt = 1 / FPS;
+  const t = S.dong_bang != null ? S.dong_bang : frame / FPS, dt = S.dong_bang != null ? 0 : 1 / FPS;
   for (const [id, d] of Object.entries(defs)) {
     const nv = NV[id]; const p = tuThe(nv, d, t, ctx);
     if (d.theo && xe[d.theo]) { const g = xe[d.theo]; g.updateMatrixWorld(true); p.pos = g.localToWorld(p.pos.clone()); p.heading += g.rotation.y; if (g.userData.chay) p.pos.y += 0.012 * Math.abs(Math.sin(t * 9)); }
     if (d.theo_nv && NV[d.theo_nv.nv]) { const o = NV[d.theo_nv.nv]; o.root.updateMatrixWorld(true); p.pos = o.root.localToWorld(V3(d.theo_nv.lech || [0, 0, 0])); p.heading += o.root.rotation.y; }
     datTuThe(nv, p);
     nv.vrm.scene.visible = !(d.an && giaTri(d.an, t));
+    if (d.tay_sung) { const sc = giaTri(d.tay_sung, t) ?? 1; for (const b of ['rightHand', 'rightLowerArm']) nv.vrm.humanoid.getRawBoneNode(b)?.scale.setScalar(b === 'rightHand' ? sc : 1 + (sc - 1) * 0.3); }
   }
   const cam = datMay(k.camera, S.may || [{ t: 0, vi: [0, 1.6, 6], nhin: [0, 1, 0] }], t, ctx, DAI);
   const cut = cam !== lastShot; lastShot = cam;

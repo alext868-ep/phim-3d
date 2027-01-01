@@ -1,0 +1,107 @@
+{
+ "dai": 3.2,
+ "boicanh": "bai-khao-hach",
+ "gio": "chieu",
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.2,
+      0.4
+     ],
+     "huong": 90,
+     "tay": "sau"
+    },
+    {
+     "hd": "di",
+     "t0": 0.4,
+     "tu": [
+      0.2,
+      0.4
+     ],
+     "den": [
+      -1.2,
+      0.8
+     ],
+     "t1": 1.2
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -1.2,
+      0.8
+     ],
+     "huong": -100,
+     "tay": "khoanh",
+     "t0": 1.2
+    }
+   ],
+   "nhin": [
+    [
+     0.4,
+     "nv:vl"
+    ]
+   ],
+   "cam": [
+    [
+     "ngoc-boi",
+     "hips"
+    ]
+   ],
+   "bieucam": [
+    [
+     0.5,
+     {
+      "happy": 0.4,
+      "angry": 0.3
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.2,
+      0.6
+     ],
+     "huong": 60,
+     "tay": "nam-tay"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.4,
+    1.4,
+    3.6
+   ],
+   "nhin": [
+    -1.4,
+    1.2,
+    0.6
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vt",
+   "nv": "vt",
+   "at": 1.0,
+   "text": "Thiết Trụ, thế nào? Tao đã bảo mày không có cái số đó — mày với cha mày đều không tin. Giờ biết rồi chứ?"
+  }
+ ],
+ "ma": "s06"
+}

@@ -1,0 +1,111 @@
+{
+ "dai": 4.6,
+ "boicanh": "bac-da",
+ "gio": "sang-suong",
+ "nv": {
+  "tam": {
+   "ma": "tam-su-huynh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      51,
+      1.0
+     ],
+     "huong": -80,
+     "tay": "sau",
+     "cao": 17.6
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      51,
+      1.0
+     ],
+     "huong": 100,
+     "tay": "sau",
+     "cao": 17.6,
+     "t0": 4.0,
+     "tu_huong": -80
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ndt"
+    ],
+    [
+     1.5,
+     [
+      50,
+      18,
+      -4.5
+     ]
+    ]
+   ]
+  },
+  "ndt": {
+   "ma": "nu-de-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      49,
+      1.0
+     ],
+     "huong": 80,
+     "tay": "chap",
+     "cao": 17.6
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tam"
+    ],
+    [
+     2.6,
+     [
+      50,
+      18,
+      -4.5
+     ]
+    ],
+    [
+     3.3,
+     "nv:tam"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tam",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 1.1
+   },
+   "nhin": {
+    "nv": "tam",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tam",
+   "nv": "tam",
+   "at": 0.2,
+   "text": "Ba người hợp lệ — đưa tới Tạp Vụ Xứ. Hai mươi lăm kẻ bỏ cuộc — trả về gia tộc. Mười một đứa này, tỉnh lại thì đưa tới Kiếm Linh Các, xem có đứa nào hữu duyên với kiếm linh."
+  }
+ ],
+ "ma": "s27"
+}

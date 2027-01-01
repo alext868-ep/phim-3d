@@ -1,0 +1,53 @@
+{
+ "dai": 3.0,
+ "boicanh": "day-vuc",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "nam",
+     "vi": [
+      0,
+      1.7
+     ],
+     "huong": 0,
+     "cao": 0,
+     "nghieng": true,
+     "p": {}
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.7,
+    "blink": 0.5
+   },
+   "bieucam": [
+    [
+     0.8,
+     {
+      "blink": 0.8,
+      "aa": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 60,
+    "xa": 0.7
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 30
+  }
+ ],
+ "ma": "s16"
+}

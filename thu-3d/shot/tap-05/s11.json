@@ -1,0 +1,100 @@
+{
+ "dai": 3.8,
+ "boicanh": "trong-xe",
+ "gio": "dem",
+ "nv": {
+  "me": {
+   "ma": "me",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.45,
+      0.92,
+      -0.85
+     ],
+     "huong": -30,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.8
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0,
+      0.92,
+      -0.85
+     ],
+     "huong": 0,
+     "tay": "om-sach"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      0.9,
+      1.5
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "me",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8
+   },
+   "nhin": {
+    "nv": "me",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 32,
+   "lac": 0.2
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "me",
+   "nv": "me",
+   "at": 0.3,
+   "text": "Thiết Trụ, đừng làm chuyện dại. Mẹ chỉ có mình con — con mà có mệnh hệ gì, mẹ cũng không muốn sống nữa. Con… phải cứng cỏi lên."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "vo-ngua",
+    0,
+    0.2,
+    5
+   ]
+  ]
+ },
+ "ma": "s11"
+}

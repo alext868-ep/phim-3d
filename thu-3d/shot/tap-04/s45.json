@@ -1,0 +1,180 @@
+{
+ "dai": 4.4,
+ "boicanh": "dai-trach",
+ "gio": "dem",
+ "hu": [
+  {
+   "loai": "den-long",
+   "vi": [
+    -4,
+    3.4,
+    0
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    4,
+    3.4,
+    0
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    0,
+    3.6,
+    3
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    -7,
+    3.2,
+    3
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    7,
+    3.2,
+    3
+   ]
+  }
+ ],
+ "nv": {
+  "ct": {
+   "ma": "chu-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.2,
+      1.2
+     ],
+     "huong": 90,
+     "tay": "nam-tay"
+    },
+    {
+     "hd": "di",
+     "t0": 0.6,
+     "tu": [
+      -0.2,
+      1.2
+     ],
+     "den": [
+      0.5,
+      1.3
+     ],
+     "t1": 1.2
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0.5,
+      1.3
+     ],
+     "huong": 90,
+     "tay": "nam-tay",
+     "t0": 1.2
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:bc"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.7
+     }
+    ]
+   ]
+  },
+  "bc": {
+   "ma": "bac-ca",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      1.5
+     ],
+     "huong": -100,
+     "tay": "sau"
+    },
+    {
+     "hd": "di",
+     "t0": 2.6,
+     "tu": [
+      2.0,
+      1.5
+     ],
+     "den": [
+      2.3,
+      1.55
+     ],
+     "t1": 3.0
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      2.3,
+      1.55
+     ],
+     "huong": -100,
+     "tay": "chap",
+     "t0": 3.0
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ct"
+    ]
+   ],
+   "bieucam": [
+    [
+     2.6,
+     {
+      "surprised": 0.5,
+      "sad": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.6,
+    1.5,
+    3.8
+   ],
+   "nhin": [
+    1.0,
+    1.35,
+    1.3
+   ],
+   "fov": 38
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.7)"
+ },
+ "thoai": [
+  {
+   "vai": "ct",
+   "nv": "ct",
+   "at": 0.3,
+   "text": "Đại ca, có ai nói năng như thế không? Lão Tứ tôi nghe hết nổi rồi. Anh còn dám nhục nhị ca trước mặt tôi — đừng trách tôi không nể tình anh em."
+  }
+ ],
+ "ma": "s45"
+}

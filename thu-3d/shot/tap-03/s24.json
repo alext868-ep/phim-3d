@@ -1,0 +1,64 @@
+{
+ "dai": 3.4,
+ "boicanh": "bac-da",
+ "gio": "sang-suong",
+ "nv": {
+  "tam": {
+   "ma": "tam-su-huynh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      45.2,
+      0.9
+     ],
+     "huong": -100,
+     "tay": "sau",
+     "cao": 17.6
+    }
+   ],
+   "bieucam_co": {
+    "neutral": 1
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "nam-ngat",
+     "t0": -2,
+     "vi": [
+      39.8,
+      0
+     ],
+     "cao": 16.21,
+     "huong": 90
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    46.6,
+    19.4,
+    2.2
+   ],
+   "nhin": [
+    40,
+    16.2,
+    0
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.6,
+   "text": "Chưa tới mười trượng."
+  }
+ ],
+ "ma": "s24"
+}

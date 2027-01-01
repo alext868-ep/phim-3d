@@ -1,0 +1,146 @@
+{
+ "dai": 2.4,
+ "boicanh": "dai-trach",
+ "gio": "chang-vang",
+ "hu": [
+  {
+   "loai": "ban-tron",
+   "vi": [
+    [
+     -6.5,
+     1.6
+    ],
+    [
+     -6.5,
+     4.6
+    ],
+    [
+     -3.2,
+     1.6
+    ],
+    [
+     -3.2,
+     4.6
+    ],
+    [
+     3.2,
+     1.6
+    ],
+    [
+     3.2,
+     4.6
+    ],
+    [
+     6.5,
+     1.6
+    ],
+    [
+     6.5,
+     4.6
+    ]
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    -4,
+    3.4,
+    0
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    4,
+    3.4,
+    0
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    0,
+    3.6,
+    3
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    -7,
+    3.2,
+    3
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    7,
+    3.2,
+    3
+   ]
+  }
+ ],
+ "nv": {
+  "ct": {
+   "ma": "chu-tu",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -3.2,
+      0.42,
+      4.0
+     ],
+     "huong": 90,
+     "tay": "ban",
+     "dung_day": 0.1
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ]
+   ],
+   "bieucam": [
+    [
+     0.2,
+     {
+      "angry": 0.9
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ct",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 1.1
+   },
+   "nhin": {
+    "nv": "ct",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ct",
+   "nv": "ct",
+   "at": 0.6,
+   "text": "Vương Trác! Có thành tiên nhân thì cũng đừng láo trước mặt ta! Hổ Tử nhà ta thế nào — liên quan gì tới mày!"
+  }
+ ],
+ "ma": "s27"
+}

@@ -1,0 +1,124 @@
+{
+ "dai": 3.6,
+ "boicanh": "bai-khao-hach",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.2,
+      0.6
+     ],
+     "huong": 60,
+     "tay": "nam-tay"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.3
+   }
+  },
+  "vh": {
+   "ma": "vuong-hao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.9,
+      0.5
+     ],
+     "huong": 80,
+     "tay": "khoanh"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ]
+   ]
+  },
+  "vt": {
+   "ma": "vuong-trac",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.2,
+      0.4
+     ],
+     "huong": 90,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tsh"
+    ]
+   ],
+   "cam": [
+    [
+     "ngoc-boi",
+     "hips"
+    ]
+   ]
+  },
+  "tsh": {
+   "ma": "truong-su-huynh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.5,
+      0.3
+     ],
+     "huong": -90,
+     "tay": "chap"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.3,
+    1.5,
+    4.4
+   ],
+   "nhin": [
+    -0.3,
+    1.2,
+    0.4
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "nv": "tsh",
+   "at": 0.2,
+   "text": "Vương Trác sư đệ, chúc mừng đệ thành đồ đệ Đạo Hư sư thúc — tiền đồ vô lượng."
+  },
+  {
+   "vai": "vt",
+   "nv": "vt",
+   "text": "Đương nhiên. Sư phụ nói lo xong việc tục ở nhà là về tu luyện ngay."
+  }
+ ],
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.3
+ },
+ "ma": "s04"
+}

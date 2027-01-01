@@ -1,0 +1,61 @@
+{
+ "dai": 4.0,
+ "boicanh": "dai-dien",
+ "gio": "dem",
+ "nv": {
+  "ml": {
+   "ma": "trung-nien-mat-lanh",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -1.2,
+      0.5,
+      -2.2
+     ],
+     "huong": 15,
+     "tay": "dui"
+    }
+   ],
+   "bieucam_co": {
+    "neutral": 1
+   },
+   "nhin": [
+    [
+     0,
+     "nv:ma"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ml",
+    "bo": "dau",
+    "goc": -10,
+    "xa": 1.0
+   },
+   "nhin": {
+    "nv": "ml",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "nv": "ml",
+   "at": 0.3,
+   "text": "Mã trưởng lão nói rất đúng — nhìn khắp Triệu quốc, Hằng Nhạc ta là chẳng ra gì nhất. Nhưng đứa bé ấy nếu thật sự chết gần đây… sau này cha mẹ nào còn dám đưa con tới?"
+  }
+ ],
+ "ma": "s36"
+}

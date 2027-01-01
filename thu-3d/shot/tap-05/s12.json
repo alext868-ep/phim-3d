@@ -1,0 +1,153 @@
+{
+ "dai": 3.4,
+ "boicanh": "trong-xe",
+ "gio": "dem",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0,
+      0.92,
+      -0.85
+     ],
+     "huong": 0,
+     "tay": "om-sach"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:cha"
+    ],
+    [
+     0.8,
+     "nv:me"
+    ],
+    [
+     1.6,
+     [
+      0,
+      0.9,
+      1.5
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "neutral": 1
+   },
+   "gat": [
+    [
+     1.5,
+     0.2
+    ]
+   ]
+  },
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.45,
+      0.92,
+      -0.85
+     ],
+     "huong": 0,
+     "tay": "tau-nghi"
+    }
+   ],
+   "cam": [
+    [
+     "tau",
+     "rightHand",
+     {
+      "rot": [
+       1.5,
+       0,
+       0
+      ],
+      "khoi": 0.0,
+      "lua": 0.0
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ],
+    [
+     1.4,
+     [
+      -0.3,
+      0.9,
+      0
+     ]
+    ]
+   ]
+  },
+  "me": {
+   "ma": "me",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.45,
+      0.92,
+      -0.85
+     ],
+     "huong": 0,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 0,
+    "xa": 0.85
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 30,
+   "lac": 0.2
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.6,
+   "text": "Cha, mẹ yên tâm. Con không làm chuyện dại đâu. Con có dự định rồi. Cha mẹ đừng lo."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "vo-ngua",
+    0,
+    0.2,
+    5
+   ]
+  ]
+ },
+ "ma": "s12"
+}

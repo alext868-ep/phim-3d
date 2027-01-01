@@ -1,0 +1,62 @@
+{
+ "dai": 2.6,
+ "boicanh": "day-vuc",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      0.2,
+      1.5
+     ],
+     "huong": 0
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      5,
+      20,
+      -3
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.9
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.3,
+   "text": "Cha! Con ở đây——!"
+  }
+ ],
+ "am": {
+  "nhac": "dang",
+  "nhac_to": 0.35
+ },
+ "ma": "s20"
+}

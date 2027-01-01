@@ -1,0 +1,102 @@
+{
+ "dai": 4.2,
+ "boicanh": "lo-ren",
+ "gio": "chieu",
+ "nv": {
+  "ct": {
+   "ma": "chu-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.4,
+      0.4
+     ],
+     "huong": -60,
+     "tay": "cam"
+    }
+   ],
+   "cam": [
+    [
+     "tinh-thiet",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ct:tayP"
+    ]
+   ],
+   "gat": [
+    [
+     1.6,
+     0.15
+    ]
+   ]
+  },
+  "tho": {
+   "ma": "dan-lang-3",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.6,
+      0.2
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ct"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.4,
+    1.4,
+    2.6
+   ],
+   "nhin": [
+    0,
+    1.1,
+    0.2
+   ],
+   "fov": 38
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.6)",
+  "fade_vao": 0.4,
+  "fade_ra": 0.4
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.3,
+   "text": "Khối tinh thiết ấy, chú Tư tình cờ mua từ một thợ rèn. Ông nhìn ra nó không tầm thường — đem ra thử vận may cho cháu, mà chẳng biết nó dùng để làm gì."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "go",
+    0.4,
+    0.3
+   ],
+   [
+    "go",
+    1.0,
+    0.3
+   ]
+  ]
+ },
+ "ma": "s42"
+}

@@ -1,0 +1,73 @@
+{
+ "dai": 3.0,
+ "boicanh": "dai-dien",
+ "gio": "dem",
+ "nv": {
+  "ml": {
+   "ma": "trung-nien-mat-lanh",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -1.2,
+      0.5,
+      -2.2
+     ],
+     "huong": 15,
+     "tay": "dui",
+     "p": {
+      "handL": [
+       0.05,
+       0.95,
+       0.3
+      ],
+      "fingL": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "tinh-thiet",
+     "leftHand"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ml",
+    "bo": "tayT",
+    "goc": 0,
+    "xa": 0.35,
+    "cao": 0.1
+   },
+   "nhin": {
+    "nv": "ml",
+    "bo": "tayT"
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.3,
+   "text": "Một khối tinh thiết — đã đổi vận mệnh của Vương Lâm."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "chuong-cao",
+    0.3,
+    0.25,
+    2
+   ]
+  ],
+  "nhac": "huyen",
+  "nhac_to": 0.4
+ },
+ "ma": "s43"
+}

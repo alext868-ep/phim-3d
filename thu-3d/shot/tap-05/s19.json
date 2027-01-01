@@ -1,0 +1,91 @@
+{
+ "dai": 4.6,
+ "boicanh": "nha-vuong",
+ "gio": "dem",
+ "bc": {
+  "cuaCong": false
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      8.4,
+      1.5
+     ],
+     "den": [
+      10.6,
+      1.0
+     ],
+     "t0": 0,
+     "t1": 1.4,
+     "tay": "tay-nai"
+    },
+    {
+     "hd": "di",
+     "t0": 1.4,
+     "tu": [
+      10.6,
+      1.0
+     ],
+     "den": [
+      10.6,
+      -5.5
+     ],
+     "t1": 4.6,
+     "tay": "tay-nai"
+    }
+   ],
+   "cam": [
+    [
+     "tay-nai",
+     "leftHand",
+     {
+      "pos": [
+       0.03,
+       -0.12,
+       -0.05
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    15.5,
+    1.5,
+    2.5
+   ],
+   "nhin": [
+    9.5,
+    1.0,
+    -0.6
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "at": 0.5,
+   "nghi": true,
+   "text": "Đường cầu tiên, ta không bỏ. Hằng Nhạc Phái — ta nhất định phải thử lại! Dù vẫn không nhận, cũng phải dò ra môn phái tiên nhân khác ở đâu."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "de",
+    0.1
+   ]
+  ],
+  "nhac": "dang",
+  "nhac_to": 0.3
+ },
+ "ma": "s19"
+}

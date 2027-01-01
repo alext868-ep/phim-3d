@@ -1,0 +1,73 @@
+{
+ "dai": 3.2,
+ "boicanh": "duong-lang",
+ "gio": "dem",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      2,
+      -2
+     ],
+     "den": [
+      8,
+      -9
+     ],
+     "t0": 0,
+     "t1": 3.2,
+     "tay": "tay-nai"
+    }
+   ],
+   "cam": [
+    [
+     "tay-nai",
+     "leftHand",
+     {
+      "pos": [
+       0.03,
+       -0.12,
+       -0.05
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.6,
+    4
+   ],
+   "nhin": [
+    14,
+    2,
+    -18
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.3,
+   "text": "Ánh trăng trải đường, sao trời chỉ lối… kéo bóng cậu dài thật dài."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "de",
+    0.1
+   ]
+  ],
+  "nhac": "dang",
+  "nhac_to": 0.3
+ },
+ "ma": "s20"
+}

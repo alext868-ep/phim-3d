@@ -1,0 +1,72 @@
+{
+ "dai": 3.6,
+ "boicanh": "bac-da",
+ "gio": "hoang-hon",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "leo",
+     "tu": [
+      22,
+      0.0,
+      9.01
+     ],
+     "den": [
+      23,
+      0.0,
+      9.41
+     ],
+     "t0": 0,
+     "t1": 3.6,
+     "bac": 0.2,
+     "met": 1.5,
+     "chuky": 1.8
+    }
+   ]
+  }
+ },
+ "chu": [
+  {
+   "text": "Ngày thứ hai",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    18,
+    8,
+    12
+   ],
+   "nhin": [
+    24,
+    9,
+    0
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.3,
+   "text": "Hai ngày sau, những người đi trước đã khuất bóng. Không biết bao nhiêu người đã bỏ cuộc."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.15
+   ]
+  ],
+  "nhac": "buon",
+  "nhac_to": 0.35
+ },
+ "ma": "s09"
+}

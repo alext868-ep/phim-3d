@@ -1,0 +1,148 @@
+{
+ "dai": 5.6,
+ "boicanh": "dai-trach",
+ "gio": "dem",
+ "hu": [
+  {
+   "loai": "den-long",
+   "vi": [
+    -4,
+    3.4,
+    0
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    4,
+    3.4,
+    0
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    0,
+    3.6,
+    3
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    -7,
+    3.2,
+    3
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    7,
+    3.2,
+    3
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.8,
+      1.6
+     ],
+     "huong": 80,
+     "tay": "nam-tay"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.55
+   }
+  },
+  "vt": {
+   "ma": "vuong-trac",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.6,
+      2.2
+     ],
+     "huong": -110,
+     "tay": "khoanh"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 15,
+    "xa": 1.15,
+    "cao": -0.05
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.12,
+     0
+    ]
+   },
+   "fov": 32
+  },
+  {
+   "t": 1.4,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 15,
+    "xa": 1.15,
+    "cao": -0.05
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.12,
+     0
+    ]
+   },
+   "fov": 32,
+   "den": {
+    "fov": 29.4
+   }
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.66)"
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.5,
+   "text": "Vương Trác, nghe cho rõ. Đời này — Vương Lâm ta nhất định sẽ bước vào môn phái tiên nhân. Những lời cha con ngươi chế giễu nhà ta… ta sẽ ghi nhớ từng câu."
+  }
+ ],
+ "am": {
+  "nhac": "dang",
+  "nhac_to": 0.45
+ },
+ "ma": "s50"
+}

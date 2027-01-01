@@ -1,0 +1,107 @@
+{
+ "dai": 4.4,
+ "boicanh": "dai-dien",
+ "gio": "dem",
+ "nv": {
+  "ml": {
+   "ma": "trung-nien-mat-lanh",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -1.2,
+      0.5,
+      -2.2
+     ],
+     "huong": 15,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.2,
+       1.1,
+       0.35
+      ],
+      "fingR": "palm"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3
+   }
+  },
+  "ma": {
+   "ma": "ma-truong-lao",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -3.2,
+      0.5,
+      -1.2
+     ],
+     "huong": 35,
+     "tay": "ban"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  },
+  "cb": {
+   "ma": "cam-bao-lao",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.4,
+      0.5,
+      -2.2
+     ],
+     "huong": -15,
+     "tay": "chen"
+    }
+   ],
+   "cam": [
+    [
+     "chen",
+     "rightHand"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.2,
+    1.6,
+    1.6
+   ],
+   "nhin": [
+    -1.0,
+    1.1,
+    -1.8
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "nv": "ml",
+   "at": 0.3,
+   "text": "Thôi, thôi, đừng vì chuyện nhỏ mà cãi nhau. Cứ nhận làm ký danh trước — mười năm tám năm tu không thành thì đưa về, khỏi phiền."
+  },
+  {
+   "vai": "bc",
+   "nv": "cb",
+   "text": "Nếu đứa khác bắt chước thì sao?"
+  },
+  {
+   "vai": "tsh",
+   "nv": "ml",
+   "text": "Dễ thôi. Từ nay đứa nào trượt, dùng Hoá Thần thuật điểm qua một lượt, gieo vào đầu ý nghĩ không được tìm cái chết — là xong."
+  }
+ ],
+ "ma": "s40"
+}

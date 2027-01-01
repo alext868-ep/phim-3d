@@ -1,0 +1,83 @@
+{
+ "dai": 2.8,
+ "boicanh": "bai-khao-hach",
+ "gio": "chieu",
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.2,
+      0.8
+     ],
+     "huong": -100,
+     "tay": "khoanh"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.6,
+      "happy": 0.2
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.2,
+      0.6
+     ],
+     "huong": 60,
+     "tay": "nam-tay"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vt",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.0
+   },
+   "nhin": {
+    "nv": "vt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vt",
+   "nv": "vt",
+   "at": 0.3,
+   "text": "Đồ nhà quê. Cả đời ở làng làm thợ mộc như cha mày đi."
+  }
+ ],
+ "ma": "s08"
+}

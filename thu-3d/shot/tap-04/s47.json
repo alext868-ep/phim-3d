@@ -1,0 +1,163 @@
+{
+ "dai": 3.6,
+ "boicanh": "dai-trach",
+ "gio": "dem",
+ "hu": [
+  {
+   "loai": "den-long",
+   "vi": [
+    -4,
+    3.4,
+    0
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    4,
+    3.4,
+    0
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    0,
+    3.6,
+    3
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    -7,
+    3.2,
+    3
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    7,
+    3.2,
+    3
+   ]
+  }
+ ],
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac",
+   "hd": [
+    {
+     "hd": "cuoi-lon",
+     "vi": [
+      2.6,
+      2.2
+     ],
+     "huong": -110,
+     "tay": "khoanh"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "cam": [
+    [
+     "ngoc-boi",
+     "hips"
+    ]
+   ]
+  },
+  "vh": {
+   "ma": "vuong-hao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.4,
+      2.9
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ],
+    [
+     2.6,
+     "nv:c3"
+    ]
+   ],
+   "bieucam": [
+    [
+     2.6,
+     {
+      "sad": 0.5
+     }
+    ]
+   ]
+  },
+  "c3": {
+   "ma": "tam-thuc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.9,
+      2.4
+     ],
+     "huong": -140,
+     "tay": "khoanh"
+    }
+   ],
+   "nhin": [
+    [
+     2.4,
+     "nv:vh"
+    ]
+   ],
+   "bieucam": [
+    [
+     2.4,
+     {
+      "angry": 0.8
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    1.4,
+    5.2
+   ],
+   "nhin": [
+    2.8,
+    1.3,
+    2.4
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.68)"
+ },
+ "thoai": [
+  {
+   "vai": "vt",
+   "nv": "vt",
+   "at": 0.2,
+   "text": "Thiết Trụ, tao thấy chú Tư nói phải đấy — mày cứ theo chú ra giang hồ đi! Tới đó bảo người ta mày là phế vật bị tiên nhân loại ra — biết đâu được thương hại."
+  }
+ ],
+ "ma": "s47"
+}

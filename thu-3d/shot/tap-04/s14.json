@@ -1,0 +1,171 @@
+{
+ "dai": 4.0,
+ "boicanh": "dai-trach",
+ "gio": "chieu",
+ "hu": [
+  {
+   "loai": "ban-tron",
+   "vi": [
+    [
+     -4.6,
+     -1.6
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "me": {
+   "ma": "me",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -4.6,
+      0.42,
+      -1.0
+     ],
+     "huong": 90,
+     "tay": "dui"
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.4,
+      "blink": 0.3
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:nq1"
+    ]
+   ]
+  },
+  "nq1": {
+   "ma": "nu-quyen-1",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -4.0,
+      0.42,
+      -1.6
+     ],
+     "huong": 0,
+     "tay": "dui",
+     "p": {
+      "handL": [
+       0.2,
+       0.95,
+       0.35
+      ],
+      "fingL": "om"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:me"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.9
+     }
+    ]
+   ],
+   "cam": [
+    [
+     "quat",
+     "rightHand"
+    ]
+   ]
+  },
+  "nq2": {
+   "ma": "nu-quyen-2",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -5.2,
+      0.42,
+      -2.2
+     ],
+     "huong": 30,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:me"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.6
+     }
+    ]
+   ]
+  },
+  "nq3": {
+   "ma": "nu-quyen-3",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -4.6,
+      0.42,
+      -2.4
+     ],
+     "huong": 0,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:me"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3.2,
+    1.5,
+    0.8
+   ],
+   "nhin": [
+    -4.6,
+    1.0,
+    -1.6
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dl1",
+   "nv": "nq2",
+   "at": 0.2,
+   "text": "Nhị tẩu, theo nhị ca cả đời giờ mới được hưởng phúc!"
+  },
+  {
+   "vai": "dl1",
+   "nv": "nq1",
+   "text": "Tẩu à, nhà em có đứa con gái đến tuổi rồi, thằng Thiết Trụ từ nhỏ em đã thương…"
+  }
+ ],
+ "ma": "s14"
+}

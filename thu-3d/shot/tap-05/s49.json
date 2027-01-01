@@ -1,0 +1,44 @@
+{
+ "dai": 3.0,
+ "boicanh": "hang",
+ "gio": "sang",
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.5,
+    8
+   ],
+   "nhin": [
+    0,
+    1.5,
+    0
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0)"
+ },
+ "chu": [
+  {
+   "text": "Tập sau: Nhập môn",
+   "kieu": "giua",
+   "tu": 0.3,
+   "den": 3.0
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "chuong",
+    0.2,
+    0.3,
+    2.5
+   ]
+  ],
+  "nhac": "im"
+ },
+ "ma": "s49"
+}

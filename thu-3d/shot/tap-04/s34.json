@@ -1,0 +1,129 @@
+{
+ "dai": 2.6,
+ "boicanh": "dai-trach",
+ "gio": "chang-vang",
+ "hu": [
+  {
+   "loai": "den-long",
+   "vi": [
+    -4,
+    3.4,
+    0
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    4,
+    3.4,
+    0
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    0,
+    3.6,
+    3
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    -7,
+    3.2,
+    3
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    7,
+    3.2,
+    3
+   ]
+  }
+ ],
+ "nv": {
+  "c6": {
+   "ma": "chu-sau",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.6,
+      1.2
+     ],
+     "huong": -100,
+     "tay": "chong-hong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.3,
+      "happy": 0.3
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -0.8,
+      1.6
+     ],
+     "huong": -100,
+     "quy": 0.01,
+     "cat": true
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.8
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "c6",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.0
+   },
+   "nhin": {
+    "nv": "c6",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.85)"
+ },
+ "thoai": [
+  {
+   "vai": "bc",
+   "nv": "c6",
+   "at": 0.2,
+   "text": "Thằng Thiết Trụ sao bì được Vương Trác nhà đại ca. Lần này mất mặt cả nhà."
+  }
+ ],
+ "ma": "s34"
+}

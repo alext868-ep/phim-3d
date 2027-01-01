@@ -23,11 +23,31 @@ export const TAM = {
   'thi-sinh-2': { goc: 'seed', cloth: [0.36, 0.42, 0.5], hair: [0.15, 0.12, 0.1], scale: 1.03 },
   'thi-sinh-3': { goc: 'twist', cloth: [0.62, 0.55, 0.45], bottom: [0.35, 0.3, 0.25], hair: [0.1, 0.08, 0.08], scale: 0.97 },
   'thi-sinh-4': { goc: 'seed', cloth: [0.45, 0.52, 0.4], hair: [0.2, 0.17, 0.14], scale: 0.98 },
+  'trung-nien-mat-vang': { goc: 'seed', cloth: [0.55, 0.55, 0.52], hair: [0.15, 0.14, 0.13], scale: 1.1, trim: [0.4, 0.4, 0.38] },
+  'nu-de-tu': { goc: 'twist', cloth: [0.95, 0.96, 0.98], bottom: [0.85, 0.88, 0.95], hair: [0.08, 0.07, 0.07], scale: 1.04 },
+  'thanh-nien-kiem-linh-cac': { goc: 'seed', cloth: [0.96, 0.96, 0.98], hair: [0.1, 0.1, 0.12], scale: 1.12, trim: [0.5, 0.5, 0.55] },
+  'tam-thuc': { goc: 'seed', cloth: [0.55, 0.4, 0.28], hair: [0.12, 0.1, 0.1], scale: 1.08, trim: [0.4, 0.3, 0.2] },
+  'chu-sau': { goc: 'seed', cloth: [0.55, 0.25, 0.2], hair: [0.12, 0.1, 0.1], scale: 1.05, trim: [0.4, 0.2, 0.15] },
+  'ngu-thuc': { goc: 'seed', cloth: [0.38, 0.36, 0.3], hair: [0.7, 0.68, 0.66], scale: 1.03, trim: [0.3, 0.28, 0.24] },
+  'nu-quyen-1': { goc: 'twist', cloth: [0.62, 0.2, 0.3], bottom: [0.35, 0.15, 0.2], hair: [0.1, 0.08, 0.08], scale: 0.99 },
+  'nu-quyen-2': { goc: 'twist', cloth: [0.75, 0.55, 0.3], bottom: [0.4, 0.3, 0.2], hair: [0.1, 0.08, 0.08], scale: 0.98 },
+  'nu-quyen-3': { goc: 'twist', cloth: [0.4, 0.5, 0.35], bottom: [0.25, 0.3, 0.2], hair: [0.1, 0.08, 0.08], scale: 0.97 },
+  'ma-truong-lao': { goc: 'seed', cloth: [0.55, 0.12, 0.1], hair: [0.78, 0.76, 0.74], scale: 1.1, trim: [0.8, 0.62, 0.2] },
+  'trung-nien-mat-lanh': { goc: 'seed', cloth: [0.3, 0.45, 0.6], hair: [0.12, 0.12, 0.14], scale: 1.1, trim: [0.2, 0.3, 0.45] },
+  'cam-bao-lao': { goc: 'seed', cloth: [0.65, 0.5, 0.25], hair: [0.82, 0.8, 0.78], scale: 1.04, trim: [0.8, 0.6, 0.2] },
+  'ly-truong-lao': { goc: 'seed', cloth: [0.85, 0.83, 0.78], hair: [0.9, 0.9, 0.9], scale: 1.0, trim: [0.5, 0.5, 0.5] },
+  'hoang-thu-lang': { goc: 'seed', cloth: [0.8, 0.65, 0.2], hair: [0.15, 0.12, 0.1], scale: 1.06, trim: [0.5, 0.4, 0.1] },
+  'hoang-y-de-tu': { goc: 'seed', cloth: [0.75, 0.62, 0.22], hair: [0.12, 0.1, 0.1], scale: 1.05, trim: [0.5, 0.4, 0.1] },
+  'truong-ho': { goc: 'seed', cloth: [0.5, 0.5, 0.5], hair: [0.12, 0.1, 0.1], scale: 0.98, trim: [0.35, 0.35, 0.35] },
+  'ky-danh-de-tu': { goc: 'seed', cloth: [0.5, 0.5, 0.5], hair: [0.12, 0.12, 0.12], scale: 1.05, trim: [0.35, 0.35, 0.35] },
   'dan-lang-1': { goc: 'seed', cloth: [0.45, 0.38, 0.3], hair: [0.15, 0.14, 0.14], scale: 1.08 },
   'dan-lang-2': { goc: 'twist', cloth: [0.55, 0.45, 0.35], bottom: [0.3, 0.26, 0.22], hair: [0.15, 0.12, 0.1], scale: 1.0 },
   'dan-lang-3': { goc: 'seed', cloth: [0.3, 0.36, 0.3], hair: [0.2, 0.18, 0.16], scale: 1.1 },
   'dan-lang-4': { goc: 'twist', cloth: [0.62, 0.42, 0.38], bottom: [0.28, 0.24, 0.24], hair: [0.1, 0.09, 0.09], scale: 0.98 },
 };
+// vai quần chúng chưa có .vrm riêng: mượn mẫu VRoid cùng loại của Mac (theo thứ tự ưu tiên)
+const MUON = { 'dan-lang-3': ['dan-lang-1'], 'dan-lang-4': ['dan-lang-2'], 'thi-sinh-1': ['dan-lang-1'], 'thi-sinh-2': ['dan-lang-2'], 'thi-sinh-3': ['dan-lang-2'], 'thi-sinh-4': ['dan-lang-1'],
+  'ky-danh-de-tu': ['dan-lang-1'], 'nu-quyen-1': ['dan-lang-2'], 'nu-quyen-2': ['dan-lang-2'], 'nu-quyen-3': ['dan-lang-2'], 'tam-thuc': ['dan-lang-1'], 'chu-sau': ['dan-lang-1'], 'nu-de-tu': ['de-tu-hnp'], 'thanh-nien-kiem-linh-cac': ['de-tu-hnp'], 'hoang-y-de-tu': ['dan-lang-1'] };
 const GOC = { seed: '/tai-ve/Seed-san.vrm', twist: '/tai-ve/VRM1_Constraint_Twist_Sample.vrm' };
 const HIDE = /arm_mat|arm_plastic|armgear|backpack|robo_face|green_emit|anim_logo|glass/;
 export const daDungTam = new Set();
@@ -38,6 +58,7 @@ export class NhanVat {
   static async nap(scene, ma, o = {}) {
     const nv = new NhanVat(); nv.ma = ma; const cfg = { ...(TAM[ma] || TAM['dan-lang-1']), ...(o.tam || {}) };
     let url = `/nhan-vat/${ma}.vrm`; nv.tam = false;
+    if (!o.batTam && !(await coTep(url)) && MUON[ma]) for (const m2 of MUON[ma]) { const u2 = `/nhan-vat/${m2}.vrm`; if (await coTep(u2)) { url = u2; break; } }
     if (o.batTam || !(await coTep(url))) { url = GOC[cfg.goc]; nv.tam = true; daDungTam.add(ma); }
     const gltf = await loader.loadAsync(url); const vrm = gltf.userData.vrm; VRMUtils.removeUnnecessaryVertices(gltf.scene);
     nv.vrm = vrm; nv.root = new THREE.Group(); nv.root.add(vrm.scene); scene.add(nv.root);

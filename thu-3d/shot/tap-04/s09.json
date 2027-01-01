@@ -1,0 +1,79 @@
+{
+ "dai": 2.6,
+ "boicanh": "bai-khao-hach",
+ "gio": "chieu",
+ "nv": {
+  "tsh": {
+   "ma": "truong-su-huynh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.5,
+      0.3
+     ],
+     "huong": -90,
+     "tay": "sau"
+    },
+    {
+     "hd": "tu-the",
+     "t0": 1.6,
+     "vi": [
+      1.5,
+      0.3
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.6,
+       1.2,
+       0.4
+      ],
+      "fingR": "palm"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     0.5,
+     {
+      "happy": 0.2
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tsh",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.9
+   },
+   "nhin": {
+    "nv": "tsh",
+    "bo": "dau"
+   },
+   "fov": 30
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "vut-nhanh",
+    1.6,
+    0.4,
+    0.5
+   ]
+  ]
+ },
+ "ma": "s09"
+}

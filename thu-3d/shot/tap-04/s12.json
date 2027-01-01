@@ -1,0 +1,191 @@
+{
+ "dai": 3.0,
+ "boicanh": "dai-trach",
+ "gio": "chieu",
+ "hu": [
+  {
+   "loai": "ban-tron",
+   "vi": [
+    [
+     -6.5,
+     1.6
+    ],
+    [
+     -6.5,
+     4.6
+    ],
+    [
+     -3.2,
+     1.6
+    ],
+    [
+     -3.2,
+     4.6
+    ],
+    [
+     3.2,
+     1.6
+    ],
+    [
+     3.2,
+     4.6
+    ],
+    [
+     6.5,
+     1.6
+    ],
+    [
+     6.5,
+     4.6
+    ],
+    [
+     0,
+     5.2
+    ]
+   ],
+   "nguoi": 5
+  },
+  {
+   "loai": "ban",
+   "vi": [
+    0,
+    0.54,
+    -6.6
+   ],
+   "w": 3.0,
+   "d": 1.0
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    -4,
+    3.4,
+    0
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    4,
+    3.4,
+    0
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    0,
+    3.6,
+    3
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    -7,
+    3.2,
+    3
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    7,
+    3.2,
+    3
+   ]
+  }
+ ],
+ "nv": {
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.9,
+      0.96,
+      -6.0
+     ],
+     "huong": 180,
+     "tay": "chen"
+    }
+   ],
+   "cam": [
+    [
+     "chen",
+     "rightHand"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.7
+     }
+    ]
+   ]
+  },
+  "c3": {
+   "ma": "tam-thuc",
+   "hd": [
+    {
+     "hd": "tay-vai",
+     "vi": [
+      -0.45,
+      -5.4
+     ],
+     "huong": 180,
+     "nv": "cha",
+     "vai": "trai",
+     "tay": "cam"
+    }
+   ],
+   "cam": [
+    [
+     "chen",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:cha"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 1
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.6,
+    1.8,
+    -3.6
+   ],
+   "nhin": [
+    -0.7,
+    1.5,
+    -5.8
+   ],
+   "fov": 36
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ct",
+   "nv": "c3",
+   "at": 0.2,
+   "text": "Nhị ca, con huynh với con đệ lần này đều được chọn! Anh em mười mấy năm không gặp — hôm nay không say không về!"
+  }
+ ],
+ "ma": "s12"
+}

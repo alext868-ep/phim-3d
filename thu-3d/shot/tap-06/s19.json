@@ -1,0 +1,62 @@
+{
+ "dai": 3.0,
+ "boicanh": "day-vuc",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "nam",
+     "vi": [
+      0.2,
+      1.8
+     ],
+     "huong": 0,
+     "cao": 0,
+     "p": {
+      "head": [
+       -0.2,
+       0,
+       0.1
+      ]
+     }
+    }
+   ],
+   "bieucam": [
+    [
+     0.8,
+     {
+      "surprised": 0.8
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.9,
+    "cao": 0.2
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "cha",
+   "at": 0.2,
+   "vong": true,
+   "text": "Thiết Trụ — con ở đâu?!"
+  }
+ ],
+ "ma": "s19"
+}

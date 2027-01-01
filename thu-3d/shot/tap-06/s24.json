@@ -1,0 +1,73 @@
+{
+ "dai": 3.0,
+ "boicanh": "day-vuc",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      0.2,
+      1.5
+     ],
+     "huong": -10
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4
+   },
+   "bieucam": [
+    [
+     0,
+     {
+      "surprised": 0.5
+     }
+    ],
+    [
+     1.4,
+     {
+      "sad": 0.4,
+      "happy": 0.3
+     }
+    ]
+   ]
+  },
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "om",
+     "vi": [
+      0.25,
+      1.05
+     ],
+     "huong": 10,
+     "nv": "vl",
+     "quy": true
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -10,
+    "xa": 0.8
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 30
+  }
+ ],
+ "ma": "s24"
+}

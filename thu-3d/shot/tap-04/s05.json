@@ -1,0 +1,91 @@
+{
+ "dai": 2.8,
+ "boicanh": "bai-khao-hach",
+ "gio": "chieu",
+ "nv": {
+  "vh": {
+   "ma": "vuong-hao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.9,
+      0.5
+     ],
+     "huong": 80,
+     "tay": "chong-hong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.5
+     }
+    ]
+   ]
+  },
+  "vt": {
+   "ma": "vuong-trac",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.2,
+      0.4
+     ],
+     "huong": 90,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tsh"
+    ]
+   ],
+   "cam": [
+    [
+     "ngoc-boi",
+     "hips"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vh",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 1.0
+   },
+   "nhin": {
+    "nv": "vh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vh",
+   "nv": "vh",
+   "at": 0.2,
+   "text": "Từ bé tiểu gia đã ghét cái bộ mặt tiểu nhân đắc chí của anh. Có sư phụ thì đã sao — tiểu gia còn biết luyện đan đấy!"
+  }
+ ],
+ "ma": "s05"
+}

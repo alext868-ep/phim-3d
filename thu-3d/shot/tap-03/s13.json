@@ -1,0 +1,104 @@
+{
+ "dai": 4.0,
+ "boicanh": "bac-da",
+ "gio": "hoang-hon",
+ "nv": {
+  "mv": {
+   "ma": "trung-nien-mat-vang",
+   "hd": [
+    {
+     "hd": "leo",
+     "tu": [
+      31,
+      -0.4,
+      12.61
+     ],
+     "den": [
+      27.2,
+      -0.5,
+      11.01
+     ],
+     "t0": 0,
+     "t1": 3.6,
+     "bac": 0.2,
+     "chuky": 1.4
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "bo",
+     "tu": [
+      25.5,
+      0.0,
+      10.41
+     ],
+     "den": [
+      26.0,
+      0.0,
+      10.61
+     ],
+     "t0": 0,
+     "t1": 4.0,
+     "met": true
+    }
+   ]
+  },
+  "ts": {
+   "ma": "thi-sinh-3",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      28.6,
+      0.5
+     ],
+     "cao": 11.61,
+     "huong": 200
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.8
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    24,
+    12.5,
+    7.5
+   ],
+   "nhin": [
+    28,
+    11,
+    0
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "gia",
+   "nv": "mv",
+   "at": 0.6,
+   "vong": true,
+   "text": "Con trẻ lòng bền… tiếc thay đại đạo vô tình. Uổng công… uổng công thôi…"
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.12
+   ]
+  ]
+ },
+ "ma": "s13"
+}
