@@ -136,13 +136,15 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Engine: quầng trăng/nắng hết bị gãy thành ô vuông (vòm trời chuẩn hoá từng điểm ảnh, `boicanh.js`). Lưu ý: độ dài cảnh lấy theo `giong.json`, sửa `dai` trong shot không có tác dụng khi cảnh có giọng (đã nới s15 tập 8, s48 tập 9 trong `giong.json`; tạo lại giọng thì giữ 6.6 và 11.0).
 - Nhân vật: cả dàn đã làm đẹp xong (tóc, mắt, vải), tay áo Vương Lâm áo xám/áo đỏ hết bị tụt.
 - tap-07: render lại xong 02/01/2027 02:53, 5'17", 157MB, 1080p, engine lượt 3. Hết tụt tay áo, s42 quay mặt vào nhau, s02 s48–s50 hết cháy trắng, s52 đọc được chữ trên bùa, s54 góc máy mới.
+- tap-08, tap-09: ghép lại 02/01/2027 03:45 có đủ 6 cảnh bổ sung (5'36" 177MB; 8'12").
+- tap-10: xong 02/01/2027 03:36, 7'37", 250MB, 1080p, engine lượt 6. Tự soát 64 cảnh, mọi tiêu chí ≥ 3; to nhất −0,4 dB. Không thấy ánh sáng "thở".
 - Engine lượt 3: vệt loé đẹp ở hạt châu, đèn; hơi gắt khi có đom đóm/hạt bay sát máy ban đêm (tập 7 s54 đã tắt `vet`). Nên bỏ qua hạt nhỏ gần máy.
 
 ## Kịch bản chương 11–50 (phiên kịch bản)
 - Tập 07: MAC ĐÃ RENDER XONG (nháp + nét) — 56 shot, ~314 s (giọng xong). `node dung_tap.mjs tap-07 --song 3 --w 854 --h 480`. Nhân vật tạm: ton-dai-tru (mượn ly-truong-lao nhuộm đen-xanh rêu), bach-y-de-tu (mượn thanh-nien-kiem-linh-cac) — xem CHO-NHAN-VAT.md.
-- Tập 08: **MAC ĐÃ RENDER XONG (nét 1080p, 02/01/2027)** · máy chủ ĐÃ THÊM xong (giọng xong) S08-11 (câu thêm), s27b, s57b → **Mac render bổ sung 3 shot này rồi ghép lại** — nay 60 shot, ~333 s. `node dung_tap.mjs tap-08 --song 3 --w 854 --h 480`.
-- Tập 09: **MAC ĐÃ RENDER XONG (nét 1080p, 02/01/2027)** · máy chủ ĐÃ THÊM xong (giọng xong) s57b, S09-58 (câu thêm), s61b → **Mac render bổ sung 3 shot này rồi ghép lại** — nay 70 shot, ~490 s. `node dung_tap.mjs tap-09 --song 3 --w 854 --h 480`.
-- Tập 10: **SẴN ĐỂ MAC RENDER (nháp)** — 64 shot, ~454 s (giọng xong; có s40b, s42b theo bản rà soát). `node dung_tap.mjs tap-10 --song 3 --w 854 --h 480`. Mới: khối nội công (linh thạch toả tơ, cầu linh khí, trọc khí phá), sưu hồn, đuổi khỏi Chính Viện (lốc gió), hốc giấu hồ lô, Hoả viện. · **hết lô chương 11–20**
+- Tập 08: **MAC ĐÃ RENDER XONG (nét 1080p, 02/01/2027)**, đã gồm S08-11, s27b, s57b — nay 60 shot, ~333 s. `node dung_tap.mjs tap-08 --song 3 --w 854 --h 480`.
+- Tập 09: **MAC ĐÃ RENDER XONG (nét 1080p, 02/01/2027)**, đã gồm s57b, S09-58, s61b — nay 70 shot, ~490 s. `node dung_tap.mjs tap-09 --song 3 --w 854 --h 480`.
+- Tập 10: **MAC ĐÃ RENDER XONG (nét 1080p, 02/01/2027)** — 64 shot, ~454 s (giọng xong; có s40b, s42b theo bản rà soát). `node dung_tap.mjs tap-10 --song 3 --w 854 --h 480`. Mới: khối nội công (linh thạch toả tơ, cầu linh khí, trọc khí phá), sưu hồn, đuổi khỏi Chính Viện (lốc gió), hốc giấu hồ lô, Hoả viện. · **hết lô chương 11–20**
 - Tập 11: **SẴN ĐỂ MAC RENDER (nháp)** — 56 shot, ~341 s (giọng xong). `node dung_tap.mjs tap-11 --song 3 --w 854 --h 480`. Mới: giàn hồ lô, linh dịch xanh trong bát, tán công (tơ xanh thoát ra, khói xám), gân xanh, uống sương suýt nổ.
 - Tập 12: **SẴN ĐỂ MAC RENDER (nháp)** — 56 shot, ~250 s (giọng xong). `node dung_tap.mjs tap-12 --song 3 --w 854 --h 480`. Mới: mộng cảnh B43 (không gian lam, vô số vật phát sáng), không gian rạn như kính, nhảy trong mộng, châu chữ số cổ.
 - Tập 13: **SẴN ĐỂ MAC RENDER (nháp)** — 63 shot, ~353 s (giọng xong). `node dung_tap.mjs tap-13 --song 3 --w 854 --h 480`. Mới: đột phá Ngưng Khí (quầng bạc, vật phát sáng rung sóng, kiến bò, tạp chất đen, nhìn thấy linh khí trong vật), ba pháp thuật (lửa đầu ngón tắt phụt, vết nứt địa liệt, dẫn lực nhấc sỏi), phòng Lưu (cửa đạp tung, bàn tay khí vô hình, bóng rìu trên vách — không quay trực diện, ngăn bí mật có phù đỏ), bóng người trên giấy cửa sổ.
