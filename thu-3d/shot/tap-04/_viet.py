@@ -10,7 +10,7 @@ VL, CHA, ME, CT, BC, VT, VH, TSH, TT = 'vuong-lam-15t', 'cha', 'me', 'chu-tu', '
 C3, C6, NT, NQ1, NQ2, NQ3 = 'tam-thuc', 'chu-sau', 'ngu-thuc', 'nu-quyen-1', 'nu-quyen-2', 'nu-quyen-3'
 TIEC = dict(loai='ban-tron', vi=[[x, z] for x in (-6.5, -3.2, 3.2, 6.5) for z in (1.6, 4.6)] + [[0, 5.2]], nguoi=5)
 TIEC_VANG = dict(loai='ban-tron', vi=[[x, z] for x in (-6.5, -3.2, 3.2, 6.5) for z in (1.6, 4.6)])
-THEM = dict(loai='ban', vi=[0, 0.54, -6.6], w=3.0, d=1.0)
+THEM = dict(loai='ban', vi=[0.2, 0.54, -6.45], w=3.0, d=0.9)  # bàn chủ trên thềm, các trưởng bối ngồi sau bàn NHÌN RA SÂN (về phía máy)
 DLN = lambda ten: dict(loai='den-long', vi=ten)
 DEN = [DLN([-4, 3.4, 0]), DLN([4, 3.4, 0]), DLN([0, 3.6, 3]), DLN([-7, 3.2, 3]), DLN([7, 3.2, 3])]
 T = lambda gio='chieu': dict(boicanh='dai-trach', gio=gio)
@@ -43,10 +43,10 @@ shot('s09', dai=2.6, **B14, nv=dict(tsh={**BON['tsh'], 'hd': [dung([1.5, 0.3], -
 # ---------- C. tiệc ----------
 shot('s10', dai=4.6, **T(), hu=[TIEC, THEM] + DEN, may=[dict(t=0, vi=[0, 11, 16], nhin=[0, 0, 0], fov=44, den=dict(vi=[0, 9.5, 15]))],
      thoai=[dict(vai='dan', at=0.3, text='Tiệc ở đại trạch họ Vương — linh đình hơn hẳn bữa tiệc cha cậu bày ở làng. Cả họ tề tựu, kể cả những người đi mua gỗ tận nơi xa.')], am=dict(nen=[['dam-dong', 0.3]], nhac='le-hoi', nhac_to=0.45))
-BAN_CHU = dict(cha=dict(ma=CHA, hd=[ngoi([-0.9, 0.96, -6.0], 180, 'chen')], cam=[['chen', 'rightHand']], bieucam=[[0, dict(happy=0.7)]]), bc=dict(ma=BC, hd=[ngoi([0.2, 0.96, -6.0], 180, 'dui')], bieucam=[[0, dict(happy=0.5)]]), c3=dict(ma=C3, hd=[ngoi([1.3, 0.96, -6.0], 180, 'chen')], cam=[['chen', 'rightHand']], bieucam=[[0, dict(happy=0.9)]]))
+BAN_CHU = dict(cha=dict(ma=CHA, hd=[ngoi([-0.9, 0.96, -7.05], 0, 'chen')], cam=[['chen', 'rightHand']], bieucam=[[0, dict(happy=0.7)]]), bc=dict(ma=BC, hd=[ngoi([0.2, 0.96, -7.05], 0, 'dui')], bieucam=[[0, dict(happy=0.5)]]), c3=dict(ma=C3, hd=[ngoi([1.3, 0.96, -7.05], 0, 'chen')], cam=[['chen', 'rightHand']], bieucam=[[0, dict(happy=0.9)]]))
 shot('s11', dai=3.6, **T(), hu=[TIEC, THEM] + DEN, nv=dict(**BAN_CHU, nt=dict(ma=NT, hd=[dung([-1.7, -5.7], 120, 'cam')], cam=[['chen', 'rightHand']], nhin=[[0, 'nv:cha']], bieucam=[[0, dict(happy=0.8, blink=0.5)]])),
      may=[dict(t=0, vi=[0.1, 1.9, -2.6], nhin=[0.1, 1.5, -6.0], fov=40)], thoai=[dict(vai='gia', nv='nt', at=0.3, text='Lão nhị! Ta đã sớm nhìn ra đời chú không tầm thường — thấy chưa, ứng vào thằng Thiết Trụ rồi!')], am=dict(nen=[['dam-dong', 0.25]]))
-shot('s12', dai=3.0, **T(), hu=[TIEC, THEM] + DEN, nv=dict(cha=BAN_CHU['cha'], c3=dict(ma=C3, hd=[dict(hd='tay-vai', vi=[-0.45, -5.4], huong=180, nv='cha', vai='trai', tay='cam')], cam=[['chen', 'rightHand']], nhin=[[0, 'nv:cha']], bieucam=[[0, dict(happy=1)]])),
+shot('s12', dai=3.0, **T(), hu=[TIEC, THEM] + DEN, nv=dict(cha=BAN_CHU['cha'], c3=dict(ma=C3, hd=[dict(hd='tay-vai', vi=[-1.55, -7.0], cao=0.54, huong=90, nv='cha', vai='phai', tay='cam')], cam=[['chen', 'rightHand']], nhin=[[0, 'nv:cha']], bieucam=[[0, dict(happy=1)]])),
      may=[dict(t=0, vi=[-0.6, 1.8, -3.6], nhin=[-0.7, 1.5, -5.8], fov=36)], thoai=[dict(vai='ct', nv='c3', at=0.2, text='Nhị ca, con huynh với con đệ lần này đều được chọn! Anh em mười mấy năm không gặp — hôm nay không say không về!')])
 shot('s13', dai=2.4, **T(), hu=[TIEC, THEM], nv=dict(cha={**BAN_CHU['cha'], 'nhin': [[0, [0, 1.2, -3]], [0.8, [5, 14, 0]], [1.6, [0, 1.2, -3]]], 'bieucam': [[0, dict(happy=0.7)], [0.8, dict(happy=0, sad=0.3)], [1.6, dict(happy=0.5)]]}),
      may=[dict(t=0, vi=dict(nv='cha', bo='dau', goc=20, xa=0.85), nhin=dict(nv='cha', bo='dau'), fov=30)], thoai=[dict(vai='cha', at=0.5, nghi=True, text='Thiết Trụ à… nhất định phải được chọn.')])

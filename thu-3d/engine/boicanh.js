@@ -197,13 +197,9 @@ function ruongBacThang(parent, tam, o = {}) { // bậc thang vòng cung trên s�
   }
   return g;
 }
-function nguoiDon(parent, pos, c, s = 1, rot = 0) { // người đơn giản cho đám đông xa
-  const g = new THREE.Group(); g.position.set(...pos); g.rotation.y = rot; g.scale.setScalar(s); parent.add(g);
-  mesh(new THREE.CylinderGeometry(0.15, 0.24, 0.95, 8), toon(c), g, [0, 0.55, 0], { outline: 0.01 });
-  mesh(new THREE.SphereGeometry(0.12, 10, 8), toon(0xf0c8a8), g, [0, 1.17, 0], { outline: 0.01 });
-  mesh(new THREE.SphereGeometry(0.125, 10, 8, 0, 6.3, 0, 1.4), toon(0x1a1614), g, [0, 1.2, -0.01]);
-  return g;
-}
+// Quần chúng: KHÔNG vẽ hình nộm nữa — chỉ ghi chỗ đứng; shot.html chọn vài chỗ trong khung hình rồi nạp mẫu VRM quần chúng (nhuộm màu khác nhau)
+export const CHO_NGUOI = [];
+function nguoiDon(parent, pos, c, s = 1, rot = 0, o = {}) { CHO_NGUOI.push({ vi: [pos[0], pos[1] || 0, pos[2]], mau: c, co: s, huong: rot, ...o }); return null; }
 let _denK = 0;
 function denLong(k, parent, pos, s = 1, glow = 1) {
   const id = _denK++;
@@ -256,6 +252,33 @@ export function xeNgua(k, parent, o = {}) { // xe ngựa: thùng + mui + bánh +
 }
 
 // ---------- các bối cảnh ----------
+
+// ---------- đồ vật đời sống cho bối cảnh bớt trống ----------
+function chum(parent, pos, s = 1, c = 0x6a4a34) { const g = new THREE.Group(); g.position.set(...pos); g.scale.setScalar(s); parent.add(g);
+  mesh(new THREE.SphereGeometry(0.32, 14, 10), toon(c), g, [0, 0.36, 0], { scale: [1, 1.15, 1], outline: 0.01 }); mesh(new THREE.CylinderGeometry(0.2, 0.24, 0.12, 14), toon(c), g, [0, 0.74, 0], { outline: 0.008 });
+  mesh(new THREE.CylinderGeometry(0.21, 0.21, 0.03, 14), toon(0x5a3a24), g, [0, 0.81, 0], { outline: false }); return g; }
+function coPhuon(k, parent, pos, c = 0xb02a1a, cao = 4, rot = 0) { const g = new THREE.Group(); g.position.set(...pos); g.rotation.y = rot; parent.add(g);
+  mesh(new THREE.CylinderGeometry(0.04, 0.05, cao, 6), toon(0x4a3020), g, [0, cao / 2, 0], { outline: 0.006 }); mesh(new THREE.BoxGeometry(0.12, 0.2, 0.12), toon(0x2a1a10), g, [0, 0.1, 0], { outline: false });
+  const geo = new THREE.PlaneGeometry(0.7, 1.6, 8, 1); const P = geo.attributes.position; const x0 = P.array.slice(); const co = new THREE.Mesh(geo, toon(c, null, { side: THREE.DoubleSide })); co.position.set(0.37, cao - 0.9, 0); g.add(co);
+  const ph = hash(pos[0] * 7 | 0, pos[2] * 3 | 0) * 6; k.capNhat.push(t => { for (let i = 0; i < P.count; i++) { const x = x0[i * 3] + 0.35; P.setZ(i, Math.sin(t * 3.2 + x * 4 + ph) * 0.12 * x); } P.needsUpdate = true; }); return g; }
+function gio(parent, pos, s = 1) { const g = new THREE.Group(); g.position.set(...pos); g.scale.setScalar(s); parent.add(g); mesh(new THREE.CylinderGeometry(0.26, 0.18, 0.3, 12, 1, true), toon(0xb89058, null, { side: THREE.DoubleSide }), g, [0, 0.15, 0], { outline: 0.006 }); return g; }
+function dongCui(parent, pos, rot = 0) { const g = new THREE.Group(); g.position.set(...pos); g.rotation.y = rot; parent.add(g); const m = M();
+  for (let i = 0; i < 12; i++) { const r = i < 5 ? 0 : i < 9 ? 1 : 2; mesh(new THREE.CylinderGeometry(0.07, 0.07, 0.9, 7), m.goSang, g, [(i - [0, 5, 9][r] - [2, 1.5, 1][r]) * 0.15, 0.08 + r * 0.13, 0], { rot: [0, 0, Math.PI / 2], outline: 0.004 }); } return g; }
+function chauCay(parent, pos, s = 1) { const g = new THREE.Group(); g.position.set(...pos); g.scale.setScalar(s); parent.add(g); const m = M();
+  mesh(new THREE.CylinderGeometry(0.28, 0.2, 0.36, 12), toon(0x7a5a44), g, [0, 0.18, 0], { outline: 0.008 }); for (let i = 0; i < 4; i++) mesh(new THREE.IcosahedronGeometry(0.22 + hash(i, pos[0] | 0) * 0.1, 1), i % 2 ? m.la : m.laToi, g, [(hash(i, 3) - 0.5) * 0.3, 0.55 + i * 0.1, (hash(i, 4) - 0.5) * 0.3], { outline: 0.01 }); return g; }
+function denCot(k, parent, pos, cao = 2.2) { box(parent, 0.1, cao, 0.1, M().goToi, [pos[0], cao / 2, pos[2]]); box(parent, 0.5, 0.06, 0.06, M().goToi, [pos[0] + 0.2, cao - 0.05, pos[2]]); denLong(k, parent, [pos[0] + 0.4, cao - 0.35, pos[2]], 0.9, 1.2);
+  const pl = new THREE.PointLight(0xff9a5a, 1.6, 7, 1.6); pl.position.set(pos[0] + 0.4, cao - 0.4, pos[2]); parent.add(pl); }
+// mặt đất bớt phẳng: mảng màu loang + bụi cỏ/ sỏi quanh chỗ diễn (bán kính r)
+function matDat(k, parent, loai = 'co', r = 14, seed = 1) { const m = M(); const c = loai === 'co' ? [0x5f7a30, 0x7a8e3c, 0x4f6a2a] : loai === 'dat' ? [0x9a7650, 0x8a6a48, 0xb08a60] : [0x6a6660, 0x7a756e, 0x58544e];
+  for (let i = 0; i < 14; i++) { const a = hash(i, seed) * 6.283, d = Math.sqrt(hash(i, seed + 1)) * r; const me = mesh(new THREE.CircleGeometry(1 + hash(i, seed + 2) * 2.5, 10), toon(c[i % 3], null, { transparent: true, opacity: 0.45 }), parent, [Math.cos(a) * d, 0.006 + i * 0.0004, Math.sin(a) * d], { rot: [-Math.PI / 2, 0, 0], scale: [1, 0.6 + hash(i, 9), 1], cast: false, outline: false }); me.receiveShadow = true; }
+  if (loai === 'co') for (let i = 0; i < 90; i++) { const a = hash(i, seed + 5) * 6.283, d = 2 + Math.sqrt(hash(i, seed + 6)) * r; const g = new THREE.Group(); g.position.set(Math.cos(a) * d, 0, Math.sin(a) * d); parent.add(g); for (let q = 0; q < 3; q++) mesh(new THREE.ConeGeometry(0.03, 0.25 + hash(i, q) * 0.2, 3), q % 2 ? m.la : m.laToi, g, [(q - 1) * 0.05, 0.12, 0], { rot: [0, 0, (q - 1) * 0.35], cast: false, outline: false }); }
+  else for (let i = 0; i < 40; i++) { const a = hash(i, seed + 5) * 6.283, d = 2 + Math.sqrt(hash(i, seed + 6)) * r; mesh(new THREE.DodecahedronGeometry(0.05 + hash(i, 8) * 0.1, 0), toon(0x77706a), parent, [Math.cos(a) * d, 0.02, Math.sin(a) * d], { scale: [1, 0.5, 1], cast: false, outline: 0.004 }); } }
+// mây bông trôi chậm trên nền trời ban ngày
+function mayTroi(k, n = 10, seed = 3) { if (/dem/.test(k.gio)) return; const c = []; for (let i = 0; i < n; i++) c.push([(hash(i, seed) - 0.5) * 360, 40 + hash(i, seed + 1) * 30, -120 - hash(i, seed + 2) * 100, 18 + hash(i, seed + 3) * 20]);
+  const col = k.gio === 'hoang-hon' || k.gio === 'chieu' ? [1, 0.85, 0.72] : [1, 1, 1];
+  k.capNhat.push(t => { for (const [x, y, z, s] of c) for (let q = 0; q < 4; q++) k.DUST.emit(V(x + t * 0.6 + q * s * 0.35, y + (q % 2) * s * 0.12, z), s * (0.7 + 0.3 * (q % 2)), col, 0.35); }); }
+export { chum, coPhuon, gio, dongCui, chauCay, denCot };
+
 export const BOICANH = {
   // sân nhà thợ mộc họ Vương: nhà chính, xưởng, bàn ăn, cổng + đường trước cổng
   'nha-vuong'(k, o) { // B03 sân thợ mộc: nhà chính (bắc), bếp + ống khói (trái/tây), bàn ăn giữa, bàn bào + chồng gỗ + tượng dở (phải/đông), cổng (đông) ra đường làng
@@ -293,7 +316,7 @@ export const BOICANH = {
     ruongBacThang(s, [24, -1.6, 4], { huong: -90, n: 6, r: 5, chin: true }); ruongBacThang(s, [-14, -1.2, -22], { n: 6, r: 6, chin: true });
     cay(s, [6.4, 0, -4.6], 1.2, 2); cay(s, [-9.5, 0, 7.5], 1.4, 5); cay(s, [14, 0, 7], 1.1, 8); cay(s, [14.5, 0, -6], 1.3, 9);
     nha(s, { vi: [-14, 0, -10], huong: 20, w: 6, d: 3.5 }); nha(s, { vi: [13, 0, -12], huong: -30, w: 5, d: 3 }); nha(s, { vi: [17, 0, 13], huong: 240, w: 6, d: 3 }); nha(s, { vi: [-3, 0, 12], huong: 180, w: 6, d: 3 });
-    nuiXa(k);
+    mayTroi(k); chum(s, [-5.4, 0, -1.2], 1); gio(s, [-4.8, 0, -0.6]); nuiXa(k);
     return { ban: [0, 0.78, 0.6], cong: [8, 0, 1.5] };
   },
   'trong-nha'(k, o) { // phòng ngủ: giường gỗ, cửa sổ giấy có trăng + bóng người ngoài sân
@@ -334,7 +357,7 @@ export const BOICANH = {
     for (const [x, z] of [[-22, -30], [-18, -34], [24, -28]]) nha(s, { vi: [x, 0, z], huong: 20, w: 5, d: 3 });
     khoi(k, [-18, 4.5, -33], { cao: 6, co: 0.9, n: 30 }); khoi(k, [24, 4.2, -27], { cao: 5, co: 0.8, n: 26 });
     cay(s, [3.5, 0, 2.6], 1.3, 3); cay(s, [-5, 0, -4], 1.1, 6);
-    nuiXa(k); return { da: [0, 0.42, 1.5] };
+    mayTroi(k); nuiXa(k); return { da: [0, 0.42, 1.5] };
   },
   'quang-truong'(k, o) { // quảng trường làng: mâm cỗ, đèn lồng đỏ giăng, đám đông
     const m = M(); const s = k.scene;
@@ -352,7 +375,7 @@ export const BOICANH = {
     for (const [x, z] of [[-9, -9], [9, -9], [-9, 9], [9, 9]]) { box(s, 0.14, 4.4, 0.14, m.goToi, [x, 2.2, z]); denLong(k, s, [x, 3.6, z + 0.2], 1.2, 1.3); }
     // góc vắng sau quảng trường (z âm, sau nhà): đèn lồng đơn + tường
     box(s, 6, 2.4, 0.3, m.tuong, [0, 1.2, -16.5]); denLong(k, s, [1.2, 2.2, -16.1], 1, 1.4);
-    nuiXa(k); return {};
+    mayTroi(k); nuiXa(k); return {};
   },
   'dau-lang'(k, o) { // đầu làng: cổng làng, cây đa, đường đất dẫn ra núi
     const m = M(); const s = k.scene;
@@ -368,7 +391,7 @@ export const BOICANH = {
     cay(s, [-6, 0, 4], 2.2, 11); cay(s, [7, 0, -3], 1.6, 13);
     for (const [x, z, r] of [[-8, 12, 160], [9, 13, 200], [-14, 7, 100]]) nha(s, { vi: [x, 0, z], huong: r, w: 6, d: 3.5 });
     ruongBacThang(s, [-16, -2.6, -26], { n: 7, r: 6, chin: true, huong: 20 }); ruongBacThang(s, [18, -2.6, -30], { n: 7, r: 5, chin: true, huong: -20 });
-    nuiXa(k); return { cong: [0, 0, 2] };
+    matDat(k, s, 'co', 14, 7); mayTroi(k); coPhuon(k, s, [3.2, 0, 2.6], 0xb02a1a, 3.6); nuiXa(k); return { cong: [0, 0, 2] };
   },
   'dem-trang'(k, o) { // móc câu: trăng tròn khổng lồ trên dãy núi đen
     nuiXa(k, { lop: [[60, 16, '#0c0e18', 3], [100, 28, '#151a2a', 5], [160, 44, '#20283e', 7]] });
@@ -409,7 +432,7 @@ export const BOICANH = {
     box(cg, 1.8, 0.5, 0.06, toon(0x1a1a2a), [0, 3.7, 0.62]); for (const x of [-0.9, 0.9]) box(cg, 0.08, 0.08, 0.02, vang, [x * 0.3, 1.9, 0.62], { outline: false });
     for (const x of [-3.0, 3.0]) { const l = new THREE.Group(); l.position.set(x, 0, 8.8); s.add(l); box(l, 1.0, 0.8, 1.0, m.da, [0, 0.4, 0]); mesh(new THREE.SphereGeometry(0.42, 12, 10), toon(0x8a8a86), l, [0, 1.15, 0.05], { scale: [0.9, 1.1, 1], outline: 0.015 }); mesh(new THREE.SphereGeometry(0.3, 12, 10), toon(0x8a8a86), l, [0, 1.75, 0.2], { outline: 0.015 }); }
     for (const x of [-12, -8, 8, 12]) cay(s, [x, 0, 12], 1.2, x + 30);
-    nuiXa(k); return {};
+    for (const [x, z] of [[-6.6, -5.6], [-6.6, -4.8], [6.6, -5.4], [-6.8, 4.6], [-6.2, 4.9]]) chum(s, [x, 0, z], 0.9 + hash(x | 0, z | 0) * 0.3); for (const x of [-4.5, 4.5]) chauCay(s, [x, 0.54, -6.4], 1.1); for (const x of [-6.9, 6.9]) coPhuon(k, s, [x, 0, 5.5], 0xb02a1a, 4.2); denCot(k, s, [-6.6, 0, 2.2]); denCot(k, s, [6.6, 0, 2.6]); gio(s, [6.4, 0, 4.4]); dongCui(s, [-7, 0, 0.5], Math.PI / 2); matDat(k, s, 'da', 8, 4); mayTroi(k); nuiXa(k); return {};
   },
   'tren-may'(k, o) { // B13 trên mây, nắng chói: biển mây trắng trôi nhanh về sau
     const s = k.scene; const r = rnd(5); const cl = []; for (let i = 0; i < 320; i++) cl.push([(r() - 0.5) * 200, -6 - r() * 5, (r() - 0.5) * 200, 8 + r() * 14]);
@@ -438,7 +461,7 @@ export const BOICANH = {
     const tung = (x, z, sc) => { const g = new THREE.Group(); g.position.set(x, 0, z); g.scale.setScalar(sc); s.add(g); mesh(new THREE.CylinderGeometry(0.15, 0.25, 2.4, 7), m.goToi, g, [0, 1.2, 0]); for (let i = 0; i < 3; i++) mesh(new THREE.ConeGeometry(1.4 - i * 0.35, 1.6, 8), m.laToi, g, [0, 2.2 + i * 0.9, 0], { outline: 0.02 }); };
     for (let i = 0; i < 26; i++) { const x = (hash(i, 1) - 0.5) * 70, z = -12 - hash(i, 2) * 50; if (Math.abs(x) < 9 && z > -25) continue; tung(x, z, 1 + hash(i, 3)); }
     for (let i = 0; i < 80; i++) mesh(new THREE.SphereGeometry(0.06, 6, 4), toon([0xf0d060, 0xf08080, 0xffffff][i % 3]), s, [(hash(i, 5) - 0.5) * 30, 0.08, (hash(i, 6) - 0.5) * 20], { cast: false });
-    nuiXa(k, { lop: [[160, 40, '#7a90a8', 3], [220, 60, '#98a8c0', 5]] });
+    banGhe(s, [-3.6, 0, -4.2], 0, { w: 1.6, d: 0.8, h: 0.75 }); for (const x of [-4.0, -3.2]) ghe(s, [x, 0, -4.9], 0.42, 0); for (const [x, z, c] of [[-6, -6, 0xb02a1a], [-1, -7, 0x2a5aa0], [4, -6.5, 0xb02a1a], [8, -5, 0xd0a030]]) coPhuon(k, s, [x, 0, z], c, 4.5); for (const [x, z] of [[-5.2, -4.6], [-5.6, -4.1]]) chum(s, [x, 0, z], 0.8); gio(s, [-2.6, 0, -4.6]); matDat(k, s, 'co', 14, 2); mayTroi(k); nuiXa(k, { lop: [[160, 40, '#7a90a8', 3], [220, 60, '#98a8c0', 5]] });
     return { chanBac: [14, 0, -14], dinh: [NX, NH + 5, NZ] };
   },
   'bac-da'(k, o) { // B15 bậc đá dốc men vách núi, một bên vực mây (bậc i: x = i*0.5, y = i*0.2; rộng z -1..1); cuối bậc x=44 y=17.6 là B16 sân đỉnh
@@ -465,7 +488,7 @@ export const BOICANH = {
     k.kiemTrong = V(6.6, 1.2, 0);
     for (const d of [9, 4.5, 2.7]) box(s, 0.12, 0.03, 3.2, toon(0xd8d2c4), [5.9 - d, 0.015, 0], { outline: false, cast: false });
     for (const [x, z] of [[-6, -5], [-8, 4], [12, -6], [12, 6]]) cay(s, [x, 0, z], 1.2, x + z);
-    nuiXa(k); return { cua: [5.9, 0, 0] };
+    for (const [x, z] of [[9.6, 2.6], [10.2, 2.2], [9.8, -2.6]]) chum(s, [x, 0, z], 0.9); dongCui(s, [9.5, 0, -3.2], 0); coPhuon(k, s, [4.6, 0, 3.4], 0x3a4a6a, 4.0); matDat(k, s, 'dat', 12, 5); mayTroi(k); nuiXa(k); return { cua: [5.9, 0, 0] };
   },
   'dinh-nui'(k, o) { // B20 đỉnh núi lẻ: đá trọc, tảng đá ngồi (0,0), bụi cây sau lưng (trái-sau), mép vực (x>3 dốc xuống), xa bên PHẢI núi Hằng Nhạc mây phủ
     const m = M(); const s = k.scene;
@@ -477,7 +500,7 @@ export const BOICANH = {
     const nui = (x, z, r, h, c) => { const pts = []; for (let i = 0; i <= 10; i++) { const y = i / 10; pts.push(new THREE.Vector2(r * Math.pow(1 - y, 1.3) + 0.5, y * h)); } mesh(new THREE.LatheGeometry(pts, 14), toon(c), s, [x, -30, z], { outline: 0.2, cast: false }); };
     nui(80, -40, 30, 110, 0x7a90a0); nui(110, -10, 24, 70, 0x8aa0b0);
     k.capNhat.push(t => { for (let i = 0; i < 80; i++) k.DUST.emit(V(70 + (hash(i, 1) - 0.5) * 60 + t * 0.5, 20 + hash(i, 2) * 40, -40 + (hash(i, 3) - 0.5) * 40), 14, [1, 1, 1], 0.45); for (let i = 0; i < 90; i++) k.DUST.emit(V((hash(i, 6) - 0.5) * 120, -25 + hash(i, 7) * 12, (hash(i, 8) - 0.5) * 120), 12, [1, 1, 1], 0.5); });
-    nuiXa(k, { lop: [[150, 25, '#7a90a8', 3], [200, 40, '#98a8c0', 5]] }); return {};
+    mayTroi(k); nuiXa(k, { lop: [[150, 25, '#7a90a8', 3], [200, 40, '#98a8c0', 5]] }); return {};
   },
   'trong-xe'(k, o) { // B18 trong xe mui vải đêm: ghế gỗ sau, mui vải, đèn lồng nhỏ lắc đầu xe; ngoài tối
     const m = M(); const s = k.scene; const g = new THREE.Group(); s.add(g); k.xeTrong = g;
@@ -546,7 +569,7 @@ export const BOICANH = {
     for (let i = 0; i < 5; i++) nha(s, { vi: [6 + i * 3.4, 0, -4.0], w: 3.2, d: 3, h: 2.1, cuaSo: [0.8], lift: 0.15, mai: 0.9 });
     for (const [x, z, r] of [[-14, 5, 180], [-4, 6, 180], [8, 6, 180], [18, 5, 180]]) nha(s, { vi: [x, 0, z], huong: r, w: 6, d: 3.5 });
     for (const [x, z] of [[2, -6], [-10, -7], [22, -7]]) cay(s, [x, 0, z], 1.3, x);
-    nuiXa(k, { lop: [[120, 40, '#7a8aa0', 3], [170, 60, '#98a8bc', 5]] }); return {};
+    for (const [x, z, c] of [[-2.5, -3, 0x2a5aa0], [5, 2.2, 0x2a5aa0], [14, 2.2, 0xd0a030]]) coPhuon(k, s, [x, 0, z], c, 4.2); denCot(k, s, [1.5, 0, 1.6]); denCot(k, s, [11, 0, -2.2]); for (const x of [-3.4, -2.8]) gio(s, [x, 0, -2.2]); dongCui(s, [-9.6, 0, -2.4], 0); chauCay(s, [4.6, 0, -2.6]); matDat(k, s, 'dat', 14, 6); mayTroi(k); nuiXa(k, { lop: [[120, 40, '#7a8aa0', 3], [170, 60, '#98a8bc', 5]] }); return {};
   },
   'lo-ren'(k, o) { // hồi tưởng: lò rèn nhỏ huyện thành
     const m = M(); const s = k.scene; mesh(new THREE.PlaneGeometry(30, 30), m.dat, s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });

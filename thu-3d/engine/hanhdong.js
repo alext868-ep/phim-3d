@@ -10,9 +10,9 @@ const unitK = nv => nv.s * nv.root.scale.x; // đổi đơn vị Seed-san -> mé
 const TAY = {
   buong: () => ({ handL: V(0.2, 0.82, 0.02), handR: V(-0.2, 0.82, 0.02), elbowL: V(0.5, 0, -0.5), elbowR: V(-0.5, 0, -0.5) }),
   sau: () => ({ handL: V(0.04, 0.86, -0.16), handR: V(-0.04, 0.88, -0.17), elbowL: V(0.6, 0, -0.3), elbowR: V(-0.6, 0, -0.3), fingL: 'om', fingR: 'om' }),
-  khoanh: () => ({ handL: V(-0.1, 1.04, 0.15), handR: V(0.11, 1.06, 0.13), elbowL: V(0.6, -0.5, 0.3), elbowR: V(-0.6, -0.5, 0.3), fingL: 'om', fingR: 'om' }),
+  khoanh: () => ({ handL: V(-0.1, 1.05, 0.2), handR: V(0.11, 1.07, 0.18), elbowL: V(0.6, -0.5, 0.3), elbowR: V(-0.6, -0.5, 0.3), fingL: 'om', fingR: 'om' }),
   'om-sach': () => ({ handL: V(0.07, 1.04, 0.16), handR: V(-0.07, 1.02, 0.16), elbowL: V(0.6, -0.5, 0), elbowR: V(-0.6, -0.5, 0), fingL: 'om', fingR: 'om', wristL: [0, 0, 0.6], wristR: [0, 0, 0.6] }),
-  chap: () => ({ handL: V(0.02, 1.04, 0.22), handR: V(-0.02, 1.05, 0.22), elbowL: V(0.6, -0.4, 0), elbowR: V(-0.6, -0.4, 0), fingL: 'om', fingR: 'fist', wristL: [0, 0, 1.0], wristR: [0, 0, 1.0] }),
+  chap: () => ({ handL: V(0.02, 1.04, 0.2), handR: V(-0.02, 1.05, 0.2), elbowL: V(0.6, -0.4, 0), elbowR: V(-0.6, -0.4, 0), fingL: 'om', fingR: 'fist', wristL: [0, 0, 1.0], wristR: [0, 0, 1.0] }),
   'nam-tay': () => ({ handL: V(0.2, 0.84, 0.04), handR: V(-0.2, 0.84, 0.04), elbowL: V(0.5, 0, -0.5), elbowR: V(-0.5, 0, -0.5), fingL: 'fist', fingR: 'fist' }),
   'cam': () => ({ handL: V(0.2, 0.82, 0.02), handR: V(-0.19, 0.86, 0.08), elbowL: V(0.5, 0, -0.5), elbowR: V(-0.5, 0, -0.5), fingR: 'cam' }),
   'trao': () => ({ handL: V(0.08, 1.0, 0.32), handR: V(-0.08, 1.0, 0.32), elbowL: V(0.6, -0.5, 0), elbowR: V(-0.6, -0.5, 0), fingL: 'cam', fingR: 'cam', wristL: [0, 0, 0.3], wristR: [0, 0, 0.3] }),
@@ -206,13 +206,18 @@ export const HD = {
     const p0 = HD.bo(nv, 9, { ...a, tu: [a.vi[0], a.vi[1], a.cao || 0], den: [a.vi[0] + 0.01, a.vi[1], a.cao || 0], t0: 0, t1: 10 }); const q = HD.nam(nv, u, { ...a, nghieng: true, cao: (a.cao || 0) + 0.02 });
     q.heading = p0.heading + Math.PI / 2; return tron(p0, q, seg(u, 0, 0.45));
   },
-  'om'(nv, u, a, ctx) { // ôm người khác (a.nv); a.quy = quỳ mà ôm
+  'om'(nv, u, a, ctx) { // (đã bỏ ôm vòng tay — hay xuyên người/áo) đứng/quỳ sát bên, một tay đặt lên vai người kia (a.nv), tay kia nắm tay/để trước ngực
     const p = a.quy ? HD.quy(nv, 9, { ...a }) : coBan(a); const o = ctx.nv[a.nv]; if (!o) return p; const k = seg(u, 0, 0.4);
-    o.root.updateMatrixWorld(true); const c = o.diem(a.bo || 'nguc'); const q = o.root.getWorldQuaternion(new THREE.Quaternion());
-    const lx = V(1, 0, 0).applyQuaternion(q), bz = V(0, 0, -1).applyQuaternion(q);
-    const TL = c.clone().addScaledVector(lx, -0.13).addScaledVector(bz, 0.08), TR = c.clone().addScaledVector(lx, 0.13).addScaledVector(bz, 0.08); TL.isWorld = TR.isWorld = true;
-    if (k > 0.3) { p.handL = TR; p.handR = TL; p.elbowL = V(0.7, -0.2, 0); p.elbowR = V(-0.7, -0.2, 0); p.fingL = p.fingR = 'om'; }
-    p.spine = [(p.spine?.[0] || 0) + 0.2, 0, 0]; p.expr = { sad: 0.7, blink: 0.4 }; return p;
+    o.root.updateMatrixWorld(true); const op = o.root.getWorldPosition(V()); const d = V(p.pos.x - op.x, 0, p.pos.z - op.z); const L = d.length() || 1;
+    const MIN = (a.quy ? 0.62 : 0.6) * unitK(nv); if (L < MIN) p.pos.add(d.multiplyScalar((MIN - L) / L)); // không đứng lọt vào người kia
+    p.heading = Math.atan2(op.x - p.pos.x, op.z - p.pos.z) + deg(a.lech_huong ?? 25); // hơi chéo người cho tay phải với tới vai
+    const bt = (u1, u2) => { const A = o.B(u1).getWorldPosition(V()), Bq = o.B(u2).getWorldPosition(V()); const T = A.lerp(Bq, 0.15); T.y += 0.03; T.isWorld = true; return T; };
+    const TL = bt('leftUpperArm', 'leftLowerArm'), TR = bt('rightUpperArm', 'rightLowerArm'); const T = TR.distanceTo(p.pos) < TL.distanceTo(p.pos) ? TR : TL; // đặt tay lên vai phía gần
+    const hL = o.B('leftHand').getWorldPosition(V()), hR = o.B('rightHand').getWorldPosition(V()); const chap = hL.distanceTo(hR) < 0.22 && hL.distanceTo(p.pos) < 0.75 * unitK(nv) + 0.3;
+    if (k > 0.2 && chap) { const c = hL.clone().lerp(hR, 0.5); const ph = V(Math.cos(p.heading), 0, -Math.sin(p.heading)); const A = c.clone().addScaledVector(ph, 0.07), B = c.clone().addScaledVector(ph, -0.07); A.y -= 0.03; B.y += 0.03; A.isWorld = B.isWorld = true;
+      p.handL = A; p.handR = B; p.elbowL = V(0.6, -0.6, 0); p.elbowR = V(-0.6, -0.6, 0); p.fingL = p.fingR = 'om'; } // người kia đang chắp tay → nắm lấy hai bàn tay
+    else if (k > 0.2) { p.handR = T; p.elbowR = V(-0.7, -0.6, 0); p.fingR = 'relax'; p.handL = V(0.08, (a.quy ? 0.72 : 0.98), 0.2); p.elbowL = V(0.6, -0.5, 0); p.fingL = 'om'; }
+    p.spine = [(p.spine?.[0] || 0) + 0.12, 0, 0]; p.head = [0.1, 0, 0]; p.expr = { sad: 0.7, blink: 0.3 }; return p;
   },
   'vac-ghe'(nv, u, a) { const p = coBan(a); const k = seg(u, 0, 0.5); p.handL = V(0.25, lerp(0.7, 1.75, k), 0.15); p.handR = V(-0.25, lerp(0.7, 1.75, k), 0.15); p.elbowL = V(0.6, -0.3, 0); p.elbowR = V(-0.6, -0.3, 0); p.fingL = p.fingR = 'cam'; p.wristL = [0, 0, 1.3]; p.wristR = [0, 0, 1.3]; p.spine = [0.3 * (1 - k) - 0.1 * k, 0, 0]; p.expr = { angry: 1, aa: 0.5 }; return p; },
   'tut-day'(nv, u, a) { // tụt dây sát vách (mặt quay vào vách, a.huong), từ a.tu [x,y,z] xuống a.den [x,y,z]

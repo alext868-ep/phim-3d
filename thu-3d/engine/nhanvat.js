@@ -68,8 +68,8 @@ export class NhanVat {
       if (!m.isMesh) return; m.castShadow = true; m.frustumCulled = false;
       const ms = Array.isArray(m.material) ? m.material : [m.material];
       if (ms.every(x => HIDE.test(x.name))) m.visible = false;
-      if (nv.muon && !nv.tam && (o.tam || TAM[ma])) { // mẫu mượn của Mac: nhuộm áo theo màu của vai cho quần chúng khác nhau
-        const c = cfg.cloth, mx = Math.max(...c, 1e-3), n = c.map(v => 0.25 + 0.75 * v / mx);
+      if ((nv.muon || o.nhuom) && !nv.tam && (o.tam || TAM[ma])) { // mẫu mượn của Mac: nhuộm áo theo màu của vai cho quần chúng khác nhau
+        const c = cfg.cloth, mx = Math.max(...c, 1e-3), n = c.map(v => o.nhuom ? v / mx : 0.25 + 0.75 * v / mx);
         for (const x of ms) if (/Tops|CLOTH/i.test(x.name) && !/Shoes/i.test(x.name)) { x.color?.setRGB(...n); x.shadeColorFactor?.multiply(new THREE.Color(...n)); }
         return;
       }
