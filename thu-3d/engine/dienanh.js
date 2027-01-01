@@ -35,6 +35,10 @@ export const PRESET = {
   'sang': { troi: [0.62, 0.74, 1.0], phoi: 1.05, troi_toi: 0.3, tm: 'aces', tp: 1.2, den: 0.03, bh: 1.22, key: 1.3, fill: 0.8, rim: [0xfff4e0, 1.3], vien: [0.4, 0.42, 0.45, 3.4], bong: [0.62, 0.7, 0.92],
     suong: { mau: [0.6, 0.7, 0.9], dac: 0.01, tu: 14, max: 0.35 }, nen: { lanh: 0.25, nhat: 0.12, toi: 0.0 }, tach: { bong: [0, 0.018, 0.048], sang: [0.042, 0.024, 0], can: 0.5 },
     bloom: { manh: 0.3, nguong: 1.3, rong: 0.5 }, tia: 0.3, gian: 0.03, vignette: 0.35 },
+  // khu nhà/ sân/ vườn ban ngày (Mac chỉnh tay 78 cảnh tập 13–17 → thành preset)
+  'ban-ngay': { mat_max: 0.72, troi: [0.62, 0.74, 1.0], phoi: 1.05, troi_toi: 0.3, tm: 'agx', tp: 1.17, den: 0.018, bh: 1.35, key: 1.3, fill: 1.25, rim: [0xfff4e0, 1.3], vien: [0.4, 0.42, 0.45, 3.4], bong: [0.62, 0.7, 0.92],
+    suong: { mau: [0.6, 0.7, 0.9], dac: 0.01, tu: 14, max: 0.35 }, nen: { lanh: 0.25, nhat: 0.12, toi: 0.0 }, tach: { bong: [0, 0.018, 0.048], sang: [0.042, 0.024, 0], can: 0.5 },
+    bloom: { manh: 0.25, nguong: 1.3, rong: 0.5 }, tia: 0.3, gian: 0.03, vignette: 0.35 },
   'suong-som': { phoi: 1.02, tm: 'agx', tp: 1.12, bh: 0.95, key: 1.2, fill: 0.85, rim: [0xfff0dc, 1.4], vien: [0.45, 0.45, 0.45, 3.0], bong: [0.65, 0.72, 0.9],
     suong: { mau: [0.78, 0.82, 0.88], dac: 0.03, tu: 5, max: 0.75 }, nen: { lanh: 0.2, nhat: 0.2, toi: 0.0 }, tach: { bong: [0, 0.018, 0.042], sang: [0.042, 0.024, 0], can: 0.5 },
     bloom: { manh: 0.5, nguong: 1.3, rong: 0.7 }, tia: 0.75, gian: 0.03, vignette: 0.35 },
@@ -53,8 +57,10 @@ export function tuChonPreset(gio, boicanh = '') {
   if (gio === 'chang-vang' || gio === 'hoang-hon') return 'hoang-hon';
   if (gio === 'sang-suong') return 'suong-som';
   if (gio === 'may-xam') return 'may-xam';
+  if (/hnp-khu|chinh-vien|vuon-thuoc|nha-|lang|cho-|quang-truong|san-/.test(boicanh) && /trua|sang/.test(gio)) return 'ban-ngay'; // khu nhà ban ngày: không cháy mặt, nền không đen
   if (/bien-may|dinh-nui|cong-nui|tren-may|dai-trach|vach-vuc|bac-da|kiem-linh|bai-khao-hach|hnp|nui/.test(boicanh)) return gio === 'chieu' ? 'chieu-ta' : 'nui-tien';
   if (gio === 'chieu') return 'chieu-ta';
+  if (gio === 'trua') return 'ban-ngay';
   return 'sang';
 }
 const hexRGB = h => { const c = new THREE.Color(h); return [c.r, c.g, c.b]; };

@@ -55,6 +55,10 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 11 (phim-my-thuat 02/01/2027)
+- Preset mới `ban-ngay` tự chọn cho `hnp-khu`/ `chinh-vien`/ `vuon-thuoc`/ làng/ chợ lúc trưa-sáng = đúng bộ chỉnh tay Mac đã dán vào 78 cảnh (tp 1.17, bh 1.35, fill 1.25, mat_max 0.72, bloom 0.25). Thử tập 14 s22: y hệt bản chỉnh tay.
+- phim-3d/ Mac: shot mới KHÔNG cần dán `dienanh` đó nữa; các cảnh cũ để nguyên cũng được. Tập 18 trở đi tự có.
+
 ## Engine lượt 10 (phim-my-thuat 02/01/2027)
 - Cứu khung tự động: máy bị tường/ nhà/ cột chắn → tiến qua; cắt đầu → ngóc máy (2 lỗi lặp nhiều trong ghi chú sửa tập 10–16). In `KIEM` vào `kiem/tap-NN.txt`.
 - Mac: nháp tập đang mở dùng luôn; soát các cảnh có `KIEM … vật chắn` (máy tiến gần có làm khung quá chật không).
