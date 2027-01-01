@@ -34,7 +34,7 @@ Mô tả chi tiết từng nhân vật: `kich-ban/nhan-vat-c1-10.md` (truyện t
   - Ghi chú Mac (vuong-hao): bụng áo phồng mới hơi nhẹ; cần phồng hơn thì gắn thêm hộp ngọc dưới áo lúc dựng cảnh.
 - [x] truong-su-huynh — (Tập 2) Trương sư huynh (đệ tử Hằng Nhạc Phái họ Trương) ~22 tuổi, mặt lạnh góc cạnh, mày sắc, mắt hẹp sáng, tóc đen dài buộc cao đuôi ngựa + quan ngọc trắng nhỏ, áo đệ tử Hằng Nhạc trắng tay rộng viền xanh lam, đai lam, kiếm đeo lưng — tự thiết kế (mẫu áo đệ tử dùng chung) → `truong-su-huynh.vrm`/`.vroid`/`-xem.jpg`
   - Ghi chú Mac (truong-su-huynh): kiếm không nằm trong .vrm để còn rút ra được; gắn đạo cụ vào xương upperChest.
-- [ ] tam-su-huynh — (Tập 2) Tam sư huynh (người chủ trì tuyển chọn) ~45 tuổi, "tiên phong đạo cốt", mặt dài lạnh, râu ba chòm đen gọn, tóc búi cao cài trâm ngọc đen, áo bào ĐEN tay rộng viền bạc, đai bạc — tự thiết kế
+- [x] tam-su-huynh — (Tập 2) Tam sư huynh (người chủ trì tuyển chọn) ~45 tuổi, "tiên phong đạo cốt", mặt dài lạnh, râu ba chòm đen gọn, tóc búi cao cài trâm ngọc đen, áo bào ĐEN tay rộng viền bạc, đai bạc — tự thiết kế → `tam-su-huynh.vrm`/`.vroid`/`-xem.jpg`
 - [ ] thieu-nu-linh-can — (Tập 2) thiếu nữ 15 tuổi đạt linh căn, thanh tú, mắt to sáng, tóc đen hai búi nhỏ + tóc xoã lưng, dây buộc hồng, áo vải hồng phấn + váy trắng — tự thiết kế
 - [ ] thi-sinh — (Tập 2–3) thí sinh quần chúng: dùng luôn dan-lang (KHÔNG cần làm thêm — máy chủ đổi màu) — tự thiết kế
 - [ ] de-tu-hnp — (Tập 2–6) 1 đệ tử Hằng Nhạc quần chúng (nam), áo trắng viền lam như truong-su-huynh — chỉ 1 mẫu, máy chủ nhân bản — biến thể từ truong-su-huynh
