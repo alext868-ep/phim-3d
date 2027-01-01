@@ -27,12 +27,12 @@ Engine mới: quay chậm theo đoạn (`cham`), khung va chạm (`hk.va` → ch
 ## Trạng thái từng tập (máy chủ)
 | Tập | Shot | Giọng | Dài (theo giọng) | Trạng thái |
 |---|---|---|---|---|
-| 01 Ly hương | 74 | xong (bản dài + rà soát) | 310 s | **Mac render lại tap-01** (engine: vải áo + bù vị trí) → `node dung_tap.mjs tap-01 --song 3` |
-| 02 Tiên nhân | 68 | xong (bản dài + rà soát hành động) | 328 s | **Mac render lại tap-02** (engine: vải áo + bù vị trí) → `node dung_tap.mjs tap-02 --song 3` |
-| 03 Vô tình | 67 | xong (bản dài + rà soát hành động) | 316 s | **Mac render lại tap-03** (engine: vải áo + bù vị trí) → `node dung_tap.mjs tap-03 --song 3` |
-| 04 Thế lợi | 55 | xong (rà soát nhẹ) | 361 s | **Mac render lại tap-04** (engine + s54 cả nhà không đi xuyên bàn tiệc) → `node dung_tap.mjs tap-04 --song 3` |
-| 05 Hạt châu đá | 66 | xong (bản dài + rà soát hành động) | 309 s | Mac đang khoá render → **render lại sau khi xong** (engine đổi) → `node dung_tap.mjs tap-05 --song 3` |
-| 06 Nhập môn | 58 | xong (rà soát hành động) | 327 s | **Mac render lại tap-06** (engine: vải áo + bù vị trí) → `node dung_tap.mjs tap-06 --song 3` |
+| 01 Ly hương | 74 | xong (bản dài + rà soát) | 310 s | Mac đang khoá render (engine lượt trước) → **render lại sau khi xong** (engine mới: vải áo + bù vị trí) → `node dung_tap.mjs tap-01 --song 3` |
+| 02 Tiên nhân | 68 | xong (bản dài + rà soát hành động) | 328 s | Mac đang khoá render (engine lượt trước) → **render lại sau khi xong** (engine mới: vải áo + bù vị trí) → `node dung_tap.mjs tap-02 --song 3` |
+| 03 Vô tình | 67 | xong (bản dài + rà soát hành động) | 316 s | Mac đang khoá render (engine lượt trước) → **render lại sau khi xong** (engine mới: vải áo + bù vị trí) → `node dung_tap.mjs tap-03 --song 3` |
+| 04 Thế lợi | 55 | xong (rà soát nhẹ) | 361 s | Mac đang khoá render (engine lượt trước) → **render lại sau khi xong** (engine mới: vải áo + bù vị trí + s54 không xuyên bàn) → `node dung_tap.mjs tap-04 --song 3` |
+| 05 Hạt châu đá | 66 | xong (bản dài + rà soát hành động) | 309 s | **Mac render lại tap-05** (đã render bằng engine cũ; engine đổi) → `node dung_tap.mjs tap-05 --song 3` |
+| 06 Nhập môn | 58 | xong (rà soát hành động) | 327 s | Mac đang khoá render (engine lượt trước) → **render lại sau khi xong** (engine mới: vải áo + bù vị trí) → `node dung_tap.mjs tap-06 --song 3` |
 
 Ghi chú:
 - Mọi nhân vật đã có .vrm của Mac (quần chúng mượn mẫu `dan-lang-1/2`, `nu-quyen`, `truong-ho`, `de-tu-hnp`, engine tự nhuộm màu áo). Vương Lâm dùng bản `-rach` (Tập 3 bò bậc, Tập 5–6 sau khi rơi vực) và `-ao-xam` (Tập 6 cuối).
