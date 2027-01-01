@@ -142,3 +142,17 @@ s32: ton lọt vào đồ vật → đẩy ra 0.16m
 s34: ton lọt vào đồ vật → đẩy ra 0.16m
 s37: ton lọt vào đồ vật → đẩy ra 0.16m
 s36: ton lọt vào đồ vật → đẩy ra 0.16m
+s50: đèn quá mạnh ở mặt → đã hạ đèn còn 29%
+s50: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
+s64: ton lọt vào đồ vật → đẩy ra 0.36m
+s66: ton lọt vào đồ vật → đẩy ra 0.36m
+s65: ton lọt vào đồ vật → đẩy ra 0.36m
+s67: ton lọt vào đồ vật → đẩy ra 0.36m
+s67: người đang nói (ton) mất đầu khỏi khung t=5.5
+s67: người đang nói (ton) mất đầu khỏi khung t=6.0
+s67: người đang nói (ton) mất đầu khỏi khung t=6.5
+s67: người đang nói (ton) mất đầu khỏi khung t=7.0
+s67: người đang nói (ton) mất đầu khỏi khung t=7.5
+s67: người đang nói (ton) mất đầu khỏi khung t=8.0
+s67: người đang nói (ton) mất đầu khỏi khung t=8.5
+s68: ton chìm 0.16m → bù

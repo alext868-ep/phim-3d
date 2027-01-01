@@ -278,3 +278,4 @@ s58: người đang nói (th) mất đầu khỏi khung t=4.0
 s58: người đang nói (th) mất đầu khỏi khung t=4.5
 s58: người đang nói (th) mất đầu khỏi khung t=5.0
 s58: người đang nói (th) mất đầu khỏi khung t=5.5
+s06: khung trống (không thấy nhân vật nào) t=2.0
