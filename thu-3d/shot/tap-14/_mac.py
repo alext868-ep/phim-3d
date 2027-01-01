@@ -26,3 +26,11 @@ def mac(S):
     for h in s['s50']['hu']:
         if h['loai'] == 'ghe': h['vi'] = [-5.0, 0.25, -1.75]
     for i, h in enumerate(hd('s50')): h['ghe'] = [-5.0, 0.7, -1.75]; h['p']['spine'] = [-0.08, 0, 0]
+    # soát nháp 02/01: dưới hiên giữa trưa mặt cháy trắng, nền đen kịt → bớt tương phản, thêm sáng bù
+    for x in S:
+        b = x.get('boicanh'); b = b.get('ma') or b.get('loai') if isinstance(b, dict) else b
+        if b == 'hnp-khu' and x.get('gio') == 'trua': x['dienanh'] = dict(tm='agx', tp=1.17, bh=1.35, fill=1.25, mat_max=0.72, den=0.018, bloom=dict(manh=0.25))
+    s['s09']['dienanh'] = dict(phoi=1.5, do_max=1.5)
+    may('s04', (0, *theo('vl', -40, 1.5, 0.05, -0.2), 38))
+    may('s08', (0, [0.4, 1.35, 2.9], [0.2, 0.75, 0.1], 46))
+    may('s38', (0, *theo('vl', -20, 1.0, 0, -0.08), 32)); may('s54', (0, *theo('vl', -20, 0.95, 0, -0.08), 32))

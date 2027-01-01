@@ -102,5 +102,9 @@
  "hk": {
   "loc": "saturate(0.75)"
  },
- "ma": "s09"
+ "ma": "s09",
+ "dienanh": {
+  "phoi": 1.5,
+  "do_max": 1.5
+ }
 }
