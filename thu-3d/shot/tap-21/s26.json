@@ -52,14 +52,28 @@
    ]
   }
  },
- "may": {
-  "tu_dong": "doi-thoai",
-  "nv": [
-   "lp",
-   "vt"
-  ],
-  "mo": "can"
- },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "lp",
+    "bo": "dau",
+    "goc": 24,
+    "xa": 1.4,
+    "cao": 0.02
+   },
+   "nhin": {
+    "nv": "lp",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.06,
+     0
+    ]
+   },
+   "fov": 36
+  }
+ ],
  "chu": [
   {
    "text": "Liễu Phong — Huyền Đạo Tông, đơn thuỷ linh căn",

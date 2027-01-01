@@ -104,14 +104,28 @@
    ]
   }
  },
- "may": {
-  "tu_dong": "doi-thoai",
-  "nv": [
-   "th2",
-   "adsm"
-  ],
-  "mo": "can"
- },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "th2",
+    "bo": "dau",
+    "goc": -22,
+    "xa": 1.5,
+    "cao": 0.02
+   },
+   "nhin": {
+    "nv": "th2",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.06,
+     0
+    ]
+   },
+   "fov": 38
+  }
+ ],
  "thoai": [
   {
    "vai": "kd3",

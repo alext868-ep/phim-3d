@@ -87,15 +87,28 @@
    ]
   }
  },
- "may": {
-  "tu_dong": "doi-thoai",
-  "nv": [
-   "vl",
-   "chu"
-  ],
-  "mo": "hai-nguoi",
-  "ong": 42
- },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 2,
+    "xa": 1.1,
+    "cao": 0.03
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.06,
+     0
+    ]
+   },
+   "fov": 38
+  }
+ ],
  "thoai": [
   {
    "vai": "vl",
