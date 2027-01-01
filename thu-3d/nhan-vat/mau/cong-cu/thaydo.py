@@ -49,6 +49,10 @@ XL=dict(mau='#8d9197',lot='#e4e3dd',co='#62666c',gau='#62666c',gau_rong=46,tay_r
 TIM=dict(mau='#3c2c57',lot='#ece6f2',co='#241838',co_hv='ret',hv_mau='#c9a24e',gau='#241838',gau_hv='ret',gau_rong=110,tay_rong=110,dai_tua=False)
 TIM2=dict(mau='#6a4a96',lot='#f3eef8',co='#40296a',co_hv='ret',hv_mau='#b9a3dc',gau='#40296a',gau_rong=60,tay_rong=76,dai_tua=True,dai='#40296a')
 DS={
+ 'hua-moc':dict(ten='Hua Moc',goc='truong-su-huynh',ao=dict(TIM2,gau_rong=60,tay_rong=90,dai='#b9a3dc'),dai=('#40296a','ngoc','#d9cdf0'),quan=dict(mau='#4b3a66',ung='#211933',ung_y=.62),giay='#211933'),
+ 'trieu-long':dict(ten='Trieu Long',goc='tam-thuc',ao=dict(mau='#26262b',lot='#8d8a84',co='#3a3a41',gau='#3a3a41',gau_rong=46,tay_rong=60,dai='#141417',dai_tua=False),dai=('#141417','da','#7d8088'),quan=dict(mau='#1e1e22',hem=1.),giay='#121214',toc2='#34343b',khan=1,sam=.74),
+ 'tu-y-hnp':dict(ten='Tu y Hang Nhac',goc='mau-nu-trung-nien',ao=dict(mau='#4a2b6e',lot='#f1eaf6',co='#2b1644',co_hv='cuon',hv_mau='#d2a84c',gau='#2b1644',gau_hv='cuon',gau_rong=80,tay_rong=80,dai='#d2a84c'),dai=('#2b1644','ngoc','#d2a84c'),quan=dict(mau='#2c1a44',hem=1.),giay='#1d1230',toc2='#8a55c9'),
+ 'vuong-hao-20t':dict(ten='Vuong Hao 20 tuoi',goc='vuong-hao',ao=dict(mau='#7a5a40',lot='#cfc0a2',co='#54402e',tay_cat=330,tay_gap='#634832',lai=1480,dai='#463223',tap_de='#a8977a',va=[(520,1300,70),(1250,1250,60)]),dai=('#463223',),quan=dict(mau='#4a3a2e',hem=.9),giay='#2f2620',quang=1),
  'chuong-mon':dict(ten='Chuong mon Hoang Long',goc='tam-su-huynh',ao=dict(mau='#33629c',lot='#f5f7f9',co='#dfe7ee',co_hv='may',hv_mau='#7f9fc4',gau='#dfe7ee',gau_rong=46,tay_rong=72,dai_tua=False),dai=('#dbe5ec','ngoc','#8fd0b4'),quan=dict(mau='#e3e8ee',hem=1.),giay='#223049'),
  'trung-nien-huyen-dao':dict(ten='Trung nien Huyen Dao',goc='dan-lang-1',ao=dict(mau='#74777b',lot='#d8d7d2',co='#55585c',gau='#55585c',gau_rong=40,tay_rong=60,dai='#47494d'),dai=('#47494d',),quan=dict(mau='#4b4d51',hem=1.),giay='#2c2d30',toc2='#4b4d51'),
  'au-duong':dict(ten='Au Duong lao gia',goc='cam-bao-lao',ao=dict(TIM,nen_hv='ret',nen_mau='#8a6c3c',ngoc='#d9b65a'),dai=('#241838','ngoc','#d9b65a'),quan=dict(mau='#2b2040',hem=1.),giay='#1b1526'),
@@ -71,8 +75,15 @@ def lam(ma):
         if 'Tops_01_CLOTH_02' in q: K[iv(i)]=png(ao)
         if 'Bottoms_01' in q: K[iv(i)]=png(vai.quan(**k['quan']))
         if 'Shoes_01' in q: K[iv(i)]=png(vai.giay(k['giay']))
-        if 'HAIR_02' in q and k.get('toc2'):
+        if ('HAIR_02' in q or (k.get('khan') and 'HAIR_03' in q)) and k.get('toc2'):
             f=anh(); a=np.asarray(f).astype(float); l=a[...,:3].mean(-1,keepdims=True)/255; a[...,:3]=np.clip(np.array(vai.rgb(k['toc2']))*(.6+.6*l),0,255); K[iv(i)]=png(Image.fromarray(a.astype('uint8')))
+        if k.get('sam') and ('Face_00_SKIN' in q or 'Body_00_SKIN' in q):  # da sam
+            f=anh(); a=np.asarray(f).astype(float); a[...,:3]*=np.array([.97,.93,.9])*k['sam']**.5*1.02; K[iv(i)]=png(Image.fromarray(np.clip(a,0,255).astype('uint8')))
+        if k.get('quang') and ('Face_00_SKIN' in q or 'Body_00_SKIN' in q):  # da tai xanh, mat tham quang
+            f=anh(); a=np.asarray(f).astype(float); g=a[...,:3].mean(-1,keepdims=True); a[...,:3]=(a[...,:3]*.62+g*.38)*[.97,1.,1.01]; f=Image.fromarray(np.clip(a,0,255).astype('uint8'))
+            if 'Face' in q:
+                al=f.split()[3]; z=f.width/1024; lp=Image.new('RGBA',f.size,(92,66,92,0)); dr=ImageDraw.Draw(lp); [dr.ellipse([(cx-70)*z,(598-20)*z,(cx+70)*z,(598+20)*z],fill=(84,56,88,190)) for cx in(330,694)]; f.alpha_composite(lp.filter(ImageFilter.GaussianBlur(11*z))); f.putalpha(al)
+            K[iv(i)]=png(f)
         if 'Face_00_SKIN' in q and k.get('hong'):
             f=anh(); al=f.split()[3]; z=f.width/1024; lp=Image.new('RGBA',f.size,(226,78,66,0)); dr=ImageDraw.Draw(lp)
             for cx in(318,706): dr.ellipse([(cx-66)*z,(650-36)*z,(cx+66)*z,(650+36)*z],fill=(226,78,66,int(120*k['hong'])))
