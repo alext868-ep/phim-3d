@@ -48,7 +48,11 @@ def bui_hoa(L,c,hr):
 XL=dict(mau='#8d9197',lot='#e4e3dd',co='#62666c',gau='#62666c',gau_rong=46,tay_rong=60,dai='#4b4f56')
 TIM=dict(mau='#3c2c57',lot='#ece6f2',co='#241838',co_hv='ret',hv_mau='#c9a24e',gau='#241838',gau_hv='ret',gau_rong=110,tay_rong=110,dai_tua=False)
 TIM2=dict(mau='#6a4a96',lot='#f3eef8',co='#40296a',co_hv='ret',hv_mau='#b9a3dc',gau='#40296a',gau_rong=60,tay_rong=76,dai_tua=True,dai='#40296a')
+DO=dict(mau='#b3322c',lot='#f6f1ea',co='#f0e9e0',gau='#f0e9e0',gau_rong=44,tay_rong=66,dai='#6e1b1b',dai_tua=True)
 DS={
+ 'tu-su-muoi':dict(ten='Tu su muoi (tam)',goc='thieu-nu-linh-can',ao=DO,dai=('#6e1b1b',),quan=dict(mau='#efe6de',hem=1.),giay='#4a1a1a',toc2='#e58aa0',hong=.3),
+ 'chu-su-ty':dict(ten='Chu su ty (tam)',goc='nu-de-tu',ao=dict(DO,mau='#bb3a33'),dai=('#6e1b1b','ngoc','#eef4f0'),quan=dict(mau='#f3ece4',hem=1.),giay='#4a1a1a',toc2='#f2f5f2',hong=.2),
+ 'mat-ngua':dict(ten='Su huynh mat ngua (tam)',goc='hoang-thu-lang',ao=dict(DO,mau='#a82e29'),dai=('#6e1b1b',),quan=dict(mau='#3a2422',hem=1.),giay='#2a1414',toc2='#b3322c'),
  'ton-dai-tru':dict(ten='Ton Dai Tru (tam)',goc='tam-to',ao=dict(mau='#232327',lot='#e6e2d6',co='#4d6140',co_hv='cuon',hv_mau='#87a06c',gau='#4d6140',gau_hv='cuon',gau_rong=90,tay_rong=90,dai_tua=False,tui='#6b6f58'),dai=('#4d6140','ngoc','#87b08a'),quan=dict(mau='#1c1c1f',hem=1.),giay='#151517',toc2='#4fa37c'),
  'bach-y-de-tu':dict(ten='Bach y de tu (tam)',goc='thanh-nien-kiem-linh-cac',ao=dict(mau='#f4f5f6',lot='#ffffff',co='#4f86bf',gau='#4f86bf',gau_rong=50,tay_rong=70,dai_tua=True,dai='#4f86bf'),dai=('#4f86bf',),quan=dict(mau='#eef0f3',ung='#2d3a50',ung_y=.62),giay='#2d3a50',toc2='#4f86bf'),
  'hua-moc':dict(ten='Hua Moc',goc='truong-su-huynh',ao=dict(TIM2,gau_rong=60,tay_rong=90,dai='#b9a3dc'),dai=('#40296a','ngoc','#d9cdf0'),quan=dict(mau='#4b3a66',ung='#211933',ung_y=.62),giay='#211933'),
