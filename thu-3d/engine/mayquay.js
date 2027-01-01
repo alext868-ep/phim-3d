@@ -167,7 +167,7 @@ function vatTienCanh(loai, seed = 1) {
   return g;
 }
 export function tienCanh(k, list) {
-  const muc = list.map((c, i) => { if (!c.tien_canh) return null; const tc = typeof c.tien_canh === 'string' ? { loai: c.tien_canh } : c.tien_canh; const g = vatTienCanh(tc.loai, i + 3); g.visible = false; k.scene.add(g); return { tc, g, chot: false }; });
+  const muc = list.map((c, i) => { if (!c.tien_canh) return null; const tc = typeof c.tien_canh === 'string' ? { loai: c.tien_canh } : c.tien_canh; const g = vatTienCanh(tc.loai, i + 3); g.userData.tienCanh = true; g.traverse(o => o.userData.tienCanh = true); g.visible = false; k.scene.add(g); return { tc, g, chot: false }; });
   let truocDo = -1;
   return (iMoc, cam) => {
     muc.forEach((m, j) => { if (m) m.g.visible = j === iMoc; });
@@ -206,3 +206,18 @@ export function phuMay(cfg, LINES, dai) {
   const last = L[L.length - 1]; if (last) { const het = last.at + (last.dur || 2); if (dai - het > 1.0) moc(het + 0.1, { kieu: 'can', nv: last.nv === A ? B : A, doi: last.nv, ong: 85, den: { ong: 100 }, em: 'lin' }); }
   return out;
 }
+
+// ---------- CỨU KHUNG (phim-my-thuat): máy bị vật chắn → tiến qua vật; đầu chủ thể bị cắt → ngóc máy ----------
+const _ray = new THREE.Raycaster(); let _vatCan = null;
+export function cuuKhung(cam, k, ctx, id, o = {}) {
+  const nv = ctx.nv[id]; if (!nv || !nv.vrm?.scene.visible) return null; const H = nv.diem('dau'); let sua = null;
+  if (o.chan !== false) {
+    if (!_vatCan) { _vatCan = []; k.scene.traverse(m => { if (!m.isMesh || m.isSkinnedMesh || m.userData.tienCanh || m.frustumCulled === false) return; const mt = [].concat(m.material)[0]; if (!mt || mt.side === THREE.BackSide || mt.transparent || mt.isShaderMaterial) return; let p = m.parent, vrm = false; while (p) { if (p.userData?.vrm || p.isVRM) { vrm = true; break; } p = p.parent; } if (!vrm && m.geometry?.boundingSphere !== undefined) _vatCan.push(m); }); }
+    const D = cam.position.clone().sub(H); const L = D.length(); D.normalize(); _ray.set(H, D); _ray.far = L - 0.05; _ray.near = 0.35;
+    const hit = _ray.intersectObjects(_vatCan, false).find(h => !NV_MESH.has(h.object) && h.object.visible); if (hit) { const d = Math.max(0.6, hit.distance - 0.25); cam.position.copy(H).addScaledVector(D, d); if (cam.userData.dof) cam.userData.dof.tieu = d; sua = 'chan'; }
+  }
+  if (o.dau !== false) { cam.updateMatrixWorld(true); const q = H.clone().add(V(0, 0.1, 0)).project(cam); const c = nv.diem('nguc').project(cam);
+    if (q.z < 1 && q.y > 0.98 && Math.abs(c.x) < 1 && c.y < 1) { const vt = Math.tan(deg(cam.fov) / 2); cam.rotateX(Math.atan((q.y - 0.55) * vt)); sua = (sua ? sua + '+' : '') + 'dau'; } }
+  cam.updateMatrixWorld(true); return sua;
+}
+export const NV_MESH = new Set();

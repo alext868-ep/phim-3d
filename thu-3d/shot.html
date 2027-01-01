@@ -19,7 +19,7 @@ import { NhanVat, datTuThe, daDungTam, ngoiVai } from './engine/nhanvat.js';
 import { tuThe, giaTri } from './engine/hanhdong.js';
 import { BOICANH, anhSang, ghe, banGhe, denDau, khoi, xeNgua, denLong, nguoiDon, bachHo, CHO_NGUOI, chum, coPhuon, dongCui, chauCay, denCot } from './engine/boicanh.js';
 import { phiKiem, vetSang, laBay, buiNang, domSang, camDo, doVat, duong, kiemQuang, truongHong, cuonGio, loeDau, bayMau, loeDiem, vetMau, songKhi, hut, suong, buiNo, tiaLua, haoQuang, vetChem } from './engine/hieuung.js';
-import { datMay, tienCanh, phuMay } from './engine/mayquay.js';
+import { datMay, tienCanh, phuMay, cuuKhung, NV_MESH } from './engine/mayquay.js';
 import { DienAnh, chuThe } from './engine/dienanh.js';
 import { phapTran, kiemKhi, vongChem, vetTay, vaCham, hatLinh } from './engine/hieuung3.js';
 import { taoHo, nguaXe, taoThu } from './engine/thucanh.js';
@@ -263,8 +263,11 @@ window.renderFrame = (frame) => {
     if (d.tay_sung) { const sc = giaTri(d.tay_sung, t) ?? 1; for (const b of ['rightHand', 'rightLowerArm']) nv.vrm.humanoid.getRawBoneNode(b)?.scale.setScalar(b === 'rightHand' ? sc : 1 + (sc - 1) * 0.3); }
   }
   const cam = datMay(k.camera, S.may || [{ t: 0, vi: [0, 1.6, 6], nhin: [0, 1, 0] }], t, ctx, DAI);
-  neVach(cam, t);
-  const cut = cam !== lastShot; lastShot = cam; TC(cam, k.camera);
+  neVach(cam, t); // mốc kieu: đổi bên/ kéo gần giữ cỡ khung (Mac)
+  const cut = cam !== lastShot; lastShot = cam;
+  if (S.cuu_khung !== false && !(S.may?.[cam]?.cuu === false)) { if (!NV_MESH.size) for (const nv of Object.values(NV)) nv.vrm.scene.traverse(m => { if (m.isMesh) NV_MESH.add(m); });
+    const ct0 = k.camera.userData.chuThe || chuThe(k.camera, NV, defs, LINES, tt)?.id; if (ct0) { const sk = cuuKhung(k.camera, k, ctx, ct0); if (sk && !window._daCuu?.[cam + sk]) { (window._daCuu ||= {})[cam + sk] = 1; console.warn('KIEM ' + S.ma + ': máy mốc ' + cam + ' ' + (sk.includes('chan') ? 'bị vật chắn → tiến qua ' : '') + (sk.includes('dau') ? 'cắt đầu → ngóc máy' : '') + ' (' + ct0 + ', t=' + tt.toFixed(1) + ')'); } } }
+  TC(cam, k.camera);
   // chống tay che mặt (lỗi lặp nhiều nhất khi viết shot): bàn tay nằm trước mặt trên màn hình, gần máy hơn mặt → hạ tay xuống trước ngực/ sang bên
   if (S.chong_che !== false) { const TAYCO = new Set(['lau-mat', 'tay-cam', 'vuot-rau', 'gai-dau', 'tay-nai']);
     for (const [id, d] of Object.entries(defs)) { if (d.nen || d.che_mat) continue; const nv = NV[id], p = window._tuThe?.[id]; if (!nv || !p || !nv.vrm.scene.visible) continue;
