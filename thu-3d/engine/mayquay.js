@@ -1,7 +1,82 @@
 // MayQuay: danh sách mốc máy trong shot. Mỗi mốc là một cú máy (cắt cứng khi sang mốc mới).
-// {t, vi:[x,y,z] | {nv, bo, goc, xa, cao}, nhin:[x,y,z] | "nv:ma:bo", fov, den:{vi,nhin,fov} (máy đẩy/lia tới cuối mốc), lac (rung tay máy), nghieng}
-import { THREE, V, V3, sm, clamp, lerp, hash, deg } from './core.js';
+// Kiểu cũ: {t, vi:[x,y,z] | {nv, bo, goc, xa, cao}, nhin:[x,y,z] | "nv:ma:bo", fov, den:{vi,nhin,fov} (máy đẩy/lia tới cuối mốc), lac (rung tay máy), nghieng}
+// Kiểu ĐIỆN ẢNH (phim-my-thuat): {t, kieu, nv, doi, ong (mm), co, goc, xa, cao, khung, ben, den:{goc,xa,cao,ong,...}, em, tay, dof, tien_canh}
+//   kieu: toan-canh | toan-than | trung | can | dac-ta | ots | hai-nguoi | goc-thap | goc-cao | theo-lung | quay-vong | duong (spline)
+//   ong: tiêu cự 24–135 mm (thay fov). co: toan | trung | can | dac-ta (cỡ cảnh → tự tính khoảng cách theo ống kính)
+//   khung: 'trai' | 'phai' | 'giua' | số -1..1 — đặt chủ thể theo 1/3 khung (mặc định: chừa khoảng nhìn phía trước mặt)
+//   ben: phía trục 180° (1 | -1) — mọi cú ots/can của cùng một cặp nhân vật tự đứng cùng phía trục
+//   em: 'sm' | 'lin' | 'vao' | 'ra' | 'mem' (nhịp đẩy máy); tay: rung tay máy tự nhiên (0.2–1); dof: {mo, nv} (mặc định theo cỡ cảnh)
+//   tien_canh: {loai: la|cot|rem|da|co|canh, ben: 'trai'|'phai', xa: 0.9} — vật tiền cảnh che mép khung tạo chiều sâu (tối, nhoè)
+import { THREE, V, V3, sm, clamp, lerp, hash, deg, toon } from './core.js';
 import { diemNhin } from './hanhdong.js';
+
+export const ongSangFov = mm => 2 * Math.atan(10.125 / mm) * 180 / Math.PI; // khổ 36 mm, khung 16:9
+const EM = { sm: x => sm(x), lin: x => clamp(x), vao: x => { x = clamp(x); return x * x * x; }, ra: x => { x = clamp(x); return 1 - Math.pow(1 - x, 3); }, mem: x => { x = clamp(x); return x * x * x * (x * (6 * x - 15) + 10); } };
+const CO = { toan: [2.3, 'hong', 0.05], 'toan-than': [2.3, 'hong', 0.05], trung: [1.15, 'nguc', 0.12], can: [0.62, 'dau', 0.0], 'dac-ta': [0.32, 'dau', -0.02] }; // [cao khung (m), bộ phận nhìn, nâng điểm nhìn]
+const MAC = { // mặc định theo kiểu
+  'toan-canh': { ong: 24, co: 'toan', goc: 35, xa: 14, cao: 4.5, khung: 'giua', y: -0.18 },
+  'toan-than': { ong: 35, co: 'toan', goc: 30, cao: 0.2 },
+  trung: { ong: 50, co: 'trung', goc: 30, cao: 0.0, dof: 0.5 },
+  can: { ong: 85, co: 'can', goc: 28, cao: -0.03, dof: 1.0 },
+  'dac-ta': { ong: 135, co: 'dac-ta', goc: 20, cao: 0.0, dof: 1.3 },
+  ots: { ong: 60, co: 'trung', dof: 0.9 },
+  'hai-nguoi': { ong: 35, co: 'toan', dof: 0.35 },
+  'goc-thap': { ong: 28, co: 'trung', goc: 22, xa: 2.6, cao: null },
+  'goc-cao': { ong: 35, co: 'trung', goc: 20, xa: 3.0, cao: 3.2 },
+  'theo-lung': { ong: 35, co: 'trung', goc: 165, xa: 2.6, cao: 0.15, dof: 0.3 },
+  'quay-vong': { ong: 35, co: 'toan', goc: 0, xa: 4.5, cao: 0.4, dof: 0.2 },
+};
+const heading = nv => nv.root.rotation.y;
+const truoc = h => V(Math.sin(h), 0, Math.cos(h));
+
+// phía trục 180° của một cặp nhân vật: cố định theo thứ tự tên → cú ngược chiều vẫn cùng phía
+function trucBen(ctx, a, b, ben = 1) {
+  const [x, y] = [a, b].sort(); const A = ctx.nv[x]?.root.position, B = ctx.nv[y]?.root.position; if (!A || !B) return V(1, 0, 0);
+  const d = B.clone().sub(A); d.y = 0; d.normalize(); return V(-d.z, 0, d.x).multiplyScalar(ben);
+}
+function kc(fov, cao) { return (cao / 2) / Math.tan(deg(fov) / 2); }
+
+// tính {p, n, fov, xs, ys, dof} cho một mốc kiểu điện ảnh với bộ tham số q
+function kieuShot(q, ctx) {
+  const K = q.kieu, nv = ctx.nv[q.nv], doi = q.doi ? ctx.nv[q.doi] : null;
+  const fov = q.fov || ongSangFov(q.ong || 35); const co = CO[q.co] || CO.trung;
+  if (K === 'duong') return null;
+  if (!nv && !q.tam) return { p: V(0, 1.6, 6), n: V(0, 1, 0), fov };
+  const bo = q.bo || co[1]; const T = q.tam ? V3(q.tam) : nv.diem(bo).add(V(0, co[2], 0));
+  let p, n = T.clone(), xs = null, ys = null;
+  const benV = doi ? trucBen(ctx, q.nv, q.doi, q.ben ?? 1) : null;
+  if (K === 'ots') { // qua vai doi, nhìn nv
+    const D = nv.root.position.clone().sub(doi.root.position); D.y = 0; const L = D.length(); D.normalize();
+    const vai = doi.diem('co'); const lui = q.xa ?? (0.55 + 0.25 * (q.ong || 60) / 60);
+    p = vai.clone().addScaledVector(D, -lui).addScaledVector(benV, 0.42 + (q.rong ?? 0)).add(V(0, 0.1 + (q.cao || 0), 0));
+    n = nv.diem(q.co === 'can' ? 'dau' : 'co').add(V(0, q.co === 'can' ? 0 : 0.08, 0));
+    xs = q.khung ?? 'tu'; ys = 0.12;
+  } else if (K === 'hai-nguoi') { // hai người theo chiều sâu: nv gần máy (mép khung), doi sâu phía sau
+    const D = doi.root.position.clone().sub(nv.root.position); D.y = 0; const L = D.length(); D.normalize();
+    p = nv.diem('co').addScaledVector(D, -(q.xa ?? 1.6)).addScaledVector(benV, 0.9 + (q.rong ?? 0)).add(V(0, q.cao ?? 0.05, 0));
+    n = nv.diem('nguc').lerp(doi.diem('nguc'), 0.62); xs = q.khung ?? 0; ys = 0.05;
+  } else if (K === 'quay-vong') {
+    const C = q.tam ? V3(q.tam) : (doi ? nv.diem('nguc').lerp(doi.diem('nguc'), 0.5) : nv.diem('nguc'));
+    const h = deg(q.goc || 0); p = C.clone().add(V(Math.sin(h) * q.xa, q.cao, Math.cos(h) * q.xa)); n = C; xs = q.khung ?? 0; ys = 0;
+  } else if (K === 'theo-lung') {
+    const h = heading(nv) + deg(q.goc); const d = q.xa; p = nv.diem('dau').add(V(Math.sin(h) * d, q.cao, Math.cos(h) * d));
+    n = nv.diem('dau').addScaledVector(truoc(heading(nv)), 4).add(V(0, -0.1, 0)); xs = q.khung ?? -0.33; ys = 0;
+  } else { // toan-canh, toan-than, trung, can, dac-ta, goc-thap, goc-cao
+    // hướng máy: quanh mặt nhân vật (hoặc quanh đường nhìn tới doi), lệch goc về phía trục
+    let h0 = heading(nv); if (doi) { const D = doi.root.position.clone().sub(nv.root.position); h0 = Math.atan2(D.x, D.z); }
+    let g = deg(q.goc ?? 25); if (benV) { const phai = V(Math.cos(h0), 0, -Math.sin(h0)); if (phai.dot(benV) < 0) g = -g; }
+    const h = h0 + g; const d = q.xa ?? kc(fov, co[0]) * (K === 'toan-than' ? 1.05 : 1);
+    const caoMay = K === 'goc-thap' ? (0.32 - T.y + (nv ? nv.root.position.y : 0)) : (q.cao ?? 0);
+    p = T.clone().add(V(Math.sin(h) * d, caoMay, Math.cos(h) * d));
+    if (K === 'goc-thap') n = nv.diem('dau').add(V(0, -0.25, 0));
+    if (K === 'goc-cao') n = nv.diem('nguc');
+    if (K === 'toan-canh') { ys = q.y ?? -0.18; xs = q.khung ?? 0; }
+    else { ys = K === 'goc-thap' ? 0.05 : (q.co === 'can' || q.co === 'dac-ta' ? 0.18 : 0.12); xs = q.khung ?? 'tu'; }
+  }
+  // khung 'tu': chừa khoảng nhìn — chủ thể lệch về phía ngược hướng mặt trên màn hình
+  return { p, n, fov, xs, ys, nhinH: nv ? heading(nv) : 0, nv };
+}
+function dauKhung(x) { return x === 'trai' ? -0.33 : x === 'phai' ? 0.33 : x === 'giua' ? 0 : x; }
 
 function viTri(v, ctx) {
   if (Array.isArray(v)) return V3(v);
@@ -13,13 +88,82 @@ function viTri(v, ctx) {
   return V(0, 1.5, 5);
 }
 function nhinVao(n, ctx) { if (n && n.nv) { const nv = ctx.nv[n.nv]; const p = nv ? nv.diem(n.bo || 'dau') : V(); if (n.lech) p.add(V3(n.lech)); return p; } return diemNhin(n, ctx) || V(0, 1, 0); }
+function catmull(pts, u) { // spline qua các điểm
+  const P = pts.map(V3); if (P.length < 2) return P[0]; const n = P.length - 1; const x = clamp(u) * n; const i = Math.min(n - 1, Math.floor(x)); const t = x - i;
+  const p0 = P[Math.max(0, i - 1)], p1 = P[i], p2 = P[i + 1], p3 = P[Math.min(n, i + 2)];
+  const t2 = t * t, t3 = t2 * t; return V(0, 0, 0).addScaledVector(p0, -0.5 * t3 + t2 - 0.5 * t).addScaledVector(p1, 1.5 * t3 - 2.5 * t2 + 1).addScaledVector(p2, -1.5 * t3 + 2 * t2 + 0.5 * t).addScaledVector(p3, 0.5 * t3 - 0.5 * t2);
+}
 
 export function datMay(cam, list, t, ctx, dai) {
   let i = 0; for (let k = 0; k < list.length; k++) if ((list[k].t ?? 0) <= t) i = k;
-  const c = list[i]; const t0 = c.t ?? 0, t1 = list[i + 1]?.t ?? dai; const u = c.tuyen ? clamp((t - t0) / (t1 - t0)) : sm((t - t0) / (t1 - t0));
-  let p = viTri(c.vi, ctx), n = nhinVao(c.nhin, ctx), f = c.fov || 35;
-  if (c.den) { p = p.lerp(viTri(c.den.vi ?? c.vi, ctx), u); n = n.lerp(nhinVao(c.den.nhin ?? c.nhin, ctx), u); f = lerp(f, c.den.fov ?? f, u); }
-  if (c.lac) { const a = c.lac * 0.01; p.add(V(Math.sin(t * 1.3) * a, Math.sin(t * 1.7 + 1) * a, Math.sin(t * 1.1 + 2) * a)); }
-  cam.fov = f; cam.position.copy(p); cam.up.set(0, 1, 0); cam.lookAt(n); if (c.nghieng) cam.rotateZ(deg(c.nghieng));
-  cam.updateProjectionMatrix(); return i;
+  const c = list[i]; const t0 = c.t ?? 0, t1 = list[i + 1]?.t ?? dai; const x = (t - t0) / Math.max(t1 - t0, 1e-3);
+  const u = c.tuyen ? clamp(x) : (EM[c.em] || EM.sm)(x);
+  cam.up.set(0, 1, 0); cam.userData.dof = null; cam.userData.chuThe = null;
+  if (c.kieu && c.kieu !== 'duong') {
+    const M = MAC[c.kieu] || {}; const q0 = { ...M, ...c }; if (q0.cao === null) delete q0.cao;
+    const q1 = c.den ? { ...q0, ...c.den } : q0;
+    const q = { ...q0 }; for (const key of ['goc', 'xa', 'cao', 'ong', 'rong', 'y']) if (typeof q1[key] === 'number' && typeof q0[key] === 'number') q[key] = lerp(q0[key], q1[key], u);
+    if (typeof q1.khung === 'number' && typeof q0.khung === 'number') q.khung = lerp(q0.khung, q1.khung, u);
+    const r = kieuShot(q, ctx);
+    cam.fov = r.fov; cam.position.copy(r.p); cam.lookAt(r.n); cam.updateMatrixWorld(true);
+    let xs = r.xs; if (xs === 'tu' && r.nv) { // chừa khoảng nhìn
+      const f = truoc(r.nhinH); const ph = V(1, 0, 0).applyQuaternion(cam.quaternion); const s = f.dot(ph); xs = Math.abs(s) < 0.15 ? 0 : -Math.sign(s) * 0.3;
+      if (c.kieu === 'ots' && ctx.nv[c.doi]) { const dq = ctx.nv[c.doi].diem('co').project(cam); xs = dq.x > 0 ? -0.3 : 0.3; }
+    }
+    xs = dauKhung(xs ?? 0); const a = cam.aspect || 16 / 9;
+    const vt = Math.tan(deg(cam.fov) / 2), ht = vt * a;
+    if (xs) cam.rotateOnWorldAxis(V(0, 1, 0), Math.atan(xs * ht));
+    if (r.ys) cam.rotateX(-Math.atan(r.ys * vt));
+    const dm = c.dof ?? M.dof; if (dm && r.nv !== undefined) { const nvF = ctx.nv[(typeof dm === 'object' && dm.nv) || c.nv]; if (nvF) cam.userData.dof = { tieu: nvF.diem('dau').distanceTo(cam.position), mo: typeof dm === 'object' ? (dm.mo ?? 1) : dm }; }
+    cam.userData.chuThe = c.nv;
+  } else {
+    let p, n = nhinVao(c.nhin, ctx), f = c.fov || (c.ong ? ongSangFov(c.ong) : 35);
+    if (c.kieu === 'duong' || c.duong) p = catmull(c.duong, u); else p = viTri(c.vi, ctx);
+    if (c.den) { if (!c.duong) p = p.lerp(viTri(c.den.vi ?? c.vi, ctx), u); n = n.lerp(nhinVao(c.den.nhin ?? c.nhin, ctx), u); f = lerp(f, c.den.fov ?? (c.den.ong ? ongSangFov(c.den.ong) : f), u); }
+    if (c.lac) { const a = c.lac * 0.01; p.add(V(Math.sin(t * 1.3) * a, Math.sin(t * 1.7 + 1) * a, Math.sin(t * 1.1 + 2) * a)); }
+    cam.fov = f; cam.position.copy(p); cam.lookAt(n);
+    if (c.dof) { const nvF = ctx.nv[c.dof.nv]; const tieu = nvF ? nvF.diem('dau').distanceTo(p) : (c.dof.tieu ?? n.distanceTo(p)); cam.userData.dof = { tieu, mo: c.dof.mo ?? 1 }; }
+  }
+  if (c.tay) { // rung tay máy: nhiều tần số, rất nhỏ (giống máy vác vai)
+    const a = c.tay; const s = (f, k) => Math.sin(t * f + k) * 0.6 + Math.sin(t * f * 2.3 + k * 1.7) * 0.3 + Math.sin(t * f * 5.1 + k * 0.3) * 0.1;
+    cam.rotateY(s(0.9, 1) * 0.004 * a); cam.rotateX(s(1.1, 2) * 0.003 * a); cam.rotateZ(s(0.7, 3) * 0.002 * a);
+  }
+  if (c.nghieng) cam.rotateZ(deg(c.nghieng));
+  cam.updateProjectionMatrix(); cam.updateMatrixWorld(true); return i;
+}
+
+// ---------- tiền cảnh che mép khung ----------
+// Dựng một lần cho mỗi mốc có tien_canh; vị trí chốt ở khung đầu của mốc (vật đứng yên trong cảnh, máy chuyển động thì thấy thị sai thật)
+function vatTienCanh(loai, seed = 1) {
+  const g = new THREE.Group(); const r = (k) => hash(seed, k);
+  if (loai === 'la' || loai === 'canh') { // cành lá rủ
+    const mLa = toon(0x1f3a22), mCanh = toon(0x2a1c14);
+    const canh = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.025, 1.4, 5), mCanh); canh.rotation.z = 1.1; canh.position.set(0.3, 0.2, 0); g.add(canh);
+    const la = new THREE.SphereGeometry(1, 5, 3); la.scale(0.09, 0.02, 0.05);
+    for (let i = 0; i < 46; i++) { const m = new THREE.Mesh(la, mLa); const u = r(i); m.position.set(-0.3 + u * 1.1 + (r(i + 50) - 0.5) * 0.2, 0.55 - u * 0.5 + (r(i + 90) - 0.5) * 0.35, (r(i + 130) - 0.5) * 0.2); m.rotation.set(r(i + 170) * 3, r(i + 210) * 3, r(i + 250) * 3); g.add(m); }
+  } else if (loai === 'cot') { const m = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.12, 6, 10), toon(0x3a1c14)); g.add(m); }
+  else if (loai === 'rem') { const c = document.createElement('canvas'); c.width = 64; c.height = 256; const x = c.getContext('2d'); for (let i = 0; i < 64; i++) { const v = 90 + 40 * Math.sin(i * 0.5); x.fillStyle = `rgb(${v},${v * 0.35 | 0},${v * 0.3 | 0})`; x.fillRect(i, 0, 1, 256); }
+    const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; const m = new THREE.Mesh(new THREE.PlaneGeometry(0.6, 3, 12, 1), new THREE.MeshBasicMaterial({ map: tx, transparent: true, opacity: 0.92, side: THREE.DoubleSide }));
+    const pp = m.geometry.attributes.position; for (let i = 0; i < pp.count; i++) pp.setZ(i, Math.sin(pp.getX(i) * 18) * 0.04); m.geometry.computeVertexNormals(); g.add(m); }
+  else if (loai === 'da') { const geo = new THREE.IcosahedronGeometry(0.5, 1); const pp = geo.attributes.position; for (let i = 0; i < pp.count; i++) { const k = 0.8 + 0.35 * hash(i, seed); pp.setXYZ(i, pp.getX(i) * k * 1.4, pp.getY(i) * k * 0.8, pp.getZ(i) * k); } geo.computeVertexNormals(); g.add(new THREE.Mesh(geo, toon(0x3a3530))); }
+  else if (loai === 'co') { const mC = toon(0x2c4a22); for (let i = 0; i < 60; i++) { const b = new THREE.Mesh(new THREE.ConeGeometry(0.012, 0.25 + r(i) * 0.3, 3), mC); b.position.set((r(i + 40) - 0.5) * 1.6, 0.12, (r(i + 80) - 0.5) * 0.3); b.rotation.set((r(i + 120) - 0.5) * 0.6, 0, (r(i + 160) - 0.5) * 0.6); g.add(b); } }
+  g.traverse(o => { if (o.isMesh) { o.castShadow = false; o.receiveShadow = false; } });
+  return g;
+}
+export function tienCanh(k, list) {
+  const muc = list.map((c, i) => { if (!c.tien_canh) return null; const tc = typeof c.tien_canh === 'string' ? { loai: c.tien_canh } : c.tien_canh; const g = vatTienCanh(tc.loai, i + 3); g.visible = false; k.scene.add(g); return { tc, g, chot: false }; });
+  let truocDo = -1;
+  return (iMoc, cam) => {
+    muc.forEach((m, j) => { if (m) m.g.visible = j === iMoc; });
+    const m = muc[iMoc]; if (!m) { truocDo = iMoc; return; }
+    if (!m.chot) {
+      const tc = m.tc; const ben = tc.ben === 'trai' ? -1 : tc.ben === 'phai' ? 1 : (hash(iMoc, 9) < 0.5 ? -1 : 1); const d = tc.xa ?? 0.9;
+      const vt = Math.tan(deg(cam.fov) / 2), ht = vt * (cam.aspect || 16 / 9);
+      const loc = tc.loai === 'co' ? V(ben * 0.2 * ht * d, -vt * d * 1.05, -d) : tc.loai === 'la' || tc.loai === 'canh' ? V(ben * 0.95 * ht * d, vt * d * 0.75, -d) : V(ben * (0.92 * ht * d + 0.05), 0, -d);
+      cam.updateMatrixWorld(true); m.g.position.copy(cam.localToWorld(loc)); m.g.quaternion.copy(cam.quaternion);
+      if (tc.loai === 'la' || tc.loai === 'canh') m.g.scale.set(ben, 1, 1).multiplyScalar(d * 0.9);
+      if (tc.loai === 'co') m.g.scale.setScalar(d); m.chot = true;
+    }
+    truocDo = iMoc;
+  };
 }

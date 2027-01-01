@@ -1,0 +1,240 @@
+// DienAnh: hậu kỳ + ánh sáng kiểu phim điện ảnh 3D (phiên phim-my-thuat sở hữu).
+// Dựng HDR tuyến tính → bloom → tia sáng (god rays) → chấm màu: tone mapping AgX/ACES, sương chiều sâu lạnh, tách nền (nền lạnh/ nhạt, chủ thể ấm),
+// tương phản + tách màu nóng-lạnh (bóng xanh lạnh, sáng cam ấm), bokeh theo độ sâu, sóng xung kích méo hình, hạt phim. Mọi tham số theo PRESET cảnh.
+// Dùng trong shot: "dienanh": "chieu-ta"  hoặc  {"preset": "dem-trang", "tuong_phan": 1.2, "dof": {"nv": "vl", "mo": 1.4}, "bloom": {"manh": 1.2}}
+// Tắt hẳn (giữ hình cũ): "dienanh": false
+import { THREE, V, clamp, lerp, deg } from './core.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+
+// ---------- PRESET CẢNH ----------
+// key = nắng chính (nhân), fill = trời (nhân), rim = đèn ngược sau chủ thể (màu, mạnh), vien = viền fresnel trên nhân vật (MToon),
+// bong = màu pha vào vùng tối nhân vật (shade), suong = sương chiều sâu {mau, dac, tu}, nen = tách nền {lanh, nhat, toi},
+// tach = tách màu {bong: rgb, sang: rgb, can: cân}, tp = tương phản, bh = bão hoà, phoi = phơi sáng, bloom = {manh, nguong, rong}, tia = god rays
+export const PRESET = {
+  'chieu-ta': { phoi: 1.05, tm: 'agx', tp: 1.22, bh: 1.12, key: 1.35, fill: 0.75, rim: [0xffb070, 1.6], vien: [0.55, 0.35, 0.18, 3.2], bong: [0.62, 0.66, 0.9],
+    suong: { mau: [0.55, 0.62, 0.85], dac: 0.018, tu: 9, max: 0.55 }, nen: { lanh: 0.35, nhat: 0.18, toi: 0.08 }, tach: { bong: [0.012, 0.03, 0.06], sang: [0.06, 0.03, -0.012], can: 0.5 },
+    bloom: { manh: 0.55, nguong: 0.82, rong: 0.55 }, tia: 0.55, gian: 0.03, vignette: 0.42 },
+  'hoang-hon': { phoi: 1.0, tm: 'agx', tp: 1.25, bh: 1.05, keyNv: 0.7, key: 1.3, fill: 0.8, rim: [0xff8a5a, 1.8], vien: [0.6, 0.3, 0.2, 3.0], bong: [0.55, 0.55, 0.85],
+    suong: { mau: [0.45, 0.42, 0.7], dac: 0.02, tu: 8, max: 0.6 }, nen: { lanh: 0.4, nhat: 0.2, toi: 0.12 }, tach: { bong: [0.018, 0.012, 0.072], sang: [0.072, 0.024, -0.018], can: 0.45 },
+    bloom: { manh: 0.65, nguong: 0.78, rong: 0.6 }, tia: 0.7, gian: 0.03, vignette: 0.48 },
+  'dem-trang': { phoi: 1.15, tm: 'agx', tp: 1.3, bh: 1.0, key: 1.25, fill: 0.6, rim: [0x9ab8ff, 2.0], vien: [0.25, 0.35, 0.62, 3.5], bong: [0.5, 0.58, 0.95],
+    suong: { mau: [0.12, 0.17, 0.32], dac: 0.03, tu: 6, max: 0.6 }, nen: { lanh: 0.3, nhat: 0.25, toi: 0.2 }, tach: { bong: [0, 0.018, 0.06], sang: [0.048, 0.03, 0], can: 0.6 },
+    bloom: { manh: 0.9, nguong: 0.62, rong: 0.6 }, tia: 0.25, gian: 0.035, vignette: 0.55 },
+  'hang': { phoi: 1.15, tm: 'agx', tp: 1.35, bh: 0.95, key: 1.5, fill: 0.5, rim: [0x9fd0ff, 1.5], vien: [0.3, 0.45, 0.55, 3.0], bong: [0.45, 0.55, 0.7],
+    suong: { mau: [0.16, 0.22, 0.26], dac: 0.05, tu: 3, max: 0.65 }, nen: { lanh: 0.3, nhat: 0.3, toi: 0.3 }, tach: { bong: [0, 0.024, 0.042], sang: [0.06, 0.042, 0], can: 0.55 },
+    bloom: { manh: 0.75, nguong: 0.7, rong: 0.5 }, tia: 0.9, gian: 0.035, vignette: 0.6 },
+  'trong-nha': { phoi: 1.1, tm: 'agx', tp: 1.2, bh: 1.05, key: 1.2, fill: 0.7, rim: [0xbcd4ff, 1.3], vien: [0.35, 0.4, 0.55, 3.2], bong: [0.6, 0.62, 0.85],
+    suong: { mau: [0.35, 0.3, 0.28], dac: 0.03, tu: 4, max: 0.35 }, nen: { lanh: 0.25, nhat: 0.2, toi: 0.2 }, tach: { bong: [0, 0.018, 0.048], sang: [0.06, 0.03, -0.006], can: 0.5 },
+    bloom: { manh: 0.7, nguong: 0.72, rong: 0.55 }, tia: 0.55, gian: 0.03, vignette: 0.5 },
+  'le-hoi': { phoi: 1.1, tm: 'agx', tp: 1.2, bh: 1.2, key: 1.15, fill: 0.7, rim: [0x88aaff, 1.6], vien: [0.3, 0.38, 0.65, 3.2], bong: [0.55, 0.55, 0.9],
+    suong: { mau: [0.2, 0.2, 0.38], dac: 0.022, tu: 8, max: 0.5 }, nen: { lanh: 0.3, nhat: 0.15, toi: 0.12 }, tach: { bong: [0, 0.012, 0.06], sang: [0.072, 0.03, -0.012], can: 0.5 },
+    bloom: { manh: 1.0, nguong: 0.6, rong: 0.65 }, tia: 0.2, gian: 0.03, vignette: 0.5 },
+  'nui-tien': { phoi: 0.95, tm: 'agx', tp: 1.28, den: 0.04, bh: 1.1, key: 1.3, fill: 0.75, rim: [0xfff0d8, 1.5], vien: [0.45, 0.45, 0.4, 3.4], bong: [0.6, 0.7, 0.95],
+    suong: { mau: [0.6, 0.7, 0.9], dac: 0.012, tu: 14, max: 0.45 }, nen: { lanh: 0.3, nhat: 0.15, toi: 0.0 }, tach: { bong: [0, 0.024, 0.06], sang: [0.048, 0.03, 0], can: 0.5 },
+    bloom: { manh: 0.5, nguong: 0.85, rong: 0.6 }, tia: 0.6, gian: 0.03, vignette: 0.35 },
+  'sang': { phoi: 0.95, tm: 'agx', tp: 1.28, den: 0.04, bh: 1.08, key: 1.3, fill: 0.8, rim: [0xfff4e0, 1.3], vien: [0.4, 0.42, 0.45, 3.4], bong: [0.62, 0.7, 0.92],
+    suong: { mau: [0.6, 0.7, 0.9], dac: 0.01, tu: 14, max: 0.35 }, nen: { lanh: 0.25, nhat: 0.12, toi: 0.0 }, tach: { bong: [0, 0.018, 0.048], sang: [0.042, 0.024, 0], can: 0.5 },
+    bloom: { manh: 0.45, nguong: 0.88, rong: 0.5 }, tia: 0.4, gian: 0.03, vignette: 0.35 },
+  'suong-som': { phoi: 1.02, tm: 'agx', tp: 1.12, bh: 0.95, key: 1.2, fill: 0.85, rim: [0xfff0dc, 1.4], vien: [0.45, 0.45, 0.45, 3.0], bong: [0.65, 0.72, 0.9],
+    suong: { mau: [0.78, 0.82, 0.88], dac: 0.03, tu: 5, max: 0.75 }, nen: { lanh: 0.2, nhat: 0.2, toi: 0.0 }, tach: { bong: [0, 0.018, 0.042], sang: [0.042, 0.024, 0], can: 0.5 },
+    bloom: { manh: 0.5, nguong: 0.85, rong: 0.7 }, tia: 0.75, gian: 0.03, vignette: 0.35 },
+  'tran-dau': { phoi: 1.08, tm: 'aces', tp: 1.32, bh: 1.05, key: 1.4, fill: 0.55, rim: [0xa8c8ff, 2.0], vien: [0.35, 0.45, 0.75, 3.0], bong: [0.5, 0.55, 0.85],
+    suong: { mau: [0.25, 0.3, 0.45], dac: 0.02, tu: 8, max: 0.55 }, nen: { lanh: 0.3, nhat: 0.35, toi: 0.18 }, tach: { bong: [0, 0.018, 0.06], sang: [0.06, 0.024, -0.012], can: 0.5 },
+    bloom: { manh: 1.0, nguong: 0.62, rong: 0.6 }, tia: 0.4, gian: 0.035, vignette: 0.55 },
+  'may-xam': { phoi: 1.05, tm: 'agx', tp: 1.2, bh: 0.9, key: 1.2, fill: 0.8, rim: [0xdde6ff, 1.3], vien: [0.38, 0.42, 0.5, 3.2], bong: [0.6, 0.66, 0.85],
+    suong: { mau: [0.55, 0.6, 0.68], dac: 0.02, tu: 8, max: 0.6 }, nen: { lanh: 0.2, nhat: 0.25, toi: 0.05 }, tach: { bong: [0, 0.018, 0.042], sang: [0.036, 0.024, 0], can: 0.5 },
+    bloom: { manh: 0.45, nguong: 0.85, rong: 0.5 }, tia: 0.2, gian: 0.035, vignette: 0.45 },
+};
+// chọn preset theo giờ + bối cảnh khi shot không ghi
+export function tuChonPreset(gio, boicanh = '') {
+  if (/hang|day-vuc|hoc-|mat-that/.test(boicanh)) return 'hang';
+  if (/trong-nha|trong-xe|dai-dien|lo-ren|dan-phong|kho-|phong/.test(boicanh)) return /dem/.test(gio) ? 'dem-trang' : 'trong-nha';
+  if (/dem/.test(gio)) return 'dem-trang';
+  if (gio === 'chang-vang' || gio === 'hoang-hon') return 'hoang-hon';
+  if (gio === 'sang-suong') return 'suong-som';
+  if (gio === 'may-xam') return 'may-xam';
+  if (/bien-may|dinh-nui|cong-nui|tren-may|dai-trach|vach-vuc|bac-da|kiem-linh|bai-khao-hach|hnp|nui/.test(boicanh)) return gio === 'chieu' ? 'chieu-ta' : 'nui-tien';
+  if (gio === 'chieu') return 'chieu-ta';
+  return 'sang';
+}
+const hexRGB = h => { const c = new THREE.Color(h); return [c.r, c.g, c.b]; };
+function tron(a, b) { // gộp sâu 1 tầng
+  const o = { ...a }; for (const k of Object.keys(b || {})) o[k] = (b[k] && typeof b[k] === 'object' && !Array.isArray(b[k]) && a[k] && typeof a[k] === 'object' && !Array.isArray(a[k])) ? { ...a[k], ...b[k] } : b[k];
+  return o;
+}
+// tên tham số tiếng Việt thân thiện cho người viết shot
+const BI_DANH = { tuong_phan: 'tp', bao_hoa: 'bh', phoi_sang: 'phoi', tia_sang: 'tia', hat: 'gian' };
+
+// ---------- SHADER ----------
+const VS = `varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0., 1.); }`;
+const FS_TIA = `// tia sáng (god rays): lấy vùng sáng ở xa (trời/ khe sáng), nhoè toả tâm về phía mặt trời
+uniform sampler2D tMau, tSau; uniform vec2 tam; uniform float manh, nguong, near, far; varying vec2 vUv;
+float sauTuyen(float z){ float n = z*2.-1.; return 2.*near*far/(far+near-n*(far-near)); }
+float mat(vec2 uv){ if (uv.x<0.||uv.y<0.||uv.x>1.||uv.y>1.) return 0.; float d = sauTuyen(texture2D(tSau, uv).r); vec3 c = texture2D(tMau, uv).rgb; float L = dot(c, vec3(.2126,.7152,.0722));
+  return smoothstep(nguong, nguong*2.2, L) * smoothstep(25., 90., d); }
+void main(){ vec2 d = (vUv - tam) * (1./48.) * .9; vec2 uv = vUv; float a = 0., w = 1.; float j = fract(sin(dot(vUv, vec2(12.9898,78.233)))*43758.5453);
+  uv -= d*j; for (int i=0;i<48;i++){ a += mat(uv)*w; w *= .965; uv -= d; }
+  gl_FragColor = vec4(vec3(a/48.*manh), 1.); }`;
+const FS_CHAM = `// chấm màu cuối
+uniform sampler2D tMau, tSau, tTia; uniform vec2 res; uniform float near, far, phoi, tp, bh, tmKieu, gian, khung, tiaManh;
+uniform vec3 tachBong, tachSang, suongMau, tiaMau; uniform float tachCan, suongDac, suongTu, suongMax, nenLanh, nenNhat, nenToi, nenTu;
+uniform float denDiem; uniform float dofTieu, dofMo, dofBat; uniform vec4 song[4]; uniform float songN; varying vec2 vUv;
+float sauTuyen(float z){ float n = z*2.-1.; return 2.*near*far/(far+near-n*(far-near)); }
+float h12(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)))*43758.5453); }
+vec3 agx(vec3 c){ // AgX (Troy Sobotka / three.js), chuẩn sRGB
+  const mat3 I = mat3(0.856627153315983,0.137318972929847,0.11189821299995,0.0951212405381588,0.761241990602591,0.0767994186031903,0.0482516061458583,0.101439036467562,0.811302368396859);
+  const mat3 O = mat3(1.1271005818144368,-0.1413297634984383,-0.14132976349843826,-0.11060664309660323,1.157823702216272,-0.11060664309660294,-0.016493938717834573,-0.016493938717834257,1.2519364065950405);
+  c = I*c; c = max(c, 1e-10); c = clamp(log2(c), -12.47393, 4.026069); c = (c + 12.47393)/16.49999;
+  vec3 x2 = c*c, x4 = x2*x2; c = 15.5*x4*x2 - 40.14*x4*c + 31.96*x4 - 6.868*x2*c + 0.4298*x2 + 0.1191*c - 0.00232;
+  c = O*c; return clamp(pow(max(c,0.), vec3(2.2)), 0., 1.); }
+vec3 aces(vec3 c){ c *= .6; return clamp((c*(2.51*c+.03))/(c*(2.43*c+.59)+.14), 0., 1.); }
+vec3 toSRGB(vec3 c){ return mix(c*12.92, 1.055*pow(c, vec3(1./2.4)) - .055, step(.0031308, c)); }
+void main(){
+  vec2 uv = vUv;
+  // sóng xung kích: vòng méo hình toả ra từ điểm va chạm
+  for (int i=0;i<4;i++){ if (float(i) >= songN) break; vec4 s = song[i]; vec2 q = (uv - s.xy)*vec2(res.x/res.y, 1.); float r = length(q);
+    float band = exp(-pow((r - s.z)/ (0.045 + s.z*.12), 2.)); uv -= normalize(q + 1e-5)*vec2(res.y/res.x, 1.)*band*s.w*.035; }
+  float z = texture2D(tSau, uv).r; float d = sauTuyen(z); bool troi = z > .9999;
+  vec3 c = texture2D(tMau, uv).rgb;
+  // bokeh theo độ sâu (gom mẫu đĩa vàng, trọng số theo CoC từng mẫu để chủ thể không lem ra nền)
+  if (dofBat > .5) {
+    float coc = clamp(abs(d - dofTieu)/max(d, .1) * dofMo * 18., 0., 14.); if (troi) coc = 14.*min(dofMo, 1.2);
+    if (coc > .6) { vec3 s = c; float ws = 1.; float ga = 2.39996; vec2 px = 1./res;
+      for (int i=1;i<40;i++){ float fi = float(i); float rr = sqrt(fi/40.)*coc; vec2 o = vec2(cos(fi*ga), sin(fi*ga))*rr*px; vec2 u2 = uv + o;
+        float z2 = texture2D(tSau, u2).r; float d2 = sauTuyen(z2); float c2 = clamp(abs(d2 - dofTieu)/max(d2,.1)*dofMo*18., 0., 14.); if (z2 > .9999) c2 = 14.;
+        float w = smoothstep(rr - 1., rr + .5, c2); vec3 m = texture2D(tMau, u2).rgb; float L = dot(m, vec3(.3,.6,.1)); w *= 1. + smoothstep(1., 3., L)*2.; s += m*w; ws += w; }
+      c = s/ws; }
+  }
+  // tia sáng
+  c += texture2D(tTia, vUv).rgb * tiaMau * tiaManh;
+  // sương chiều sâu (phối cảnh khí quyển): xa dần pha màu sương lạnh
+  if (!troi) { float f = (1. - exp(-max(d - suongTu, 0.)*suongDac)) * suongMax; c = mix(c, suongMau * (0.35 + 0.65*dot(c, vec3(.33))/max(dot(suongMau, vec3(.33)), .05)) * .9, f);
+    // tách nền: phía sau chủ thể lạnh hơn, nhạt hơn, tối hơn → chủ thể nổi
+    float b = smoothstep(nenTu*1.15, nenTu*2.6 + 2., d); float L0 = dot(c, vec3(.2126,.7152,.0722));
+    c = mix(c, vec3(L0), b*nenNhat); c *= 1. - b*nenToi; c = mix(c, c*vec3(.86,.95,1.18), b*nenLanh); }
+  c *= phoi;
+  c = tmKieu < .5 ? agx(c) : aces(c);
+  c = toSRGB(c);
+  // tách màu: bóng lạnh, sáng ấm
+  float L = dot(c, vec3(.2126,.7152,.0722)); float wb = 1. - smoothstep(0., tachCan, L), wh = smoothstep(tachCan, 1., L);
+  c += tachBong*wb + tachSang*wh;
+  // tương phản đường cong S quanh 0.42
+  c = clamp((c - denDiem)/(1. - denDiem), 0., 1.); vec3 s = c - .42; c = .42 + s*tp; c = mix(c, smoothstep(0., 1., c), (tp - 1.)*.6);
+  L = dot(c, vec3(.2126,.7152,.0722)); c = mix(vec3(L), c, bh);
+  c += (h12(vUv*res + khung*7.13) - .5) * gian;
+  gl_FragColor = vec4(clamp(c, 0., 1.), 1.);
+}`;
+
+// ---------- lớp DienAnh ----------
+export class DienAnh {
+  // k: khung (renderer, scene, camera), cfg: S.dienanh, ngu: {gio, boicanh}
+  constructor(k, cfg, ngu = {}) {
+    this.k = k; const W = k.W, H = k.H;
+    let c = typeof cfg === 'string' ? { preset: cfg } : (cfg || {});
+    for (const [a, b] of Object.entries(BI_DANH)) if (c[a] != null) c = { ...c, [b]: c[a] };
+    const ten = c.preset || tuChonPreset(ngu.gio, ngu.boicanh); this.ten = ten;
+    this.p = tron(PRESET[ten] || PRESET.sang, c); const p = this.p;
+    if (c.bloom?.manh != null) p.bloom = { ...p.bloom, ...c.bloom };
+    const r = k.renderer; r.toneMapping = THREE.NoToneMapping;
+    r.shadowMap.type = THREE.PCFShadowMap;
+    const dt = new THREE.DepthTexture(W, H); dt.type = THREE.UnsignedIntType;
+    this.rt = new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType, samples: c.msaa ?? 4, depthTexture: dt, depthBuffer: true });
+    this.rt.texture.colorSpace = THREE.LinearSRGBColorSpace;
+    this.bloom = new UnrealBloomPass(new THREE.Vector2(W, H), p.bloom.manh, p.bloom.rong, p.bloom.nguong);
+    const tw = Math.max(2, W >> 1), th = Math.max(2, H >> 1);
+    this.rtTia = new THREE.WebGLRenderTarget(tw, th, { type: THREE.HalfFloatType });
+    this.quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2)); this.quad.frustumCulled = false;
+    this.cam2 = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1); this.sc2 = new THREE.Scene(); this.sc2.add(this.quad);
+    this.mTia = new THREE.ShaderMaterial({ vertexShader: VS, fragmentShader: FS_TIA, depthTest: false, depthWrite: false,
+      uniforms: { tMau: { value: null }, tSau: { value: dt }, tam: { value: new THREE.Vector2(0.5, 0.8) }, manh: { value: 1 }, nguong: { value: 0.9 }, near: { value: 0.05 }, far: { value: 400 } } });
+    const s = p.suong, n = p.nen, t = p.tach;
+    this.mCham = new THREE.ShaderMaterial({ vertexShader: VS, fragmentShader: FS_CHAM, depthTest: false, depthWrite: false,
+      uniforms: { tMau: { value: null }, tSau: { value: dt }, tTia: { value: this.rtTia.texture }, res: { value: new THREE.Vector2(W, H) }, near: { value: 0.05 }, far: { value: 400 },
+        phoi: { value: p.phoi }, tp: { value: p.tp }, bh: { value: p.bh }, tmKieu: { value: p.tm === 'aces' ? 1 : 0 }, gian: { value: p.gian ?? 0.03 }, denDiem: { value: p.den ?? 0.025 }, khung: { value: 0 },
+        tiaManh: { value: 0 }, tiaMau: { value: new THREE.Vector3(1, 0.85, 0.65) },
+        tachBong: { value: new THREE.Vector3(...t.bong) }, tachSang: { value: new THREE.Vector3(...t.sang) }, tachCan: { value: t.can },
+        suongMau: { value: new THREE.Vector3(...s.mau) }, suongDac: { value: s.dac }, suongTu: { value: s.tu }, suongMax: { value: s.max },
+        nenLanh: { value: n.lanh }, nenNhat: { value: n.nhat }, nenToi: { value: n.toi }, nenTu: { value: 6 },
+        dofTieu: { value: 5 }, dofMo: { value: 0 }, dofBat: { value: 0 }, song: { value: [0, 1, 2, 3].map(() => new THREE.Vector4()) }, songN: { value: 0 } } });
+    this.song = []; // [{t, vi:Vector3, manh, toc}]
+  }
+
+  // ---- ánh sáng 3 điểm + vật liệu nhân vật (gọi 1 lần sau khi dựng bối cảnh + nạp nhân vật) ----
+  dungAnhSang(AS, NV, ngoai = true) {
+    const p = this.p, sc = this.k.scene; this.AS = AS;
+    AS.sun.intensity *= p.key; AS.sun.castShadow = true; AS.sun.shadow.mapSize.set(2048, 2048); AS.sun.shadow.radius = 3; AS.sun.shadow.blurSamples = 12;
+    this._sunOff = AS.sun.position.clone().sub(AS.sun.target.position); this._sunTam = AS.sun.target.position.clone();
+    sc.traverse(o => { if (o.isHemisphereLight) { o.intensity *= p.fill; o.color.lerp(new THREE.Color(...p.bong), 0.5); o.groundColor.multiplyScalar(0.75).lerp(new THREE.Color(...p.bong).multiplyScalar(0.3), 0.3); } });
+    // đèn ngược (rim): sau chủ thể, đối diện máy, hơi cao → viền sáng tách nhân vật khỏi nền
+    this.rim = new THREE.DirectionalLight(p.rim[0], p.rim[1] * 0.45); this.rim.userData.khongTinh = 1; sc.add(this.rim); sc.add(this.rim.target);
+    // đèn key phụ cho nhân vật (như đèn phim trường): rọi hẹp từ phía mặt xa máy (short lighting) → mặt có khối sáng/ tối rõ, không phẳng
+    this.keyNv = new THREE.SpotLight(p.keyNvMau ?? new THREE.Color(0xfff2e6).lerp(AS.sun.color, 0.45).getHex(), 1, 0, deg(16), 0.9, 2); this.keyNv.userData.khongTinh = 1; this.keyNv.castShadow = false; sc.add(this.keyNv); sc.add(this.keyNv.target);
+    const [vr, vg, vb, vp] = p.vien;
+    for (const nv of Object.values(NV)) nv.vrm.scene.traverse(m => { if (!m.isMesh) return; for (const x of [].concat(m.material)) {
+      if (x.parametricRimColorFactor) { x.parametricRimColorFactor.setRGB(vr, vg, vb); x.parametricRimColorFactor.multiplyScalar(0.8); x.parametricRimFresnelPowerFactor = vp + 2.5; x.parametricRimLiftFactor = 0.0; x.rimLightingMixFactor = 0.35; }
+      if (x.shadeColorFactor && !x.userData._daBong) { x.userData._daBong = 1; x.shadeColorFactor.multiply(new THREE.Color(...p.bong)); if (x.shadingShiftFactor != null) x.shadingShiftFactor = Math.min(x.shadingShiftFactor, -0.05); }
+    } });
+  }
+
+  // ---- mỗi khung: theo chủ thể (bóng đổ ôm sát, đèn ngược, tiêu cự) ----
+  capNhat(t, frame, o = {}) {
+    const k = this.k, cam = k.camera, p = this.p;
+    const tam = o.tam || this._sunTam || V(); // điểm chủ thể (ngực nhân vật chính)
+    if (this.AS && this._sunOff) { const s = this.AS.sun; s.target.position.copy(tam); s.position.copy(tam).addScaledVector(this._sunOff.clone().normalize(), 45); const d = Math.max(10, Math.min(20, (o.xaMay || 6) * 1.6));
+      Object.assign(s.shadow.camera, { left: -d, right: d, top: d, bottom: -d, near: 1, far: 110 }); s.shadow.camera.updateProjectionMatrix(); }
+    if (this.rim) { const f = V(0, 0, -1).applyQuaternion(cam.quaternion); f.y = 0; f.normalize(); const r = V(1, 0, 0).applyQuaternion(cam.quaternion);
+      this.rim.target.position.copy(tam); this.rim.position.copy(tam).addScaledVector(f, 8).add(V(0, 4, 0)).addScaledVector(r, (o.rimBen ?? 1) * 1.5); }
+    if (this.keyNv) { const kn = p.keyNv ?? 0.9; this.keyNv.visible = !!(o.nv && kn > 0);
+      if (this.keyNv.visible) { const H = o.nv.diem('dau'); const c = cam.position.clone().sub(H); c.y = 0; const L = c.length() || 1; c.normalize();
+        const fs = V(Math.sin(o.nv.root.rotation.y), 0, Math.cos(o.nv.root.rotation.y)); const lat = V(c.z, 0, -c.x); const ben = lat.dot(fs) >= 0 ? 1 : -1; // phía mặt quay về (xa máy)
+        const a = deg(p.keyGoc ?? 60) * ben; const dir = V(c.x * Math.cos(a) + c.z * Math.sin(a), 0, -c.x * Math.sin(a) + c.z * Math.cos(a));
+        const dd = 3.2; this.keyNv.position.copy(H).addScaledVector(dir, dd).add(V(0, 1.4, 0)); this.keyNv.target.position.copy(H).add(V(0, -0.35, 0));
+        this.keyNv.intensity = kn * (dd * dd + 1.96) * 1.1; } }
+    const u = this.mCham.uniforms; u.khung.value = frame; u.near.value = cam.near; u.far.value = cam.far;
+    u.nenTu.value = o.xaMay ?? 6;
+    const dof = o.dof; if (dof && dof.mo > 0) { u.dofBat.value = 1; u.dofTieu.value = dof.tieu; u.dofMo.value = dof.mo; } else u.dofBat.value = 0;
+  }
+
+  // chuẩn hoá vật liệu ShaderMaterial tự viết (trời, hạt, vệt): trước đây ghi thẳng giá trị màn hình sRGB → nay dựng HDR tuyến tính nên đổi về tuyến tính
+  _tuyenTinh() {
+    this.k.scene.traverse(o => { const ms = o.material ? [].concat(o.material) : []; for (const m of ms) {
+      if (!m || m.userData._tt || !(m.isShaderMaterial) || m.isRawShaderMaterial || m.isMToonMaterial || /MToon/.test(m.type || '') || m.uniforms?.litFactor) continue;
+      m.userData._tt = 1; const sang = m.blending === THREE.AdditiveBlending ? (this.p.hat_sang ?? 1.6) : 1.0;
+      m.onBeforeCompile = (sh) => { sh.fragmentShader = sh.fragmentShader.replace(/}\s*$/, `  gl_FragColor.rgb = pow(max(gl_FragColor.rgb, 0.), vec3(2.2)) * ${sang.toFixed(2)};\n}`); };
+      m.customProgramCacheKey = () => 'tt' + sang; m.needsUpdate = true; } });
+  }
+
+  // sóng xung kích: goi khi va chạm (shot: "hk": {"song": [[giây, [x,y,z], mạnh, tốc]]})
+  themSong(t0, vi, manh = 1, toc = 1.2) { this.song.push({ t0, vi: vi.isVector3 ? vi : V(...vi), manh, toc }); }
+
+  ve(t, frame) {
+    const k = this.k, r = k.renderer, cam = k.camera, p = this.p;
+    this._tuyenTinh();
+    r.setRenderTarget(this.rt); r.clear(); r.render(k.scene, cam);
+    // bloom cộng thẳng vào rt (UnrealBloomPass dùng độc lập: readBuffer = rt)
+    if (p.bloom.manh > 0) { this.bloom.strength = p.bloom.manh; this.bloom.threshold = p.bloom.nguong; this.bloom.radius = p.bloom.rong; this.bloom.render(r, null, this.rt, 0, false); }
+    // tia sáng: tâm = mặt trời/ trăng chiếu lên màn hình (chỉ khi ở trước máy)
+    const tiaManh = p.tia ?? 0; const u = this.mCham.uniforms; u.tiaManh.value = 0;
+    if (tiaManh > 0 && this.AS) { const sd = (this.AS.g?.sunDir ? V(...this.AS.g.sunDir).normalize() : this._sunOff.clone().normalize()); const sp = cam.position.clone().addScaledVector(sd, 200).project(cam);
+      const f = V(0, 0, -1).applyQuaternion(cam.quaternion); const truoc = f.dot(sd);
+      if (truoc > -0.1) { this.mTia.uniforms.tam.value.set(sp.x * 0.5 + 0.5, sp.y * 0.5 + 0.5); this.mTia.uniforms.tMau.value = this.rt.texture; this.mTia.uniforms.near.value = cam.near; this.mTia.uniforms.far.value = cam.far;
+        this.mTia.uniforms.manh.value = 2.2; this.mTia.uniforms.nguong.value = 0.55; this.quad.material = this.mTia; r.setRenderTarget(this.rtTia); r.render(this.sc2, this.cam2);
+        const lech = Math.hypot(sp.x, sp.y); u.tiaManh.value = tiaManh * clamp((truoc + 0.1) / 0.5) * clamp(1.8 - lech * 0.6); u.tiaMau.value.set(...hexRGB(this.AS.sun.color.getHex())).multiplyScalar(1.2); } }
+    // sóng
+    let n = 0; for (const s of this.song) { const dt = t - s.t0; if (dt < 0 || dt > 1.2 / s.toc || n >= 4) continue; const q = s.vi.clone().project(cam); if (q.z > 1) continue;
+      u.song.value[n++].set(q.x * 0.5 + 0.5, q.y * 0.5 + 0.5, dt * s.toc * 0.9, s.manh * (1 - dt * s.toc / 1.2)); }
+    u.songN.value = n;
+    u.tMau.value = this.rt.texture; this.quad.material = this.mCham; r.setRenderTarget(null); r.render(this.sc2, this.cam2);
+  }
+}
+
+// ---------- tiện ích cho shot.html ----------
+// chủ thể khung hình: người đang nói (ưu tiên), không thì nhân vật chính gần tâm khung nhất
+export function chuThe(cam, NV, defs, LINES, tt) {
+  const noi = LINES.find(l => tt >= l.at && tt <= l.at + (l.dur || 2));
+  if (noi && NV[noi.nv]?.vrm.scene.visible) { const q = NV[noi.nv].diem('dau'); const s = q.clone().project(cam); if (Math.abs(s.x) < 1 && Math.abs(s.y) < 1 && s.z < 1) return { id: noi.nv, p: q }; }
+  let best = null, bd = 1e9;
+  for (const [id, d] of Object.entries(defs)) { if (d.nen) continue; const nv = NV[id]; if (!nv || !nv.vrm.scene.visible) continue; const q = nv.diem('dau'); const s = q.clone().project(cam); if (s.z > 1 || Math.abs(s.x) > 1.1 || Math.abs(s.y) > 1.1) continue;
+    const sc = Math.hypot(s.x, s.y) * 3 + q.distanceTo(cam.position) * 0.1; if (sc < bd) { bd = sc; best = { id, p: q }; } }
+  return best;
+}
