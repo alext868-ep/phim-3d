@@ -1,0 +1,70 @@
+# Tập 1 — "Ly hương" (Chương 1) · bản 3D
+
+~2'10" · 48 shot · 16:9. Mạch + thoại đã duyệt: `02-tap01-kich-ban.md` (bản 3). Vị trí đứng, hướng nhìn, diễn theo giây từng shot: **`DAN-CANH-TAP01.md` mục 2 (giữ nguyên, là chuẩn)**. Tệp này chỉ ghi **cái đổi khi chuyển sang 3D** + bảng shot gọn để phim-3d dựng.
+Quy ước chung: `kich-ban/QUY-UOC.md`. Nhân vật: `kich-ban/nhan-vat-c1-10.md`. Bối cảnh: `kich-ban/boi-canh-c1-10.md` (B01–B09).
+
+## Đổi khi chuyển 2D → 3D (áp cho cả tập)
+1. **Bỏ mọi mẹo giấu chân/giấu thân** của bản 2D (bàn che chân, "thân đứng cắt ngang hông", "tư thế chốt + chuyển nhanh", "giới hạn phóng ảnh 2×"): VRM có khung xương → **ngồi ghế thật, quỳ thật, đi chân chạm đất thật, cận mặt bao nhiêu cũng được**. Vẫn giữ luật máy (SO-TAY mục 1): mặc định yên, ≤1 chuyển động/shot, đẩy ≤8% trừ điểm nhấn đã duyệt.
+2. **Mặt/đầu**: thay "đổi ảnh đầu" bằng blendshape VRM (vui, ngạc nhiên, buồn, giận, nhắm) + nhìn (lookAt) vào **đầu người đang nói**. Nhép miệng theo biên độ tiếng (aa/ih/ou/ee/oh).
+3. **Ánh sáng có nguồn thật** trong three.js: đèn dầu = PointLight cam có nhấp nháy nhẹ; trăng/mặt trời = DirectionalLight + bóng đổ; ngược sáng = đèn viền (rim) phía sau. Bóng hai người in lên giấy cửa sổ ở S12 là **bóng đổ thật** từ đèn dầu đặt ngoài hiên.
+4. **Bóng tiên nhân** (S01, S10B, S24C): dùng `truong-su-huynh.vrm` tô đen, viền sáng lam, đứng trên phi kiếm — gợi ý đây chính là người đến đón ở Tập 2 (chưa có .vrm thì Seed-san tô đen).
+5. **Nhân vật quần chúng**: `dan-lang` nhân bản đổi màu áo; xa máy thì giảm chi tiết. **Tam tổ thúc** (`tam-to`) xuất hiện S14 chống gậy đi chậm.
+6. S18 (VL nhìn thẳng ống kính) giữ **phá lệ duy nhất** của tập; S03A/S05B/S10A dùng lookAt đúng hướng (cấm nhìn máy).
+7. Giờ/ánh sáng theo `02-tap01-kich-ban-ky-thuat.md` mục 1.1 (chiều ấm → tối ấm → đêm lạnh → lễ hội đỏ → đối đầu lạnh → sương xám).
+
+## Bảng shot (3D)
+VL = vuong-lam-15t · CHA · ME · CT = chu-tu · BC = bac-ca · VT = vuong-trac · DL = dan-lang · TT = tam-to.
+| Shot | s | Cỡ · MÁY | Bối cảnh · giờ | Ai · hành động 3D (chi tiết giây: DAN-CANH) | Thoại / âm |
+|---|---|---|---|---|---|
+| S01A | 2.2 | TOÀN thấp · ngẩng 6% | B01 đêm trăng | chưa có người; trăng, núi, mây trôi | chuông ngân |
+| S01B | 1.6 | TOÀN · YÊN + rung 0.25s | B01 | bóng tiên nhân **ngự kiếm** trái→phải cắt ngang trăng, áo tóc bay ngược, mây xé đôi | DẪN: "Người ta nói… trên trời có những người biết bay." · kiếm "vút" |
+| S01C | 0.8 | ĐT vệt sáng · lia phải 12% | B01 | vệt lam → khớp hình vệt mây cam | |
+| S02A | 2.6 | TOÀN thung lũng · hạ 4% | B02 chiều | làng, 3 cột khói nghiêng phải, chim bay trái→phải | chữ: "Triệu quốc — một ngôi làng nhỏ" · sáo trúc |
+| S02B | 3.2 | TOÀN · YÊN | B02 | VL **ngồi bờ cỏ** (34%, 80%), sách mở trên đùi, ngẩng nhìn phải-trên; gió lật trang | DẪN: "Vương Lâm, mười lăm tuổi. Cả làng gọi cậu là Thiết Trụ." |
+| S03A | 3.2 | CẬN 3/4 · YÊN | B02 | VL cúi sách → ngước nhìn xa phải, chớp khi ngước | NGHĨ VL: "Bên kia núi… là thế giới thế nào?" |
+| S03B | 1.6 | TOÀN POV · đẩy 8% | B02 | đường mòn vào khe núi, một cánh chim bay vào | |
+| S04A | 1.4 | TOÀN sân · YÊN | B03 chạng vạng | CHA đục gỗ ở bàn bào (25%); VL vào từ cổng PHẢI ôm sách, **đi thật** | gõ đục "cốc" ×2 |
+| S04B | 4.6 | TRUNG CHA · YÊN | B03 | CHA đứng sau bàn bào, thổi bụi tượng → gõ **tẩu tre dài** vào mép bàn → chỉ cán tẩu về VL; vai VL tiền cảnh gật | CHA: "Thiết Trụ, sang năm thi huyện, con phải đỗ cho cha." |
+| S05A | 4.2 | TRUNG bàn ăn · YÊN | B03 tối đèn dầu | CHA (đầu trái), ME, VL **ngồi ghế thật**; **ghế trống + bát úp đầu phải** (chờ CT); ME gắp thịt vào bát VL, liếc ghế trống | ME: "Ăn đi con. Chú Tư sắp tới rồi." · bát đũa, dế |
+| S05B | 1.2 | CẬN VL · YÊN | B03 | VL cười với mẹ (nhìn trái) → nghe vó ngựa → quay đầu phải | vó ngựa xa (đi trước hình) |
+| S06 | 3.4 | TOÀN cổng · YÊN + rung 0.15s | B05 tối tím | xe ngựa vào từ PHẢI, khựng; CT nhún → **nhảy xuống** → tiếp đất nén → vẫy vào nhà | CT: "Nhị ca! Em tới rồi đây!" · ngựa hí |
+| S07A | 2.6 | TCN VL+CT · YÊN | B03 | CT vào từ phải, **xoa đầu** VL 3 lần, tay kia đưa 2 cuốn sách; VL nheo mắt cười, đưa 2 tay nhận | CT: "Thiết Trụ, quà của cháu đây." |
+| S07B | 1.2 | ĐT sách→CẬN · nâng theo sách | B03 | VL ôm sách lên ngực, cằm tựa mép sách | |
+| S08A | 2.2 | TRUNG qua vai CHA · YÊN | B03 | CT ngồi vào ghế trống, đặt chén, **hai tay đặt bàn**, nụ cười tắt; ME khựng đũa, VL ngừng nhai, CHA đặt tẩu | CT: "Hằng Nhạc Phái thu đệ tử." · nhạc lặng |
+| S08B | 3.2 | TCN CT · đẩy 6% từ "nhường" | B03 | CT liếc xuống bàn (ngập ngừng) → ngẩng nhìn CHA, gật ở "Thiết Trụ" | CT: "Suất tiến cử của em… nhường cho Thiết Trụ." |
+| S09 | 3.0 | CẬN CHA · zoom giật 8% — ĐIỂM NHẤN | B03 | tẩu khựng gần môi, **khói tẩu đứng lại**, mắt mở to, môi run | CHA: "Môn phái… của tiên nhân?!" · lửa đèn "tách" |
+| S10A | 2.2 | CẬN VL · YÊN | B03 | VL nghiêng đầu 4° ngây thơ, mắt to | VL: "Tiên nhân là gì ạ?" |
+| S10B | 3.5 | TOÀN tưởng tượng · ngẩng theo | biển mây vàng kim | bóng tiên nhân bay trái-dưới → phải-trên, viền khung sáng mờ | CT (ngoài khung): "Là người bay lượn trên trời, thần thông quảng đại." |
+| S10C | 1.0 | ĐT mắt VL · YÊN | — | vệt sáng nhỏ lướt trong con ngươi, đồng tử nở | âm vang huyền ảo |
+| S11 | 4.2 | TRUNG ngang thấp · YÊN | B03 khoảng sân | VL **quỳ thật** (34%) quay phải; CT đứng (78%) đưa tay định đỡ rồi khựng; tay áo CHA mép trái; VL **dập đầu** | CHA (ngoài khung): "Thiết Trụ, đời này không được quên ơn chú Tư!" · trán chạm đất "cộp" |
+| S12 | 3.6 | TCN ngang gối · YÊN | B04 đêm | VL **nằm nghiêng** nhìn cửa sổ giấy; bóng CHA + CT in giấy cụng chén, CT ngửa đầu cười | NGHĨ VL: "Thế giới bên ngoài… mình sắp được thấy rồi." · dế, cười xa |
+| S13A | 2.6 | TOÀN cổng sáng · YÊN | B05 sáng | 8–10 DL đi từ PHẢI vào cổng xách gà/trứng/rượu; ME cúi chào nhận quà | DL: "Nhà họ Vương có phúc rồi!" |
+| S13B | 2.4 | TRUNG 2 DL · YÊN | B05 vùng râm | người gầy ghé tai người béo, cả hai liếc trái | DL: "Hừ, gặp may thôi." |
+| S14 | 5.4 | TOÀN quảng trường · cẩu hạ 22% — ĐIỂM NHẤN | B06 chiều | trăm mâm, đèn lồng đỏ; khách mới vào từ phải; **TT chống gậy** đi chậm, người cúi chào | DẪN: "Họ hàng từng khinh rẻ, đuổi cha cậu khỏi gia tộc… nay cũng kéo đến." · nhạc lễ hội |
+| S15A | 2.8 | TRUNG thấp · lia trái 3% theo BC | B07 chiều, ngược sáng | BC bước xuống xe, đứng trên bậc đá cổng làng, **chắp tay vái qua loa** cằm vẫn ngẩng | BC: "Nhị đệ, chúc mừng." |
+| S15B | 2.4 | TCN CHA · YÊN | B07 | CHA cười gượng, nuốt khan, tay mời; VL mờ sau vai | CHA: "Đại ca… mời vào." |
+| S16A | 0.8 | ĐT chân · YÊN + rung 0.15s | B07 | giày đen đế trắng VT đặt lên bậc xe "cộp" | |
+| S16B | 3.4 | TRUNG rất thấp · đẩy 6% từ "Thằng ngốc" | B07 ngược sáng | VT đứng trên bậc xe, vịn khung cửa, mắt lướt đám đông → dừng ở VL, nhếch mép | VT: "Thằng ngốc này đi cũng chỉ phí công." · nhạc căng |
+| S17 | 4.0 | TRUNG hai người · YÊN | B07 | VT bước vào cạnh BC; BC **đặt tay lên vai** VT vỗ 2 cái; VT **hất cằm**; cả hai 3/4 nhìn trái-xuống | BC: "Con ta đã được Đạo Hư thượng tiên để mắt tới." |
+| S18 | 3.4 | CẬN→ĐT mắt · đẩy cực chậm ≤12% — ĐIỂM NHẤN | B07 đèn lồng đỏ mờ | VL **nhìn thẳng ống kính** (phá lệ duy nhất), không chớp; khử màu 40% | im, tim đập |
+| S19A | 1.0 | ĐT nắm tay · YÊN | B06b | tay VL siết lại, run | |
+| S19B | 4.2 | TCN VL qua vai CHA · đẩy 6% từ "Con nhất định" | B06b đèn lồng | VL cúi → ngẩng nhìn cha, gật mạnh ở "nhất định"; vai CHA run | VL: "Cha yên tâm. Con nhất định sẽ được chọn!" · nhạc dâng |
+| S19C | 1.4 | CẬN CHA · YÊN | B06b | CHA gật chậm, mắt long lanh, mím môi, siết tẩu | |
+| S20A | 3.4 | TRUNG · YÊN | B06 đêm tàn | đèn lồng tắt lần lượt; VT vào từ PHẢI ghé tai VL; VL không quay đầu, chớp chậm | VT: "Mày không có cái số đó đâu." |
+| S20B | 2.0 | TOÀN sau lưng VL · YÊN | B06 | VT đi xa về phải-sâu; đèn cuối tắt | nhạc trầm |
+| S21A | 1.2 | đen→cổng sương | B05 sương | chữ "Nửa tháng sau" | gà gáy |
+| S21B | 4.4 | TRUNG cổng · YÊN | B05 sáng sương | xe vào từ PHẢI (vần hình S06), CT **ghìm cương không nhảy xuống**, vẫy giục | CT: "Sáng mai Hằng Nhạc Phái tới nhận người. Đi ngay thôi!" · vó ngựa gấp |
+| S22A | 2.0 | ĐT tay · YÊN | B05 | tay ME (từ TRÁI) trao tay nải vào tay VL (từ PHẢI), nắm không buông, nước mắt rơi thấm vải | |
+| S22B | 1.8 | CẬN ME nhìn phải · YÊN | B05 | cố cười mà khóc, lau nước mắt | ME: "Áo mới, khoai nướng… con nhớ ăn." · sáo buồn |
+| S22C | 2.8 | TRUNG CHA qua vai VL · YÊN | B05 | CHA rít tẩu → nói cộc → quay mặt sang trái | CHA: "Không được chọn thì cứ về." |
+| S23A | 4.4 | TOÀN sau lưng cha mẹ · kéo lùi 112→100% — ĐIỂM NHẤN | B07 sương | CHA (34%) ME (60%) dưới cổng làng; xe nhỏ dần lên núi lệch phải; ME bước nửa bước rồi dừng | sáo buồn |
+| S23B | 2.6 | CẬN nghiêng CHA · YÊN tuyệt đối | B07 | rít tẩu (đốm lửa đỏ duy nhất), khói che khoảng trống phía con đi | |
+| S24A | 2.6 | TCN VL trên xe · nảy theo xe | B08 sáng | VL **ngồi xe** ngoái trái nhìn làng, tay siết quai tay nải | VT (vọng): "…không có cái số đó đâu." |
+| S24B | 2.4 | CẬN→ĐT mắt · đẩy 12% — ĐIỂM NHẤN | B08 | quay đầu trái→phải, mắt vào nắng | |
+| S24C | 3.6 | TOÀN đường núi · YÊN | B08 | xe nhỏ trái→phải; vệt sáng lam vút qua đỉnh núi phải-trên | chữ **TIÊN NGHỊCH** — "Tập 1: Ly hương" · trống dồn |
+| S25A | 4.4 | TOÀN thấp · đẩy 12% chéo lên — ĐIỂM NHẤN | B09 sương | cổng núi, bậc đá vào mây | DẪN: "Thiết Trụ… liệu có được chọn?" · chữ "Tập sau: Tiên nhân" |
+| S25B | 0.8 | đen | | | ngân |
+
+**Sửa so với bản 2D:** chữ nhá tập sau đổi "Ngày tuyển chọn" → **"Tập sau: Tiên nhân"** (theo tên chương 2). Tổng ≈ 129 s (giữ thời lượng từng shot của kịch bản kỹ thuật; chỉnh theo độ dài giọng đọc).
+
+## Nhân vật cần cho tập: VL, CHA, ME, CT, BC, VT, DL, TT, (bóng tiên nhân = truong-su-huynh tô đen). Bối cảnh: B01–B09.
