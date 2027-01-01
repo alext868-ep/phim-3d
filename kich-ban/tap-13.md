@@ -55,7 +55,7 @@ Trong phòng Lưu: **cửa ở TRÁI** (VL đạp vào từ trái), TH dán lưn
 
 #### S13-08 · 5.0s · hình minh hoạ · MÁY: YÊN
 - Hình: một lão quái tóc bạc ngồi trong **hang núi toả khí linh dày đặc** (cửa hang có cấm chế), bên ngoài đệ tử xếp hàng không được vào; cắt sang: VL uống hồ lô ừng ực như uống nước lã.
-- DẪN: "Cả giới tu chân Triệu quốc, hiếm ai xa xỉ tới mức lấy nước đậm linh khí làm cơm hằng ngày — chỉ mấy lão quái chiếm hang linh khí đậm nhất núi mới có đặc quyền ấy. Tôn Đại Trụ mà biết — chắc đau lòng tới mức **một chưởng đập chết đệ tử**."
+- DẪN: "Cả giới tu chân Triệu quốc, hiếm ai xa xỉ tới mức lấy nước đậm linh khí làm cơm hằng ngày — chỉ mấy lão quái chiếm hang linh khí đậm nhất núi mới có đặc quyền ấy. Tôn Đại Trụ mà biết — chắc đau lòng tới mức **một chưởng đập chết đệ tử**. Trong mắt người tu tiên, linh khí quý lắm — Triệu quốc vốn chẳng phải đất linh khí thịnh, nuôi mấy môn phái cũng chỉ vừa đủ. Thứ nước này mà đem luyện đan — tỉ lệ thành đan chắc tăng hẳn; luyện đan tuy nguyên liệu là then chốt, nhưng có vật đậm linh khí trợ giúp thì hiệu quả kỳ lạ."
 
 ## ĐOẠN C — NGƯNG KHÍ TẦNG MỘT (khối đột phá)
 
@@ -282,3 +282,6 @@ Trong phòng Lưu: **cửa ở TRÁI** (VL đạp vào từ trái), TH dán lưn
 **Tổng ≈ 232 s hình + khoảng thở giọng → ~4'50"** (60 shot). Máy chuyển động: S13-13 (đẩy khi mở mắt), S13-60 (kéo lùi kết) → **58/60 shot máy yên**.
 **Khối đặc sắc:** S13-09…17 (**đột phá Ngưng Khí tầng một**: rồng khí trắng, kiến bò thuỷ triều, tạp chất đen, quầng sáng bạc làm vật phát sáng rung, ký ức lướt qua), S13-24…29 (ba pháp thuật: hoả cầu đốm lửa, địa liệt vết nứt, dẫn lực nhấc sỏi), S13-38…49 (**án mạng**: đạp cửa, **bàn tay vô hình giữ Lưu giữa nhát đâm**, giằng co, rìu bổ — kể bằng bóng trên vách), S13-56 (tờ giấy vàng toả ánh đỏ).
 **Nhân vật cần:** VL áo đỏ, LUU, TH, TON (thoáng), lão quái (minh hoạ — dùng ly-truong-lao), đệ tử áo tím (minh hoạ). **Bối cảnh:** B43, B41, B27, B30 hạ lưu, Tàng Kinh Các (minh hoạ — lầu gỗ kệ sách), B26 + phòng Lưu. **Đạo cụ:** hồ lô, bát cơm nguội, tảng đá (vết nứt), hòn sỏi, dao găm, rìu chặt củi, bọc vải xám + hàng trăm tiên phù, cuốn sách đóng chỉ, **tờ giấy vàng toả ánh đỏ** (phù lạ), giường có ngăn bí mật. **Hiệu ứng mới:** quầng sáng bạc đột phá + sóng qua vật phát sáng, tạp chất đen thấm áo, nhìn thấy dòng linh khí trong vật, đốm lửa tí hon, vết nứt địa liệt, **bàn tay vô hình** (méo không khí + viền sáng), bóng người trên vách.
+
+## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
+- Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự. Bổ sung S13-08: linh khí quý ở Triệu quốc, nước linh khí dùng luyện đan tăng tỉ lệ thành.

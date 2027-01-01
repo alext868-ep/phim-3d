@@ -264,3 +264,6 @@ Sân đan phòng: VL **trái** (vừa vào từ cổng), nhóm áo đỏ **phả
 **Tổng ≈ 218 s hình + khoảng thở giọng → ~4'30"** (56 shot). Máy chuyển động: S11-56 (kết) → **55/56 shot máy yên**.
 **Khối đặc sắc:** S11-03…16 (khẩu chiến tay tư — cắt dồn phản ứng), S11-17 (cửa đan phòng khói + lửa lò), S11-25 (dúi đan), S11-33/35 (linh dịch xanh biếc, hương bị châu hút), S11-43…54 (**tán công**: dòng nóng dồn, mạch máu nổi như sâu, thở ngược, tơ linh khí bị hút xuống gầm giường, khí xám hoá linh thảo, CHẬM), S11-55 (mây thứ mười hiện hình).
 **Nhân vật cần:** VL áo đỏ, VT áo đỏ, TU, CHU, MN, VH đồng tử, (TAM giọng), BC + VT bé (hồi tưởng sepia — VT bé: vuong-trac thu nhỏ 0.75). **Bối cảnh:** B42, B12 (hồi tưởng), B41. **Đạo cụ:** khay gỗ 5 mảnh linh thạch + 5 đan, 3 viên Đoạt Linh Đan, túi trữ vật, bát đá, HL1/HL2, khối linh thạch, CHAU 9 → **10 mây**. **Hiệu ứng mới:** linh dịch xanh phát sáng + hương bốc, hương bị hút ngược, nhìn xuyên thân (dòng nóng dồn), mạch máu phồng xanh, tơ linh khí thoát lỗ chân lông bị hút, khói xám hoá linh thảo, mây hiện hình trên châu.
+
+## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
+- Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự.

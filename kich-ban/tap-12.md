@@ -261,3 +261,6 @@ Không gian vô biên không trời không đất: nền chàm thẫm, **hàng n
 **Tổng ≈ 219 s hình + khoảng thở giọng → ~4'30"** (56 shot). Máy chuyển động: S12-14 (lộ cảnh mộng), S12-30 (đẩy điểm nhấn), S12-56 (kéo lùi kết — kéo lùi duy nhất tập) → **53/56 shot máy yên**.
 **Khối đặc sắc:** S12-09 (đập bát vỡ CHẬM), S12-14 (**lộ mộng cảnh vô biên**), S12-18/26/36 (không gian rạn như kính khi bị "xé" ra), S12-25/27 (**nhảy trong mộng → nhảy ngoài đời chạm xà**), S12-35/37 (đếm 25 canh giờ — đèn vừa tắt), S12-42/55 (đốm sáng chui vào người — bí mật), S12-54 (hồ lô mới lừa được mộng cảnh).
 **Nhân vật cần:** VL áo đỏ (một mình). **Bối cảnh:** B41, B30 (đêm), B40, **B43 mộng cảnh (mới)**. **Đạo cụ:** bát đá to (vỡ), đèn dầu + bình dầu, sợi dây buộc cửa–cổ tay, hồ lô cũ ×3 + hồ lô mới ×5, khoai, áo, mảnh bát, CHAU: 10 mây → **chữ số cổ** (texture mới: mấy ký tự nhỏ ngoằn ngoèo thay cho mây). **Hiệu ứng mới:** không gian mộng cảnh (vật phát sáng trôi), không gian rạn như kính + chớp trắng, chữ số nổi mờ đếm giờ, tia sáng từ vật phát sáng hoá đốm chui vào người.
+
+## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
+- Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự.
