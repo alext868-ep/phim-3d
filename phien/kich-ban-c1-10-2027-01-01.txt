@@ -1,0 +1,11 @@
+Đọc và làm theo .claude/skills/phim-3d/SKILL.md và KE-HOACH-CHUONG-1-10.md. Bạn là phiên KỊCH BẢN (phim-kich-ban). LÀM LIÊN TỤC tới khi xong hết, không dừng giữa chừng để hỏi — tự quyết chuyên môn.
+
+Việc:
+1. Đọc nội dung chương 2–10 của Tiên Nghịch (仙逆, Nhĩ Căn) từ nguồn CHÍNH THỨC/công khai hợp pháp: trang Ứng Dụng Bảo của Tencent (sj.qq.com, Chương 1 ở https://sj.qq.com/blog/2000000008327 — theo liên kết "下一章" để sang chương sau) hoặc Khởi Điểm (qidian) phần đọc miễn phí. Tải HTML vào thư mục tạm ngoài repo (C:\Users\Administrator\Documents\hung-tx\tai-ve-tam\), bóc chữ bằng python -I, KHÔNG đưa nguyên văn truyện vào repo (bản quyền) — chỉ lưu tóm tắt. Nếu không đọc được chương nào thì ghi rõ, dựa vào kiến thức chung và đánh dấu (?) chỗ không chắc. Xoá thư mục tạm khi xong.
+2. `truyen/tom-tat-chuong-01-10.md`: tóm tắt từng chương (cảnh, tình tiết, nhân vật + ngoại hình được tả, địa điểm).
+3. Chia tập (mỗi tập 2–3 phút, 1–3 chương, có móc câu đầu, cao trào, kết gợi tập sau). Tập 1 = Chương 1 (dùng lại 02-tap01-kich-ban.md, chỉnh cho 3D). Viết `kich-ban/tap-NN.md` cho từng tập: mạch + thoại tiếng Việt (xưng hô tiên hiệp) + DÀN CẢNH từng shot (bối cảnh, giờ, ai đứng đâu theo % khung, vào/ra từ đâu, diễn xuất theo giây, máy quay — mặc định đứng yên, chuyển động phải có lý do —, hiệu ứng, âm thanh). Theo SO-TAY-DAO-DIEN.md. Viết sao cho dựng được bằng 3D toon VRM (đi, ngồi, quỳ, cúi, nói, cầm đồ, pháp thuật).
+4. `kich-ban/nhan-vat-c1-10.md` và `kich-ban/boi-canh-c1-10.md`: danh sách nhân vật (mã, ngoại hình chi tiết đủ để làm VRoid, xuất hiện tập nào) và bối cảnh (mã, mô tả đồ vật, giờ, tập nào). THÊM mọi nhân vật mới chưa có vào mục "Chương 2–10" của VIEC-MAC.md theo đúng định dạng (sắp theo thứ tự xuất hiện) — việc này ƯU TIÊN làm sớm (ngay khi đọc xong các chương) rồi commit + push để Mac làm song song.
+5. Commit + push sau mỗi tập viết xong (chỉ tệp của mình: truyen/, kich-ban/, VIEC-MAC.md). git pull --rebase trước khi push. Nếu push bị từ chối vì chưa đăng nhập thì chỉ commit, ghi vào báo cáo.
+
+Không tiêu tiền, không đăng ký. Không sửa tệp của phim-3d (thu-3d/, xuat/) hay của Mac (thu-3d/nhan-vat/).
+Báo cáo cuối (tiếng Việt, ngắn): đọc được chương nào, chia thành mấy tập (tên tập), số nhân vật mới đã thêm cho Mac, số bối cảnh.

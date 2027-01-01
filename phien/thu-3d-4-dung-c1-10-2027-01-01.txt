@@ -1,0 +1,15 @@
+Đọc và làm theo .claude/skills/phim-3d/SKILL.md và KE-HOACH-CHUONG-1-10.md. Bạn là phiên DỰNG 3D (phim-3d). LÀM LIÊN TỤC tới khi xong hết, không dừng để hỏi — tự quyết chuyên môn, tự kiểm chất lượng (trích khung xem) trước khi đi tiếp.
+
+Lưu ý: phiên Blender trước đã bị dừng vì Mac làm Vương Lâm bằng VRoid đẹp hơn (thu-3d/nhan-vat/vuong-lam-15t.vrm, video mẫu thu-3d/vl-doi-thuong-10s.mp4, vl-danh-nhau-10s.mp4). KHÔNG ghi đè tệp trong thu-3d/nhan-vat/ (của Mac). Bỏ hướng Blender.
+
+Việc (theo thứ tự, làm đến đâu dựng đến đó):
+1. git pull. Refactor thu-3d thành ENGINE 3D hướng đối tượng dùng lại được (NhanVat nạp .vrm theo mã, HanhDong: di, ngoi, dung-day, quy, cui-lay, quay-dau, noi(nhép miệng theo tệp giọng), gap/cam-do, chi-tay, bay/dap-khong, phap-quyet, phi-kiem, chuong…; BoiCanh từ tệp mô tả; MayQuay; HieuUng tiên hiệp đã có trong danh.html). Mỗi shot = một tệp mô tả ngắn (JSON/JS) trong thu-3d/shot/tap-NN/; render.mjs render theo shot. Giữ được chất lượng 2 video mẫu.
+2. Bối cảnh Chương 1, chi tiết hơn bản thử (mái ngói cong, tường đất, chồng gỗ, tượng gỗ khắc dở, đèn dầu, khói bếp, hàng rào, ruộng bậc thang/núi xa; trong nhà; cổng; quảng trường tiệc đèn lồng đỏ; đầu làng + đường núi + xe ngựa). Dựng bằng hình khối/ code + tư liệu 3D CC0 (vd Kenney, Quaternius, Poly Pizza CC0) — ghi GIAY-PHEP.md. Bầu trời/ núi xa có thể là tấm nền.
+3. Giọng tiếng Việt edge-tts theo vai (đổi giọng/pitch/rate), nhạc + tiếng động tự tạo hoặc CC0.
+4. Dựng Tập 1 theo 02-tap01-kich-ban.md / kich-ban/tap-01.md (phiên kịch bản sẽ viết; đọc bản mới nhất sau mỗi git pull). Nhân vật chưa có .vrm thì dùng tạm Seed-san đổi màu tóc/áo cho khác nhau + ghi danh sách shot dùng tạm vào xuat/CHO-NHAN-VAT.md; khi Mac push .vrm thì render lại các shot đó.
+5. Tiếp tục các tập 2… theo kich-ban/tap-NN.md khi có. Sau mỗi tập: ghép xuat/tap-NN.mp4 (1920x1080, phụ đề tiếng Việt, tiêu đề tập, ghi công "Seed-san model by VirtualCast, Inc." ở cuối nếu dùng Seed-san), gửi chủ dự án qua send-doc.mjs (>45MB thì gửi bản nén), commit + push (chỉ thu-3d/ trừ nhan-vat/, xuat/; pull --rebase trước; push bị từ chối vì chưa đăng nhập thì chỉ commit và ghi báo cáo). Video lớn: nếu một tệp >90MB thì nén lại cho <90MB trước khi commit.
+6. Cuối cùng ghép xuat/tien-nghich-chuong-1-10.mp4.
+Nếu hết thời gian lượt này mà chưa xong: ghi tiến độ vào xuat/TIEN-DO.md (xong tập nào, đang dở shot nào, còn thiếu gì) để lượt sau làm tiếp.
+
+Không tiêu tiền, không đăng ký, không Mixamo. Không sửa tệp của phim-kich-ban (truyen/, kich-ban/) hay của Mac (thu-3d/nhan-vat/, VIEC-MAC.md — trừ khi cần thêm yêu cầu nhân vật thì THÊM dòng).
+Báo cáo cuối (tiếng Việt, ngắn): tập nào xong (độ dài), shot nào dùng nhân vật tạm, chất lượng tự đánh giá, còn lại gì.
