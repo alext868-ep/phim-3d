@@ -173,6 +173,25 @@ Mô tả: `truyen/tom-tat-chuong-51-70.md`. (Bản Khởi Điểm hiện hành g
 - Tập 30 cần: nhân vật có sẵn (VH mất tu vi đã ghi). Phim-3d lo: **B55 tam hợp viện nhà VL** (xem boi-canh-c11-50.md), làng nhìn từ trên cao, VL tự bay hoá trường hồng.
 - Tập 31 cần: **tieu-luc**, **cha-gia**, **me-gia** (đã ghi ở trên) + Chú Tư (có sẵn). Phim-3d lo: B55 sân + xưởng mộc + bếp + nhà chính, mâm cơm đầy món, tượng gỗ nhỏ.
 
+## Chương 71–80 (lô mới — Tập 32 →)
+Mô tả: `truyen/tom-tat-chuong-71-80.md`.
+- [ ] vuong-lam-24t-toc-dai — **VL sau 4 năm bế quan** (~24 trông ~20): **tóc đen dài tới eo** buông xoã, da trắng, mắt sáng lạnh; áo đỏ nội môn cũ đã bạc màu → về sau đổi **áo xanh đen thường** (tự quyết) — biến thể từ `vuong-lam-20t-ao-do`
+- [ ] lich-hai — **Lịch Hải** (tam sư huynh Huyền Đạo Tông): trung niên ~40, **áo đen**, mắt như điện, râu ngắn, đạp **phi kiếm xanh lục nhỏ**
+- [ ] tu-phi — **Từ Phi** (= Từ sư muội ~19): **áo tím Huyền Đạo Tông**, bím tóc to đã búi lên, mày ngài mắt sáng, yêu kiều hơn — biến thể từ `tu-su-muoi`
+- [ ] tieu-su-de-hd — tiểu sư đệ Huyền Đạo Tông: cậu bé 8–9 tuổi, áo tím nhỏ, mặt tròn, nhát
+- [ ] lieu-tam — **Liễu Tam** đại tiêu đầu: ~45, không vạm vỡ mà rắn chắc, râu quai nón tỉa gọn, áo chẽn nâu + đai da, cưỡi ngựa
+- [ ] duong-sam — **Dương Sâm** tiêu sư: ~20, tinh tráng, tóc buộc cao, áo chẽn xám xanh, cười nhếch
+- [ ] luu-lao-ngu — **Lưu Lão Ngũ**: ~35, **mặt đen**, to con, áo chẽn đen
+- [ ] vuong-tien-sinh — **Vương tiên sinh** thư sinh tướng số: ~45, **áo lam**, mặt trắng **trán rộng**, râu ba chòm
+- [ ] tieu-su — tiêu sư/ hộ vệ (quần chúng, 1 mẫu): áo chẽn xám, khăn đầu, đao
+- [ ] tong-hanh — **Tống Hành "Kền kền"**: lão ~60 **gầy như que củi**, mũi khoằm, áo đen
+- [ ] hac-y-nhan — hắc y nhân (quần chúng, 1 mẫu): áo đen bó, khăn che nửa mặt
+- [ ] truong-ho-28t — **Trương Hổ ~28**: mặt **âm trầm, mấy vết sẹo sâu**, áo đen đại đương gia — biến thể từ `truong-ho` (lớn lên)
+- [ ] bach-trien — **Bạch Triển**: trung niên ~40, **áo trắng**, mặt xanh xao, môi đỏ (hút huyết), mắt dị quang
+- [ ] de-tu-dang-gia — đệ tử Đằng gia gác cổng (1 mẫu): áo vàng nhạt, tươi cười
+- [ ] tu-si-truc-co-dang — tu sĩ Trúc Cơ ~30 mặt âm trầm (Đằng gia thành): áo bào xám bạc, tay áo rộng
+- Phim-3d lo: hang núi trọc bịt đá phủ dây leo, mặc tinh thú (thú đen có tinh thể trên lưng — tự quyết), đoàn xe ngựa tiêu cục, phi kiếm đổi màu + vỏ kiếm đen, tiên xà (que gỗ đen), ngọc phù chín ký hiệu vàng, Đằng gia thành (thị trấn tu chân).
+
 ## Ghi chú từ phim-3d (01/01/2027)
 - [x] (Mac đã xuất lại, giấy phép mới: thương mại doanh nghiệp + cho sửa/phân phối lại + ai cũng dùng được) vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.
 
