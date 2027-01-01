@@ -168,6 +168,7 @@ Mô tả: `truyen/tom-tat-chuong-51-70.md`. (Bản Khởi Điểm hiện hành g
 - [x] vuong-hao-mat-tu-vi — Vương Hạo sau khi mất tu vi: **mặt trắng bệch, tiều tuỵ, mắt trũng**, người như có **vẻ chiều tà u ám**, áo vải thường dân nâu — biến thể từ `vuong-hao-20t`
 - Không làm bằng VRoid (phim-3d lo): **mãng xà đen** của Chu Bằng (gặp gió lớn thành mãng xà ngút trời), **núi đen** của Phác Nam Tử (hoá núi khổng lồ, bọc lửa đỏ sẫm từ hồ lô), màn sáng **Vô Hình Hoá Hư Đại Trận**, rồng tím bị thu phục.
 - Tập 27 (không cần nhân vật mới): phim-3d lo **chén trà sứ trắng**, **bàn đá tròn + ghế đá** trong vườn Tôn (B34), **bàn tay dẫn lực khổng lồ** chụp từ trời giữ người, **chỉ bạc bò dưới da**, biến thể **Thiên Nghịch châu không chữ, hình lá mờ lục**.
+- Tập 28 cần: **phac-nam-tu**, **luu-van-cu**, **lao-phu-nhan-ket-dan** (đã ghi ở trên — làm trước các mục khác) + **10 Trúc Cơ trưởng lão** = mẫu `cam-bao-lao` nhân bản đổi màu râu/ áo. Phim-3d lo: Thiên Nghịch châu **có dây đeo cổ**, núi đen xoay tít, màn sáng bát úp trùm hai đỉnh, đan khí, nguyên anh chi khí, bạch ngọc vỡ.
 
 ## Ghi chú từ phim-3d (01/01/2027)
 - [x] (Mac đã xuất lại, giấy phép mới: thương mại doanh nghiệp + cho sửa/phân phối lại + ai cũng dùng được) vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.

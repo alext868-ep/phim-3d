@@ -195,3 +195,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - ⚠ Bổ sung (02/01/2027, kiểm lại): **Tập 08 và 09 đã render bản nét nhưng shot CHƯA có** các đoạn trung thành nguyên tác ở dòng ⚠ trên (S08-11 lời dẫn, S08-27b, S08-57b; S09-57b, S09-58, S09-61b) — máy chủ thêm shot + giọng rồi Mac render lại đúng mấy shot đó (--chi ... --lai --ghep). **Tập 10** chưa render — thêm S10-25, S10-40b, S10-42b trước khi render.
 - Tập 26: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-26.md, chương 51 "Ngưng Khí mười bốn tầng") · bắt đầu lô chương 51–70 (tóm tắt: truyen/tom-tat-chuong-51-70.md)
 - Tập 27: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-27.md, chương 52–61 rút gọn "Chén trà")
+- Tập 28: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-28.md, chương 62 "Kiếp tới")
