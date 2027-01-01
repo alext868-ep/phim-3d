@@ -95,3 +95,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 ## Kịch bản chương 11–50 (phiên kịch bản)
 - Tập 07: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-07.md, chương 11–12 "Tiên phù")
 - Tập 08: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-08.md, chương 13–14 "Dị biến")
+- Tập 09: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-09.md, chương 15–17 "Sư phụ")
