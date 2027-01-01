@@ -32,3 +32,6 @@ desktop.ini
 # video thành phẩm để ở GitHub Releases (tag phim-moi-nhat), không vào git
 xuat/*.mp4
 xuat/**/*.mp4
+
+# tệp gốc VRoid chỉ giữ trên Mac (~/phim-vroid), sao lưu zip ở Releases
+thu-3d/nhan-vat/**/*.vroid
