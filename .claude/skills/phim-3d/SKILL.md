@@ -34,3 +34,20 @@ description: Quy trình DUY NHẤT làm phim Tiên Nghịch 3D toon (three.js + 
 9. **Làm theo MẪU (hướng đối tượng) cho mọi thứ lặp lại**: nhân vật = mẫu gốc (VRoid `thu-3d/nhan-vat/mau/`) + đổi tóc/áo/mặt; biến thể (áo rách, áo đệ tử) = copy nhân vật gốc; bối cảnh = mẫu + đổi đồ vật/giờ; shot = mẫu shot + đổi nhân vật/thoại; hành động/hiệu ứng viết một lần dùng mọi nơi. Lần đầu lâu, lần sau vài phút. Trước khi tạo mới luôn tìm mẫu gần nhất.
 10. **Tự quyết, không đánh dấu (?)**: chỗ truyện không tả / chưa rõ (ngoại hình, tính cách, giọng, thoại, phong cách) thì tự thiết kế cho đẹp, hợp tiên hiệp, nhất quán rồi làm luôn — không ghi "(?)", không hỏi lại. Quần chúng: 1 mẫu, nhân bản bằng đổi màu/tỉ lệ.
 11. Chủ dự án chỉ nêu VÍ DỤ; Claude chịu trách nhiệm nội dung và tự quyết chuyên môn. Chỉ hỏi khi đụng tiền, tài khoản, hoặc đổi hướng lớn.
+
+## Tiêu chí review thẩm mỹ (chủ dự án yêu cầu 02/01/2027 — Mac và mọi phiên dùng chung)
+Review kỹ thuật (xuyên, lơ lửng, khung trống, cháy sáng) CHƯA ĐỦ. Mỗi tập nháp phải chấm thêm 9 tiêu chí, mỗi tiêu chí 1–5 điểm (xem tờ ảnh tổng: `ffmpeg -i tap-NN-nhap.mp4 -vf "fps=1/10,scale=320:-2,tile=6x6" -frames:v 1 to.jpg`, chạy ưu tiên thấp). **Không đạt ≥ 3 ở MỌI tiêu chí thì không render bản nét** — sửa bối cảnh/ engine/ shot trước.
+
+| # | Tiêu chí | 1–2 điểm (phải sửa) | 3 điểm (đạt) | 4–5 điểm (đẹp) |
+|---|---|---|---|---|
+| 1 | Bối cảnh có chiều sâu | mặt phẳng trơn, nền trống, một lớp | có tiền/ trung/ hậu cảnh, có chất liệu | nhiều tầng, chất liệu đá/ gỗ/ vải rõ, chi tiết đời sống |
+| 2 | Ánh sáng có chủ đích | phẳng đều, cháy trắng, tối mù | có nguồn sáng rõ, có bóng | ánh sáng kể chuyện: tia sáng, viền sáng, tương phản ấm/ lạnh |
+| 3 | Đạo cụ có hình khối | que/ tấm/ khối trơn (xương như que, thư là giấy trắng) | nhận ra vật | có chi tiết thật (khớp xương, chữ + nếp gấp, men bát…) |
+| 4 | Nhân vật diễn | đứng đơ, không nhìn nhau | có tư thế, nhìn đúng người | cử chỉ theo thoại, biểu cảm, phản ứng |
+| 5 | Bố cục khung | chủ thể lệch/ cắt đầu, khung trống, nhìn thẳng mặt thú | chủ thể rõ | quy tắc 1/3, có điểm nhấn, khoảng thở, tiền cảnh che khung |
+| 6 | Màu sắc thống nhất theo cảm xúc | một màu gắt (đỏ rực, xám chết) suốt cảnh | hợp giờ/ nơi | bảng màu có chủ đích theo cảm xúc, chuyển màu theo nhịp truyện |
+| 7 | Hiệu ứng không khí | sương cháy trắng che mặt, không có gì | có bụi/ sương/ khói vừa phải | không khí làm cảnh sống (bụi trong tia sáng, lá bay, hơi thở) |
+| 8 | Nhịp cắt | một cú máy kéo dài > 8 s khi có thoại dài, cắt giật | cắt theo câu thoại | đổi góc theo cảm xúc, có cận – trung – toàn |
+| 9 | Phụ đề/ chữ | dài > 2 dòng, che mặt, lỗi chữ | ≤ 2 dòng, dễ đọc | chú thích tên/ mốc thời gian gọn, đẹp |
+
+Ghi điểm + việc sửa theo shot vào `xuat/REVIEW-THAM-MY.md`. Tư liệu thêm chỉ dùng CC0/ CC-BY (ghi `thu-3d/GIAY-PHEP.md`). Chất liệu/ đạo cụ dùng lại: `thu-3d/engine/chatlieu.js` (vân đá, khối đá lồi lõm, nhũ đá, xương/ sọ/ lồng ngực, lá thư có chữ, tia sáng lọt khe).

@@ -1,0 +1,32 @@
+# Review thẩm mỹ — bản nháp 6 tập (máy chủ, vai đạo diễn/ giám đốc hình ảnh, 02/01/2027)
+
+Nguồn: 6 bản nháp `tap-0N-nhap.mp4` (Releases `phim-moi-nhat`), xem tờ ảnh tổng 1 khung/10 s. Thang điểm và tiêu chí: `.claude/skills/phim-3d/SKILL.md` → "Tiêu chí review thẩm mỹ".
+Tiêu chí: **1** bối cảnh chiều sâu · **2** ánh sáng · **3** đạo cụ · **4** diễn · **5** bố cục · **6** màu · **7** không khí · **8** nhịp cắt · **9** phụ đề/chữ.
+
+## Bảng điểm (trước sửa → sau sửa, ước lượng; Mac chấm lại trên nháp mới)
+
+| Tập | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | TB | Kết luận |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 01 Ly hương | 3 | 3 | 3 | 3 | 3 | 4 | 3 | 3 | 4 | 3.2 | Đạt. Làng, tiệc đèn lồng đẹp nhất phim. |
+| 02 Tiên nhân | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 4 | 3.1 | Đạt. Bãi khảo hạch còn “công viên thông” lặp lại. |
+| 03 Vô tình | **2→3** | **2→3** | 3 | 3 | 3 | **2→3** | **2→3** | 3 | 4 | 2.7→3.1 | Sửa: vách bậc đá phẳng, sương cháy trắng, hoàng hôn đỏ một màu, sân Kiếm Linh Các trống. |
+| 04 Thế lợi | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 4 | 3.1 | Đạt. Đại trạch đêm có đèn lồng, đủ sâu. |
+| 05 Hạt châu đá | **2→4** | **2→3** | **2→4** | 3 | **2→3** | **2→3** | 3 | 3 | 4 | 2.6→3.3 | Sửa: hang mặt xám phẳng, xương như que trắng, miệng hang mảng trắng cháy, thư giấy trơn, hổ nhìn thẳng mặt. |
+| 06 Nhập môn | **2→3** | 3 | **2→3** | 3 | 3 | 3 | 3 | 3 | 4 | 2.9→3.1 | Sửa: hang (chung Tập 5), đáy vực “đá hình nón” trên nền nâu trơn. |
+
+## 5 vấn đề thẩm mỹ lớn nhất → đã sửa
+1. **Hang đá (T5 s27–s49, T6 s05–s09)** — vách là mặt cầu xám trơn, sàn phẳng, một màu nâu-đỏ. → Vách đẩy lồi lõm 2 tầng nhiễu + vân đá nứt + rêu, hốc sâu tối màu; sàn gồ ghề dâng sát chân vách, đá vụn; 26 nhũ đá + 10 măng đá; ánh dội lạnh phía trong đối lập nắng ấm từ miệng hang; bụi lơ lửng.
+2. **Miệng hang cháy trắng + không có ánh sáng kể chuyện** → miệng hang nhìn ra trời + sườn núi xanh (hết mảng trắng), **tia sáng lọt vào** có bụi bay trong tia; phong nhãn có viền đá.
+3. **Đạo cụ không có hình khối** — xương là que/ viên bi, lá thư là tấm giấy trắng (T5 s17–s17b). → Bãi xương thật: xương dài có hai đầu khớp, sọ người/ thú có hốc mắt + hàm, lồng ngực có sống + sườn (vẫn bị hút theo hiệu ứng cũ); lá thư giấy ngả vàng, chữ viết tay theo dòng, nếp gấp ba, mép quăn.
+4. **Bậc đá Hằng Nhạc (T3 s01–s27)** — vách đá phẳng xám, mây/ sương trắng xoá che nửa khung, hoàng hôn đỏ rực cả chục shot. → Vách có vân đá + rêu + lồi lõm theo nhiễu; mây dời xuống dưới chân bậc, cách máy ≥ 9 m, mờ hơn; bảng màu hoàng hôn dịu (cam hồng, sương tím xám) cho mọi tập.
+5. **Đáy vực (T6 s14–s29) + sân Kiếm Linh Các (T3 s28–s41)** — đá là hình nón trơn trên nền nâu đặc; sân đất trống trơn. → Đáy vực: đá lồi lõm phủ rêu, đất phủ lá mục, 60 bụi dương xỉ, khúc gỗ đổ; vách vực vân đá. Sân Kiếm Linh Các: đá rêu quanh sân, lối lát đá dẫn tới cửa, hai hàng rào.
+Thêm: T5 s02 hổ rình đổi sang góc nghiêng qua bụi (mặt thẳng mẫu sói-hổ trông như chó).
+
+## Việc còn lại (chưa dưới 3, làm khi có thời gian)
+- T2/T4 bãi khảo hạch: thông + cờ lặp lại — thêm lều, giá binh khí, thí sinh ngồi chờ.
+- T6 phòng ký danh (s51–s56): tường trơn — thêm kệ, giá treo áo, chum nước.
+- Tiêu chí 4 (diễn): nhiều cảnh hội thoại đứng yên — cần thêm cử chỉ theo thoại (gật, chỉ tay, quay đi) ở lớp hành động.
+
+## Mac chấm (điền sau khi render nháp mới)
+| Tập | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | Ghi chú |
+|---|---|---|---|---|---|---|---|---|---|---|

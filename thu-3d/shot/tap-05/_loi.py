@@ -22,3 +22,4 @@ def sua_loi(S):
     s['cham'] = [[0.7, 1.8, 0.5]]
     s.setdefault('am', {}).setdefault('sfx', []).extend([['vut', 0.7, 0.4, 1.1], ['cop', 1.8, 0.5]])
     lay(S, 's04b')['may'] = [dict(t=0, vi=[4.4, 1.1, -1.9], nhin=[0.8, 1.0, 0.2], fov=36, den=dict(vi=[3.7, 1.1, -1.5]))]  # hổ có xương to hơn hổ khối → lùi máy
+    lay(S, 's02')['may'] = [dict(t=0, vi=[1.2, 0.85, -3.4], nhin=[-1.1, 0.8, -2.7], fov=30)]  # hổ rình nhìn nghiêng qua bụi (mặt thẳng của mẫu sói-hổ trông như chó)

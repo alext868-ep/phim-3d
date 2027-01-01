@@ -14,6 +14,9 @@ Cách làm mỗi nhân vật: VRoid Studio, theo tờ mẫu trong `nhan-vat/*.jp
 - Bản mới thay bản cũ thì xoá bản cũ (giọng, shot, ảnh thử), không để rác.
 - Sắp tới máy chủ sẽ LÀM SẠCH LỊCH SỬ git một lần (xoá video/ tệp nặng cũ khỏi lịch sử, đẩy đè). Khi Mac xong việc đang dở: commit + push hết, tạo tệp `xuat/MAC-SAN-SANG-DON.txt`, push, rồi DỪNG git tới khi thấy trên GitHub có tệp `xuat/DA-DON-LICH-SU.txt`; khi đó chạy `git fetch && git reset --hard origin/main` (đã push hết nên không mất gì) rồi làm tiếp.
 
+## 🎨 TỰ REVIEW THẨM MỸ (chủ dự án yêu cầu 02/01/2027)
+Trước khi render BẢN NÉT, chấm bản nháp theo bảng "Tiêu chí review thẩm mỹ" trong `.claude/skills/phim-3d/SKILL.md` (9 tiêu chí × 1–5 điểm, xem tờ ảnh tổng 1 khung/10 s). Ghi điểm vào `xuat/REVIEW-THAM-MY.md` (mục "Mac chấm"). **Chưa đạt ≥ 3 ở MỌI tiêu chí thì KHÔNG render bản nét** — ghi shot + lỗi cho máy chủ sửa, hoặc tự sửa theo lớp `_mac.py` rồi render nháp lại.
+
 ## 🔁 RENDER KÈM TỰ REVIEW + TỰ SỬA (chủ dự án yêu cầu 01/01/2027)
 Mac không chỉ render rồi báo lỗi: trong lúc render phải xem lại từng đoạn (trích khung/ xem nhanh). Đoạn nào lỗi hoặc chưa ổn (khung trống, xuyên người, lơ lửng, mặt cháy sáng, phụ đề dài, vải áo cứng, tóc xuyên, sai thứ tự, góc quay vô nghĩa…) thì TỰ SỬA luôn trong shot/engine (thu-3d/shot/tap-NN/, thu-3d/engine/, thu-3d/*.mjs|html) → render lại đúng shot đó (--chi sXX) → review lại → đến khi ổn mới ghép và push.
 - Tập đang có tệp khoá của Mac (xuat/dang-render-tap-NN.txt) thì Mac được sửa shot của tập đó; máy chủ không đụng tập đang khoá.

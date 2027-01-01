@@ -1,5 +1,6 @@
 // HieuUng + đạo cụ: phi kiếm, vệt sáng, lá bay, bụi nắng, khói tẩu; sách, tẩu tre, bát, đũa, tay nải, chén
 import { THREE, V, V3, clamp, lerp, sm, lin, eIn, eOut, hash, toon, addOutline, mesh, box, woodTex, deg } from './core.js';
+import { laThu } from './chatlieu.js';
 import { khoi } from './boicanh.js';
 
 export const MAU = { lam: [0.3, 0.65, 1.0], lam2: [0.6, 0.9, 1.0], vang: [1.0, 0.78, 0.3], vang2: [1.0, 0.95, 0.7], trang: [1, 1, 1], tim: [0.45, 0.2, 0.7], tim2: [0.75, 0.55, 1.0], xam: [0.8, 0.82, 0.86], xam2: [1, 1, 1] };
@@ -81,7 +82,7 @@ export function doVat(ten) {
   else if (ten === 'hat-chau-do') { mesh(new THREE.SphereGeometry(0.045, 16, 12), toon(0x8a1a12), g, [0, 0, 0], { outline: 0.004 }); }
   else if (ten === 'chim-chet') { mesh(new THREE.SphereGeometry(0.1, 10, 8), toon(0x4a4038), g, [0, 0.05, 0], { scale: [1.4, 0.7, 1] }); mesh(new THREE.ConeGeometry(0.02, 0.06, 5), toon(0xc0a040), g, [0.15, 0.06, 0], { rot: [0, 0, -1.57] }); mesh(new THREE.BoxGeometry(0.3, 0.01, 0.1), toon(0x3a3028), g, [-0.05, 0.08, 0.08], { rot: [0.3, 0.3, 0] }); }
   else if (ten === 'but') { mesh(new THREE.CylinderGeometry(0.006, 0.004, 0.2, 6), toon(0x6a4a2a), g, [0, 0.08, 0]); mesh(new THREE.ConeGeometry(0.008, 0.03, 6), toon(0x1a1a1a), g, [0, -0.03, 0], { rot: [Math.PI, 0, 0] }); }
-  else if (ten === 'thu') { box(g, 0.16, 0.004, 0.11, toon(0xf0e6cc), [0, 0, 0], { outline: 0.002 }); }
+  else if (ten === 'thu') { laThu(g, [0, 0, 0], 0.17); }
   else if (ten === 'tinh-thiet') { mesh(new THREE.DodecahedronGeometry(0.05), new THREE.MeshToonMaterial({ color: 0x1a2a3a, emissive: 0x2050a0, emissiveIntensity: 0.4 }), g, [0, 0, 0], { outline: 0.003 }); }
   else if (ten === 'bat-thuoc') { mesh(new THREE.SphereGeometry(0.06, 14, 8, 0, 6.3, Math.PI / 2, Math.PI / 2), toon(0xd8ccb4), g, [0, 0, 0], { outline: 0.004 }); mesh(new THREE.CircleGeometry(0.055, 14), toon(0x4a2a14), g, [0, -0.01, 0], { rot: [-Math.PI / 2, 0, 0] }); }
   else if (ten === 'khoai') { mesh(new THREE.CapsuleGeometry(0.025, 0.06, 4, 8), toon(0x8a4a3a), g, [0, 0, 0], { rot: [0, 0, 1.4], outline: 0.003 }); }

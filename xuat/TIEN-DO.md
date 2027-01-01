@@ -24,6 +24,16 @@ Engine mới: quay chậm theo đoạn (`cham`), khung va chạm (`hk.va` → ch
 - Tay áo: mẫu không có xương lắc → Mac thu gọn tay áo (VIEC-MAC.md mục Vải áo).
 - Kiểm tra tự động khi nạp shot (`engine/kiemtra.js`): tấm phẳng sát đất có polygonOffset (hết nhấp nháy); dò mặt đất dưới chân → bù nhân vật chìm/ lơ lửng (thềm, bậc); nhân vật đứng yên lọt vào bàn/ ghế/ chum/ cột → đẩy ra; quần chúng không đặt vào đồ vật. Mỗi lần bù in `KIEM …` — `dung_tap.mjs` gom vào `thu-3d/kiem/tap-NN.txt` → **Mac commit kèm thư mục kiem/** để máy chủ sửa tận gốc trong shot.
 
+## Sửa thẩm mỹ (review đạo diễn 02/01/2027) — Mac render NHÁP lại rồi chấm theo bảng thẩm mỹ
+Chi tiết điểm + lý do: `xuat/REVIEW-THAM-MY.md`. Engine mới: hang đá lồi lõm có vân/ nhũ đá/ tia sáng lọt miệng hang/ xương thật; đáy vực đá rêu + lá mục + dương xỉ; vách bậc đá có vân, mây không còn cháy trắng; hoàng hôn bớt đỏ rực; lá thư có chữ + nếp gấp; sân Kiếm Linh Các có đá, lối lát, hàng rào.
+```bash
+node dung_tap.mjs tap-03 --lai --w 854 --h 480                     # gần cả tập (bậc đá, hoàng hôn, Kiếm Linh Các)
+node dung_tap.mjs tap-05 --chi s02,s17,s17b,s27,s28,s29,s30,s31,s32,s32b,s33,s34,s35,s35b,s36,s37,s38,s39,s40,s41,s41b,s42,s43,s43b,s44,s44b,s45,s45b,s46,s47,s47b,s48,s49 --lai --w 854 --h 480 --ghep
+node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s14,s15,s16,s17,s18,s19,s20,s21,s21b,s22,s23,s24,s26,s27,s28,s29,s44 --lai --w 854 --h 480 --ghep
+node dung_tap.mjs tap-04 --chi s55 --lai --w 854 --h 480 --ghep
+```
+Tập 1, 2 đạt ≥ 3 (không bắt buộc render lại vì thẩm mỹ). Chấm lại → đạt ≥ 3 mọi tiêu chí mới render nét.
+
 ## Thú có xương (01/01/2027) — Mac render NHÁP 480p các shot có thú trước, duyệt xong mới render nét
 Bạch hổ (GLB, lông trắng sọc đen, rình/ gầm có sóng âm/ vồ có bụi đáp/ vuốt bổ/ đuổi, mắt đỏ, khí trắng), ngựa kéo xe (đi/ chạy/ đứng/ giật mình theo tốc độ xe, phì hơi khi đứng), chim bay bị hút xoáy vào vách (Tập 5 s32b), gà mổ thóc sân nhà (Tập 1 s13a, s21a). Nguồn + giấy phép: `thu-3d/GIAY-PHEP.md` (Quaternius CC0; diều hâu Sherkiz CC BY 3.0 — thẻ ghi công tự thêm).
 ```bash
