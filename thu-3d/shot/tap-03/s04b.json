@@ -1,0 +1,71 @@
+{
+ "dai": 6.0,
+ "boicanh": "bac-da",
+ "gio": "trua",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "leo",
+     "tu": [
+      10.8,
+      0.0,
+      4.61
+     ],
+     "den": [
+      11.6,
+      0.0,
+      4.81
+     ],
+     "t0": 0,
+     "t1": 6.0,
+     "bac": 0.2,
+     "met": 1
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.3,
+      "angry": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -40,
+    "xa": 0.9
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "at": 0.5,
+   "nghi": true,
+   "text": "Cha bảo không được thì cứ về… nhưng mình đã hứa với cha rồi."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.12
+   ]
+  ]
+ },
+ "ma": "s04b"
+}

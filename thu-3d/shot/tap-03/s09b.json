@@ -1,0 +1,88 @@
+{
+ "dai": 7.0,
+ "boicanh": "bac-da",
+ "gio": "dem",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      21.0,
+      8.66,
+      0.3
+     ],
+     "huong": -160,
+     "tay": "om-sach",
+     "p": {
+      "spine": [
+       0.5,
+       0,
+       0
+      ],
+      "head": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.5,
+      "blink": 0.5
+     }
+    ],
+    [
+     3.5,
+     {
+      "blink": 1
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    19.0,
+    9.6,
+    3.0
+   ],
+   "nhin": [
+    21.0,
+    8.6,
+    0.2
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "at": 0.6,
+   "nghi": true,
+   "text": "Lạnh quá… chợp mắt một chút thôi… một chút thôi."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.15
+   ],
+   [
+    "de",
+    0.06
+   ]
+  ],
+  "nhac": "buon",
+  "nhac_to": 0.3
+ },
+ "ma": "s09b"
+}

@@ -1,0 +1,74 @@
+{
+ "dai": 6.0,
+ "boicanh": "bac-da",
+ "gio": "trua",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      15.5,
+      0.2
+     ],
+     "cao": 6.41,
+     "huong": -160
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      0,
+      2
+     ]
+    ],
+    [
+     2.5,
+     [
+      40,
+      17,
+      0
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    13.5,
+    7.5,
+    3.5
+   ],
+   "nhin": [
+    15.5,
+    6.5,
+    0
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.4,
+   "text": "Nửa ngày trôi qua. Ngoái lại — mới leo chưa tới một phần mười. Ngước lên — đỉnh núi vẫn mờ trong mây."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.12
+   ]
+  ]
+ },
+ "ma": "s07b"
+}

@@ -1,0 +1,64 @@
+{
+ "dai": 5.0,
+ "boicanh": "bac-da",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "leo",
+     "tu": [
+      18,
+      0.0,
+      7.41
+     ],
+     "den": [
+      19.5,
+      0.0,
+      8.01
+     ],
+     "t0": 0,
+     "t1": 5.0,
+     "bac": 0.2,
+     "met": 1,
+     "chuky": 1.6
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    12,
+    14,
+    16
+   ],
+   "nhin": [
+    20,
+    8,
+    0
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.3,
+   "text": "Mặt trời lên cao… rồi ngả dần về tây."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.12
+   ]
+  ],
+  "nhac": "huyen",
+  "nhac_to": 0.3
+ },
+ "ma": "s07c"
+}

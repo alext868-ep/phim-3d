@@ -1,0 +1,89 @@
+{
+ "dai": 9.0,
+ "boicanh": "bac-da",
+ "gio": "sang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-rach",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      47.6,
+      2.6
+     ],
+     "huong": 60,
+     "cao": 17.6
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ndt"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.3
+     }
+    ]
+   ]
+  },
+  "ndt": {
+   "ma": "nu-de-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      48.6,
+      3.2
+     ],
+     "huong": -120,
+     "tay": "sau",
+     "cao": 17.6
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "neutral": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    46.2,
+    18.7,
+    4.6
+   ],
+   "nhin": [
+    48.1,
+    18.3,
+    2.9
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.3,
+   "text": "Sư tỷ… con có được ở lại không ạ?"
+  },
+  {
+   "vai": "nu",
+   "nv": "ndt",
+   "text": "Ba ngày nữa tới Kiếm Linh Các. Trong đó có kiếm linh — kiếm linh chịu ai, người đó ở lại. Không chịu… thì về."
+  }
+ ],
+ "ma": "s27c"
+}

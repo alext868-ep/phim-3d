@@ -1,0 +1,80 @@
+{
+ "dai": 6.0,
+ "boicanh": "bac-da",
+ "gio": "sang-suong",
+ "nv": {
+  "d1": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      40.5,
+      0.5
+     ],
+     "cao": 16.41,
+     "huong": -100,
+     "p": {
+      "spine": [
+       0.7,
+       0,
+       0
+      ],
+      "handR": [
+       -0.05,
+       0.55,
+       0.4
+      ],
+      "fingR": "cam",
+      "drop": 0.2
+     }
+    }
+   ],
+   "cam": [
+    [
+     "bat-thuoc",
+     "rightHand"
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-rach",
+   "hd": [
+    {
+     "hd": "nam-ngat",
+     "t0": -2,
+     "vi": [
+      39.8,
+      0
+     ],
+     "cao": 16.21,
+     "huong": 90
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    39.0,
+    17.0,
+    1.8
+   ],
+   "nhin": [
+    40.0,
+    16.2,
+    0.2
+   ],
+   "fov": 36
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.4,
+   "text": "Những người cố tới cuối được đưa lên đỉnh, đổ cho một bát thuốc tiên. Vết thương thịt da — lành nhanh lạ thường."
+  }
+ ],
+ "ma": "s25b"
+}

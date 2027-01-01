@@ -1,0 +1,89 @@
+{
+ "dai": 6.0,
+ "boicanh": "bac-da",
+ "gio": "hoang-hon",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-rach",
+   "hd": [
+    {
+     "hd": "bo",
+     "tu": [
+      27.0,
+      0.0,
+      11.01
+     ],
+     "den": [
+      27.4,
+      0.0,
+      11.21
+     ],
+     "t0": 0,
+     "t1": 6.0,
+     "met": true
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5,
+    "sad": 0.4
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "vet-mau",
+   "a": [
+    25,
+    0
+   ],
+   "b": [
+    27.1,
+    0
+   ],
+   "n": 8
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -50,
+    "xa": 1.0,
+    "cao": 0.1
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vt",
+   "at": 0.4,
+   "vong": true,
+   "to": 0.7,
+   "text": "…mày không có cái số đó đâu."
+  },
+  {
+   "vai": "vl",
+   "at": 3.2,
+   "nghi": true,
+   "text": "Ta… không tin."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "tim",
+    0,
+    0.4,
+    6
+   ]
+  ]
+ },
+ "ma": "s17b"
+}

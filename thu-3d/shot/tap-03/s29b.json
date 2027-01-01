@@ -1,0 +1,89 @@
+{
+ "dai": 7.0,
+ "boicanh": "kiem-linh-cac",
+ "gio": "may-xam",
+ "nv": {
+  "klc": {
+   "ma": "thanh-nien-kiem-linh-cac",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.4,
+      -1.8
+     ],
+     "huong": -60,
+     "tay": "sau"
+    },
+    {
+     "hd": "tu-the",
+     "t0": 2.0,
+     "vi": [
+      1.4,
+      -1.8
+     ],
+     "huong": -60,
+     "p": {
+      "handR": [
+       -0.4,
+       1.2,
+       0.35
+      ],
+      "fingR": "sword",
+      "elbowR": [
+       -0.6,
+       -0.4,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "neutral": 1
+   },
+   "nhin": [
+    [
+     0,
+     [
+      -6,
+      1.2,
+      -1
+     ]
+    ],
+    [
+     2.0,
+     [
+      6,
+      1.2,
+      0
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.8,
+    1.4,
+    1.6
+   ],
+   "nhin": [
+    2.5,
+    1.2,
+    -1.0
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "nv": "klc",
+   "at": 0.3,
+   "text": "Trong nhà có kiếm linh. Kẻ có duyên, kiếm linh cho bước vào. Không có duyên — một bước cũng đừng hòng."
+  }
+ ],
+ "ma": "s29b"
+}

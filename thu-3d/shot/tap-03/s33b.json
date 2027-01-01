@@ -1,0 +1,90 @@
+{
+ "dai": 6.0,
+ "boicanh": "kiem-linh-cac",
+ "gio": "may-xam",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.5,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      2.5,
+      0,
+      0.6
+     ]
+    ],
+    [
+     2.0,
+     [
+      5.9,
+      1.2,
+      0
+     ]
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     0,
+     {
+      "surprised": 0.7
+     }
+    ],
+    [
+     2.6,
+     {
+      "happy": 0.4,
+      "surprised": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 10,
+    "xa": 0.8
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "at": 0.5,
+   "nghi": true,
+   "text": "Mình… bước qua được? Năm trượng… mình qua được rồi!"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "tim",
+    0,
+    0.4,
+    6
+   ]
+  ]
+ },
+ "ma": "s33b"
+}

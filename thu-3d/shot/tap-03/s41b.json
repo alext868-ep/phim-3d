@@ -1,0 +1,77 @@
+{
+ "dai": 7.0,
+ "boicanh": "bac-da",
+ "gio": "hoang-hon",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      50.0,
+      18.020000000000003,
+      6.8
+     ],
+     "huong": 0,
+     "tay": "om-sach",
+     "p": {
+      "spine": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      50,
+      10,
+      40
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    49.0,
+    18.7,
+    4.5
+   ],
+   "nhin": [
+    50.6,
+    18.2,
+    7.5
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "at": 0.6,
+   "nghi": true,
+   "text": "Về nhà… biết nhìn mặt cha mẹ thế nào đây? Cả họ… sẽ cười vào mặt cha."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.15
+   ]
+  ],
+  "nhac": "buon",
+  "nhac_to": 0.35
+ },
+ "ma": "s41b"
+}

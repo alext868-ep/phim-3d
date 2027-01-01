@@ -1,0 +1,63 @@
+{
+ "dai": 7.0,
+ "boicanh": "bac-da",
+ "gio": "sang",
+ "nv": {
+  "ndt": {
+   "ma": "nu-de-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      48.6,
+      3.2
+     ],
+     "huong": 90,
+     "tay": "sau",
+     "cao": 17.6
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      60,
+      20,
+      3
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ndt",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 1.0
+   },
+   "nhin": {
+    "nv": "ndt",
+    "bo": "dau"
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.4,
+   "text": "Cô từng qua chính kỳ thi này nhờ có gốc võ… gần mười năm rồi, vẫn chỉ là ký danh đệ tử."
+  }
+ ],
+ "am": {
+  "nhac": "buon",
+  "nhac_to": 0.3
+ },
+ "ma": "s27d"
+}

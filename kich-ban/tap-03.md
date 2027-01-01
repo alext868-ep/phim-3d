@@ -216,3 +216,24 @@ Bậc leo **từ trái-dưới lên phải-trên**. Máy đặt bên **vách** n
 ---
 **Tổng ≈ 128 s + khoảng thở giọng đọc → ~2'20"–2'30".** Máy chuyển động: 0 chuyển động máy thật — chỉ rung va chạm S03-03, S03-38. **42/42 shot máy yên**: cả tập đứng yên để người xem "leo cùng" VL; nhịp đến từ cắt cỡ cảnh và ánh sáng đổi giờ.
 **Nhân vật cần:** vuong-lam-15t, vuong-lam-15t-rach, tam-su-huynh, trung-nien-mat-vang, nu-de-tu, thanh-nien-kiem-linh-cac, thi-sinh (×11), de-tu-hnp (×3). **Bối cảnh:** B15 (4 giờ khác nhau), B16, B17, B12 (nhá). **Hiệu ứng mới:** ô quang chộp người, truyền âm vang rung mây, lực vô hình đẩy lùi (nhẹ / khổng lồ), kiếm loé lam đồng loạt, vệt máu trên bậc, hình mờ ký ức tan như khói. **Hành động mới:** leo bậc 3 mức mệt, bò bằng tay, trượt chân rơi, ngất, bị hất văng lăn.
+
+## BẢN DÀI 5–6 PHÚT — shot bổ sung (bộ sinh `thu-3d/shot/tap-03/_them.py`)
+| Shot (sau) | s | Nội dung |
+|---|---|---|
+| S01b (S01) | 6.5 | toàn cảnh bậc đá, DẪN giới thiệu bậc đá Hằng Nhạc (vách núi – vực mây) |
+| S04b (S04) | 6 | VL nghĩ: "Cha bảo không được thì về… nhưng mình đã hứa với cha." |
+| S06b (S06) | 6 | thí sinh khoẻ vượt lên chế giễu VL |
+| S07b/c (S07) | 6+5 | VL ngồi nghỉ, nửa ngày chưa tới 1/10; thời gian trôi (nắng ngả tây) |
+| S09b/c (S09) | 7+6 | **đêm thứ nhất ngủ co ro trên bậc đá**; sáng ngày hai gượng đứng dậy leo tiếp |
+| S11b (S11) | 7 | một thí sinh hô "bỏ cuộc", đệ tử đạp kiếm quang tới đưa đi — DẪN: 25 người bỏ cuộc (truyện) |
+| S17b (S17) | 6 | VL bò, lời Vương Trác vọng lại — "Ta… không tin." |
+| S22b (S22) | 5 | VL sững người khi nghe "Hết giờ" (cảnh thở) |
+| S25b (S25) | 6 | đệ tử đổ thuốc cho người ngất (truyện) — DẪN |
+| S27b/c/d (S27) | 7+9+7 | **VL tỉnh trên đỉnh; nữ đệ tử** giải thích Kiếm Linh Các, kiếm linh chọn người; DẪN về quá khứ của cô (truyện) |
+| S29b (S29) | 7 | thanh niên Kiếm Linh Các giải thích luật "có duyên mới bước vào" |
+| S31b (S31) | 7 | **một thiếu nữ vào được 2 trượng** rồi bị đẩy lùi (truyện) |
+| S40b (S40) | 7 | VL lủi thủi rời sân — DẪN: ba lần thử đều trượt |
+| S41b (S41) | 7 | chiều, VL ngồi một mình mép núi: "Về nhà… biết nhìn mặt cha mẹ thế nào?" |
+| S33b (S33) | 6 | VL ngỡ ngàng: "Năm trượng… mình qua được rồi!" |
+| S37b (S37) | 5 | cả hàng thí sinh nín thở nhìn VL |
+| S39b (S39) | 6 | thí sinh xì xào chế giễu sau khi VL bị hất văng |
