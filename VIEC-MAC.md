@@ -28,7 +28,8 @@ Không tạo từ đầu mỗi nhân vật. Làm một lần bộ MẪU GỐC, s
 
 ## Chương 2–10
 Mô tả chi tiết từng nhân vật: `kich-ban/nhan-vat-c1-10.md` (truyện tả ít → phần lớn là thiết kế riêng, giữ đúng chỗ truyện có tả). Chưa có tờ mẫu ảnh: làm thẳng theo mô tả. Sắp theo thứ tự xuất hiện (tập đầu tiên ghi trong ngoặc).
-- [ ] tam-to — (Tập 1, 4) Tam tổ thúc ~75 tuổi, bậc cao nhất họ Vương, tóc bạc trắng búi gọn trâm gỗ, râu bạc dài tới ngực, lưng hơi còng, chống gậy gỗ đầu rồng, áo dài nâu sẫm + áo khoác xám tro — tự thiết kế
+- [x] tam-to — (Tập 1, 4) Tam tổ thúc ~75 tuổi, bậc cao nhất họ Vương, tóc bạc trắng búi gọn trâm gỗ, râu bạc dài tới ngực, lưng hơi còng, chống gậy gỗ đầu rồng, áo dài nâu sẫm + áo khoác xám tro — tự thiết kế → `tam-to.vrm`/`.vroid`/`-xem.jpg`
+  - Ghi chú Mac (tam-to): gậy đầu rồng không nằm trong .vrm, cần làm đạo cụ three.js gắn vào xương tay (rightHand); dáng còng chỉnh bằng tư thế xương sống.
 - [ ] vuong-hao — (Tập 2) Vương Hạo 15 tuổi, con chú Ba, da ngăm, mặt tròn "đầu hổ", mắt to láu lỉnh, lông mày rậm, tóc ngắn búi củ tỏi trên đỉnh buộc dây đỏ, áo vải vàng đất cộc tay + quần nâu, bụng áo độn phồng (giấu hộp ngọc) — tự thiết kế
 - [ ] truong-su-huynh — (Tập 2) Trương sư huynh (đệ tử Hằng Nhạc Phái họ Trương) ~22 tuổi, mặt lạnh góc cạnh, mày sắc, mắt hẹp sáng, tóc đen dài buộc cao đuôi ngựa + quan ngọc trắng nhỏ, áo đệ tử Hằng Nhạc trắng tay rộng viền xanh lam, đai lam, kiếm đeo lưng — tự thiết kế (mẫu áo đệ tử dùng chung)
 - [ ] tam-su-huynh — (Tập 2) Tam sư huynh (người chủ trì tuyển chọn) ~45 tuổi, "tiên phong đạo cốt", mặt dài lạnh, râu ba chòm đen gọn, tóc búi cao cài trâm ngọc đen, áo bào ĐEN tay rộng viền bạc, đai bạc — tự thiết kế
