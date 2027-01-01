@@ -33,3 +33,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 (Mac ghi 1 dòng mỗi tập render xong ở đây.)
 - tap-04: xong 01/01/2027 20:56, 6'04", 58MB, 1080p. Đã gồm 7 shot rà soát.
 - tap-06: xong 01/01/2027 21:03, 5'30", 69MB, 1080p. Cần máy chủ xem lại (không phải lỗi render, CPU và GPU ra giống nhau): da mặt cháy trắng do đèn ở s05–s09, s31–s33, s45–s47; s52 tay áo hở, cổ tay rời; s12, s25, s48 giữa shot gần như trống hình.
+- tap-01: xong 01/01/2027 21:09, 5'13", 88MB, 1080p. Xem lại nếu rảnh: s05b đuôi tóc xuyên qua cổ; s10c quá cận, chỉ thấy má.
