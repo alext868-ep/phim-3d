@@ -336,7 +336,7 @@ export function tuThe(nv, d, t, ctx) {
   } else nv._lookTgt = null;
   // biểu cảm theo mốc
   const ex = { ...(p.expr || {}) };
-  for (const [tt, e] of (d.bieucam || [])) { const k = seg(t, tt, tt + 0.3); if (k > 0) for (const key of Object.keys(e)) ex[key] = lerp(ex[key] || 0, e[key], k); }
+  let daNham = false; for (const [tt, e] of (d.bieucam || [])) { const k = seg(t, tt, tt + (daNham && e.blink == null ? 0.12 : 0.3)); if (k > 0) { for (const key of Object.keys(e)) ex[key] = lerp(ex[key] || 0, e[key], k); if (daNham && e.blink == null) ex.blink = lerp(ex.blink || 0, 0, k); } if (e.blink != null) daNham = e.blink > 0.3; } // mốc trước nhắm mắt, mốc sau không nhắc tới → mở mắt lại (trước đây nhắm luôn tới hết cảnh)
   if (d.bieucam_co) Object.assign(ex, d.bieucam_co);
   // nhép miệng
   const m = ctx.mieng?.(nv.id, t) || 0;

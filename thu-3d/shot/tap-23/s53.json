@@ -1,19 +1,19 @@
 {
  "dai": 3.0,
- "boicanh": "dinh-nui",
+ "boicanh": "thuong-tung",
  "gio": "trang-dem",
  "may": [
   {
    "t": 0,
    "vi": [
-    0,
-    2.0,
-    4
+    -36,
+    7.5,
+    21
    ],
    "nhin": [
-    20,
-    6,
-    -30
+    -14,
+    2.5,
+    0
    ],
    "fov": 50
   }
@@ -25,5 +25,8 @@
    "at": 0.3
   }
  ],
- "ma": "s53"
+ "ma": "s53",
+ "bc": {
+  "cau": true
+ }
 }

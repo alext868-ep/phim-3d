@@ -253,3 +253,7 @@ s37c: khung trống (không thấy nhân vật nào) t=0.5
 s37c: khung trống (không thấy nhân vật nào) t=1.0
 s37c: khung trống (không thấy nhân vật nào) t=1.5
 s37c: máy mốc 1 bị vật chắn → tiến qua  (vl, t=1.7)
+s01c: khung trống (không thấy nhân vật nào) t=0.0
+s01c: khung trống (không thấy nhân vật nào) t=0.5
+s01c: khung trống (không thấy nhân vật nào) t=1.0
+s01: tay gay che mặt t=2.5 → engine hạ tay (sửa shot cho gọn)

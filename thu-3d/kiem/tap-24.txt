@@ -1,0 +1,32 @@
+s08: qc8 chìm 0.30m → bù
+s10: qc6 chìm 0.30m → bù
+s10: máy quay nằm trong khối (-5.0,8.4)…(-2.6,10.1) t=0.0
+s10: máy quay nằm trong khối (-5.0,8.4)…(-2.6,10.1) t=0.5
+s10: máy quay nằm trong khối (-5.0,8.4)…(-2.6,10.1) t=1.0
+s10: máy quay nằm trong khối (-5.0,8.4)…(-2.6,10.1) t=1.5
+s10: máy quay nằm trong khối (-5.0,8.4)…(-2.6,10.1) t=2.0
+s10: máy quay nằm trong khối (-5.0,8.4)…(-2.6,10.1) t=2.5
+s10: máy quay nằm trong khối (-5.0,8.4)…(-2.6,10.1) t=3.0
+s10: máy quay nằm trong khối (-5.0,8.4)…(-2.6,10.1) t=3.5
+s10: máy quay nằm trong khối (-5.0,8.4)…(-2.6,10.1) t=4.0
+s10: máy quay nằm trong khối (-5.0,8.4)…(-2.6,10.1) t=4.5
+s14: máy mốc 0 bị vật chắn → tiến qua  (cm, t=0.0)
+s14: máy quay nằm trong khối (-10.1,2.6)…(-8.3,5.1) t=0.0
+s14: máy quay nằm trong khối (-10.1,2.6)…(-8.3,5.1) t=0.5
+s14: máy quay nằm trong khối (-10.1,2.6)…(-8.3,5.1) t=1.0
+s14: máy quay nằm trong khối (-10.1,2.6)…(-8.3,5.1) t=1.5
+s14: máy quay nằm trong khối (-10.1,2.6)…(-8.3,5.1) t=2.0
+s14: máy quay nằm trong khối (-10.1,2.6)…(-8.3,5.1) t=2.5
+s14: máy quay nằm trong khối (-10.1,2.6)…(-8.3,5.1) t=3.0
+s14: máy quay nằm trong khối (-10.1,2.6)…(-8.3,5.1) t=3.5
+s14: máy quay nằm trong khối (-10.1,2.6)…(-8.3,5.1) t=4.0
+s14: máy quay nằm trong khối (-10.1,2.6)…(-8.3,5.1) t=4.5
+s16: người đang nói (ad) mất đầu khỏi khung t=4.5
+s16: người đang nói (ad) mất đầu khỏi khung t=5.0
+s16: người đang nói (ad) mất đầu khỏi khung t=5.5
+s16: người đang nói (ad) mất đầu khỏi khung t=6.0
+s15: qc2 chìm 0.30m → bù; qc4 chìm 0.30m → bù
+s22: qc0 chìm 0.30m → bù
+s24: người đang nói (lp) mất đầu khỏi khung t=3.0
+s24: người đang nói (lp) mất đầu khỏi khung t=3.5
+s24: người đang nói (lp) mất đầu khỏi khung t=4.0
