@@ -157,6 +157,17 @@ Mô tả chi tiết: `kich-ban/nhan-vat-c11-50.md`. Sắp theo thứ tự xuất
 - Quần chúng Tập 21–25: đôi nam nữ nội môn (dùng de-tu-hnp + nu-de-tu), "họ Triệu" mua kiếm (de-tu-hnp đổi mặt) — **không cần tệp mới**.
 - Không làm bằng VRoid (phim-3d lo): Tý Ngọ kim tiền kiếm (xâu tiền đồng ánh lam), phích lịch đạn (quả cầu đen), tín vật Hợp Hoan Tông, **đoá sen kiếm khí**, **thuỷ mạc**, **bàn tay tử mang**, 6 quả cầu vàng, **huyết long + lá bùa linh bảo**, **trường hồng đen** bẻ kiếm, tám khối bạch ngọc.
 
+## Chương 51–70 (đọc sẵn — kịch bản tập sẽ viết khi khâu shot bắt kịp)
+Mô tả: `truyen/tom-tat-chuong-51-70.md`. (Bản Khởi Điểm hiện hành gộp chương 52–61 và 64–70 thành chương rút gọn.)
+- [ ] phac-nam-tu — **Phác Nam Tử** — thuỷ tổ Nguyên Anh Huyền Đạo Tông: thân hình **cao lớn**, **mặt rộng tai to**, uy nghiêm, mày rậm xếch, râu đen dài, **đạo bào đen tím** thêu mây lửa, hồ lô đỏ tía bên hông — từ mẫu `mau-nam-trung-nien` (to cao hơn, 1,95 m)
+- [ ] luu-van-cu — **Lưu Văn Cử** — Kết Đan sư tổ Hằng Nhạc: **tóc hạc mặt trẻ** (tóc bạc trắng, da hồng hào không nếp nhăn), **mắt sáng quắc**, râu bạc ngắn, **đạo bào trắng viền lam** như đệ tử Hằng Nhạc nhưng sang — từ mẫu `mau-nam-gia` (mặt trẻ lại)
+- [ ] lao-phu-nhan-ket-dan — **lão phụ nhân Kết Đan** của Hằng Nhạc: ~80 trông, **mặt đầy nếp nhăn, âm trầm, cương trực**, tóc bạc búi chặt trâm đen, **áo bào xám đen** tay rộng, chống gậy trúc — từ mẫu `mau-nu-trung-nien` (già đi)
+- [ ] tieu-luc — **Tiểu Lục** — học trò của cha VL (bạn chơi hồi nhỏ của VL), ~20, mặt tròn hiền, tay chai, **áo vải nâu + tạp dề thợ mộc**, khăn buộc đầu — biến thể từ `dan-lang-1`
+- [ ] cha-gia — Cha sau 5 năm: **tóc bạc nhiều hơn, nếp nhăn dày**, lưng hơi còng, áo nâu sạch (nhà khá giả hơn) — biến thể từ `cha`
+- [ ] me-gia — Mẹ sau 5 năm: **dung nhan già đi**, tóc điểm bạc, áo xanh nhạt mới — biến thể từ `me`
+- [ ] vuong-hao-mat-tu-vi — Vương Hạo sau khi mất tu vi: **mặt trắng bệch, tiều tuỵ, mắt trũng**, người như có **vẻ chiều tà u ám**, áo vải thường dân nâu — biến thể từ `vuong-hao-20t`
+- Không làm bằng VRoid (phim-3d lo): **mãng xà đen** của Chu Bằng (gặp gió lớn thành mãng xà ngút trời), **núi đen** của Phác Nam Tử (hoá núi khổng lồ, bọc lửa đỏ sẫm từ hồ lô), màn sáng **Vô Hình Hoá Hư Đại Trận**, rồng tím bị thu phục.
+
 ## Ghi chú từ phim-3d (01/01/2027)
 - [x] (Mac đã xuất lại, giấy phép mới: thương mại doanh nghiệp + cho sửa/phân phối lại + ai cũng dùng được) vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.
 
