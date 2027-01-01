@@ -37,7 +37,7 @@ Mô tả chi tiết từng nhân vật: `kich-ban/nhan-vat-c1-10.md` (truyện t
 - [x] tam-su-huynh — (Tập 2) Tam sư huynh (người chủ trì tuyển chọn) ~45 tuổi, "tiên phong đạo cốt", mặt dài lạnh, râu ba chòm đen gọn, tóc búi cao cài trâm ngọc đen, áo bào ĐEN tay rộng viền bạc, đai bạc — tự thiết kế → `tam-su-huynh.vrm`/`.vroid`/`-xem.jpg`
 - [x] thieu-nu-linh-can — (Tập 2) thiếu nữ 15 tuổi đạt linh căn, thanh tú, mắt to sáng, tóc đen hai búi nhỏ + tóc xoã lưng, dây buộc hồng, áo vải hồng phấn + váy trắng — tự thiết kế → `thieu-nu-linh-can.vrm`/`.vroid`/`-xem.jpg`
 - [ ] thi-sinh — (Tập 2–3) thí sinh quần chúng: dùng luôn dan-lang (KHÔNG cần làm thêm — máy chủ đổi màu) — tự thiết kế
-- [ ] de-tu-hnp — (Tập 2–6) 1 đệ tử Hằng Nhạc quần chúng (nam), áo trắng viền lam như truong-su-huynh — chỉ 1 mẫu, máy chủ nhân bản — biến thể từ truong-su-huynh
+- [x] de-tu-hnp — (Tập 2–6) 1 đệ tử Hằng Nhạc quần chúng (nam), áo trắng viền lam như truong-su-huynh — chỉ 1 mẫu, máy chủ nhân bản — biến thể từ truong-su-huynh → `de-tu-hnp.vrm`/`.vroid`/`-xem.jpg`
 - [ ] trung-nien-mat-vang — (Tập 3) người trung niên mặt vàng như sáp ~50 tuổi, gầy, mắt buồn thương cảm, râu thưa, tóc búi lỏng dây vải, áo bào xám tro giản dị tay rộng — tự thiết kế
 - [ ] nu-de-tu — (Tập 3) nữ đệ tử Hằng Nhạc ~25 tuổi (ký danh lâu năm, gốc võ), mặt lạnh rắn rỏi, tóc buộc cao gọn, áo trắng viền lam bó tay kiểu võ, xà cạp — biến thể từ de-tu-hnp
 - [ ] thanh-nien-kiem-linh-cac — (Tập 3) thanh niên áo trắng coi Kiếm Linh Các ~24 tuổi, mặt trắng nhợt, mắt khinh người, tóc xoã buộc nửa, áo trắng tinh không viền, quạt/phất trần không cần — biến thể từ truong-su-huynh, đổi mặt + tóc
