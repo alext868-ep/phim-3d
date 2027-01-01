@@ -55,6 +55,10 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine điện ảnh lượt 3 (phim-my-thuat 02/01/2027)
+- Mới: vệt loé anamorphic (đèn/ phép ban đêm, lễ hội, trận đấu), `cot-sang` (cột sáng có bụi), nhịp anime `"nhip": 2`. Chi tiết ENGINE.md.
+- Mac: nháp `mau-chuan` + tập đang mở (engine đổi → tự render lại), chưa render nét; báo lại nếu vệt loé quá gắt hay nhịp 2 giật.
+
 ## Sửa engine điện ảnh theo Mac báo (phim-my-thuat 02/01/2027, lượt 2) — Mac render NHÁP lại
 - Đã sửa: cháy trắng da ở cảnh đêm/ trong nhà (ngưỡng bloom 1,3 mọi preset, đèn fill đêm theo máy giảm nửa); tia sáng hoàng hôn phủ mặt (che theo độ sâu, hoàng hôn tia 0,45); bóng lạnh rõ hơn ở chiều tà (hết đồng màu be).
 - Mới: `"may": {"tu_dong": "doi-thoai", ...}` tự chia góc máy cảnh thoại (ENGINE.md) — phim-3d dùng cho tập 8 trở đi.

@@ -28,6 +28,7 @@ import { thoNap, mayBay, phuChan, camChe, hutNuoc, suongGia, thanThuc, phuBay, m
 import { gianHoLo } from './engine/boicanh2.js';
 import { chiaPhuDe } from './engine/phude.js';
 import * as kiemTra from './engine/kiemtra.js';
+import { tiaSang } from './engine/chatlieu.js';
 
 const P = new URLSearchParams(location.search);
 const W = +(P.get('w') || 1920), H = +(P.get('h') || 1080), FPS = +(P.get('fps') || 24);
@@ -74,6 +75,7 @@ for (const [i, h] of (S.hu || []).entries()) {
   else if (h.loai === 'ban-tron') { for (const q of h.vi) { const g = new THREE.Group(); g.position.set(q[0], q[2] || 0, q[1]); k.scene.add(g); const top = new THREE.Mesh(new THREE.CylinderGeometry(0.75, 0.75, 0.06, 24), new THREE.MeshToonMaterial({ color: 0x8a5a38 })); top.position.y = 0.74; top.castShadow = top.receiveShadow = true; g.add(top); const chan = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.2, 0.72, 10), new THREE.MeshToonMaterial({ color: 0x5a3a24 })); chan.position.y = 0.36; g.add(chan); for (let i = 0; i < 5; i++) { const b = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.07, 0.05, 12), new THREE.MeshToonMaterial({ color: [0xd8ccb4, 0xc09060, 0x8a3a2a][i % 3] })); b.position.set(Math.cos(i * 1.26) * 0.35, 0.8, Math.sin(i * 1.26) * 0.35); g.add(b); } if (h.nguoi) for (let i = 0; i < (h.nguoi || 0); i++) { const a = i / h.nguoi * 6.283 + q[0]; nguoiDon(k.scene, [q[0] + Math.cos(a) * 1.15, q[2] || 0, q[1] + Math.sin(a) * 1.15], [0x6a5a48, 0x4a5a6a, 0x7a4a3a, 0x5a6a4a, 0x8a7a5a][i % 5], 0.95, -a - Math.PI / 2); } } }
   else if (h.loai === 'day-treo') { const A = V3(h.a), B = V3(h.b); const L = A.distanceTo(B); const c = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, L, 5), new THREE.MeshToonMaterial({ color: 0x8a7a60 })); c.position.copy(A.clone().lerp(B, 0.5)); c.quaternion.setFromUnitVectors(V(0, 1, 0), B.clone().sub(A).normalize()); k.scene.add(c); }
   else if (h.loai === 'kiem-quang') kiemQuang(k, h);
+  else if (h.loai === 'cot-sang') tiaSang(k, h.a, h.b, h.r0 ?? 0.3, h.r1 ?? 1.2, h); // cột sáng lọt cửa sổ/ tán lá/ khe hang + bụi trong tia
   else if (h.loai === 'phap-tran') phapTran(k, h);
   else if (h.loai === 'kiem-khi') kiemKhi(k, h);
   else if (h.loai === 'vong-chem') vongChem(k, h);
@@ -212,12 +214,14 @@ window._meshInfo = []; window.setEnv = () => { };
 window.renderFrame = (frame) => {
   const tt = frame / FPS; // thời gian thật (phụ đề, hậu kỳ, âm thanh)
   // quay chậm: S.cham = [[tu, den, tocDo], ...] — trong khoảng đó thời gian cảnh chạy chậm lại
+  const tAt = (tt) => { let t = tt, rate = 1; if (S.cham) { t = 0; let p0 = 0; for (const [a, b, r] of S.cham) { if (tt <= a) break; t += a - p0; const e = Math.min(tt, b); t += (e - a) * r; p0 = b; if (tt < b) { rate = r; p0 = tt; break; } } if (tt > p0) t += tt - p0; } if (S.dong_bang != null) { t = S.dong_bang; rate = 0; } return [t, rate]; };
   let t = tt, rate = 1; if (S.cham) { t = 0; let p0 = 0; for (const [a, b, r] of S.cham) { if (tt <= a) break; t += a - p0; const e = Math.min(tt, b); t += (e - a) * r; p0 = b; if (tt < b) { rate = r; p0 = tt; break; } } if (tt > p0) t += tt - p0; }
   if (S.dong_bang != null) { t = S.dong_bang; rate = 0; }
   const dt = rate / FPS;
   for (const [id, d] of Object.entries(defs)) {
     const nv = NV[id]; if (!nv) { if (!window._thieuNV) { window._thieuNV = 1; console.warn('KIEM ' + S.ma + ': thiếu nhân vật ' + id + ' (' + (d.ma || id) + ') trong NV — bỏ qua'); } continue; }
-    ctx.tt = tt; const p = tuThe(nv, d, t, ctx);
+    const nh = d.nhip ?? S.nhip ?? 1; const tn = nh > 1 ? tAt(Math.floor(frame / nh) * nh / FPS)[0] : t; // nhịp anime: tư thế đổi mỗi nh khung
+    ctx.tt = tt; const p = tuThe(nv, d, tn, ctx);
     if (d.theo && xe[d.theo]) { const g = xe[d.theo]; g.updateMatrixWorld(true); p.pos = g.localToWorld(p.pos.clone()); p.heading += g.rotation.y; if (g.userData.chay) p.pos.y += 0.012 * Math.abs(Math.sin(t * 9)); }
     if (d.theo_nv && NV[d.theo_nv.nv]) { const o = NV[d.theo_nv.nv]; o.root.updateMatrixWorld(true); p.pos = o.root.localToWorld(V3(d.theo_nv.lech || [0, 0, 0])); p.heading += o.root.rotation.y; }
     if (d.nen) { const ph = d.pha || 0; p.spine[2] += 0.035 * Math.sin(t * 0.7 + ph); p.head[1] += 0.18 * Math.sin(t * 0.3 + ph); p.head[0] += 0.05 * Math.sin(t * 0.45 + ph * 2); p.pos.x += 0.015 * Math.sin(t * 0.7 + ph); }

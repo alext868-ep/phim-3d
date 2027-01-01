@@ -58,6 +58,7 @@ tương phản đường cong S, điểm đen, trời tối dần ở mép trên
 Preset: `chieu-ta` `hoang-hon` `dem-trang` `hang` `trong-nha` `le-hoi` `nui-tien` `sang` `suong-som` `tran-dau` `may-xam` (tham số trong `PRESET`, sửa một chỗ đổi cả phim).
 Tự chọn: hang/ đáy vực → hang; trong nhà → trong-nha (đêm → dem-trang); đêm → dem-trang; chạng vạng/ hoàng hôn → hoang-hon; sáng sương → suong-som; núi/ Hằng Nhạc chiều → chieu-ta, sáng → nui-tien.
 Ngưỡng bloom mọi preset 1,3 (da/ áo trắng dưới đèn không loé; chỉ hiệu ứng phép, đèn, mặt trời toả). Tia sáng tự che theo độ sâu: nhân vật đứng trước nắng chỉ có viền, không bị phủ trắng.
+Vệt loé ngang kiểu ống anamorphic (điểm rất sáng: đèn lồng, phép, mặt trời → vệt xanh ngang mảnh): mặc định ở `dem-trang` 0,35, `le-hoi` 0,45, `tran-dau` 0,4, `hang` 0,25, `trong-nha` 0,2; chỉnh `"dienanh": {"vet": 0.5, "vet_nguong": 1.5}`, tắt `"vet": 0`.
 Che khuất môi trường **N8AO** (CC0, gói `n8ao` — Mac chạy `npm i` trong `thu-3d/` một lần): mặc định 2.5, `hang` 4.5, `trong-nha` 4, đêm/ lễ hội 3; đổi/ tắt: `"dienanh": {"ao": 0}`. Thiếu gói thì tự bỏ (in `KIEM`).
 Nhép miệng theo âm tiết tiếng Việt: khi `giong.json` có `vis` (chạy `python de-xuat/viseme_vi.py tap-NN --ghi` sau `giong.py`) engine tự dùng, không thì nhép sin như cũ.
 Đèn hiệu ứng tự thêm nên đánh dấu `userData.khongTinh = 1` để bộ chống cháy mặt không hạ đèn cảnh.
@@ -90,6 +91,8 @@ Tham số chung: `nv`, `doi`, `ong` (mm), `co` (toan/trung/can/dac-ta), `goc` (�
 → cú mở thiết lập; mỗi câu cắt sang OTS người nói qua vai người nghe (câu thứ 3, 6… là cận người nói); câu > 3,2 s cắt giữa sang cận phản ứng người nghe; cuối là phản ứng. Cùng trục 180°. Cảnh đặc biệt (hành động, cảm xúc đinh) vẫn viết tay.
 Mốc kiểu cũ (`vi`/`nhin`/`fov`) vẫn chạy; thêm được `ong`, `dof`, `tay`, `em`, `tien_canh`.
 
+**Nhịp anime "đánh trên hai"**: `"nhip": 2` (cả shot) hoặc trong từng nhân vật — tư thế/ biểu cảm đổi mỗi 2 khung, máy quay + hiệu ứng + tóc vải vẫn mượt từng khung (cảm giác anime vẽ tay). Dùng cho cảnh đánh/ hài; khoảnh khắc quay chậm để 1.
+
 ### Tư thế tự nhiên — `engine/hanhdong.js`
 - Tay mới (`tay` của `dung`/`di`/`tu-the`): `om-quyen` (bão quyền), `ket-an`, `ket-an-1` (kiếm chỉ + tay sau lưng), `mot-tay-sau`, `vuot-rau`, `tay-cam` (chống cằm), `chi`, `giai-thich`, `om-nguc`, `nam-chuoi`, `cam-kiem`, `vung-tay` (phất tay áo ra chiêu).
 - **Trọng tâm contrapposto tự động** khi đứng (dồn một chân, hông nghiêng, vai nghiêng ngược, đổi chân chậm). Tắt: `"trong_tam": 0` (vd đứng nghiêm vận công); chọn chân: `1`/`-1`.
@@ -98,7 +101,7 @@ Mốc kiểu cũ (`vi`/`nhin`/`fov`) vẫn chạy; thêm được `ong`, `dof`, 
 
 ### Hiệu ứng HDR — `engine/hieuung3.js` (loai trong `hu`)
 `phap-tran` {vi | nv, co, mau, tu, den, xoay, dung} · `kiem-khi` {a, b, tu, den, mau, rong, cong} (lõi trắng + viền màu) · `vong-chem` {tam, truc, r, tu, goc0, goc1} ·
-`vet-tay` {nv, bo, tu, den, mau, rong} · `va-cham` {vi, tu, mau, co, tang (tảng đá bị vỡ), n_da} (loé + vòng sóng + tia lửa + đá vụn rơi nảy + méo hình) · `hat-linh` {tam, r, n, mau, cao}.
+`vet-tay` {nv, bo, tu, den, mau, rong} · `va-cham` {vi, tu, mau, co, tang (tảng đá bị vỡ), n_da} (loé + vòng sóng + tia lửa + đá vụn rơi nảy + méo hình) · `hat-linh` {tam, r, n, mau, cao} · `cot-sang` {a (khe/ cửa sổ/ tán lá), b (điểm chạm đất), r0, r1, manh, mau, bui} — cột sáng có bụi lơ lửng (trong nhà ban ngày, hang, rừng: đặt ít nhất 1 cột sáng cho không khí).
 Màu: `lam` `tim` `vang` `do` `luc` `trang` `bac` `lua` `den` hoặc [r,g,b].
 
 ### Shot mẫu chuẩn — `shot/mau-chuan/` (MỐC CHẤT LƯỢNG MỚI)
