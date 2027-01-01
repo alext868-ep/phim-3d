@@ -64,3 +64,79 @@ s52: khung trống (không thấy nhân vật nào) t=4.5
 s53: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
 s56: tay k1 che mặt t=0.5 → engine hạ tay (sửa shot cho gọn)
 s57: tay k3 che mặt t=5.5 → engine hạ tay (sửa shot cho gọn)
+s07: máy quay nằm trong khối (2.5,-2.3)…(2.7,2.3) t=0.0
+s07: máy quay nằm trong khối (2.5,-2.3)…(2.7,2.3) t=0.5
+s07: máy quay nằm trong khối (2.5,-2.3)…(2.7,2.3) t=1.0
+s07: máy quay nằm trong khối (2.5,-2.3)…(2.7,2.3) t=1.5
+s07: máy quay nằm trong khối (2.5,-2.3)…(2.7,2.3) t=2.0
+s07: máy quay nằm trong khối (2.5,-2.3)…(2.7,2.3) t=2.5
+s07: máy quay nằm trong khối (2.5,-2.3)…(2.7,2.3) t=3.0
+s07: máy quay nằm trong khối (2.5,-2.3)…(2.7,2.3) t=3.5
+s09: vl lơ lửng 0.19m → bù
+s10: vl lơ lửng 0.19m → bù
+s22: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s23: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s24: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s24: người đang nói (vl) mất đầu khỏi khung t=2.5
+s24: người đang nói (vl) mất đầu khỏi khung t=3.0
+s24: người đang nói (vl) mất đầu khỏi khung t=3.5
+s25: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s25: người đang nói (tsh) mất đầu khỏi khung t=5.5
+s25: người đang nói (tsh) mất đầu khỏi khung t=6.0
+s25: người đang nói (tsh) mất đầu khỏi khung t=6.5
+s25: người đang nói (tsh) mất đầu khỏi khung t=7.0
+s25: người đang nói (tsh) mất đầu khỏi khung t=7.5
+s25: người đang nói (tsh) mất đầu khỏi khung t=8.0
+s26: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s27: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s27: người đang nói (tsh) mất đầu khỏi khung t=9.0
+s27: người đang nói (tsh) mất đầu khỏi khung t=9.5
+s27: người đang nói (tsh) mất đầu khỏi khung t=10.0
+s27: người đang nói (tsh) mất đầu khỏi khung t=10.5
+s27: người đang nói (tsh) mất đầu khỏi khung t=11.0
+s27: người đang nói (tsh) mất đầu khỏi khung t=11.5
+s27: người đang nói (tsh) mất đầu khỏi khung t=12.0
+s27: người đang nói (tsh) mất đầu khỏi khung t=12.5
+s27: người đang nói (tsh) mất đầu khỏi khung t=13.0
+s27: người đang nói (tsh) mất đầu khỏi khung t=13.5
+s28: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s29: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s30: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s30: người đang nói (tsh) mất đầu khỏi khung t=4.5
+s30: người đang nói (tsh) mất đầu khỏi khung t=5.0
+s30: người đang nói (tsh) mất đầu khỏi khung t=5.5
+s30: người đang nói (tsh) mất đầu khỏi khung t=6.0
+s30: người đang nói (tsh) mất đầu khỏi khung t=6.5
+s30: người đang nói (tsh) mất đầu khỏi khung t=7.0
+s31: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s31: người đang nói (vl) mất đầu khỏi khung t=8.0
+s31: người đang nói (vl) mất đầu khỏi khung t=8.5
+s31: người đang nói (vl) mất đầu khỏi khung t=9.0
+s31: người đang nói (vl) mất đầu khỏi khung t=9.5
+s31: người đang nói (vl) mất đầu khỏi khung t=10.0
+s31: người đang nói (vl) mất đầu khỏi khung t=10.5
+s31: người đang nói (vl) mất đầu khỏi khung t=11.0
+s31: người đang nói (vl) mất đầu khỏi khung t=11.5
+s31: người đang nói (vl) mất đầu khỏi khung t=12.0
+s31: người đang nói (vl) mất đầu khỏi khung t=12.5
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s33: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s35: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s35: người đang nói (tsh) mất đầu khỏi khung t=3.5
+s35: người đang nói (tsh) mất đầu khỏi khung t=4.0
+s35: người đang nói (tsh) mất đầu khỏi khung t=4.5
+s35: người đang nói (tsh) mất đầu khỏi khung t=5.0
+s36: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s37: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s38: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s44: qc6 chìm 0.24m → bù
+s49: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s52: khung trống (không thấy nhân vật nào) t=0.0
+s52: khung trống (không thấy nhân vật nào) t=0.5
+s52: khung trống (không thấy nhân vật nào) t=1.0
+s52: khung trống (không thấy nhân vật nào) t=1.5
+s52: khung trống (không thấy nhân vật nào) t=4.5
+s53: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s56: tay k1 che mặt t=0.5 → engine hạ tay (sửa shot cho gọn)
+s57: tay k3 che mặt t=5.5 → engine hạ tay (sửa shot cho gọn)
