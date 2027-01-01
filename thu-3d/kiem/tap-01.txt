@@ -50,3 +50,110 @@ s19b: đèn quá mạnh ở mặt → đã hạ đèn còn 53%
 s20a: đèn quá mạnh ở mặt → đã hạ đèn còn 55%
 s21c: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
 s21c: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s01b2: khung trống (không thấy nhân vật nào) t=0.0
+s01b2: khung trống (không thấy nhân vật nào) t=0.5
+s01b2: khung trống (không thấy nhân vật nào) t=1.0
+s01b2: khung trống (không thấy nhân vật nào) t=1.5
+s03c: khung trống (không thấy nhân vật nào) t=4.5 — đang có thoại
+s03c: khung trống (không thấy nhân vật nào) t=5.0
+s03c: khung trống (không thấy nhân vật nào) t=5.5
+s04d: me chìm 0.24m → bù
+s05b: đèn quá mạnh ở mặt → đã hạ đèn còn 29%
+s05b: đèn quá mạnh ở mặt → đã hạ đèn còn 30%
+s05a: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s05a: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s05c: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s05c: đèn quá mạnh ở mặt → đã hạ đèn còn 21%
+s07a: đèn quá mạnh ở mặt → đã hạ đèn còn 41%
+s07a: đèn quá mạnh ở mặt → đã hạ đèn còn 42%
+s06: khung trống (không thấy nhân vật nào) t=0.0
+s06: khung trống (không thấy nhân vật nào) t=0.5
+s07b: đèn quá mạnh ở mặt → đã hạ đèn còn 29%
+s07b: đèn quá mạnh ở mặt → đã hạ đèn còn 30%
+s08a: đèn quá mạnh ở mặt → đã hạ đèn còn 20%
+s08a: đèn quá mạnh ở mặt → đã hạ đèn còn 21%
+s07c: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s07c: đèn quá mạnh ở mặt → đã hạ đèn còn 23%
+s08b: đèn quá mạnh ở mặt → đã hạ đèn còn 21%
+s08b: đèn quá mạnh ở mặt → đã hạ đèn còn 20%
+s09: đèn quá mạnh ở mặt → đã hạ đèn còn 19%
+s08c: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s08c: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s10a: đèn quá mạnh ở mặt → đã hạ đèn còn 30%
+s10c: đèn quá mạnh ở mặt → đã hạ đèn còn 30%
+s10c: đèn quá mạnh ở mặt → đã hạ đèn còn 31%
+s10d: đèn quá mạnh ở mặt → đã hạ đèn còn 32%
+s10d: đèn quá mạnh ở mặt → đã hạ đèn còn 33%
+s10e: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s10e: đèn quá mạnh ở mặt → đã hạ đèn còn 22%
+s10e: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s10e: đèn quá mạnh ở mặt → đã hạ đèn còn 19%
+s10e: đèn quá mạnh ở mặt → đã hạ đèn còn 21%
+s10e: đèn quá mạnh ở mặt → đã hạ đèn còn 20%
+s12: đèn quá mạnh ở mặt → đã hạ đèn còn 50%
+s12c: đèn quá mạnh ở mặt → đã hạ đèn còn 19%
+s12b: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s13f: vl lọt vào đồ vật → đẩy ra 0.10m
+s16a: khung trống (không thấy nhân vật nào) t=0.0
+s16a: khung trống (không thấy nhân vật nào) t=0.5
+s19a: khung trống (không thấy nhân vật nào) t=0.0
+s19a: khung trống (không thấy nhân vật nào) t=0.5
+s19b: đèn quá mạnh ở mặt → đã hạ đèn còn 53%
+s20a: đèn quá mạnh ở mặt → đã hạ đèn còn 55%
+s21c: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
+s21c: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s01b2: khung trống (không thấy nhân vật nào) t=0.0
+s01b2: khung trống (không thấy nhân vật nào) t=0.5
+s01b2: khung trống (không thấy nhân vật nào) t=1.0
+s01b2: khung trống (không thấy nhân vật nào) t=1.5
+s03c: khung trống (không thấy nhân vật nào) t=4.5 — đang có thoại
+s03c: khung trống (không thấy nhân vật nào) t=5.0
+s03c: khung trống (không thấy nhân vật nào) t=5.5
+s04d: me chìm 0.24m → bù
+s05a: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s05a: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s05b: đèn quá mạnh ở mặt → đã hạ đèn còn 29%
+s05b: đèn quá mạnh ở mặt → đã hạ đèn còn 30%
+s05c: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s05c: đèn quá mạnh ở mặt → đã hạ đèn còn 21%
+s06: khung trống (không thấy nhân vật nào) t=0.0
+s06: khung trống (không thấy nhân vật nào) t=0.5
+s07b: đèn quá mạnh ở mặt → đã hạ đèn còn 29%
+s07b: đèn quá mạnh ở mặt → đã hạ đèn còn 30%
+s07a: đèn quá mạnh ở mặt → đã hạ đèn còn 41%
+s07a: đèn quá mạnh ở mặt → đã hạ đèn còn 42%
+s08a: đèn quá mạnh ở mặt → đã hạ đèn còn 20%
+s08a: đèn quá mạnh ở mặt → đã hạ đèn còn 21%
+s08b: đèn quá mạnh ở mặt → đã hạ đèn còn 21%
+s08b: đèn quá mạnh ở mặt → đã hạ đèn còn 20%
+s07c: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s07c: đèn quá mạnh ở mặt → đã hạ đèn còn 23%
+s08c: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s08c: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s09: đèn quá mạnh ở mặt → đã hạ đèn còn 19%
+s10a: đèn quá mạnh ở mặt → đã hạ đèn còn 30%
+s10c: đèn quá mạnh ở mặt → đã hạ đèn còn 30%
+s10c: đèn quá mạnh ở mặt → đã hạ đèn còn 31%
+s10d: đèn quá mạnh ở mặt → đã hạ đèn còn 32%
+s10d: đèn quá mạnh ở mặt → đã hạ đèn còn 33%
+s10e: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s10e: đèn quá mạnh ở mặt → đã hạ đèn còn 22%
+s10e: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s10e: đèn quá mạnh ở mặt → đã hạ đèn còn 19%
+s10e: đèn quá mạnh ở mặt → đã hạ đèn còn 21%
+s10e: đèn quá mạnh ở mặt → đã hạ đèn còn 20%
+s12: đèn quá mạnh ở mặt → đã hạ đèn còn 50%
+s12b: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s12c: đèn quá mạnh ở mặt → đã hạ đèn còn 19%
+s13f: vl lọt vào đồ vật → đẩy ra 0.10m
+s16a: khung trống (không thấy nhân vật nào) t=0.0
+s16a: khung trống (không thấy nhân vật nào) t=0.5
+s19a: khung trống (không thấy nhân vật nào) t=0.0
+s19a: khung trống (không thấy nhân vật nào) t=0.5
+s19b: đèn quá mạnh ở mặt → đã hạ đèn còn 53%
+s20a: đèn quá mạnh ở mặt → đã hạ đèn còn 55%
+s21c: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
+s21c: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s03c: khung trống (không thấy nhân vật nào) t=4.5 — đang có thoại
+s03c: khung trống (không thấy nhân vật nào) t=5.0
+s03c: khung trống (không thấy nhân vật nào) t=5.5

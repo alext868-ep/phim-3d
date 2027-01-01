@@ -8,3 +8,23 @@ s54: khung trống (không thấy nhân vật nào) t=3.0
 s54: khung trống (không thấy nhân vật nào) t=3.5
 s54: khung trống (không thấy nhân vật nào) t=4.0
 s54: khung trống (không thấy nhân vật nào) t=4.5
+s42: đèn quá mạnh ở mặt → đã hạ đèn còn 54%
+s46: đèn quá mạnh ở mặt → đã hạ đèn còn 58%
+s49: đèn quá mạnh ở mặt → đã hạ đèn còn 56%
+s51: đèn quá mạnh ở mặt → đã hạ đèn còn 53%
+s50: đèn quá mạnh ở mặt → đã hạ đèn còn 57%
+s54: khung trống (không thấy nhân vật nào) t=2.5 — đang có thoại
+s54: khung trống (không thấy nhân vật nào) t=3.0
+s54: khung trống (không thấy nhân vật nào) t=3.5
+s54: khung trống (không thấy nhân vật nào) t=4.0
+s54: khung trống (không thấy nhân vật nào) t=4.5
+s42: đèn quá mạnh ở mặt → đã hạ đèn còn 54%
+s46: đèn quá mạnh ở mặt → đã hạ đèn còn 58%
+s49: đèn quá mạnh ở mặt → đã hạ đèn còn 56%
+s51: đèn quá mạnh ở mặt → đã hạ đèn còn 53%
+s50: đèn quá mạnh ở mặt → đã hạ đèn còn 57%
+s54: khung trống (không thấy nhân vật nào) t=2.5 — đang có thoại
+s54: khung trống (không thấy nhân vật nào) t=3.0
+s54: khung trống (không thấy nhân vật nào) t=3.5
+s54: khung trống (không thấy nhân vật nào) t=4.0
+s54: khung trống (không thấy nhân vật nào) t=4.5

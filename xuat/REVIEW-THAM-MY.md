@@ -35,3 +35,11 @@ Thêm: T5 s02 hổ rình nên quay góc nghiêng qua bụi (mặt thẳng mẫu 
 ## Mac chấm (điền sau khi render nháp mới)
 | Tập | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | Ghi chú |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 01 Ly hương | 4 | 3 | 3 | 3 | 3 | 4 | 4 | 3 | 4 | Đạt. Thêm xóm nhà, vườn rau, rặng cây quanh đường làng; tay thả hết chống nạnh. |
+| 02 Tiên nhân | 4 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 4 | Đạt. Bãi khảo hạch có bìa rừng mọi hướng; cầu đá nối liền hai đỉnh. |
+| 03 Vô tình | 4 | 3 | 3 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt. Sân đỉnh có núi nhô khỏi mây, đại điện có cột/ cửa sổ, Kiếm Linh Các có rừng. |
+| 04 Thế lợi | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 4 | Đạt. Cảnh đêm hơi tối nhưng đọc rõ mặt. |
+| 05 Hạt châu đá | 4 | 3 | 4 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt. Đỉnh núi có biển mây; xe đêm có khung cửa + hàng cây lùi; hang đá rõ khối. |
+| 06 Nhập môn | 4 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 4 | Đạt. Vách vực có vân đá, phòng có cửa mở ra sân, khối tinh thiết làm lại. |
+
+(Mac chấm 02/01/2027 trên nháp 480p; mọi mục ≥ 3 → cho render 1080p.)
