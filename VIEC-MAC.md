@@ -4,6 +4,14 @@
 
 Cách làm mỗi nhân vật: VRoid Studio, theo tờ mẫu trong `nhan-vat/*.jpg` và mô tả trong `01-nhan-vat.md` (hoặc mô tả ở dòng dưới). Giữ cùng phong cách với `thu-3d/nhan-vat/vuong-lam-15t.vrm`. Xuất VRM, cho phép thương mại. Lưu `thu-3d/nhan-vat/<mã>.vrm` + `<mã>.vroid` + ảnh xem thử `<mã>-xem.jpg` (thẳng + nghiêng + cận mặt). Làm xong đánh `[x]`, commit + push, rồi làm mục tiếp theo. Hết mục thì `git pull` chờ mục mới (phiên kịch bản sẽ thêm nhân vật chương 2–10).
 
+## 🧑‍🎨 TỐI ƯU NHÂN VẬT QUA TỪNG TẬP (chủ dự án 02/01/2027) — NHẤT LÀ VƯƠNG LÂM
+Mỗi lô tập mới, nhân vật phải đẹp hơn lô trước. Ưu tiên Vương Lâm (xuất hiện nhiều nhất), rồi nhân vật chính của lô sắp render:
+- Mặt: tỉ lệ, mắt (tròng, ánh sáng mắt, lông mi), lông mày, miệng; biểu cảm đủ bộ (vui, buồn, giận, kinh ngạc, quyết tâm, đau đớn, lạnh lùng) có độ sâu — không mặt đơ.
+- Tóc: nhiều lớp, có độ rối tự nhiên, xương lắc tóc/đuôi ngựa mượt; không xuyên cổ/vai.
+- Da & chất liệu: đổ bóng toon 2 tầng + viền (MToon: shade color, rim, outline) hợp ánh sáng điện ảnh mới của phim-my-thuat; vải có texture (vải thô/lụa), nếp áo, thắt lưng chi tiết.
+- Đúng giai đoạn truyện: Vương Lâm lớn dần, gầy/rắn hơn sau tu luyện, áo đổi theo thân phận (ký danh xám → đệ tử …), vết thương/ bẩn khi truyện tả. Tạo biến thể theo giai đoạn (vd vuong-lam-16t, vuong-lam-ao-de-tu…) khi kịch bản cần.
+- Sau mỗi lần nâng cấp: xuất .vrm (chạy gon_vrm.py), ảnh so sánh trước/sau <mã>-xem.jpg, ghi mục "## Mac" TIEN-DO, và đánh dấu shot cần render lại (nháp) ở các tập CHƯA render bản nét; tập đã có bản nét thì để đợt nâng cấp lại sau.
+
 ## 🐢➡️🐇 RENDER 2 BƯỚC: NHÁP THẤP → DUYỆT → BẢN NÉT (chủ dự án yêu cầu 01/01/2027)
 1. Lần đầu mỗi tập/ mỗi lần sửa: render NHÁP 480p (`--w 854 --h 480`, hoặc 640x360 nếu cần nhanh hơn) → `xuat/tap-NN-nhap.mp4`, KHÔNG phóng lên 1080 khi ghép bản nháp. Review + tự sửa trên bản nháp (theo mục TỰ REVIEW).
 2. Mọi vòng review/ sửa lỗi (vòng 1, 2, 3…) đều dùng bản NHÁP nhẹ. Chỉ khi ĐÃ SỬA XONG HẾT lỗi (cả tập ổn) mới render BẢN NÉT 1080p một lần cuối → `xuat/tap-NN.mp4` → upload Releases (--clobber).
