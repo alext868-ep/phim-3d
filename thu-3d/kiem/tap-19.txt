@@ -1,0 +1,58 @@
+s04: người đang nói (vl) mất đầu khỏi khung t=3.5
+s04: người đang nói (vl) mất đầu khỏi khung t=4.0
+s04: người đang nói (vl) mất đầu khỏi khung t=4.5
+s04: người đang nói (vl) mất đầu khỏi khung t=5.0
+s03: người đang nói (tsh) mất đầu khỏi khung t=5.5
+s03: người đang nói (tsh) mất đầu khỏi khung t=6.0
+s03: người đang nói (tsh) mất đầu khỏi khung t=6.5
+s03: người đang nói (tsh) mất đầu khỏi khung t=7.0
+s03: người đang nói (tsh) mất đầu khỏi khung t=7.5
+s03: người đang nói (tsh) mất đầu khỏi khung t=8.0
+s06: người đang nói (vl) mất đầu khỏi khung t=6.0
+s06: người đang nói (vl) mất đầu khỏi khung t=6.5
+s06: người đang nói (vl) mất đầu khỏi khung t=7.0
+s06: người đang nói (vl) mất đầu khỏi khung t=7.5
+s05: người đang nói (tsh) mất đầu khỏi khung t=3.5
+s05: người đang nói (tsh) mất đầu khỏi khung t=4.0
+s05: người đang nói (tsh) mất đầu khỏi khung t=4.5
+s05: người đang nói (tsh) mất đầu khỏi khung t=5.0
+s12: khung trống (không thấy nhân vật nào) t=0.0
+s12: khung trống (không thấy nhân vật nào) t=0.5
+s19: người đang nói (vl) mất đầu khỏi khung t=3.0
+s19: người đang nói (vl) mất đầu khỏi khung t=3.5
+s19: người đang nói (vl) mất đầu khỏi khung t=4.0
+s18: người đang nói (tc) mất đầu khỏi khung t=7.5
+s18: người đang nói (tc) mất đầu khỏi khung t=8.0
+s18: người đang nói (tc) mất đầu khỏi khung t=8.5
+s18: người đang nói (tc) mất đầu khỏi khung t=9.0
+s18: người đang nói (tc) mất đầu khỏi khung t=9.5
+s18: người đang nói (tc) mất đầu khỏi khung t=10.0
+s18: người đang nói (tc) mất đầu khỏi khung t=10.5
+s18: người đang nói (tc) mất đầu khỏi khung t=11.0
+s18: người đang nói (tc) mất đầu khỏi khung t=11.5
+s23: tay vl che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s31: vl lọt vào đồ vật → đẩy ra 0.75m
+s32: vl lọt vào đồ vật → đẩy ra 0.75m
+s34: vl lọt vào đồ vật → đẩy ra 0.75m
+s35: tay vl che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s37: vl lọt vào đồ vật → đẩy ra 0.75m
+s36: vl lọt vào đồ vật → đẩy ra 0.75m
+s40: vl lọt vào đồ vật → đẩy ra 0.75m
+s40: khung trống (không thấy nhân vật nào) t=2.0
+s40: khung trống (không thấy nhân vật nào) t=2.5
+s45: ton chìm 0.16m → bù
+s45: người đang nói (vl) mất đầu khỏi khung t=0.5
+s45: người đang nói (vl) mất đầu khỏi khung t=1.0
+s45: người đang nói (vl) mất đầu khỏi khung t=1.5
+s44: ton chìm 0.16m → bù
+s44: người đang nói (vl) mất đầu khỏi khung t=0.5
+s44: người đang nói (vl) mất đầu khỏi khung t=1.0
+s44: người đang nói (vl) mất đầu khỏi khung t=1.5
+s44: người đang nói (vl) mất đầu khỏi khung t=2.0
+s44: người đang nói (vl) mất đầu khỏi khung t=2.5
+s44: người đang nói (vl) mất đầu khỏi khung t=3.0
+s44: người đang nói (vl) mất đầu khỏi khung t=3.5
+s44: người đang nói (vl) mất đầu khỏi khung t=4.0
+s44: người đang nói (vl) mất đầu khỏi khung t=4.5
+s44: người đang nói (vl) mất đầu khỏi khung t=5.0
+s44: người đang nói (vl) mất đầu khỏi khung t=5.5

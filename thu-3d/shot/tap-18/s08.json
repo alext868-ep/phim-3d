@@ -88,5 +88,8 @@
    "fov": 30
   }
  ],
- "ma": "s08"
+ "ma": "s08",
+ "bc": {
+  "tuongTruoc": true
+ }
 }

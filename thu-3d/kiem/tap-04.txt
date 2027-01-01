@@ -38,3 +38,14 @@ s54: khung trống (không thấy nhân vật nào) t=3.0
 s54: khung trống (không thấy nhân vật nào) t=3.5
 s54: khung trống (không thấy nhân vật nào) t=4.0
 s54: khung trống (không thấy nhân vật nào) t=4.5
+s14: đèn quá mạnh ở mặt → đã hạ đèn còn 43%
+s31: máy mốc 0 cắt đầu → ngóc máy (me, t=0.0)
+s40: tay cha che mặt t=2.0 → engine hạ tay (sửa shot cho gọn)
+s43: tay cha che mặt t=0.3 → engine hạ tay (sửa shot cho gọn)
+s44: tay cha che mặt t=0.3 → engine hạ tay (sửa shot cho gọn)
+s54: khung trống (không thấy nhân vật nào) t=2.5 — đang có thoại
+s54: máy mốc 0 bị vật chắn → tiến qua  (vl, t=2.8)
+s54: máy quay nằm trong khối (-9.0,7.2)…(9.0,7.8) t=3.0
+s54: máy quay nằm trong khối (-1.3,6.9)…(-0.5,8.5) t=3.5
+s54: máy quay nằm trong khối (-1.3,6.9)…(-0.5,8.5) t=4.0
+s54: máy quay nằm trong khối (-1.3,6.9)…(-0.5,8.5) t=4.5
