@@ -40,3 +40,14 @@ Nối tiếp `kich-ban/boi-canh-c1-10.md` (B01–B29 giữ mã). Mã mới từ 
 | B26 (thêm) | Tạp Vụ Xứ — **phòng Lưu** | phòng trong: giường có **ngăn bí mật dưới ván**, bàn, vách gỗ (TH dán lưng), rìu chặt củi dựng góc, đèn dầu; sau: **sân chất đồ vứt ra**, **ghế của VL giữa sân**, **gian kho tạp vật** hẻo lánh (VL tu luyện), **tảng đá lớn** (tập dẫn lực) | đêm (án mạng); ngày (VL ngồi ghế chia việc); đông **tuyết phủ** | 13, 14, 15 |
 | B44 | khe núi sâu | vực hẹp trong rừng, sương mù, không đáy nhìn thấy (ném xác) | đêm trăng | 14 |
 | B45 | Chính Viện — thềm đại điện (ký danh kéo tới kêu oan) | bậc đá cao, cửa điện đóng; đám ký danh quỳ dưới sân | ngày | 14 |
+
+## Lô chương 31–40 (Tập 16–20)
+| Mã | Bối cảnh | Đồ vật chính | Giờ / ánh sáng | Tập |
+|---|---|---|---|---|
+| B26 (thêm) | Tạp Vụ Xứ mùa đông | sân **tuyết dày** (và sân **sạch tuyết** sau khi VL gom), chum lớn trong phòng, hàng trăm hồ lô nhỏ xếp bậc thềm | chạng vạng tuyết, đêm đèn lồng | 16 |
+| B46 | **bãi giao dịch** sâu trong núi | bãi trống rộng tuyết phủ, vách đá + tùng đen vây quanh, đường núi hẹp dẫn vào, **vài ngọn lửa ma trơi xanh nhạt** lơ lửng; vài chục "bóng đen" (người bọc sương) đứng vòng cung | nửa đêm tuyết, trăng mờ | 16, 17 |
+| B47 | **đại điện chính Hằng Nhạc** | điện rộng mênh mông, **mấy chục pho tượng tiên hiền khổng lồ** xếp hai bên, **mười mấy ghế trưởng lão** hai dãy, ghế chưởng môn giữa trên bậc, sàn đá bóng; ngoài cửa: **quảng trường đá** lớn + bậc cao (đón khách) | trong: ánh sáng trời qua cửa cao + đèn đồng; ngoài: ngày trong | 17, 18, 19, 20 |
+| B48 | **hậu sơn** (không gian tu luyện do các thuỷ tổ Nguyên Anh bày) | thung lũng trọc không cây cỏ, **một vách đá khổng lồ chi chít hang như tổ ong** (vài trăm cửa hang, có cái bịt đá), chân vách bãi đất phẳng, **một con sông nhỏ** chảy trong thung (linh khí mờ bốc trên mặt nước); trời có **ánh sáng trắng dịu không rõ mặt trời** | ngày dịu; lúc rời đi: **màn sáng trắng + ký hiệu xoáy** | 18, 19 |
+| B49 | hang tu luyện ở hậu sơn | hang nhỏ, **một giường đá**, trên vách **một tay nắm đá** — kéo thì **phiến đá lớn hạ xuống bịt cửa** (ầm ầm); tối, chỉ khe sáng quanh phiến đá | tối; mở cửa: nắng chói ùa vào | 18, 19 |
+| B17 (thêm) | Kiếm Linh Các — bên trong | trong nhà: **giá gỗ cắm hàng chục cổ kiếm** toả kiếm ý (ánh lam lạnh lăn tăn); **thanh thứ ba bên phải: "Cự Phú"** — tấm ván chữ nhật rộng hai bàn tay dài ba thước **mạ vàng chói**, chuôi khảm **hai viên kim cương to**, tua kiếm chỉ vàng, tấm thẻ gỗ đặt trên; thần thức bị giới hạn 3 trượng (vòng mờ quanh người) | trong nhà tối, kiếm phát sáng | 20 |
+| B50 | bầu trời Hằng Nhạc (đón Huyền Đạo Tông) | **thiên túc ngô công** dài ~100 trượng đạp mây đen, sấm chớp quanh; **rồng tím** (Tử Nhạc tiên kiếm) cuộn trên không; dưới là quảng trường B47 | ngày, mây đen theo rết | 20 |
