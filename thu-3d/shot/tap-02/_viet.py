@@ -62,7 +62,7 @@ VT_SAN = dict(ma=VT, hd=[dung([4.2, -1.2], -100, 'khoanh')], nhin=[[0, [10, 1.5,
 VH_SAN = dict(ma=VH, hd=[dict(hd='tu-the', vi=[5.4, 0.6], huong=-90, tay='buong', p=dict(), dao=dict(handL=[0, 0.02, 0, 2]))], nhin=[[0, 'nv:vl']], bieucam=[[0, dict(happy=0.5)]])
 VL_SAN = dict(ma=VL, hd=[dung([-2.4, 1.4], 80, 'cam')], cam=[['tay-nai', 'leftHand', dict(pos=[-0.02, -0.08, 0.05])]], nhin=[[0, 'nv:bc']])
 shot('s13', dai=3.0, **DT, nv=dict(bc=BC_SAN, vt=VT_SAN, vh=VH_SAN, ct=dict(ma=CT, hd=[dict(hd='di', tu=[-8, 2.5], den=[-3.3, 2.0], t0=0, t1=2.2), dung([-3.3, 2.0], 80)]), vl=dict(ma=VL, hd=[dict(hd='di', tu=[-7.4, 1.8], den=[-2.4, 1.4], t0=0, t1=2.2, tay='cam'), dung([-2.4, 1.4], 80, 'cam')], cam=[['tay-nai', 'leftHand', dict(pos=[-0.02, -0.08, 0.05])]])),
-     may=[dict(t=0, vi=[0.5, 2.0, 11.5], nhin=[0.8, 1.2, -0.5], fov=42)], am=dict(nen=[['chim', 0.08]]))
+     may=[dict(t=0, vi=[0.5, 2.0, 6.8], nhin=[0.8, 1.2, -0.5], fov=46)], am=dict(nen=[['chim', 0.08]]))
 shot('s14', dai=3.6, **DT, nv=dict(bc={**BC_SAN, 'hd': [dung([1.6, 1.0], -70, 'sau'), dict(hd='tu-the', t0=1.2, vi=[1.6, 1.0], huong=-70, tay='sau', p=dict(handR=[-0.45, 1.25, 0.25], fingR='sword', elbowR=[-0.6, -0.4, 0], head=[-0.12, 0, 0]))], 'bieucam': [[2.4, dict(angry=0.6)]], 'nhin': [[0, 'nv:vl'], [1.2, 'nv:vt'], [2.2, 'nv:vl']]}, vl=VL_SAN, vt=VT_SAN),
      may=[dict(t=0, vi=[-0.2, 1.1, 3.4], nhin=dict(nv='bc', bo='dau', lech=[0, -0.15, 0]), fov=34)],
      thoai=[dict(vai='bc', nv='bc', at=0.3, text='Thiết Trụ, lát nữa tiên nhân tới, đừng có làm trò lạ. Anh Vương Trác làm gì, mày làm nấy — nghe rõ chưa!')], am=dict(nen=[['chim', 0.05]]))
@@ -74,7 +74,7 @@ shot('s17', dai=2.2, **DT, nv=dict(vl={**VL_SAN, 'nhin': [[0, 'nv:vh']], 'gat': 
      may=[dict(t=0, vi=[-1.9, 1.4, 3.8], nhin=[-1.9, 1.25, 1.4], fov=36)], hu=[dict(loai='la-bay', n=40, tam=[0, 1, 0], r=6, toc=4)], am=dict(sfx=[['gio-manh', 1.6, 0.4, 0.8]]))
 # kiếm quang giáng
 KQ = dict(loai='kiem-quang', a=[30, 45, -40], b=[0.6, 0.0, 0.2], tu=0.2, den=1.2, co=0.9)
-shot('s18', dai=2.4, **DT, hu=[KQ], may=[dict(t=0, vi=[-2, 1.6, 12], nhin=[8, 14, -20], fov=50)], hk=dict(rung=[[1.2, 0.2]], loe=[[1.2, 0.2]]), am=dict(sfx=[['vut', 0.2, 0.7, 1.2], ['trong', 1.2, 0.5]], nhac='huyen', nhac_to=0.4))
+shot('s18', dai=2.4, **DT, hu=[KQ], may=[dict(t=0, vi=[-2, 1.6, 6.8], nhin=[8, 14, -20], fov=52)], hk=dict(rung=[[1.2, 0.2]], loe=[[1.2, 0.2]]), am=dict(sfx=[['vut', 0.2, 0.7, 1.2], ['trong', 1.2, 0.5]], nhac='huyen', nhac_to=0.4))
 TSH0 = dict(ma=TSH, hd=[dung([0.6, 0.2], 180, 'sau')], bieucam_co=dict(neutral=1))
 shot('s19', dai=3.4, **DT, hu=[dict(loai='kiem-quang', a=[30, 45, -40], b=[0.6, 0.0, 0.2], tu=-1.2, den=-0.01, co=0.9), dict(loai='la-bay', n=30, tam=[0.6, 0.5, 0.2], r=4, toc=3)],
      nv=dict(tsh={**TSH0, 'hd': [dung([0.6, 0.2], 180, 'sau')], 'nhin': [[0, [0.6, 0.6, 4]], [1.2, 'nv:vt'], [1.8, 'nv:vl'], [2.4, 'nv:vh:hong']], 'gio_toc': [[0, [0, 2.5, 0]], [0.8, [0, 0, 0]]]}, vl=VL_SAN, vt=VT_SAN, vh={**VH_SAN, 'hd': [dung([-1.5, 1.5], -100, 'om-sach')]}),

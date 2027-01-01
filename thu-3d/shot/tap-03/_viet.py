@@ -116,7 +116,7 @@ shot('s41', dai=3.4, **KL, nv=dict(vl=dict(ma=VL, hd=[dict(hd='ngoi-bet', vi=[-4
      may=[dict(t=0, vi=[-14, 3, 8], nhin=[1, 1, 0], fov=40)], thoai=[dict(vai='dan', at=0.4, text='Mười một người — không một ai hợp lệ.')], am=dict(nhac='buon', nhac_to=0.4))
 S[-1]['hu'].append(dict(loai='song-khi', vi=[5.9, 0, 0], tu=1.75))
 shot('s42', dai=4.0, boicanh='dai-trach', gio='chieu', hu=[dict(loai='nguoi', vi=[[x, z, (0 if z < 0 else 180)] for x in range(-6, 7, 2) for z in (-1.2, 1.2)]), dict(loai='ban', vi=[-3, 0, 0], w=1.6, d=0.9), dict(loai='ban', vi=[3, 0, 0], w=1.6, d=0.9), dict(loai='den-long', vi=[-2, 3.2, 1.5]), dict(loai='den-long', vi=[2, 3.2, 1.5])],
-     may=[dict(t=0, vi=[0, 3.5, 11], nhin=[0, 1.0, -1], fov=44)], hk=dict(fade_ra=0.5), chu=[dict(text='Tập sau: Thế lợi', kieu='nho', y=0.82, tu=1.5, den=4.0)],
+     may=[dict(t=0, vi=[0, 3.2, 6.8], nhin=[0, 1.0, -1], fov=48)], hk=dict(fade_ra=0.5), chu=[dict(text='Tập sau: Thế lợi', kieu='nho', y=0.82, tu=1.5, den=4.0)],
      thoai=[dict(vai='dan', at=0.3, text='Trong khi đó, ở đại trạch họ Vương… tiệc mừng đã bày sẵn.')], am=dict(nen=[['dam-dong', 0.2]], nhac='le-hoi', nhac_to=0.4))
 
 for s in S:

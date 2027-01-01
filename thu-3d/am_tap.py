@@ -46,7 +46,9 @@ def main(tap):
             if sl.get('vong'): x = vang(x * 0.7, 0.22, 0.45, 5)
             mix_into(V, x * sl.get('to', 1.0), off + l['at'] - 0.02)
         for ten, to in am.get('nen', []):
-            if ten in NEN: mix_into(N, to * NEN[ten](d + 0.4)[:int((d + 0.4) * SR)] * np.clip(np.minimum(t_(d + 0.4) / 0.2, (d + 0.4 - t_(d + 0.4)) / 0.3), 0, 1), off - 0.2)
+            if ten in NEN:
+                sig = NEN[ten](d + 0.4); n = len(sig); tt = np.arange(n) / SR
+                mix_into(N, to * sig * np.clip(np.minimum(tt / 0.2, (n / SR - tt) / 0.3), 0, 1), off - 0.2)
         for s in am.get('sfx', []):
             ten, at, to = s[0], s[1], s[2] if len(s) > 2 else 0.5; dd = s[3] if len(s) > 3 else None
             if ten in SFX: mix_into(X, to * SFX[ten](dd), off + at)
@@ -59,7 +61,7 @@ def main(tap):
         d = b - a + 0.6; x = A.nhac(k, d) * to; n = len(x); e = np.ones(n); f = int(0.4 * SR); e[:f] = np.linspace(0, 1, f); e[-f:] = np.linspace(1, 0, f)
         mix_into(M, x * e, a - 0.1)
     # nhạc/nền nhỏ lại khi có thoại
-    ve = np.abs(V); w = int(0.25 * SR); ve = np.convolve(ve, np.ones(w) / w, 'same'); duck = 1 - 0.45 * np.clip(ve * 12, 0, 1)
+    ve = np.abs(V); w = int(0.25 * SR); cs = np.concatenate([[0], np.cumsum(ve)]); idx = np.arange(len(ve)); lo = np.clip(idx - w // 2, 0, len(ve)); hi = np.clip(idx + w // 2, 0, len(ve)); ve = (cs[hi] - cs[lo]) / np.maximum(1, hi - lo); duck = 1 - 0.45 * np.clip(ve * 12, 0, 1)
     out = V * 1.0 + (M * 0.9 + N * 0.8) * duck + X * 0.9
     out = np.tanh(out * 1.1) / np.tanh(1.1); out = out / max(1e-9, np.abs(out).max()) * 0.95
     od = os.path.join(HERE, 'khung-' + tap); os.makedirs(od, exist_ok=True)

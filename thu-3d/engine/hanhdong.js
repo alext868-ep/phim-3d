@@ -176,12 +176,12 @@ export const HD = {
     const p = coBan(a); p.rootX = 0.9; p.footL = null; p.footR = null; p.legRot = { left: [0.3 + 0.1 * Math.sin(u * 7), 0, 0.1], right: [0.5 + 0.1 * Math.sin(u * 7 + 1), 0, -0.1], leftK: 0.4, rightK: 0.5 };
     p.handL = V(0.35, 1.0, 0.25 + 0.05 * Math.sin(u * 9)); p.handR = V(-0.35, 1.0, 0.25); p.head = [-0.5, 0, 0]; p.wind = V(0, 0.3, -2.5); return p;
   },
-  'bo'(nv, u, a) { // bò lên bậc: a.tu [x,z,y] -> a.den [x,z,y] trong t0..t1 (tay kéo, gối đẩy)
+  'bo'(nv, u, a) { // bò lên bậc: tư thế quỳ cúi (tay chống phía trước) nghiêng theo dốc; a.tu [x,z,y] -> a.den [x,z,y] trong t0..t1
     const D = (a.t1 ?? 3) - (a.t0 ?? 0); const x = clamp(u / D); const A = V(a.tu[0], a.tu[2] || 0, a.tu[1]), Bp = V(a.den[0], a.den[2] || 0, a.den[1]);
-    const q = HD.quy(nv, 9, { ...a, vi: [0, 0], lay: 0, giu: 99 }); const p = { ...q }; p.pos = A.clone().lerp(Bp, x); p.heading = Math.atan2(Bp.x - A.x, Bp.z - A.z);
+    const p = HD.quy(nv, 9, { ...a, vi: [0, 0], quy: 0.01, lay: 0, giu: 99 }); p.pos = A.clone().lerp(Bp, x); p.heading = Math.abs(Bp.x - A.x) + Math.abs(Bp.z - A.z) > 0.02 ? Math.atan2(Bp.x - A.x, Bp.z - A.z) : deg(a.huong ?? 90);
     const w = Math.sin(u * (a.nhip || 1.2) * 2 * Math.PI);
-    p.rootX = -0.35; p.pos.y += 0.1; p.spine = [0.35, 0, 0.05 * w]; p.head = [-0.35, 0, 0]; p.hipPitch = 0.55;
-    p.handL = V(0.14, 0.32 + 0.08 * Math.max(0, w), 0.55 + 0.06 * w); p.handR = V(-0.14, 0.32 + 0.08 * Math.max(0, -w), 0.55 - 0.06 * w); p.fingL = p.fingR = 'cam'; p.wristL = [0, 0, -0.5]; p.wristR = [0, 0, -0.5];
+    p.rootX = -0.36; p.pos.y += 0.04; p.handL = V(0.13, 0.1 + 0.06 * Math.max(0, w), 0.45 + 0.05 * w); p.handR = V(-0.13, 0.1 + 0.06 * Math.max(0, -w), 0.45 - 0.05 * w);
+    p.head = [-0.1, 0, 0]; p.spine = [0.45, 0, 0.04 * w];
     if (a.met) p.expr = { sad: 0.5, blink: 0.35 }; return p;
   },
   'roi'(nv, u, a) { // rơi khỏi mép: a.tu [x,y,z], bay theo hướng a.huong_roi (độ), xoay người, tay quơ

@@ -11,17 +11,18 @@ const mt = f => fs.existsSync(f) ? fs.statSync(f).mtimeMs : 0;
 const engineT = Math.max(...fs.readdirSync(path.join(ROOT, 'engine')).map(f => mt(path.join(ROOT, 'engine', f))), mt(path.join(ROOT, 'shot.html')));
 const can = T.shots.filter(m => (!chi || chi.includes(m)) && (A.lai || mt(path.join(KD, m + '.mp4')) < Math.max(mt(path.join(SD, m + '.json')), mt(path.join(SD, 'giong.json')), A['ke-engine'] ? 0 : engineT)));
 console.log('can render', can.join(' ') || '(không)');
-function chay(ma) {
+function chay(ma, lan = 0) {
   return new Promise(res => {
     const out = path.join(KD, ma); fs.rmSync(out, { recursive: true, force: true });
-    const t0 = Date.now(); const p = spawn('node', ['render.mjs', '--shot', `shot/${tap}/${ma}.json`, '--w', W, '--h', H, '--out', out], { cwd: ROOT });
+    const t0 = Date.now(); const soKhung = Math.round((G[ma]?.dai || 5) * 24); const p = spawn('node', ['render.mjs', '--shot', `shot/${tap}/${ma}.json`, '--w', W, '--h', H, '--out', out], { cwd: ROOT, timeout: Math.max(600000, soKhung * 12000) });
     let log = ''; p.stdout.on('data', d => log += d); p.stderr.on('data', d => log += d);
     p.on('close', () => {
       const tam = (log.match(/"tam":\[(.*?)\]/) || [])[1] || '';
       const r = spawnSync(FF, ['-v', 'error', '-framerate', '24', '-i', path.join(out, 'f%04d.jpg'), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-y', path.join(KD, ma + '.mp4')]);
       fs.writeFileSync(path.join(KD, ma + '.tam'), tam);
       console.log(ma, 'xong', ((Date.now() - t0) / 1000).toFixed(0) + 's', r.status === 0 ? '' : 'LỖI MÃ HOÁ', (log.match(/lỗi trang.*$/m) || [''])[0]);
-      fs.rmSync(out, { recursive: true, force: true }); res();
+      fs.rmSync(out, { recursive: true, force: true });
+      if (r.status !== 0 && lan < 1) { console.log(ma, 'thử lại'); return chay(ma, lan + 1).then(res); } res();
     });
   });
 }

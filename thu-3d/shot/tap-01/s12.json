@@ -74,5 +74,8 @@
   "nhac": "em",
   "nhac_to": 0.3
  },
- "ma": "s12"
+ "ma": "s12",
+ "bc": {
+  "bong": true
+ }
 }
