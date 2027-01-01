@@ -97,3 +97,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 08: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-08.md, chương 13–14 "Dị biến")
 - Tập 09: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-09.md, chương 15–17 "Sư phụ")
 - Tập 10: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-10.md, chương 18–20 "Hồ lô") · **hết lô chương 11–20**
+- Tập 11: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-11.md, chương 21–22 "Đoạt Linh")
