@@ -1,0 +1,74 @@
+{
+ "dai": 3.6,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "mau": [
+    0.45,
+    0.12,
+    0.1
+   ],
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "tap-chat",
+   "nv": "vl",
+   "tu": 0,
+   "den": 3.6
+  },
+  {
+   "loai": "kien-bo",
+   "nv": "vl",
+   "tu": 0,
+   "den": 3.6,
+   "day": 0.1
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": -30,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Những giọt đen hôi thối thấm ra khỏi người — cậu hoàn toàn không hay.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s11"
+}

@@ -141,7 +141,7 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 10: **SẴN ĐỂ MAC RENDER (nháp)** — 64 shot, ~454 s (giọng xong; có s40b, s42b theo bản rà soát). `node dung_tap.mjs tap-10 --song 3 --w 854 --h 480`. Mới: khối nội công (linh thạch toả tơ, cầu linh khí, trọc khí phá), sưu hồn, đuổi khỏi Chính Viện (lốc gió), hốc giấu hồ lô, Hoả viện. · **hết lô chương 11–20**
 - Tập 11: **SẴN ĐỂ MAC RENDER (nháp)** — 56 shot, ~341 s (giọng xong). `node dung_tap.mjs tap-11 --song 3 --w 854 --h 480`. Mới: giàn hồ lô, linh dịch xanh trong bát, tán công (tơ xanh thoát ra, khói xám), gân xanh, uống sương suýt nổ.
 - Tập 12: **SẴN ĐỂ MAC RENDER (nháp)** — 56 shot, ~250 s (giọng xong). `node dung_tap.mjs tap-12 --song 3 --w 854 --h 480`. Mới: mộng cảnh B43 (không gian lam, vô số vật phát sáng), không gian rạn như kính, nhảy trong mộng, châu chữ số cổ.
-- Tập 13: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-13.md, chương 25–26 "Ngưng khí")
+- Tập 13: **SẴN ĐỂ MAC RENDER (nháp)** — 63 shot, ~353 s (giọng xong). `node dung_tap.mjs tap-13 --song 3 --w 854 --h 480`. Mới: đột phá Ngưng Khí (quầng bạc, vật phát sáng rung sóng, kiến bò, tạp chất đen, nhìn thấy linh khí trong vật), ba pháp thuật (lửa đầu ngón tắt phụt, vết nứt địa liệt, dẫn lực nhấc sỏi), phòng Lưu (cửa đạp tung, bàn tay khí vô hình, bóng rìu trên vách — không quay trực diện, ngăn bí mật có phù đỏ), bóng người trên giấy cửa sổ.
 - Tập 14: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-14.md, chương 27–28 "Tạp Vụ Xứ")
 - Tập 15: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-15.md, chương 29–30 "Hắc Tâm Vương") · **hết lô chương 21–30**
 - Tập 16: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-16.md, chương 31–32 "Tuyết thuỷ")

@@ -1,0 +1,86 @@
+{
+ "dai": 3.0,
+ "boicanh": "phong-luu",
+ "gio": "dem",
+ "bc": {
+  "cuaMo": true
+ },
+ "nv": {
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.9,
+      0.5
+     ],
+     "huong": -100,
+     "tay": "buong",
+     "p": {
+      "head": [
+       0.45,
+       0,
+       0
+      ],
+      "spine": [
+       0.1,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6,
+    "angry": 0.3,
+    "surprised": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.2,
+      0.1
+     ],
+     "huong": 100,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:th"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.0,
+    1.5,
+    2.0
+   ],
+   "nhin": [
+    0.4,
+    1.35,
+    -0.2
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Đó là lần đầu tiên Vương Lâm thấy một xác người đầm đìa máu.",
+   "to": 0.6,
+   "at": 0.3
+  }
+ ],
+ "ma": "s52"
+}

@@ -1,0 +1,147 @@
+{
+ "dai": 3.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.02,
+       1.5,
+       0.15
+      ],
+      "fingR": "cam",
+      "head": [
+       -0.3,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "ho-lo",
+     "hips",
+     {
+      "pos": [
+       0.16,
+       0,
+       0.1
+      ]
+     }
+    ],
+    [
+     "ho-lo",
+     "hips",
+     {
+      "pos": [
+       -0.16,
+       0,
+       0.1
+      ]
+     }
+    ],
+    [
+     "ho-lo",
+     "hips",
+     {
+      "pos": [
+       0.2,
+       0,
+       -0.05
+      ]
+     }
+    ],
+    [
+     "ho-lo",
+     "hips",
+     {
+      "pos": [
+       -0.2,
+       0,
+       -0.05
+      ]
+     }
+    ],
+    [
+     "ho-lo",
+     "hips",
+     {
+      "pos": [
+       0,
+       0,
+       -0.17
+      ]
+     }
+    ],
+    [
+     "ho-lo",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.02
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 1,
+    "aa": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Hạt châu chứa một mộng cảnh — một ngày trong đó bằng mười ngày ngoài đời. Vương Lâm tìm được cách mang linh tuyền vào.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

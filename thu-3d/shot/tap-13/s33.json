@@ -1,0 +1,100 @@
+{
+ "dai": 4.6,
+ "boicanh": "phong-luu",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "riu",
+   "vi": [
+    2.42,
+    0,
+    1.15
+   ],
+   "rot": [
+    0,
+    0,
+    0.22
+   ]
+  }
+ ],
+ "nv": {
+  "luu": {
+   "ma": "hoang-thu-lang",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.2,
+      0.45,
+      -0.55
+     ],
+     "huong": 90,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:th"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  },
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      -0.35
+     ],
+     "huong": -90,
+     "tay": "buong",
+     "p": {
+      "fingL": "fist",
+      "fingR": "fist"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:luu"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.6,
+    1.5,
+    2.1
+   ],
+   "nhin": [
+    0.9,
+    1.0,
+    -0.5
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "luu",
+   "text": "Trương Hổ, đừng bảo ta làm khó ngươi. Sắp cuối năm, ta cũng khổ lắm. Thế mà ngươi không lo làm, lại đâm bị thóc chọc bị gạo! Củi ngươi chặt ta đưa lên đan phòng — bị mắng cho một trận. Một trăm cân củi, ít nhất ba mươi cân là nước!",
+   "at": 0.3,
+   "nv": "luu"
+  }
+ ],
+ "ma": "s33"
+}

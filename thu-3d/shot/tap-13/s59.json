@@ -1,0 +1,135 @@
+{
+ "dai": 5.0,
+ "boicanh": "phong-luu",
+ "gio": "dem",
+ "bc": {
+  "cuaMo": true
+ },
+ "nv": {
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.6,
+      0.15
+     ],
+     "huong": -95,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.0,
+      0.6
+     ],
+     "huong": -60,
+     "p": {
+      "head": [
+       -0.25,
+       0,
+       0
+      ]
+     },
+     "t0": 2.6
+    }
+   ],
+   "cam": [
+    [
+     "boc-phu",
+     "leftHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.05
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     2.6,
+     {
+      "angry": 0.6,
+      "happy": 0.2
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.4,
+      0.1
+     ],
+     "huong": 85,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "phu-do",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.03
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:th"
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "th",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "th",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "th",
+   "text": "Chuyện này không liên quan tới ngươi. Phái có tra cũng chỉ ra ta — lúc đó ta đã rời Hằng Nhạc rồi. Hừ — Triệu quốc rộng lớn thế — ta không tin cả đời Trương Hổ này chỉ là một ký danh!",
+   "at": 0.2,
+   "nv": "th"
+  }
+ ],
+ "ma": "s59"
+}

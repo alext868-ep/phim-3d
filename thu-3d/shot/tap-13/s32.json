@@ -1,0 +1,73 @@
+{
+ "dai": 5.0,
+ "boicanh": "hnp-khu",
+ "gio": "trang-dem",
+ "hu": [
+  {
+   "loai": "bong-nguoi",
+   "vi": [
+    -4.0,
+    1.6,
+    -2.1
+   ],
+   "w": 1.1,
+   "h": 0.8,
+   "kieu": "cai"
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.15,
+      -1.9
+     ],
+     "huong": -90,
+     "tay": "buong",
+     "p": {
+      "head": [
+       0,
+       0,
+       -0.2
+      ],
+      "spine": [
+       0,
+       0,
+       -0.1
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -2.2,
+    1.55,
+    0.2
+   ],
+   "nhin": [
+    -3.7,
+    1.45,
+    -2.1
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "th",
+   "text": "Lưu sư huynh! Lúc đầu huynh giao tôi chặt củi, nói đủ một trăm cân là xong — sao giờ tăng lên một nghìn cân? Mấy năm nay tôi có thiếu hiếu kính huynh lần nào? Huynh ép tôi tới vậy — muốn đuổi tôi xuống núi mới vừa lòng à?",
+   "at": 0.3
+  }
+ ],
+ "ma": "s32"
+}

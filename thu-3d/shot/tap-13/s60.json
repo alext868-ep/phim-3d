@@ -1,0 +1,155 @@
+{
+ "dai": 5.6,
+ "boicanh": "hnp-khu",
+ "gio": "trang-dem",
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -5.45,
+    1.05,
+    -0.95
+   ],
+   "tu": 0,
+   "mau": "do",
+   "co": 0.08
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.6,
+      -1.2
+     ],
+     "huong": 60,
+     "tay": "buong",
+     "p": {
+      "handR": [
+       -0.05,
+       1.0,
+       0.3
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "phu-do",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.03
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:th"
+    ]
+   ]
+  },
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -4.5,
+      0.3
+     ],
+     "den": [
+      12,
+      0.3
+     ],
+     "t0": 0,
+     "t1": 5.6,
+     "chuky": 0.6
+    }
+   ],
+   "cam": [
+    [
+     "boc-phu",
+     "leftHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.05
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.6,
+    2.0,
+    3.4
+   ],
+   "nhin": [
+    -3.0,
+    1.1,
+    -1.0
+   ],
+   "fov": 44,
+   "den": {
+    "vi": [
+     1.4,
+     2.6,
+     3.9
+    ],
+    "fov": 50
+   }
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.6
+ },
+ "chu": [
+  {
+   "text": "Tập sau: Tạp Vụ Xứ",
+   "kieu": "giua",
+   "tu": 4.2,
+   "den": 5.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Người bạn đầu tiên của ta ở Hằng Nhạc…",
+   "nghi": true,
+   "at": 0.8,
+   "nv": "vl"
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.25
+   ]
+  ],
+  "sfx": [
+   [
+    "trong",
+    5.0,
+    0.5
+   ]
+  ],
+  "nhac": "lang",
+  "nhac_to": 0.4
+ },
+ "ma": "s60"
+}

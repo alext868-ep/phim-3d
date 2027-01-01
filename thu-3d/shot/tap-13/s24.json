@@ -1,0 +1,97 @@
+{
+ "dai": 3.6,
+ "boicanh": "suoi-nui",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "nam",
+     "vi": [
+      0.6,
+      -0.6
+     ],
+     "huong": 90,
+     "cao": 0.22
+    },
+    {
+     "hd": "toa-thien",
+     "t0": 0.5,
+     "vi": [
+      0.6,
+      -0.6
+     ],
+     "huong": 90,
+     "cao": 0.22,
+     "p": {
+      "handR": [
+       -0.05,
+       1.15,
+       0.3
+      ],
+      "fingR": "sword"
+     }
+    },
+    {
+     "hd": "toa-thien",
+     "t0": 2.4,
+     "vi": [
+      0.6,
+      -0.6
+     ],
+     "huong": 90,
+     "cao": 0.22,
+     "p": {
+      "handR": [
+       -0.05,
+       0.95,
+       0.55
+      ],
+      "fingR": "sword"
+     }
+    }
+   ],
+   "bieucam": [
+    [
+     0.5,
+     {
+      "surprised": 0.4,
+      "happy": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -35,
+    "xa": 1.4,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 36
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "suoi",
+    0.25
+   ]
+  ]
+ },
+ "ma": "s24"
+}

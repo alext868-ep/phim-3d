@@ -1,0 +1,57 @@
+{
+ "dai": 3.0,
+ "boicanh": "suoi-nui",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0.6,
+      -0.6
+     ],
+     "huong": 90,
+     "cao": 0.22
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "sad": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Cái này… xuống núi lừa phàm nhân thì được. Đem ra đánh nhau — vô dụng.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s28"
+}

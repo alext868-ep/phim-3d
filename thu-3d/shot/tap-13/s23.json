@@ -1,0 +1,102 @@
+{
+ "dai": 5.6,
+ "boicanh": "bien-may",
+ "gio": "chieu",
+ "nv": {
+  "at": {
+   "ma": "hoang-y-de-tu",
+   "mau": [
+    0.4,
+    0.16,
+    0.5
+   ],
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -5,
+       2.25,
+       -5
+      ],
+      [
+       5.6,
+       6,
+       4.55,
+       -9
+      ]
+     ],
+     "lech": 60
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "phi-kiem",
+   "duong": [
+    [
+     0,
+     -5,
+     2.2,
+     -5
+    ],
+    [
+     5.6,
+     6,
+     4.5,
+     -9
+    ]
+   ],
+   "mau": "tim",
+   "nam": true,
+   "co": 1.5
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.4,
+    2.5
+   ],
+   "nhin": [
+    -4,
+    2.6,
+    -5
+   ],
+   "fov": 44,
+   "den": {
+    "nhin": [
+     5,
+     4.2,
+     -9
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.4,
+  "fade_ra": 0.4,
+  "loc": "sepia(0.2)",
+  "vignette": 0.2
+ },
+ "chu": [
+  {
+   "text": "Tàng Kinh Các — kiếm tu",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 5.4
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Hằng Nhạc năm trăm năm trước thống nhất Triệu quốc — giờ tuy suy, Tàng Kinh Các vẫn giữ rất nhiều pháp môn. Trưởng bối thường khuyên chọn kiếm tu: dồn toàn bộ tu vi vào một thanh phi kiếm — về sau khó tiến, nhưng giai đoạn đầu uy lực lớn. Dẫn lực thuật chính là nền tảng để điều khiển phi kiếm.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s23"
+}

@@ -1,0 +1,77 @@
+{
+ "dai": 5.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "mau": [
+    0.3,
+    0.1,
+    0.08
+   ],
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "relaxed": 0.3
+     }
+    ],
+    [
+     1.8,
+     {
+      "sad": 0.6,
+      "blink": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Sách chép: Ngưng Khí tầng một như một cánh cửa — đẩy được là bước vào hàng tu tiên, từ đó dứt bỏ trần duyên, hoá giải chấp niệm.",
+   "at": 0.2
+  },
+  {
+   "vai": "vl",
+   "text": "Ta chặt được mọi thứ tục trần… nhưng không chặt được tình cha mẹ.",
+   "nghi": true,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s15"
+}

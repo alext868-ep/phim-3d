@@ -1,0 +1,82 @@
+{
+ "dai": 2.4,
+ "boicanh": "phong-luu",
+ "gio": "dem",
+ "bc": {
+  "cuaMo": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.2,
+      0.1
+     ],
+     "huong": 100,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      1.5,
+      0.2,
+      0.2
+     ]
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 1,
+    "sad": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.6,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "tim",
+    0.2,
+    0.5,
+    2.0
+   ],
+   [
+    "cop",
+    0.5,
+    0.15
+   ],
+   [
+    "cop",
+    0.9,
+    0.1
+   ]
+  ]
+ },
+ "ma": "s50"
+}

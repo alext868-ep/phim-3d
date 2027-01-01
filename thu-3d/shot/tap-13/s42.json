@@ -1,0 +1,187 @@
+{
+ "dai": 2.4,
+ "boicanh": "phong-luu",
+ "gio": "dem",
+ "bc": {
+  "cuaMo": true
+ },
+ "hu": [
+  {
+   "loai": "ban-tay-khi",
+   "nv": "vl",
+   "dich": "luu",
+   "tu": -1,
+   "chop": -0.2
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -2.2,
+      0.1
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.12,
+       1.42,
+       0.55
+      ],
+      "fingR": "sword",
+      "handL": [
+       0.2,
+       0.95,
+       0.1
+      ],
+      "fingL": "fist",
+      "spine": [
+       0.1,
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  "luu": {
+   "ma": "hoang-thu-lang",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.62,
+      -0.35
+     ],
+     "huong": 90,
+     "p": {
+      "spine": [
+       0.3,
+       0,
+       0.05
+      ],
+      "handR": [
+       -0.05,
+       1.15,
+       0.6
+      ],
+      "fingR": "fist",
+      "handL": [
+       0.2,
+       1.0,
+       0.0
+      ],
+      "fingL": "fist",
+      "head": [
+       0.15,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "dao-gam",
+     "rightHand",
+     {
+      "rot": [
+       1.5708,
+       0,
+       0
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 1,
+    "surprised": 1,
+    "aa": 0.8
+   }
+  },
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      2.32,
+      -0.35
+     ],
+     "huong": -90,
+     "p": {
+      "spine": [
+       -0.12,
+       0,
+       0
+      ],
+      "handL": [
+       0.25,
+       1.25,
+       0.15
+      ],
+      "handR": [
+       -0.25,
+       1.2,
+       0.15
+      ],
+      "fingL": "palm",
+      "fingR": "palm",
+      "head": [
+       -0.15,
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "luu",
+    "bo": "dau",
+    "goc": -10,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "luu",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    0,
+    0.02
+   ],
+   [
+    1.2,
+    0.02
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "luu",
+   "text": "Sức gì… thế này…?!",
+   "nghi": true,
+   "at": 0.4,
+   "nv": "luu"
+  }
+ ],
+ "ma": "s42"
+}

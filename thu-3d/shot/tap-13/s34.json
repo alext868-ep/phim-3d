@@ -1,0 +1,103 @@
+{
+ "dai": 4.6,
+ "boicanh": "phong-luu",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "riu",
+   "vi": [
+    2.42,
+    0,
+    1.15
+   ],
+   "rot": [
+    0,
+    0,
+    0.22
+   ]
+  }
+ ],
+ "nv": {
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.6,
+      -0.35
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.1,
+       1.3,
+       0.55
+      ],
+      "fingR": "chi",
+      "fingL": "fist"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:luu"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 1,
+    "aa": 0.5
+   }
+  },
+  "luu": {
+   "ma": "hoang-thu-lang",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.2,
+      0.45,
+      -0.55
+     ],
+     "huong": 90,
+     "tay": "dui"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "th",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "th",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "th",
+   "text": "Ngậm máu phun người! Chẳng qua hôm trước Triệu Phú Quý đút cho huynh một tờ tiên phù để đổi việc nhẹ — bị tôi trông thấy! Chuyện to tát gì! Huynh khốn nạn quá! Lão tử không làm nữa — ta đi tìm trưởng lão!",
+   "to": 1.1,
+   "at": 0.2,
+   "nv": "th"
+  }
+ ],
+ "ma": "s34"
+}

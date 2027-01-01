@@ -1,0 +1,62 @@
+{
+ "dai": 3.2,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "mau": [
+    0.3,
+    0.1,
+    0.08
+   ],
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -10,
+    "xa": 0.65,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.85)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Tuổi thơ lần lượt lướt qua… cậu nhìn chúng bình thản, như nhìn chuyện của người khác.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s14"
+}

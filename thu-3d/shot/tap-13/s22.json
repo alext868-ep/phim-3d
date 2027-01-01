@@ -1,0 +1,76 @@
+{
+ "dai": 4.6,
+ "boicanh": "suoi-nui",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "nam",
+     "vi": [
+      0.6,
+      -0.6
+     ],
+     "huong": 90,
+     "cao": 0.22
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.6
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "ao-do",
+   "vi": [
+    1.5,
+    0.08,
+    0.3
+   ],
+   "rot": [
+    0,
+    0.5,
+    0
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2.4,
+    2.0,
+    2.2
+   ],
+   "nhin": [
+    0.6,
+    0.3,
+    -0.6
+   ],
+   "fov": 44
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "suoi",
+    0.25
+   ],
+   [
+    "chim",
+    0.15
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Sách Ngưng Khí tam thiên còn chép ba pháp thuật — ai tới tầng một cũng dùng được: dẫn lực thuật, hoả cầu thuật, địa liệt thuật.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s22"
+}

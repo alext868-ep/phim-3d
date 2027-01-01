@@ -1,0 +1,121 @@
+{
+ "dai": 3.6,
+ "boicanh": "phong-luu",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "riu",
+   "vi": [
+    2.42,
+    0,
+    1.15
+   ],
+   "rot": [
+    0,
+    0,
+    0.22
+   ]
+  }
+ ],
+ "nv": {
+  "luu": {
+   "ma": "hoang-thu-lang",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.2,
+      0.45,
+      -0.55
+     ],
+     "huong": 90,
+     "tay": "dui"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0.55,
+      -0.45
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "t0": 1.0,
+     "p": {
+      "handR": [
+       -0.05,
+       1.0,
+       0.25
+      ],
+      "handL": [
+       0.05,
+       1.0,
+       0.25
+      ],
+      "fingR": "cam",
+      "fingL": "cam"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:th"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.9,
+    "blink": 0.4
+   }
+  },
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      -0.35
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "luu",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 0.8,
+    "cao": -0.05
+   },
+   "nhin": {
+    "nv": "luu",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "luu",
+   "text": "Trương Hổ, là ngươi ép ta. Trách thì trách số ngươi xui — thấy thứ không nên thấy. Hôm nay — ngươi ở lại đây đi! Trưởng lão mà biết chuyện — cả nhà ngươi, lão tử cũng tìm người diệt sạch!",
+   "at": 0.3,
+   "nv": "luu"
+  }
+ ],
+ "am": {
+  "nhac": "im"
+ },
+ "ma": "s35"
+}

@@ -1,0 +1,168 @@
+{
+ "dai": 1.6,
+ "boicanh": "phong-luu",
+ "gio": "dem",
+ "bc": {
+  "cuaMo": true
+ },
+ "hu": [
+  {
+   "loai": "ban-tay-khi",
+   "nv": "vl",
+   "dich": "luu",
+   "tu": -1,
+   "chop": -0.2,
+   "chap": 0,
+   "tan": 0.6
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -2.2,
+      0.1
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.12,
+       1.42,
+       0.55
+      ],
+      "fingR": "sword",
+      "handL": [
+       0.2,
+       0.95,
+       0.1
+      ],
+      "fingL": "fist",
+      "spine": [
+       0.1,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -2.2,
+      0.1
+     ],
+     "huong": 110,
+     "tay": "buong",
+     "t0": 0.5
+    }
+   ],
+   "nhin": [
+    [
+     0.3,
+     [
+      2.1,
+      1.5,
+      0.95
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0.3,
+     {
+      "surprised": 1,
+      "aa": 0.5
+     }
+    ]
+   ]
+  },
+  "luu": {
+   "ma": "hoang-thu-lang",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.62,
+      -0.35
+     ],
+     "huong": 90,
+     "p": {
+      "spine": [
+       0.25,
+       0,
+       0
+      ],
+      "handR": [
+       -0.05,
+       1.15,
+       0.6
+      ],
+      "fingR": "fist",
+      "handL": [
+       0.2,
+       1.0,
+       0.0
+      ],
+      "fingL": "fist"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "dao-gam",
+     "rightHand",
+     {
+      "rot": [
+       1.5708,
+       0,
+       0
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Trương Hổ, ngươi định làm gì?!",
+   "to": 1.2,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "vo-ngua",
+    0.6,
+    0.2
+   ]
+  ]
+ },
+ "ma": "s48"
+}

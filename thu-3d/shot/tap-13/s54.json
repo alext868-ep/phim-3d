@@ -1,0 +1,103 @@
+{
+ "dai": 5.0,
+ "boicanh": "phong-luu",
+ "gio": "dem",
+ "bc": {
+  "cuaMo": true
+ },
+ "nv": {
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.9,
+      0.5
+     ],
+     "huong": -100,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.9,
+      0.5
+     ],
+     "huong": -100,
+     "p": {
+      "handR": [
+       -0.1,
+       1.1,
+       0.3
+      ],
+      "fingR": "fist",
+      "spine": [
+       0.1,
+       0,
+       0
+      ]
+     },
+     "t0": 1.5
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.9,
+    "sad": 0.6,
+    "aa": 0.4
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.2,
+      0.1
+     ],
+     "huong": 100,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "th",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "th",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "th",
+   "text": "Vương Lâm, ngươi thấy rồi đấy — không phải ta muốn giết hắn! Hôm nay không có ngươi, Trương Hổ ta đã bị hắn giết rồi! Tất cả là hắn ép ta… là hắn ép ta!",
+   "to": 1.1,
+   "at": 0.2,
+   "nv": "th"
+  }
+ ],
+ "ma": "s54"
+}

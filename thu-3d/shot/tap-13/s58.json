@@ -1,0 +1,129 @@
+{
+ "dai": 4.0,
+ "boicanh": "phong-luu",
+ "gio": "dem",
+ "bc": {
+  "cuaMo": true
+ },
+ "nv": {
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -0.6,
+      0.15
+     ],
+     "huong": -95,
+     "p": {
+      "handR": [
+       -0.05,
+       1.15,
+       0.5
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "phu-do",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.03
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     2.0,
+     {
+      "angry": 0.7
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.4,
+      0.1
+     ],
+     "huong": 85,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.4,
+      0.1
+     ],
+     "huong": 85,
+     "p": {
+      "handR": [
+       -0.05,
+       1.1,
+       0.4
+      ],
+      "fingR": "cam"
+     },
+     "t0": 3.0
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:th"
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.7
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.0,
+    1.55,
+    1.8
+   ],
+   "nhin": [
+    -1.0,
+    1.3,
+    0.1
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Ngươi… việc gì phải thế. Lúc nãy nếu ngươi không giết hắn…",
+   "at": 0.2,
+   "nv": "vl"
+  },
+  {
+   "vai": "th",
+   "text": "Đừng nhắc nữa! Mấy năm nay ta chịu đủ rồi! Còn coi ta là bạn — thì cầm lấy!",
+   "to": 1.1,
+   "nv": "th"
+  }
+ ],
+ "ma": "s58"
+}

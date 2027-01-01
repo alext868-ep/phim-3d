@@ -1,0 +1,76 @@
+{
+ "dai": 3.6,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "blink": 1,
+      "angry": 0.5
+     }
+    ],
+    [
+     1.6,
+     {
+      "blink": 1,
+      "sad": 0.5
+     }
+    ],
+    [
+     2.4,
+     {
+      "blink": 1,
+      "angry": 0.8
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 15,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Vương Trác ba tháng là tầng một… ta không cam lòng.",
+   "nghi": true,
+   "at": 0.8,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s05"
+}

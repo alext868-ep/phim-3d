@@ -1,0 +1,224 @@
+{
+ "dai": 3.4,
+ "boicanh": "phong-luu",
+ "gio": "dem",
+ "bc": {
+  "cuaMo": true
+ },
+ "hu": [
+  {
+   "loai": "ban-tay-khi",
+   "nv": "vl",
+   "dich": "luu",
+   "tu": 0.9,
+   "chop": 2.6
+  },
+  {
+   "loai": "gan-xanh",
+   "nv": "vl",
+   "tu": 0.6,
+   "den": 3.4
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.2,
+      0.1
+     ],
+     "huong": 90,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -2.2,
+      0.1
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.12,
+       1.42,
+       0.55
+      ],
+      "fingR": "sword",
+      "handL": [
+       0.2,
+       0.95,
+       0.1
+      ],
+      "fingL": "fist",
+      "spine": [
+       0.1,
+       0,
+       0
+      ]
+     },
+     "t0": 0.4
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:luu"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "surprised": 0.6
+     }
+    ],
+    [
+     0.6,
+     {
+      "angry": 1,
+      "aa": 0.6
+     }
+    ]
+   ]
+  },
+  "luu": {
+   "ma": "hoang-thu-lang",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.6,
+      -0.35
+     ],
+     "huong": 90,
+     "p": {
+      "spine": [
+       0.25,
+       0,
+       0
+      ],
+      "handR": [
+       -0.05,
+       1.15,
+       0.6
+      ],
+      "fingR": "fist",
+      "handL": [
+       0.2,
+       1.0,
+       0.0
+      ],
+      "fingL": "fist"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "dao-gam",
+     "rightHand",
+     {
+      "rot": [
+       1.5708,
+       0,
+       0
+      ]
+     }
+    ]
+   ]
+  },
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      2.32,
+      -0.35
+     ],
+     "huong": -90,
+     "p": {
+      "spine": [
+       -0.12,
+       0,
+       0
+      ],
+      "handL": [
+       0.25,
+       1.25,
+       0.15
+      ],
+      "handR": [
+       -0.25,
+       1.2,
+       0.15
+      ],
+      "fingL": "palm",
+      "fingR": "palm",
+      "head": [
+       -0.15,
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "cham": [
+  [
+   0.4,
+   2.6,
+   0.4
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.5,
+    "cao": 0.05
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 36
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "gio-manh",
+    0.9,
+    0.5,
+    1.5
+   ],
+   [
+    "no",
+    2.6,
+    0.3
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Dừng tay!",
+   "to": 1.2,
+   "at": 0.6,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s40"
+}
