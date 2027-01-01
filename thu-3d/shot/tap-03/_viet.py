@@ -76,7 +76,7 @@ shot('s26', dai=4.6, **BD('sang-suong'), nv=dict(ndt=NDT0, tam=TAM16), hu=[dict(
      may=[dict(t=0, vi=[50, 19.1, 5], nhin=[50, 18.8, 0.8], fov=38)], thoai=[dict(vai='nu', nv='ndt', at=0.3, text='Sư huynh, ba mươi chín người thi, bỏ cuộc hai mươi lăm; ngoài ba người hợp lệ, còn mười một người kiên trì tới cuối.')])
 shot('s27', dai=4.6, **BD('sang-suong'), nv=dict(tam={**TAM16, 'hd': [dung([51, 1.0], -80, 'sau', cao=17.6), dung([51, 1.0], 100, 'sau', cao=17.6, t0=9, tu_huong=-80)]}, ndt=NDT0),
      may=[dict(t=0, vi=dict(nv='tam', bo='dau', goc=-20, xa=1.1), nhin=dict(nv='tam', bo='dau', lech=[0, -0.1, 0]), fov=32)],
-     thoai=[dict(vai='tam', nv='tam', at=0.2, text='Ba người hợp lệ — đưa tới Tạp Vụ Xứ. Hai mươi lăm kẻ bỏ cuộc — trả về gia tộc. Mười một đứa này, tỉnh lại thì đưa tới Kiếm Linh Các, xem có đứa nào hữu duyên với kiếm linh.')])
+     thoai=[dict(vai='tam', nv='tam', at=0.2, text='Ba người hợp lệ — đưa tới Tạp Vụ Xứ. Hai mươi lăm kẻ bỏ cuộc — trả về gia tộc. Mười một đứa này, tỉnh lại thì đưa tới Kiếm Linh Các, xem có đứa nào hữu duyên với kiếm linh. Không có — cũng trả về.')])
 S[-1]['nv']['tam']['hd'][1]['t0'] = 4.0
 # ---------- Kiếm Linh Các ----------
 KL = dict(boicanh='kiem-linh-cac', gio='may-xam')
