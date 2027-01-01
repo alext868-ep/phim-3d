@@ -50,3 +50,28 @@ s54: đèn quá mạnh ở mặt → đã hạ đèn còn 17%
 s56: đèn quá mạnh ở mặt → đã hạ đèn còn 17%
 s55: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
 s55: người đang nói (vl) mất đầu khỏi khung t=5.5
+s08: đèn quá mạnh ở mặt → đã hạ đèn còn 23%
+s08: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s07: đèn quá mạnh ở mặt → đã hạ đèn còn 33%
+s05: đèn quá mạnh ở mặt → đã hạ đèn còn 33%
+s14: khung trống (không thấy nhân vật nào) t=0.0
+s14: khung trống (không thấy nhân vật nào) t=0.5
+s14: khung trống (không thấy nhân vật nào) t=1.0
+s14: khung trống (không thấy nhân vật nào) t=1.5
+s14: khung trống (không thấy nhân vật nào) t=2.0
+s09: đèn quá mạnh ở mặt → đã hạ đèn còn 17%
+s09: đèn quá mạnh ở mặt → đã hạ đèn còn 22%
+s09: đèn quá mạnh ở mặt → đã hạ đèn còn 21%
+s09: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s09: đèn quá mạnh ở mặt → đã hạ đèn còn 16%
+s21b: tsh lọt vào đồ vật → đẩy ra 0.21m
+s21b: khung trống (không thấy nhân vật nào) t=0.0
+s21b: khung trống (không thấy nhân vật nào) t=0.5
+s22: tsh lọt vào đồ vật → đẩy ra 0.11m; cha lọt vào đồ vật → đẩy ra 0.17m
+s23: tsh lọt vào đồ vật → đẩy ra 0.11m
+s26: tsh lọt vào đồ vật → đẩy ra 0.18m
+s27: tsh lọt vào đồ vật → đẩy ra 0.11m
+s27: khung trống (không thấy nhân vật nào) t=1.0
+s27: khung trống (không thấy nhân vật nào) t=1.5
+s27: khung trống (không thấy nhân vật nào) t=2.0
+s44: vl lọt vào đồ vật → đẩy ra 0.47m

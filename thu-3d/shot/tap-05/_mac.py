@@ -14,7 +14,7 @@ def mac(S):
     s['s17b']['may'] = [dict(t=0, vi=[0.72, 1.2, -1.6], nhin=[0.6, 0.62, -1.97], fov=30)]
     for m in ('s17', 's17b'):  # tờ thư chìm trong mặt bàn
         for h in s[m]['hu']:
-            if h.get('ten') == 'thu': h['vi'] = [h['vi'][0], 0.665, h['vi'][2]]
+            if h.get('ten') == 'thu': h['vi'] = [h['vi'][0] + 0.02, 0.665, h['vi'][2] + 0.07]
     # s25: người rơi ra ngoài khung
     s['s25']['may'] = [dict(t=0, vi=[4, 8, 12], nhin=dict(nv='vl', bo='nguc'), fov=40)]
     # s36: mất đầu khi quỳ
@@ -38,7 +38,7 @@ def mac(S):
     # --- bạch hổ mới (GLB dài 2.9 m, to hơn hổ khối cũ): lùi máy, lùi hổ để không dính vào máy / xuyên Vương Lâm ---
     ho = lambda m: next(h for h in s[m]['hu'] if h['loai'] == 'bach-ho')
     ho('s02')['buoc'] = 0
-    s['s02']['may'] = [dict(t=0, vi=[0.9, 1.3, 0.9], nhin=[-1.15, 1.0, -2.5], fov=30)]
+    s['s02']['may'] = [dict(t=0, vi=[3.0, 1.0, -2.6], nhin=[-1.2, 0.98, -2.9], fov=36)]
     s['s04']['may'] = [dict(t=0, vi=[2.3, 0.9, 1.6], nhin=[-1.0, 0.95, -2.0], fov=34)]
     ho('s05')['vo'] = [0.9, 1.4, [-1.2, 0, -2.2], [-0.7, 0, -1.5]]
     ho('s05b')['vi'] = [-0.75, 0, -1.55]

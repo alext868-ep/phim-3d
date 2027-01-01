@@ -70,7 +70,7 @@ export function laThu(parent, pos, c = 0.2, o = {}) {
   const key = o.chu || 'x'; if (!_thu[key]) _thu[key] = canvasTex(512, 384, (g, w, h) => {
     const gr = g.createLinearGradient(0, 0, w, h); gr.addColorStop(0, '#efe2c2'); gr.addColorStop(1, '#dcc89e'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
     const r = rnd(7); for (let i = 0; i < 500; i++) { g.fillStyle = `rgba(120,90,50,${r() * 0.06})`; g.fillRect(r() * w, r() * h, 2 + r() * 6, 1 + r() * 3); }
-    g.fillStyle = 'rgba(40,28,20,0.85)'; g.font = 'bold 26px "Segoe UI", Arial, sans-serif';
+    g.fillStyle = 'rgba(40,28,20,0.85)'; g.font = 'italic 600 30px "Times New Roman", "Liberation Serif", serif';
     const dong = (o.chu || 'Cha mẹ kính yêu,|con đi tìm đường tu tiên.|Cha mẹ đừng lo cho con.|Thiết Trụ bất hiếu|xin được lạy tạ.|— con, Thiết Trụ').split('|');
     dong.forEach((d, i) => { g.save(); g.translate(40, 60 + i * 52); g.rotate((r() - 0.5) * 0.03); g.fillText(d, 0, 0); g.restore(); });
     g.strokeStyle = 'rgba(120,90,60,0.35)'; g.lineWidth = 2; for (const x of [w / 3, w * 2 / 3]) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, h); g.stroke(); } // nếp gấp
@@ -78,7 +78,7 @@ export function laThu(parent, pos, c = 0.2, o = {}) {
   const geo = new THREE.PlaneGeometry(c, c * 0.75, 12, 6); const P = geo.attributes.position;
   for (let i = 0; i < P.count; i++) { const x = P.getX(i) / c + 0.5, y = P.getY(i) / (c * 0.75) + 0.5; const gap = Math.abs(((x * 3) % 1) - 0.5) * 2; P.setZ(i, c * (0.025 * gap + 0.04 * Math.pow(Math.max(0, y - 0.8), 2) * 6 + 0.02 * Math.pow(Math.max(0, 0.15 - x), 2) * 40)); }
   geo.computeVertexNormals(); const g = new THREE.Group(); g.position.set(...pos); parent.add(g);
-  mesh(geo, toon(0xffffff, _thu[key], { side: THREE.DoubleSide }), g, [0, 0.004, 0], { rot: [-Math.PI / 2, 0, o.xoay ?? 0.2], outline: false }); return g;
+  mesh(geo, toon(0xffffff, _thu[key], { side: THREE.DoubleSide }), g, [0, 0.004, 0], { rot: [-Math.PI / 2, 0, o.xoay ?? 0.2], outline: false }).receiveShadow = false; return g; // giấy mỏng tự đổ bóng thành vằn
 }
 
 // tia sáng lọt khe (nón mờ cộng sáng) + bụi lơ lửng trong tia
