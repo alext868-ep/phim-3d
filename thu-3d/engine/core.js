@@ -70,23 +70,27 @@ export function glowTex() {
 
 // ---------- hệ hạt (cộng sáng / thường) ----------
 export function makePoints(scene, camera, H, n, additive) {
-  const g = new THREE.BufferGeometry();
+  // hạt = tấm vuông instanced hướng máy, KHÔNG dùng THREE.Points: GPU chặn cỡ điểm (Mac ~511 px) nên ở 1080p mây/khói vỡ thành đốm tròn, mỗi máy một khác
+  const g = new THREE.InstancedBufferGeometry(); g.instanceCount = 0;
   const pos = new Float32Array(n * 3), col = new Float32Array(n * 4), size = new Float32Array(n);
-  g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('color', new THREE.BufferAttribute(col, 4)); g.setAttribute('size', new THREE.BufferAttribute(size, 1));
+  g.setAttribute('position', new THREE.BufferAttribute(new Float32Array([-0.5, -0.5, 0, 0.5, -0.5, 0, 0.5, 0.5, 0, -0.5, 0.5, 0]), 3)); g.setIndex([0, 1, 2, 0, 2, 3]);
+  g.setAttribute('tam', new THREE.InstancedBufferAttribute(pos, 3)); g.setAttribute('mau', new THREE.InstancedBufferAttribute(col, 4)); g.setAttribute('size', new THREE.InstancedBufferAttribute(size, 1));
   const m = new THREE.ShaderMaterial({
     transparent: true, depthWrite: false, blending: additive ? THREE.AdditiveBlending : THREE.NormalBlending,
-    uniforms: { sc: { value: 1 } },
-    vertexShader: `attribute float size; attribute vec4 color; varying vec4 vc; uniform float sc;
-      void main(){ vc = color; vec4 mv = modelViewMatrix*vec4(position,1.); gl_PointSize = min(700., size*sc/ -mv.z); gl_Position = projectionMatrix*mv; }`,
+    vertexShader: `attribute float size; attribute vec3 tam; attribute vec4 mau; varying vec4 vc; varying vec2 uvh;
+      void main(){ vc = mau; uvh = position.xy; vec4 mv = modelViewMatrix*vec4(tam,1.); vec4 p = projectionMatrix*mv;
+        if (p.w < .05) { gl_Position = vec4(2.,2.,2.,1.); return; }
+        float d = min(size*projectionMatrix[1][1], 2.13*p.w); // trần ~1.06 chiều cao khung, mọi độ phân giải như nhau
+        p.xy += position.xy*d*vec2(projectionMatrix[0][0]/projectionMatrix[1][1], 1.); gl_Position = p; }`,
     fragmentShader: additive
-      ? `varying vec4 vc; void main(){ float d = length(gl_PointCoord-.5)*2.; float a = exp(-d*d*3.5)*(1.-smoothstep(.85,1.,d)); float core = exp(-d*d*28.); gl_FragColor = vec4(vc.rgb*a + vec3(core)*.6*vc.a, 1.)*vc.a; }`
-      : `varying vec4 vc; void main(){ float d = length(gl_PointCoord-.5)*2.; float a = (1.-smoothstep(.3,1.,d)); gl_FragColor = vec4(vc.rgb, vc.a*a); }`
+      ? `varying vec4 vc; varying vec2 uvh; void main(){ float d = length(uvh)*2.; float a = exp(-d*d*3.5)*(1.-smoothstep(.85,1.,d)); float core = exp(-d*d*28.); gl_FragColor = vec4(vc.rgb*a + vec3(core)*.6*vc.a, 1.)*vc.a; }`
+      : `varying vec4 vc; varying vec2 uvh; void main(){ float d = length(uvh)*2.; float a = (1.-smoothstep(.3,1.,d)); gl_FragColor = vec4(vc.rgb, vc.a*a); }`
   });
-  const p = new THREE.Points(g, m); p.frustumCulled = false; p.renderOrder = additive ? 10 : 9; scene.add(p);
+  const p = new THREE.Mesh(g, m); p.frustumCulled = false; p.renderOrder = additive ? 10 : 9; scene.add(p);
   const sys = { n, k: 0 };
   sys.emit = (v, s, c, a = 1) => { if (sys.k >= n || a <= 0.003) return; const i = sys.k++; pos[i * 3] = v.x; pos[i * 3 + 1] = v.y; pos[i * 3 + 2] = v.z; col[i * 4] = c[0]; col[i * 4 + 1] = c[1]; col[i * 4 + 2] = c[2]; col[i * 4 + 3] = a; size[i] = s; };
   sys.begin = () => { sys.k = 0; };
-  sys.end = () => { for (let i = sys.k; i < n; i++) size[i] = 0; g.attributes.position.needsUpdate = g.attributes.color.needsUpdate = g.attributes.size.needsUpdate = true; m.uniforms.sc.value = H / 2 / Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)); };
+  sys.end = () => { g.instanceCount = sys.k; for (const a of ['tam', 'mau', 'size']) g.attributes[a].needsUpdate = true; };
   return sys;
 }
 
