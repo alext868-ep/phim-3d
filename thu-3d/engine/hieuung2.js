@@ -110,12 +110,13 @@ export function tanCong(k, ctx, o) {
         else { const p = A.clone().add(lech).add(V(Math.sin(ph * 5 + i) * 0.1 * ph, ph * 0.9, Math.cos(ph * 4 + j) * 0.1 * ph)); k.DUST.emit(p, 0.08 + ph * 0.22, [0.42, 0.41, 0.4], 0.45 * (1 - ph)); } } }
     if (!xam) k.FX.emit(B, 0.18, [0.45, 1, 0.6], 0.5 + 0.2 * Math.sin(t * 9)); });
 }
-// gân xanh nổi (ch.22): đốm sáng xanh giật theo nhịp tim dọc tay/ cổ/ thái dương: o {nv, tu, den}
+// gân xanh nổi (ch.22): đốm sáng xanh giật theo nhịp tim dọc tay/ cổ/ thái dương: o {nv, tu, den}; o.mau [r,g,b]; o.chi = giây: chỉ bạc bò từ cổ lên đầu trong o.chi giây (chỉ cổ–đầu)
 export function ganXanh(k, ctx, o) {
   const BO = [['leftUpperArm', 'leftLowerArm'], ['leftLowerArm', 'leftHand'], ['rightUpperArm', 'rightLowerArm'], ['rightLowerArm', 'rightHand'], ['neck', 'head']];
   k.capNhat.push(t => { if (t < (o.tu ?? 0) || t > (o.den ?? 1e9)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const nhip = 0.55 + 0.45 * Math.pow(Math.max(0, Math.sin(t * 2 * Math.PI * 2.2)), 3);
-    for (const [a, b] of BO) { const A = nv.vrm.humanoid.getNormalizedBoneNode(a), Bn = nv.vrm.humanoid.getNormalizedBoneNode(b); if (!A || !Bn) continue; const pa = A.getWorldPosition(V()), pb = Bn.getWorldPosition(V());
-      for (let i = 0; i < 12; i++) { const u = i / 11; const p = pa.clone().lerp(pb, u).add(V(Math.sin(u * 17 + a.length) * 0.02, Math.cos(u * 13) * 0.015, Math.sin(u * 11 + 1) * 0.02)); k.FX.emit(p, 0.016 * nhip + 0.006, [0.3, 0.75, 0.45], 0.8 * nhip); } } });
+    const bo = o.chi ? [['upperChest', 'neck'], ['neck', 'head']] : BO; const lan = o.chi ? Math.min(1, (t - (o.tu ?? 0)) / o.chi) * 2 : 9; let ib = 0;
+    for (const [a, b] of bo) { const lanB = lan - ib++; if (lanB <= 0) continue; const A = nv.vrm.humanoid.getNormalizedBoneNode(a), Bn = nv.vrm.humanoid.getNormalizedBoneNode(b); if (!A || !Bn) continue; const pa = A.getWorldPosition(V()), pb = Bn.getWorldPosition(V());
+      for (let i = 0; i < 12; i++) { const u = i / 11; if (u > lanB) break; const p = pa.clone().lerp(pb, u).add(V(Math.sin(u * 17 + a.length) * 0.02, Math.cos(u * 13) * 0.015, Math.sin(u * 11 + 1) * 0.02)); if (o.chi) { p.x += Math.sin(u * 23 + t * 3) * 0.03; p.z += 0.05; } k.FX.emit(p, 0.016 * nhip + 0.006, o.mau || [0.3, 0.75, 0.45], 0.8 * nhip); } } });
 }
 // không gian rạn như kính (mộng cảnh bị "xé"): vết nứt trắng lan từ giữa khung ra, chớp trắng: o {tu, den}
 export function ranKinh(k, o) {
@@ -177,20 +178,20 @@ export function danLuc(k, o, doVat) {
     if (d > 0 && y > 0.005 || (d > 0 && d < 0.6)) { const P = soi.position; for (let f = 0; f < 5; f++) { const an = -0.9 + f * 0.45; for (let s = 0; s < 5; s++) k.FX.emit(P.clone().add(V(Math.sin(an) * (0.05 + s * 0.02), -0.04 + s * 0.025 + Math.cos(an) * 0.02, Math.cos(an) * 0.03)), 0.025, [0.8, 0.9, 1], 0.5); } k.FX.emit(P, 0.18, [0.75, 0.85, 1], 0.3); } });
 }
 // bàn tay vô hình khổng lồ (dẫn lực thuật dồn hết sức): luồng khí trong suốt từ tay người thi triển (o.nv) phóng tới, thành bàn tay chộp lấy o.dich;
-//   o {nv, dich, tu (phóng), chop (chộp), chap (bắt đầu chập chờn), tan (vỡ vụn), den}
+//   o {nv, dich, tu (phóng), chop (chộp), chap (bắt đầu chập chờn), tan (vỡ vụn), den}; o.troi = độ cao (m): bàn tay chụp thẳng từ trời xuống (không cần o.nv); o.lon = hệ số to (3 = nắm trọn cả người)
 export function banTayKhi(k, ctx, o) {
   const NGON = []; for (let f = 0; f < 5; f++) { const x = -0.32 + f * 0.16, dai = f === 0 ? 0.35 : [0, 0.55, 0.62, 0.58, 0.45][f]; NGON.push([x, dai, f === 0]); }
-  k.capNhat.push(t => { const d = t - (o.tu ?? 0); if (d < 0 || t > (o.den ?? 1e9)) return; const A = ctx.nv[o.nv], B = ctx.nv[o.dich]; if (!A || !B) return;
-    const tay = A.diem('tayP'), dich = B.diem('nguc'); const dir = dich.clone().sub(tay); const L = dir.length(); dir.normalize(); const side = V(0, 1, 0).cross(dir).normalize(), up = dir.clone().cross(side).normalize();
+  k.capNhat.push(t => { const d = t - (o.tu ?? 0); if (d < 0 || t > (o.den ?? 1e9)) return; const A = ctx.nv[o.nv], B = ctx.nv[o.dich]; if ((!A && !o.troi) || !B) return; const S = o.lon ?? 1, Sp = Math.sqrt(S);
+    const dich = B.diem('nguc'); if (o.troi) dich.y -= 0.25; const tay = o.troi ? dich.clone().add(V(0.001, o.troi, 0.002)) : A.diem('tayP'); const dir = dich.clone().sub(tay); const L = dir.length(); dir.normalize(); const side = V(0, 1, 0).cross(dir).normalize(), up = dir.clone().cross(side).normalize();
     const phong = clamp(d / 0.5, 0, 1); const chop = o.chop != null ? clamp((t - o.chop) / 0.35, 0, 1) : 0; const tan = o.tan != null ? clamp((t - o.tan) / 0.6, 0, 1) : 0;
     let sang = 0.85 * (1 - tan); if (o.chap != null && t > o.chap) sang *= 0.45 + 0.55 * Math.abs(Math.sin(t * 17 + Math.sin(t * 5) * 3));
-    for (let i = 0; i < 60; i++) { const u = ((t * 1.4 + i / 60) % 1) * phong; const p = tay.clone().addScaledVector(dir, u * L * 0.8).addScaledVector(side, Math.sin(u * 12 + i) * 0.05 * (1 + u)).addScaledVector(up, Math.cos(u * 9 + i) * 0.05 * (1 + u)); k.FX.emit(p, 0.03 + u * 0.05, [0.82, 0.9, 1], sang * 0.8); }
-    if (phong < 1) return; const tam = dich.clone().addScaledVector(dir, -0.1); const co = 1.0 - chop * 0.35; const vo = tan > 0 ? tan * 0.9 : 0;
-    for (let i = 0; i < 90; i++) { const an = i / 90 * 6.283; const p = tam.clone().addScaledVector(dir, -0.15).addScaledVector(side, Math.cos(an) * 0.42 * co).addScaledVector(up, Math.sin(an) * 0.34 * co); if (vo) p.add(V((hash(i, 1) - 0.5) * vo, (hash(i, 2) - 0.5) * vo, (hash(i, 3) - 0.5) * vo)); k.FX.emit(p, 0.06, [0.85, 0.92, 1], sang); }
-    for (let i = 0; i < 40; i++) { const p = tam.clone().addScaledVector(dir, -0.15).addScaledVector(side, (hash(i, 11) - 0.5) * 0.7 * co).addScaledVector(up, (hash(i, 12) - 0.5) * 0.55 * co + Math.sin(t * 3 + i) * 0.02); k.FX.emit(p, 0.09, [0.7, 0.82, 1], sang * 0.35); }
-    for (const [x, dai, cai] of NGON) { const cong = 0.2 + chop * 1.3; for (let s = 0; s < 14; s++) { const u = s / 13; const ang = u * cong; const p = tam.clone().addScaledVector(side, (cai ? -0.42 : x) * co).addScaledVector(up, (cai ? -0.1 : 0.3) * co + Math.sin(ang) * dai * 0.6 * (cai ? -0.5 : 1)).addScaledVector(dir, -0.15 + (1 - Math.cos(ang)) * dai * 0.8 - u * 0.05 + (cai ? u * dai * 0.6 : 0));
-        if (vo) p.add(V((hash(s, x * 10 + 5) - 0.5) * vo, (hash(s, x * 10 + 6) - 0.5) * vo - vo * 0.3, (hash(s, x * 10 + 7) - 0.5) * vo)); k.FX.emit(p, 0.075, [0.88, 0.94, 1], sang * 1.1); } }
-    k.FX.emit(tam, 1.3, [0.6, 0.75, 1], sang * 0.3); if (chop > 0 && tan === 0) for (let i = 0; i < 16; i++) k.DUST.emit(tam.clone().add(V((hash(i, 4) - 0.5) * 0.8, (hash(i, 5) - 0.5) * 1.0, (hash(i, 6) - 0.5) * 0.8)), 0.15, [0.8, 0.85, 0.95], 0.06); });
+    for (let i = 0; i < 60; i++) { const u = ((t * 1.4 + i / 60) % 1) * phong; const p = tay.clone().addScaledVector(dir, u * L * 0.8).addScaledVector(side, Math.sin(u * 12 + i) * 0.05 * (1 + u) * S).addScaledVector(up, Math.cos(u * 9 + i) * 0.05 * (1 + u) * S); k.FX.emit(p, (0.03 + u * 0.05) * Sp, [0.82, 0.9, 1], sang * 0.8); }
+    if (phong < 1) return; const tam = dich.clone().addScaledVector(dir, -0.1); const co = (1.0 - chop * 0.35) * S; const vo = tan > 0 ? tan * 0.9 * S : 0;
+    for (let i = 0; i < 90; i++) { const an = i / 90 * 6.283; const p = tam.clone().addScaledVector(dir, -0.15 * S).addScaledVector(side, Math.cos(an) * 0.42 * co).addScaledVector(up, Math.sin(an) * 0.34 * co); if (vo) p.add(V((hash(i, 1) - 0.5) * vo, (hash(i, 2) - 0.5) * vo, (hash(i, 3) - 0.5) * vo)); k.FX.emit(p, 0.06 * Sp, [0.85, 0.92, 1], sang); }
+    for (let i = 0; i < 40; i++) { const p = tam.clone().addScaledVector(dir, -0.15).addScaledVector(side, (hash(i, 11) - 0.5) * 0.7 * co).addScaledVector(up, (hash(i, 12) - 0.5) * 0.55 * co + Math.sin(t * 3 + i) * 0.02); k.FX.emit(p, 0.09 * Sp, [0.7, 0.82, 1], sang * 0.35); }
+    for (const [x, dai0, cai] of NGON) { const dai = dai0 * S; const cong = 0.2 + chop * 1.3; for (let s = 0; s < 14; s++) { const u = s / 13; const ang = u * cong; const p = tam.clone().addScaledVector(side, (cai ? -0.42 : x) * co).addScaledVector(up, (cai ? -0.1 : 0.3) * co + Math.sin(ang) * dai * 0.6 * (cai ? -0.5 : 1)).addScaledVector(dir, -0.15 * S + (1 - Math.cos(ang)) * dai * 0.8 - u * 0.05 + (cai ? u * dai * 0.6 : 0));
+        if (vo) p.add(V((hash(s, x * 10 + 5) - 0.5) * vo, (hash(s, x * 10 + 6) - 0.5) * vo - vo * 0.3, (hash(s, x * 10 + 7) - 0.5) * vo)); k.FX.emit(p, 0.075 * Sp, [0.88, 0.94, 1], sang * 1.1); } }
+    k.FX.emit(tam, 1.3 * S, [0.6, 0.75, 1], sang * 0.3); if (chop > 0 && tan === 0) for (let i = 0; i < 16; i++) k.DUST.emit(tam.clone().add(V((hash(i, 4) - 0.5) * 0.8, (hash(i, 5) - 0.5) * 1.0, (hash(i, 6) - 0.5) * 0.8)), 0.15, [0.8, 0.85, 0.95], 0.06); });
 }
 // nước đen loang trôi xuôi khi giặt áo tạp chất: o {vi, huong [dx, dz], tu, den, dai}
 export function nuocDen(k, o) {
@@ -383,11 +384,11 @@ export function quangDo(k, o) {
     k.FX.emit(C, R * 2.4 * a, [0.8, 0.1, 0.05], 0.45); k.FX.emit(C, R * 1.2 * a, [1, 0.25, 0.1], 0.5); k.FX.emit(C, R * 0.5 * a, [1, 0.5, 0.3], 0.5);
     for (let i = 0; i < 60; i++) { const an = hash(i, 1) * 6.283 + t * 0.3, r = R * (0.5 + hash(i, 2) * 0.8); k.FX.emit(C.clone().add(V(Math.cos(an) * r, Math.sin(an * 1.7) * r * 0.5, Math.sin(an) * r * 0.4)), 0.15, [1, 0.3, 0.12], 0.5 * a); } });
 }
-// năm vầng ngũ hành xoay quanh một điểm (kim, mộc, thuỷ, hoả, thổ): o {vi, r, tu, den}
+// năm vầng ngũ hành xoay quanh một điểm (kim, mộc, thuỷ, hoả, thổ): o {vi, r, tu, den}; o.sang [5 hệ số sáng theo thứ tự kim mộc thuỷ hoả thổ]; o.cho = chỉ số vầng đang chờ (nhấp nháy sáng dần)
 export function nguHanh(k, o) {
   const C = V3(o.vi), R = o.r ?? 1.2, M = [[1, 0.85, 0.3], [0.35, 1, 0.4], [0.3, 0.6, 1], [1, 0.3, 0.15], [0.8, 0.6, 0.3]];
-  k.capNhat.push(t => { if (!trong(t, o)) return; M.forEach((m, j) => { const a0 = j / 5 * 6.283 + t * 0.5; const P = C.clone().add(V(Math.cos(a0) * R, Math.sin(a0 * 2) * 0.15, Math.sin(a0) * R)); k.FX.emit(P, 0.35, m, 0.7);
-    for (let i = 0; i < 30; i++) { const a = i / 30 * 6.283; k.FX.emit(P.clone().add(V(Math.cos(a) * 0.25, Math.sin(a) * 0.25, 0)), 0.05, m, 0.6); } }); k.FX.emit(C, 0.4, [0.7, 0.7, 0.72], 0.5); });
+  k.capNhat.push(t => { if (!trong(t, o)) return; M.forEach((m, j) => { const a0 = j / 5 * 6.283 + t * 0.5; const P = C.clone().add(V(Math.cos(a0) * R, Math.sin(a0 * 2) * 0.15, Math.sin(a0) * R)); let g = o.sang?.[j] ?? 1; if (o.cho === j) g *= 0.35 + 0.65 * Math.min(1, (t - (o.tu ?? 0)) / 1.5) * (0.75 + 0.25 * Math.sin(t * 6)); k.FX.emit(P, 0.35 * (0.6 + 0.4 * g), m, 0.7 * g);
+    for (let i = 0; i < 30; i++) { const a = i / 30 * 6.283; k.FX.emit(P.clone().add(V(Math.cos(a) * 0.25, Math.sin(a) * 0.25, 0)), 0.05, m, 0.6 * g); } }); k.FX.emit(C, 0.4, [0.7, 0.7, 0.72], 0.5); });
 }
 // đảo lơ lửng xếp bậc thang (tu chân quốc cấp 1…6) — ảo ảnh vàng nhạt trong bóng tối; o.nang [t, cap]: đảo cấp đó bay lên một bậc
 export function daoTang(k, o) {
@@ -413,4 +414,24 @@ export function thuyMac(k, ctx, o) {
       if (o.hut && t >= o.hut[0] && t <= o.hut[1]) for (let i = 0; i < 20; i++) { const ph = (t * 1.5 + hash(i, 7)) % 1; const p = M.clone().addScaledVector(ng, (hash(i, 8) - 0.5) * 3).add(V(0, (hash(i, 9) - 0.5) * 2.4, 0)); for (let q = 0; q < 12; q++) { const a = q / 12 * 6.283; k.FX.emit(p.clone().addScaledVector(ng, Math.cos(a) * ph * 0.4).add(V(0, Math.sin(a) * ph * 0.4, 0)), 0.04, [0.6, 0.9, 1], 0.6 * (1 - ph)); } }
       const D = typeof o.dich === 'string' ? ctx.nv[o.dich]?.diem('nguc') : o.dich && V3(o.dich);
       if (o.phan && D && t >= o.phan[0] && t <= o.phan[1]) for (let i = 0; i < 40; i++) { const ph = (t * 2.2 + hash(i, 10)) % 1; const A = M.clone().addScaledVector(ng, (hash(i, 11) - 0.5) * 3).add(V(0, (hash(i, 12) - 0.5) * 2.4, 0)); const p = A.lerp(D.clone().add(V((hash(i, 13) - 0.5) * 1.4, (hash(i, 14) - 0.5) * 1.2, (hash(i, 15) - 0.5) * 1.4)), ph); k.FX.emit(p, 0.2, [0.4, 1, 0.6], 0.95); } } });
+}
+
+// ===== chương 51: mãng xà đen của Chu Bằng =====
+// rắn đen vọt ra từ tay áo o.nv (o.tu), gặp gió lớn dần (o.lon: giây phình to), cuộn quanh tâm o.tam bán kính o.r, đầu khổng lồ cúi xuống nhìn o.dich; o.hut [t0,t1]: hít — dòng xoáy chỉ quanh o.dich
+export function mangXa(k, ctx, o) {
+  const N = 70, g = new THREE.Group(); k.scene.add(g); const vay = new THREE.MeshStandardMaterial({ color: 0x0c0c10, metalness: 0.55, roughness: 0.28 }); const DOT = [];
+  for (let i = 0; i < N; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(1, 14, 10), vay); m.castShadow = true; g.add(m); DOT.push(m); }
+  const mat = []; for (const sd of [-1, 1]) { const e = new THREE.Mesh(new THREE.SphereGeometry(0.2, 10, 8), new THREE.MeshBasicMaterial({ color: 0xd8f040 })); g.add(e); mat.push([e, sd]); }
+  const C = V3(o.tam || [0, 0, 0]), R = o.r ?? 7, H = o.cao ?? 14;
+  k.capNhat.push(t => { const d = t - (o.tu ?? 0); g.visible = d >= 0 && t <= (o.den ?? 1e9); if (!g.visible) return; const nv = ctx.nv[o.nv]; const goc = nv ? nv.diem('tayP') : C.clone().add(V(0, 1.2, 0));
+    const lon = clamp((d - 0.4) / (o.lon ?? 2.4), 0, 1), day = 0.06 + lon * 1.5; const D = typeof o.dich === 'string' ? ctx.nv[o.dich]?.diem('dau') : o.dich && V3(o.dich);
+    let dau = null, huong = null;
+    for (let i = 0; i < N; i++) { const u = i / (N - 1); // 0 = đầu, 1 = đuôi
+      const a = u * 9 + t * 0.15, r = R * lon * (0.35 + 0.65 * u) + 0.2, y = H * lon * (1 - u) * 0.9 + 0.5;
+      const xa = C.clone().add(V(Math.cos(a) * r, y, Math.sin(a) * r)); const gan = goc.clone().add(V(Math.cos(u * 12 + t * 3) * 0.2 * u, -u * 0.3, Math.sin(u * 12) * 0.2 * u)).addScaledVector(V(1, 0, 0), u * 1.2 * (1 - lon));
+      const p = gan.lerp(xa, lon); if (i === 0 && D && lon > 0.5) p.lerp(D.clone().add(V(0, 3 * lon, -2.5 * lon)), (lon - 0.5) * 0.8);
+      const rr = day * (i === 0 ? 1.5 : 1.15 - u * 0.9); DOT[i].position.copy(p); DOT[i].scale.set(rr, rr * 0.85, rr * (i === 0 ? 1.6 : 1)); if (i === 0) dau = p; if (i === 1) huong = dau.clone().sub(p).normalize(); }
+    DOT[0].lookAt(dau.clone().add(huong)); const ng = V(-huong.z, 0, huong.x).normalize();
+    for (const [e, sd] of mat) { e.position.copy(dau).addScaledVector(ng, sd * day * 0.7).addScaledVector(huong, day * 0.8).add(V(0, day * 0.5, 0)); e.scale.setScalar(Math.max(0.3, day)); }
+    if (o.hut && D && t >= o.hut[0] && t <= o.hut[1]) for (let i = 0; i < 80; i++) { const ph = (t * 1.6 + hash(i, 1)) % 1; const a = hash(i, 2) * 6.283 + ph * 8; const r = 1.2 * (1 - ph); const p = D.clone().add(V(Math.cos(a) * r, (hash(i, 3) - 0.5) * 1.6 * (1 - ph), Math.sin(a) * r)).lerp(dau, ph * ph); k.DUST.emit(p, 0.15, [0.15, 0.15, 0.2], 0.55 * (1 - ph)); } });
 }

@@ -1,0 +1,112 @@
+{
+ "dai": 3.0,
+ "boicanh": "thuong-tung",
+ "gio": "may-xam",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "mang-xa",
+   "nv": "cb",
+   "tam": [
+    0,
+    0,
+    -3
+   ],
+   "r": 6,
+   "cao": 12,
+   "tu": -9,
+   "lon": 0.1,
+   "dich": "tc"
+  }
+ ],
+ "nv": {
+  "cb": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.6,
+      0.0
+     ],
+     "huong": -90,
+     "p": {
+      "cao": 0.6,
+      "handR": [
+       -0.1,
+       1.75,
+       0.55
+      ],
+      "fingR": "fist"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5,
+    "angry": 0.5
+   }
+  },
+  "tc": {
+   "ma": "truong-cuong",
+   "hd": [
+    {
+     "hd": "treo",
+     "vi": [
+      1.05,
+      2.72,
+      0.0
+     ],
+     "huong": 90
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "aa": 0.8
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.4,
+    1.9,
+    2.4
+   ],
+   "nhin": [
+    1.3,
+    2.0,
+    0
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "va": [
+   [
+    0,
+    0.3
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "cbg",
+   "text": "Về tu thêm vài chục năm nữa — rồi hãy tới tìm ta!",
+   "at": 0.4,
+   "nv": "cb"
+  }
+ ],
+ "ma": "s14"
+}

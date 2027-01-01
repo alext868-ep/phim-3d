@@ -1,0 +1,107 @@
+{
+ "dai": 4.0,
+ "boicanh": "thuong-tung",
+ "gio": "may-xam",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "cm": {
+   "ma": "chuong-mon",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.2,
+      -1.6
+     ],
+     "huong": 80,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.2,
+    "sad": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.2,
+      3.2
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "cm",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "cm",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "gia",
+   "text": "Vương Lâm… tầng ba cỏn con. Trước đây ta chẳng hề để ý tới nó. Nhưng giờ so với đám đệ tử kia — đứa nhỏ này tuy tu vi rất thấp, dũng khí lại hơn người.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "cm"
+  }
+ ],
+ "ma": "s27"
+}

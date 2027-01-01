@@ -1,0 +1,82 @@
+{
+ "dai": 3.6,
+ "boicanh": "thuong-tung",
+ "gio": "may-xam",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "cb": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      0.0
+     ],
+     "huong": -90,
+     "tay": "sau",
+     "cao": 0.6
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      0.0
+     ],
+     "huong": 90,
+     "tay": "sau",
+     "cao": 0.6,
+     "t0": 1.0,
+     "tu_huong": -90,
+     "xoay": 0.5
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "cb",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.3,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "cb",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "cbg",
+   "text": "Thôi — đã không ai dám đấu, lần giao lưu này — Huyền Đạo Tông ta thắng!",
+   "to": 1.1,
+   "at": 0.3,
+   "nv": "cb"
+  }
+ ],
+ "ma": "s29"
+}

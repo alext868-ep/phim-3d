@@ -1,0 +1,94 @@
+{
+ "dai": 4.6,
+ "boicanh": "trong-nha",
+ "gio": "chieu",
+ "bc": {
+  "cuaSang": "#f0d8a8",
+  "den": false,
+  "tuongTruoc": true
+ },
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.8,
+      2.3
+     ],
+     "huong": 200,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.2,
+    "surprised": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28,
+   "den": {
+    "fov": 26.3
+   }
+  }
+ ],
+ "chu": [
+  {
+   "text": "Tập sau: Chén trà",
+   "kieu": "giua",
+   "tu": 3.2,
+   "den": 4.6
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.5
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "text": "Theo ta!",
+   "to": 1.1,
+   "at": 0.8,
+   "nv": "ton"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "trong",
+    3.0,
+    0.6
+   ]
+  ],
+  "nhac": "cang",
+  "nhac_to": 0.35
+ },
+ "ma": "s50"
+}

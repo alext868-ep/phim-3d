@@ -1,0 +1,86 @@
+{
+ "dai": 4.0,
+ "boicanh": "thuong-tung",
+ "gio": "may-xam",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "vet-nut",
+   "vi": [
+    4.6,
+    0.61,
+    0.6
+   ],
+   "huong": 180,
+   "dai": 16,
+   "tu": -5,
+   "toc": 0.1
+  }
+ ],
+ "nv": {
+  "cb": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      0.0
+     ],
+     "huong": -90,
+     "tay": "sau",
+     "cao": 0.6
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3,
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.4,
+    0.9,
+    1.0
+   ],
+   "nhin": [
+    1.6,
+    1.9,
+    0.0
+   ],
+   "fov": 40
+  }
+ ],
+ "chu": [
+  {
+   "text": "Chu Bằng — đại đệ tử Huyền Đạo Tông",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "cbg",
+   "text": "Nội môn đệ tử các ngươi — cùng lên một lượt đi. Chu Bằng ta một người là đủ!",
+   "to": 1.1,
+   "at": 0.4,
+   "nv": "cb"
+  }
+ ],
+ "ma": "s04"
+}

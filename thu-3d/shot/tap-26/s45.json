@@ -1,0 +1,67 @@
+{
+ "dai": 5.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    5,
+    -6
+   ],
+   "r": 3,
+   "tu": -5,
+   "noi": [
+    [
+     0.2,
+     5
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    1.0,
+    3.2
+   ],
+   "nhin": [
+    0,
+    2.5,
+    -3
+   ],
+   "fov": 52
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Đúng! Lão nhân gia ta còn lừa ngươi chắc! Tu vi của ngươi — vì tu trong mộng cảnh, nên không khớp với thực tế. Chỉ cần qua một thời gian, nó sẽ tự điều chỉnh rồi lộ ra.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s45"
+}

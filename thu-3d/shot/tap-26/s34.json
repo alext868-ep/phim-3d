@@ -1,0 +1,108 @@
+{
+ "dai": 5.6,
+ "boicanh": "thuong-tung",
+ "gio": "may-xam",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -6.2,
+    1.0
+   ],
+   "n": 36,
+   "r": 2.2,
+   "dx": 0.8,
+   "dz": 1.6,
+   "huong": 90
+  }
+ ],
+ "quan_chung": 10,
+ "quan_chung_mau": [
+  [
+   0.1,
+   0.1,
+   0.12
+  ],
+  [
+   0.95,
+   0.95,
+   0.97
+  ],
+  [
+   0.75,
+   0.18,
+   0.14
+  ],
+  [
+   0.5,
+   0.2,
+   0.62
+  ]
+ ],
+ "nv": {
+  "cm": {
+   "ma": "chuong-mon",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.2,
+      -1.6
+     ],
+     "huong": 40,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      40,
+      20,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.5,
+    "sad": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3.0,
+    1.2,
+    2.6
+   ],
+   "nhin": [
+    10,
+    8,
+    -8
+   ],
+   "fov": 50
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "bc",
+   "text": "Chư vị đạo hữu Hằng Nhạc — lời tại hạ vừa nói câu nào cũng thật: toàn bộ thuỷ tổ Nguyên Anh của Hằng Nhạc — đã tử trận! Ngày mai, thuỷ tổ Phác Nam Tử của tệ tông sẽ giáng lâm. Các vị — mau rời đi thôi!",
+   "at": 0.3
+  }
+ ],
+ "ma": "s34"
+}

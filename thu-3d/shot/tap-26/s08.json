@@ -1,0 +1,96 @@
+{
+ "dai": 3.0,
+ "boicanh": "thuong-tung",
+ "gio": "may-xam",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "tc": {
+   "ma": "truong-cuong",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -4.6,
+       0,
+       -1.2
+      ],
+      [
+       0.6,
+       -1.6,
+       0.6,
+       0.0
+      ],
+      [
+       3,
+       -1.6,
+       0.6,
+       0.0
+      ]
+     ],
+     "lech": 90
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  },
+  "cb": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      0.0
+     ],
+     "huong": -90,
+     "tay": "sau",
+     "cao": 0.6
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3,
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.6,
+    8.5
+   ],
+   "nhin": [
+    0,
+    1.6,
+    0
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "kd2",
+   "text": "Tiểu tử ngông cuồng — ta tới hội ngươi!",
+   "to": 1.1,
+   "at": 1.0,
+   "nv": "tc"
+  }
+ ],
+ "ma": "s08"
+}
