@@ -193,6 +193,11 @@ Bãi giao dịch: vòng bóng đen **giữa**, VL mép **trái**; TC tới từ 
 - Diễn: đệ tử luyện kiếm, thử phép khắp nơi; trên đài cao, **một chiếc vòng đôi** (hai vầng trăng khuyết lồng nhau, một bạc một vàng) lơ lửng trong hộp ngọc.
 - DẪN: "Cả phái căng như dây đàn. Lọt vào mười người mạnh nhất — pháp bảo, đan dược, linh thạch, ngọc phù, thứ gì cũng có. Lần này chưởng môn còn mang ra trọng bảo **Song Nguyệt Hoàn** — di vật một tiền bối ba trăm năm trước, vừa công vừa thủ — làm giải nhất. Tân nhân năm nay chỉ vài người — ai cũng đoán **Vương Trác** sẽ là tân nhân vương."
 
+#### S17-41b · 4.0s · TRUNG ký danh ngấm ngầm · MÁY: YÊN
+- Bối cảnh: B27 lối đi, ký danh tụ năm tụ ba, mắt gườm gườm nhìn nhau; một người lén mài dao rìu, một người tập đấm vào cột.
+- DẪN: "Bên ký danh — **đại tái ký danh mười năm một lần** sắp tới, ba người đứng đầu được làm đồng tử nội môn. Với họ, đây là **bước ngoặt cả đời** — địch ý giữa nhau càng nặng, ai nấy ngấm ngầm chuẩn bị lần cuối."
+- DẪN: "Tất cả không khí căng thẳng ấy — chẳng liên quan gì tới Vương Lâm. Ngày ngày cậu chỉ tu luyện và luyện dẫn lực thuật."
+
 #### S17-42 · 3.4s · TOÀN cổng vườn Tôn · MÁY: YÊN
 - Bối cảnh: B34 cổng vườn (cửa đóng), ngày.
 - VL (cao giọng, cung kính): "Đệ tử Vương Lâm xin cầu kiến sư phụ." — TON (sau cửa, bực): "**Ngươi tới làm gì?**"
@@ -273,3 +278,6 @@ Bãi giao dịch: vòng bóng đen **giữa**, VL mép **trái**; TC tới từ 
 **Tổng ≈ 223 s hình + khoảng thở giọng → ~4'40"** (58 shot). Máy chuyển động: S17-36 (chạy cùng), S17-56 (bay cùng), S17-58 (đẩy kết) → **55/58 shot máy yên**.
 **Khối đặc sắc:** S17-05 (BD-KIEU "dưới hai nghìn"), S17-10 (linh khí từ bình làm ma trơi sáng bừng), S17-18 (**Trương Cuồng xuất hiện — linh áp: ma trơi chao, tuyết tan vòng**), S17-26 (dẫn lực thu bình cách không), S17-27/28 (câu nói độc), S17-31…36 (**tẩu thoát: phù chồng phù thành giáp sáng, vút đi như mũi tên, tuyết nổ thành đường**), S17-38 (sương đen tan lộ mặt), S17-40 (ẩn nặc — linh khí chìm xuống), S17-52 (chuông năm tiếng — sóng âm), S17-54…57 (Tôn đạp cửa, xách bay, ném xuống).
 **Nhân vật cần:** VL áo đỏ, VH áo da (trong sương), ~30 BD, **TC (mới)**, TON, KD ×4, VT (minh hoạ trên đài), đệ tử Hằng Nhạc ~40 (đại điện), trưởng lão ×10 (dùng các mẫu trưởng lão đã có, đổi màu), người áo lam (**chuong-mon** — mới, chỉ thấy xa). **Bối cảnh:** B46, phòng bỏ hoang, B26 gian kho, B34 cổng, **B47 (mới — ngoài + trong)**. **Đạo cụ:** bình sứ nhỏ ×2, ngọc giản (4–9), vài chục tiên phù, Song Nguyệt Hoàn (vòng đôi trăng khuyết bạc + vàng), chuông lớn. **Hiệu ứng mới:** linh áp làm ma trơi chao + tuyết tan vòng, **phù chồng phù** (ánh sáng dày dần), vệt tuyết nổ, sương đen tan dần, ẩn nặc (linh khí chìm xuống), sóng âm chuông.
+
+## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
+- Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự. Bổ sung S17-41b: đại tái ký danh mười năm một lần — bước ngoặt đời của ký danh; không liên quan VL.

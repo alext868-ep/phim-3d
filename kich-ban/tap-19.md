@@ -266,3 +266,6 @@ Bên sông: VL quay mặt về sông (**phải**), Trương Cuồng hiện **sau
 **Tổng ≈ 226 s hình + khoảng thở giọng → ~4'40"** (56 shot). Máy chuyển động: S19-08 (đẩy "đại đạo vô tình"), S19-56 (đẩy kết) → **54/56 shot máy yên**.
 **Khối đặc sắc:** S19-07…09 (**giảng bình cảnh** — minh hoạ thân thể cải tạo), S19-16 (**Trương Cuồng như bóng ma sau lưng**), S19-27 (**montage VL lớn lên 15 → 20 tuổi**), S19-31 (thần thức đọc tu vi cả đám), S19-33 (VL thấy đốm sáng chui vào người), S19-35 (trăm hồ lô bay như đàn chim), S19-36…40 (**màn sáng ký hiệu xoáy + hàng trăm phiến đá cửa hang đồng loạt sập**), S19-43/44 (cấm chế tím thủng như lưới rách), S19-52 (phi kiếm bảy màu của Tôn).
 **Nhân vật cần:** VL ~17 → **VL 20t (mới)**, TSH áo đen, VT → **VT 21t (mới)**, CHU, TU, TC, ~40 nội môn (lớn hơn — tăng tỉ lệ), CM, trưởng lão ×6, TON. **Bối cảnh:** B48 (bãi + sông), B49, B43, B47, B34. **Đạo cụ:** hàng chục hồ lô, đá lân quang, lệnh bài (gỗ đen khắc chữ "Tôn"), phi kiếm bảy màu của Tôn. **Hiệu ứng mới:** minh hoạ thân thể cải tạo, montage lớn tuổi, chữ nổi tu vi hàng loạt, linh khí tù đọng (nhìn xuyên), **ký hiệu vàng xoáy trong màn sáng**, **sóng dẫn lực làm sập hàng trăm cửa đá**, cấm chế như lưới rách.
+
+## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
+- Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự.
