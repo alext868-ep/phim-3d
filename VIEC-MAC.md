@@ -32,7 +32,8 @@ Mô tả chi tiết từng nhân vật: `kich-ban/nhan-vat-c1-10.md` (truyện t
   - Ghi chú Mac (tam-to): gậy đầu rồng không nằm trong .vrm, cần làm đạo cụ three.js gắn vào xương tay (rightHand); dáng còng chỉnh bằng tư thế xương sống.
 - [x] vuong-hao — (Tập 2) Vương Hạo 15 tuổi, con chú Ba, da ngăm, mặt tròn "đầu hổ", mắt to láu lỉnh, lông mày rậm, tóc ngắn búi củ tỏi trên đỉnh buộc dây đỏ, áo vải vàng đất cộc tay + quần nâu, bụng áo độn phồng (giấu hộp ngọc) — tự thiết kế → `vuong-hao.vrm`/`.vroid`/`-xem.jpg`
   - Ghi chú Mac (vuong-hao): bụng áo phồng mới hơi nhẹ; cần phồng hơn thì gắn thêm hộp ngọc dưới áo lúc dựng cảnh.
-- [ ] truong-su-huynh — (Tập 2) Trương sư huynh (đệ tử Hằng Nhạc Phái họ Trương) ~22 tuổi, mặt lạnh góc cạnh, mày sắc, mắt hẹp sáng, tóc đen dài buộc cao đuôi ngựa + quan ngọc trắng nhỏ, áo đệ tử Hằng Nhạc trắng tay rộng viền xanh lam, đai lam, kiếm đeo lưng — tự thiết kế (mẫu áo đệ tử dùng chung)
+- [x] truong-su-huynh — (Tập 2) Trương sư huynh (đệ tử Hằng Nhạc Phái họ Trương) ~22 tuổi, mặt lạnh góc cạnh, mày sắc, mắt hẹp sáng, tóc đen dài buộc cao đuôi ngựa + quan ngọc trắng nhỏ, áo đệ tử Hằng Nhạc trắng tay rộng viền xanh lam, đai lam, kiếm đeo lưng — tự thiết kế (mẫu áo đệ tử dùng chung) → `truong-su-huynh.vrm`/`.vroid`/`-xem.jpg`
+  - Ghi chú Mac (truong-su-huynh): kiếm không nằm trong .vrm để còn rút ra được; gắn đạo cụ vào xương upperChest.
 - [ ] tam-su-huynh — (Tập 2) Tam sư huynh (người chủ trì tuyển chọn) ~45 tuổi, "tiên phong đạo cốt", mặt dài lạnh, râu ba chòm đen gọn, tóc búi cao cài trâm ngọc đen, áo bào ĐEN tay rộng viền bạc, đai bạc — tự thiết kế
 - [ ] thieu-nu-linh-can — (Tập 2) thiếu nữ 15 tuổi đạt linh căn, thanh tú, mắt to sáng, tóc đen hai búi nhỏ + tóc xoã lưng, dây buộc hồng, áo vải hồng phấn + váy trắng — tự thiết kế
 - [ ] thi-sinh — (Tập 2–3) thí sinh quần chúng: dùng luôn dan-lang (KHÔNG cần làm thêm — máy chủ đổi màu) — tự thiết kế
