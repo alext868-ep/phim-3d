@@ -95,7 +95,7 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 07: nháp + bản nét 1080p xong 02/01/2027 01:25, 5'17", 57MB, lên Releases. Tôn Đại Trụ + bạch y là bản tạm, có bản đúng mặt sẽ render lại s29 s42 s44 s45 s55 s56.
 
 ## Kịch bản chương 11–50 (phiên kịch bản)
-- Tập 07: **SẴN ĐỂ MAC RENDER (nháp)** — 56 shot, ~314 s (giọng xong). `node dung_tap.mjs tap-07 --song 3 --w 854 --h 480`. Nhân vật tạm: ton-dai-tru (mượn ly-truong-lao nhuộm đen-xanh rêu), bach-y-de-tu (mượn thanh-nien-kiem-linh-cac) — xem CHO-NHAN-VAT.md.
+- Tập 07: MAC ĐÃ RENDER XONG (nháp + nét) — 56 shot, ~314 s (giọng xong). `node dung_tap.mjs tap-07 --song 3 --w 854 --h 480`. Nhân vật tạm: ton-dai-tru (mượn ly-truong-lao nhuộm đen-xanh rêu), bach-y-de-tu (mượn thanh-nien-kiem-linh-cac) — xem CHO-NHAN-VAT.md.
 - Tập 08: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-08.md, chương 13–14 "Dị biến")
 - Tập 09: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-09.md, chương 15–17 "Sư phụ")
 - Tập 10: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-10.md, chương 18–20 "Hồ lô") · **hết lô chương 11–20**
