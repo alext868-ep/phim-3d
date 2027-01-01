@@ -1,6 +1,6 @@
 # Tập 10 — "Hồ lô" (Chương 18–20)
 
-~4'40" · 62 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` · tóm tắt `truyen/tom-tat-chuong-11-20.md`.
+~4'55" · 64 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` · tóm tắt `truyen/tom-tat-chuong-11-20.md`.
 Mã: VL = vuong-lam-15t-ao-do · TON = ton-dai-tru · KD = ký danh quần chúng · VT = vuong-trac-ao-do · TU = tu-su-muoi · CHU = chu-su-ty · MN = mat-ngua · HL = hồ lô · CHAU (7 → 9 mây).
 Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
@@ -135,7 +135,7 @@ Tôn rình luôn ở **phải-trên** (trên cây, sau lưng VL); VL ngồi **tr
 - Bối cảnh: TON đứng một mình giữa vườn tối, đèn lồng hắt nửa mặt.
 - NGHĨ TON: "Tiếc con thì không bắt được sói. Chỉ còn cách cuối. Để nó đạt tầng một — thành tu sĩ rồi — dù phải tụt một tầng tu vi, ta cũng dùng **sưu hồn thuật** lên nó!"
 - Hình mờ chồng 1.2s (minh hoạ đen tối): bàn tay đặt lên đỉnh đầu một người, **hồn trắng bị rút ra vụn vỡ**, người kia đổ gục mắt trống rỗng.
-- DẪN: "Sưu hồn — tiên thuật đơn giản mà độc ác. Bị sưu hồn, mười phần tám chín hồn phi phách tán; nhẹ nhất cũng ngây dại suốt đời. Thiên địa định rằng chưa tới Kết Đan thì không được dùng lên phàm nhân… nhưng với tu sĩ thì được."
+- DẪN: "Sưu hồn — tiên thuật đơn giản mà độc ác. Bị sưu hồn, mười phần tám chín hồn phi phách tán; nhẹ nhất cũng ngây dại suốt đời. Thiên địa định rằng chưa tới Kết Đan thì không được dùng lên phàm nhân — kẻ nào dùng sẽ bị phản phệ y như vậy. Nhưng với tu sĩ thì không bị hạn chế ấy — có điều **cả đời chỉ dùng được tối đa ba lần**, lần nào dùng tu vi cũng **tụt lùi**."
 
 #### S10-26 · 3.2s · TRUNG phòng nhỏ đêm · MÁY: YÊN
 - Diễn: VL ngồi xếp bằng, **hai tay ôm linh thạch** trước bụng — ánh trắng ngà hắt lên mặt; mắt nhắm.
@@ -199,6 +199,11 @@ Tôn rình luôn ở **phải-trên** (trên cây, sau lưng VL); VL ngồi **tr
 - Diễn: TON chỉ tay ra cổng, mắng xối xả (miệng không kịp nghe rõ — nhạc lấn), rồi **phất tay áo**: cổng bật mở, tay nải của VL **bay vèo ra ngoài**.
 - TON: "…Cút! Cút khỏi Chính Viện! Đừng để lão phu trông thấy mặt!"
 
+#### S10-40b · 3.6s · CẬN TON · MÁY: YÊN
+- Diễn: cổng đóng sập; TON đứng giữa vườn thở phì phò, rồi **phẩy tay** như gạt bỏ.
+- NGHĨ TON: "Thằng này tháng qua tuy uống thuốc luôn, nhưng không có **mười năm tám năm** thì đừng mong tới Ngưng Khí tầng một — trừ phi lão phu nhẫn tâm, chẳng tiếc thảo dược mà cho nó uống tiếp." (hừ) "Đời nào!"
+- DẪN: "Chẳng bao lâu, lão quên hẳn người đệ tử ấy — khuất mắt thì khỏi bực."
+
 #### S10-41 · 3.4s · TOÀN ngoài cổng Chính Viện · MÁY: YÊN
 - Diễn: VL nhặt tay nải, phủi bụi; BY trên cây cười ha hả; VL quay lưng, đi xuống bậc — **khoé miệng cười**.
 - DẪN: "Không lâu sau, Tôn Đại Trụ quên luôn mình từng có một đệ tử."
@@ -209,6 +214,11 @@ Tôn rình luôn ở **phải-trên** (trên cây, sau lưng VL); VL ngồi **tr
 #### S10-42 · 5.6s · hình minh hoạ cảnh giới · MÁY: YÊN
 - Hình: một ngọn núi **năm tầng mây** (từ chân lên đỉnh, mỗi tầng một chữ): **Ngưng Khí – Trúc Cơ – Kết Đan – Nguyên Anh – Hoá Thần**; chân núi đông người (đệ tử áo màu), lên cao thưa dần; trên tầng Kết Đan chỉ **hai bóng người ngồi thiền** ở hậu sơn mây phủ.
 - DẪN: "Tu tiên có năm cảnh giới: Ngưng Khí, Trúc Cơ, Kết Đan, Nguyên Anh, Hoá Thần. Cả Hằng Nhạc chỉ có hai vị Kết Đan, bế quan ở hậu sơn. Trúc Cơ chưa tới mười người. Còn lại đều ở Ngưng Khí — như Tôn Đại Trụ, mới tầng năm."
+
+#### S10-42b · 5.6s · TCN VL suy tính · MÁY: YÊN
+- Bối cảnh: VL ôm tay nải đi trên lối đá (B27), chiều; tiếng ký danh xì xào chế giễu vọng tới — VL mặc kệ.
+- DẪN: "Tu tiên rất khó — tốn vô số thời gian. Thiên tư kém một chút, một đời mấy chục năm vội vã căn bản không đủ. Ngưng Khí đã gian nan như thế, Trúc Cơ trở lên càng khỏi nói: ngoài linh khí dồi dào, còn phải có **cơ duyên trời cho** và **ngộ tính** — thiếu một thứ cũng không được."
+- NGHĨ VL: "Linh khí… quan trọng nhất. Tới giờ ta vẫn chưa dẫn được linh khí vào người — nhưng uống nước ngâm châu thường xuyên, nhất định nhanh hơn. Ngưng khí — chẳng qua là tích linh khí." (mắt sáng) "Nhìn cái cách Tôn Đại Trụ quý cái hồ lô — nước ngâm châu hẳn đậm linh khí lắm. Chỗ giấu còn **ba hồ lô sương** — chắc còn đậm hơn! Uống vào — không kém một tháng thuốc của lão, có khi còn hơn." (khẽ cười) "Bị đuổi ra — khỏi bị lão rình. Tốt quá."
 
 #### S10-43 · 3.6s · TOÀN Hoả viện · MÁY: YÊN
 - Bối cảnh: B41 dãy nhà mái ngói đỏ sẫm, gian cuối hẻo lánh gần Đông Môn; chữ "**Hoả viện**".
@@ -302,3 +312,6 @@ Tôn rình luôn ở **phải-trên** (trên cây, sau lưng VL); VL ngồi **tr
 **Tổng ≈ 228 s hình + khoảng thở giọng → ~4'40"** (62 shot). Máy chuyển động: S10-25 (đẩy đen tối) → **61/62 shot máy yên** (cả tập hài + đấu trí, nhịp đến từ cắt phản ứng).
 **Khối đặc sắc:** S10-08…20 (**mèo vờn chuột** — Tôn rình trên cây, hồ lô dại, Tôn nổ tung), S10-14 (người hiện ra từ không khí), S10-25 (minh hoạ sưu hồn), S10-31…34 (**khối nội công**: thuốc nóng đỏ, tơ linh thạch, linh khí xanh tụ cầu → trọc khí xám phá tan, CHẬM + VA), S10-46 (túi trữ vật nuốt đồ), S10-48 (châu chín mây), S10-58 (hoa rơi CHẬM).
 **Nhân vật cần:** VL áo đỏ, TON, KD ×6, BY, VT áo đỏ (mới), TU (mới), CHU (mới), MN (mới), 2 sư huynh áo tím (de-tu-hnp nhuộm tím). **Bối cảnh:** B27, B30, B34, B35, B40, B33, B41, B32, B42. **Đạo cụ:** hồ lô dại, hồ lô cũ (ngả vàng), bát đá thuốc đen, 5 khối linh thạch, mảnh linh thạch + Đoạt Linh Đan (khay), túi trữ vật, CHAU **9 mây**, 3 hồ lô sương (sánh như thạch), hoa minh nhật hương (hoa vàng nhỏ). **Hiệu ứng mới:** người hiện dần từ không khí, hơi nóng đỏ từ người, tơ sáng linh thạch, nhìn xuyên vào bụng (đốm xanh tụ cầu / trọc khí xám phá), túi trữ vật hút đồ, thạch sương lấp lánh.
+
+## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
+- Đối chiếu chữ gốc chương 18–20: S10-25 thêm luật sưu hồn (kẻ chưa Kết Đan dùng lên phàm nhân bị phản phệ; với tu sĩ đời dùng tối đa ba lần, mỗi lần tụt tu vi); thêm S10-40b (Tôn nghĩ: không mười năm tám năm nó đừng mong tầng một, trừ phi ta chịu tiếc thuốc — rồi quên hẳn); thêm S10-42b (tu tiên cần linh khí, cơ duyên, ngộ tính; VL tính lấy lại châu + ba hồ lô sương, mừng vì khỏi bị rình).
