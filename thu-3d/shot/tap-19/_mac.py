@@ -12,3 +12,5 @@ def mac(S):
     # s21: Vương Lâm đi khuất ngay sau lưng Trương Cuồng
     s['s21']['nv']['vl']['hd'][1].update(den=[3.0, 3.2]); may('s21', (0, [-6.3, 1.7, 5.2], [-1.6, 1.1, 2.0], 46))
     for m in ('s10', 's32'): s[m]['may'][0]['nhin']['lech'] = [0, 0.02, 0]
+    s['s06']['may'][0]['vi'].update(goc=40, xa=0.95)
+    s['s29'].update(gio='sang'); s['s29']['may'] = [dict(t=0, vi=[-5.5, 1.8, 6.5], nhin=[3, 4.6, -3], fov=52)]

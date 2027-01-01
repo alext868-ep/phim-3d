@@ -350,3 +350,9 @@ s20: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
 s21: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
 s22: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
 s23: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s24: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s25: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s26: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s26b: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s27: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s27b: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
