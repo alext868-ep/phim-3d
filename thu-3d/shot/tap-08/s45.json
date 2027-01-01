@@ -1,0 +1,100 @@
+{
+ "dai": 3.8,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048"
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.3,
+    0,
+    0.4
+   ],
+   "w": 1.2,
+   "d": 0.8,
+   "h": 0.72
+  }
+ ],
+ "nv": {
+  "me": {
+   "ma": "me",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.3,
+      0.45,
+      -0.3
+     ],
+     "huong": 0,
+     "tay": "dui",
+     "p": {
+      "handL": [
+       0.08,
+       0.95,
+       0.35
+      ],
+      "handR": [
+       -0.05,
+       0.98,
+       0.32
+      ],
+      "fingL": "cam",
+      "fingR": "cam",
+      "spine": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "ao-xam",
+     "leftHand",
+     {
+      "pos": [
+       0.05,
+       0.02,
+       0.1
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "me",
+    "bo": "tayT",
+    "goc": 0,
+    "xa": 0.55,
+    "cao": 0.2
+   },
+   "nhin": {
+    "nv": "me",
+    "bo": "tayT",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.3,
+   "text": "Cậu nhờ mẹ khâu một túi nhỏ trong áo."
+  }
+ ],
+ "ma": "s45"
+}

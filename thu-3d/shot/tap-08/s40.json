@@ -1,0 +1,96 @@
+{
+ "dai": 4.0,
+ "boicanh": "nha-vuong",
+ "gio": "hoang-hon",
+ "bc": {
+  "tho": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.4,
+      -1.2
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      4.8,
+      0.3,
+      -1.8
+     ]
+    ]
+   ]
+  },
+  "k1": {
+   "ma": "dan-lang-3",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      6,
+      1.2
+     ],
+     "den": [
+      12,
+      1.5
+     ],
+     "t0": 0,
+     "t1": 4.0
+    }
+   ]
+  },
+  "k2": {
+   "ma": "nu-quyen-1",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      5,
+      2.2
+     ],
+     "den": [
+      11,
+      2.6
+     ],
+     "t0": 0.5,
+     "t1": 4.0
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.0,
+    1.6,
+    2.6
+   ],
+   "nhin": [
+    4.5,
+    0.6,
+    -1.6
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.4,
+   "text": "Sách vẫn nói 'một người đắc đạo, gà chó lên trời'. Giờ ta mới hiểu.",
+   "nghi": true
+  }
+ ],
+ "ma": "s40"
+}

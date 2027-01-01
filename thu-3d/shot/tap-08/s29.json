@@ -1,0 +1,107 @@
+{
+ "dai": 4.0,
+ "boicanh": "nha-vuong",
+ "gio": "trua",
+ "bc": {
+  "tho": true
+ },
+ "nv": {
+  "nt": {
+   "ma": "ngu-thuc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.6,
+      1.6
+     ],
+     "huong": -100,
+     "tay": "chap"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.6,
+    "sad": 0.3
+   }
+  },
+  "c6": {
+   "ma": "chu-sau",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.2,
+      0.6
+     ],
+     "huong": -100,
+     "tay": "chen"
+    }
+   ],
+   "cam": [
+    [
+     "chen",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.9
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      9.6,
+      1.5
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    8.6,
+    1.5,
+    -0.4
+   ],
+   "nhin": [
+    10.4,
+    1.4,
+    1.1
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "gia",
+   "nv": "nt",
+   "at": 0.2,
+   "text": "Thằng bé từ nhỏ đã thông minh, ta nói mãi là nó sẽ được tiên nhân nhận — lần trước chỉ là sơ suất! Vương Lâm à, đừng oán ngũ thúc nhé, ngũ thúc xin lỗi cháu."
+  },
+  {
+   "vai": "bc",
+   "nv": "c6",
+   "text": "Tiên nhân còn nhìn nhầm nữa là phàm nhân!"
+  }
+ ],
+ "ma": "s29"
+}

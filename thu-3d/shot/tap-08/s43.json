@@ -1,0 +1,129 @@
+{
+ "dai": 4.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048"
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.3,
+    0,
+    0.4
+   ],
+   "w": 1.2,
+   "d": 0.8,
+   "h": 0.72
+  }
+ ],
+ "nv": {
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.5,
+      0.45,
+      0.4
+     ],
+     "huong": 90,
+     "tay": "dui"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 1
+   }
+  },
+  "me": {
+   "ma": "me",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.3,
+      0.45,
+      -0.3
+     ],
+     "huong": 0,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.05,
+       1.35,
+       0.15
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.8,
+    "sad": 0.2
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.1,
+      0.45,
+      0.4
+     ],
+     "huong": -90,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.12,
+       0.5,
+       0.2
+      ],
+      "fingR": "fist"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.3,
+    1.4,
+    2.4
+   ],
+   "nhin": [
+    0.3,
+    1.0,
+    0.2
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.2,
+   "text": "Trong phái ai cũng quý con lắm. Sư huynh chỉ con tu luyện, có phòng riêng, ngày ba bữa no đủ… Trưởng lão còn gọi con tới tận nơi hỏi han đấy ạ."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "cuoi-xa",
+    3.0,
+    0.3,
+    1.5
+   ]
+  ]
+ },
+ "ma": "s43"
+}

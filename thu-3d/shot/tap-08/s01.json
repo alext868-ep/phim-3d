@@ -1,0 +1,67 @@
+{
+ "dai": 3.0,
+ "boicanh": "vuon-thuoc",
+ "gio": "chang-vang",
+ "bc": {
+  "heo": true
+ },
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -3.0,
+      1.9
+     ],
+     "huong": 0,
+     "quy": 0.01,
+     "p": {
+      "handR": [
+       -0.05,
+       0.4,
+       0.5
+      ],
+      "fingR": "cam"
+     }
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3.6,
+    0.7,
+    3.0
+   ],
+   "nhin": [
+    -3.2,
+    0.2,
+    2.4
+   ],
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.2,
+   "text": "Vương Lâm xin được tiên phù về mừng thọ cha. Cậu vừa đi… cỏ thuốc nơi cậu đứng đã héo khô."
+  }
+ ],
+ "ma": "s01"
+}

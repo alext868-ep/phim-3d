@@ -1,0 +1,82 @@
+{
+ "dai": 2.4,
+ "boicanh": "rung",
+ "gio": "dem",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      1.0
+     ],
+     "huong": -90,
+     "tay": "buong",
+     "p": {
+      "head": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "surprised": 0.6
+     }
+    ],
+    [
+     1.0,
+     {
+      "happy": 0.9
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "phu-chan",
+   "nv": "vl",
+   "tu": 0,
+   "den": 9
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.75,
+    "cao": -0.15
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.8,
+   "text": "Đây là… tiên thuật!",
+   "nghi": true
+  }
+ ],
+ "ma": "s18"
+}

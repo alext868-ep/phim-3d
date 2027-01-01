@@ -1,0 +1,101 @@
+{
+ "dai": 3.0,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#2a3048"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "tay-vai",
+     "vi": [
+      0.9,
+      -0.5
+     ],
+     "huong": 90,
+     "nv": "th",
+     "vai": "trai"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      0.9,
+      -0.5
+     ],
+     "den": [
+      0.4,
+      1.4
+     ],
+     "t0": 2.0,
+     "t1": 3.0,
+     "chuky": 0.6
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.5,
+    "sad": 0.5
+   }
+  },
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "nam",
+     "vi": [
+      1.4,
+      -0.3
+     ],
+     "huong": 180,
+     "cao": 0.48,
+     "nghieng": true
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "suong-gia",
+   "nv": "th",
+   "tu": 0,
+   "den": 3.0
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.6,
+    1.4,
+    1.4
+   ],
+   "nhin": [
+    1.0,
+    0.8,
+    -0.6
+   ],
+   "fov": 42
+  }
+ ],
+ "hk": {
+  "loe": [
+   [
+    1.2,
+    0.5
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.3,
+   "to": 1.2,
+   "text": "Trương Hổ! Trương Hổ!"
+  }
+ ],
+ "ma": "s52"
+}

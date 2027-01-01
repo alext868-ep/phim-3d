@@ -1,0 +1,116 @@
+{
+ "dai": 3.8,
+ "boicanh": "nha-vuong",
+ "gio": "trua",
+ "bc": {
+  "tho": true
+ },
+ "nv": {
+  "me": {
+   "ma": "me",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      0.2,
+      1.4
+     ],
+     "den": [
+      4.6,
+      1.2
+     ],
+     "t0": 0.4,
+     "t1": 1.8,
+     "chuky": 0.6
+    },
+    {
+     "hd": "tu-the",
+     "t0": 1.8,
+     "vi": [
+      4.6,
+      1.2
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.1,
+       1.0,
+       0.4
+      ],
+      "handL": [
+       0.1,
+       1.0,
+       0.4
+      ],
+      "fingL": "cam",
+      "fingR": "cam"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     1.8,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.8,
+    "sad": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.3,
+      1.3
+     ],
+     "huong": -90,
+     "tay": "trao"
+    }
+   ]
+  },
+  "nq": {
+   "ma": "nu-quyen-2",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.6,
+      0.45,
+      1.6
+     ],
+     "huong": 90,
+     "tay": "dui"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    4.4,
+    1.5,
+    4.4
+   ],
+   "nhin": [
+    4.0,
+    1.2,
+    1.2
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "me",
+   "nv": "me",
+   "at": 1.9,
+   "text": "Thiết Trụ! Con gầy đi rồi… ăn có no không? Ở đó có ai bắt nạt con không?"
+  }
+ ],
+ "ma": "s34"
+}

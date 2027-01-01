@@ -1,0 +1,81 @@
+{
+ "dai": 4.2,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#2a3048"
+ },
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.2,
+      1.4
+     ],
+     "huong": 0,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "blink": 0.8
+   }
+  },
+  "th": {
+   "ma": "truong-ho",
+   "hd": [
+    {
+     "hd": "nam",
+     "vi": [
+      1.4,
+      -0.3
+     ],
+     "huong": 180,
+     "cao": 0.48
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "than-thuc",
+   "vi": [
+    0.2,
+    0,
+    1.4
+   ],
+   "tu": 0.5,
+   "r": 4
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.6,
+    1.5,
+    2.6
+   ],
+   "nhin": [
+    0.4,
+    0.9,
+    -0.6
+   ],
+   "fov": 46
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "huyen-ao",
+    0.5,
+    0.3,
+    1.8
+   ]
+  ]
+ },
+ "ma": "s14"
+}

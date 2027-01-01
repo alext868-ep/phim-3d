@@ -1,0 +1,74 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048"
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.3,
+    0,
+    0.4
+   ],
+   "w": 1.2,
+   "d": 0.8,
+   "h": 0.72
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.1,
+      0.45,
+      0.4
+     ],
+     "huong": -90,
+     "tay": "dui"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3,
+    "sad": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.3,
+   "text": "Cả đời cha mẹ chưa từng vui thế này. Gánh nước, bị khinh, bị chửi… chẳng qua mười năm — ta nhịn!",
+   "nghi": true
+  }
+ ],
+ "ma": "s44"
+}

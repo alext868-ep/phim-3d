@@ -1,0 +1,62 @@
+{
+ "dai": 3.4,
+ "boicanh": "hnp-khu",
+ "gio": "dem",
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.5,
+      0.8
+     ],
+     "huong": -60,
+     "tay": "sau",
+     "p": {
+      "head": [
+       -0.15,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5,
+    "angry": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 1.1,
+    "cao": -0.15
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.2,
+   "text": "Tôn trưởng lão thật ra chỉ là hạng bét trong hàng nhị đại đệ tử, đệ tử tam đại còn coi thường. Vì thế mới bị giao việc xét phép về nhà của ký danh. Bị sợ hãi thế này — lão khoái lắm."
+  }
+ ],
+ "ma": "s11"
+}

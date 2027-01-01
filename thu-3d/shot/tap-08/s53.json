@@ -1,0 +1,93 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#2a3048"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.4,
+      1.4
+     ],
+     "huong": 30,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "t0": 1.0,
+     "vi": [
+      0.4,
+      1.4
+     ],
+     "huong": 30,
+     "p": {
+      "handR": [
+       -0.05,
+       1.25,
+       0.2
+      ],
+      "handL": [
+       0.05,
+       1.2,
+       0.2
+      ],
+      "fingR": "palm",
+      "fingL": "palm",
+      "head": [
+       0.3,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam": [
+    [
+     1.0,
+     {
+      "surprised": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 1.4,
+   "text": "Cả phòng ướt sũng… sao mình chỉ ướt mỗi chỗ ngực?",
+   "nghi": true
+  }
+ ],
+ "ma": "s53"
+}

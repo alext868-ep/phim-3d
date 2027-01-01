@@ -1,0 +1,78 @@
+{
+ "dai": 3.4,
+ "boicanh": "nha-vuong",
+ "gio": "trua",
+ "bc": {
+  "tho": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      9.7,
+      1.5
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:cha"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  },
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      9.0,
+      1.5
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.85,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.3,
+   "text": "Cha yên tâm. Mỗi năm đệ tử được về thăm nhà ba lần. Mừng thọ cha xong, con về ngay."
+  }
+ ],
+ "ma": "s32"
+}

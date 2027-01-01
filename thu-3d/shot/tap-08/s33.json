@@ -1,0 +1,133 @@
+{
+ "dai": 3.6,
+ "boicanh": "nha-vuong",
+ "gio": "trua",
+ "bc": {
+  "tho": true
+ },
+ "nv": {
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      9.0,
+      1.5
+     ],
+     "huong": 90,
+     "tay": "buong"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      9.0,
+      1.5
+     ],
+     "den": [
+      6.0,
+      1.0
+     ],
+     "t0": 1.4,
+     "t1": 3.6
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tt"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 1
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      9.7,
+      1.5
+     ],
+     "huong": -90,
+     "tay": "buong"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      9.7,
+      1.5
+     ],
+     "den": [
+      6.8,
+      1.6
+     ],
+     "t0": 1.6,
+     "t1": 3.6
+    }
+   ]
+  },
+  "tt": {
+   "ma": "tam-to",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.4,
+      2.6
+     ],
+     "huong": -110,
+     "tay": "cam"
+    }
+   ],
+   "cam": [
+    [
+     "gay",
+     "rightHand"
+    ]
+   ]
+  },
+  "nt": {
+   "ma": "ngu-thuc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.6,
+      1.6
+     ],
+     "huong": -100,
+     "tay": "chap"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    7.0,
+    1.5,
+    4.6
+   ],
+   "nhin": [
+    8.5,
+    1.2,
+    1.4
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "cha",
+   "nv": "cha",
+   "at": 1.5,
+   "to": 1.2,
+   "text": "Mẹ nó ơi! Xem ai về này!"
+  }
+ ],
+ "ma": "s33"
+}

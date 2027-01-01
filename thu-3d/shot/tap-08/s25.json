@@ -1,0 +1,103 @@
+{
+ "dai": 4.0,
+ "boicanh": "nha-vuong",
+ "gio": "trua",
+ "bc": {
+  "tho": true
+ },
+ "nv": {
+  "c6": {
+   "ma": "chu-sau",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.2,
+      0.6
+     ],
+     "huong": -100,
+     "tay": "chen"
+    }
+   ],
+   "cam": [
+    [
+     "chen",
+     "rightHand"
+    ]
+   ]
+  },
+  "kh": {
+   "ma": "dan-lang-3",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      11.4,
+      2.2
+     ],
+     "huong": -100,
+     "tay": "khoanh"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    12.5,
+    1.7,
+    -1.6
+   ],
+   "nhin": [
+    8.2,
+    2.0,
+    1.5
+   ],
+   "fov": 46
+  }
+ ],
+ "chu": [
+  {
+   "text": "Làng cũ — ngày mừng thọ cha Vương Lâm",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 4.0
+  }
+ ],
+ "hu": [
+  {
+   "loai": "xe-ngua",
+   "duong": [
+    [
+     0,
+     13,
+     5,
+     -90
+    ],
+    [
+     4,
+     13,
+     5,
+     -90
+    ]
+   ]
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "trong",
+    0.3,
+    0.4
+   ]
+  ],
+  "nen": [
+   [
+    "dam-dong",
+    0.25
+   ]
+  ]
+ },
+ "ma": "s25"
+}

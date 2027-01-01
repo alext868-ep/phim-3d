@@ -1,0 +1,103 @@
+{
+ "dai": 4.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#2a3048",
+  "bong": false
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -0.9,
+      0.2
+     ],
+     "huong": 200,
+     "quy": 0.01,
+     "p": {
+      "handR": [
+       -0.05,
+       1.2,
+       0.3
+      ],
+      "handL": [
+       0.05,
+       1.15,
+       0.3
+      ],
+      "fingR": "cam",
+      "fingL": "palm"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-7",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.02
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.4,
+    "sad": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "tayP",
+    "goc": 20,
+    "xa": 0.45,
+    "cao": 0.1
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "tayP",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30,
+   "den": {
+    "fov": 27.6
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.3,
+   "text": "Bảy… Nếu mình không tỉnh dậy kịp — Trương Hổ đã chết cóng.",
+   "nghi": true
+  },
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 2.4,
+   "text": "Mình không sao… có lẽ vì mình uống nước ngâm châu mỗi ngày. Mỗi đám mây… là gì?",
+   "nghi": true
+  }
+ ],
+ "am": {
+  "nhac": "huyen",
+  "nhac_to": 0.35
+ },
+ "ma": "s57"
+}

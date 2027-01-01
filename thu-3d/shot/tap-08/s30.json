@@ -1,0 +1,162 @@
+{
+ "dai": 2.6,
+ "boicanh": "nha-vuong",
+ "gio": "trua",
+ "bc": {
+  "tho": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      9.6,
+      1.5
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:c6"
+    ],
+    [
+     0.9,
+     "nv:nt"
+    ],
+    [
+     1.7,
+     "nv:tt"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.15,
+    "angry": 0.3
+   }
+  },
+  "c6": {
+   "ma": "chu-sau",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.2,
+      0.6
+     ],
+     "huong": -100,
+     "tay": "chen"
+    }
+   ],
+   "cam": [
+    [
+     "chen",
+     "rightHand"
+    ]
+   ]
+  },
+  "nt": {
+   "ma": "ngu-thuc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.6,
+      1.6
+     ],
+     "huong": -100,
+     "tay": "chap"
+    }
+   ]
+  },
+  "tt": {
+   "ma": "tam-to",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.4,
+      2.6
+     ],
+     "huong": -110,
+     "tay": "cam"
+    }
+   ],
+   "cam": [
+    [
+     "gay",
+     "rightHand"
+    ]
+   ]
+  },
+  "nq": {
+   "ma": "nu-quyen-1",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      11.2,
+      0.2
+     ],
+     "huong": -100,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quat",
+     "rightHand"
+    ]
+   ]
+  },
+  "kh": {
+   "ma": "dan-lang-3",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      11.4,
+      2.2
+     ],
+     "huong": -100,
+     "tay": "khoanh"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 1.6,
+   "text": "Hừ.",
+   "nghi": true
+  }
+ ],
+ "ma": "s30"
+}

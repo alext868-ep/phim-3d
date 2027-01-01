@@ -1,0 +1,120 @@
+{
+ "dai": 4.6,
+ "boicanh": "nha-vuong",
+ "gio": "chieu",
+ "bc": {
+  "tho": true
+ },
+ "hu": [
+  {
+   "loai": "ban-tron",
+   "vi": [
+    [
+     0,
+     0.6
+    ],
+    [
+     -3.0,
+     3.0
+    ],
+    [
+     3.0,
+     3.2
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "c6": {
+   "ma": "chu-sau",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.9,
+      1.5
+     ],
+     "huong": -120,
+     "tay": "chen"
+    }
+   ],
+   "cam": [
+    [
+     "chen",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:cha"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.5,
+    "sad": 0.3
+   }
+  },
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.9,
+      0.45,
+      0.6
+     ],
+     "huong": 90,
+     "tay": "tau"
+    }
+   ],
+   "cam": [
+    [
+     "tau",
+     "rightHand"
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.5,
+      0.45,
+      -0.3
+     ],
+     "huong": 30,
+     "tay": "dui"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2.6,
+    1.6,
+    3.6
+   ],
+   "nhin": [
+    0,
+    1.1,
+    0.6
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "bc",
+   "nv": "c6",
+   "at": 0.3,
+   "text": "Nhị ca, hồi đó đệ mù mắt, nói mấy câu khó nghe, huynh đừng để bụng! Đệ là người miệng dao lòng đậu phụ, cũng chỉ muốn tốt cho Vương Lâm thôi mà!"
+  }
+ ],
+ "ma": "s36"
+}

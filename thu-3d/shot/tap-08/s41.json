@@ -1,0 +1,125 @@
+{
+ "dai": 4.4,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048"
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.3,
+    0,
+    0.4
+   ],
+   "w": 1.2,
+   "d": 0.8,
+   "h": 0.72
+  }
+ ],
+ "nv": {
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.5,
+      0.45,
+      0.4
+     ],
+     "huong": 90,
+     "tay": "dui",
+     "p": {
+      "spine": [
+       0.3,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  },
+  "me": {
+   "ma": "me",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.3,
+      0.45,
+      -0.3
+     ],
+     "huong": 0,
+     "tay": "dui",
+     "p": {
+      "spine": [
+       0.3,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.1,
+      0.45,
+      0.4
+     ],
+     "huong": -90,
+     "tay": "dui"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.3,
+    1.4,
+    2.4
+   ],
+   "nhin": [
+    0.3,
+    1.0,
+    0.2
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "me",
+   "nv": "me",
+   "at": 0.3,
+   "text": "Kể cho cha mẹ nghe đi — ở trong phái con sống thế nào?"
+  }
+ ],
+ "ma": "s41"
+}

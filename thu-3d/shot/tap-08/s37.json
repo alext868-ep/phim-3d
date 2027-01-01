@@ -1,0 +1,117 @@
+{
+ "dai": 3.6,
+ "boicanh": "nha-vuong",
+ "gio": "chieu",
+ "bc": {
+  "tho": true
+ },
+ "hu": [
+  {
+   "loai": "ban-tron",
+   "vi": [
+    [
+     0,
+     0.6
+    ],
+    [
+     -3.0,
+     3.0
+    ],
+    [
+     3.0,
+     3.2
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "nq": {
+   "ma": "nu-quyen-1",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -3.0,
+      0.45,
+      2.1
+     ],
+     "huong": 0,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.2,
+       1.1,
+       0.3
+      ],
+      "fingR": "palm"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "quat",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:me"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.8
+   }
+  },
+  "me": {
+   "ma": "me",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -2.2,
+      0.45,
+      2.6
+     ],
+     "huong": -60,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:nq"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.3,
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.0,
+    1.4,
+    4.6
+   ],
+   "nhin": [
+    -2.6,
+    1.0,
+    2.4
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dl1",
+   "nv": "nq",
+   "at": 0.2,
+   "text": "Nhị tẩu, con gái em nghe nói em chưa hứa gả nó cho ai là giận em ngay — nó một mực đòi lấy Thiết Trụ! Chuyện hai nhà mình, định luôn nhé?"
+  }
+ ],
+ "ma": "s37"
+}

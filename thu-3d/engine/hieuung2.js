@@ -59,3 +59,24 @@ export function phuBay(k, o, doVat) {
     g.rotation.set(Math.PI / 2 * (1 - u) + Math.sin(u * 11) * 0.6 * (1 - u), u * 7, Math.cos(u * 9) * 0.5 * (1 - u));
     const d = t - T1; if (d >= 0 && d < 0.8) for (let i = 0; i < 24; i++) { const a = i / 24 * 6.283; k.FX.emit(B.clone().add(V(Math.cos(a) * 0.1 * (1 + d * 2), 0.01, Math.sin(a) * 0.1 * (1 + d * 2))), 0.03, [1, 0.85, 0.35], 0.9 * (1 - d / 0.8)); } });
 }
+// mưa: vệt mưa rơi quanh máy + gợn trên mặt đất: o {tu, den, manh, tam:[x,z], r}
+export function mua(k, o) {
+  const N = Math.round(500 * (o.manh ?? 1)), R = o.r ?? 9, C = o.tam || [0, 0];
+  k.capNhat.push(t => { if (t < (o.tu ?? 0) || t > (o.den ?? 1e9)) return;
+    for (let i = 0; i < N; i++) { const x = C[0] + (hash(i, 1) - 0.5) * 2 * R, z = C[1] + (hash(i, 2) - 0.5) * 2 * R; const ph = (t * 1.6 + hash(i, 3)) % 1; const y = 6 * (1 - ph);
+      for (let q = 0; q < 3; q++) k.DUST.emit(V(x - q * 0.02, y + q * 0.12, z), 0.03, [0.78, 0.84, 0.92], 0.35); if (ph > 0.97) k.DUST.emit(V(x, 0.02, z), 0.1, [0.85, 0.9, 1], 0.4); } });
+}
+// giọt mưa rơi trên người bị châu hút (ch.15): đọng thành hạt sáng rồi trượt về túi ngực: o {nv, tu, den}
+export function muaHut(k, ctx, o) {
+  k.capNhat.push(t => { if (t < (o.tu ?? 0) || t > (o.den ?? 1e9)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const ng = nv.diem('nguc'); const q = nv.root.getWorldQuaternion(new THREE.Quaternion()); const f = V(0, 0, 1).applyQuaternion(q), s = V(1, 0, 0).applyQuaternion(q);
+    for (let i = 0; i < 28; i++) { const ph = (t * 0.7 + hash(i, 4)) % 1; const bd = ng.clone().addScaledVector(s, (hash(i, 5) - 0.5) * 0.5).add(V(0, 0.1 + hash(i, 6) * 0.35, 0)).addScaledVector(f, 0.12); const p = bd.lerp(ng.clone().addScaledVector(f, 0.13).add(V(-0.05, 0.02, 0)), ph < 0.35 ? 0 : (ph - 0.35) / 0.65);
+      k.FX.emit(p, ph < 0.35 ? 0.025 : 0.035, [0.75, 0.9, 1], ph < 0.35 ? 0.6 : 0.95 * (1 - ph)); } });
+}
+// tơ linh khí "kiến bò" (ch.17): sợi khí xanh nhạt trôi từ vùng quanh về tay/ người, đốm sáng bò trên da: o {nv, tu, den, tu_vung:[x0,x1,z0,z1]}
+export function toLinhKhi(k, ctx, o) {
+  const vg = o.tu_vung || [-3, 3, -3, 3];
+  k.capNhat.push(t => { if (t < (o.tu ?? 0) || t > (o.den ?? 1e9)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const dich = [nv.diem('tayT'), nv.diem('tayP'), nv.diem('nguc')];
+    for (let i = 0; i < 90; i++) { const ph = (t * 0.25 + hash(i, 1)) % 1; const A = V(lerp(vg[0], vg[1], hash(i, 2)), 0.25 + hash(i, 3) * 0.4, lerp(vg[2], vg[3], hash(i, 4))); const B = dich[i % 3]; const p = A.lerp(B, ph * ph); p.y += Math.sin(ph * 9 + i) * 0.08 * (1 - ph);
+      k.FX.emit(p, 0.03, [0.65, 1, 0.8], 0.45 * Math.sin(Math.PI * ph)); }
+    for (let i = 0; i < 24; i++) { const b = dich[i % 2]; k.FX.emit(b.clone().add(V((hash(i, 7) - 0.5) * 0.18 + Math.sin(t * 6 + i) * 0.02, (hash(i, 8) - 0.5) * 0.1, (hash(i, 9) - 0.5) * 0.18)), 0.012, [0.8, 1, 0.85], 0.9 * (0.5 + 0.5 * Math.sin(t * 9 + i))); } });
+}

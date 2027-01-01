@@ -1,0 +1,147 @@
+{
+ "dai": 4.2,
+ "boicanh": "nha-vuong",
+ "gio": "chieu",
+ "bc": {
+  "tho": true
+ },
+ "hu": [
+  {
+   "loai": "ban-tron",
+   "vi": [
+    [
+     0,
+     0.6
+    ],
+    [
+     -3.0,
+     3.0
+    ],
+    [
+     3.0,
+     3.2
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "kh": {
+   "ma": "dan-lang-3",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      3.0,
+      0.45,
+      2.1
+     ],
+     "huong": 0,
+     "tay": "dui"
+    },
+    {
+     "hd": "tu-the",
+     "t0": 0.6,
+     "vi": [
+      3.0,
+      2.0
+     ],
+     "huong": -30,
+     "p": {
+      "handR": [
+       -0.2,
+       1.6,
+       0.3
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "chen",
+     "rightHand"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.4,
+    "happy": 0.5
+   }
+  },
+  "k2": {
+   "ma": "dan-lang-1",
+   "mau": [
+    0.4,
+    0.5,
+    0.6
+   ],
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      3.8,
+      0.45,
+      3.2
+     ],
+     "huong": -90,
+     "tay": "chen"
+    }
+   ],
+   "cam": [
+    [
+     "chen",
+     "rightHand"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.0,
+    1.5,
+    5.6
+   ],
+   "nhin": [
+    3.2,
+    1.2,
+    2.6
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    0.6,
+    0.08
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dl2",
+   "nv": "kh",
+   "at": 0.7,
+   "text": "Chuyện gia sản năm xưa của nhị ca — thiệt thòi quá! Anh em ta hợp sức, đòi lại phần cho nhị ca!"
+  },
+  {
+   "vai": "kd",
+   "nv": "k2",
+   "text": "Phải! Phải!"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "go-duc",
+    0.6,
+    0.4
+   ]
+  ]
+ },
+ "ma": "s38"
+}

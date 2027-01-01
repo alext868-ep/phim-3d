@@ -99,6 +99,8 @@ export function doVat(ten) {
   else if (ten === 'bat-thuoc') { mesh(new THREE.SphereGeometry(0.06, 14, 8, 0, 6.3, Math.PI / 2, Math.PI / 2), toon(0xd8ccb4), g, [0, 0, 0], { outline: 0.004 }); mesh(new THREE.CircleGeometry(0.055, 14), toon(0x4a2a14), g, [0, -0.01, 0], { rot: [-Math.PI / 2, 0, 0] }); }
   else if (ten === 'khoai') { mesh(new THREE.CapsuleGeometry(0.025, 0.06, 4, 8), toon(0x8a4a3a), g, [0, 0, 0], { rot: [0, 0, 1.4], outline: 0.003 }); }
   else if (ten === 'ao-xam') { box(g, 0.3, 0.08, 0.25, toon(0x8a8a8a), [0, 0, 0], { outline: 0.004 }); }
+  else if (ten === 'ao-do') { box(g, 0.3, 0.08, 0.25, toon(0xb0281c), [0, 0, 0], { outline: 0.004 }); box(g, 0.3, 0.012, 0.03, toon(0xf0ece0), [0, 0.045, 0.1], { outline: false }); }
+  else if (ten === 'hon-da') { mesh(new THREE.DodecahedronGeometry(0.05, 0), toon(0x7a746a), g, [0, 0.04, 0], { outline: 0.003 }); }
   else if (ten === 'the-bai') { box(g, 0.05, 0.08, 0.008, toon(0xc8a060), [0, 0, 0], { outline: 0.002 }); }
   else if (ten === 'day') { mesh(new THREE.CylinderGeometry(0.012, 0.012, 1, 5), toon(0x8a7a60), g, [0, 0, 0]); }
   else if (ten === 'chen') { mesh(new THREE.CylinderGeometry(0.03, 0.022, 0.045, 12), toon(0xd8ccb4), g, [0, 0, 0], { outline: 0.003 }); }

@@ -1,0 +1,80 @@
+{
+ "dai": 3.0,
+ "boicanh": "rung",
+ "gio": "dem",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      20,
+      1.0
+     ],
+     "den": [
+      -20,
+      1.0
+     ],
+     "t0": 0,
+     "t1": 3.0,
+     "chuky": 0.33
+    }
+   ],
+   "gio_toc": [
+    3,
+    0.3,
+    0
+   ],
+   "bieucam_co": {
+    "happy": 0.7
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "phu-chan",
+   "nv": "vl",
+   "tu": 0,
+   "den": 9
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -60,
+    "xa": 1.4,
+    "cao": 0.1
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 36
+  }
+ ],
+ "hk": {
+  "toc": [
+   0,
+   3.0,
+   0.5,
+   0.5
+  ]
+ },
+ "am": {
+  "sfx": [
+   [
+    "gio-manh",
+    0,
+    0.4,
+    3.0
+   ]
+  ],
+  "nhac": "lang",
+  "nhac_to": 0.4
+ },
+ "ma": "s22"
+}

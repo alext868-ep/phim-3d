@@ -1,0 +1,68 @@
+{
+ "dai": 2.2,
+ "boicanh": "vuon-thuoc",
+ "gio": "chang-vang",
+ "bc": {
+  "heo": true
+ },
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "ngoi-xom",
+     "vi": [
+      -3.2,
+      0.3
+     ],
+     "huong": 0
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -3.2,
+      0.3
+     ],
+     "huong": 0,
+     "tay": "sau",
+     "t0": 1.0
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  }
+ },
+ "hu": [],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "at": 1.2,
+   "text": "Phải tra cho ra."
+  }
+ ],
+ "ma": "s04"
+}

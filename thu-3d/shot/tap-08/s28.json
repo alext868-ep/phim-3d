@@ -1,0 +1,93 @@
+{
+ "dai": 4.8,
+ "boicanh": "nha-vuong",
+ "gio": "trua",
+ "bc": {
+  "tho": true
+ },
+ "nv": {
+  "tt": {
+   "ma": "tam-to",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.4,
+      2.6
+     ],
+     "huong": -110,
+     "tay": "cam"
+    }
+   ],
+   "cam": [
+    [
+     "gay",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.9,
+    "blink": 0.5
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      9.6,
+      1.5
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tt",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "gia",
+   "nv": "tt",
+   "at": 0.3,
+   "text": "Là ta già mắt kém, không nhìn ra đứa cháu này! Giờ nhìn lại — Vương Lâm nó thua Vương Trác, Vương Hạo chỗ nào? Rõ là rồng giữa loài người! Tốt, tốt, tốt!"
+  }
+ ],
+ "ma": "s28",
+ "chu": [
+  {
+   "text": "Tam tổ phụ",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.5
+  }
+ ]
+}

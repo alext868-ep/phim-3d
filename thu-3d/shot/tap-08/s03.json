@@ -1,0 +1,85 @@
+{
+ "dai": 4.2,
+ "boicanh": "vuon-thuoc",
+ "gio": "chang-vang",
+ "bc": {
+  "heo": true
+ },
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "ngoi-xom",
+     "vi": [
+      -3.2,
+      0.3
+     ],
+     "huong": 0
+    },
+    {
+     "hd": "ngoi-xom",
+     "t0": 1.8,
+     "vi": [
+      -3.2,
+      0.3
+     ],
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.1,
+       0.75,
+       0.45
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "den-long",
+   "vi": [
+    4.5,
+    2.0,
+    -4.9
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": 40,
+    "xa": 1.6,
+    "cao": 0.1
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 36
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "at": 0.4,
+   "text": "Đất vẫn ẩm… mà cây mất sạch nước. Chiều nay chỉ có đứa ký danh tới… một ký danh sao làm nổi chuyện này?",
+   "nghi": true
+  }
+ ],
+ "ma": "s03"
+}

@@ -1,0 +1,77 @@
+{
+ "dai": 3.2,
+ "boicanh": "hnp-khu",
+ "gio": "dem",
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.5,
+      0.8
+     ],
+     "huong": -60,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:luu"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.4
+   }
+  },
+  "luu": {
+   "ma": "hoang-thu-lang",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -5.6,
+      -0.6
+     ],
+     "huong": 120,
+     "quy": 0.01,
+     "cat": true,
+     "p": {
+      "spine": [
+       0.5,
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -6.6,
+    0.6,
+    -1.4
+   ],
+   "nhin": [
+    -4.6,
+    1.6,
+    0.8
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "at": 0.3,
+   "text": "Chỗ ngươi có đăng ký đứa tên Vương Lâm không?"
+  }
+ ],
+ "ma": "s09"
+}

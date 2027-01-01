@@ -1,0 +1,106 @@
+{
+ "dai": 3.0,
+ "boicanh": "nha-vuong",
+ "gio": "chieu",
+ "bc": {
+  "tho": true
+ },
+ "hu": [
+  {
+   "loai": "ban-tron",
+   "vi": [
+    [
+     0,
+     0.6
+    ],
+    [
+     -3.0,
+     3.0
+    ],
+    [
+     3.0,
+     3.2
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.9,
+      0.45,
+      0.6
+     ],
+     "huong": 90,
+     "tay": "tau"
+    }
+   ],
+   "cam": [
+    [
+     "tau",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.5,
+      0.45,
+      -0.3
+     ],
+     "huong": 30,
+     "tay": "dui"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "cha",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "cha",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "cha",
+   "nv": "cha",
+   "at": 0.3,
+   "text": "Cha hiểu họ hàng rồi. Giờ cha chẳng cần gia sản nữa… chỉ mong con ngày một tốt.",
+   "nghi": true
+  }
+ ],
+ "ma": "s39"
+}

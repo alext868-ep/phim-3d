@@ -1,0 +1,64 @@
+{
+ "dai": 3.6,
+ "boicanh": "hnp-khu",
+ "gio": "dem",
+ "nv": {
+  "luu": {
+   "ma": "hoang-thu-lang",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      -5.7,
+      -0.8
+     ],
+     "huong": 120,
+     "p": {
+      "handR": [
+       -0.1,
+       1.3,
+       0.25
+      ],
+      "fingR": "palm"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.7,
+    "surprised": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "luu",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "luu",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "luu",
+   "nv": "luu",
+   "at": 0.3,
+   "text": "Trưởng lão đích thân hỏi một đứa phế vật… Nó có chống lưng! Chết ta rồi… Từ nay gặp nó, phải hầu như hầu ông nội!",
+   "nghi": true
+  }
+ ],
+ "ma": "s13"
+}

@@ -1,0 +1,97 @@
+{
+ "dai": 4.6,
+ "boicanh": "hnp-khu",
+ "gio": "dem",
+ "nv": {
+  "luu": {
+   "ma": "hoang-thu-lang",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -5.6,
+      -0.6
+     ],
+     "huong": 120,
+     "quy": 0.01,
+     "cat": true,
+     "p": {
+      "spine": [
+       0.2,
+       0,
+       0
+      ],
+      "handL": [
+       0.05,
+       1.05,
+       0.25
+      ],
+      "handR": [
+       -0.05,
+       1.05,
+       0.25
+      ],
+      "fingL": "palm",
+      "fingR": "palm"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -4.5,
+      1.7,
+      0.8
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "surprised": 1
+     }
+    ],
+    [
+     1.2,
+     {
+      "happy": 0.6,
+      "sad": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "luu",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "luu",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "luu",
+   "nv": "luu",
+   "at": 0.4,
+   "text": "Đệ… đệ tử… có… có đăng ký Vương sư đệ ạ! Vương sư đệ chăm chỉ hiếu học, việc gì cũng làm cẩn thận… đệ tử trong lòng vẫn coi đệ ấy là tấm gương… là mẫu mực…"
+  }
+ ],
+ "ma": "s10"
+}

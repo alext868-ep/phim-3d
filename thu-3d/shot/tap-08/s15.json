@@ -1,0 +1,93 @@
+{
+ "dai": 2.8,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#2a3048"
+ },
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.2,
+      1.4
+     ],
+     "huong": 0,
+     "tay": "sau"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0.2,
+      1.4
+     ],
+     "huong": 180,
+     "tay": "sau",
+     "t0": 1.6,
+     "tu_huong": 0
+    }
+   ],
+   "an": [
+    [
+     2.3,
+     true
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "vet-sang",
+   "a": [
+    0.2,
+    1.2,
+    1.4
+   ],
+   "b": [
+    0.6,
+    1.4,
+    4
+   ],
+   "tu": 2.2,
+   "den": 2.6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "at": 0.2,
+   "text": "Đi nhanh thật. Đợi nó về — tra cũng chưa muộn."
+  }
+ ],
+ "ma": "s15"
+}
