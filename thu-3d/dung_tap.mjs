@@ -36,8 +36,10 @@ const credit = [T.tieu_de || tap, 'Dựng 3D: three.js + @pixiv/three-vrm · Gi�
 credit.push('Nhân vật Vương Lâm: VRoid Studio (phim-3d)');
 if (tam.size) credit.push('Nhân vật tạm: Seed-san model by VirtualCast, Inc. (VRM Public License 1.0)', 'VRM1_Constraint_Twist_Sample (c) pixiv Inc. (VRM Public License 1.0)');
 fs.writeFileSync(path.join(KD, 'credit.txt'), credit.join('\n'));
+// phông chữ: Windows / Mac / Docker Linux
+const FONT = ['C:/Windows/Fonts/arial.ttf', '/System/Library/Fonts/Supplemental/Arial.ttf', '/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf'].find(f => fs.existsSync(f)).replace(':', '\\:');
 const card = path.join(KD, 'credit.mp4');
-spawnSync(FF, ['-v', 'error', '-f', 'lavfi', '-i', `color=c=black:s=${W}x${H}:d=${T.them_cuoi || 3}:r=24`, '-vf', `drawtext=fontfile='C\\:/Windows/Fonts/arial.ttf':textfile='${path.join(KD, 'credit.txt').replace(/\\/g, '/').replace(':', '\\:')}':fontsize=${Math.round(H * 0.03)}:fontcolor=white:line_spacing=${Math.round(H * 0.02)}:x=(w-tw)/2:y=(h-th)/2,fade=t=in:st=0:d=0.5`, '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-y', card]);
+spawnSync(FF, ['-v', 'error', '-f', 'lavfi', '-i', `color=c=black:s=${W}x${H}:d=${T.them_cuoi || 3}:r=24`, '-vf', `drawtext=fontfile='${FONT}':textfile='${path.join(KD, 'credit.txt').replace(/\\/g, '/').replace(':', '\\:')}':fontsize=${Math.round(H * 0.03)}:fontcolor=white:line_spacing=${Math.round(H * 0.02)}:x=(w-tw)/2:y=(h-th)/2,fade=t=in:st=0:d=0.5`, '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-y', card]);
 const list = path.join(KD, 'list.txt'); fs.writeFileSync(list, [...T.shots.map(m => `file '${path.join(KD, m + '.mp4').replace(/\\/g, '/')}'`), `file '${card.replace(/\\/g, '/')}'`].join('\n'));
 const XD = path.join(ROOT, '..', 'xuat'); fs.mkdirSync(XD, { recursive: true });
 const dst = path.join(XD, tap + '.mp4');
