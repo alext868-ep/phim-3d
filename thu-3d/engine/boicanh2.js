@@ -281,3 +281,19 @@ BOICANH['phong-luu'] = (k, o) => {
   if (o.bongVach) bongNguoi(k, { vi: [0.4, 1.35, -2.23], w: 3.6, h: 2.5, kieu: 'riu', vach: true, tu: o.bongVach.tu ?? 0 });
   return { cua: [-2.6, 0, 0] };
 };
+
+// ---------- B44 khe núi sâu đêm: bờ đá bên TRÁI (x < 0, mép ở x = 0), khe sâu sương mù x 0..7, vách bờ bên kia dựng ở x ≈ 7; trăng lạnh ----------
+BOICANH['khe-nui'] = (k, o) => {
+  const s = k.scene; const da = daMat('#4e4a44', 0.35, 5);
+  const bo = new THREE.Mesh(new THREE.PlaneGeometry(30, 40, 40, 40), da); bo.rotation.x = -Math.PI / 2; bo.position.set(-15, 0, 0); const P = bo.geometry.attributes.position;
+  for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i); P.setZ(i, (x > 14 ? -(x - 14) * 3 : 0) + 0.12 * nhieu(x * 0.5, y * 0.5, 0) + (x < 13.6 ? 0 : (hash(i, 3) - 0.5) * 0.1)); } bo.geometry.computeVertexNormals(); bo.receiveShadow = true; s.add(bo);
+  const vach = new THREE.Mesh(new THREE.PlaneGeometry(40, 30, 40, 30), daMat('#3e3a36', 0.5, 6)); vach.position.set(0.05, -15, 0); vach.rotation.y = Math.PI / 2; const Q = vach.geometry.attributes.position; for (let i = 0; i < Q.count; i++) Q.setZ(i, 0.5 * nhieu(Q.getX(i) * 0.3, Q.getY(i) * 0.3, 1)); vach.geometry.computeVertexNormals(); s.add(vach); // vách khe phía ta
+  const doi = new THREE.Mesh(new THREE.PlaneGeometry(40, 40, 40, 40), daMat('#5a5650', 0.5, 6)); doi.position.set(7.5, -8, 0); doi.rotation.y = -Math.PI / 2; const R = doi.geometry.attributes.position; for (let i = 0; i < R.count; i++) R.setZ(i, -0.8 * nhieu(R.getX(i) * 0.25, R.getY(i) * 0.25, 2) + (R.getY(i) > 14 ? (R.getY(i) - 14) * 0.6 : 0)); doi.geometry.computeVertexNormals(); s.add(doi); // vách bờ bên kia
+  for (let i = 0; i < 14; i++) daKhoi(s, [-0.4 - hash(i, 1) * 3, 0, -8 + i * 1.2 + hash(i, 2) * 0.6], 0.25 + hash(i, 3) * 0.5, i + 50, { reu: 0.5 });
+  for (let i = 0; i < 26; i++) cay(s, [-3.5 - hash(i, 4) * 12, 0, -14 + hash(i, 5) * 28], 1.1 + hash(i, 6), i + 80);
+  for (let i = 0; i < 12; i++) cay(s, [9 + hash(i, 7) * 6, 12, -14 + hash(i, 8) * 28], 1.0 + hash(i, 9) * 0.6, i + 120); // rừng trên bờ bên kia
+  const tc = new THREE.Group(); tc.position.set(-0.2, 0, 1.8); s.add(tc); const vo = toon(0x3a2c22); mesh(new THREE.CylinderGeometry(0.1, 0.16, 2.2, 7), vo, tc, [0.3, 0.9, 0], { rot: [0, 0, -0.5], outline: 0.008 }); mesh(new THREE.CylinderGeometry(0.05, 0.08, 1.4, 6), vo, tc, [1.0, 1.7, 0.1], { rot: [0, 0, -1.2], outline: 0.006 }); // cây khô chĩa ra khe
+  k.capNhat.push(t => { for (let i = 0; i < 90; i++) { const x = 0.5 + hash(i, 11) * 6.5, z = -12 + hash(i, 12) * 24 + Math.sin(t * 0.1 + i) * 0.5, y = -0.6 - hash(i, 13) * 4 + Math.sin(t * 0.2 + i) * 0.15; k.DUST.emit(V(x, y, z), 2.2 + hash(i, 14) * 2.5, [0.62, 0.66, 0.74], 0.22); } // sương mù trong khe
+    for (let i = 0; i < 20; i++) { const ph = (t * 0.05 + hash(i, 15)) % 1; k.DUST.emit(V(-1 + ph * 9, 0.2 + hash(i, 16) * 0.6, -6 + hash(i, 17) * 12), 1.2, [0.7, 0.74, 0.8], 0.08 * Math.sin(Math.PI * ph)); } });
+  return {};
+};

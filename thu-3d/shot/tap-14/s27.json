@@ -1,0 +1,73 @@
+{
+ "dai": 5.0,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "hu": [
+  {
+   "loai": "than-thuc",
+   "nv": "tsh",
+   "tu": 0.2
+  }
+ ],
+ "nv": {
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.0,
+      0.3
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl:nguc"
+    ],
+    [
+     1.2,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.2,
+    "sad": 0.2
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.2,
+      -1.95
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "tsh",
+   "vl"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Vương sư đệ, thiên tư ngươi bình thường, đó là điều không chọn được. Nhưng đã là nội môn đệ tử thì càng phải cố. Ta thấy trong người ngươi không có chút linh khí nào — rõ ràng chưa tới tầng một. Cả nội môn — chỉ còn mình ngươi chưa tới tầng một.",
+   "at": 0.8,
+   "nv": "tsh"
+  }
+ ],
+ "ma": "s27"
+}

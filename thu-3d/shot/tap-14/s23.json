@@ -1,0 +1,73 @@
+{
+ "dai": 3.4,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.2,
+      -1.95
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tsh"
+    ]
+   ],
+   "bieucam": [
+    [
+     0.3,
+     {
+      "surprised": 0.8
+     }
+    ],
+    [
+     2.0,
+     {
+      "surprised": 0.4
+     }
+    ]
+   ]
+  },
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.0,
+      0.3
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "kieu": "can",
+   "nv": "vl",
+   "doi": "tsh"
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Áo đen! Là người đưa ta tới Hằng Nhạc… Hồi ấy còn mặc áo trắng… mới mấy tháng đã lên áo đen!",
+   "nghi": true,
+   "at": 0.5,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s23"
+}

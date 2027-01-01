@@ -1,0 +1,55 @@
+{
+ "dai": 3.0,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "nv": {
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.0,
+      0.3
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.2,
+      -1.95
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "tsh",
+   "vl"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Thu dọn đi, hôm nay qua luôn. Tạp Vụ Xứ giờ loạn lắm — tới đó chỉnh đốn cho tốt.",
+   "at": 0.2,
+   "nv": "tsh"
+  }
+ ],
+ "ma": "s35"
+}

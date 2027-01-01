@@ -1,0 +1,64 @@
+{
+ "dai": 3.0,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.2,
+      -1.95
+     ],
+     "huong": 0,
+     "tay": "om-quyen",
+     "p": {
+      "spine": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.0,
+      0.3
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "vl",
+   "tsh"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Vương Lâm bái kiến Trương sư huynh. Chúc mừng sư huynh lên áo đen.",
+   "at": 0.2,
+   "nv": "vl"
+  },
+  {
+   "vai": "dan",
+   "text": "Tím, đen, trắng, đỏ — áo đen là thực lực rất cao.",
+   "to": 0.7
+  }
+ ],
+ "ma": "s24"
+}

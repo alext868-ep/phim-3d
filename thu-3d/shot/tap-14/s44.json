@@ -1,0 +1,112 @@
+{
+ "dai": 3.4,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "bc": {
+  "chum": false
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -8,
+    4.5
+   ],
+   "n": 30,
+   "r": 3.2,
+   "dx": 1.5,
+   "dz": 0.9,
+   "huong": 180
+  }
+ ],
+ "nv": {
+  "bep": {
+   "ma": "truong-ho",
+   "mau": [
+    0.62,
+    0.55,
+    0.42
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.2,
+      1.6
+     ],
+     "huong": 160,
+     "tay": "chap"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -5.0,
+      1.2,
+      -2.05
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "aa": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -5.0,
+      0.7,
+      -2.05
+     ],
+     "huong": 0,
+     "tay": "dui"
+    }
+   ]
+  }
+ },
+ "quan_chung": 14,
+ "quan_chung_mau": [
+  [
+   0.52,
+   0.5,
+   0.46
+  ],
+  [
+   0.6,
+   0.56,
+   0.5
+  ],
+  [
+   0.45,
+   0.46,
+   0.48
+  ],
+  [
+   0.58,
+   0.52,
+   0.44
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "kieu": "can",
+   "nv": "bep",
+   "doi": "vl"
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "kd",
+   "text": "Vương sư huynh… trước đệ làm ở bếp, chỉ biết nấu ăn… không biết chặt củi ạ…",
+   "at": 0.2,
+   "nv": "bep"
+  }
+ ],
+ "ma": "s44"
+}

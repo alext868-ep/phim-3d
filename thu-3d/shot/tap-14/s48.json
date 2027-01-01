@@ -1,0 +1,174 @@
+{
+ "dai": 4.0,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "bc": {
+  "chum": false
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -7,
+    4.0
+   ],
+   "n": 60,
+   "r": 3.2,
+   "dx": 1.5,
+   "dz": 0.9,
+   "huong": 180
+  }
+ ],
+ "nv": {
+  "k1": {
+   "ma": "truong-ho",
+   "mau": [
+    0.52,
+    0.5,
+    0.46
+   ],
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -7.0,
+      1.6
+     ],
+     "huong": 170,
+     "p": {
+      "handR": [
+       -0.15,
+       1.7,
+       0.2
+      ],
+      "fingR": "fist"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "angry": 1,
+    "aa": 0.6
+   }
+  },
+  "k2": {
+   "ma": "de-tu-hnp",
+   "mau": [
+    0.6,
+    0.56,
+    0.5
+   ],
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -6.2,
+      2.2
+     ],
+     "huong": 190,
+     "p": {
+      "handL": [
+       0.15,
+       1.6,
+       0.25
+      ],
+      "fingL": "fist"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.9
+   }
+  },
+  "k3": {
+   "ma": "truong-ho",
+   "mau": [
+    0.58,
+    0.52,
+    0.44
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -7.8,
+      2.4
+     ],
+     "huong": 160,
+     "tay": "khoanh"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.7,
+    "happy": 0.3
+   }
+  }
+ },
+ "quan_chung": 14,
+ "quan_chung_mau": [
+  [
+   0.52,
+   0.5,
+   0.46
+  ],
+  [
+   0.6,
+   0.56,
+   0.5
+  ],
+  [
+   0.45,
+   0.46,
+   0.48
+  ],
+  [
+   0.58,
+   0.52,
+   0.44
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -5.6,
+    1.4,
+    4.4
+   ],
+   "nhin": [
+    -7.0,
+    1.4,
+    1.8
+   ],
+   "fov": 42
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "dam-dong",
+    0.35
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "kd",
+   "text": "Anh em đừng nghe nó! Đi tìm trưởng lão đòi công đạo!",
+   "to": 1.1,
+   "at": 0.2,
+   "nv": "k1"
+  },
+  {
+   "vai": "dl2",
+   "text": "Phải! Đổi nội môn khác quản! Không đổi — quỳ mãi không dậy!",
+   "to": 1.1,
+   "nv": "k2"
+  },
+  {
+   "vai": "dl1",
+   "text": "Cái đồ nhờ tự sát mới vào phái — mất mặt thật!",
+   "nv": "k3"
+  }
+ ],
+ "ma": "s48"
+}

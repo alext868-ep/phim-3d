@@ -168,10 +168,10 @@ export function vetNut(k, o) {
     const d = t - (o.tu ?? 0); if (d > 0 && d < 1.2) for (let i = 0; i < 10; i++) { const m = DOAN[Math.floor(hash(i, 7) * Math.max(1, n))]; if (!m) continue; const p = m.getWorldPosition(V()); k.DUST.emit(p.add(V(0, 0.02 + d * 0.1 * hash(i, 8), 0)), 0.04 + d * 0.06, [0.6, 0.57, 0.52], 0.4 * (1 - d / 1.2)); } });
 }
 // dẫn lực thuật: hòn sỏi rung rồi nhấc lên lơ lửng, vệt khí mờ như bàn tay trong suốt ôm lấy: o {vi, tu, len (s), cao, den, roi}
-export function danLuc(k, o) {
-  const C = V3(o.vi); const soi = new THREE.Mesh(new THREE.DodecahedronGeometry(o.co ?? 0.045, 0), toon(0x8a8478)); soi.castShadow = true; soi.scale.set(1.2, 0.8, 1); k.scene.add(soi);
-  k.capNhat.push(t => { const d = t - (o.tu ?? 0), len = o.len ?? 1.0; let y = 0, rung = 0; if (d > 0 && d < 0.6) rung = 0.006; if (d >= 0.6) y = (o.cao ?? 0.2) * Math.min(1, (d - 0.6) / len); if (o.roi != null && t > o.roi) y = Math.max(0, y - (t - o.roi) * 3); if (o.den != null && t > o.den) y = Math.max(0, y * (1 - (t - o.den) * 4));
-    soi.position.set(C.x + Math.sin(t * 60) * rung, C.y + 0.035 + y + (y > 0 ? Math.sin(t * 3) * 0.008 : 0), C.z + Math.cos(t * 53) * rung); soi.rotation.y = y * 3; if (d > 0.6) k.DUST.emit(V(C.x, C.y + 0.012, C.z), 0.09 * (1 - y * 2), [0.05, 0.05, 0.04], 0.35); // bóng dưới sỏi cho thấy đang lơ lửng
+export function danLuc(k, o, doVat) {
+  const C = V3(o.vi); let soi; if (o.vat && doVat) { soi = doVat(o.vat); } else { soi = new THREE.Mesh(new THREE.DodecahedronGeometry(o.co ?? 0.045, 0), toon(0x8a8478)); soi.castShadow = true; soi.scale.set(1.2, 0.8, 1); } k.scene.add(soi);
+  k.capNhat.push(t => { let d = t - (o.tu ?? 0), len = o.len ?? 1.0; let y = 0, rung = 0; if (o.lan) { const L = o.lan.filter(q => t >= q[0]).pop(); if (!L) { d = -1; } else { d = t - L[0] + 0.6; len = 0.25; if (t > L[1]) { d = -1; } } } if (d > 0 && d < 0.6) rung = 0.006; if (d >= 0.6) y = (o.cao ?? 0.2) * Math.min(1, (d - 0.6) / len); if (o.roi != null && t > o.roi) y = Math.max(0, y - (t - o.roi) * 3); if (o.den != null && t > o.den) y = Math.max(0, y * (1 - (t - o.den) * 4));
+    soi.position.set(C.x + Math.sin(t * 60) * rung, C.y + (o.vat ? 0 : 0.035) + y + (y > 0 ? Math.sin(t * 3) * 0.008 : 0), C.z + Math.cos(t * 53) * rung); soi.rotation.y = y * 3; if (d > 0.6) k.DUST.emit(V(C.x, C.y + 0.012, C.z), 0.09 * (1 - y * 2), [0.05, 0.05, 0.04], 0.35); // bóng dưới sỏi cho thấy đang lơ lửng
     if (d > 0 && y > 0.005 || (d > 0 && d < 0.6)) { const P = soi.position; for (let f = 0; f < 5; f++) { const an = -0.9 + f * 0.45; for (let s = 0; s < 5; s++) k.FX.emit(P.clone().add(V(Math.sin(an) * (0.05 + s * 0.02), -0.04 + s * 0.025 + Math.cos(an) * 0.02, Math.cos(an) * 0.03)), 0.025, [0.8, 0.9, 1], 0.5); } k.FX.emit(P, 0.18, [0.75, 0.85, 1], 0.3); } });
 }
 // bàn tay vô hình khổng lồ (dẫn lực thuật dồn hết sức): luồng khí trong suốt từ tay người thi triển (o.nv) phóng tới, thành bàn tay chộp lấy o.dich;
@@ -195,4 +195,36 @@ export function nuocDen(k, o) {
   const C = V3(o.vi), dv = V(o.huong?.[0] ?? 1, 0, o.huong?.[1] ?? 0).normalize(), sd = V(-dv.z, 0, dv.x); const L = o.dai ?? 3;
   k.capNhat.push(t => { if (!trong(t, o)) return; const a = Math.min(1, (t - (o.tu ?? 0)) / 0.8);
     for (let i = 0; i < 70; i++) { const ph = (t * 0.35 + hash(i, 1)) % 1; const p = C.clone().addScaledVector(dv, ph * L).addScaledVector(sd, (hash(i, 2) - 0.5) * (0.15 + ph * 0.7) + Math.sin(ph * 6 + i) * 0.05); p.y = C.y + 0.01; k.DUST.emit(p, 0.08 + ph * 0.18, [0.08, 0.08, 0.07], 0.55 * a * (1 - ph)); } });
+}
+// ===== chương 27–28 =====
+// niệm khẩu quyết tầng hai: linh khí trong người gợn → chạy nhanh → sôi sùng sục, đổi xanh → cam đỏ; tới o.tat đứt đoạn, tắt lụi từng đốm: o {nv, tu, soi, tat, den}
+export function soiKhi(k, ctx, o) {
+  k.capNhat.push(t => { if (!trong(t, o)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const d = t - (o.tu ?? 0); const soi = clamp((t - (o.soi ?? (o.tu ?? 0) + 1)) / 1.2, 0, 1); const tat = o.tat != null ? clamp((t - o.tat) / 1.0, 0, 1) : 0;
+    const pha = o.pha != null ? clamp((t - o.pha) / 0.8, 0, 1) : 0; const mau = [lerp(lerp(0.4, 1, soi), 0.75, pha), lerp(lerp(1, 0.45, soi), 0.88, pha), lerp(lerp(0.6, 0.15, soi), 1, pha)]; const toc = 0.3 + soi * 1.6 - pha * 1.2;
+    if (o.pha != null && t >= o.pha && t < o.pha + 1.2) { const C = nv.diem('hong'); const u = (t - o.pha) / 1.2; for (let i = 0; i < 60; i++) { const a = hash(i, 91) * 6.283, e = (hash(i, 92) - 0.5) * 2; const r = 0.08 + u * 0.5; k.FX.emit(C.clone().add(V(Math.cos(a) * r, e * r * 0.6, Math.sin(a) * r)), 0.03, [1, 1, 1], 0.9 * (1 - u)); } k.FX.emit(C, 0.6 * (1 - u) + 0.1, [0.85, 0.92, 1], 0.9 * (1 - u)); }
+    for (let j = 0; j < BO_THAN.length - 1; j++) { const A = xuong(nv, BO_THAN[j]), B = xuong(nv, BO_THAN[j + 1]); if (!A || !B) continue;
+      for (let i = 0; i < 14; i++) { if (hash(i, j + 30) < tat) continue; const ph = (t * toc * (0.6 + hash(i, j) * 0.6) + hash(i, j + 7)) % 1; const p = A.clone().lerp(B, ph).add(V(Math.sin(i * 5.1 + t * (2 + soi * 9)) * 0.03 * (1 + soi), Math.cos(i * 3.7 + t * (3 + soi * 11)) * 0.03 * (1 + soi), Math.cos(i * 4.3 + j) * 0.03));
+        k.FX.emit(p, 0.02 + soi * 0.025, mau, 0.75 * (1 - tat)); if (soi > 0.4 && i % 4 === 0) k.FX.emit(p.clone().add(V(0, ((t * 2 + hash(i, j + 40)) % 1) * 0.08, 0)), 0.035 * soi, [1, 0.85, 0.6], 0.5 * (1 - tat)); } } });
+}
+// vật bay (ném/ dẫn lực): o {ten, duong: [[t, x, y, z], ...], xoay, co} — nội suy tuyến tính, có vòng cung y tự nhiên do điểm giữa
+export function vatBay(k, o, doVat) {
+  const obj = doVat(o.ten); if (o.co) obj.scale.setScalar(o.co); k.scene.add(obj); const D = o.duong;
+  k.capNhat.push(t => { let i = 0; while (i < D.length - 2 && t > D[i + 1][0]) i++; const a = D[i], b = D[i + 1] || a; const u = clamp((t - a[0]) / ((b[0] - a[0]) || 1), 0, 1);
+    obj.position.set(lerp(a[1], b[1], u), lerp(a[2], b[2], u) + (o.cung ?? 0.6) * Math.sin(Math.PI * u) * (i < (o.cung_doan ?? 1) ? 1 : 0), lerp(a[3], b[3], u)); const bay = t >= D[0][0] && t <= D[D.length - 1][0];
+    if (bay) obj.rotation.set(t * (o.xoay ?? 5), t * (o.xoay ?? 5) * 0.7, 0); obj.visible = t >= (o.hien ?? -1); });
+}
+// túi trữ vật hút đồ: luồng sáng xám xoáy từ vùng o.tu_vi (tâm, bán kính o.r) vào miệng túi (o.nv tay trái, hoặc o.vao): o {nv, tay, tu_vi, r, tu, den}
+export function hutTui(k, ctx, o) {
+  const A = V3(o.tu_vi); k.capNhat.push(t => { if (!trong(t, o)) return; const nv = ctx.nv[o.nv]; const B = nv ? nv.diem(o.tay || 'tayT') : V3(o.vao); const d = t - (o.tu ?? 0);
+    for (let i = 0; i < 80; i++) { const ph = (t * 1.1 + hash(i, 1)) % 1; const a = hash(i, 2) * 6.283 + ph * 5; const r = (o.r ?? 0.6) * (1 - ph); const p = A.clone().add(V(Math.cos(a) * r, (hash(i, 3) - 0.3) * 0.5 * (1 - ph), Math.sin(a) * r)).lerp(B, ph * ph);
+      k.FX.emit(p, 0.03 + (1 - ph) * 0.04, [0.78, 0.78, 0.8], 0.55 * Math.min(1, d * 3) * Math.sin(Math.PI * ph)); } k.FX.emit(B, 0.15, [0.85, 0.85, 0.9], 0.5); });
+}
+// ===== chương 29–30 =====
+// tuyết rơi lông ngỗng (vùng quanh máy); o.dat nv: bông tuyết tới cách người o.r thì dạt ra hai bên (dẫn lực tuỳ tâm), tuyết dưới chân cuộn thành vòng: o {tu, den, manh, dat, r}
+export function tuyet(k, ctx, o) {
+  k.capNhat.push(t => { if (!trong(t, o)) return; const c = k.camera.position; const nv = o.dat && ctx.nv[o.dat]; const C = nv ? nv.root.getWorldPosition(V()) : null; const R = o.r ?? 1.3; const n = Math.floor(500 * (o.manh ?? 1));
+    for (let i = 0; i < n; i++) { const x0 = c.x + (hash(i, 1) - 0.5) * 24, z0 = c.z + (hash(i, 2) - 0.5) * 24; const ph = (t * (0.08 + hash(i, 3) * 0.05) + hash(i, 4)) % 1; const p = V(x0 + Math.sin(t * 0.7 + i) * 0.4, 9 - ph * 9.2, z0 + Math.cos(t * 0.5 + i * 1.3) * 0.4);
+      if (C) { const dx = p.x - C.x, dz = p.z - C.z, dd = Math.hypot(dx, dz); if (dd < R * 1.4 && p.y < 3.2) { const day = Math.max(0, 1 - dd / (R * 1.4)); const s = (R - dd * 0.6) * day; p.x += dx / (dd || 1) * s; p.z += dz / (dd || 1) * s; } }
+      if (p.y < 0.02) continue; k.DUST.emit(p, 0.035 + hash(i, 5) * 0.03, [0.97, 0.98, 1], 0.9); }
+    if (C) for (let i = 0; i < 40; i++) { const a = i / 40 * 6.283 + t * 0.4; k.DUST.emit(V(C.x + Math.cos(a) * R, 0.06 + Math.sin(t * 3 + i) * 0.03, C.z + Math.sin(a) * R), 0.12, [0.95, 0.96, 1], 0.5); } });
 }

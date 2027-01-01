@@ -1,0 +1,52 @@
+{
+ "dai": 2.6,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.2,
+      -1.95
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ]
+  },
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.0,
+      0.3
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "vl",
+   "tsh"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Không biết sư huynh tới đây — có việc gì ạ?",
+   "at": 0.2,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s29"
+}

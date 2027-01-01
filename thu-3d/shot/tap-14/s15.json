@@ -1,0 +1,119 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": true,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  },
+  {
+   "loai": "soi-khi",
+   "nv": "vl",
+   "tu": 0,
+   "soi": 0,
+   "tat": 2.6,
+   "den": 3.6
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.9,
+      -1.2
+     ],
+     "cao": 0.48,
+     "huong": 90
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.7,
+      "sad": 0.4
+     }
+    ],
+    [
+     0.9,
+     {
+      "surprised": 0.4,
+      "aa": 0.6
+     }
+    ],
+    [
+     1.8,
+     {
+      "sad": 0.8,
+      "blink": 0.6
+     }
+    ],
+    [
+     2.7,
+     {
+      "angry": 1,
+      "aa": 0.2
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 40,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    0,
+    0.02
+   ],
+   [
+    1.5,
+    0.02
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Linh khí thiếu dần, tản mát khắp người — chua, tê, ngứa, đau… như cả thân thể bị đục nghìn lỗ thủng.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s15"
+}

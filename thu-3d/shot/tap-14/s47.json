@@ -1,0 +1,159 @@
+{
+ "dai": 3.0,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "bc": {
+  "chum": false
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -7,
+    3.5
+   ],
+   "n": 60,
+   "r": 3.2,
+   "dx": 1.5,
+   "dz": 0.9,
+   "huong": 180
+  }
+ ],
+ "nv": {
+  "k1": {
+   "ma": "truong-ho",
+   "mau": [
+    0.52,
+    0.5,
+    0.46
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -7.2,
+      1.2
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -6,
+      0.6,
+      0.9
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.6,
+    "sad": 0.4
+   }
+  },
+  "k2": {
+   "ma": "de-tu-hnp",
+   "mau": [
+    0.6,
+    0.56,
+    0.5
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.4,
+      1.7
+     ],
+     "huong": 170,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -6,
+      0.6,
+      0.9
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.7
+   }
+  },
+  "k3": {
+   "ma": "nu-ky-danh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -7.9,
+      1.9
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:k1"
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.5
+   }
+  }
+ },
+ "quan_chung": 14,
+ "quan_chung_mau": [
+  [
+   0.52,
+   0.5,
+   0.46
+  ],
+  [
+   0.6,
+   0.56,
+   0.5
+  ],
+  [
+   0.45,
+   0.46,
+   0.48
+  ],
+  [
+   0.58,
+   0.52,
+   0.44
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4.6,
+    1.6,
+    4.6
+   ],
+   "nhin": [
+    -7.2,
+    1.2,
+    1.6
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Họ đoán trước Vương Lâm sẽ làm khó. Nhưng không ngờ — đây đâu phải làm khó. Rõ ràng là trả thù.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s47"
+}

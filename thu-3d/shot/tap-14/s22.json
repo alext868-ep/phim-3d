@@ -1,0 +1,77 @@
+{
+ "dai": 4.0,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "nv": {
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.0,
+      0.3
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.2
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      16.2,
+      -2.6
+     ],
+     "den": [
+      16.2,
+      -1.95
+     ],
+     "t0": 0.3,
+     "t1": 1.2
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      16.2,
+      -1.95
+     ],
+     "huong": 0,
+     "tay": "buong",
+     "t0": 1.2
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    16.6,
+    0.9,
+    -1.2
+   ],
+   "nhin": [
+    16.0,
+    1.75,
+    0.3
+   ],
+   "fov": 40
+  }
+ ],
+ "chu": [
+  {
+   "text": "Trương sư huynh — nay áo đen",
+   "kieu": "goc",
+   "tu": 1.2,
+   "den": 4.0
+  }
+ ],
+ "ma": "s22"
+}

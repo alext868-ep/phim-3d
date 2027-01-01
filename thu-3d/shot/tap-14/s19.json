@@ -1,0 +1,75 @@
+{
+ "dai": 2.4,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "soi-khi",
+   "nv": "vl",
+   "tu": 0,
+   "soi": 0.3,
+   "tat": 1.6,
+   "den": 2.4
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "chu": [
+  {
+   "text": "Nửa tháng bên ngoài = ba tháng trong mộng",
+   "kieu": "goc",
+   "tu": 0.1,
+   "den": 2.4
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Cậu không còn nhớ đã thử bao nhiêu lần.",
+   "at": 0.2
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.2
+ },
+ "ma": "s19"
+}

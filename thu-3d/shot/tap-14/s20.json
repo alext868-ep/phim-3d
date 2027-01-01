@@ -1,0 +1,118 @@
+{
+ "dai": 3.4,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "cuaSang": "#f0e0b0",
+  "den": true,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.9,
+      -1.2
+     ],
+     "cao": 0.48,
+     "huong": 90,
+     "p": {
+      "spine": [
+       0.3,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "hd": "toa-thien",
+     "t0": 2.0,
+     "vi": [
+      -0.9,
+      -1.2
+     ],
+     "cao": 0.48,
+     "huong": 90,
+     "p": {
+      "head": [
+       0,
+       0.9,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.5,
+      "happy": 0.3
+     }
+    ],
+    [
+     2.0,
+     {
+      "surprised": 0.7
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 40,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Lại thất bại… tầng hai khó thật!",
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "cop",
+    1.9,
+    0.15
+   ]
+  ]
+ },
+ "ma": "s20"
+}

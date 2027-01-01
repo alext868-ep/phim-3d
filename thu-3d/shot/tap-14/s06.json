@@ -1,0 +1,61 @@
+{
+ "dai": 3.6,
+ "boicanh": "phong-luu",
+ "gio": "dem",
+ "bc": {
+  "cuaMo": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.2,
+      0.6
+     ],
+     "huong": 80,
+     "tay": "buong",
+     "p": {
+      "head": [
+       0.45,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.5,
+    "angry": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.4,
+    1.6,
+    1.8
+   ],
+   "nhin": [
+    0.0,
+    1.2,
+    0.3
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Xác này không xử lý — với sức chân Trương Hổ, chưa chắc thoát nổi truy sát của phái.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s06"
+}

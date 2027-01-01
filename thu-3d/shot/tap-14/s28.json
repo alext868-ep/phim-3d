@@ -1,0 +1,90 @@
+{
+ "dai": 3.0,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.2,
+      -1.95
+     ],
+     "huong": 0,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      16.2,
+      -1.95
+     ],
+     "huong": 0,
+     "tay": "om-quyen",
+     "t0": 1.8,
+     "p": {
+      "spine": [
+       0.3,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "surprised": 0.7
+     }
+    ],
+    [
+     0.5,
+     {
+      "happy": 0.4,
+      "sad": 0.3
+     }
+    ]
+   ]
+  },
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.0,
+      0.3
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "kieu": "can",
+   "nv": "vl",
+   "doi": "tsh"
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Hắn… không nhìn ra? À — vừa thử khẩu quyết, linh khí tan sạch… tạm thời. Thế cũng tốt.",
+   "nghi": true,
+   "at": 0.2,
+   "nv": "vl"
+  },
+  {
+   "vai": "vl",
+   "text": "Lời dạy của sư huynh, đệ ghi lòng. Đệ nhất định tu luyện gấp bội.",
+   "nv": "vl"
+  }
+ ],
+ "ma": "s28"
+}

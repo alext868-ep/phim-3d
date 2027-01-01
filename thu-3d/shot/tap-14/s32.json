@@ -1,0 +1,55 @@
+{
+ "dai": 3.6,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "nv": {
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.0,
+      0.3
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.35
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.2,
+      -1.95
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "kieu": "can",
+   "nv": "tsh",
+   "doi": "vl"
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Một ký danh đáng ghét — chẳng đáng gì.",
+   "at": 1.2,
+   "nv": "tsh"
+  }
+ ],
+ "ma": "s32"
+}

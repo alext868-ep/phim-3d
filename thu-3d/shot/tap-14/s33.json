@@ -1,0 +1,67 @@
+{
+ "dai": 5.0,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "nv": {
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.0,
+      0.3
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.2,
+      -1.95
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "bieucam": [
+    [
+     2.5,
+     {
+      "sad": 0.6
+     }
+    ],
+    [
+     4.0,
+     {
+      "sad": 0.9,
+      "aa": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "tsh",
+   "vl"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Hôm nay ta tới còn một việc. Chưởng môn với mấy vị sư thúc bàn với nhau — Tạp Vụ Xứ không nên để ký danh nắm, phải cử một nội môn đệ tử quản. Nhưng nội môn ai cũng bận tu luyện, không ai chịu đi.",
+   "at": 0.2,
+   "nv": "tsh"
+  }
+ ],
+ "ma": "s33"
+}

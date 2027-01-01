@@ -1,0 +1,56 @@
+{
+ "dai": 2.6,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.2,
+      -1.95
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "happy": 0.3
+   }
+  },
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.0,
+      0.3
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "kieu": "can",
+   "nv": "vl",
+   "doi": "tsh"
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Đệ hiểu rồi… là giao cho đệ.",
+   "at": 0.2,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s34"
+}

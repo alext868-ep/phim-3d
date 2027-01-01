@@ -1,0 +1,62 @@
+{
+ "dai": 4.0,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": true,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  },
+  {
+   "loai": "vat",
+   "ten": "sach",
+   "vi": [
+    0.5,
+    0.76,
+    -0.45
+   ],
+   "rot": [
+    0,
+    0.3,
+    0
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.55,
+    1.15,
+    -0.2
+   ],
+   "nhin": [
+    0.5,
+    0.76,
+    -0.45
+   ],
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Khẩu quyết mỗi tầng — không phải lần nào cũng thành. Thiên tư, linh khí, cơ duyên đều quyết định. Có người một lần là mở. Có người mười lần, trăm lần…",
+   "to": 0.8,
+   "at": 0.3
+  }
+ ],
+ "ma": "s17"
+}

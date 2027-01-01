@@ -1,0 +1,54 @@
+{
+ "dai": 4.6,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "gai-dau",
+     "vi": [
+      16.2,
+      -1.95
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  },
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.0,
+      0.3
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "vl",
+   "tsh"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Chuyện đó đệ có nhớ. Bình thường đệ chẳng mấy khi tới Tạp Vụ Xứ. Nửa tháng trước đi ngang, tên ký danh đó buông lời hỗn láo với đệ, bị đệ dạy cho một trận. Chắc là nghĩ quẩn, sợ đệ tìm tới gây sự — nên tự bỏ trốn rồi.",
+   "at": 0.2,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s31"
+}

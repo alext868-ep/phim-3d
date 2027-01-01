@@ -684,7 +684,7 @@ export const BOICANH = {
     mesh(new THREE.PlaneGeometry(160, 160), m.dat, s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
     mesh(new THREE.PlaneGeometry(60, 2.4), m.da, s, [4, 0.01, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
     nha(s, { vi: [-6, 0, -4.2], w: 6, d: 4, h: 2.8, mo: true, cuaSo: [-2, 2] }); box(s, 1.6, 0.5, 0.06, toon(0x1a1a2a), [-6, 2.6, -2.15]);
-    for (let i = 0; i < 10; i++) { const x = -8.2 + i * 0.75; mesh(new THREE.CylinderGeometry(0.32, 0.26, 0.75, 14), toon(0x6a4a34), s, [x, 0.375, -1.7], { outline: true }); }
+    if (o.chum !== false) for (let i = 0; i < 10; i++) { const x = -8.2 + i * 0.75; mesh(new THREE.CylinderGeometry(0.32, 0.26, 0.75, 14), toon(0x6a4a34), s, [x, 0.375, -1.7], { outline: true }); } // o.chum=false: dọn dãy chum trước hiên Tạp Vụ Xứ (cảnh VL ngồi ghế trên hiên)
     if (o.don_ganh) { box(s, 1.6, 0.05, 0.05, m.goSang, [-0.2, 0.75, -1.6], { rot: [0, 0, -0.45] }); for (const x of [-0.7, 0.3]) mesh(new THREE.CylinderGeometry(0.16, 0.14, 0.3, 12), m.go, s, [x, 0.15, -1.5], { outline: 0.008 }); }
     for (let i = 0; i < 5; i++) nha(s, { vi: [6 + i * 3.4, 0, -4.0], w: 3.2, d: 3, h: 2.1, cuaSo: [0.8], lift: 0.15, mai: 0.9 });
     for (const [x, z, r] of [[-14, 5, 180], [-4, 6, 180], [8, 6, 180], [18, 5, 180]]) nha(s, { vi: [x, 0, z], huong: r, w: 6, d: 3.5 });

@@ -1,0 +1,114 @@
+{
+ "dai": 2.4,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "bc": {
+  "chum": false
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    -5.0,
+    0.25,
+    -2.05
+   ],
+   "huong": 0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -5.0,
+      0.7,
+      -2.05
+     ],
+     "huong": 0,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:bep"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 1,
+    "aa": 0.5
+   }
+  },
+  "bep": {
+   "ma": "truong-ho",
+   "mau": [
+    0.62,
+    0.55,
+    0.42
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.2,
+      1.6
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Tăng — một nghìn cân!",
+   "to": 1.2,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "trong",
+    1.0,
+    0.6
+   ]
+  ]
+ },
+ "hk": {
+  "va": [
+   [
+    1.0,
+    0.2
+   ]
+  ]
+ },
+ "ma": "s45"
+}

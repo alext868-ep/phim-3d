@@ -1,0 +1,87 @@
+{
+ "dai": 2.6,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "cuaSang": "#f0e0b0",
+  "den": true,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.9,
+      -1.2
+     ],
+     "cao": 0.48,
+     "huong": 90
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -0.3,
+      -0.5
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "t0": 1.0
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      2.0,
+      1.4,
+      2.3
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    1.5,
+    1.6
+   ],
+   "nhin": [
+    -0.6,
+    1.0,
+    -0.8
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Vương sư đệ — ra gặp ta!",
+   "to": 1.1,
+   "at": 0.2
+  }
+ ],
+ "ma": "s21"
+}

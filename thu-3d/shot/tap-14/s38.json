@@ -1,0 +1,116 @@
+{
+ "dai": 3.0,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.2,
+      -1.95
+     ],
+     "huong": 0,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      16.2,
+      -1.95
+     ],
+     "huong": 0,
+     "tay": "buong",
+     "t0": 1.2,
+     "p": {
+      "spine": [
+       -0.05,
+       0,
+       0.08
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      20,
+      3,
+      2
+     ]
+    ],
+    [
+     0.6,
+     [
+      12,
+      3,
+      2
+     ]
+    ],
+    [
+     1.2,
+     "may"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.5
+     }
+    ],
+    [
+     1.2,
+     {
+      "happy": 0.8,
+      "angry": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Cách duy nhất — làm Tạp Vụ Xứ hỏng bét. Để cả đám ký danh kéo nhau đi xin chưởng môn đổi người!",
+   "nghi": true,
+   "at": 1.2,
+   "nv": "vl"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "tach",
+    1.2,
+    0.3
+   ]
+  ]
+ },
+ "ma": "s38"
+}

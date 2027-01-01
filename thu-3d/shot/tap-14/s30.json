@@ -1,0 +1,59 @@
+{
+ "dai": 3.6,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "nv": {
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.0,
+      0.3
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.2,
+      -1.95
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "tsh",
+   "vl"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Cũng không có gì lớn. Ký danh ở Tạp Vụ Xứ mất tích — có người thấy hôm ấy ngươi từng tới đó. Ta tới hỏi một câu.",
+   "at": 0.2,
+   "nv": "tsh"
+  }
+ ],
+ "am": {
+  "nhac": "cang",
+  "nhac_to": 0.3
+ },
+ "ma": "s30"
+}

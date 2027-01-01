@@ -1,0 +1,121 @@
+{
+ "dai": 3.0,
+ "boicanh": "phong-luu",
+ "gio": "dem",
+ "bc": {
+  "cuaMo": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.2,
+      -0.9
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.05,
+       1.0,
+       0.4
+      ],
+      "fingR": "cam"
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.2,
+      -0.9
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.2,
+       0.9,
+       0.15
+      ],
+      "fingR": "cam"
+     },
+     "t0": 1.8
+    }
+   ],
+   "cam": [
+    [
+     "phu-do",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.03
+      ],
+      "den": 2.0
+     }
+    ],
+    [
+     "tui",
+     "leftHand",
+     {
+      "pos": [
+       0.02,
+       -0.02,
+       0.05
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.85,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.35,
+    0.92,
+    -0.75
+   ],
+   "tu": 2.0,
+   "mau": "xam",
+   "co": 0.12
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Lần trước uống sương bừa, suýt mất mạng. Đồ của tiên nhân — không được dùng bừa.",
+   "nghi": true,
+   "at": 0.2,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s05"
+}

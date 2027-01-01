@@ -1,0 +1,72 @@
+{
+ "dai": 3.6,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.2,
+      -1.95
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      24,
+      10,
+      -6
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0.8,
+     {
+      "sad": 0.7,
+      "aa": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.9,
+    "cao": -0.05
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Tạp Vụ Xứ — người đông mắt nhiều, dễ lộ bí mật. Việc lại nhiều, mất hết giờ tu luyện… Mà không đi cũng không được.",
+   "nghi": true,
+   "at": 0.5,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s37"
+}

@@ -1,0 +1,131 @@
+{
+ "dai": 4.6,
+ "boicanh": "phong-luu",
+ "gio": "dem",
+ "bc": {
+  "cuaMo": true
+ },
+ "hu": [
+  {
+   "loai": "to-linh-khi",
+   "nv": "vl",
+   "tu": 0.6,
+   "den": 4.6,
+   "tu_vung": [
+    0.0,
+    1.0,
+    -1.0,
+    0.0
+   ],
+   "mau": [
+    1,
+    0.35,
+    0.25
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.2,
+      -0.9
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.05,
+       1.02,
+       0.42
+      ],
+      "fingR": "cam",
+      "spine": [
+       0.15,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "phu-do",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.03
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl:tayP"
+    ]
+   ],
+   "bieucam": [
+    [
+     1.6,
+     {
+      "surprised": 0.5
+     }
+    ],
+    [
+     3.0,
+     {
+      "angry": 0.4,
+      "sad": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "tayP",
+    "goc": -40,
+    "xa": 0.55,
+    "cao": 0.1
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "tayP",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "huyen-ao",
+    0.6,
+    0.15,
+    3.5
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Nhìn thì giống phù thăm nhà… nhưng linh khí gấp bội. Lại còn một luồng khí nguy hiểm…",
+   "nghi": true,
+   "at": 1.0,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s04"
+}

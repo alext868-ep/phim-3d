@@ -1,0 +1,60 @@
+{
+ "dai": 3.6,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.2,
+      -1.95
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.6
+   }
+  },
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      16.0,
+      0.3
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "vl",
+   "tsh"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Trương sư huynh, cái phong nhãn hút người trên vách ấy… còn giúp tu luyện được?",
+   "at": 0.2,
+   "nv": "vl"
+  },
+  {
+   "vai": "tsh",
+   "text": "Khi nào ngươi tới đỉnh tầng bốn, mở khẩu quyết tầng năm — cứ tới đó, tự khắc biết.",
+   "nv": "tsh"
+  }
+ ],
+ "ma": "s26"
+}

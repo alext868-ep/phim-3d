@@ -1,0 +1,112 @@
+{
+ "dai": 5.6,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "bc": {
+  "chum": false
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    -5.0,
+    0.25,
+    -2.05
+   ],
+   "huong": 0
+  },
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -6.5,
+    3.2
+   ],
+   "n": 80,
+   "r": 3.6,
+   "dx": 1.5,
+   "dz": 0.9,
+   "huong": 180
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -5.0,
+      0.7,
+      -2.05
+     ],
+     "huong": 0,
+     "tay": "dui"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -5.3,
+      -1.95
+     ],
+     "huong": 0,
+     "tay": "sau",
+     "t0": 0.8,
+     "cao": 0.25
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5,
+    "happy": 0.3
+   }
+  }
+ },
+ "quan_chung": 14,
+ "quan_chung_mau": [
+  [
+   0.52,
+   0.5,
+   0.46
+  ],
+  [
+   0.6,
+   0.56,
+   0.5
+  ],
+  [
+   0.45,
+   0.46,
+   0.48
+  ],
+  [
+   0.58,
+   0.52,
+   0.44
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -5.6,
+    0.7,
+    0.2
+   ],
+   "nhin": [
+    -5.3,
+    1.75,
+    -1.95
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Những đứa từng lén mỉa ta — nghe cho rõ đây. Tiểu gia hôm nay tới đây là để báo thù. Ai không phục — đi tìm trưởng lão! Ai mà đuổi được ta khỏi Tạp Vụ Xứ — ta còn cảm ơn nó!",
+   "to": 1.1,
+   "at": 1.0,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s55"
+}

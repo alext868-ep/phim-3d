@@ -1,0 +1,108 @@
+{
+ "dai": 4.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": true,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.5,
+      0.45,
+      0.15
+     ],
+     "huong": 180,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.1,
+       0.88,
+       0.35
+      ],
+      "handL": [
+       0.1,
+       0.88,
+       0.35
+      ],
+      "fingR": "cam",
+      "fingL": "cam",
+      "spine": [
+       0.25,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "sach",
+     "leftHand",
+     {
+      "pos": [
+       0.05,
+       0,
+       0.05
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl:tayT"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ngoài tâm pháp từng tầng, sách còn chép hai khẩu quyết — đây mới là then chốt. Ngưng Khí mười lăm tầng: trừ tầng một tự luyện thành, mười bốn tầng sau đều cần khẩu quyết riêng để khai mở.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s13"
+}

@@ -1,0 +1,46 @@
+{
+ "dai": 3.0,
+ "boicanh": "phong-luu",
+ "gio": "dem",
+ "bc": {
+  "cuaMo": true,
+  "bongVach": {
+   "tu": -0.4
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.4,
+    1.35,
+    -0.25
+   ],
+   "nhin": [
+    0.4,
+    1.35,
+    -2.23
+   ],
+   "fov": 58
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Lâm cứu Trương Hổ bằng dẫn lực thuật. Nhưng Trương Hổ đã bổ rìu giết Lưu sư huynh, rồi bỏ trốn khỏi Hằng Nhạc — để lại cho cậu một tờ phù lạ.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}
