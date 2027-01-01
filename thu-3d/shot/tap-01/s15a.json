@@ -162,5 +162,13 @@
   "nhac": "le-hoi",
   "nhac_to": 0.3
  },
- "ma": "s15a"
+ "ma": "s15a",
+ "chu": [
+  {
+   "text": "Bác Cả Vương Thiên Sơn — anh cả, người cầm hết gia sản họ Vương",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.5
+  }
+ ]
 }

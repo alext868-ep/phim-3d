@@ -69,5 +69,13 @@
    "text": "Khảo hạch cuối. Vào được căn nhà này — hợp lệ."
   }
  ],
- "ma": "s29"
+ "ma": "s29",
+ "chu": [
+  {
+   "text": "Người giữ Kiếm Linh Các",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.4000000000000004
+  }
+ ]
 }

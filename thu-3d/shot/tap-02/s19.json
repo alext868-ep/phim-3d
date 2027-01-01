@@ -215,5 +215,13 @@
   "nhac": "huyen",
   "nhac_to": 0.35
  },
- "ma": "s19"
+ "ma": "s19",
+ "chu": [
+  {
+   "text": "Trương sư huynh — đệ tử Hằng Nhạc Phái",
+   "kieu": "goc",
+   "tu": 1.2,
+   "den": 4.4
+  }
+ ]
 }

@@ -171,5 +171,13 @@
    ]
   ]
  },
- "ma": "s16b"
+ "ma": "s16b",
+ "chu": [
+  {
+   "text": "Vương Trác — con trai Bác Cả, 17 tuổi",
+   "kieu": "goc",
+   "tu": 0.5,
+   "den": 3.7
+  }
+ ]
 }

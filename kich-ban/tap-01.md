@@ -94,3 +94,7 @@ Nguồn tình tiết: `00-tom-tat-chuong.md` mục Chương 1 (các ý bị lư�
 | S17b (S17) | 5.5 | cận CHA lặng người nghe Bác Cả khoe con (phản ứng) | — |
 | S20c (S20b) | 6.5 | VL một mình dưới chiếc đèn lồng cuối cùng | VL (nghĩ): "Số của ta… không phải do ngươi định." |
 Nhân vật thêm: thầy đồ (`thay-do`, mượn mẫu `ngu-thuc` đổi màu áo).
+
+## RÀ SOÁT (dễ hiểu + hành động) — 01/01/2027
+- Chú thích tên/quan hệ góc trên lần đầu xuất hiện: Vương Lâm (Thiết Trụ) 15t, cha Vương Thiên Thuỷ, mẹ, Chú Tư, thầy đồ, Tam tổ phụ, Bác Cả Vương Thiên Sơn, Vương Trác.
+- Móc câu tiên nhân ngự kiếm thành khối 3 góc: S01b → S01b2 cận chân trên phi kiếm quay chậm + vệt tàn ảnh → S01b3 vệt sáng xé mây, mây nổ tung (khung va chạm + tiếng nổ).

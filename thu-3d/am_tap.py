@@ -25,7 +25,7 @@ SFX = {
     'vut': lambda d: A.vut(d or 1.0, 1), 'vut-nhanh': lambda d: A.vut(d or 0.4, 1, 400, 6000), 'chuong': lambda d: A.chuong(A.hz(3), d or 3, 1), 'chuong-cao': lambda d: A.chuong(A.hz(15), d or 2, 1),
     'vo-ngua': lambda d: A.vo_ngua(d or 2, 0.45, 1), 'vo-ngua-gap': lambda d: A.vo_ngua(d or 2, 0.3, 1), 'ngua-hi': lambda d: A.ngua_hi(1), 'banh-xe': lambda d: A.banh_xe(d or 2, 1),
     'bat-dua': lambda d: A.bat_dua(d or 2.5, 1), 'tim': lambda d: A.tim(d or 3, 1), 'cuoi-xa': lambda d: A.cuoi_xa(d or 2, 1), 'huyen-ao': lambda d: A.huyen_ao(d or 3, 1),
-    'ga-gay': lambda d: A.ga_gay(1), 'trong': lambda d: A.trong(90, 45, 1.2, 1), 'trong-nho': lambda d: A.trong(330, 180, 0.25, 1), 'gio-manh': lambda d: A.gio(d or 2, 1),
+    'ga-gay': lambda d: A.ga_gay(1), 'gam': lambda d: A.trong(70, 35, 1.5, 0.6) + 0.5 * A.vut(1.5, 1, 100, 900)[:int(1.5 * A.SR)], 'keng': lambda d: A.chuong(A.hz(20), 0.9, 1), 'no': lambda d: A.trong(60, 30, 2.0, 1) + 0.6 * A.vut(2.0, 1, 60, 1500), 'trong': lambda d: A.trong(90, 45, 1.2, 1), 'trong-nho': lambda d: A.trong(330, 180, 0.25, 1), 'gio-manh': lambda d: A.gio(d or 2, 1),
 }
 NEN = {'gio': lambda d: A.gio(d, 1), 'chim': lambda d: A.chim(d, 1), 'de': lambda d: A.de(d, 1), 'dam-dong': lambda d: A.dam_dong(d, 1), 'lua': lambda d: np.concatenate([A.tach(1) * (i % 7 == 0) for i in range(int(d * 12.5))])[:int(d * SR)] if d > 0.2 else np.zeros(int(d * SR))}
 
@@ -49,6 +49,8 @@ def main(tap):
             if ten in NEN:
                 sig = NEN[ten](d + 0.4); n = len(sig); tt = np.arange(n) / SR
                 mix_into(N, to * sig * np.clip(np.minimum(tt / 0.2, (n / SR - tt) / 0.3), 0, 1), off - 0.2)
+        for ti, *m in (S.get('hk') or {}).get('va', []):  # khung va chạm → tiếng nổ trầm + va đập tự động
+            mm = m[0] if m else 1; mix_into(X, 0.6 * mm * A.trong(80, 40, 1.2, 1), off + ti); mix_into(X, 0.5 * mm * A.cop(1), off + ti); mix_into(X, 0.3 * mm * A.vut(0.35, 1, 800, 7000), off + ti - 0.3)
         for s in am.get('sfx', []):
             ten, at, to = s[0], s[1], s[2] if len(s) > 2 else 0.5; dd = s[3] if len(s) > 3 else None
             if ten in SFX: mix_into(X, to * SFX[ten](dd), off + at)

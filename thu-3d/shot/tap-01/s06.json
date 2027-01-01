@@ -158,5 +158,13 @@
   "nhac": "lang",
   "nhac_to": 0.4
  },
- "ma": "s06"
+ "ma": "s06",
+ "chu": [
+  {
+   "text": "Chú Tư — em ruột của cha",
+   "kieu": "goc",
+   "tu": 2.0,
+   "den": 5.2
+  }
+ ]
 }

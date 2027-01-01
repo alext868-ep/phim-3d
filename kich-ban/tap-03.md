@@ -237,3 +237,9 @@ Bậc leo **từ trái-dưới lên phải-trên**. Máy đặt bên **vách** n
 | S33b (S33) | 6 | VL ngỡ ngàng: "Năm trượng… mình qua được rồi!" |
 | S37b (S37) | 5 | cả hàng thí sinh nín thở nhìn VL |
 | S39b (S39) | 6 | thí sinh xì xào chế giễu sau khi VL bị hất văng |
+
+## RÀ SOÁT (dễ hiểu + hành động) — 01/01/2027
+- Chú thích: khảo hạch leo bậc đá 3 ngày, người trung niên mặt vàng (cao nhân Hằng Nhạc), nữ đệ tử, Kiếm Linh Các, người giữ các.
+- Khối 1 thí sinh trượt chân: S01 quay chậm lúc trượt → S01c mới cận mặt hoảng, bụi đá → S03 ô quang tím chộp giữa không (va chạm + tia lửa) → S03b mới đệ tử ngự kiếm xách người bay đi.
+- Khối 2: S30 thí sinh bị đẩy lùi ở vạch 5 trượng — va chạm + bụi.
+- Khối 3 VL qua vạch 3 trượng: S37c mới bước chân qua vạch quay chậm, kiếm linh loé lam + tiếng keng → S38 nổ hất (va chạm mạnh, bụi, lá) → S38b mới VL bay ngược quay chậm có tàn ảnh.

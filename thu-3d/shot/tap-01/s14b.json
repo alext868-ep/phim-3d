@@ -106,5 +106,13 @@
   "nhac": "le-hoi",
   "nhac_to": 0.45
  },
- "ma": "s14b"
+ "ma": "s14b",
+ "chu": [
+  {
+   "text": "Tam tổ phụ — bậc trưởng lão cao nhất họ Vương",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.5
+  }
+ ]
 }

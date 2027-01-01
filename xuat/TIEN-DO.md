@@ -12,9 +12,9 @@ node ghep_tong.mjs                     # khi đủ 6 tập → xuat/tien-nghich-
 ## Trạng thái từng tập (máy chủ)
 | Tập | Shot | Giọng | Dài (theo giọng) | Trạng thái |
 |---|---|---|---|---|
-| 01 Ly hương | 72 | xong (bản dài, giọng mới) | 307 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-01 --song 3` (bản cũ 2'27" đã xoá khỏi xuat/) |
-| 02 Tiên nhân | 65 | xong (bản dài) | 321 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-02 --song 3` |
-| 03 Vô tình | 63 | xong (bản dài) | 308 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-03 --song 3` |
+| 01 Ly hương | 74 | xong (bản dài + rà soát) | 310 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-01 --song 3` (bản cũ 2'27" đã xoá khỏi xuat/) |
+| 02 Tiên nhân | 68 | xong (bản dài + rà soát hành động) | 328 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-02 --song 3` |
+| 03 Vô tình | 67 | xong (bản dài + rà soát hành động) | 316 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-03 --song 3` |
 | 04 Thế lợi | 55 | xong | 361 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-04 --song 3` |
 | 05 Hạt châu đá | 64 | xong (bản dài) | 306 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-05 --song 3` |
 | 06 Nhập môn | 57 | xong | 326 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-06 --song 3` |

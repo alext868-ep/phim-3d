@@ -169,5 +169,13 @@
   "nhac": "cang",
   "nhac_to": 0.3
  },
- "ma": "s01b"
+ "ma": "s01b",
+ "chu": [
+  {
+   "text": "Khảo hạch thứ hai: leo bậc đá lên đỉnh trong ba ngày",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 4.5
+  }
+ ]
 }

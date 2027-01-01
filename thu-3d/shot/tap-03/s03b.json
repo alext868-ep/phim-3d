@@ -1,0 +1,116 @@
+{
+ "dai": 2.2,
+ "boicanh": "bac-da",
+ "gio": "trua",
+ "nv": {
+  "dt": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       8.6,
+       -2.2,
+       4.6
+      ],
+      [
+       2.2,
+       4,
+       -6,
+       9
+      ]
+     ],
+     "lech": 80
+    }
+   ],
+   "bieucam_co": {
+    "neutral": 1
+   }
+  },
+  "gay": {
+   "ma": "thi-sinh-2",
+   "theo_nv": {
+    "nv": "dt",
+    "lech": [
+     0.35,
+     0.55,
+     0.1
+    ]
+   },
+   "hd": [
+    {
+     "hd": "bi-kep",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.8,
+    "blink": 0.5
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "phi-kiem",
+   "duong": [
+    [
+     0,
+     8.6,
+     -2.25,
+     4.6
+    ],
+    [
+     2.2,
+     4,
+     -6.05,
+     9
+    ]
+   ],
+   "mau": "tim",
+   "nam": true,
+   "co": 1.5
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dt",
+    "bo": "hong",
+    "goc": -30,
+    "xa": 3.2,
+    "cao": 0.6
+   },
+   "nhin": {
+    "nv": "dt",
+    "bo": "hong"
+   },
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "toc": [
+   0,
+   0.8,
+   0.5,
+   0.5
+  ]
+ },
+ "am": {
+  "sfx": [
+   [
+    "vut",
+    0,
+    0.5,
+    1.5
+   ]
+  ]
+ },
+ "ma": "s03b"
+}

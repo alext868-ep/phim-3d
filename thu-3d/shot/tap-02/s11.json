@@ -129,5 +129,13 @@
   "nhac": "lang",
   "nhac_to": 0.35
  },
- "ma": "s11"
+ "ma": "s11",
+ "chu": [
+  {
+   "text": "Đại trạch họ Vương ở huyện thành",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.5
+  }
+ ]
 }

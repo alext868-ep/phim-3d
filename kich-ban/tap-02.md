@@ -339,3 +339,10 @@ Mã: VL · CT (chú Tư) · BC (bác Cả) · VT (Vương Trác) · VH (Vương 
 | S39b (S39) | 6.5 | DẪN: hơn mười người liền không hợp lệ, bên phải trống trơn (truyện) |
 | S52b (S52) | 7 | VL trong hàng trượt, vọng lời cha "không được chọn thì cứ về" — "con không về như thế được" |
 | S55b (S55) | 6 | hai thí sinh ngập ngừng trước bậc đá |
+
+## RÀ SOÁT (dễ hiểu + hành động) — 01/01/2027
+- Chú thích: bãi khảo hạch Hằng Nhạc, "Mười ngày sau buổi tiệc", đại trạch họ Vương, Bác Cả · Vương Trác · Vương Hạo, Trương sư huynh, Tam sư huynh.
+- Khối 1 kiếm quang giáng sân: S18 quay chậm + va chạm + bụi nổ → S18b mới: bụi lá cuộn, Bác Cả bị hất lùi, VL/VH che mặt.
+- Khối 2 tay áo cuốn người: S25 quay chậm + vệt chém tay áo → S26b mới: cận VL giữa lốc gió.
+- Khối 3 trường hồng: S28b mới vệt sáng xuyên mây; S31 đáp đất va chạm + bụi.
+- Khối 4 thử linh căn: S40 Vương Trác hào quang vàng quay chậm; S51 "Không hợp lệ" khựng.

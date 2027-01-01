@@ -141,5 +141,13 @@
    ]
   ]
  },
- "ma": "s13e"
+ "ma": "s13e",
+ "chu": [
+  {
+   "text": "Thầy đồ dạy chữ trong làng",
+   "kieu": "goc",
+   "tu": 2.0,
+   "den": 5.2
+  }
+ ]
 }

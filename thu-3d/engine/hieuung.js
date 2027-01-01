@@ -163,3 +163,26 @@ export function hut(k, o) { const C = V3(o.vi || (k.phongNhan ? [k.phongNhan.x, 
     if (!on) return; for (let i = 0; i < 120; i++) { const ph = ((t * 1.2 + hash(i, 1)) % 1); const a = V((hash(i, 2) - 0.6) * 5, hash(i, 3) * 2.2, (hash(i, 4) - 0.5) * 3); k.DUST.emit(a.lerp(C, eIn(ph)), 0.05, [0.7, 0.66, 0.6], 0.5 * (1 - ph)); } }); }
 // sương rịn trên hạt châu (giọt lam nhạt lấp lánh)
 export function suong(k, o) { const P = V3(o.vi); k.capNhat.push(t => { const d = t - (o.tu || 0); if (d < 0) return; for (let i = 0; i < 7; i++) { const ph = Math.min(1, (d * 0.6 + hash(i, 1) * 0.3)); const q = P.clone().add(V(Math.cos(i * 0.9) * 0.05, 0.02 + Math.sin(i * 1.3) * 0.03, Math.sin(i * 0.9) * 0.05)); if (o.lan && ph > 0.9) q.y -= (ph - 0.9) * 0.5; k.FX.emit(q, 0.012 + 0.012 * ph, [0.7, 0.9, 1], 0.9 * ph); } k.FX.emit(P, 0.12, [0.6, 0.8, 1], 0.2 * Math.min(1, d)); }); }
+
+// ---------- khối hành động ----------
+// bụi đá nổ tung tại o.vi lúc o.tu (đáp đất, móng cào, va chạm): vòng bụi toả + mảnh đá văng
+export function buiNo(k, o) { const C = V3(o.vi), s = o.co || 1, mau = o.mau || [0.62, 0.56, 0.5];
+  k.capNhat.push(t => { const d = t - o.tu; if (d < 0 || d > 2.5) return;
+    for (let i = 0; i < 110; i++) { const a = hash(i, 1) * 6.283, sp = (1.2 + hash(i, 2) * 2.6) * s, life = 0.9 + hash(i, 3) * 1.4; if (d > life) continue;
+      const r = sp * (1 - Math.exp(-d * 3)) / 3; k.DUST.emit(V(C.x + Math.cos(a) * r, C.y + 0.08 + hash(i, 4) * 0.5 * s * (1 - Math.exp(-d * 2)), C.z + Math.sin(a) * r), (0.25 + d * 0.6) * s, mau, 0.55 * (1 - d / life)); }
+    for (let i = 0; i < 24; i++) { const a = hash(i, 5) * 6.283, v = (2 + hash(i, 6) * 3) * s; const p = V(C.x + Math.cos(a) * v * d, C.y + 0.1 + v * 0.9 * d - 4.9 * d * d, C.z + Math.sin(a) * v * d); if (p.y < C.y - 0.05) continue; k.DUST.emit(p, 0.05 * s, [0.35, 0.32, 0.3], 0.9); } }); }
+// tia lửa / mảnh sáng văng (va kim loại, móng vuốt cào đá)
+export function tiaLua(k, o) { const C = V3(o.vi), col = MAU[o.mau || 'vang'] || o.mau || [1, 0.8, 0.4];
+  k.capNhat.push(t => { const d = t - o.tu; if (d < 0 || d > 0.8) return; k.FX.emit(C, (o.co || 0.6) * (1 - d), MAU.trang, Math.max(0, 1 - d * 4));
+    for (let i = 0; i < (o.n || 60); i++) { const th = hash(i, 1) * 6.283, ph = Math.acos(2 * hash(i, 2) - 1), sp = 2 + hash(i, 3) * 6, life = 0.2 + hash(i, 4) * 0.5; if (d > life) continue;
+      const dir = V(Math.sin(ph) * Math.cos(th), Math.abs(Math.cos(ph)), Math.sin(ph) * Math.sin(th)); const p = C.clone().addScaledVector(dir, sp * d); p.y -= 4 * d * d; k.FX.emit(p, 0.04, i % 3 ? col : MAU.trang, 1 - d / life); } }); }
+// vệt chém / vệt vuốt sáng (cung cong quét nhanh): o.tam, o.r, o.tu, o.den, o.truc [x,y,z] pháp tuyến mặt cung, o.goc [bắt đầu, kết thúc]
+export function vetChem(k, o) { const C = V3(o.tam), n = V3(o.truc || [0, 0, 1]).normalize(); const u = Math.abs(n.y) > 0.9 ? V(1, 0, 0) : V(0, 1, 0); const a1 = u.clone().cross(n).normalize(), a2 = n.clone().cross(a1).normalize(); const col = MAU[o.mau || 'trang'];
+  k.capNhat.push(t => { const d = (t - o.tu) / ((o.den || o.tu + 0.2) - o.tu); if (d < 0 || d > 2) return; const [g0, g1] = o.goc || [-1.2, 1.2]; const head = g0 + (g1 - g0) * Math.min(1, d); const fade = d > 1 ? 2 - d : 1;
+    for (let j = 0; j < 40; j++) { const g = head - j * 0.04 * (g1 - g0); if ((g - g0) * (g1 - g0) < 0) break; const p = C.clone().addScaledVector(a1, Math.cos(g) * (o.r || 0.8)).addScaledVector(a2, Math.sin(g) * (o.r || 0.8)); k.FX.emit(p, (o.co || 0.12) * (1 - j / 40), j < 3 ? MAU.trang : col, fade * (1 - j / 40)); } }); }
+// hào quang linh áp quanh nhân vật (hạt bốc lên + quầng sáng), o.nv, o.tu, o.den, o.mau, o.manh
+export function haoQuang(k, ctx, o) { const c1 = MAU[o.mau || 'lam'], c2 = MAU[(o.mau || 'lam') + '2'] || MAU.trang;
+  k.capNhat.push(t => { if (t < (o.tu ?? 0) || t > (o.den ?? 1e9)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const m = (o.manh || 1) * Math.min(1, (t - (o.tu ?? 0)) / 0.4);
+    const hip = nv.diem('hong'); const y0 = nv.root.position.y;
+    for (let i = 0; i < 90; i++) { const ph = ((t * 0.9 + hash(i, 1)) % 1), a = hash(i, 2) * 6.283, r = 0.3 + 0.2 * hash(i, 3) + 0.15 * ph; k.FX.emit(V(hip.x + Math.cos(a) * r, y0 + ph * 2.0, hip.z + Math.sin(a) * r), 0.05 + 0.08 * m * (1 - ph), i % 3 ? c1 : c2, m * 0.6 * Math.sin(Math.PI * ph)); }
+    k.FX.emit(hip.clone().add(V(0, 0.35, 0)), 1.6 * m, c1, 0.12 * m); }); }

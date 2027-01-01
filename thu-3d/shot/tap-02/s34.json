@@ -157,5 +157,13 @@
    "text": "Tam sư huynh, đúng là chúng."
   }
  ],
- "ma": "s34"
+ "ma": "s34",
+ "chu": [
+  {
+   "text": "Tam sư huynh — người chủ trì khảo hạch",
+   "kieu": "goc",
+   "tu": 1.1,
+   "den": 4.300000000000001
+  }
+ ]
 }
