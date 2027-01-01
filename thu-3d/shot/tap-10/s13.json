@@ -3,7 +3,8 @@
  "boicanh": "trong-nha",
  "gio": "trua",
  "bc": {
-  "cuaSang": "#f0e0b0"
+  "cuaSang": "#f0e0b0",
+  "tuongTruoc": true
  },
  "hu": [
   {

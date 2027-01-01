@@ -69,3 +69,6 @@ def mac(S):
     # s48: nói hết câu (9.5 s) rồi mới cưỡi mây đi
     x = s['s48']; x['dai'] = max(x['dai'], 11.0); t = x['nv']['ton']; t['hd'][1].update(t0=9.3, duong=[[9.3, 0.15, 0, 0.3], [10.6, 0.4, 0.6, 3.5]]); t['an'] = [[10.3, True]]
     x['hu'] = [dict(h, tu=9.3, den=10.3) if h.get('loai') == 'may-bay' else h for h in x['hu']]; x['am'] = dict(sfx=[['vut', 9.3, 0.4, 0.8]])
+    h57 = s['s57b']['nv']['vl']['hd']  # tay giơ che mặt (đang ngồi: 0.98 = miệng)
+    h57[0]['p'].update(handR=[-0.1, 0.78, 0.42], handL=[0.12, 0.78, 0.4]); h57[1]['p'].update(handR=[-0.14, 0.76, 0.34])
+    s['s57b']['bc'] = dict(s['s57b'].get('bc') or {}, tuongTruoc=True)

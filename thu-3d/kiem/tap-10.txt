@@ -165,3 +165,10 @@ s35: đèn quá mạnh ở mặt → đã hạ đèn còn 49%
 s39: ton chìm 0.16m → bù
 s46: khung trống (không thấy nhân vật nào) t=0.0
 s46: khung trống (không thấy nhân vật nào) t=0.5
+s13: khung trống (không thấy nhân vật nào) t=0.0
+s13: khung trống (không thấy nhân vật nào) t=3.0
+s13: khung trống (không thấy nhân vật nào) t=3.5
+s14: khung trống (không thấy nhân vật nào) t=0.0
+s14: khung trống (không thấy nhân vật nào) t=0.5
+s14: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s14: đèn quá mạnh ở mặt → đã hạ đèn còn 26%

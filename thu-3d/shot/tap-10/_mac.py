@@ -46,3 +46,7 @@ def mac(S):
     for m in ('s13', 's14'):
         for h in hd(m, 'vl'):
             if h['hd'] == 'nam': h.update(vi=[-0.9, -0.35], huong=0)
+    for x in S:  # đêm trong nhà nhìn ra trước là khoảng không -> dựng vách
+        if x.get('boicanh') == 'trong-nha': x['bc'] = dict(x.get('bc') or {}, tuongTruoc=True)
+    hd('s01', 'ton')[0].update(vi=[-3.0, 3.6]); tay('s01', 'ton', 0, handR=[-0.3, 1.1, 0.3]); may('s01', (0, [-1.0, 1.6, 6.4], [-3.9, 1.2, 3.6], 44))
+    tay('s14', 'ton', 0, handR=[-0.16, 1.02, 0.34]); tay('s38', 'ton', 0, handR=[-0.1, 0.72, 0.32], head=[0.05, 0, 0])
