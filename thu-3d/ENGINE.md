@@ -38,3 +38,6 @@ node dung_tap.mjs tap-01 --song 3    # render mọi shot đã đổi -> khung-ta
   "am": { "nen": [["de", 0.12]], "sfx": [["bat-dua", 0, 0.35, 4]], "nhac": "em", "nhac_to": 0.4 } }
 ```
 Hướng (`huong`, độ): 0 = nhìn +z (nam), 90 = +x (đông), -90 = tây, 180 = bắc. Toạ độ tay/chân trong `tu-the` là hệ nhân vật kiểu Seed-san (x = bên trái nhân vật, z = trước mặt), engine tự co theo cỡ người.
+
+## Đề xuất chờ tích hợp (phim-nghien-cuu → phim-my-thuat quyết)
+`de-xuat/README.md`: (1) nhép miệng theo âm tiết tiếng Việt `de-xuat/viseme_vi.py` (thêm `vis` vào giong.json); (2) che khuất môi trường N8AO (gói `n8ao` + `postprocessing` đã cài, thử ở `de-xuat/thu-n8ao.html`); (3) nhịp anime `nhip: 2`; (4) động tác `.vrma` từ mocap CMU.

@@ -18,6 +18,14 @@ description: Quy trình DUY NHẤT làm phim Tiên Nghịch 3D toon (three.js + 
 - Nhân vật hiện có: `tai-ve/Seed-san.vrm` (VRM Public License 1.0, cho thương mại, **bắt buộc ghi công "Seed-san model by VirtualCast, Inc."** trong mô tả video — xem `GIAY-PHEP.md`). Nhân vật thật của phim (Vương Lâm, Cha, Mẹ, Chú Tư, Bác Cả, Vương Trác) sẽ do chủ dự án tạo bằng VRoid Studio → `.vrm` đặt vào `thu-3d/nhan-vat/`. Tờ mẫu 2D tham khảo ngoại hình: `nhan-vat/*.jpg`, mô tả `01-nhan-vat.md`.
 - Nội dung: `00-tom-tat-chuong.md`, `02-tap01-kich-ban.md` (mạch truyện + thoại đã duyệt), `SO-TAY-DAO-DIEN.md` (luật máy quay/dàn cảnh/diễn xuất — áp dụng cho 3D), `DAN-CANH-TAP01.md`, `02-tap01-kich-ban-ky-thuat.md` (viết cho 2D; lấy ý dàn cảnh/thoại, bỏ phần kỹ thuật 2D).
 
+## Tài liệu chuyên môn (đọc khi làm phần tương ứng)
+- `dien-anh.md` — cỡ cảnh/ ống kính, trục 180°, phủ cảnh thoại + cảnh đánh (4 nhịp, hit-stop), bố cục, nhịp dựng, J/L-cut.
+- `tu-the.md` — tư thế đẹp, 12 nguyên lý hoạt hình, nhịp anime "đánh trên hai", tay kết ấn, nguồn mocap cho thương mại.
+- `anh-sang.md` — ánh sáng toon kể chuyện, bóng đổ three.js (bias, hộp bóng), AO N8AO, thứ tự hậu kỳ.
+- `vrm.md` — tham số MToon tường minh, lò xo tóc, biểu cảm, nhép miệng theo âm tiết tiếng Việt, VRMA.
+- `hau-ky.md` — ghép ffmpeg an toàn, CRF, chuẩn âm -14 LUFS, kiểm khung lạc (Mac).
+- Đề xuất engine chờ tích hợp: `thu-3d/de-xuat/README.md`. Tóm tắt nghiên cứu nguồn: `xuat/NGHIEN-CUU.md`.
+
 ## Luật làm việc
 0. **MÁY CHỦ WINDOWS KHÔNG RENDER** (chủ dự án 01/01/2027: render làm máy đơ, gọi điều phối trên Telegram không trả lời được). Render, ghép video, trộn âm = việc của Mac. Máy chủ chỉ làm việc tốn token: viết shot/kịch bản/engine/tài liệu, giọng edge-tts. Cần xem thử thì tối đa vài khung 640x360, chạy ưu tiên thấp (`start /low` hoặc `Start-Process -Priority BelowNormal`/ đặt PriorityClass Idle), không song song.
 1. **Máy quay mặc định đứng yên**; chỉ chuyển động khi có lý do. Đổi nhịp bằng cắt cỡ cảnh/góc, không zoom/lia vô nghĩa. Nhân vật luôn có nhịp sống (thở, chớp mắt), người nghe phải phản ứng.

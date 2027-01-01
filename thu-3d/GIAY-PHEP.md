@@ -76,3 +76,10 @@ CC BY 3.0 (trích nguyên văn trang https://creativecommons.org/licenses/by/3.0
 > Under the following terms: Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
 
 Dòng ghi công dùng trong phim: `Hawk Lp Rigged by Sherkiz (CC BY 3.0, poly.pizza/m/RkN6MEbP6g) — đã chỉnh sửa` · `Thú: Quaternius (CC0)`.
+
+## Thư viện thêm 02/01/2027 (phim-nghien-cuu) — npm, cài cục bộ trong thu-3d
+- `n8ao` 2.1.2 — N8python, **CC0-1.0** (npm `license: CC0-1.0`, GitHub N8python/n8ao). Che khuất môi trường (AO) cho three.js.
+- `postprocessing` 6.39.7 — pmndrs, **Zlib** (gói ngang hàng bắt buộc của n8ao). Zlib: dùng thương mại tự do, không được mạo nhận là tác giả.
+- Đã có sẵn: `@pixiv/three-vrm-animation` (MIT) — nạp `.vrma`.
+- Dự kiến (Mac, chưa cài): `vrm-c/bvh2vrma` (MIT, công cụ chuyển đổi, không kèm sản phẩm); dữ liệu CMU mocap (cho thương mại trong sản phẩm, cấm bán lại dữ liệu, ghi "motion data from mocap.cs.cmu.edu"); `@mediapipe/tasks-vision` (Apache-2.0); `kalidokit` (MIT).
+- Nhép miệng `de-xuat/viseme_vi.py`: tự viết (ý tưởng từ met4citizen/TalkingHead, MIT — không chép mã).

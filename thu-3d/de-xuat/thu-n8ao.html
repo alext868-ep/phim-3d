@@ -1,0 +1,63 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">
+{"imports":{
+ "three":"/node_modules/three/build/three.module.js",
+ "three/addons/":"/node_modules/three/examples/jsm/",
+ "three/examples/jsm/":"/node_modules/three/examples/jsm/",
+ "postprocessing":"/node_modules/postprocessing/build/index.js",
+ "n8ao":"/node_modules/n8ao/dist/N8AO.js",
+ "@pixiv/three-vrm":"/node_modules/@pixiv/three-vrm/lib/three-vrm.module.js"
+}}
+</script>
+</head><body>
+<script type="module">
+// Thử N8AO (CC0) trên cảnh toon + VRM: nửa trái KHÔNG AO, nửa phải CÓ AO.
+// node render.mjs --page de-xuat/thu-n8ao.html --w 640 --h 360 --frames 1 --only 0 --out khung-thu-n8ao
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { VRMLoaderPlugin } from '@pixiv/three-vrm';
+import { N8AOPass } from 'n8ao';
+
+const P = new URLSearchParams(location.search);
+const W = +(P.get('w') || 640), H = +(P.get('h') || 360);
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+r.setPixelRatio(1); r.setSize(W, H); r.toneMapping = THREE.AgXToneMapping; document.body.appendChild(r.domElement);
+const sc = new THREE.Scene(); sc.background = new THREE.Color(0x9fb4d0);
+const cam = new THREE.PerspectiveCamera(40, W / H, 0.1, 100); cam.position.set(0.2, 1.25, 3.2); cam.lookAt(0, 0.95, 0);
+sc.add(new THREE.HemisphereLight(0xcfe0ff, 0x6a5440, 1.6));
+const sun = new THREE.DirectionalLight(0xffe2b8, 2.2); sun.position.set(2, 4, 3); sc.add(sun);
+const toon = c => new THREE.MeshToonMaterial({ color: c });
+const add = (g, m, x, y, z) => { const o = new THREE.Mesh(g, m); o.position.set(x, y, z); sc.add(o); return o; };
+add(new THREE.PlaneGeometry(10, 10).rotateX(-Math.PI / 2), toon(0x8a7a62), 0, 0, 0);          // sân đất
+add(new THREE.BoxGeometry(6, 2.6, 0.2), toon(0xb9a487), 0, 1.3, -0.9);                         // tường đất
+add(new THREE.BoxGeometry(0.5, 0.45, 0.5), toon(0x6b4a2e), -0.9, 0.225, -0.5);                 // chum/ hòm gỗ sát tường
+add(new THREE.BoxGeometry(0.35, 0.35, 0.35), toon(0x6b4a2e), -0.75, 0.625, -0.55);
+add(new THREE.CylinderGeometry(0.18, 0.22, 0.5, 20), toon(0x5a3a28), 0.95, 0.25, -0.55);
+const g = await new GLTFLoader().register(p => new VRMLoaderPlugin(p)).loadAsync('/tai-ve/Seed-san.vrm');
+const vrm = g.userData.vrm; sc.add(vrm.scene); vrm.scene.rotation.y = 0;
+const hb = vrm.humanoid; hb.getNormalizedBoneNode('leftUpperArm').rotation.z = -1.2; hb.getNormalizedBoneNode('rightUpperArm').rotation.z = 1.2; vrm.update(0);
+
+// Thông số gợi ý cho cảnh cỡ người (mét): bán kính 0.9 m, rơi 1.0, mạnh 4 (toon cần mạnh tay mới thấy); nửa độ phân giải cho nhẹ CPU
+const comp = new EffectComposer(r, new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType, samples: 4 }));
+const ao = new N8AOPass(sc, cam, W, H); ao.autosetGamma = false; // OutputPass đã lo sRGB — để N8AO tự gamma sẽ bị bạc màu (chuyển 2 lần)
+Object.assign(ao.configuration, { aoRadius: 0.9, distanceFalloff: 1.0, intensity: 4, aoSamples: 16, denoiseSamples: 8, denoiseRadius: 12, halfRes: true, gammaCorrection: false, color: new THREE.Color(0x1a1030) });
+comp.addPass(ao); comp.addPass(new OutputPass());
+
+window.renderFrame = () => {
+  // nửa phải: có AO
+  comp.render();
+  const c2 = document.createElement('canvas'); c2.width = W; c2.height = H; const x = c2.getContext('2d');
+  x.drawImage(r.domElement, 0, 0);
+  // nửa trái: không AO
+  r.setRenderTarget(null); r.render(sc, cam);
+  x.drawImage(r.domElement, 0, 0, W / 2, H, 0, 0, W / 2, H);
+  x.fillStyle = '#fff'; x.font = '16px Arial'; x.fillText('KHÔNG AO', 12, 24); x.fillText('N8AO', W / 2 + 12, 24);
+  x.fillRect(W / 2 - 1, 0, 2, H);
+  return c2.toDataURL('image/jpeg', 0.92);
+};
+window.ready = true;
+</script></body></html>

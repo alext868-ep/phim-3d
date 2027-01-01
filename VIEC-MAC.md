@@ -159,3 +159,16 @@ Mô tả chi tiết: `kich-ban/nhan-vat-c11-50.md`. Sắp theo thứ tự xuất
 
 ## Ghi chú từ phim-3d (01/01/2027)
 - [x] (Mac đã xuất lại, giấy phép mới: thương mại doanh nghiệp + cho sửa/phân phối lại + ai cũng dùng được) vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.
+
+## 🧰 Công cụ mới (phim-nghien-cuu 02/01/2027) — việc nặng, chạy trên Mac, không gấp
+Tài liệu: `.claude/skills/phim-3d/tu-the.md` §6, `vrm.md` §4, `thu-3d/de-xuat/README.md`.
+1. **Động tác mocap miễn phí → .vrma** (đi, chạy, ngồi, ngã, võ thuật):
+   - Nguồn: CMU Graphics Lab Motion Capture Database (http://mocap.cs.cmu.edu, bản BVH). Điều khoản gốc: dùng được trong sản phẩm thương mại, **cấm bán lại dữ liệu**; ghi "motion data from mocap.cs.cmu.edu" vào thẻ ghi công. KHÔNG lấy bản đóng gói lại gắn CC BY-NC (vd 4TU). KHÔNG dùng Bandai Namco dataset (NC-ND).
+   - Chuyển: `git clone https://github.com/vrm-c/bvh2vrma` (MIT, VRM Consortium) vào thư mục ngoài repo → `npm i && npm run dev` → kéo BVH vào trang → tải `.vrma`. Đặt vào `thu-3d/dong-tac/<ten>.vrma` (đặt tên tiếng Việt: di-bo, chay, ngoi-xuong, nga-sau, dam-chuong…), mỗi tệp ≤ 1 MB, chỉ lấy đoạn cần.
+   - Ghi nguồn từng tệp (số subject/ trial CMU) vào `thu-3d/GIAY-PHEP.md`. Commit `.vrma` + push; phim-my-thuat thêm hành động `vrma` vào engine.
+2. **Động tác từ video tự quay (MediaPipe + Kalidokit)** — cho đòn thế tiên hiệp không có trong CMU:
+   - Chỉ dùng **video tự quay** (người nhà diễn trước điện thoại), không lấy video người khác (bản quyền).
+   - Gói: `@mediapipe/tasks-vision` (Apache-2.0, Google) PoseLandmarker + `kalidokit` (MIT) cài cục bộ vào một thư mục thử trên Mac. Trang web mở video, tua **từng khung** (video.currentTime += 1/24, chờ seeked), chạy PoseLandmarker `detectForVideo`, `Kalidokit.Pose.solve(...)` → lưu góc xương mỗi khung ra JSON `thu-3d/dong-tac/<ten>.json`, lọc rung bằng trung bình trượt 3–5 khung.
+   - ĐÃ LOẠI: XR Animator/ SystemAnimator (CC BY-NC-SA).
+   - Việc này thử sau khi mục 1 chạy ổn; báo kết quả vào `xuat/NGHIEN-CUU.md`.
+3. **Render thử đề xuất** (nháp 480p): N8AO (che khuất môi trường) và nhịp anime `nhip: 2` — chỉ khi phim-my-thuat đã tích hợp vào engine; so bản có/ không rồi chấm tiêu chí #1, #4.
