@@ -98,5 +98,13 @@
    ]
   ]
  },
- "ma": "s42"
+ "ma": "s42",
+ "chu": [
+  {
+   "text": "Chuyện cũ — Chú Tư ở lò rèn",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.5
+  }
+ ]
 }

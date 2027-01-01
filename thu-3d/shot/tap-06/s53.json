@@ -92,5 +92,13 @@
    "fov": 44
   }
  ],
- "ma": "s53"
+ "ma": "s53",
+ "chu": [
+  {
+   "text": "Trương Hổ — ký danh đệ tử cùng phòng",
+   "kieu": "goc",
+   "tu": 0.6,
+   "den": 3.8000000000000003
+  }
+ ]
 }

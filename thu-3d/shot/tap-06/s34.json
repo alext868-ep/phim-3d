@@ -138,5 +138,13 @@
   "nhac": "tram",
   "nhac_to": 0.35
  },
- "ma": "s34"
+ "ma": "s34",
+ "chu": [
+  {
+   "text": "Đại điện Hằng Nhạc — các trưởng lão bàn chuyện Vương Lâm",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.4000000000000004
+  }
+ ]
 }

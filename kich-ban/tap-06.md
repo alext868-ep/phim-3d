@@ -288,3 +288,9 @@ vách vực chiều sáng xám → hang (hồi tưởng) vệt nắng vàng → 
 **Tổng ≈ 200 s (~3'20")** — nếu cần về 3'00": gộp S06-05…09 còn 3 shot (bỏ S06-06, S06-09), rút S06-32 (dẫn truyện lý do) vào S06-31.
 Máy chuyển động: S06-41 (đẩy bí mật) + rung va chạm S06-02, -14, -22 → **53/57 shot máy yên**.
 **Nhân vật cần:** VL (rách mức 2, thường, áo xám), CHA, ME, CT (hồi tưởng), TSH, de-tu-hnp, ma-truong-lao, trung-nien-mat-lanh, cam-bao-lao, ly-truong-lao, hoang-thu-lang, hoang-y-de-tu, truong-ho, ky-danh-de-tu ×4, (thợ rèn = dan-lang). **Bối cảnh:** B21, B22, B23, B15, B16, B24, B25, lò rèn (phụ, dựng từ B10), B26, B27, B28, B29. **Đạo cụ:** dây áo bện, túi vải hạt châu, sọ chim, bát thuốc, khối tinh thiết, áo xám, thẻ bài, khoai lang, đèn dầu, chum nước, đòn gánh. **Hiệu ứng mới:** tàn ảnh đạp vách, hơi lạnh sương trên vết thương, khói hương đại điện, màu sepia hồi tưởng. **Hành động mới:** tụt dây, đu cành, buộc dây bằng một tay, tiếp đất cuộn lăn, ngậm mút vải, vắt vải, đập bàn, nhấp trà, ném đồ lên bàn, ngả ghế gác chân, ăn ngấu nghiến.
+
+## RÀ SOÁT (dễ hiểu + hành động) — 01/01/2027
+- Chú thích cho người chưa đọc truyện: S01 "Vương Lâm tết dây leo, tự tụt xuống vực thoát thân", S14 "Đáy vực", S22 "Trương sư huynh dẫn cha Thiết Trụ đi tìm", S34 đại điện các trưởng lão bàn chuyện Vương Lâm, tên từng người (Mã trưởng lão, trưởng lão mặt lạnh, lão giả áo gấm, Lý trưởng lão), S42 "Chuyện cũ — Chú Tư ở lò rèn", Hoàng Thử Lang, Trương Hổ.
+- Khối dây đứt: S01 quay chậm + khung va chạm + tiếng đứt; S02 chộp mỏm đá va chạm + bụi.
+- Khối rơi đáy vực: S12 buông mình quay chậm + vệt tốc độ; S13 ba nhịp cành gãy; S14 đập đất quay chậm, va chạm mạnh, bụi lá.
+- Khối trường hồng: S21 vệt tốc độ; S21b mới kiếm quang cắm xuống đáy vực, bụi nổ + lá cuộn, Trương sư huynh và cha bước ra từ bụi (quay chậm). S25 bay lên hang có vệt tốc độ; S27 phất tay áo quay chậm + va chạm.

@@ -57,5 +57,13 @@
    "text": "Mã trưởng lão nói rất đúng — nhìn khắp Triệu quốc, Hằng Nhạc ta là chẳng ra gì nhất. Nhưng đứa bé ấy nếu thật sự chết gần đây… sau này cha mẹ nào còn dám đưa con tới?"
   }
  ],
- "ma": "s36"
+ "ma": "s36",
+ "chu": [
+  {
+   "text": "Trưởng lão mặt lạnh",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 2.6
+  }
+ ]
 }
