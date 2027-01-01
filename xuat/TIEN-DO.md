@@ -123,11 +123,15 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Ghép tổng chương 1–10 lại từ 6 bản nét mới: 32'50", 1080p 352MB + bản nén 720p 105MB, lên Releases, sha256 khớp.
 - Shot mẫu chuẩn m01–m04: nháp 480p xong, lên Releases `mau-chuan-nhap.mp4` (39 s). Mặt ngược nắng và ban đêm hết cháy; GPU render nhanh, không cần hạ MSAA. Chờ chủ dự án xem mới render nét. Góp ý: m03 bàn tay che nửa mặt lúc cận, m04 loé va chạm trắng gần kín khung, m01 cành lá tiền cảnh che người lúc mở.
 - Nâng cấp nhân vật đợt 1 (02/01/2027): 11 nhân vật tập 8–11, ưu tiên Vương Lâm áo đỏ/áo xám: nếp áo + vải dệt, mắt có chiều sâu, tóc có sợi và viền sáng, má/môi, Vương Lâm có quần dài thay chân trần. Làm bằng `nhan-vat/mau/cong-cu/lamdep.py`, ảnh so `vuong-lam-15t-ao-do-truoc-sau.jpg`. Chưa đổi lưới mặt/tóc và biểu cảm (cần VRoid). Chưa có tập nào cần render lại; tập 1–7 để đợt nâng cấp sau.
+- tap-08: xong 02/01/2027 02:37, 5'02", 161MB, 1080p, engine lượt 2. Tự soát 58 cảnh, mọi tiêu chí ≥ 3; to nhất −0,3 dB.
+- tap-09: xong 02/01/2027 02:41, 7'36", 258MB, 1080p, engine lượt 2. Tự soát 68 cảnh, mọi tiêu chí ≥ 3; to nhất −0,4 dB.
+- Engine: quầng trăng/nắng hết bị gãy thành ô vuông (vòm trời chuẩn hoá từng điểm ảnh, `boicanh.js`). Lưu ý: độ dài cảnh lấy theo `giong.json`, sửa `dai` trong shot không có tác dụng khi cảnh có giọng (đã nới s15 tập 8, s48 tập 9 trong `giong.json`; tạo lại giọng thì giữ 6.6 và 11.0).
+- Nhân vật: cả dàn đã làm đẹp xong (tóc, mắt, vải), tay áo Vương Lâm áo xám/áo đỏ hết bị tụt.
 
 ## Kịch bản chương 11–50 (phiên kịch bản)
 - Tập 07: MAC ĐÃ RENDER XONG (nháp + nét) — 56 shot, ~314 s (giọng xong). `node dung_tap.mjs tap-07 --song 3 --w 854 --h 480`. Nhân vật tạm: ton-dai-tru (mượn ly-truong-lao nhuộm đen-xanh rêu), bach-y-de-tu (mượn thanh-nien-kiem-linh-cac) — xem CHO-NHAN-VAT.md.
-- Tập 08: **SẴN ĐỂ MAC RENDER (nháp)** — 58 shot, ~297 s (giọng xong). `node dung_tap.mjs tap-08 --song 3 --w 854 --h 480`. Mới: chạy bằng phù (chân loé trắng, tàn ảnh), bầy sói, chợ huyện, nhà mừng thọ (băng 壽), đêm dị biến (nước bay lơ lửng hút vào châu).
-- Tập 09: **SẴN ĐỂ MAC RENDER (nháp)** — 68 shot, ~451 s (giọng xong). `node dung_tap.mjs tap-09 --song 3 --w 854 --h 480`. Mới: mưa bị châu hút, nhìn xuyên thấu, bay mây bảy màu, đấu trí tra hỏi, linh áp, cấm chế nghiền đá, tơ linh khí "kiến bò".
+- Tập 08: **MAC ĐÃ RENDER XONG (nét 1080p, 02/01/2027)**, còn chờ máy chủ thêm shot + giọng: S08-11 (câu thêm), S08-27b, S08-57b — — 58 shot, ~297 s (giọng xong). `node dung_tap.mjs tap-08 --song 3 --w 854 --h 480`. Mới: chạy bằng phù (chân loé trắng, tàn ảnh), bầy sói, chợ huyện, nhà mừng thọ (băng 壽), đêm dị biến (nước bay lơ lửng hút vào châu).
+- Tập 09: **MAC ĐÃ RENDER XONG (nét 1080p, 02/01/2027)**, còn chờ máy chủ thêm shot + giọng: S09-57b, S09-58 (câu thêm), S09-61b — — 68 shot, ~451 s (giọng xong). `node dung_tap.mjs tap-09 --song 3 --w 854 --h 480`. Mới: mưa bị châu hút, nhìn xuyên thấu, bay mây bảy màu, đấu trí tra hỏi, linh áp, cấm chế nghiền đá, tơ linh khí "kiến bò".
 - Tập 10: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-10.md, chương 18–20 "Hồ lô") · **hết lô chương 11–20**
 - Tập 11: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-11.md, chương 21–22 "Đoạt Linh")
 - Tập 12: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-12.md, chương 23–24 "Mười mây")
