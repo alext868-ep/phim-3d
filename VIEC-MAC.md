@@ -2,17 +2,19 @@
 
 Cách làm mỗi nhân vật: VRoid Studio, theo tờ mẫu trong `nhan-vat/*.jpg` và mô tả trong `01-nhan-vat.md` (hoặc mô tả ở dòng dưới). Giữ cùng phong cách với `thu-3d/nhan-vat/vuong-lam-15t.vrm`. Xuất VRM, cho phép thương mại. Lưu `thu-3d/nhan-vat/<mã>.vrm` + `<mã>.vroid` + ảnh xem thử `<mã>-xem.jpg` (thẳng + nghiêng + cận mặt). Làm xong đánh `[x]`, commit + push, rồi làm mục tiếp theo. Hết mục thì `git pull` chờ mục mới (phiên kịch bản sẽ thêm nhân vật chương 2–10).
 
-## 🎬 RENDER TRÊN MAC (chủ dự án giao 01/01/2027) — Mac có GPU, nhanh hơn máy chủ nhiều
-Máy chủ Windows lo: kịch bản, shot (`thu-3d/shot/tap-NN/`), engine, giọng đọc + âm thanh. **Mac lo: render + ghép video.**
-Cài 1 lần (không Homebrew): Node.js LTS (.pkg ở nodejs.org); ffmpeg bản dựng sẵn (evermeet.cx/ffmpeg → giải nén, đặt ở ~/bin/ffmpeg, rồi `export FFMPEG=~/bin/ffmpeg`); python3 có sẵn (chỉ cần nếu giọng/âm chưa có).
+## 🎬 RENDER TRÊN MAC (chủ dự án chốt) — MÁY CHỦ KHÔNG RENDER NỮA
+Phân công: **máy chủ Windows** = việc tốn suy nghĩ/viết: kịch bản, shot (`thu-3d/shot/tap-NN/`), engine, giọng edge-tts (`thu-3d/giong/` + `shot/tap-NN/giong.json`). **Mac** = mọi việc xử lý nặng: **render + trộn âm (`am_tap.py`) + ghép từng tập + ghép tổng**.
+Cài 1 lần (không Homebrew): Node.js LTS (.pkg ở nodejs.org); ffmpeg bản dựng sẵn (evermeet.cx/ffmpeg → `~/bin/ffmpeg`); python3 có sẵn + `pip3 install --user numpy` (am_tap.py cần numpy).
 ```bash
 cd thu-3d && npm install && npx playwright install chromium
 export FFMPEG=~/bin/ffmpeg
-node dung_tap.mjs tap-NN --song 3        # render các shot chưa có/đã đổi + ghép → xuat/tap-NN.mp4
+node dung_tap.mjs tap-NN --song 3        # render shot chưa có/đã đổi → trộn âm (am_tap.py) → ghép → xuat/tap-NN.mp4 (1080p, có thẻ ghi công)
+node dung_tap.mjs tap-NN --chi s13a,s14 --lai --ghep   # chỉ render lại vài shot (theo xuat/CHO-NHAN-VAT.md) rồi ghép lại
+node ghep_tong.mjs                        # khi đủ tap-01..06 → xuat/tien-nghich-chuong-1-10.mp4 + bản nén 720p
 ```
-(Đọc `thu-3d/ENGINE.md` và `xuat/TIEN-DO.md` để biết tập nào đã sẵn giọng/shot. Trên Mac render tự dùng GPU Metal; đặt `CPU=1` nếu lỗi đồ hoạ.)
-CHỐNG TRÙNG VIỆC với máy chủ: trước khi render tập NN, tạo `xuat/dang-render-tap-NN.txt` (ghi "Mac" + giờ), commit + push ngay; render xong xoá tệp đó rồi commit `xuat/tap-NN.mp4`. Thấy tệp khoá của máy chủ thì bỏ qua tập đó. Máy chủ đang render tạm tới khi Mac vào việc (~20h).
-Vòng lặp: git pull → tập nào có shot + giọng mà chưa có `xuat/tap-NN.mp4` (hoặc `xuat/CHO-NHAN-VAT.md` ghi cần render lại) → render → tự xem vài khung → commit `xuat/tap-NN.mp4` (nếu >90MB thì nén lại) → push → báo 1 dòng trong `xuat/TIEN-DO.md` mục "Mac". Xen kẽ với việc tạo nhân vật còn lại bên dưới (ưu tiên nhân vật nào tập sắp render cần).
+(Đọc `thu-3d/ENGINE.md`; tập nào sẵn ghi trong `xuat/TIEN-DO.md` dòng "SẴN ĐỂ MAC RENDER". Trên Mac render tự dùng GPU Metal; đặt `CPU=1` nếu lỗi đồ hoạ.)
+Vòng lặp: git pull → tập "SẴN ĐỂ MAC RENDER" mà chưa có `xuat/tap-NN.mp4` (hoặc CHO-NHAN-VAT ghi cần render lại) → render → tự xem vài khung → commit `xuat/tap-NN.mp4` (>90MB thì nén lại; bản ghép tổng >90MB thì KHÔNG commit, chỉ gửi bản nén) → gửi chủ dự án → ghi 1 dòng vào `xuat/TIEN-DO.md` mục "Mac". Máy chủ không còn tạo tệp khoá `xuat/dang-render-tap-*.txt`.
+Lưu ý: `xuat/tap-01.mp4` đã có (máy chủ dựng trước khi đổi phân công) — chỉ cần render lại các shot ghi trong CHO-NHAN-VAT rồi `--ghep`. **Không chạy lại `giong.py tap-01`** (giọng Tập 1 giữ bản cũ khớp video đã có).
 
 ## ⚡ LÀM THEO MẪU (hướng đối tượng — chủ dự án yêu cầu): nhân vật sau chỉ ~5 phút
 Không tạo từ đầu mỗi nhân vật. Làm một lần bộ MẪU GỐC, sau đó mọi nhân vật = copy mẫu + sửa vài điểm.

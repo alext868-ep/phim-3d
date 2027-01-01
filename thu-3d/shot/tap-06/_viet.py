@@ -149,6 +149,13 @@ shot('s57', dai=5.0, boicanh='hnp-khu', gio='sang-suong', bc=dict(don_ganh=True)
      chu=[dict(text='TIÊN NGHỊCH', phu='Hết phần 1 (Chương 1–10)', kieu='tieu-de', tu=2.0, den=5.0)], thoai=[dict(vai='dan', at=0.3, text='Mười chum nước mỗi ngày… và một hạt châu không ai được biết.')],
      am=dict(sfx=[['ga-gay', 0.2, 0.3]], nhac='ket', nhac_to=0.5))
 
+# Vương Lâm theo đoạn: áo rách (máu) / áo ký danh xám — bản biến thể của Mac
+BIEN = {'vuong-lam-15t-rach': ['s01', 's02', 's03', 's04', 's05', 's06', 's07', 's08', 's09', 's10', 's11', 's12', 's13', 's14', 's15', 's16', 's17', 's18', 's19', 's20', 's21', 's22', 's23', 's24', 's25', 's26', 's27', 's28', 's29', 's30', 's31', 's32', 's33'], 'vuong-lam-15t-ao-xam': ['s52', 's53', 's54', 's55', 's56']}
+for s in S:
+    for bien, ds in BIEN.items():
+        if s['ma'] in ds:
+            for d in (s.get('nv') or {}).values():
+                if d.get('ma') == VL: d['ma'] = bien
 for s in S:
     json.dump(s, open(os.path.join(D, s['ma'] + '.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 json.dump(dict(ma='tap-06', tieu_de='Tiên Nghịch — Tập 6: Nhập môn', shots=[s['ma'] for s in S], them_cuoi=3), open(os.path.join(D, 'tap.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)

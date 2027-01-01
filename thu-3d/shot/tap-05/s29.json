@@ -4,7 +4,7 @@
  "gio": "sang",
  "nv": {
   "vl": {
-   "ma": "vuong-lam-15t",
+   "ma": "vuong-lam-15t-rach",
    "hd": [
     {
      "hd": "ngoi-bet",
@@ -44,9 +44,9 @@
     [
      2.2,
      [
-      1.95,
+      3.05,
       1.2,
-      -1.3
+      -1.5
      ]
     ]
    ]

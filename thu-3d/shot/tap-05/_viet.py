@@ -1,6 +1,6 @@
 # Sinh shot Tập 5 "Hạt châu đá" (Chương 7 cuối – 8) theo kich-ban/tap-05.md. Chạy: python shot/tap-05/_viet.py
 # B20 'dinh-nui': tảng đá ngồi (0,0), bụi cây trái-sau (-2.6..-0.8, -2.5), mép vực bán kính 4.5 (nhảy ra phía +x), núi Hằng Nhạc xa bên PHẢI.
-# B22 'hang': miệng hang TRÁI (x -2.25), phong nhãn vách PHẢI-sau (1.95, 1.2, -1.3), góc an toàn trái-trước (-1.3, 0.9).
+# B22 'hang': miệng hang TRÁI (x -3.1), phong nhãn vách PHẢI-sau (3.05, 1.2, -1.5), góc an toàn trái-trước (-1.3, 0.9).
 import json, os
 D = os.path.dirname(os.path.abspath(__file__))
 S = []
@@ -15,7 +15,7 @@ HO_RINH = dict(loai='bach-ho', vi=[-1.8, 0, -2.9], huong=40, rinh=[0, 3.0], buoc
 shot('s01', dai=3.6, **DN, nv=dict(vl=VL_DA), may=[dict(t=0, vi=[-1.2, 1.2, 5.5], nhin=[4, 1.5, -3], fov=44)], am=dict(nen=[['gio', 0.15], ['chim', 0.06]], nhac='tram', nhac_to=0.3))
 shot('s02', dai=2.2, **DN, hu=[dict(loai='bach-ho', vi=[-1.9, 0, -3.4], huong=40, rinh=[-1, -1]), dict(loai='la-bay', n=10, tam=[-1.6, 0.6, -2.4], r=1)], may=[dict(t=0, vi=[-0.6, 0.9, -0.6], nhin=[-1.7, 0.8, -2.8], fov=34)], hk=dict(loc='brightness(0.8)'), am=dict(sfx=[['gio-manh', 0.2, 0.2, 0.8]], nhac='cang', nhac_to=0.35))
 shot('s03', dai=1.8, **DN, nv=dict(vl={**VL_DA, 'hd': [ngoi([0, 0.42, 0], 80, 'dui')], 'nhin': [[0, [80, 30, -40]], [0.8, [-2, 1, -3]]], 'bieucam': [[0.3, dict(surprised=0.7)]]}), may=[dict(t=0, vi=dict(nv='vl', bo='dau', goc=-10, xa=0.8), nhin=dict(nv='vl', bo='dau'), fov=30)])
-shot('s04', dai=3.0, **DN, hu=[HO_RINH], may=[dict(t=0, vi=[-0.2, 0.7, -0.8], nhin=[-1.3, 1.0, -2.4], fov=40)], am=dict(sfx=[['tim', 0, 0.5, 3.0]]))
+shot('s04', dai=3.0, **DN, hu=[HO_RINH], may=[dict(t=0, vi=[1.2, 0.9, 0.8], nhin=[-1.2, 1.0, -2.2], fov=36)], am=dict(sfx=[['tim', 0, 0.5, 3.0]]))
 shot('s05', dai=1.4, **DN, nv=dict(vl={**VL_DA, 'hd': [dung([0.2, 0.2], -140, 'buong')], 'nhin': [[0, [-1.2, 1.0, -2.0]]], 'bieucam_co': dict(surprised=0.8)}), hu=[dict(loai='bach-ho', vi=[-1.2, 0, -2.2], huong=40, gam=0.1, vo=[0.9, 1.4, [-1.2, 0, -2.2], [-0.3, 0, -1.0]])],
      may=[dict(t=0, vi=[2.5, 1.2, 3.2], nhin=[-0.5, 0.9, -1.2], fov=42)], hk=dict(rung=[[0.2, 0.2]]), am=dict(sfx=[['trong', 0.1, 0.6], ['ngua-hi', 0.15, 0.3]]))
 shot('s06', dai=2.2, **DN, nv=dict(vl=dict(ma=VL, hd=[dung([0.2, 0.2], -140), dict(hd='di', t0=0.4, tu=[0.2, 0.2], den=[3.8, 0.6], t1=1.5, chuky=0.5), dict(hd='roi', t0=1.5, tu=[3.9, 0.4, 0.6], huong=90, huong_roi=90, toc=2.5)], bieucam=[[0, dict(sad=0.5, happy=0.3)]])),
@@ -79,15 +79,15 @@ shot('s27', dai=3.0, **HANG, nv=dict(vl=dict(ma=VL, hd=[dict(hd='tu-the', vi=[1.
 VL_HANG = dict(ma=VL, hd=[dict(hd='ngoi-bet', vi=[-1.3, 0.9], huong=30)], tay_sung=[[0, 1.6]], bieucam_co=dict(sad=0.6))
 shot('s28', dai=3.6, **HANG, nv=dict(vl={**VL_HANG, 'hd': [dict(hd='ngoi-bet', vi=[1.3, -0.7], huong=-60)], 'nhin': [[0, [1.0, 0.5, -0.5]]]}), may=[dict(t=0, vi=[0.2, 1.0, 0.6], nhin=[1.2, 0.6, -0.6], fov=38)],
      thoai=[dict(vai='vl', at=0.4, nghi=True, text='Mình… chưa chết?'), dict(vai='vl', nghi=True, text='…không biết gãy xương chưa.')])
-shot('s29', dai=3.6, **HANG, nv=dict(vl={**VL_HANG, 'hd': [dict(hd='ngoi-bet', vi=[-0.9, 0.6], huong=30)], 'nhin': [[0, [-2, 1, 0.3]], [1.2, [0, 0.2, 0]], [2.2, [1.95, 1.2, -1.3]]]}), may=[dict(t=0, vi=[-1.8, 1.8, 1.6], nhin=[0.6, 0.6, -0.4], fov=46)],
+shot('s29', dai=3.6, **HANG, nv=dict(vl={**VL_HANG, 'hd': [dict(hd='ngoi-bet', vi=[-0.9, 0.6], huong=30)], 'nhin': [[0, [-2, 1, 0.3]], [1.2, [0, 0.2, 0]], [2.2, [3.05, 1.2, -1.5]]]}), may=[dict(t=0, vi=[-1.8, 1.8, 1.6], nhin=[0.6, 0.6, -0.4], fov=46)],
      thoai=[dict(vai='vl', at=2.0, nghi=True, text='Lực hút lúc nãy… là từ cái lỗ này. Xương ở đây — là chim thú bị hút vào đập chết.')])
 shot('s30', dai=2.4, **HANG, hu=[dict(loai='hut', tu=0.6, den=2.4, xuong=True)], may=[dict(t=0, vi=[0.3, 0.5, 0.9], nhin=[0.8, 0.1, -0.4], fov=40)], am=dict(sfx=[['gio-manh', 0.5, 0.3, 1.9]]))
 shot('s31', dai=2.0, **HANG, nv=dict(vl={**VL_HANG, 'hd': [dict(hd='ngoi-bet', vi=[-0.9, 0.6], huong=30), dict(hd='ngoi-bet', t0=0.8, vi=[-1.35, 0.95], huong=-30)], 'bieucam_co': dict(surprised=0.6)}), hu=[dict(loai='hut', tu=0.0, den=2.0, xuong=True)],
      may=[dict(t=0, vi=[0.2, 1.2, 1.6], nhin=[-1.1, 0.5, 0.7], fov=40)])
-shot('s32', dai=3.6, **HANG, nv=dict(vl={**VL_HANG, 'hd': [dict(hd='ngoi-bet', vi=[-1.35, 0.95], huong=-30)], 'gio_toc': [3, 0, -2], 'bieucam_co': dict(surprised=0.5, sad=0.4)}), hu=[dict(loai='hut', tu=0.0, den=3.6, xuong=True), dict(loai='vat', ten='chim-chet', vi=[1.6, 1.15, -1.15])],
+shot('s32', dai=3.6, **HANG, nv=dict(vl={**VL_HANG, 'hd': [dict(hd='ngoi-bet', vi=[-1.35, 0.95], huong=-30)], 'gio_toc': [3, 0, -2], 'bieucam_co': dict(surprised=0.5, sad=0.4)}), hu=[dict(loai='hut', tu=0.0, den=3.6, xuong=True), dict(loai='vat', ten='chim-chet', vi=[2.75, 1.15, -1.35])],
      may=[dict(t=0, vi=[-1.8, 1.5, 1.7], nhin=[0.6, 0.8, -0.5], fov=46)], hk=dict(rung=[[0, 0.03], [1.2, 0.03], [2.4, 0.03]]), am=dict(sfx=[['gio-manh', 0, 0.5, 3.6]]))
 VL_GOC = dict(ma=VL, hd=[dict(hd='ngoi-bet', vi=[-1.35, 0.95], huong=-30)], tay_sung=[[0, 1.6]])
-shot('s33', dai=3.6, **HANG, nv=dict(vl={**VL_GOC, 'bieucam': [[0, dict(surprised=0.5)], [1.0, dict(blink=1)]], 'nhin': [[0, [1.6, 1.0, -1.1]]]}), may=[dict(t=0, vi=dict(nv='vl', bo='dau', goc=10, xa=0.8), nhin=dict(nv='vl', bo='dau'), fov=30)],
+shot('s33', dai=3.6, **HANG, nv=dict(vl={**VL_GOC, 'bieucam': [[0, dict(surprised=0.5)], [1.0, dict(blink=1)]], 'nhin': [[0, [2.75, 1.1, -1.35]]]}), may=[dict(t=0, vi=dict(nv='vl', bo='dau', goc=10, xa=0.8), nhin=dict(nv='vl', bo='dau'), fov=30)],
      thoai=[dict(vai='dan', at=0.8, text='Cậu ngồi yên, nhẩm tính thời gian. Lực hút kéo dài một canh giờ… ngưng nửa canh giờ… rồi lại tới.')])
 shot('s34', dai=3.8, **HANG, nv=dict(vl={**VL_GOC, 'hd': [dict(hd='bo', tu=[-1.2, 0.5, 0], den=[-1.9, 0.35, 0], t0=0, t1=1.4), dict(hd='quy', t0=1.4, vi=[-1.9, 0.35], huong=-90, quy=0.01, cat=True)], 'nhin': [[1.4, [-6, -10, 0.3]]], 'bieucam': [[2.0, dict(sad=0.5, happy=0.2)]]}),
      may=[dict(t=0, vi=[-0.4, 1.1, 1.3], nhin=[-2.2, 0.7, 0.3], fov=40)], thoai=[dict(vai='vl', at=1.6, nghi=True, text='Tay thế này… không leo nổi. Nhảy xuống — chắc chắn chết.'), dict(vai='vl', nghi=True, text='Lương khô… bỏ lại trên đỉnh núi rồi.')])
@@ -125,6 +125,13 @@ shot('s48', dai=4.6, boicanh='hang', gio='sang', bc=dict(nang=-1.05), nv=dict(vl
      thoai=[dict(vai='vl', nv='vl', at=1.6, text='Hạt châu này… nhất định là bảo bối!')], hk=dict(fade_ra=0.6), am=dict(nhac='ket', nhac_to=0.5))
 shot('s49', dai=3.0, boicanh='hang', gio='sang', may=[dict(t=0, vi=[0, 1.5, 8], nhin=[0, 1.5, 0], fov=40)], hk=dict(loc='brightness(0)'), chu=[dict(text='Tập sau: Nhập môn', kieu='giua', tu=0.3, den=3.0)], am=dict(sfx=[['chuong', 0.2, 0.3, 2.5]], nhac='im'))
 
+# Vương Lâm theo đoạn: áo rách (máu) / áo ký danh xám — bản biến thể của Mac
+BIEN = {'vuong-lam-15t-rach': ['s24', 's25', 's26', 's27', 's28', 's29', 's30', 's31', 's32', 's33', 's34', 's35', 's36', 's37', 's38', 's39', 's40', 's41', 's42', 's43', 's44', 's45', 's46', 's47', 's48', 's06', 's07']}
+for s in S:
+    for bien, ds in BIEN.items():
+        if s['ma'] in ds:
+            for d in (s.get('nv') or {}).values():
+                if d.get('ma') == VL: d['ma'] = bien
 for s in S:
     json.dump(s, open(os.path.join(D, s['ma'] + '.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 json.dump(dict(ma='tap-05', tieu_de='Tiên Nghịch — Tập 5: Hạt châu đá', shots=[s['ma'] for s in S], them_cuoi=3), open(os.path.join(D, 'tap.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)

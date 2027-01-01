@@ -119,6 +119,13 @@ shot('s42', dai=4.0, boicanh='dai-trach', gio='chieu', hu=[dict(loai='nguoi', vi
      may=[dict(t=0, vi=[0, 3.2, 6.8], nhin=[0, 1.0, -1], fov=48)], hk=dict(fade_ra=0.5), chu=[dict(text='Tập sau: Thế lợi', kieu='nho', y=0.82, tu=1.5, den=4.0)],
      thoai=[dict(vai='dan', at=0.3, text='Trong khi đó, ở đại trạch họ Vương… tiệc mừng đã bày sẵn.')], am=dict(nen=[['dam-dong', 0.2]], nhac='le-hoi', nhac_to=0.4))
 
+# Vương Lâm theo đoạn: áo rách (máu) / áo ký danh xám — bản biến thể của Mac
+BIEN = {'vuong-lam-15t-rach': ['s10', 's11', 's12', 's13', 's14', 's15', 's16', 's17', 's18', 's19', 's20', 's21', 's22', 's23', 's24', 's25']}
+for s in S:
+    for bien, ds in BIEN.items():
+        if s['ma'] in ds:
+            for d in (s.get('nv') or {}).values():
+                if d.get('ma') == VL: d['ma'] = bien
 for s in S:
     json.dump(s, open(os.path.join(D, s['ma'] + '.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 json.dump(dict(ma='tap-03', tieu_de='Tiên Nghịch — Tập 3: Vô tình', shots=[s['ma'] for s in S], them_cuoi=3), open(os.path.join(D, 'tap.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)

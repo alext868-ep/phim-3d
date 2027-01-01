@@ -511,13 +511,13 @@ export const BOICANH = {
   },
   'hang'(k, o) { // B22 hang ~4x3 m cao 2.5: miệng hang TRÁI (x=-2), phong nhãn ở vách PHẢI-sau (1.8, 1.2, -1.3), đầy xương, góc an toàn trái-trước
     const m = M(); const s = k.scene; const da = toon(0x5a544c, null, { side: THREE.BackSide });
-    const h = new THREE.Mesh(new THREE.SphereGeometry(2.6, 24, 16), da); h.scale.set(1.0, 0.62, 0.75); h.position.set(0.3, 1.1, 0); h.receiveShadow = true; s.add(h);
+    const h = new THREE.Mesh(new THREE.SphereGeometry(2.8, 24, 16), da); h.scale.set(1.25, 0.75, 1.0); h.position.set(0.3, 1.1, 0); h.receiveShadow = true; s.add(h);
     const P = h.geometry.attributes.position; for (let i = 0; i < P.count; i++) { const f = 1 + (hash(i, 1) - 0.5) * 0.12; P.setXYZ(i, P.getX(i) * f, P.getY(i) * f, P.getZ(i) * f); } h.geometry.computeVertexNormals();
     mesh(new THREE.PlaneGeometry(8, 8), toon(0x6a6258), s, [0, 0.0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
-    const mieng = mesh(new THREE.CircleGeometry(1.0, 16), new THREE.MeshBasicMaterial({ color: o.dem ? 0x2a3550 : 0xdde8f0 }), s, [-2.25, 1.0, 0.3], { rot: [0, Math.PI / 2, 0], scale: [1, 0.85, 1], cast: false });
-    const sun = new THREE.SpotLight(o.dem ? 0x7a90c0 : 0xfff0d0, o.dem ? 3 : 18, 9, 0.5, 0.5, 1.2); sun.position.set(-3.5, 2.0, 0.4); sun.target.position.set(o.nang ?? 0.4, 0, 0.3); sun.castShadow = true; s.add(sun); s.add(sun.target); k.nangHang = sun;
-    mesh(new THREE.CircleGeometry(0.12, 12), new THREE.MeshBasicMaterial({ color: 0x000000 }), s, [1.95, 1.2, -1.3], { rot: [0, -0.9, 0], cast: false });
-    k.phongNhan = V(1.95, 1.2, -1.3); const xuong = []; const mx = toon(0xe8e0d0);
+    const mieng = mesh(new THREE.CircleGeometry(1.0, 16), new THREE.MeshBasicMaterial({ color: o.dem ? 0x2a3550 : 0xdde8f0 }), s, [-3.1, 1.1, 0.3], { rot: [0, Math.PI / 2, 0], scale: [1, 0.85, 1], cast: false });
+    const sun = new THREE.SpotLight(o.dem ? 0x7a90c0 : 0xfff0d0, o.dem ? 3 : 18, 9, 0.5, 0.5, 1.2); sun.position.set(-2.9, 1.9, 0.4); sun.target.position.set(o.nang ?? 0.4, 0, 0.3); sun.castShadow = true; s.add(sun); s.add(sun.target); k.nangHang = sun;
+    mesh(new THREE.CircleGeometry(0.12, 12), new THREE.MeshBasicMaterial({ color: 0x000000 }), s, [3.05, 1.2, -1.5], { rot: [0, -1.0, 0], cast: false });
+    k.phongNhan = V(3.05, 1.2, -1.5); const xuong = []; const mx = toon(0xe8e0d0);
     for (let i = 0; i < 70; i++) { const b = new THREE.Mesh(i % 5 ? new THREE.CylinderGeometry(0.015, 0.02, 0.15 + hash(i, 1) * 0.25, 5) : new THREE.SphereGeometry(0.05, 6, 5), mx); const p0 = V((hash(i, 2) - 0.3) * 3.4, 0.02, (hash(i, 3) - 0.5) * 2.4); b.position.copy(p0); b.rotation.set(Math.PI / 2, hash(i, 4) * 6, 0); s.add(b); xuong.push([b, p0]); }
     k.xuong = xuong; return {};
   },
@@ -585,7 +585,8 @@ export function bachHo(k, o) {
   mesh(new THREE.SphereGeometry(0.36, 16, 12), trang, dau, [0, 0, 0.1], { scale: [1, 0.9, 1.05], outline: 0.02 }); mesh(new THREE.SphereGeometry(0.22, 12, 10), trang, dau, [0, -0.1, 0.38], { scale: [1.1, 0.75, 0.9], outline: 0.015 });
   const ham = new THREE.Group(); ham.position.set(0, -0.18, 0.3); dau.add(ham); mesh(new THREE.SphereGeometry(0.18, 10, 8), trang, ham, [0, -0.02, 0.12], { scale: [1.0, 0.5, 1.1] }); mesh(new THREE.BoxGeometry(0.22, 0.02, 0.2), hong, ham, [0, 0.04, 0.1]);
   for (const sx of [-1, 1]) { mesh(new THREE.ConeGeometry(0.02, 0.09, 5), trang, ham, [sx * 0.07, 0.07, 0.2], { rot: [Math.PI, 0, 0] }); mesh(new THREE.ConeGeometry(0.1, 0.16, 6), trang, dau, [sx * 0.2, 0.3, 0.02], { outline: 0.01 });
-    const mat = mesh(new THREE.SphereGeometry(0.045, 8, 6), new THREE.MeshBasicMaterial({ color: 0xff2010 }), dau, [sx * 0.13, 0.08, 0.38]); }
+    const mat = mesh(new THREE.SphereGeometry(0.055, 8, 6), new THREE.MeshBasicMaterial({ color: 0xff2010 }), dau, [sx * 0.13, 0.08, 0.38]); (g.userData.mat = g.userData.mat || []).push(mat);
+    for (let q = 0; q < 3; q++) mesh(new THREE.BoxGeometry(0.03, 0.012, 0.16), soc, dau, [sx * (0.05 + q * 0.07), 0.2 - q * 0.03, 0.28 - q * 0.04], { rot: [0.5, sx * 0.5, 0], cast: false }); }
   const chan = []; for (const [x, z] of [[-0.25, 0.55], [0.25, 0.55], [-0.25, -0.55], [0.25, -0.55]]) { const c = new THREE.Group(); c.position.set(x, 0.85, z); g.add(c); chan.push(c); mesh(new THREE.CylinderGeometry(0.13, 0.1, 0.85, 8), trang, c, [0, -0.42, 0], { outline: 0.015 }); mesh(new THREE.SphereGeometry(0.13, 8, 6), trang, c, [0, -0.85, 0.05], { scale: [1, 0.6, 1.3] }); }
   const duoi = mesh(new THREE.CylinderGeometry(0.05, 0.08, 1.0, 6), trang, g, [0, 1.2, -1.2], { rot: [-0.9, 0, 0], outline: 0.01 });
   k.capNhat.push(t => {
@@ -594,6 +595,7 @@ export function bachHo(k, o) {
     if (o.gam != null && t >= o.gam && t < o.gam + 0.8) { open = Math.sin(Math.PI * (t - o.gam) / 0.8); crouch = 0.25; }
     if (o.vo && t >= o.vo[0]) { const u = Math.min(1, (t - o.vo[0]) / (o.vo[1] - o.vo[0])); P.copy(V3(o.vo[2]).lerp(V3(o.vo[3]), u)); y = 1.0 * Math.sin(Math.PI * u); chan.forEach((c, i) => c.rotation.x = (i < 2 ? -1 : 1) * 0.8 * Math.sin(Math.PI * u)); open = 0.8; }
     g.position.copy(P); g.position.y += y - crouch; g.rotation.y = h; ham.rotation.x = 0.7 * open; dau.rotation.x = -0.2 * open + 0.15 * crouch; duoi.rotation.z = 0.3 * Math.sin(t * 2);
+    for (const e of g.userData.mat || []) { const w = e.getWorldPosition(V()); k.FX.emit(w, 0.14, [1, 0.12, 0.05], 0.9); }
     if (o.dai && open < 0.1) k.FX.emit(dau.localToWorld(V(0, -0.35, 0.45)), 0.02, [0.9, 0.9, 1], 0.4);
   });
   return g;

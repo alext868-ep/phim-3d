@@ -47,7 +47,7 @@ export const TAM = {
 };
 // vai quần chúng chưa có .vrm riêng: mượn mẫu VRoid cùng loại của Mac (theo thứ tự ưu tiên)
 const MUON = { 'dan-lang-3': ['dan-lang-1'], 'dan-lang-4': ['dan-lang-2'], 'thi-sinh-1': ['dan-lang-1'], 'thi-sinh-2': ['dan-lang-2'], 'thi-sinh-3': ['dan-lang-2'], 'thi-sinh-4': ['dan-lang-1'],
-  'ky-danh-de-tu': ['dan-lang-1'], 'nu-quyen-1': ['dan-lang-2'], 'nu-quyen-2': ['dan-lang-2'], 'nu-quyen-3': ['dan-lang-2'], 'tam-thuc': ['dan-lang-1'], 'chu-sau': ['dan-lang-1'], 'nu-de-tu': ['de-tu-hnp'], 'thanh-nien-kiem-linh-cac': ['de-tu-hnp'], 'hoang-y-de-tu': ['dan-lang-1'] };
+  'ky-danh-de-tu': ['truong-ho', 'dan-lang-1'], 'nu-quyen-1': ['nu-quyen', 'dan-lang-2'], 'nu-quyen-2': ['nu-quyen', 'dan-lang-2'], 'nu-quyen-3': ['nu-quyen', 'dan-lang-2'], 'tam-thuc': ['dan-lang-1'], 'chu-sau': ['dan-lang-1'], 'nu-de-tu': ['de-tu-hnp'], 'thanh-nien-kiem-linh-cac': ['de-tu-hnp'], 'hoang-y-de-tu': ['hoang-thu-lang', 'dan-lang-1'] };
 const GOC = { seed: '/tai-ve/Seed-san.vrm', twist: '/tai-ve/VRM1_Constraint_Twist_Sample.vrm' };
 const HIDE = /arm_mat|arm_plastic|armgear|backpack|robo_face|green_emit|anim_logo|glass/;
 export const daDungTam = new Set();
@@ -59,13 +59,19 @@ export class NhanVat {
     const nv = new NhanVat(); nv.ma = ma; const cfg = { ...(TAM[ma] || TAM['dan-lang-1']), ...(o.tam || {}) };
     let url = `/nhan-vat/${ma}.vrm`; nv.tam = false;
     if (!o.batTam && !(await coTep(url)) && MUON[ma]) for (const m2 of MUON[ma]) { const u2 = `/nhan-vat/${m2}.vrm`; if (await coTep(u2)) { url = u2; break; } }
-    if (o.batTam || !(await coTep(url))) { url = GOC[cfg.goc]; nv.tam = true; daDungTam.add(ma); }
+    nv.muon = url !== `/nhan-vat/${ma}.vrm`;
+    if (o.batTam || !(await coTep(url))) { url = GOC[cfg.goc]; nv.tam = true; nv.muon = false; daDungTam.add(ma); }
     const gltf = await loader.loadAsync(url); const vrm = gltf.userData.vrm; VRMUtils.removeUnnecessaryVertices(gltf.scene);
     nv.vrm = vrm; nv.root = new THREE.Group(); nv.root.add(vrm.scene); scene.add(nv.root);
     vrm.scene.traverse(m => {
       if (!m.isMesh) return; m.castShadow = true; m.frustumCulled = false;
       const ms = Array.isArray(m.material) ? m.material : [m.material];
       if (ms.every(x => HIDE.test(x.name))) m.visible = false;
+      if (nv.muon && !nv.tam && (o.tam || TAM[ma])) { // mẫu mượn của Mac: nhuộm áo theo màu của vai cho quần chúng khác nhau
+        const c = cfg.cloth, mx = Math.max(...c, 1e-3), n = c.map(v => 0.25 + 0.75 * v / mx);
+        for (const x of ms) if (/Tops|CLOTH/i.test(x.name) && !/Shoes/i.test(x.name)) { x.color?.setRGB(...n); x.shadeColorFactor?.multiply(new THREE.Color(...n)); }
+        return;
+      }
       if (!nv.tam) return;
       for (const x of ms) {
         const sh = (c, k = 0.55) => x.shadeColorFactor?.setRGB(c[0] * k, c[1] * k, c[2] * k);
