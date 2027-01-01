@@ -195,10 +195,12 @@ function datVai(vrm) {
   legs.push(phang(vrm.scene, 0.02)); // mặt đất dưới chân: vạt không chui xuống đất khi quỳ/ ngồi bệt
   const ghe = h ? phang(h, -0.07) : null; // mặt ghế: chỉ bật khi đang ngồi (xem ngoiVai)
   const nhomChan = { name: 'chan-vai', colliders: legs };
+  const cqua = (bone, off, r) => { const b = raw(bone); if (!b) return null; const c = new VRMSpringBoneCollider(new VRMSpringBoneColliderShapeSphere({ offset: new THREE.Vector3(...off), radius: r })); b.add(c); return c; };
+  const nhomToc = { name: 'co-lung-toc', colliders: [cqua('neck', [0, 0.03, -0.01], 0.065), cqua('upperChest', [0, 0.06, -0.07], 0.11), cqua('chest', [0, 0.02, -0.08], 0.1)].filter(Boolean) }; // đuôi tóc không xuyên cổ/ lưng
   for (const j of sbm.joints) {
     const nm = j.bone?.name || '';
     if (/CoatSkirt|Sleeve/.test(nm)) { Object.assign(j.settings, /end/.test(nm) ? VAI.duoi : VAI.goc); j.colliderGroups = [...j.colliderGroups, nhomChan]; j.vai = true; }
-    else if (/Hair/.test(nm)) { j.settings.dragForce = Math.max(j.settings.dragForce, 0.4); j.settings.gravityPower = Math.max(j.settings.gravityPower, 0.06); }
+    else if (/Hair/.test(nm)) { j.settings.dragForce = Math.max(j.settings.dragForce, 0.4); j.settings.gravityPower = Math.max(j.settings.gravityPower, 0.06); j.settings.hitRadius = Math.max(j.settings.hitRadius, 0.03); j.colliderGroups = [...j.colliderGroups, nhomToc]; }
   }
   sbm._isSortedJointsDirty = true;
   return { nhom: nhomChan, ghe, sbm, ngoi: false };

@@ -24,6 +24,18 @@ Engine mới: quay chậm theo đoạn (`cham`), khung va chạm (`hk.va` → ch
 - Tay áo: mẫu không có xương lắc → Mac thu gọn tay áo (VIEC-MAC.md mục Vải áo).
 - Kiểm tra tự động khi nạp shot (`engine/kiemtra.js`): tấm phẳng sát đất có polygonOffset (hết nhấp nháy); dò mặt đất dưới chân → bù nhân vật chìm/ lơ lửng (thềm, bậc); nhân vật đứng yên lọt vào bàn/ ghế/ chum/ cột → đẩy ra; quần chúng không đặt vào đồ vật. Mỗi lần bù in `KIEM …` — `dung_tap.mjs` gom vào `thu-3d/kiem/tap-NN.txt` → **Mac commit kèm thư mục kiem/** để máy chủ sửa tận gốc trong shot.
 
+## Render lại sau sửa lỗi Mac (01/01/2027) — chỉ render shot đã sửa
+Engine: hạ nắng/ trời trong nhà & hang + tự hạ đèn khi mặt quá sáng (hết cháy trắng); tóc có collider cổ/ lưng (hết xuyên cổ); nằm thì tay xuôi (hết hở tay áo/ cổ tay); bỏ cây mọc trong vách bậc đá (hết tán lơ lửng); kiểm tra tự động mỗi 0.5 s: khung trống, người đang nói mất đầu, máy quay nằm trong tường/ nhà, phụ đề dài, đèn quá mạnh → `KIEM` vào `thu-3d/kiem/tap-NN.txt`.
+Nếu lượt render đang chạy CHƯA có engine từ commit này thì cứ render lại cả tập như cũ; nếu đã render xong thì chạy:
+```bash
+node dung_tap.mjs tap-01 --chi s05b,s10c --lai --ghep
+node dung_tap.mjs tap-02 --chi s16,s53 --lai --ghep
+node dung_tap.mjs tap-03 --chi s01,s02,s07b,s09,s09c,s23,s27 --lai --ghep   # có đổi thứ tự s09 ↔ s09c, lời dẫn s09 mới
+node dung_tap.mjs tap-05 --chi s09,s10,s10b,s11,s12,s13,s22,s22b,s28,s31,s33,s34,s35,s35b,s36,s37,s38,s39,s40,s41,s41b,s44,s44b,s45,s45b,s46,s47,s47b,s48 --lai --ghep   # (sau khi xong lượt đang chạy)
+node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s47,s48,s52 --lai --ghep
+```
+tap-04: không có lỗi mới.
+
 ## Trạng thái từng tập (máy chủ)
 | Tập | Shot | Giọng | Dài (theo giọng) | Trạng thái |
 |---|---|---|---|---|
@@ -44,8 +56,8 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 ## Mac
 (Mac ghi 1 dòng mỗi tập render xong ở đây.)
 - tap-04: xong 01/01/2027 20:56, 6'04", 58MB, 1080p. Đã gồm 7 shot rà soát.
-- tap-06: xong 01/01/2027 21:03, 5'30", 69MB, 1080p. Cần máy chủ xem lại (không phải lỗi render, CPU và GPU ra giống nhau): da mặt cháy trắng do đèn ở s05–s09, s31–s33, s45–s47; s52 tay áo hở, cổ tay rời; s12, s25, s48 giữa shot gần như trống hình.
-- tap-01: xong 01/01/2027 21:09, 5'13", 88MB, 1080p. Xem lại nếu rảnh: s05b đuôi tóc xuyên qua cổ; s10c quá cận, chỉ thấy má.
-- tap-02: xong 01/01/2027 21:14, 5'31", 65MB, 1080p. Xem lại nếu rảnh: s16 Vương Hạo đang nói mà khung hình trống; s53 phụ đề 5 dòng che nhân vật.
-- tap-03: xong 01/01/2027 21:19, 5'19", 48MB, 1080p. Xem lại nếu rảnh: s09c lời dẫn 'cậu vẫn đứng dậy' và s02 mà giữa shot không có ai; s27 nền tối trống; s23 người nằm lơ lửng trên bậc; tán cây lơ lửng cạnh bậc đá (s01, s07b); s09 'hai ngày sau' lại đứng trước s09c 'sáng ngày thứ hai'.
-- tap-05: xong 01/01/2027 21:29, 5'12", 54MB, 1080p. Cần server chỉnh đèn: da cháy trắng trong hang s28, s31, s33-s41, s44-s48; da quá sáng trên xe ngựa s09-s13. Xem lại: s44b, s45b, s46, s47b mất đầu/mắt khỏi khung; s45 chỉ thấy vải áo; s22 đứng trên mặt nước; s22b như lơ lửng trên cỏ.
+- tap-06: xong 01/01/2027 21:03, 5'30", 69MB, 1080p. Cần máy chủ xem lại (không phải lỗi render, CPU và GPU ra giống nhau): da mặt cháy trắng do đèn ở s05–s09, s31–s33, s45–s47; s52 tay áo hở, cổ tay rời; s12, s25, s48 giữa shot gần như trống hình. → **ĐÃ SỬA (máy chủ 01/01/2027)**, xem "Render lại sau sửa lỗi Mac".
+- tap-01: xong 01/01/2027 21:09, 5'13", 88MB, 1080p. Xem lại nếu rảnh: s05b đuôi tóc xuyên qua cổ; s10c quá cận, chỉ thấy má. → **ĐÃ SỬA (máy chủ 01/01/2027)**, xem "Render lại sau sửa lỗi Mac".
+- tap-02: xong 01/01/2027 21:14, 5'31", 65MB, 1080p. Xem lại nếu rảnh: s16 Vương Hạo đang nói mà khung hình trống; s53 phụ đề 5 dòng che nhân vật. → **ĐÃ SỬA (máy chủ 01/01/2027)**, xem "Render lại sau sửa lỗi Mac".
+- tap-03: xong 01/01/2027 21:19, 5'19", 48MB, 1080p. Xem lại nếu rảnh: s09c lời dẫn 'cậu vẫn đứng dậy' và s02 mà giữa shot không có ai; s27 nền tối trống; s23 người nằm lơ lửng trên bậc; tán cây lơ lửng cạnh bậc đá (s01, s07b); s09 'hai ngày sau' lại đứng trước s09c 'sáng ngày thứ hai'. → **ĐÃ SỬA (máy chủ 01/01/2027)**, xem "Render lại sau sửa lỗi Mac".
+- tap-05: xong 01/01/2027 21:29, 5'12", 54MB, 1080p. Cần server chỉnh đèn: da cháy trắng trong hang s28, s31, s33-s41, s44-s48; da quá sáng trên xe ngựa s09-s13. Xem lại: s44b, s45b, s46, s47b mất đầu/mắt khỏi khung; s45 chỉ thấy vải áo; s22 đứng trên mặt nước; s22b như lơ lửng trên cỏ. → **ĐÃ SỬA (máy chủ 01/01/2027)**, xem "Render lại sau sửa lỗi Mac".

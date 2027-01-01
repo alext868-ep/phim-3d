@@ -243,3 +243,7 @@ Bậc leo **từ trái-dưới lên phải-trên**. Máy đặt bên **vách** n
 - Khối 1 thí sinh trượt chân: S01 quay chậm lúc trượt → S01c mới cận mặt hoảng, bụi đá → S03 ô quang tím chộp giữa không (va chạm + tia lửa) → S03b mới đệ tử ngự kiếm xách người bay đi.
 - Khối 2: S30 thí sinh bị đẩy lùi ở vạch 5 trượng — va chạm + bụi.
 - Khối 3 VL qua vạch 3 trượng: S37c mới bước chân qua vạch quay chậm, kiếm linh loé lam + tiếng keng → S38 nổ hất (va chạm mạnh, bụi, lá) → S38b mới VL bay ngược quay chậm có tàn ảnh.
+
+## SỬA SAU RENDER (01/01/2027)
+- Thứ tự thời gian: S09b (đêm ngày 1) → S09c (sáng ngày 2) → S09 (chiều ngày 2). Lời dẫn S09: "Chiều ngày thứ hai. Những người đi trước đã khuất bóng. Không biết bao nhiêu người đã bỏ cuộc."
+- S23 nằm ngất ngang trên một bậc; S27 lời Tam sư huynh đổi 4 góc máy; S02 máy bám người rơi.

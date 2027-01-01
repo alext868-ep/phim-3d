@@ -118,6 +118,8 @@ const gioTai = (pos, t) => { const w = GIO_NHA ? V(0, 0, 0) : V(-0.35, 0, 0.22).
     if (xoay) { if (t >= t0 && t <= (h.den ?? t0 + 2)) w.add(V(-d.z, 0.6, d.x).normalize().multiplyScalar(m * fall)); continue; }
     if (t >= t0 && t < t0 + 2.5) w.add(d.normalize().multiplyScalar(m * fall * Math.exp(-(t - t0) * 2.2)).add(V(0, 0.4 * m * fall * Math.exp(-(t - t0) * 2.2), 0)));
   } return w; };
+// ---- trong nhà/ hang: nắng và trời chỉ lọt vào một phần (tránh cộng dồn với đèn trong phòng → cháy mặt)
+if (GIO_NHA) { AS.sun.intensity *= 0.45; k.scene.traverse(o => { if (o.isHemisphereLight) o.intensity *= 0.7; }); }
 // ---- đêm: viền sáng lạnh (rim) trên nhân vật + đèn ấm đi theo máy → giữ không khí đêm nhưng mặt rõ ----
 const DEM = /dem/.test(k.gio) || S.hk?.dem;
 if (DEM || k.gio === 'chang-vang') {
@@ -132,6 +134,38 @@ ctx.mieng = (id, t0) => { const t = ctx.tt ?? t0;
   return 0;
 };
 for (const h of (S.hu || [])) { if (h.loai === 'loe-dau') loeDau(k, ctx, h); if (h.loai === 'hao-quang') haoQuang(k, ctx, h); }
+// ---- chống cháy sáng mặt: ước lượng ánh sáng tới đầu từng nhân vật chính, vượt ngưỡng thì hạ các đèn điểm/ đèn rọi ----
+const EMAX = S.sang_toi_da ?? 4.2; let DEN = null;
+const sangMat = () => {
+  if (!DEN) { DEN = { loc: [], nen: 0 }; k.scene.traverse(o => { if (o.isPointLight || o.isSpotLight) DEN.loc.push({ l: o, I: o.intensity }); else if (o.isDirectionalLight || o.isHemisphereLight) DEN.nen += o.intensity; }); }
+  let Emax = 0; const p = V(), dl = V();
+  for (const [id, d] of Object.entries(defs)) { if (d.nen) continue; const nv = NV[id]; if (!nv.vrm.scene.visible) continue; const h = nv.diem('dau');
+    let E = 0; for (const { l, I } of DEN.loc) { l.getWorldPosition(p); const dd = Math.max(p.distanceTo(h), 0.35); if (l.distance && dd > l.distance) continue; let a = I / Math.pow(dd, l.decay || 1) * (l.distance ? Math.pow(Math.max(0, 1 - Math.pow(dd / l.distance, 4)), 2) : 1);
+      if (l.isSpotLight) { dl.copy(l.target.getWorldPosition(V())).sub(p).normalize(); const c = dl.dot(h.clone().sub(p).normalize()); const c0 = Math.cos(l.angle), c1 = Math.cos(l.angle * (1 - l.penumbra)); a *= THREE.MathUtils.smoothstep(c, c0, c1); }
+      E += a; }
+    Emax = Math.max(Emax, E); }
+  const kk = Emax > 0 ? clamp((EMAX - DEN.nen) / Emax, 0.15, 1) : 1; for (const { l, I } of DEN.loc) l.intensity = I * kk;
+  return { kk, E: DEN.nen + Emax * kk };
+};
+// ---- kiểm tra tự động khi render (in 'KIEM …', dung_tap.mjs gom vào kiem/tap-NN.txt) ----
+const CANH = []; const daCanh = new Set(); const canh = (m) => { if (daCanh.has(m)) return; daCanh.add(m); CANH.push(m); console.warn('KIEM ' + S.ma + ': ' + m); };
+const rayK = new THREE.Raycaster(); const khoiLon = KT.nen.concat([]); k.scene.traverse(o => { if (o.isMesh && !o.isSkinnedMesh && o.geometry?.type === 'BoxGeometry') { const bb = new THREE.Box3().setFromObject(o); const sz = bb.getSize(V()); if (sz.y > 1.5 && (sz.x > 1.5 || sz.z > 1.5)) khoiLon.push(o); } });
+const kiemKhung = (tt, t) => {
+  const cam = k.camera; cam.updateMatrixWorld(true); const fr = new THREE.Frustum().setFromProjectionMatrix(new THREE.Matrix4().multiplyMatrices(cam.projectionMatrix, cam.matrixWorldInverse));
+  // máy quay nằm trong khối đặc (tường, nhà)?
+  for (const o of khoiLon) { const bb = new THREE.Box3().setFromObject(o); if (bb.containsPoint(cam.position) && bb.getSize(V()).y > 1.5) { canh(`máy quay nằm trong khối (${bb.min.x.toFixed(1)},${bb.min.z.toFixed(1)})…(${bb.max.x.toFixed(1)},${bb.max.z.toFixed(1)}) t=${tt.toFixed(1)}`); break; } }
+  // có ai/ chủ thể trong khung? (đầu hoặc ngực trong khung, không bị khối che)
+  const chinh = Object.entries(defs).filter(([, d]) => !d.nen); if (!chinh.length && !(S.hu || []).length) return;
+  let thay = chinh.length === 0; const noi = LINES.find(l => tt >= l.at && tt <= l.at + (l.dur || 2));
+  for (const [id] of chinh) { const nv = NV[id]; if (!nv.vrm.scene.visible) continue;
+    for (const bo of ['dau', 'nguc']) { const q = nv.diem(bo); if (!fr.containsPoint(q)) continue; const d = q.distanceTo(cam.position); rayK.set(cam.position, q.clone().sub(cam.position).normalize()); rayK.far = d - 0.3; if (rayK.intersectObjects(khoiLon, false).length) continue; thay = true; break; }
+    if (noi && noi.nv === id) { const q = nv.diem('dau'); if (!fr.containsPoint(q)) canh(`người đang nói (${id}) mất đầu khỏi khung t=${tt.toFixed(1)}`); }
+    if (thay && !noi) break; }
+  if (!thay) canh(`khung trống (không thấy nhân vật nào) t=${tt.toFixed(1)}${noi ? ' — đang có thoại' : ''}`);
+  // phụ đề: đoạn > 14 từ có thể quá 2 dòng
+  if (noi) for (const x of chiaPhuDe(noi.text)) if (x.split(/\s+/).length > 14) canh(`phụ đề dài ${x.split(/\s+/).length} từ`);
+  const sm = sangMat(); if (sm.kk < 0.6) canh(`đèn quá mạnh ở mặt → đã hạ đèn còn ${(sm.kk * 100) | 0}%`);
+};
 const hk = new HauKy(k);
 let lastFrame = -1, lastShot = -1;
 window._frames = Math.round(DAI * FPS);
@@ -166,6 +200,7 @@ window.renderFrame = (frame) => {
   for (const f of k.capNhat) f(t, frame);
   k.FX.end(); k.DUST.end();
   lastFrame = frame;
+  sangMat(); if (frame % 12 === 0) { try { kiemKhung(tt, t); } catch (e) { } }
   k.renderer.render(k.scene, k.camera);
   // hậu kỳ
   const o = { bars: S.hk?.bars ?? 0.06, vignette: S.hk?.vignette ?? 0.4, loc: S.hk?.loc };

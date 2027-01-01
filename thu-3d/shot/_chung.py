@@ -30,3 +30,9 @@ def sua(S, ma, va=None, cham=None, hu=None, rung=None, loe=None, toc=None, tan_a
 
 def xong(S):
     for s in S: s.pop('_sau', None)
+
+def lay(S, ma): return S[_vi(S, ma)]
+
+def doi_sau(S, ma, sau):
+    """Chuyển shot `ma` xuống ngay sau shot `sau` (sửa thứ tự thời gian)."""
+    s = S.pop(_vi(S, ma)); S.insert(_vi(S, sau) + 1, s)

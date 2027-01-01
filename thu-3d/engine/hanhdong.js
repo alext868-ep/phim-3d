@@ -117,7 +117,7 @@ export const HD = {
   nam(nv, u, a) { // nằm ngửa trên giường: a.vi [x, z], a.cao = mặt giường
     const p = coBan(a); p.rootX = -Math.PI / 2; p.rotOrder = a.nghieng ? 'XYZ' : 'YXZ'; p.pos.y = (a.cao || 0.45) + (a.nghieng ? 0.16 : 0.08) * unitK(nv);
     p.footL = null; p.footR = null; p.legRot = { left: [0, 0, 0.04], right: [0, 0, -0.04] };
-    p.handL = V(0.1, 0.98, 0.12); p.handR = V(-0.12, 0.9, 0.1); p.elbowL = V(0.6, 0, 0); p.elbowR = V(-0.6, 0, 0);
+    p.handL = V(0.22, 0.62, 0.06); p.handR = V(-0.22, 0.62, 0.06); p.elbowL = V(0.8, 0, -0.2); p.elbowR = V(-0.8, 0, -0.2); p.fingL = p.fingR = 'relax'; // tay xuôi hai bên
     return p;
   },
   trao(nv, u, a) { const p = coBan(a); tayPose(p, 'trao'); if (a.cui) p.spine[0] += a.cui; const k = seg(u, 0, 0.5); return tron({ ...coBan(a) }, p, k); },

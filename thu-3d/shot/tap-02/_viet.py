@@ -215,7 +215,7 @@ shot('s57', dai=3.0, **B14, may=[dict(t=0, vi=[12.5, 0.8, -9], nhin=[30, 30, -60
      am=dict(sfx=[['chuong', 0.2, 0.3, 3]], nhac='huyen', nhac_to=0.45))
 
 import sys; sys.path.insert(0, D); from _them import them; them(S)  # bản dài 5–6 phút
-from _sua import sua_tap; sua_tap(S)  # rà soát: dễ hiểu + hành động
+from _sua import sua_tap; sua_tap(S); from _loi import sua_loi; sua_loi(S)  # lỗi Mac báo sau render  # rà soát: dễ hiểu + hành động
 for s in S:
     json.dump(s, open(os.path.join(D, s['ma'] + '.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 json.dump(dict(ma='tap-02', tieu_de='Tiên Nghịch — Tập 2: Tiên nhân', shots=[s['ma'] for s in S], them_cuoi=3), open(os.path.join(D, 'tap.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)

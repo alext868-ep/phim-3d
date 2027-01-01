@@ -29,7 +29,7 @@
  },
  "chu": [
   {
-   "text": "Ngày thứ hai",
+   "text": "Chiều ngày thứ hai",
    "kieu": "goc",
    "tu": 0.3,
    "den": 3.6
@@ -55,7 +55,7 @@
   {
    "vai": "dan",
    "at": 0.3,
-   "text": "Hai ngày sau, những người đi trước đã khuất bóng. Không biết bao nhiêu người đã bỏ cuộc."
+   "text": "Chiều ngày thứ hai. Những người đi trước đã khuất bóng. Không biết bao nhiêu người đã bỏ cuộc."
   }
  ],
  "am": {

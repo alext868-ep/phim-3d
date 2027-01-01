@@ -149,7 +149,7 @@ shot('s57', dai=5.0, boicanh='hnp-khu', gio='sang-suong', bc=dict(don_ganh=True)
      chu=[dict(text='TIÊN NGHỊCH', phu='Hết phần 1 (Chương 1–10)', kieu='tieu-de', tu=2.0, den=5.0)], thoai=[dict(vai='dan', at=0.3, text='Mười chum nước mỗi ngày… và một hạt châu không ai được biết.')],
      am=dict(sfx=[['ga-gay', 0.2, 0.3]], nhac='ket', nhac_to=0.5))
 
-import sys; sys.path.insert(0, D); from _sua import sua_tap; sua_tap(S)  # rà soát: dễ hiểu + hành động
+import sys; sys.path.insert(0, D); from _sua import sua_tap; sua_tap(S); from _loi import sua_loi; sua_loi(S)  # lỗi Mac báo sau render  # rà soát: dễ hiểu + hành động
 
 # Vương Lâm theo đoạn: áo rách (máu) / áo ký danh xám — bản biến thể của Mac
 BIEN = {'vuong-lam-15t-rach': ['s01', 's02', 's03', 's04', 's05', 's06', 's07', 's08', 's09', 's10', 's11', 's12', 's13', 's14', 's15', 's16', 's17', 's18', 's19', 's20', 's21', 's22', 's23', 's24', 's25', 's26', 's27', 's28', 's29', 's30', 's31', 's32', 's33'], 'vuong-lam-15t-ao-xam': ['s52', 's53', 's54', 's55', 's56']}

@@ -468,8 +468,8 @@ export const BOICANH = {
     const m = M(); const s = k.scene; const N = 88;
     for (let i = 0; i < N; i++) { const x = i * 0.5, y = i * 0.2; box(s, 0.52, 0.22 + y, 2.2, m.da, [x, (y + 0.2) / 2, 0], { outline: 0.01, cast: false }); }
     const vach = new THREE.Mesh(new THREE.PlaneGeometry(90, 40, 30, 12), toon(0x6a6458)); const P = vach.geometry.attributes.position;
-    for (let i = 0; i < P.count; i++) P.setZ(i, (hash(i, 1) - 0.5) * 1.4); vach.geometry.computeVertexNormals(); vach.position.set(22, 12, -1.6); vach.rotation.x = -0.15; s.add(vach);
-    for (let i = 0; i < 14; i++) { const x = hash(i, 4) * 44; const g = new THREE.Group(); g.position.set(x, x * 0.4 + 0.2, -1.4); g.scale.setScalar(0.8 + hash(i, 5)); s.add(g); mesh(new THREE.CylinderGeometry(0.1, 0.18, 1.8, 7), m.goToi, g, [0, 0.9, 0]); for (let q = 0; q < 3; q++) mesh(new THREE.ConeGeometry(1.0 - q * 0.25, 1.2, 8), m.laToi, g, [0, 1.6 + q * 0.7, 0], { outline: 0.02 }); }
+    for (let i = 0; i < P.count; i++) P.setZ(i, (hash(i, 1) - 0.5) * 0.5); vach.geometry.computeVertexNormals(); vach.position.set(22, 12, -2.4); vach.rotation.x = -0.15; s.add(vach);
+    // (đã bỏ 14 cây mọc trong vách: tán lơ lửng cạnh bậc đá, che máy quay)
     const r = rnd(8); const cl = []; for (let i = 0; i < 220; i++) cl.push([r() * 90 - 20, -6 + r() * 10 + r() * 6, 3 + r() * 40, 6 + r() * 10]);
     k.capNhat.push(t => { for (const [x, y, z, c] of cl) k.DUST.emit(V(x + Math.sin(t * 0.1 + z) * 2 + t * 0.3, y, z), c, k.gio === 'hoang-hon' ? [1, 0.7, 0.6] : k.gio === 'dem' ? [0.5, 0.55, 0.7] : [1, 1, 1], 0.5); });
     const top = new THREE.Group(); top.position.set(N * 0.5 + 6, N * 0.2, 0); s.add(top);
