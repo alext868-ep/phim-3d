@@ -52,7 +52,7 @@ for (const [i, h] of (S.hu || []).entries()) {
     const pts = h.duong; const dfn = t => { const p = duong(pts.map(q => [q[0], q[1], 0, q[2]]), t); const a = duong(pts.map(q => [q[0], q[3], 0, 0]), t); return { pos: p, huong: deg(a.x) }; };
     xe[h.ten || 'xe'] = xeNgua(k, k.scene, { ...h, duong: dfn });
   }
-  else if (h.loai === 'nguoi') { const mau = [0x6a5a48, 0x4a5a6a, 0x7a4a3a, 0x5a6a4a, 0x8a7a5a, 0x5a5048]; (h.vi || []).forEach((q, j) => nguoiDon(k.scene, [q[0], 0, q[1]], mau[(j * 7 + 3) % mau.length], 1, deg(q[2] ?? h.huong ?? 0), { uuTien: 1 })); }
+  else if (h.loai === 'nguoi') { const mau = [0x6a5a48, 0x4a5a6a, 0x7a4a3a, 0x5a6a4a, 0x8a7a5a, 0x5a5048]; (h.vi || []).forEach((q, j) => nguoiDon(k.scene, [q[0], q[3] ?? h.cao ?? 0, q[1]], mau[(j * 7 + 3) % mau.length], 1, deg(q[2] ?? h.huong ?? 0), { uuTien: 1 })); }
   else if (h.loai === 'dam-nguoi') { const mau = [0x6a5a48, 0x4a5a6a, 0x7a4a3a, 0x5a6a4a, 0x8a7a5a, 0x5a5048]; for (let j = 0; j < h.n; j++) { const a = hash(j, 1) * 6.283, r = Math.sqrt(hash(j, 2)) * (h.r || 2); nguoiDon(k.scene, [h.tam[0] + Math.cos(a) * r * (h.dx || 1), 0, h.tam[1] + Math.sin(a) * r * (h.dz || 1)], mau[j % mau.length], 1, deg((h.huong ?? 0) + (hash(j, 4) - 0.5) * 30), { uuTien: 1 }); } }
   else if (h.loai === 'duong-dat') { const A = V3(h.a), B = V3(h.b), L = A.distanceTo(B); const m = new THREE.Mesh(new THREE.BoxGeometry(L, 0.02, h.rong || 2.8), new THREE.MeshToonMaterial({ color: h.mau || 0xb8956a })); m.position.copy(A.clone().lerp(B, 0.5)); m.position.y += 0.02; m.rotation.y = -Math.atan2(B.z - A.z, B.x - A.x); m.receiveShadow = true; k.scene.add(m); }
   else if (h.loai === 'chum') chum(k.scene, h.vi, h.co || 1);
@@ -90,12 +90,12 @@ const ctx = { nv: NV, camera: k.camera, seed: (S.ma || 'x').length };
 // ---- quần chúng VRM: chọn ít chỗ trong khung hình (ít mà thật), nhuộm áo khác nhau, nhịp sống nhẹ ----
 {
   const chinh = Object.values(defs).map(d => { const a = (d.hd || [])[0] || {}; const v = a.vi || a.tu; if (a.ghe) return [a.ghe[0], a.ghe[2]]; return v ? [v[0], v.length > 2 && a.hd !== 'dung' ? v[2] : v[1]] : null; }).filter(Boolean);
-  const mays = []; for (const tq of [0, DAI * 0.5, DAI - 0.05]) { try { for (const [id, d] of Object.entries(defs)) { ctx.tt = tq; datTuThe(NV[id], tuThe(NV[id], d, tq, ctx)); } datMay(k.camera, S.may || [{ t: 0, vi: [0, 1.6, 6], nhin: [0, 1, 0] }], tq, ctx, DAI); k.camera.updateMatrixWorld(true); const f = new THREE.Frustum().setFromProjectionMatrix(new THREE.Matrix4().multiplyMatrices(k.camera.projectionMatrix, k.camera.matrixWorldInverse)); mays.push({ f, p: k.camera.position.clone() }); } catch { } }
+  const mays = []; const moc = (S.may || []).map(m => m.t || 0); for (const tq of [...new Set([0, DAI * 0.5, DAI - 0.05, ...moc.map(x => x + 0.05), ...moc.map((x, i) => (x + (moc[i + 1] ?? DAI)) / 2)])]) { /* xét mọi góc máy, không chỉ 3 thời điểm */ try { for (const [id, d] of Object.entries(defs)) { ctx.tt = tq; datTuThe(NV[id], tuThe(NV[id], d, tq, ctx)); } datMay(k.camera, S.may || [{ t: 0, vi: [0, 1.6, 6], nhin: [0, 1, 0] }], tq, ctx, DAI); k.camera.updateMatrixWorld(true); const f = new THREE.Frustum().setFromProjectionMatrix(new THREE.Matrix4().multiplyMatrices(k.camera.projectionMatrix, k.camera.matrixWorldInverse)); mays.push({ f, p: k.camera.position.clone() }); } catch { } }
   const HNP = /bai-khao-hach|hnp-khu|kiem-linh-cac|bac-da|dai-dien/.test(S.boicanh || '');
   const POOL = HNP ? ['dan-lang-1', 'de-tu-hnp', 'dan-lang-2', 'truong-ho', 'dan-lang-1', 'nu-quyen'] : ['dan-lang-1', 'dan-lang-2', 'nu-quyen', 'dan-lang-1', 'truong-ho', 'dan-lang-2'];
   const MAU = [[0.4, 0.55, 0.95], [0.95, 0.4, 0.32], [0.5, 0.85, 0.5], [1, 0.88, 0.55], [0.72, 0.58, 0.95], [0.75, 0.75, 0.75], [0.95, 0.65, 0.4]];
   const MAX = S.quan_chung ?? 6; const chon = [];
-  const ung = CHO_NGUOI.map((c, i) => { let best = 1e9; for (const m of mays) { const p = V(c.vi[0], 1.0, c.vi[2]); if (!m.f.containsPoint(p)) continue; best = Math.min(best, m.p.distanceTo(p)); } return { ...c, i, d: best - (c.uuTien ? 3 : 0) }; }).filter(c => c.d < 22).sort((a, b) => a.d - b.d);
+  const ung = CHO_NGUOI.map((c, i) => { let best = 1e9; for (const m of mays) { const p = V(c.vi[0], (c.vi[1] || 0) + 1.0, c.vi[2]); if (!m.f.containsPoint(p)) continue; best = Math.min(best, m.p.distanceTo(p)); } return { ...c, i, d: best - (c.uuTien ? 3 : 0) }; }).filter(c => c.d < 22).sort((a, b) => a.d - b.d);
   for (const c of ung) { if (chon.length >= MAX) break; if (KT.trongVat(c.vi[0], c.vi[2], 0.3)) continue; if (chinh.some(q => Math.hypot(q[0] - c.vi[0], q[1] - c.vi[2]) < 0.75)) continue; if (chon.some(q => Math.hypot(q.vi[0] - c.vi[0], q.vi[2] - c.vi[2]) < 0.7)) continue; chon.push(c); }
   const ten = Object.keys(defs)[0];
   await Promise.all(chon.map(async (c, j) => {
@@ -214,8 +214,8 @@ window.renderFrame = (frame) => {
   // khung va chạm: S.hk.va = [[giây, mạnh], ...] → 2 khung trắng đen + rung + loé
   for (const [ti, m] of S.hk?.va || []) { const f0 = Math.round(ti * FPS); if (frame === f0) o.impact = 1; else if (frame === f0 + 1) o.impact = 2; if (tt >= ti) { o.shake = (o.shake || 0) + (m ?? 1) * 30 * Math.exp(-(tt - ti) * 8); o.flash = Math.max(o.flash || 0, (m ?? 1) * 0.5 * Math.exp(-(tt - ti - 2 / FPS) * 9) * (tt > ti + 1.5 / FPS ? 1 : 0)); } }
   o.ghost = (S.hk?.tan_anh || []).some(([a, b]) => tt >= a && tt <= b);
-  o.sub = []; for (const l of LINES) { if (!l.text) continue; const D = l.dur || 2; if (tt < l.at || tt > l.at + D + 0.25) continue; const ps = chiaPhuDe(l.text); const tong = ps.reduce((a, x) => a + x.length, 0);
-    let c0 = 0; for (let i = 0; i < ps.length; i++) { const a = l.at + D * c0 / tong; c0 += ps[i].length; const b = i === ps.length - 1 ? l.at + D + 0.25 : l.at + D * c0 / tong; if (tt >= a && tt < b) o.sub.push({ text: ps[i], nghi: l.nghi, mau: l.vai === 'dan' ? '#ffe9c0' : null, a: clamp((tt - a) / 0.1) * (i === ps.length - 1 ? clamp((b - tt) / 0.15) : 1) }); } }
+  o.sub = []; for (const l of LINES) { if (!l.text) continue; const D = l.dur || 2, het = Math.min(l.at + D + 0.25, ...LINES.filter(x => x.text && x.at > l.at).map(x => x.at)); /* câu sau tới thì câu trước nhường chỗ, không đè chữ */ if (tt < l.at || tt > het) continue; const ps = chiaPhuDe(l.text); const tong = ps.reduce((a, x) => a + x.length, 0);
+    let c0 = 0; for (let i = 0; i < ps.length; i++) { const a = l.at + D * c0 / tong; c0 += ps[i].length; const b = i === ps.length - 1 ? het : l.at + D * c0 / tong; if (tt >= a && tt < b) o.sub.push({ text: ps[i], nghi: l.nghi, mau: l.vai === 'dan' ? '#ffe9c0' : null, a: clamp((tt - a) / 0.1) * (i === ps.length - 1 ? clamp((b - tt) / 0.15) : 1) }); } }
   o.chu = []; for (const c of S.chu || []) if (tt >= c.tu && tt <= c.den) o.chu.push({ ...c, a: clamp((tt - c.tu) / 0.4) * clamp((c.den - tt) / 0.4) });
   hk.ve(o, frame, cut && frame > 0);
   return hk.out.toDataURL('image/jpeg', 0.92);

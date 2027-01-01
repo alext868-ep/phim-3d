@@ -36,3 +36,6 @@ def mac(S):
     s['s11b']['nv']['k2'] = dict(ma='thi-sinh-1', hd=[dict(hd='ngoi-bet', vi=[29.1, 0.3], cao=12.01, huong=200)], an=[[0, False], [7.0, True]], bieucam_co=dict(sad=0.9))
     s['s11b']['hu'].append(dict(loai='truong-hong', a=[29.2, 13.0, 0.5], b=[-10, 2, 10], tu=7.0, den=7.7, co=0.4))
     s['s11b']['may'] = [dict(t=0, vi=[25.6, 13.0, 4.6], nhin=[28.2, 11.8, 0.3], fov=40)]
+    for m in ('s26', 's27b'):  # hàng người đứng dưới chân núi (y=0) nên không ai thấy -> đưa lên sân đỉnh
+        for h in s[m]['hu']:
+            if h['loai'] == 'nguoi': h['cao'] = 17.6
