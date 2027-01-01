@@ -4,7 +4,7 @@ Cách làm mỗi nhân vật: VRoid Studio, theo tờ mẫu trong `nhan-vat/*.jp
 
 ## 🐢➡️🐇 RENDER 2 BƯỚC: NHÁP THẤP → DUYỆT → BẢN NÉT (chủ dự án yêu cầu 01/01/2027)
 1. Lần đầu mỗi tập/ mỗi lần sửa: render NHÁP 480p (`--w 854 --h 480`, hoặc 640x360 nếu cần nhanh hơn) → `xuat/tap-NN-nhap.mp4`, KHÔNG phóng lên 1080 khi ghép bản nháp. Review + tự sửa trên bản nháp (theo mục TỰ REVIEW).
-2. Chỉ khi bản nháp ổn (và chủ dự án không chê khi xem bản nháp trên Releases) mới render BẢN NÉT 1080p → `xuat/tap-NN.mp4` → upload Releases (--clobber).
+2. Mọi vòng review/ sửa lỗi (vòng 1, 2, 3…) đều dùng bản NHÁP nhẹ. Chỉ khi ĐÃ SỬA XONG HẾT lỗi (cả tập ổn) mới render BẢN NÉT 1080p một lần cuối → `xuat/tap-NN.mp4` → upload Releases (--clobber).
 3. Cache khung/ clip shot phải tách theo độ phân giải (vd thư mục ra-854x480/ và ra-1920x1080/) để bản nháp không lẫn bản nét; sửa dung_tap.mjs nếu cần (pull trước, push ngay sau). Upload cả bản nháp lên Releases để chủ dự án xem nhanh.
 
 ## 🧹 GỌN NHẸ DUNG LƯỢNG (chủ dự án chốt 01/01/2027)
