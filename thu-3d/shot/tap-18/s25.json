@@ -1,0 +1,55 @@
+{
+ "dai": 3.6,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "nv": {
+  "tc": {
+   "ma": "truong-cuong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      0.6
+     ],
+     "huong": -100,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.5,
+      0.0
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "tc",
+   "vl"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "tc",
+   "text": "Ngươi tên gì? Sao đến tầng một cũng chưa tới? Sư phụ ngươi là ai?",
+   "at": 0.2,
+   "nv": "tc"
+  }
+ ],
+ "ma": "s25"
+}

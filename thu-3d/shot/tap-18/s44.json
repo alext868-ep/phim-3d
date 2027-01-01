@@ -1,0 +1,109 @@
+{
+ "dai": 5.0,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7.6,
+      -2.9
+     ],
+     "huong": -90,
+     "tay": "buong",
+     "cao": 6.0
+    },
+    {
+     "hd": "dung-kiem",
+     "t0": 0.8,
+     "duong": [
+      [
+       0.8,
+       7.6,
+       6.0,
+       -2.9
+      ],
+      [
+       1.6,
+       7.0,
+       6.3,
+       -2.9
+      ],
+      [
+       4.6,
+       2.0,
+       0.0,
+       -1.5
+      ],
+      [
+       5.0,
+       2.0,
+       0.0,
+       -1.5
+      ]
+     ],
+     "lech": -90
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "song-khi",
+   "vi": [
+    7.6,
+    6.0,
+    -2.9
+   ],
+   "huong": [
+    -1,
+    0,
+    0
+   ],
+   "tu": 0.8,
+   "co": 0.3
+  }
+ ],
+ "cham": [
+  [
+   1.0,
+   4.0,
+   0.55
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3.0,
+    2.2,
+    3.0
+   ],
+   "nhin": [
+    6.5,
+    5.5,
+    -2.9
+   ],
+   "fov": 48,
+   "den": {
+    "nhin": [
+     2.5,
+     1.0,
+     -1.5
+    ]
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Dẫn lực thuật — mười ba năm trong mộng cảnh, đã tới mức lô hoả thuần thanh. Dùng nó nâng chính mình bay lên — ai luyện đủ cũng làm được, nhưng chậm, tăng tốc là mất kiểm soát. Có ai rảnh bỏ mười mấy năm luyện một phép cơ bản?",
+   "at": 0.8
+  }
+ ],
+ "ma": "s44"
+}

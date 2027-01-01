@@ -1,0 +1,93 @@
+{
+ "dai": 4.6,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {
+  "cua": 1
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      -1.2
+     ],
+     "cao": 0.45,
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1,
+    "angry": 0.4
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "soi-khi",
+   "nv": "vl",
+   "tu": 0,
+   "soi": 0.5,
+   "pha": 2.4,
+   "den": 4.6
+  }
+ ],
+ "cham": [
+  [
+   1.6,
+   3.4,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 40,
+    "xa": 1.3,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "loe": [
+   [
+    2.4,
+    0.4
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Từ tầng hai trở đi, tu luyện chậm hẳn. Sáu năm trong mộng trước, cậu tới cực hạn tầng hai — thử mấy lần là vào tầng ba.",
+   "at": 0.2
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "keng",
+    2.4,
+    0.3
+   ]
+  ]
+ },
+ "ma": "s37"
+}

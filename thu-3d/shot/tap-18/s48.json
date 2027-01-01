@@ -1,0 +1,94 @@
+{
+ "dai": 4.0,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -0.8,
+    -0.15,
+    -2.6
+   ],
+   "co": 0.8
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -1.8,
+    -0.15,
+    -2.0
+   ],
+   "co": 0.8
+  }
+ ],
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.8,
+      0.5,
+      -2.6
+     ],
+     "huong": 30,
+     "tay": "dui"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.6,
+    "happy": 0.4
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      -1.5
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vt",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vt",
+   "text": "Vương Lâm, hai năm trước ngươi khôn đấy — biết không địch nổi ta nên bỏ thi. Nhưng phế vật mãi mãi là phế vật. Cả đời ngươi không so được với Vương Trác ta — ta là tân nhân vương!",
+   "at": 0.2,
+   "nv": "vt"
+  }
+ ],
+ "ma": "s48"
+}

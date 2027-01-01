@@ -1,0 +1,100 @@
+{
+ "dai": 4.6,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "nv": {
+  "tc": {
+   "ma": "truong-cuong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      0.6
+     ],
+     "huong": -100,
+     "tay": "sau"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      2.0,
+      0.6
+     ],
+     "huong": -100,
+     "p": {
+      "handR": [
+       -0.5,
+       1.5,
+       0.3
+      ],
+      "fingR": "chi"
+     },
+     "t0": 2.6
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -2.5,
+    0.5
+   ],
+   "n": 40,
+   "r": 3,
+   "dx": 1.2,
+   "huong": 90
+  }
+ ],
+ "quan_chung": 12,
+ "quan_chung_mau": [
+  [
+   0.1,
+   0.1,
+   0.12
+  ],
+  [
+   0.95,
+   0.95,
+   0.97
+  ],
+  [
+   0.75,
+   0.18,
+   0.14
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tc",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.3,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tc",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tc",
+   "text": "Khẩu quyết dưới tầng bảy — chỗ ta đều có. Các ngươi tới tầng nào mà thiếu khẩu quyết thì tới tìm ta. Chỗ tu luyện: vách này — hang nào chưa bị đá bịt thì tuỳ ý chọn.",
+   "at": 0.2,
+   "nv": "tc"
+  }
+ ],
+ "ma": "s21"
+}

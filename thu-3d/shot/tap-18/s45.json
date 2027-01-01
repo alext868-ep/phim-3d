@@ -1,0 +1,100 @@
+{
+ "dai": 3.6,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -0.8,
+    -0.15,
+    -2.6
+   ],
+   "co": 0.8
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -1.8,
+    -0.15,
+    -2.0
+   ],
+   "co": 0.8
+  }
+ ],
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.8,
+      0.5,
+      -2.6
+     ],
+     "huong": 30,
+     "tay": "dui"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.6,
+    "angry": 0.3
+   }
+  },
+  "th2": {
+   "ma": "ton-hao",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -1.8,
+      0.5,
+      -2.0
+     ],
+     "huong": 45,
+     "tay": "dui"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3,
+    "angry": 0.4
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      -1.5
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "kieu": "ots",
+   "nv": "vl",
+   "doi": "vt"
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vt",
+   "text": "Đúng là mặt trời mọc đằng tây! Phế vật Vương Lâm cũng luyện được tầng một rồi — lần này tự xuống được vách, không cần người đưa nữa.",
+   "to": 1.1,
+   "at": 0.2,
+   "nv": "vt"
+  }
+ ],
+ "ma": "s45"
+}

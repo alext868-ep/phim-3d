@@ -1,0 +1,84 @@
+{
+ "dai": 4.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "to-linh-khi",
+   "nv": "vl",
+   "tu": 0,
+   "den": 4,
+   "tu_vung": [
+    -5,
+    5,
+    -5,
+    5
+   ],
+   "mau": [
+    0.75,
+    0.85,
+    1
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 1.6,
+    "cao": 0.2
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 38
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.3
+ },
+ "chu": [
+  {
+   "text": "Hai năm bên ngoài · gần mười ba năm trong mộng cảnh",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.8
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Trong núi không biết ngày tháng. Thoắt cái — hai năm. Tính cả mộng cảnh, cậu đã bế quan gần mười ba năm.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s35"
+}

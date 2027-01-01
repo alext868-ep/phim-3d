@@ -1,0 +1,54 @@
+{
+ "dai": 3.6,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7.6,
+      -2.9
+     ],
+     "huong": -90,
+     "tay": "buong",
+     "cao": 6.0
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -2,
+    1
+   ],
+   "n": 14,
+   "r": 3,
+   "huong": 90,
+   "hd": "quy"
+  }
+ ],
+ "quan_chung": 8,
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    7.9,
+    7.6,
+    -2.5
+   ],
+   "nhin": [
+    0,
+    0.5,
+    1.0
+   ],
+   "fov": 50
+  }
+ ],
+ "ma": "s42"
+}

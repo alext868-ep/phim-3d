@@ -1,0 +1,59 @@
+{
+ "dai": 4.0,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      -1.0
+     ],
+     "huong": -140,
+     "tay": "om-quyen"
+    }
+   ]
+  },
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.3,
+      -1.6
+     ],
+     "huong": 30,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "vl",
+   "tsh"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Trương sư huynh, đệ có một chuyện muốn thỉnh giáo. Ngưng Khí tầng một tới đỉnh rồi, sao đệ thử đột phá thế nào cũng không thành?",
+   "at": 0.2,
+   "nv": "vl"
+  },
+  {
+   "vai": "vl",
+   "text": "Hỏi lệch một tầng… nhưng chỗ vướng là như nhau.",
+   "nghi": true,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s55"
+}

@@ -1,0 +1,127 @@
+{
+ "dai": 4.0,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "nv": {
+  "tc": {
+   "ma": "truong-cuong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      0.6
+     ],
+     "huong": -100,
+     "tay": "sau"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      2.0,
+      0.6
+     ],
+     "huong": -100,
+     "p": {
+      "handR": [
+       -0.5,
+       1.2,
+       0.3
+      ],
+      "fingR": "palm"
+     },
+     "t0": 1.6
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.5,
+      0.0
+     ],
+     "huong": 80,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung-kiem",
+     "t0": 1.8,
+     "duong": [
+      [
+       1.8,
+       0.5,
+       0,
+       0.0
+      ],
+      [
+       3.6,
+       7.3,
+       6.0,
+       -2.9
+      ],
+      [
+       4.0,
+       7.3,
+       6.0,
+       -2.9
+      ]
+     ],
+     "lech": 90
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "song-khi",
+   "vi": [
+    0.5,
+    0,
+    0.0
+   ],
+   "huong": [
+    1,
+    0,
+    0
+   ],
+   "tu": 1.8
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4.5,
+    1.6,
+    5.0
+   ],
+   "nhin": [
+    3.0,
+    3.0,
+    -1.0
+   ],
+   "fov": 52
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tc",
+   "text": "Thôi — vách cao thế này, ngươi chưa tới tầng một, chắc không lên nổi. Ta đưa ngươi một đoạn!",
+   "at": 0.2,
+   "nv": "tc"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "gio-manh",
+    1.8,
+    0.4
+   ]
+  ]
+ },
+ "ma": "s28"
+}

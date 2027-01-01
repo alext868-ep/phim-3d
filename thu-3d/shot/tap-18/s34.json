@@ -1,0 +1,84 @@
+{
+ "dai": 3.4,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {
+  "cua": 1
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0,
+      0.45,
+      -1.2
+     ],
+     "huong": 0,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.05,
+       0.85,
+       0.32
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-so",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.02
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     1.6,
+     "nv:vl:tayP"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Chỉ thiếu mỗi nước. Tuyết thuỷ trong túi còn khá nhiều. Lúc nãy nghe trong thung có tiếng nước chảy — cẩn thận một chút, không khó.",
+   "nghi": true,
+   "at": 0.2,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s34"
+}

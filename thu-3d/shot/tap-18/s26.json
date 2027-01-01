@@ -1,0 +1,62 @@
+{
+ "dai": 3.4,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.5,
+      0.0
+     ],
+     "huong": 80,
+     "tay": "om-quyen",
+     "p": {
+      "spine": [
+       0.3,
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  "tc": {
+   "ma": "truong-cuong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      0.6
+     ],
+     "huong": -100,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "vl",
+   "tc"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Sư huynh, tại hạ Vương Lâm, gia sư là Tôn Đại Trụ. Chắc tại thiên tư kém — tới giờ vẫn chưa tới tầng một.",
+   "at": 0.2,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s26"
+}

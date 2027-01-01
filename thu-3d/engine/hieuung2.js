@@ -296,3 +296,19 @@ export function damBong(k, o) {
     L.sort((a, b) => Math.hypot(b.x - C.x, b.z - C.z) - Math.hypot(a.x - C.x, a.z - C.z)); // vẽ xa trước, gần sau → viền sáng người gần tách khỏi người xa
     for (const b of L) { b.dx = rung ? Math.sin(t * 22 + b.j) * 0.02 : 0; b.lean = chom ? 0.12 * Math.sin(Math.PI * clamp((t - o.chom[0]) / 0.6, 0, 1)) : 0; b.gio = chom && b.j % 2 === 0; veBong(k, b, t); } });
 }
+// ===== chương 35–36 =====
+// màn sáng trắng khổng lồ (chưởng môn "Khai!"): vòm trắng úp xuống trùm vùng o.vi bán kính o.r từ o.tu (bung trong 0.6s); o.khu: gợn sóng lấp loá rồi biến mất
+export function manSang(k, o) {
+  const C = V3(o.vi), R = o.r ?? 5; const mat = new THREE.MeshBasicMaterial({ color: 0xfff8ec, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide });
+  const vom = new THREE.Mesh(new THREE.SphereGeometry(1, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2), mat); vom.position.copy(C); vom.visible = false; k.scene.add(vom);
+  k.capNhat.push(t => { const d = t - (o.tu ?? 0); if (d < 0) { vom.visible = false; return; } const u = clamp(d / 0.6, 0, 1); const khu = o.khu != null ? clamp((t - o.khu) / 0.8, 0, 1) : 0; vom.visible = khu < 1;
+    vom.scale.setScalar(R * (0.2 + 0.8 * u) * (1 + khu * 0.15)); mat.opacity = (0.35 + 0.1 * Math.sin(t * 9)) * (1 - khu) * u;
+    for (let i = 0; i < 80; i++) { const a = hash(i, 1) * 6.283, e = hash(i, 2) * 1.5; const p = C.clone().add(V(Math.cos(a) * Math.cos(e) * R * u, Math.sin(e) * R * u, Math.sin(a) * Math.cos(e) * R * u)); k.FX.emit(p, 0.12, [1, 0.97, 0.9], 0.6 * (1 - khu)); }
+    if (o.xoay) for (let i = 0; i < 120; i++) { const vong = i % 4, a = i / 30 * 6.283 + t * (0.8 + vong * 0.3) * (vong % 2 ? -1 : 1), r = R * (0.25 + vong * 0.18) * u; k.FX.emit(C.clone().add(V(Math.cos(a) * r, R * 0.75 * u - vong * 0.15, Math.sin(a) * r)), 0.09, [1, 0.82, 0.3], 0.85 * (1 - khu)); } }); // o.xoay: ký hiệu vàng ghép thành vòng xoáy
+}
+// lực cản vô hình (bình cảnh): tấm màn sương xám gợn như mặt nước hiện trước ngực người niệm quyết, đẩy linh khí dội lại: o {nv, tu, den}
+export function manChan(k, ctx, o) {
+  k.capNhat.push(t => { if (!trong(t, o)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const C = nv.diem('hong').add(V(0, 0.1, 0)); const d = t - (o.tu ?? 0); const a = Math.min(1, d / 0.5);
+    for (let i = 0; i < 70; i++) { const an = hash(i, 1) * 6.283, r = 0.1 + hash(i, 2) * 0.35; const gon = Math.sin(r * 30 - t * 8) * 0.02; k.FX.emit(C.clone().add(V(Math.cos(an) * r, Math.sin(an) * r * 0.8 + gon, 0.06 + gon)), 0.035, [0.75, 0.75, 0.78], 0.5 * a); }
+    for (let i = 0; i < 20; i++) { const ph = (t * 1.5 + hash(i, 3)) % 1; const an = hash(i, 4) * 6.283; k.FX.emit(C.clone().add(V(Math.cos(an) * 0.08 * (1 + ph * 3), Math.sin(an) * 0.08 * (1 + ph * 3), 0)), 0.03, [0.5, 0.75, 1], 0.6 * (1 - ph)); } });
+}

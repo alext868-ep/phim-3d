@@ -1,0 +1,99 @@
+{
+ "dai": 4.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {
+  "cua": 1
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0,
+      0.45,
+      -1.2
+     ],
+     "huong": 0,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.1,
+       0.9,
+       0.35
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "ho-lo-kho",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.02
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl:tayP"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "suong",
+   "vi": [
+    0,
+    0.95,
+    -0.85
+   ],
+   "tu": 0.8
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "tayP",
+    "goc": -30,
+    "xa": 0.6,
+    "cao": 0.15
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "tayP",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Hồ lô sương cuối cùng… bao năm rồi — linh khí trong này chắc đã tới mức đáng sợ. Lần trước uống một ngụm suýt chết. Đợi tu vi cao hơn rồi hãy dùng.",
+   "nghi": true,
+   "at": 0.5,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s40"
+}

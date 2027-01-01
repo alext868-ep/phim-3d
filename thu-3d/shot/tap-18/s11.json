@@ -1,0 +1,173 @@
+{
+ "dai": 4.6,
+ "boicanh": "dai-dien",
+ "gio": "sang",
+ "nv": {
+  "cm": {
+   "ma": "chuong-mon",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.1,
+      0.9,
+      -3.8
+     ],
+     "huong": 0,
+     "tay": "dui"
+    },
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.1,
+      0.9,
+      -3.8
+     ],
+     "huong": 0,
+     "tay": "dui",
+     "t0": 0.4,
+     "p": {
+      "handR": [
+       -0.6,
+       1.5,
+       0.4
+      ],
+      "fingR": "palm"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.2
+   },
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.3,
+      4.2
+     ]
+    ]
+   ]
+  },
+  "ma": {
+   "ma": "ma-truong-lao",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.4,
+      0.5,
+      -2.2
+     ],
+     "huong": -15,
+     "tay": "dui"
+    }
+   ]
+  },
+  "tlg": {
+   "ma": "cam-bao-lao",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -3.2,
+      0.5,
+      -1.2
+     ],
+     "huong": 35,
+     "tay": "dui"
+    }
+   ]
+  },
+  "vt": {
+   "ma": "vuong-trac-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      2.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.8,
+    "surprised": 0.3
+   }
+  },
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.8,
+      2.0
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    0,
+    2.6
+   ],
+   "n": 44,
+   "r": 2.4,
+   "dx": 2.2,
+   "dz": 0.7,
+   "huong": 180
+  }
+ ],
+ "quan_chung": 12,
+ "quan_chung_mau": [
+  [
+   0.1,
+   0.1,
+   0.12
+  ],
+  [
+   0.95,
+   0.95,
+   0.97
+  ],
+  [
+   0.75,
+   0.18,
+   0.14
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.8,
+    1.6,
+    0.6
+   ],
+   "nhin": [
+    0.0,
+    1.4,
+    3.0
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "gia",
+   "text": "Ta mong bốn năm sau, trong các ngươi sẽ có người khoác áo tím. Áo tím — là hạch tâm đệ tử của Hằng Nhạc, xa hơn nội môn nhiều. Lợi hại thế nào — các ngươi tự ngẫm.",
+   "at": 0.2,
+   "nv": "cm"
+  }
+ ],
+ "ma": "s11"
+}

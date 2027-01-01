@@ -1,0 +1,86 @@
+{
+ "dai": 6.0,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "nv": {
+  "tc": {
+   "ma": "truong-cuong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      0.6
+     ],
+     "huong": -100,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.3
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -2.5,
+    0.5
+   ],
+   "n": 40,
+   "r": 3,
+   "dx": 1.2,
+   "huong": 90
+  }
+ ],
+ "quan_chung": 12,
+ "quan_chung_mau": [
+  [
+   0.1,
+   0.1,
+   0.12
+  ],
+  [
+   0.95,
+   0.95,
+   0.97
+  ],
+  [
+   0.75,
+   0.18,
+   0.14
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tc",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tc",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tc",
+   "text": "Các sư đệ — đây là hậu sơn của Hằng Nhạc. Không thật nằm sau núi Hằng Nhạc — mà là nơi mấy vị thuỷ tổ Nguyên Anh năm trăm năm trước hợp sức bày ra, dành riêng cho nội môn tu luyện. Kẻ nào lơ là, đừng trách sư huynh ném ra khỏi hậu sơn!",
+   "at": 0.2,
+   "nv": "tc"
+  }
+ ],
+ "ma": "s19"
+}

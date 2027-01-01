@@ -1,0 +1,123 @@
+{
+ "dai": 3.6,
+ "boicanh": "dai-dien",
+ "gio": "sang",
+ "nv": {
+  "cm": {
+   "ma": "chuong-mon",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.1,
+      0.9,
+      -3.8
+     ],
+     "huong": 0,
+     "tay": "dui"
+    },
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.1,
+      0.9,
+      -3.8
+     ],
+     "huong": 0,
+     "tay": "dui",
+     "t0": 0.4,
+     "p": {
+      "handR": [
+       -0.6,
+       1.5,
+       0.4
+      ],
+      "fingR": "palm"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.2
+   },
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.3,
+      4.2
+     ]
+    ]
+   ]
+  },
+  "ma": {
+   "ma": "ma-truong-lao",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.4,
+      0.5,
+      -2.2
+     ],
+     "huong": -15,
+     "tay": "dui"
+    }
+   ]
+  },
+  "tlg": {
+   "ma": "cam-bao-lao",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -3.2,
+      0.5,
+      -1.2
+     ],
+     "huong": 35,
+     "tay": "dui"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "cm",
+    "bo": "dau",
+    "goc": -10,
+    "xa": 1.2,
+    "cao": -0.15
+   },
+   "nhin": {
+    "nv": "cm",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "chu": [
+  {
+   "text": "Chưởng môn Hằng Nhạc — Hoàng Long chân nhân",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.4
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "gia",
+   "text": "Tôn sư đệ — đây là đệ tử của ngươi?",
+   "at": 0.5,
+   "nv": "cm"
+  }
+ ],
+ "ma": "s04"
+}

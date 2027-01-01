@@ -1,0 +1,124 @@
+{
+ "dai": 4.0,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -0.8,
+    -0.15,
+    -2.6
+   ],
+   "co": 0.8
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -1.8,
+    -0.15,
+    -2.0
+   ],
+   "co": 0.8
+  }
+ ],
+ "nv": {
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.3,
+      -1.6
+     ],
+     "huong": -60,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.4
+   }
+  },
+  "vt": {
+   "ma": "vuong-trac-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.8,
+      0.5,
+      -2.6
+     ],
+     "huong": 30,
+     "tay": "dui"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  },
+  "th2": {
+   "ma": "ton-hao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.5,
+      -1.9
+     ],
+     "huong": 60,
+     "tay": "buong"
+    },
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -1.8,
+      0.5,
+      -2.0
+     ],
+     "huong": 45,
+     "tay": "dui",
+     "t0": 3.0
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.6,
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tsh",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tsh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Vương Trác, Tôn Hạo — không lo tu luyện, lại ở đây bắt nạt một sư đệ mới lên tầng một — hay lắm à?",
+   "at": 0.2,
+   "nv": "tsh"
+  }
+ ],
+ "ma": "s53"
+}

@@ -1,0 +1,144 @@
+{
+ "dai": 5.6,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.2,
+      0.2
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      8,
+      10,
+      0
+     ]
+    ]
+   ]
+  },
+  "vt": {
+   "ma": "vuong-trac-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.2,
+      1.4
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ]
+  },
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.0,
+      -1.0
+     ],
+     "huong": 80,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -2.5,
+    0.5
+   ],
+   "n": 40,
+   "r": 3,
+   "dx": 1.2,
+   "huong": 90
+  }
+ ],
+ "quan_chung": 12,
+ "quan_chung_mau": [
+  [
+   0.1,
+   0.1,
+   0.12
+  ],
+  [
+   0.95,
+   0.95,
+   0.97
+  ],
+  [
+   0.75,
+   0.18,
+   0.14
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -8,
+    1.6,
+    3.5
+   ],
+   "nhin": [
+    0,
+    2.0,
+    0
+   ],
+   "fov": 54,
+   "den": {
+    "nhin": [
+     6,
+     12,
+     -2
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.6
+ },
+ "chu": [
+  {
+   "text": "Hậu sơn Hằng Nhạc",
+   "kieu": "goc",
+   "tu": 0.4,
+   "den": 5.4
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Một thung lũng linh khí đậm hơn bên ngoài rất nhiều. Không một ngọn cỏ — chỉ có một vách đá khổng lồ, chi chít hang như tổ ong.",
+   "at": 0.6
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "suoi",
+    0.15
+   ],
+   [
+    "gio",
+    0.15
+   ]
+  ]
+ },
+ "ma": "s16"
+}

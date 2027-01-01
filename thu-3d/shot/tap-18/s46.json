@@ -1,0 +1,102 @@
+{
+ "dai": 4.0,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -0.8,
+    -0.15,
+    -2.6
+   ],
+   "co": 0.8
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -1.8,
+    -0.15,
+    -2.0
+   ],
+   "co": 0.8
+  }
+ ],
+ "nv": {
+  "th2": {
+   "ma": "ton-hao",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -1.8,
+      0.5,
+      -2.0
+     ],
+     "huong": 45,
+     "tay": "khoanh"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3,
+    "angry": 0.4
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      -1.5
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "th2",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "th2",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "chu": [
+  {
+   "text": "Tôn Hạo — nội môn áo trắng",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "kd3",
+   "text": "Vương Lâm, ngươi vốn không nên tới đây. Ở Tạp Vụ Xứ lẫn với đám ký danh, còn thấy mình cao sang. Ở đây — ngươi là kẻ kém nhất.",
+   "at": 0.3,
+   "nv": "th2"
+  }
+ ],
+ "ma": "s46"
+}

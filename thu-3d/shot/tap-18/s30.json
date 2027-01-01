@@ -1,0 +1,73 @@
+{
+ "dai": 3.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {
+  "cua": 0
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      0,
+      1.5
+     ],
+     "den": [
+      0,
+      0.6
+     ],
+     "t0": 0,
+     "t1": 1.0
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0.6
+     ],
+     "huong": 180,
+     "tay": "buong",
+     "t0": 1.0
+    }
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     1.0,
+     {
+      "angry": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.3,
+    1.5,
+    -0.8
+   ],
+   "nhin": [
+    0,
+    1.45,
+    0.6
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Nếu không có chuyện hôm đó — ta đã tưởng nhị sư huynh là người hiền hoà. Đáng tiếc… bộ mặt thật của hắn, ta đã thấy rồi. Chút ơn nhỏ này — không đáng để tâm.",
+   "nghi": true,
+   "at": 1.0,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s30"
+}

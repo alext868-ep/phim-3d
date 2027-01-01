@@ -1,0 +1,92 @@
+{
+ "dai": 4.6,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {
+  "cua": 1
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      -1.2
+     ],
+     "cao": 0.45,
+     "huong": 0
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "blink": 1
+     }
+    ],
+    [
+     0.6,
+     {
+      "blink": 0,
+      "angry": 0.4,
+      "surprised": 0.2
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "to-linh-khi",
+   "nv": "vl",
+   "tu": 0,
+   "den": 4.6,
+   "tu_vung": [
+    -1,
+    1,
+    -2,
+    -0.5
+   ],
+   "mau": [
+    0.6,
+    0.8,
+    1
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.85,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Lạ… Tầng một, tầng hai — tới cực hạn là không tăng nữa. Tầng ba này như không có giới hạn: tới đỉnh rồi, thổ nạp vẫn tăng. Nếu không phải vẫn cảm thấy mình ở tầng ba — ta đã tưởng mình qua tầng bốn rồi.",
+   "nghi": true,
+   "at": 0.6,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s39"
+}

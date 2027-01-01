@@ -1,0 +1,101 @@
+{
+ "dai": 5.6,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1,
+    "angry": 0.7
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "soi-khi",
+   "nv": "vl",
+   "tu": 0,
+   "soi": 0.5,
+   "tat": 3.8,
+   "den": 5.6
+  },
+  {
+   "loai": "man-chan",
+   "nv": "vl",
+   "tu": 2.0,
+   "den": 4.4
+  }
+ ],
+ "cham": [
+  [
+   1.2,
+   4.6,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 35,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    3.0,
+    0.2
+   ]
+  ]
+ },
+ "am": {
+  "sfx": [
+   [
+    "no",
+    3.0,
+    0.3
+   ],
+   [
+    "chuong-cao",
+    3.0,
+    0.2,
+    1.0
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Nhưng bảy năm sau đó, dù tới đỉnh tầng ba — thế nào cũng không mở được tầng bốn. Không phải thiếu linh khí… mà như có một sức mạnh kỳ lạ luôn chặn cậu ở phút chót.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s38"
+}

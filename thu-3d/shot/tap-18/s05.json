@@ -1,0 +1,109 @@
+{
+ "dai": 3.6,
+ "boicanh": "dai-dien",
+ "gio": "sang",
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.6,
+      4.2
+     ],
+     "huong": 180,
+     "tay": "om-quyen",
+     "p": {
+      "spine": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.6,
+    "sad": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.3,
+      4.4
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    0,
+    2.6
+   ],
+   "n": 44,
+   "r": 2.4,
+   "dx": 2.2,
+   "dz": 0.7,
+   "huong": 180
+  }
+ ],
+ "quan_chung": 12,
+ "quan_chung_mau": [
+  [
+   0.1,
+   0.1,
+   0.12
+  ],
+  [
+   0.95,
+   0.95,
+   0.97
+  ],
+  [
+   0.75,
+   0.18,
+   0.14
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "text": "Chưởng môn sư huynh, thằng nhóc này chính là đồ đệ Vương Lâm của đệ. Nó vào môn muộn, không biết năm tiếng chuông nghĩa là gì.",
+   "at": 0.2,
+   "nv": "ton"
+  }
+ ],
+ "ma": "s05"
+}

@@ -1,0 +1,67 @@
+{
+ "dai": 3.0,
+ "boicanh": "dai-dien",
+ "gio": "sang",
+ "nv": {
+  "tlg": {
+   "ma": "cam-bao-lao",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -3.2,
+      0.5,
+      -1.2
+     ],
+     "huong": 35,
+     "tay": "dui"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 1,
+    "aa": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tlg",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tlg",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "gia",
+   "text": "Sư huynh nói sai rồi — Tôn sư đệ năm xưa dù sao cũng thiên tư đạt chuẩn, hơn đồ đệ hắn nhiều!",
+   "at": 0.2,
+   "nv": "tlg"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "cuoi-xa",
+    1.6,
+    0.3,
+    1.2
+   ]
+  ]
+ },
+ "ma": "s07"
+}

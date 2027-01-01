@@ -1,0 +1,105 @@
+{
+ "dai": 3.6,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -0.8,
+    -0.15,
+    -2.6
+   ],
+   "co": 0.8
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -1.8,
+    -0.15,
+    -2.0
+   ],
+   "co": 0.8
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "th2",
+   "tu": 0.6,
+   "den": 3.6,
+   "mau": "trang",
+   "manh": 0.5
+  }
+ ],
+ "nv": {
+  "th2": {
+   "ma": "ton-hao",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -1.8,
+      0.5,
+      -2.0
+     ],
+     "huong": 45,
+     "tay": "dui"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.5,
+      -1.9
+     ],
+     "huong": 60,
+     "p": {
+      "handR": [
+       -0.15,
+       1.1,
+       0.35
+      ],
+      "fingR": "fist"
+     },
+     "t0": 0.5
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.9
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "co": 1.03,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      -1.5
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "th2",
+   "vl"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "kd3",
+   "text": "Gì? Muốn đánh à? Nhị sư huynh nói rồi — ở hậu sơn, nội môn được đánh nhau. Không biết điều thì đừng trách sư huynh dạy cho một bài!",
+   "to": 1.1,
+   "at": 0.6,
+   "nv": "th2"
+  }
+ ],
+ "ma": "s51"
+}
