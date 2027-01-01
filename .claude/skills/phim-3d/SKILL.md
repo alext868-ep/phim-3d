@@ -26,6 +26,7 @@ description: Quy trình DUY NHẤT làm phim Tiên Nghịch 3D toon (three.js + 
 3. **Làm đến đâu dựng đến đó**: cảnh cần gì mới làm; tái dùng code/hành động/hiệu ứng đã có trước khi viết mới. Hướng đối tượng: NhanVat / HanhDong / BoiCanh / MayQuay / HieuUng dùng lại được; sửa cảnh = sửa mô tả cảnh, không viết lại code.
 4. **Thử nhỏ trước**: 1 shot / vài khung (`--only`) → tự xem ảnh khung → rồi mới render dài. Không gửi chủ dự án thứ chưa tự xem.
 5. **Miễn phí 100%**: không tiêu tiền, không đăng ký tài khoản (không Mixamo). Tư liệu tải về chỉ nhận giấy phép cho thương mại (CC0/CC-BY/VRM cho phép), trích giấy phép vào `GIAY-PHEP.md`; tệp tải để trong `tai-ve/`, không chạy script lạ.
+5a. **Render 2 bước** (Mac): nháp 480p (`--w 854 --h 480`) → review/sửa/duyệt → mới render 1080p bản nét. Cache shot tách theo độ phân giải.
 5b. **Gọn nhẹ**: video thành phẩm → GitHub Releases tag `phim-moi-nhat` (`gh release upload ... --clobber`), KHÔNG commit mp4; `.vroid` chỉ ở Mac; `.vrm` texture 1024; bản mới thay bản cũ thì xoá bản cũ (giọng, shot, ảnh thử, khung render). Không để rác.
 6. **Không commit**: `tool-gemini/ho-so-chrome/` (phiên đăng nhập), token/khoá, `node_modules/`, thư mục khung render, log. Thành phẩm `.mp4`, `.vrm`, mã nguồn, tài liệu thì commit.
 7. **Xong việc**: `git add -A && git commit -m "<việc>" && git push` (nếu máy đã đăng nhập gh), rồi gửi kết quả: `node C:\Users\Administrator\claude-tele-2\send-doc.mjs "<chú thích>" <tệp>`.
