@@ -1,0 +1,17 @@
+VIỆC TIẾP (sau bản thử 10 giây đời thường): BẢN THỬ 10 GIÂY ĐÁNH NHAU kiểu anime tiên hiệp, dùng lại dựng 3D toon đã làm trong thu-3d\.
+
+Đích: thu-3d\thu-danh-nhau-10s.mp4 (~10 giây, 16:9). Hai nhân vật (model VRM đã dùng + 1 model khác có giấy phép rõ, hoặc cùng model đổi màu tóc/áo cho khác hẳn: một áo xám = Vương Lâm, một áo trắng = Vương Trác). Bối cảnh: sân đá/quảng trường làng chiều tà hoặc đêm đèn lồng.
+
+PHONG CÁCH TIÊN HIỆP (chủ dự án nhấn mạnh — không phải đấm đá võ thuật thường): đánh bằng pháp thuật/linh lực — bấm pháp quyết (tay kết ấn), phi kiếm bay lượn điều khiển bằng hai ngón tay, kiếm khí/kiếm quang, linh lực toả hào quang màu (lam cho Vương Lâm, vàng trắng cho Vương Trác), bùa chú cháy sáng, vòng pháp trận xoay dưới chân, lơ lửng đạp không, thân pháp tàn ảnh (để lại bóng mờ), sóng linh lực va nhau nổ tung, áo tóc bay phần phật vì linh áp. Sửa nhịp dưới đây theo tinh thần đó (ví dụ bước 2–3 là phi kiếm va nhau giữa không trung + kiếm quang, bước 4 là pháp trận + tụ linh, bước 5 là đại chiêu).
+
+Nhịp gợi ý (tự quyết theo con mắt đạo diễn — học cách anime dựng cảnh đánh: tư thế chốt rõ, chuẩn bị → ra đòn nhanh → dư âm, khung va chạm, cắt nhanh 0.5–1.5s/shot, góc máy đổi mạnh):
+1. 0–1.5s: hai người đối mặt, gió thổi áo/tóc, lá bay; cận mắt.
+2. 1.5–3s: Vương Trác lao tới (vệt tốc độ), chém/đấm; Vương Lâm né nghiêng, góc thấp.
+3. 3–5s: trao đổi 2–3 đòn nhanh, mỗi va chạm có khung trắng/loé sáng + rung màn hình + tia lửa/bụi.
+4. 5–7.5s: Vương Lâm thủ thế, tụ linh lực (hào quang lam quanh tay, hạt sáng hút vào), slow-motion ngắn.
+5. 7.5–9s: tung chưởng — sóng chấn động/ kiếm khí lam, Vương Trác bị đẩy lùi trượt trên nền, bụi tung.
+6. 9–10s: giữ hình Vương Lâm đứng thẳng, bụi lắng, cắt đen.
+Hiệu ứng: dùng tool-dung\hieu_ung\ (phiên phim-hieu-ung) nếu hợp, hoặc hiệu ứng 3D/2D tự viết (hạt, vệt, sóng, loé, speed lines, impact frame). Âm thanh: whoosh, va chạm, rung trầm, nhạc dồn — tự tạo bằng code/ ffmpeg hoặc CC0 có ghi nguồn. Không thoại (tối đa 1 tiếng hét ngắn).
+Động tác tự viết trên xương humanoid (hoặc VRMA/BVH miễn phí giấy phép rõ; không Mixamo). Nhân vật không xuyên nhau/ xuyên đất; ra đòn phải có lực (nghiêng người, chân trụ).
+Tự xem khung trích, sửa chỗ giả. Gửi chủ dự án qua send-doc.mjs.
+Báo cáo ngắn: video ra chưa, đánh giá thật, thời gian render, làm cảnh đánh dài hơn cần gì.

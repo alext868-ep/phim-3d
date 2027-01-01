@@ -1,0 +1,39 @@
+# Giấy phép tư liệu — bản thử 3D (thu-10s.mp4)
+
+## Nhân vật: Seed-san (VRM mẫu của VRM Consortium)
+- Tệp: `tai-ve/Seed-san.vrm`, tải ngày 01/01/2027 từ
+  https://github.com/vrm-c/vrm-specification/tree/master/samples/Seed-san (không cần đăng nhập).
+- README gốc (nguyên văn):
+  > ## License Information
+  > [VRM Public License 1.0](https://vrm.dev/en/licenses/1.0/index)
+  > Seed-san model by VirtualCast, Inc.
+- Thiết lập giấy phép nằm trong tệp VRM (meta, nguyên văn):
+  ```
+  "authors": ["VirtualCast, Inc."], "copyrightInformation": "VirtualCast, Inc.",
+  "licenseUrl": "https://vrm.dev/licenses/1.0/",
+  "avatarPermission": "everyone",
+  "commercialUsage": "corporation",
+  "creditNotation": "required",
+  "allowRedistribution": true,
+  "modification": "allowModificationRedistribution",
+  "allowExcessivelyViolentUsage": true, "allowPoliticalOrReligiousUsage": true,
+  "allowAntisocialOrHateUsage": true, "allowExcessivelySexualUsage": true
+  ```
+- Trích VRM Public License 1.0, Section 2(a)(1) (nguyên văn):
+  > Subject to the terms and conditions of this Public License, the Licensor hereby grants You a worldwide, royalty-free, non-sublicensable, non-exclusive, irrevocable license to make Model Use of the Licensed Work Data, and to perform any of the following acts that the Licensor specifies in the License Settings ... Redistribute the Licensed Work Data, in whole or in part; make Avatar Use of the Licensed Work Data; create or reproduce Adapted Work Data; Redistribute any Adapted Work Data ...
+
+  > "Model Use" means publicly transmitting, making available for transmission, or showing of a series of images obtained by Manipulating the 3D avatar pertaining to a specific VRM file for the purpose of having a third party view it, excluding Avatar Use.
+- Hiểu ngắn: được dùng làm video đăng công khai, **kể cả thương mại cho công ty** (`commercialUsage: corporation`), được sửa (đổi màu áo/tóc, ẩn tay máy robot, ba lô). **BẮT BUỘC ghi công**: ghi trong mô tả/cuối video: `Seed-san model by VirtualCast, Inc. (VRM Public License 1.0)`.
+- Đã sửa khi dựng (chỉ trong lúc chạy, không sửa tệp gốc): ẩn tay máy + ba lô + mặt robot, đổi áo trắng → xám nâu, tóc đen nhạt, găng xanh → nâu.
+
+## Phần khác
+- Bối cảnh (sân, bàn, ghế, hàng rào, nhà, bụi cây, đá, bụi nắng): tự dựng bằng code three.js.
+- Phông xa `nen.jpg`: cắt từ ảnh nhà `canh/tap01/c02.png` (ảnh AI tạo trước đó của dự án).
+- Thư viện: three.js (MIT), @pixiv/three-vrm (MIT), Playwright (Apache-2.0).
+- Tiếng động + nhạc: tự tạo bằng numpy (`am_3d.py`, dùng lại `dung/tap01/am_thanh.py`).
+- Giọng: edge-tts `vi-VN-NamMinhNeural` (+6% tốc độ, +14Hz) — dịch vụ đọc của Edge, không phải API thương mại chính thức; xem lại điều khoản Microsoft trước khi đăng kiếm tiền.
+
+## Bản thử đánh nhau (thu-danh-nhau-10s.mp4)
+- Hai nhân vật đều là Seed-san (VirtualCast, VRM Public License 1.0 — bắt buộc ghi công), đổi màu áo/tóc trong lúc chạy.
+- Bối cảnh, phi kiếm, pháp trận (chữ Hán vẽ bằng phông Microsoft YaHei có sẵn của Windows), hạt, khiên, kiếm khí: tự dựng bằng code (`danh.html`).
+- Âm thanh tự tạo bằng numpy (`am_danh.py`); tiếng hét "Phá!" bằng edge-tts.

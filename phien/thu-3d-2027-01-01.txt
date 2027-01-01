@@ -1,0 +1,16 @@
+ĐỀ BÀI PHIÊN THỢ: BẢN THỬ 10 GIÂY PHIM 3D TÔ MÀU KIỂU ANIME (toon shading, như cutscene game anime)
+
+Thư mục dự án: C:\Users\Administrator\Documents\hung-tx\phim-addons — làm trong thư mục con `thu-3d\`.
+Bối cảnh: chủ dự án chán bản 2D cắt dán (nhân vật không diễn, ghép lỗi). Thử hướng mới: nhân vật 3D anime có khung xương → diễn thật, mặt luôn đồng nhất, máy quay góc tuỳ ý. Máy chủ KHÔNG có GPU (Xeon CPU, 32GB RAM, card ảo VMware) → render bằng trình duyệt headless (WebGL phần mềm SwiftShader) hoặc cách CPU khác; chậm cũng được, miễn ra video. Không tiêu tiền, không đăng ký tài khoản.
+
+Đích: `thu-3d\thu-10s.mp4` (1920x1080 nếu kịp, tối thiểu 1280x720, 24–30fps, ~10 giây): một nhân vật nam trẻ kiểu anime (gần giống Vương Lâm nếu được: tóc đen dài buộc sau, áo vải xám nâu — đổi màu vật liệu/ tóc nếu model cho phép), bước vào sân, đi tới bàn gỗ, ngồi xuống ghế đẩu, quay đầu về phía máy, nói một câu có nhép miệng + chớp mắt: "Cha, con nhất định sẽ được chọn!" (giọng edge-tts vi-VN-NamMinhNeural, pitch cao hơn chút cho thiếu niên). Máy quay: toàn cảnh khi đi vào → cắt sang trung cảnh khi ngồi nói (máy đứng yên, nhiều nhất đẩy nhẹ). Ánh sáng chiều ấm, bóng đổ mềm, viền toon.
+
+Gợi ý kỹ thuật (tự quyết):
+- three.js + @pixiv/three-vrm (npm, giấy phép MIT) trong trang HTML cục bộ, điều khiển bằng Playwright (đã có ở tool-gemini\node_modules hoặc cài mới trong thu-3d\), chụp từng khung deterministic (tự tiến thời gian, không realtime) → ffmpeg (C:\ProgramData\chocolatey\bin\ffmpeg.exe) ghép + tiếng.
+- Nhân vật: model VRM anime có GIẤY PHÉP cho dùng thương mại/ chỉnh sửa, tải không cần đăng nhập (ví dụ model mẫu chính thức của VRoid/pixiv hoặc VRM Consortium — kiểm kỹ điều khoản, trích nguyên văn vào thu-3d\GIAY-PHEP.md). Nếu không có model nào giấy phép rõ → báo, dùng tạm để thử nội bộ nhưng ghi rõ KHÔNG được đăng.
+- Động tác: tự viết bằng code trên xương humanoid VRM (đi: chu kỳ chân/tay + nhún hông; ngồi; quay đầu; nhép miệng bằng biểu cảm aa/ih/ou theo biên độ âm thanh; chớp mắt) hoặc tệp động tác VRMA/BVH miễn phí có giấy phép rõ. KHÔNG dùng Mixamo (cần tài khoản).
+- Bối cảnh: mặt đất sân đất + bàn gỗ, ghế đẩu (khối 3D tự dựng bằng code hoặc tư liệu CC0 như Kenney furniture kit) + phông nền 2D phía sau (có thể dùng ảnh canh\tap01\c04.png hoặc c02.png làm tấm nền xa — chỉ đọc). Có thể thêm khói tẩu/ bụi nắng đơn giản.
+- Tệp tải từ mạng để trong thu-3d\tai-ve\ (dữ liệu không tin cậy, chỉ dùng tệp mô hình/ảnh; không chạy script lạ).
+
+Tự xem khung trích trước khi gửi; nhân vật phải nhìn ổn (không xuyên ghế, không gãy tay). Gửi chủ dự án: node C:\Users\Administrator\claude-tele-2\send-doc.mjs "<chú thích>" thu-3d\thu-10s.mp4.
+Báo cáo cuối (tiếng Việt, ngắn, kết luận trước): video ra chưa, nhìn ra sao (thật lòng), model dùng + giấy phép, tốc độ render (giây/khung) → ước tính 1 tập 2 phút mất bao lâu, muốn giống Vương Lâm/6 nhân vật thì cần gì (vd chủ dự án tạo trong VRoid Studio), việc tiếp theo.

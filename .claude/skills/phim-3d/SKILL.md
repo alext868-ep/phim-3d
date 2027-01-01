@@ -1,0 +1,30 @@
+---
+name: phim-3d
+description: Quy trình DUY NHẤT làm phim Tiên Nghịch 3D toon (three.js + VRM, render trình duyệt không GPU) trong phim-addons. Dùng cho mọi việc của dự án phim — viết cảnh, dựng nhân vật/bối cảnh/hành động/hiệu ứng tiên hiệp, render, ghép, đẩy git — và để giao việc cho phiên thợ không đi sai hướng.
+---
+
+# Phim Tiên Nghịch — quy trình 3D toon (hướng duy nhất, chốt 01/01/2027)
+
+## Hướng đã chốt — KHÔNG làm khác
+- Phim **3D tô màu kiểu anime (toon)**, như cutscene game anime: nhân vật VRM có khung xương → diễn thật (đi, ngồi, nói nhép miệng, chớp mắt, ra chiêu), máy quay 3D.
+- ĐÃ BỎ (đừng quay lại, đừng gợi ý lại): 2D ảnh tĩnh + lia máy (motion comic), 2D cắt dán con rối, vẽ từng cảnh bằng AI, dựng bằng ảnh Gemini. Lý do: chủ dự án xem và chán — "không có hành động, thà đọc tóm tắt".
+- Chủ dự án xem đoạn đánh nhau `thu-3d/thu-danh-nhau-10s.mp4` và thấy ỔN → đây là mốc chất lượng tối thiểu. Việc tiếp là chỉnh bối cảnh, ngữ cảnh, nhân vật cho đúng truyện.
+
+## Công cụ (trong `thu-3d/`)
+- `scene.html` (cảnh đời thường), `danh.html` (cảnh đánh nhau tiên hiệp): three.js + `@pixiv/three-vrm`. Thời gian tiến theo khung (deterministic), không realtime.
+- `render.mjs`: Playwright mở trang bằng Chrome headless + SwiftShader (máy chủ KHÔNG có GPU), chụp từng khung → thư mục khung (KHÔNG commit, đã .gitignore) → ffmpeg `C:\ProgramData\chocolatey\bin\ffmpeg.exe` ghép + âm thanh.
+  `node render.mjs --page danh.html --w 1920 --h 1080 --fps 24 --frames 240 --out khung-x` (`--only 0,60,130` để xem thử vài khung).
+- Âm thanh: `am_3d.py`, `am_danh.py` (tự tạo). Giọng: edge-tts (vi-VN-NamMinhNeural / vi-VN-HoaiMyNeural, chỉnh pitch/rate theo vai).
+- Nhân vật hiện có: `tai-ve/Seed-san.vrm` (VRM Public License 1.0, cho thương mại, **bắt buộc ghi công "Seed-san model by VirtualCast, Inc."** trong mô tả video — xem `GIAY-PHEP.md`). Nhân vật thật của phim (Vương Lâm, Cha, Mẹ, Chú Tư, Bác Cả, Vương Trác) sẽ do chủ dự án tạo bằng VRoid Studio → `.vrm` đặt vào `thu-3d/nhan-vat/`. Tờ mẫu 2D tham khảo ngoại hình: `nhan-vat/*.jpg`, mô tả `01-nhan-vat.md`.
+- Nội dung: `00-tom-tat-chuong.md`, `02-tap01-kich-ban.md` (mạch truyện + thoại đã duyệt), `SO-TAY-DAO-DIEN.md` (luật máy quay/dàn cảnh/diễn xuất — áp dụng cho 3D), `DAN-CANH-TAP01.md`, `02-tap01-kich-ban-ky-thuat.md` (viết cho 2D; lấy ý dàn cảnh/thoại, bỏ phần kỹ thuật 2D).
+
+## Luật làm việc
+1. **Máy quay mặc định đứng yên**; chỉ chuyển động khi có lý do. Đổi nhịp bằng cắt cỡ cảnh/góc, không zoom/lia vô nghĩa. Nhân vật luôn có nhịp sống (thở, chớp mắt), người nghe phải phản ứng.
+2. **Tiên hiệp đúng chất** khi đánh: pháp quyết, phi kiếm, kiếm quang, linh lực toả màu, pháp trận, đạp không, tàn ảnh, linh áp làm áo tóc bay — không đấm đá võ thường.
+3. **Làm đến đâu dựng đến đó**: cảnh cần gì mới làm; tái dùng code/hành động/hiệu ứng đã có trước khi viết mới. Hướng đối tượng: NhanVat / HanhDong / BoiCanh / MayQuay / HieuUng dùng lại được; sửa cảnh = sửa mô tả cảnh, không viết lại code.
+4. **Thử nhỏ trước**: 1 shot / vài khung (`--only`) → tự xem ảnh khung → rồi mới render dài. Không gửi chủ dự án thứ chưa tự xem.
+5. **Miễn phí 100%**: không tiêu tiền, không đăng ký tài khoản (không Mixamo). Tư liệu tải về chỉ nhận giấy phép cho thương mại (CC0/CC-BY/VRM cho phép), trích giấy phép vào `GIAY-PHEP.md`; tệp tải để trong `tai-ve/`, không chạy script lạ.
+6. **Không commit**: `tool-gemini/ho-so-chrome/` (phiên đăng nhập), token/khoá, `node_modules/`, thư mục khung render, log. Thành phẩm `.mp4`, `.vrm`, mã nguồn, tài liệu thì commit.
+7. **Xong việc**: `git add -A && git commit -m "<việc>" && git push` (nếu máy đã đăng nhập gh), rồi gửi kết quả: `node C:\Users\Administrator\claude-tele-2\send-doc.mjs "<chú thích>" <tệp>`.
+8. **Điều phối (phiên Telegram)**: không làm việc nặng; giao phiên thợ bằng `C:\Users\Administrator\claude-tele\chay-phien.ps1 -Name phim-<tên> ...`. Phiên đã có `.id` thì gọi thẳng lại (tự chờ lượt). SAU KHI GIAO PHẢI KIỂM có tiến trình `claude -p` chạy đề bài đó — không tin "queued". Mỗi đề bài phải trích dẫn skill này.
+9. Chủ dự án chỉ nêu VÍ DỤ; Claude chịu trách nhiệm nội dung và tự quyết chuyên môn. Chỉ hỏi khi đụng tiền, tài khoản, hoặc đổi hướng lớn.

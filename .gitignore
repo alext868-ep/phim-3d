@@ -1,0 +1,30 @@
+# BÍ MẬT — tuyệt đối không đưa lên git
+tool-gemini/ho-so-chrome/
+**/ho-so-chrome/
+.env
+*.env
+*.key
+*.pem
+*token*
+*secret*
+.git-credentials
+
+# cài lại được
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# rác render / tạm
+thu-3d/khung*/
+**/khung*/
+*.log
+tmp/
+tai-ve-tam/
+
+# tạm của hệ điều hành / trình soạn
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+~$*

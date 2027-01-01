@@ -1,0 +1,355 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">
+{"imports":{
+ "three":"/node_modules/three/build/three.module.js",
+ "three/addons/":"/node_modules/three/examples/jsm/",
+ "@pixiv/three-vrm":"/node_modules/@pixiv/three-vrm/lib/three-vrm.module.js"
+}}
+</script>
+</head><body>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { VRMLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
+
+const P = new URLSearchParams(location.search);
+const W = +(P.get('w') || 1920), H = +(P.get('h') || 1080), FPS = +(P.get('fps') || 24);
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(W, H); renderer.setPixelRatio(1);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.fog = new THREE.Fog(0xf0c89a, 14, 40);
+const camera = new THREE.PerspectiveCamera(35, W / H, 0.05, 100);
+
+// ---------- ánh sáng chiều ----------
+const sun = new THREE.DirectionalLight(0xffd6a0, 2.6);
+sun.position.set(-5, 4.2, 3.5);
+sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+sun.shadow.camera.left = -6; sun.shadow.camera.right = 6; sun.shadow.camera.top = 6; sun.shadow.camera.bottom = -6;
+sun.shadow.camera.near = 0.5; sun.shadow.camera.far = 20; sun.shadow.radius = 4; sun.shadow.bias = -0.0008; sun.shadow.normalBias = 0.02;
+scene.add(sun); scene.add(sun.target);
+scene.add(new THREE.HemisphereLight(0xffe2c0, 0x8a6a4a, 1.1));
+
+// ---------- vật liệu toon cho đạo cụ ----------
+const grad = new THREE.DataTexture(new Uint8Array([90, 90, 90, 255, 180, 180, 180, 255, 255, 255, 255, 255]), 3, 1);
+grad.minFilter = grad.magFilter = THREE.NearestFilter; grad.needsUpdate = true;
+const toon = (c, map) => new THREE.MeshToonMaterial({ color: c, gradientMap: grad, map: map || null });
+const outlineMat = new THREE.MeshBasicMaterial({ color: 0x2a1a10, side: THREE.BackSide });
+function addOutline(mesh, w = 0.012) {
+  const g = mesh.geometry; g.computeBoundingBox();
+  const s = new THREE.Vector3(); g.boundingBox.getSize(s);
+  const o = new THREE.Mesh(g, outlineMat);
+  o.scale.set(1 + 2 * w / Math.max(s.x, 1e-3), 1 + 2 * w / Math.max(s.y, 1e-3), 1 + 2 * w / Math.max(s.z, 1e-3));
+  mesh.add(o);
+}
+function box(w, h, d, c, x, y, z, parent = scene, outline = true, map) {
+  const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), toon(c, map));
+  m.position.set(x, y, z); m.castShadow = m.receiveShadow = true; parent.add(m);
+  if (outline) addOutline(m); return m;
+}
+// vân gỗ
+function woodTex(base) {
+  const c = document.createElement('canvas'); c.width = 256; c.height = 256; const g = c.getContext('2d');
+  g.fillStyle = base; g.fillRect(0, 0, 256, 256);
+  let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 40; i++) { g.strokeStyle = `rgba(60,35,15,${0.08 + r() * 0.15})`; g.lineWidth = 1 + r() * 2; g.beginPath(); const y = r() * 256; g.moveTo(0, y); g.bezierCurveTo(80, y + r() * 10 - 5, 170, y + r() * 10 - 5, 256, y + r() * 6 - 3); g.stroke(); }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
+}
+const wood = woodTex('#a07450'), woodDark = woodTex('#7a5234');
+
+// ---------- mặt đất sân đất ----------
+{
+  const c = document.createElement('canvas'); c.width = c.height = 512; const g = c.getContext('2d');
+  g.fillStyle = '#b48a5e'; g.fillRect(0, 0, 512, 512);
+  let s = 3; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 2500; i++) { const a = 0.05 + r() * 0.12; g.fillStyle = r() < 0.5 ? `rgba(90,60,35,${a})` : `rgba(230,200,150,${a})`; const rr = 1 + r() * 4; g.beginPath(); g.ellipse(r() * 512, r() * 512, rr * 2, rr, r() * 3, 0, 7); g.fill(); }
+  for (let i = 0; i < 120; i++) { g.fillStyle = 'rgba(80,55,35,0.35)'; g.beginPath(); g.arc(r() * 512, r() * 512, 1 + r() * 2.5, 0, 7); g.fill(); }
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(14, 14); t.colorSpace = THREE.SRGBColorSpace;
+  const gm = new THREE.Mesh(new THREE.PlaneGeometry(60, 60), toon(0xffffff, t));
+  gm.rotation.x = -Math.PI / 2; gm.receiveShadow = true; scene.add(gm);
+}
+
+// ---------- phông nền 2D xa ----------
+const bgGroup = new THREE.Group(); scene.add(bgGroup);
+new THREE.TextureLoader().load('/nen.jpg', t => {
+  t.colorSpace = THREE.SRGBColorSpace;
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(64, 41), new THREE.MeshBasicMaterial({ map: t, fog: false }));
+  m.position.set(0, 14, 0); bgGroup.add(m); window._bgReady = true;
+});
+
+// ---------- đạo cụ: bàn, ghế đẩu, hàng rào, tường nhà ----------
+const TABLE = new THREE.Vector3(0.92, 0, -0.05);
+function table() {
+  const g = new THREE.Group(); g.position.copy(TABLE); g.rotation.y = 0.12; scene.add(g);
+  box(1.1, 0.06, 0.62, 0xffffff, 0, 0.72, 0, g, true, wood);
+  for (const [x, z] of [[-0.48, -0.25], [0.48, -0.25], [-0.48, 0.25], [0.48, 0.25]]) box(0.06, 0.69, 0.06, 0xffffff, x, 0.345, z, g, true, woodDark);
+  box(0.96, 0.04, 0.03, 0xffffff, 0, 0.2, -0.25, g, false, woodDark); box(0.96, 0.04, 0.03, 0xffffff, 0, 0.2, 0.25, g, false, woodDark);
+  // chén trà + ấm
+  const cup = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.03, 0.06, 16), toon(0xd9d0bf)); cup.position.set(-0.2, 0.78, 0.1); cup.castShadow = true; g.add(cup); addOutline(cup, 0.006);
+  const pot = new THREE.Mesh(new THREE.SphereGeometry(0.08, 20, 14), toon(0x6d5a4a)); pot.scale.y = 0.8; pot.position.set(0.1, 0.81, -0.05); pot.castShadow = true; g.add(pot); addOutline(pot, 0.006);
+  const lid = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.04, 0.03, 12), toon(0x5a4a3c)); lid.position.set(0.1, 0.87, -0.05); g.add(lid);
+  // mấy khúc gỗ đang đẽo
+  const lg = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.4, 10), toon(0xffffff, wood)); lg.rotation.z = Math.PI / 2; lg.position.set(0.3, 0.8, 0.12); lg.castShadow = true; g.add(lg); addOutline(lg, 0.006);
+}
+table();
+let STOOL_TOP = 0.42, stool;
+function buildStool(top, x, z) {
+  stool = new THREE.Group(); stool.position.set(x, 0, z); scene.add(stool);
+  box(0.36, 0.05, 0.3, 0xffffff, 0, top - 0.025, 0, stool, true, wood);
+  for (const [a, b] of [[-0.14, -0.11], [0.14, -0.11], [-0.14, 0.11], [0.14, 0.11]]) box(0.045, top - 0.05, 0.045, 0xffffff, a, (top - 0.05) / 2, b, stool, true, woodDark);
+}
+function fence() {
+  for (let i = 0; i < 16; i++) {
+    const x = -7 + i * 0.9; box(0.1, 1.1 + (i % 3) * 0.05, 0.1, 0xffffff, x, 0.55, -5.5, scene, true, woodDark);
+  }
+  box(14, 0.08, 0.06, 0xffffff, 0, 0.85, -5.5, scene, true, wood); box(14, 0.08, 0.06, 0xffffff, 0, 0.4, -5.5, scene, true, wood);
+}
+fence();
+function house() {
+  const g = new THREE.Group(); g.position.set(-4.6, 0, -1.5); g.rotation.y = 0.2; scene.add(g);
+  box(0.25, 2.6, 6, 0xcdb48e, 0, 1.3, 0, g);
+  box(0.18, 0.2, 6.1, 0x5a3a22, 0.05, 0.1, 0, g, false);
+  for (const z of [-2.9, -1, 1, 2.9]) box(0.16, 2.7, 0.16, 0xffffff, 0.15, 1.35, z, g, true, woodDark);
+  box(0.12, 0.8, 0.9, 0x3c2a1c, 0.15, 1.5, 0.0, g);
+  const roof = box(1.6, 0.12, 6.6, 0x8a4a2e, 0.5, 2.75, 0, g); roof.rotation.z = -0.38;
+  // thùng nước, đống gỗ
+  const bar = new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.25, 0.6, 18), toon(0xffffff, woodDark)); bar.position.set(0.6, 0.3, 2.2); bar.castShadow = true; g.add(bar); addOutline(bar);
+  for (let i = 0; i < 5; i++) { const l = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, 1.2, 10), toon(0xffffff, wood)); l.rotation.x = Math.PI / 2; l.position.set(0.5 + (i % 3) * 0.17, 0.08 + Math.floor(i / 3) * 0.15, -1.8); l.castShadow = true; g.add(l); addOutline(l, 0.008); }
+}
+house();
+// bụi cây thấp
+for (const [x, z, s] of [[-6, -5, 1.2], [-2.5, -5.2, 0.9], [2.2, -5.3, 1.1], [5, -5, 1.3], [6.2, -2, 1]]) {
+  const b = new THREE.Mesh(new THREE.IcosahedronGeometry(0.6 * s, 1), toon(0x6f8a3a)); b.scale.y = 0.7; b.position.set(x, 0.3 * s, z); b.castShadow = true; scene.add(b); addOutline(b, 0.02);
+}
+// đá rải
+for (let i = 0; i < 18; i++) { const a = i * 2.4, r = 2 + (i * 0.37 % 3); const st = new THREE.Mesh(new THREE.DodecahedronGeometry(0.05 + (i % 4) * 0.02), toon(0x8a7a66)); st.position.set(Math.cos(a) * r + 0.5, 0.02, Math.sin(a) * r - 1); st.scale.y = 0.5; st.receiveShadow = true; scene.add(st); }
+
+// bụi nắng
+const dustN = 160, dustG = new THREE.BufferGeometry(), dustP = new Float32Array(dustN * 3), dustSeed = [];
+{ let s = 11; const r = () => (s = (s * 16807) % 2147483647) / 2147483647; for (let i = 0; i < dustN; i++) dustSeed.push([r() * 8 - 4, r() * 2.6 + 0.2, r() * 7 - 5, r() * 6.28]); }
+dustG.setAttribute('position', new THREE.BufferAttribute(dustP, 3));
+const dust = new THREE.Points(dustG, new THREE.PointsMaterial({ color: 0xffe0a8, size: 0.018, transparent: true, opacity: 0.7, blending: THREE.AdditiveBlending, depthWrite: false }));
+scene.add(dust);
+
+// ---------- nhân vật ----------
+const loader = new GLTFLoader(); loader.register(p => new VRMLoaderPlugin(p));
+const gltf = await loader.loadAsync('/tai-ve/Seed-san.vrm');
+const vrm = gltf.userData.vrm;
+VRMUtils.removeUnnecessaryVertices(gltf.scene);
+const root = new THREE.Group(); root.add(vrm.scene); scene.add(root);
+const HIDE = /arm_mat|arm_plastic|armgear|backpack|robo_face|green_emit|anim_logo|glass/;
+const info = [];
+vrm.scene.traverse(o => {
+  if (o.isMesh) {
+    o.castShadow = true; o.frustumCulled = false;
+    const ms = Array.isArray(o.material) ? o.material : [o.material];
+    info.push(o.name + ':' + ms.map(m => m.name).join('|'));
+    if (ms.every(m => HIDE.test(m.name))) o.visible = false;
+    for (const m of ms) {
+      if (/huku/.test(m.name)) { // áo: xám nâu
+        m.color?.setRGB(0.50, 0.44, 0.36); m.shadeColorFactor?.setRGB(0.30, 0.24, 0.20);
+      }
+      if (/armgear|arm_plastic|green_emit/.test(m.name)) { m.color?.setRGB(0.28, 0.2, 0.14); m.shadeColorFactor?.setRGB(0.15, 0.1, 0.07); m.emissive?.setRGB(0, 0, 0); }
+      if (/hair/.test(m.name)) { m.color?.setRGB(0.32, 0.30, 0.34); m.shadeColorFactor?.setRGB(0.12, 0.11, 0.15); }
+    }
+  }
+});
+window._meshInfo = info;
+const B = n => vrm.humanoid.getNormalizedBoneNode(n);
+vrm.scene.updateMatrixWorld(true);
+const wp = n => B(n).getWorldPosition(new THREE.Vector3());
+const rest = {
+  hips: B('hips').position.clone(),
+  hipJ: wp('leftUpperLeg'), knee: wp('leftLowerLeg'), ankle: wp('leftFoot'), head: wp('head'),
+};
+const L1 = rest.hipJ.distanceTo(rest.knee), L2 = rest.knee.distanceTo(rest.ankle);
+const footH = rest.ankle.y, hipW = Math.abs(rest.hipJ.x);
+const hipJoff = rest.hipJ.y - wp('hips').y; // khớp háng thấp hơn gốc hông
+window._rig = { L1, L2, footH, hipW, hipsY: rest.hips.y, head: rest.head.y, hipJoff };
+
+// ghế: ngồi đùi ngang, cẳng chân đứng
+const SEAT_HIPJ_Y = footH + L2 * 0.98; // độ cao khớp háng khi ngồi
+STOOL_TOP = SEAT_HIPJ_Y - 0.075;
+// điểm đứng trước ghế & hướng ngồi (quay chéo về máy)
+const SIT_HEADING = 0.35;
+const STAND = new THREE.Vector3(0.0, 0, 0.32);
+const fwd = new THREE.Vector3(Math.sin(SIT_HEADING), 0, Math.cos(SIT_HEADING));
+const SEAT_BACK = L1 * 0.92; // khớp háng lùi ra sau khi ngồi
+const stoolPos = STAND.clone().addScaledVector(fwd, -SEAT_BACK + 0.04);
+buildStool(STOOL_TOP, stoolPos.x, stoolPos.z); stool.rotation.y = SIT_HEADING;
+
+// ---------- tiện ích ----------
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const sm = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+const lerp = (a, b, t) => a + (b - a) * t;
+const seg = (t, a, b) => sm((t - a) / (b - a));
+// IK 2 khớp trong mặt phẳng dọc: trả góc đùi (về trước +) và gập gối
+function legIK(hy, hz, ay, az) {
+  let dy = hy - ay, dz = az - hz; let d = Math.hypot(dy, dz); d = Math.min(d, L1 + L2 - 1e-4);
+  const phi = Math.atan2(dz, dy);
+  const beta = Math.acos(clamp((L1 * L1 + d * d - L2 * L2) / (2 * L1 * d), -1, 1));
+  const kin = Math.acos(clamp((L1 * L1 + L2 * L2 - d * d) / (2 * L1 * L2), -1, 1));
+  return { thigh: phi + beta, knee: Math.PI - kin };
+}
+function setLeg(side, hipY, hipZ, ay, az, pitch = 0) {
+  const ik = legIK(hipY, hipZ, ay, az);
+  B(side + 'UpperLeg').rotation.set(-(ik.thigh - pitch), 0, 0);
+  B(side + 'LowerLeg').rotation.set(ik.knee, 0, 0);
+  B(side + 'Foot').rotation.set(ik.thigh - ik.knee - pitch, 0, 0);
+}
+
+// ---------- kịch bản thời gian ----------
+const T_WALK_END = 3.7, T_TURN_END = 4.35, T_SIT_END = 5.45, T_CUT = 5.5;
+const START = new THREE.Vector3(-2.3, 0, -3.3);
+const WALK_END = new THREE.Vector3(-0.32, 0, 0.42);
+const walkDir = WALK_END.clone().sub(START); const walkLen = walkDir.length(); walkDir.normalize();
+const WALK_HEADING = Math.atan2(walkDir.x, walkDir.z);
+const GAIT_T = 1.0; // giây/chu kỳ 2 bước
+// quãng đi theo thời gian: tăng tốc đầu, giảm tốc cuối
+function walkS(t) { const u = clamp(t / T_WALK_END); const e = u < 0.1 ? 0 : 0; return walkLen * (u - Math.sin(2 * Math.PI * u) / (2 * Math.PI) * 0.35) / 1; }
+const SPEAK_T0 = 6.55;
+let ENV = window.ENV || []; // biên độ tiếng theo khung (đặt từ ngoài)
+
+function footRel(p, S) { // p pha của chân; trả {z, lift}
+  p = ((p % 1) + 1) % 1;
+  if (p < 0.6) return { z: S * (0.3 - p), lift: 0 };
+  const u = (p - 0.6) / 0.4; return { z: -0.3 * S + 0.6 * S * sm(u), lift: 0.09 * Math.sin(Math.PI * u) };
+}
+
+function pose(t, frame) {
+  // nghỉ mặc định
+  for (const n of ['spine', 'chest', 'upperChest', 'neck', 'head', 'leftUpperArm', 'rightUpperArm', 'leftLowerArm', 'rightLowerArm', 'leftHand', 'rightHand', 'leftShoulder', 'rightShoulder']) B(n)?.rotation.set(0, 0, 0);
+  const breath = Math.sin(t * 2 * Math.PI / 3.6);
+  let hipY = rest.hips.y, hipZ = 0, pitch = 0, spineX = 0, armSwingL = 0, armSwingR = 0, elbow = 0.3, armDown = 1.36;
+  let headY = 0, headX = 0, neckY = 0, chestY = 0;
+  const hj = rest.hips.y + hipJoff; // độ cao khớp háng đứng
+  if (t < T_WALK_END) {
+    const s = walkS(t), v = (walkS(t + 0.01) - s) / 0.01;
+    root.position.copy(START).addScaledVector(walkDir, s); root.rotation.y = WALK_HEADING;
+    const S = Math.max(0.05, v * GAIT_T), ph = t / GAIT_T;
+    const amp = clamp(v / 0.9);
+    const L = footRel(ph, S), R = footRel(ph + 0.5, S);
+    const bob = -0.035 * amp + 0.018 * amp * Math.cos(4 * Math.PI * (ph - 0.3));
+    hipY = rest.hips.y + bob; pitch = 0.05 * amp;
+    const hjY = hipY + hipJoff;
+    setLeg('left', hjY, 0, footH + L.lift * amp, L.z * 1, pitch);
+    setLeg('right', hjY, 0, footH + R.lift * amp, R.z * 1, pitch);
+    armSwingL = -R.z / S * 0.9 * amp; armSwingR = -L.z / S * 0.9 * amp;
+    B('hips').rotation.set(pitch, 0.08 * amp * Math.sin(2 * Math.PI * ph), 0);
+    chestY = -0.12 * amp * Math.sin(2 * Math.PI * ph);
+    headY = 0.12 * amp * Math.sin(2 * Math.PI * ph) * 0.5 + 0.25 * seg(t, 2.2, 3.4); // nhìn về phía bàn
+    headX = 0.06;
+  } else if (t < T_TURN_END) {
+    const u = seg(t, T_WALK_END, T_TURN_END);
+    root.position.lerpVectors(WALK_END, STAND, u);
+    root.rotation.y = lerp(WALK_HEADING, SIT_HEADING + 2 * Math.PI * 0, u);
+    // quay người 180 => thực ra: quay lưng về ghế: hướng ngồi khác hướng đi không nhiều
+    const st = (t - T_WALK_END) / (T_TURN_END - T_WALK_END);
+    const liftL = 0.06 * Math.max(0, Math.sin(Math.PI * clamp(st * 2))), liftR = 0.06 * Math.max(0, Math.sin(Math.PI * clamp(st * 2 - 1)));
+    hipY = rest.hips.y - 0.02;
+    setLeg('left', hipY + hipJoff, 0, footH + liftL, 0.03);
+    setLeg('right', hipY + hipJoff, 0, footH + liftR, -0.02);
+    B('hips').rotation.set(0, 0, 0);
+    headY = 0.25 * (1 - u);
+  } else {
+    root.position.copy(STAND); root.rotation.y = SIT_HEADING;
+    const u = seg(t, T_TURN_END, T_SIT_END);
+    // khớp háng đi lùi & xuống ghế
+    const hz = -SEAT_BACK * sm(u * 1.1), hy = lerp(hj - 0.02, SEAT_HIPJ_Y, u);
+    // nghiêng người về trước giữa chừng để giữ thăng bằng
+    const lean = 0.45 * Math.sin(Math.PI * clamp(u * 1.05)) + 0.06 * u;
+    pitch = 0;
+    hipY = hy - hipJoff; hipZ = hz;
+    B('hips').rotation.set(lean * 0.6, 0, 0);
+    spineX = lean * 0.4;
+    setLeg('left', hy, hz, footH, 0.04, lean * 0.6);
+    setLeg('right', hy, hz, footH, -0.01, lean * 0.6);
+    // chân dạng nhẹ khi ngồi
+    B('leftUpperLeg').rotation.z = -0.08 * u; B('rightUpperLeg').rotation.z = 0.08 * u;
+    armDown = lerp(1.36, 1.32, u); elbow = lerp(0.3, 0.75, u);
+    armSwingL = armSwingR = -0.38 * u;
+    // quay đầu: nhìn xuống bàn rồi quay về máy
+    const look = seg(t, 5.85, 6.4);
+    headY = lerp(0.3, -0.05, look) * u; headX = lerp(0.14, 0.02, look) * u;
+    neckY = lerp(0.14, -0.02, look) * u; chestY = lerp(0.1, -0.1, look) * u;
+    // vẻ quyết tâm khi nói: hơi ngẩng, rướn người
+    const sp = seg(t, SPEAK_T0 + 0.9, SPEAK_T0 + 1.6);
+    spineX += -0.06 * sp; headX += -0.06 * sp;
+  }
+  B('hips').position.set(rest.hips.x, hipY, rest.hips.z + hipZ);
+  B('spine').rotation.x = spineX + 0.015 * breath; B('chest').rotation.y = chestY; B('chest').rotation.x = 0.01 * breath;
+  B('neck').rotation.y = neckY; B('head').rotation.set(headX, headY, 0);
+  B('leftUpperArm').rotation.set(armSwingL, 0, -armDown);
+  B('rightUpperArm').rotation.set(armSwingR, 0, armDown);
+  B('leftLowerArm').rotation.set(0, -elbow, 0);
+  B('rightLowerArm').rotation.set(0, elbow, 0);
+  B('leftHand').rotation.set(0, 0, -0.1); B('rightHand').rotation.set(0, 0, 0.1);
+  for (const sd of ['left', 'right']) for (const f of ['Index', 'Middle', 'Ring', 'Little']) for (const k of ['Proximal', 'Intermediate']) { const b = B(sd + f + k); if (b) b.rotation.z = (sd === 'left' ? -1 : 1) * 0.3; }
+
+  // ---- biểu cảm ----
+  const em = vrm.expressionManager;
+  const blinks = [1.3, 4.9, 6.05, 8.95];
+  let bl = 0; for (const b of blinks) { const d = (t - b) / 0.16; if (d > 0 && d < 1) bl = Math.max(bl, Math.sin(Math.PI * d)); }
+  em.setValue('blink', bl);
+  const fi = frame - Math.round(SPEAK_T0 * FPS);
+  const e = (fi >= 0 && fi < ENV.length) ? ENV[fi] : 0;
+  const vowel = Math.sin(fi * 1.7) * 0.5 + 0.5;
+  em.setValue('aa', clamp(e * 1.15 * (0.55 + 0.45 * vowel)));
+  em.setValue('oh', clamp(e * 0.6 * (1 - vowel)));
+  em.setValue('ih', clamp(e * 0.35 * vowel));
+  const det = seg(t, SPEAK_T0 + 1.2, SPEAK_T0 + 2.2);
+  em.setValue('happy', 0.35 * det); em.setValue('angry', 0.0);
+  // mắt nhìn máy khi ngồi nói
+  if (vrm.lookAt) { vrm.lookAt.autoUpdate = t > 6.2; vrm.lookAt.target = t > 6.2 ? camera : null; }
+}
+
+// ---------- máy quay ----------
+function setCam(t) {
+  if (t < T_CUT) {
+    // toàn cảnh, lia nhẹ theo nhân vật
+    const s = seg(t, 0, T_CUT);
+    camera.fov = 36; camera.position.set(lerp(3.0, 2.8, s), 1.55, lerp(4.2, 3.9, s));
+    const tg = new THREE.Vector3().lerpVectors(new THREE.Vector3(-1.1, 0.95, -1.6), new THREE.Vector3(-0.1, 0.8, -0.2), sm(t / 4.5));
+    camera.lookAt(tg);
+  } else {
+    // trung cảnh, đẩy nhẹ
+    const s = seg(t, T_CUT, 10);
+    const head = new THREE.Vector3(stoolPos.x, SEAT_HIPJ_Y + (rest.head.y - rest.hips.y - hipJoff) * 0.98, stoolPos.z);
+    const dir = new THREE.Vector3(Math.sin(SIT_HEADING - 0.32), 0, Math.cos(SIT_HEADING - 0.32));
+    camera.fov = 30;
+    camera.position.copy(head).addScaledVector(dir, lerp(1.75, 1.55, s)); camera.position.y = head.y + 0.0;
+    camera.lookAt(head.x + 0.03, head.y - 0.11, head.z);
+  }
+  camera.updateProjectionMatrix();
+  // phông nền luôn đặt xa theo hướng máy nhìn
+  const d = new THREE.Vector3(); camera.getWorldDirection(d); d.y = 0; d.normalize();
+  bgGroup.position.set(camera.position.x + d.x * 34, -1.2, camera.position.z + d.z * 34);
+  bgGroup.lookAt(camera.position.x, -1.2, camera.position.z);
+}
+
+let lastFrame = -1;
+window.renderFrame = (frame) => {
+  const dt = 1 / FPS;
+  const t = frame / FPS;
+  // hiệu ứng cắt cảnh: reset lò xo tóc khi cắt
+  pose(t, frame);
+  setCam(t);
+  for (let i = 0; i < dustN; i++) { const [x, y, z, p] = dustSeed[i]; dustP[i * 3] = x + 0.15 * Math.sin(t * 0.4 + p); dustP[i * 3 + 1] = y + 0.1 * Math.sin(t * 0.3 + p * 2); dustP[i * 3 + 2] = z + 0.1 * Math.cos(t * 0.35 + p); }
+  dustG.attributes.position.needsUpdate = true;
+  vrm.update(lastFrame < 0 ? 0 : dt);
+  if (lastFrame < 0) for (let k = 0; k < 30; k++) { vrm.update(dt); } // cho tóc ổn định
+  lastFrame = frame;
+  renderer.render(scene, camera);
+  return renderer.domElement.toDataURL('image/jpeg', 0.93);
+};
+window.setEnv = a => { ENV = a; };
+// chờ nền
+const t0 = performance.now(); while (!window._bgReady && performance.now() - t0 < 10000) await new Promise(r => setTimeout(r, 50));
+window.ready = true;
+</script>
+</body></html>
