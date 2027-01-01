@@ -51,6 +51,7 @@ Thêm: T5 s02 hổ rình nên quay góc nghiêng qua bụi (mặt thẳng mẫu 
 | 14 Tạp Vụ Xứ | 4 | 3 | 3 | 3 | 4 | 3 | 4 | 3 | 4 | Đạt sau 2 vòng (mặt cháy trắng dưới hiên, máy trong nhà, cắt đầu). Thêm: 10 tương phản 4 · 11 chiều sâu 4 · 12 máy quay 3 · 13 tư thế 3. |
 | 15 Hắc Tâm Vương | 4 | 3 | 3 | 3 | 4 | 3 | 4 | 3 | 4 | Đạt sau 2 vòng (quay lưng, máy trong vách, khung trống). Thêm: 10 tương phản 4 · 11 chiều sâu 4 · 12 máy quay 3 · 13 tư thế 3. |
 | 16 Tuyết thuỷ | 4 | 3 | 3 | 3 | 4 | 3 | 4 | 3 | 4 | Đạt sau 2 vòng (máy trong vách, tay che mặt). Thêm: 10 tương phản 4 · 11 chiều sâu 4 · 12 máy quay 3 · 13 tư thế 3. |
+| 17 Khẩu quyết | 4 | 3 | 4 | 3 | 4 | 3 | 4 | 3 | 4 | Đạt sau 3 vòng (mũi lòi khỏi sương, màu ban ngày gắt). Thêm: 10 tương phản 4 · 11 chiều sâu 4 · 12 máy quay 3 · 13 tư thế 3. |
 
 (Mac chấm 02/01/2027 trên nháp 480p; mọi mục ≥ 3 → cho render 1080p.)
 

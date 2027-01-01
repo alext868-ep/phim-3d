@@ -261,7 +261,7 @@ export function suongDen(k, ctx, o) {
       for (let i = 0; i < n; i++) { const ph = (t * 0.35 + hash(i, j)) % 1; const r = (0.06 + hash(i, j + 1) * 0.16) * (0.4 + day * 0.8) + (d < 1 ? (1 - day) * ph * 0.6 : 0); const a = hash(i, j + 2) * 6.283 + t * 0.6;
         k.DUST.emit(A.clone().add(V(Math.cos(a) * r, (hash(i, j + 3) - 0.5) * 0.18 + ph * 0.08, Math.sin(a) * r)), 0.12 + day * 0.1, [0.03 + hash(i, j + 7) * 0.05, 0.035 + hash(i, j + 7) * 0.055, 0.05 + hash(i, j + 7) * 0.09], 0.65 + day * 0.3); } }
     if (day >= 1) { const H = nv.diem('dau'); const ve = k.camera.position.clone().sub(H); const L = ve.length(); if (L < 1.6) { ve.multiplyScalar(0.17 / L); const R = V().setFromMatrixColumn(k.camera.matrixWorld, 0); // cận mặt: che kín mũi miệng (mũi chọc ra khỏi lớp sương), chỉ hở đôi mắt
-      for (let i = 0; i < 26; i++) { const u = (hash(i, 71) - 0.5) * 0.2, y = -0.05 - hash(i, 72) * 0.16 + Math.sin(t * 0.8 + i) * 0.006; k.DUST.emit(H.clone().add(ve).addScaledVector(R, u).add(V(0, y, 0)), 0.1, [0.03, 0.034, 0.05], 0.8); } } }
+      for (let i = 0; i < 45; i++) { const u = (i % 9 - 4) * 0.03 + Math.sin(t * 0.7 + i) * 0.004, y = -0.043 - Math.floor(i / 9) * 0.034 + Math.sin(t * 0.8 + i * 1.7) * 0.005; k.DUST.emit(H.clone().add(ve).addScaledVector(R, u).add(V(0, y, 0)), 0.1, [0.03, 0.034, 0.05], 0.85); } } } // lưới đều, không để hở mũi
     for (const f of ['leftFoot', 'rightFoot']) { const F = xuong(nv, f); if (F) for (let i = 0; i < 5; i++) k.DUST.emit(F.clone().add(V((hash(i, 60) - 0.5) * 0.3, 0.05, (hash(i, 61) - 0.5) * 0.3)), 0.2, [0.04, 0.04, 0.05], 0.5 * day); } });
 }
 // ma trơi: đốm lửa xanh nhạt lơ lửng trôi chậm: o {vi: [[x,y,z],...]}
