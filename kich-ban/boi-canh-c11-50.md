@@ -30,3 +30,13 @@ Nối tiếp `kich-ban/boi-canh-c1-10.md` (B01–B29 giữ mã). Mã mới từ 
 | B40 | giàn hồ lô dại trong rừng | giàn dây leo trên mấy cây tre đổ, lủng lẳng hàng chục quả hồ lô xanh vàng | hoàng hôn | 10 |
 | B41 | gian ở Hoả viện | gian nhà gỗ hẻo lánh cuối dãy Hoả viện (mái ngói đỏ sẫm), gần Đông Môn; trong: giường, bàn, chậu nước | đêm đèn dầu | 10 → |
 | B42 | đan phòng Chính Viện | sân vườn nhỏ trước **gian đan phòng** (cửa gỗ lớn, khói thuốc bốc qua mái, lò đan đồng đỏ lửa thấy qua khe cửa), bồn hoa, ghế đá; đệ tử ngồi đất chờ | chập tối → trăng lên | 10, 11 |
+
+## Lô chương 21–30 (Tập 11–15)
+| Mã | Bối cảnh | Đồ vật chính | Giờ / ánh sáng | Tập |
+|---|---|---|---|---|
+| B43 | **mộng cảnh trong hạt châu** | không gian vô biên: nền chàm thẫm, **hàng nghìn vật phát sáng** lơ lửng (cầu sáng nhỏ → to như nhà ở xa, tinh thể nhọn, đốm li ti như sao; trắng lam, vàng nhạt, tím nhạt), trôi cực chậm; mặt phẳng **sương mờ phản chiếu** dưới chân (có bóng đổ mờ); không gió; khi bị "xé" ra: **rạn như kính** + chớp trắng | không mặt trời/trăng; ánh sáng từ vật phát sáng — nhân vật luôn có **viền lam** (phân biệt với đời thực ánh cam) | 12 → |
+| B41 (thêm) | gian Hoả viện | dây buộc then cửa → cổ tay; bát đá dưới gầm giường; đèn dầu + bình dầu; hồ lô treo vách | đêm | 11, 12, 13 |
+| B30 (thêm) | **hạ lưu suối** | bãi đá phẳng nước nông, tảng đá lớn nằm phơi (VL nằm ngửa nhìn trời), một tảng đá tập **địa liệt** | chiều | 13 |
+| B26 (thêm) | Tạp Vụ Xứ — **phòng Lưu** | phòng trong: giường có **ngăn bí mật dưới ván**, bàn, vách gỗ (TH dán lưng), rìu chặt củi dựng góc, đèn dầu; sau: **sân chất đồ vứt ra**, **ghế của VL giữa sân**, **gian kho tạp vật** hẻo lánh (VL tu luyện), **tảng đá lớn** (tập dẫn lực) | đêm (án mạng); ngày (VL ngồi ghế chia việc); đông **tuyết phủ** | 13, 14, 15 |
+| B44 | khe núi sâu | vực hẹp trong rừng, sương mù, không đáy nhìn thấy (ném xác) | đêm trăng | 14 |
+| B45 | Chính Viện — thềm đại điện (ký danh kéo tới kêu oan) | bậc đá cao, cửa điện đóng; đám ký danh quỳ dưới sân | ngày | 14 |
