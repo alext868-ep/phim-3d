@@ -1,0 +1,95 @@
+{
+ "dai": 3.0,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": false
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  },
+  {
+   "loai": "den-dau",
+   "vi": [
+    0.75,
+    0.74,
+    -0.55
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    -0.2,
+    0.06,
+    -0.75
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "vat",
+   "ten": "hat-chau-10",
+   "vi": [
+    -0.2,
+    0.09,
+    -0.75
+   ]
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.2,
+    0.12,
+    -0.75
+   ],
+   "tu": 0.6,
+   "mau": "trang",
+   "co": 0.15
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.02,
+    0.42,
+    -0.6
+   ],
+   "nhin": [
+    -0.2,
+    0.08,
+    -0.75
+   ],
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Uống sương bừa, Vương Lâm suýt nổ tung. Cậu tán công, tình cờ đẩy được độc dược ra khỏi người… và hạt châu có đám mây thứ mười.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

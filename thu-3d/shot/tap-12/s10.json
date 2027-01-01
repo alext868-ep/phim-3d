@@ -1,0 +1,120 @@
+{
+ "dai": 2.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": false
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  },
+  {
+   "loai": "den-dau",
+   "vi": [
+    0.75,
+    0.74,
+    -0.55
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.5,
+      0.2
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.3,
+       1.2,
+       0.3
+      ],
+      "fingR": "palm",
+      "handL": [
+       0.1,
+       1.0,
+       0.35
+      ],
+      "fingL": "cam"
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.5,
+      0.2
+     ],
+     "huong": 180,
+     "p": {
+      "handL": [
+       0.5,
+       1.3,
+       0.1
+      ],
+      "fingL": "palm"
+     },
+     "t0": 1.6
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.6,
+    "sad": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Hai hồ lô sương… phí công!",
+   "at": 0.2,
+   "nv": "vl"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "cop",
+    2.0,
+    0.2
+   ]
+  ]
+ },
+ "ma": "s10"
+}

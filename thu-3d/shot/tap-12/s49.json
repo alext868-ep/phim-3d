@@ -1,0 +1,131 @@
+{
+ "dai": 4.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": false
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  },
+  {
+   "loai": "den-dau",
+   "vi": [
+    0.75,
+    0.74,
+    -0.55
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.0,
+      0.5
+     ],
+     "huong": 170,
+     "tay": "buong",
+     "p": {
+      "handL": [
+       0.15,
+       1.0,
+       0.3
+      ],
+      "fingL": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "ho-lo",
+     "hips",
+     {
+      "pos": [
+       0.15,
+       0,
+       0.12
+      ]
+     }
+    ],
+    [
+     "ho-lo",
+     "hips",
+     {
+      "pos": [
+       -0.15,
+       0,
+       0.12
+      ]
+     }
+    ],
+    [
+     "ho-lo",
+     "hips",
+     {
+      "pos": [
+       0,
+       0,
+       -0.16
+      ]
+     }
+    ],
+    [
+     "khoai",
+     "leftHand"
+    ],
+    [
+     "ao-xam",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.12
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.5,
+    "surprised": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": -25,
+    "xa": 1.5,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "ma": "s49"
+}

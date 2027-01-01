@@ -21,7 +21,7 @@ import { DienAnh, chuThe } from './engine/dienanh.js';
 import { phapTran, kiemKhi, vongChem, vetTay, vaCham, hatLinh } from './engine/hieuung3.js';
 import { taoHo, nguaXe, taoThu } from './engine/thucanh.js';
 import './engine/boicanh2.js'; // bối cảnh chương 11–20 (tự đăng ký vào BOICANH)
-import { thoNap, mayBay, phuChan, camChe, hutNuoc, suongGia, thanThuc, phuBay, mua, muaHut, toLinhKhi, noiCong, linhDich, tanCong, ganXanh } from './engine/hieuung2.js';
+import { thoNap, mayBay, phuChan, camChe, hutNuoc, suongGia, thanThuc, phuBay, mua, muaHut, toLinhKhi, noiCong, linhDich, tanCong, ganXanh, ranKinh } from './engine/hieuung2.js';
 import { gianHoLo } from './engine/boicanh2.js';
 import { chiaPhuDe } from './engine/phude.js';
 import * as kiemTra from './engine/kiemtra.js';
@@ -81,6 +81,7 @@ for (const [i, h] of (S.hu || []).entries()) {
   else if (h.loai === 'mua') mua(k, h);
   else if (h.loai === 'gian-ho-lo') gianHoLo(k, h);
   else if (h.loai === 'linh-dich') linhDich(k, h);
+  else if (h.loai === 'ran-kinh') ranKinh(k, h);
   else if (h.loai === 'hut-nuoc') hutNuoc(k, h);
   else if (h.loai === 'than-thuc') thanThuc(k, h);
   else if (h.loai === 'bui-no') buiNo(k, h);

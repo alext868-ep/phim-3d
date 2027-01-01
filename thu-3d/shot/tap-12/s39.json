@@ -1,0 +1,95 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "cuaSang": "#f0e0b0",
+  "den": false
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.4,
+      0.4
+     ],
+     "huong": 80,
+     "tay": "buong"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      0.4,
+      0.4
+     ],
+     "den": [
+      0.5,
+      2.2
+     ],
+     "t0": 2.2,
+     "t1": 3.6
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      2.4,
+      1.5,
+      -0.9
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.6,
+    1.5,
+    1.6
+   ],
+   "nhin": [
+    1.2,
+    1.3,
+    -0.4
+   ],
+   "fov": 44
+  }
+ ],
+ "chu": [
+  {
+   "text": "Mặt trời đã lên ba sào",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Ban ngày mà dùng châu trong phái — lỡ có người vô tình thấy, ta không giữ nổi nó.",
+   "nghi": true,
+   "at": 0.4,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s39"
+}

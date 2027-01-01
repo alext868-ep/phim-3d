@@ -1,0 +1,67 @@
+{
+ "dai": 4.2,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "tay": "khoanh"
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.4
+     }
+    ],
+    [
+     2.6,
+     {
+      "surprised": 0.8
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Thứ mang vào được — toàn phàm vật, không dính chút linh khí nào. Nhưng linh tuyền ta uống vào bụng… vào đây đâu có mất?",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s51"
+}

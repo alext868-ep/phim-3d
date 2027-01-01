@@ -77,7 +77,7 @@ export function toLinhKhi(k, ctx, o) {
   const vg = o.tu_vung || [-3, 3, -3, 3];
   k.capNhat.push(t => { if (t < (o.tu ?? 0) || t > (o.den ?? 1e9)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const dich = [nv.diem('tayT'), nv.diem('tayP'), nv.diem('nguc')];
     for (let i = 0; i < 90; i++) { const ph = (t * 0.25 + hash(i, 1)) % 1; const A = V(lerp(vg[0], vg[1], hash(i, 2)), 0.25 + hash(i, 3) * 0.4, lerp(vg[2], vg[3], hash(i, 4))); const B = dich[i % 3]; const p = A.lerp(B, ph * ph); p.y += Math.sin(ph * 9 + i) * 0.08 * (1 - ph);
-      k.FX.emit(p, 0.03, [0.65, 1, 0.8], 0.45 * Math.sin(Math.PI * ph)); }
+      k.FX.emit(p, 0.03, o.mau || [0.65, 1, 0.8], 0.45 * Math.sin(Math.PI * ph)); }
     for (let i = 0; i < 24; i++) { const b = dich[i % 2]; k.FX.emit(b.clone().add(V((hash(i, 7) - 0.5) * 0.18 + Math.sin(t * 6 + i) * 0.02, (hash(i, 8) - 0.5) * 0.1, (hash(i, 9) - 0.5) * 0.18)), 0.012, [0.8, 1, 0.85], 0.9 * (0.5 + 0.5 * Math.sin(t * 9 + i))); } });
 }
 // khối nội công (ch.19): tơ sáng từ các khối linh thạch chảy vào người, đốm linh khí xanh xoáy tụ thành cầu ở bụng; tới o.vo trọc khí xám bùng ra phá tan: o {nv, tu, den, vo, da:[[x,y,z],...]}
@@ -116,4 +116,11 @@ export function ganXanh(k, ctx, o) {
   k.capNhat.push(t => { if (t < (o.tu ?? 0) || t > (o.den ?? 1e9)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const nhip = 0.55 + 0.45 * Math.pow(Math.max(0, Math.sin(t * 2 * Math.PI * 2.2)), 3);
     for (const [a, b] of BO) { const A = nv.vrm.humanoid.getNormalizedBoneNode(a), Bn = nv.vrm.humanoid.getNormalizedBoneNode(b); if (!A || !Bn) continue; const pa = A.getWorldPosition(V()), pb = Bn.getWorldPosition(V());
       for (let i = 0; i < 12; i++) { const u = i / 11; const p = pa.clone().lerp(pb, u).add(V(Math.sin(u * 17 + a.length) * 0.02, Math.cos(u * 13) * 0.015, Math.sin(u * 11 + 1) * 0.02)); k.FX.emit(p, 0.016 * nhip + 0.006, [0.3, 0.75, 0.45], 0.8 * nhip); } } });
+}
+// không gian rạn như kính (mộng cảnh bị "xé"): vết nứt trắng lan từ giữa khung ra, chớp trắng: o {tu, den}
+export function ranKinh(k, o) {
+  const N = 14, VET = []; for (let i = 0; i < N; i++) { let a = hash(i, 1) * 6.283, x = 0, y = 0; const p = [[0, 0]]; for (let j = 0; j < 8; j++) { a += (hash(i, j + 2) - 0.5) * 0.9; x += Math.cos(a) * 0.18; y += Math.sin(a) * 0.12; p.push([x, y]); } VET.push(p); }
+  k.capNhat.push(t => { const d = t - (o.tu ?? 0); if (d < 0 || t > (o.den ?? (o.tu ?? 0) + 1.2)) return; const c = k.camera; const f = V(0, 0, -1).applyQuaternion(c.quaternion), r = V(1, 0, 0).applyQuaternion(c.quaternion), u = V(0, 1, 0).applyQuaternion(c.quaternion);
+    const C = c.position.clone().addScaledVector(f, 1.2); const len = Math.min(1, d / 0.5);
+    for (const p of VET) { const n = Math.floor(len * (p.length - 1)); for (let j = 0; j < n; j++) for (let q = 0; q < 4; q++) { const a = p[j], b = p[j + 1], w = q / 4; k.FX.emit(C.clone().addScaledVector(r, a[0] + (b[0] - a[0]) * w).addScaledVector(u, a[1] + (b[1] - a[1]) * w), 0.012, [0.95, 0.97, 1], 0.9); } } });
 }

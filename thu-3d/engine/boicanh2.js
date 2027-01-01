@@ -193,3 +193,19 @@ export function gianHoLo(k, o) {
   for (let i = 0; i < 7; i++) { const x = -1.2 + i * 0.4, y = 1.75 - hash(i, 6) * 0.25; box(g, 0.008, 0.2, 0.008, tre, [x, y + 0.1, 0.05], { outline: false }); mesh(new THREE.SphereGeometry(0.08, 10, 8), v, g, [x, y - 0.05, 0.05], { outline: 0.003 }); mesh(new THREE.SphereGeometry(0.055, 10, 8), v, g, [x, y + 0.06, 0.05], { outline: 0.003 }); }
   return g;
 }
+
+// ---------- B43 mộng cảnh trong hạt châu: nền chàm thẫm vô tận, không trời đất; hàng nghìn vật phát sáng (cầu, tinh thể, đốm) lơ lửng mọi độ xa; mặt "sàn" là sương mỏng phản chiếu ----------
+BOICANH['mong-canh'] = (k, o) => {
+  const s = k.scene; s.fog = new THREE.Fog(0x0a0c22, 8, 90); s.background = new THREE.Color(0x07081a);
+  s.traverse(x => { if (x.isMesh && x.geometry?.type === 'SphereGeometry' && x.geometry.parameters?.radius >= 200) x.visible = false; }); // tắt bầu trời
+  if (k.moon) k.moon.visible = false;
+  const mo = canvasTex(256, 256, (g, w, h) => { const gr = g.createRadialGradient(w / 2, h / 2, 4, w / 2, h / 2, w / 2); gr.addColorStop(0, 'rgba(60,80,150,0.85)'); gr.addColorStop(0.35, 'rgba(40,52,110,0.55)'); gr.addColorStop(1, 'rgba(10,12,34,0)'); g.fillStyle = gr; g.fillRect(0, 0, w, h); });
+  const san = new THREE.Mesh(new THREE.CircleGeometry(40, 48), new THREE.MeshBasicMaterial({ map: mo, transparent: true, depthWrite: false })); // sương mỏng mờ dần ra xa (không mép cứng) san.rotation.x = -Math.PI / 2; san.receiveShadow = true; s.add(san);
+  const mauV = [[0.75, 0.85, 1], [0.6, 0.75, 1], [1, 0.92, 0.7], [0.85, 0.7, 1], [0.7, 1, 0.9]];
+  const VAT = []; for (let i = 0; i < 260; i++) { const a = hash(i, 1) * 6.283, r = 2.2 + Math.pow(hash(i, 2), 0.7) * 45, y = 0.4 + Math.pow(hash(i, 3), 1.4) * 22; VAT.push([Math.cos(a) * r, y, Math.sin(a) * r, 0.06 + hash(i, 4) * (r > 20 ? 2.2 : 0.5), mauV[i % 5], hash(i, 5) * 6]); }
+  for (let i = 0; i < 40; i++) { const [x, y, z, c, m] = VAT[i]; const cau = mesh(i % 3 ? new THREE.SphereGeometry(c * 0.6, 12, 10) : new THREE.OctahedronGeometry(c * 0.7, 0), new THREE.MeshBasicMaterial({ color: new THREE.Color(...m) }), s, [x, y, z], { cast: false, outline: false }); }
+  k.capNhat.push(t => { for (const [x, y, z, c, m, ph] of VAT) { const p = V(x + Math.sin(t * 0.2 + ph) * 0.3, y + Math.sin(t * 0.35 + ph) * 0.25, z); k.FX.emit(p, c * 1.6, m, 0.55); if (y < 6) k.DUST.emit(V(p.x, 0.02, p.z), c * 1.2, m, 0.12); }
+    for (let i = 0; i < 300; i++) { const p = V((hash(i, 11) - 0.5) * 40, hash(i, 12) * 12, (hash(i, 13) - 0.5) * 40); p.y += Math.sin(t * 0.4 + i) * 0.2; k.FX.emit(p, 0.03, [0.8, 0.88, 1], 0.5 * (0.5 + 0.5 * Math.sin(t * 2 + i))); } });
+  const vien = new THREE.DirectionalLight(0x8aa8ff, 1.2); vien.position.set(-3, 4, -4); s.add(vien); const am = new THREE.HemisphereLight(0x5a6ab0, 0x141834, 0.7); s.add(am);
+  return {};
+};

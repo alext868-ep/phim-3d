@@ -1,0 +1,129 @@
+{
+ "dai": 5.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ],
+   "cam": [
+    [
+     "ho-lo",
+     "hips",
+     {
+      "pos": [
+       0.16,
+       0,
+       0.1
+      ]
+     }
+    ],
+    [
+     "ho-lo",
+     "hips",
+     {
+      "pos": [
+       -0.16,
+       0,
+       0.1
+      ]
+     }
+    ],
+    [
+     "ho-lo",
+     "hips",
+     {
+      "pos": [
+       0.2,
+       0,
+       -0.05
+      ]
+     }
+    ],
+    [
+     "ho-lo",
+     "hips",
+     {
+      "pos": [
+       -0.2,
+       0,
+       -0.05
+      ]
+     }
+    ],
+    [
+     "ho-lo",
+     "hips",
+     {
+      "pos": [
+       0,
+       0,
+       -0.17
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.5,
+    1.4,
+    2.6
+   ],
+   "nhin": [
+    0,
+    0.8,
+    0
+   ],
+   "fov": 40,
+   "den": {
+    "vi": [
+     2.5,
+     6,
+     14
+    ],
+    "nhin": [
+     0,
+     2,
+     0
+    ],
+    "fov": 50
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "…Ngưng Khí tầng một, đã ở ngay trước mắt.",
+   "at": 0.3
+  }
+ ],
+ "chu": [
+  {
+   "text": "Tập sau: Ngưng khí",
+   "kieu": "giua",
+   "tu": 3.8,
+   "den": 5.0
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.5
+ },
+ "am": {
+  "nhac": "lang",
+  "nhac_to": 0.45
+ },
+ "ma": "s56"
+}

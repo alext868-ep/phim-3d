@@ -1,0 +1,116 @@
+{
+ "dai": 4.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": false
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  },
+  {
+   "loai": "den-dau",
+   "vi": [
+    0.75,
+    0.74,
+    -0.55
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      0.0,
+      0.5
+     ],
+     "den": [
+      0.8,
+      1.0
+     ],
+     "t0": 0,
+     "t1": 1.4
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0.8,
+      1.0
+     ],
+     "huong": 170,
+     "tay": "khoanh",
+     "t0": 1.4
+    },
+    {
+     "hd": "di",
+     "tu": [
+      0.8,
+      1.0
+     ],
+     "den": [
+      0.0,
+      0.6
+     ],
+     "t0": 3.2,
+     "t1": 4.6
+    }
+   ],
+   "bieucam": [
+    [
+     3.0,
+     {
+      "happy": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.8,
+    1.5,
+    2.4
+   ],
+   "nhin": [
+    0.4,
+    1.3,
+    0.5
+   ],
+   "fov": 46
+  }
+ ],
+ "chu": [
+  {
+   "text": "① liền nhau   ② sau 2 canh giờ   ③ cách 1 ngày",
+   "kieu": "nho",
+   "y": 0.2,
+   "tu": 0.8,
+   "den": 4.4
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Hai lần đầu liền nhau. Lần ba — sau hai canh giờ canh đèn. Lần bốn — cách cả một ngày… Mỗi lần vào, phải cách nhau hơn hai canh giờ.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s48"
+}

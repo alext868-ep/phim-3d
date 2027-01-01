@@ -1,0 +1,90 @@
+{
+ "dai": 3.6,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.05,
+       1.2,
+       0.2
+      ],
+      "fingR": "palm",
+      "spine": [
+       0.25,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam": [
+    [
+     0.4,
+     {
+      "sad": 0.6,
+      "aa": 0.4
+     }
+    ],
+    [
+     2.0,
+     {
+      "angry": 0.3,
+      "surprised": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Ngoài đời thổ nạp lâu thì khoẻ khoắn… ở đây lại tức ngực. Trong mộng cảnh… không có linh khí!",
+   "nghi": true,
+   "at": 0.5,
+   "nv": "vl"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "cop",
+    0.4,
+    0.2
+   ]
+  ]
+ },
+ "ma": "s44"
+}

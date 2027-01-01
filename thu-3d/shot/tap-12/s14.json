@@ -1,0 +1,114 @@
+{
+ "dai": 6.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 120,
+     "tay": "buong",
+     "t0": 1.2,
+     "tu_huong": 0,
+     "xoay": 1.6
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 240,
+     "tay": "buong",
+     "t0": 3.0,
+     "tu_huong": 120,
+     "xoay": 1.6
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 360,
+     "tay": "buong",
+     "t0": 4.6,
+     "tu_huong": 240,
+     "xoay": 1.2
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      3,
+      -6
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.6,
+    1.2,
+    4.2
+   ],
+   "nhin": [
+    0,
+    1.2,
+    0
+   ],
+   "fov": 46,
+   "den": {
+    "nhin": [
+     0,
+     5.5,
+     -3
+    ],
+    "fov": 52
+   }
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.35
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Cậu tới một nơi không có bờ bến. Không mặt trời, không trăng sao — chỉ có vô số thứ phát sáng quanh mình.",
+   "at": 0.8
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "huyen-ao",
+    0,
+    0.25,
+    6
+   ]
+  ],
+  "nhac": "huyen",
+  "nhac_to": 0.3
+ },
+ "ma": "s14"
+}

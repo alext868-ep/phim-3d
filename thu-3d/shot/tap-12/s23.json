@@ -1,0 +1,123 @@
+{
+ "dai": 3.0,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": false
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  },
+  {
+   "loai": "den-dau",
+   "vi": [
+    0.75,
+    0.74,
+    -0.55
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.9,
+      0.48,
+      -0.6
+     ],
+     "huong": 90,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.02,
+       1.05,
+       0.35
+      ],
+      "fingR": "cam",
+      "spine": [
+       0.2,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-so",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.02
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl:tayP"
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     1.6,
+     {
+      "blink": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Lúc nãy… là nhìn hạt châu rồi tự nhiên buồn ngủ.",
+   "nghi": true,
+   "at": 0.2,
+   "nv": "vl"
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.4
+ },
+ "ma": "s23"
+}

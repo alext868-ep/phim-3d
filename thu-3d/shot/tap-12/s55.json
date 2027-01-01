@@ -1,0 +1,143 @@
+{
+ "dai": 4.6,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.02,
+       1.5,
+       0.15
+      ],
+      "fingR": "cam"
+     }
+    },
+    {
+     "hd": "toa-thien",
+     "t0": 1.0,
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ],
+   "cam": [
+    [
+     "ho-lo",
+     "hips",
+     {
+      "pos": [
+       0.16,
+       0,
+       0.1
+      ]
+     }
+    ],
+    [
+     "ho-lo",
+     "hips",
+     {
+      "pos": [
+       -0.16,
+       0,
+       0.1
+      ]
+     }
+    ],
+    [
+     "ho-lo",
+     "hips",
+     {
+      "pos": [
+       0.2,
+       0,
+       -0.05
+      ]
+     }
+    ],
+    [
+     "ho-lo",
+     "hips",
+     {
+      "pos": [
+       -0.2,
+       0,
+       -0.05
+      ]
+     }
+    ],
+    [
+     "ho-lo",
+     "hips",
+     {
+      "pos": [
+       0,
+       0,
+       -0.17
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "to-linh-khi",
+   "nv": "vl",
+   "tu": 0,
+   "den": 4.6,
+   "tu_vung": [
+    -5,
+    5,
+    -5,
+    5
+   ],
+   "mau": [
+    0.75,
+    0.85,
+    1
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 40,
+    "xa": 1.6,
+    "cao": 0.3
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 36
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Với linh căn của cậu, không có châu — phải mấy năm mới tới Ngưng Khí tầng một; thêm hoá linh thảo thì ba năm mươi năm. Nhưng giờ — linh khí không thiếu, lại có gấp mười lần thời gian…",
+   "at": 0.3
+  }
+ ],
+ "ma": "s55"
+}

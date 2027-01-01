@@ -1,0 +1,121 @@
+{
+ "dai": 3.4,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": false
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  },
+  {
+   "loai": "den-dau",
+   "vi": [
+    0.75,
+    0.74,
+    -0.55
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "hat-chau-10",
+   "vi": [
+    0.45,
+    0.76,
+    -0.45
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.5,
+      0.2
+     ],
+     "huong": 180,
+     "p": {
+      "handL": [
+       0.12,
+       1.65,
+       0.3
+      ],
+      "handR": [
+       -0.12,
+       1.65,
+       0.3
+      ],
+      "fingL": "cam",
+      "fingR": "cam",
+      "spine": [
+       -0.15,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "bat",
+     "rightHand",
+     {
+      "pos": [
+       0.1,
+       0,
+       0.05
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.3,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Có mười mây rồi — bên trong có khi đã khác…",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s08"
+}

@@ -1,0 +1,92 @@
+{
+ "dai": 3.4,
+ "boicanh": "rung",
+ "gio": "chieu",
+ "hu": [
+  {
+   "loai": "gian-ho-lo",
+   "vi": [
+    1.5,
+    0,
+    -1.2
+   ],
+   "huong": 10
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.2,
+      -0.5
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.05,
+       1.6,
+       0.35
+      ],
+      "fingR": "cam"
+     }
+    },
+    {
+     "hd": "di",
+     "tu": [
+      1.2,
+      -0.5
+     ],
+     "den": [
+      -5,
+      1.2
+     ],
+     "t0": 1.8,
+     "t1": 3.4,
+     "chuky": 0.6
+    }
+   ],
+   "cam": [
+    [
+     "ho-lo",
+     "leftHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.02
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.0,
+    1.6,
+    4.2
+   ],
+   "nhin": [
+    0.6,
+    1.2,
+    -0.8
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Hồ lô vừa hái — rót linh tuyền vào — có lừa được mộng cảnh không?",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s52"
+}

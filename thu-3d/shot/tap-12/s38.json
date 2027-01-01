@@ -1,0 +1,118 @@
+{
+ "dai": 5.0,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": false
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.5,
+      0.45,
+      0.15
+     ],
+     "huong": 180,
+     "tay": "dui"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.5,
+      0.35
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.02,
+       1.25,
+       0.2
+      ],
+      "handL": [
+       0.05,
+       1.22,
+       0.2
+      ],
+      "fingR": "cam",
+      "fingL": "cam"
+     },
+     "t0": 0.6
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-so",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.02
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.9,
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Mười lần! Trong mộng cảnh — thời gian gấp mười lần bên ngoài!",
+   "at": 0.8,
+   "nv": "vl"
+  },
+  {
+   "vai": "dan",
+   "text": "Lần đầu tiên, cậu thấy chắc chắn trên con đường tu tiên."
+  }
+ ],
+ "am": {
+  "nhac": "lang",
+  "nhac_to": 0.45
+ },
+ "ma": "s38"
+}

@@ -278,6 +278,12 @@ export const HD = {
     const p = HD.quy(nv, 9, { ...a, quy: 0.01 }); const w = 0.5 - 0.5 * Math.cos(u * 2 * Math.PI / (a.chuky || 2.2));
     p.spine = [0.55, 0, 0]; p.head = [-0.2, 0, 0]; p.handL = V(0.14, 0.05 + 0.3 * w, 0.62 - 0.15 * w); p.handR = V(-0.14, 0.05 + 0.3 * w, 0.62 - 0.15 * w); p.elbowL = V(0.6, -0.3, 0); p.elbowR = V(-0.6, -0.3, 0); p.fingL = p.fingR = 'cam'; return p;
   },
+  nhay(nv, u, a) { // nhảy tại chỗ: a.vi, a.huong, a.cao (độ cao bật, m) hoặc a.cao_dan [đầu, cuối] tăng dần theo từng nhịp, a.chuky (giây/nhịp)
+    const k = unitK(nv); const p = coBan({ ...a, cao: 0 }); const T = a.chuky || 0.9; const n = Math.floor(u / T), x = (u % T) / T; const h = a.cao_dan ? lerp(a.cao_dan[0], a.cao_dan[1], Math.min(1, n / Math.max(1, (a.so || 6) - 1))) : (a.cao ?? 0.4);
+    const bay = x > 0.25 && x < 0.85 ? Math.sin(Math.PI * (x - 0.25) / 0.6) : 0, nen = x <= 0.25 ? Math.sin(Math.PI * x / 0.25) : x >= 0.85 ? Math.sin(Math.PI * (x - 0.85) / 0.15) : 0;
+    p.pos.y += h * bay; p.drop = 0.18 * nen; p.footL = V(0.11, F + 0.05 * bay / k, 0.03); p.footR = V(-0.11, F + 0.05 * bay / k, -0.03); p.spine = [0.15 * nen - 0.05 * bay, 0, 0];
+    p.handL = V(0.25, 0.95 + 0.35 * bay, 0.1); p.handR = V(-0.25, 0.95 + 0.35 * bay, 0.1); p.fingL = p.fingR = 'fist'; return p;
+  },
   'nhin-xa'(nv, u, a) { const p = coBan(a); tayPose(p, a.tay); p.head = [-0.15, 0, 0]; return p; },
 };
 
