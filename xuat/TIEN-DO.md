@@ -14,15 +14,17 @@ node ghep_tong.mjs                     # khi đủ 6 tập → xuat/tien-nghich-
 |---|---|---|---|---|
 | 01 Ly hương | 48 | xong (giữ bản cũ) | 147 s | **ĐÃ CÓ `xuat/tap-01.mp4`** (máy chủ dựng trước khi đổi phân công). Mac: không cần làm gì, trừ khi CHO-NHAN-VAT ghi render lại. KHÔNG chạy `giong.py tap-01`. |
 | 02 Tiên nhân | 57 | xong | 258 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-02 --song 3` |
-| 03 Vô tình | 42 | đang tạo | — | đang chuẩn bị |
-| 04 Thế lợi | 55 | đang tạo | — | đang chuẩn bị |
+| 03 Vô tình | 42 | xong | 166 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-03 --song 3` |
+| 04 Thế lợi | 55 | xong | 361 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-04 --song 3` |
 | 05 Hạt châu đá | 49 | xong | 209 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-05 --song 3` |
-| 06 Nhập môn | 57 | đang tạo | — | đang chuẩn bị |
+| 06 Nhập môn | 57 | xong | 326 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-06 --song 3` |
 
 Ghi chú:
 - Mọi nhân vật đã có .vrm của Mac (quần chúng mượn mẫu `dan-lang-1/2`, `nu-quyen`, `truong-ho`, `de-tu-hnp`, engine tự nhuộm màu áo). Vương Lâm dùng bản `-rach` (Tập 3 bò bậc, Tập 5–6 sau khi rơi vực) và `-ao-xam` (Tập 6 cuối).
 - Tập nào dài hơn kịch bản là do thoại dài; giọng từ Tập 2 đã tăng tốc ~20%.
 - Shot cần render lại khi có .vrm mới: `xuat/CHO-NHAN-VAT.md`.
+
+Tổng dự kiến ≈ 24 phút. Thứ tự render gợi ý: 02 → 03 → 04 → 05 → 06 → `node ghep_tong.mjs`.
 
 ## Mac
 (Mac ghi 1 dòng mỗi tập render xong ở đây.)
