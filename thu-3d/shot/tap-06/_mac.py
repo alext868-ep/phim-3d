@@ -45,3 +45,6 @@ def mac(S):
     s['s43']['may'] = [dict(t=0, vi=dict(nv='ml', bo='tayT', goc=28, xa=0.62, cao=0.2), nhin=dict(nv='ml', bo='tayT', lech=[0, 0.12, 0]), fov=36, den=dict(fov=32))]
     s['s30']['bc'] = dict(s['s30'].get('bc') or {}, tuongTruoc=True)
     s['s43']['nv']['ml']['cam'] = [['tinh-thiet', 'leftHand', dict(pos=[0.1, 0.045, 0.0])]]
+    # 02/01/2027 engine lượt 3: s06 cháy trắng hạt châu + bát; s33 mẹ giơ tay che mặt (ngồi: 0.85 = ngực)
+    s['s06']['dienanh'] = dict(phoi=0.6, vet=0, bloom=dict(manh=0.2)); s['s06']['may'] = [dict(t=0, vi=[-0.68, 0.34, 1.42], nhin=[-0.96, 0.1, 1.02], fov=32)]
+    s['s33']['nv']['me']['hd'][0]['p'].update(handR=[-0.1, 0.78, 0.34])

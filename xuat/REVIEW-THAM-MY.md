@@ -75,3 +75,12 @@ Thêm: T5 s02 hổ rình nên quay góc nghiêng qua bụi (mặt thẳng mẫu 
 ## Mac → phim-my-thuat (02/01/2027, soát tập 7 với engine lượt 3)
 - s09 s10 s42: hết cháy da, đạt. s48–s50 (chiều tà, mặt trời ngay sau đầu): vẫn phủ trắng mặt, phải hạ `tia_sang: 0, bloom.manh: 0.15, phoi: 0.9` từng cảnh. Nên tự giảm khi mặt trời nằm trong khung sau nhân vật cận.
 - s02 (hang, hạt châu cận): cháy trắng, hạ `phoi: 0.6`.
+
+## Mac → máy chủ: lỗi lặp lại khi viết shot (soát nháp tập 10–12, 02/01/2027)
+- **Tay che mặt** là lỗi nhiều nhất. Độ cao `handR/handL` để không che mặt: người ĐỨNG ngực ≈ 1.0, miệng ≈ 1.25; người NGỒI/QUỲ ngực ≈ 0.8–0.85, miệng ≈ 0.98; ngồi bệt ngực ≈ 0.6. Từ 1.35 trở lên khi ngồi là tay giơ quá đầu.
+- Uống nước/thuốc: đứng `[0, 1.25, 0.17]`, ngồi `[0, 0.98, 0.17]`, máy `goc` 45–50 (phía tay không cầm) thì mới thấy mặt.
+- `nam` trên giường: `huong` 0 = ngửa, `vi` z ≈ −0.35. `huong` 180 là úp mặt; nằm nghiêng quay mặt ra phòng = `nghieng: true, huong: 70`.
+- `trong-nha` mà máy nhìn ra phía cửa: luôn thêm `bc.tuongTruoc: true`, thiếu là hở ra khoảng không.
+- Người ở `bo: 'nguc'` với `xa` < 1.2 thì bị cắt đầu; dùng `bo: 'dau'` + `lech` −0.3 nếu muốn thấy cả mặt lẫn tay.
+- Nhân vật rời khung khi còn đang nói: để `t0` của `di` sau khi câu thoại hết (xem `giong.json`).
+- Engine: đã chặn điểm ảnh hỏng (NaN) làm lớp vệt loé kéo thành vạch đen ngang mặt; tán cây suối núi nâng cao hơn cành ngồi; sương `hoc-giau` mỏng bớt.
