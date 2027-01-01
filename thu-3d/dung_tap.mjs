@@ -11,7 +11,7 @@ const chi = A.chi ? String(A.chi).split(',') : null;
 const mt = f => fs.existsSync(f) ? fs.statSync(f).mtimeMs : 0;
 const engineT = Math.max(...fs.readdirSync(path.join(ROOT, 'engine')).map(f => mt(path.join(ROOT, 'engine', f))), mt(path.join(ROOT, 'shot.html')));
 const can = T.shots.filter(m => (!chi || chi.includes(m)) && (A.lai || mt(path.join(KD, m + '.mp4')) < Math.max(mt(path.join(SD, m + '.json')), mt(path.join(SD, 'giong.json')), A['ke-engine'] ? 0 : engineT)));
-if (!chi && can.length === T.shots.length) fs.rmSync(path.join(ROOT, 'kiem', tap + '.txt'), { force: true }); // render cả tập: ghi lại nhật ký kiểm từ đầu
+if (!chi && !A['chi-ghep'] && can.length === T.shots.length) fs.rmSync(path.join(ROOT, 'kiem', tap + '.txt'), { force: true }); // render cả tập: ghi lại nhật ký kiểm từ đầu
 console.log('can render', can.join(' ') || '(không)');
 function chay(ma, lan = 0) {
   return new Promise(res => {
