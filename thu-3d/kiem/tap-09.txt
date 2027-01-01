@@ -88,3 +88,14 @@ s67: người đang nói (ton) mất đầu khỏi khung t=7.5
 s67: người đang nói (ton) mất đầu khỏi khung t=8.0
 s67: người đang nói (ton) mất đầu khỏi khung t=8.5
 s68: ton chìm 0.16m → bù
+s04: đèn quá mạnh ở mặt → đã hạ đèn còn 35%
+s03: đèn quá mạnh ở mặt → đã hạ đèn còn 35%
+s03: người đang nói (vl) mất đầu khỏi khung t=5.0
+s03: người đang nói (vl) mất đầu khỏi khung t=5.5
+s03: người đang nói (vl) mất đầu khỏi khung t=6.0
+s03: người đang nói (vl) mất đầu khỏi khung t=6.5
+s03: người đang nói (vl) mất đầu khỏi khung t=7.0
+s03: người đang nói (vl) mất đầu khỏi khung t=7.5
+s03: người đang nói (vl) mất đầu khỏi khung t=8.0
+s03: người đang nói (vl) mất đầu khỏi khung t=8.5
+s05: khung trống (không thấy nhân vật nào) t=0.0

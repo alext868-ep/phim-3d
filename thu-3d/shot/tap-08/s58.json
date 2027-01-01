@@ -4,7 +4,8 @@
  "gio": "sang-suong",
  "bc": {
   "hai_giuong": true,
-  "cuaSang": "#c8ccd4"
+  "cuaSang": "#c8ccd4",
+  "tuongTruoc": true
  },
  "nv": {
   "th": {
@@ -129,7 +130,7 @@
    "vi": {
     "nv": "vl",
     "bo": "dau",
-    "goc": -50,
+    "goc": 12,
     "xa": 1.0,
     "cao": 0
    },
@@ -138,7 +139,7 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.12,
+     -0.08,
      0
     ]
    },

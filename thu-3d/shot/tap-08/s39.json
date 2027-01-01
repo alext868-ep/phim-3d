@@ -85,5 +85,8 @@
    "nghi": true
   }
  ],
- "ma": "s39"
+ "ma": "s39",
+ "dienanh": {
+  "tia_sang": 0.25
+ }
 }

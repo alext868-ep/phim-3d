@@ -4,7 +4,8 @@
  "gio": "sang",
  "bc": {
   "hai_giuong": true,
-  "cuaSang": "#f0e0b0"
+  "cuaSang": "#f0e0b0",
+  "tuongTruoc": true
  },
  "nv": {
   "vl": {
@@ -13,8 +14,8 @@
     {
      "hd": "dung",
      "vi": [
-      1.5,
-      1.2
+      1.35,
+      0.8
      ],
      "huong": 160,
      "tay": "khoanh"

@@ -4,7 +4,8 @@
  "gio": "sang-suong",
  "bc": {
   "hai_giuong": true,
-  "cuaSang": "#c8ccd4"
+  "cuaSang": "#c8ccd4",
+  "tuongTruoc": true
  },
  "nv": {
   "th": {
@@ -19,9 +20,9 @@
      "huong": 30,
      "p": {
       "handR": [
-       -0.05,
-       1.1,
-       0.35
+       -0.1,
+       0.95,
+       0.3
       ],
       "fingR": "cam"
      }
@@ -72,6 +73,12 @@
  "may": [
   {
    "t": 0,
+   "kieu": "ots",
+   "nv": "vl",
+   "doi": "th"
+  },
+  {
+   "t": 4.6,
    "vi": [
     1.6,
     1.5,
@@ -80,7 +87,7 @@
    "nhin": [
     0.2,
     1.0,
-    -0.2
+    -0.6
    ],
    "fov": 44
   }

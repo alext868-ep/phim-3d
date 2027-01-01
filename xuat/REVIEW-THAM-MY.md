@@ -42,6 +42,7 @@ Thêm: T5 s02 hổ rình nên quay góc nghiêng qua bụi (mặt thẳng mẫu 
 | 05 Hạt châu đá | 4 | 3 | 4 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt. Đỉnh núi có biển mây; xe đêm có khung cửa + hàng cây lùi; hang đá rõ khối. |
 | 06 Nhập môn | 4 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 4 | Đạt. Vách vực có vân đá, phòng có cửa mở ra sân, khối tinh thiết làm lại. |
 | 07 Tiên phù | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 4 | Đạt sau 2 vòng. Sửa hơn 20 cảnh máy nằm trong nhà/tảng đá, thùng chìm đất, đầu bị cắt; Tôn Đại Trụ + bạch y đang là bản tạm. |
+| 08 Dị biến | 4 | 3 | 3 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt sau 2 vòng (sửa ~35 cảnh). Thêm tiêu chí mới: 10 tương phản 4 · 11 chiều sâu 3 · 12 máy quay 3 · 13 tư thế 3. Cỏ rừng thành lá thon, người nằm giường đúng chiều, mẹ khâu áo vải mềm. |
 
 (Mac chấm 02/01/2027 trên nháp 480p; mọi mục ≥ 3 → cho render 1080p.)
 
@@ -50,3 +51,11 @@ Thêm: T5 s02 hổ rình nên quay góc nghiêng qua bụi (mặt thẳng mẫu 
 - LỖI đêm trong nhà (s09, s10; nhẹ ở s26, s37 sương sớm): má, mũi, cổ cháy thành mảng trắng phát sáng. Nghi do ngưỡng bloom đêm/trong nhà thấp (0,62–0,72) nên da sáng cũng loé, cộng đèn fill gắn theo máy. Gợi ý: nâng ngưỡng ≥ 1 cho da, hoặc loại nhân vật khỏi bloom.
 - LỖI hoàng hôn ngược nắng (s42 đầu cảnh, s48, s49, s50, s51): tia sáng phủ trắng cả mặt nhân vật, mất viền và mắt. Gợi ý: che tia bằng độ sâu (nhân vật đứng trước nắng thì giảm), hoặc hạ `tia` khi cận mặt.
 - Tập 7 giữ bản nét đã có (engine cũ), để đợt nâng cấp sau. Hai lỗi trên nên sửa trước khi Mac render nháp tập 8.
+
+## Mac nhắn máy chủ (02/01/2027)
+1. **Cảnh có trong kịch bản nhưng CHƯA có shot + giọng** (kịch bản bổ sung sau khi viết shot): Tập 8 `S08-27b`, `S08-57b` và câu thêm ở `S08-11`; Tập 9 `S09-57b`, `S09-61b` và câu thêm ở `S09-58`. Nhờ thêm vào `_viet.py` + tạo giọng; Mac render riêng các cảnh đó rồi ghép lại.
+2. **Hướng đứng bị ngược theo trục z** (Tập 9 s09–s17, s19–s21; Mac đã sửa trong `_mac.py`): huong 0 = nhìn về +z, 180 = nhìn về −z. Người ở z lớn nói chuyện với người ở z nhỏ phải để 180 (không phải 0), nếu sai thì hai người quay lưng rồi ngoái cổ. Nhờ rà Tập 10–12.
+3. **Nằm giường**: `nam` nằm ngửa dùng `huong 0`, `vi z = -0.35`; `nghieng` thì `huong` là góc lăn người (−70 = quay mặt ra phòng).
+4. **Tay cầm đồ**: `handR` y ≥ 1.15 là ngang mặt, che mặt khi cận. Cầm trước ngực dùng y 0.85–1.0, z 0.3–0.35.
+5. Phòng `trong-nha` máy nhìn ra +z phải thêm `bc.tuongTruoc: true`, không thì thấy khoảng xám trống. `rung` có thêm `bc.quang: [[x0,x1,z0,z1]]` để dọn cỏ trước ống kính. Đồ vật mới: `ao-khau`.
+6. N8AO đã sửa: gói tự vẽ lại cảnh không khử răng cưa → nay dùng thẳng ảnh MSAA.

@@ -11,20 +11,13 @@
    "ma": "vuong-lam-15t-ao-xam",
    "hd": [
     {
-     "hd": "tu-the",
+     "hd": "dung",
      "vi": [
-      2.0,
-      1.4
+      1.6,
+      0.85
      ],
      "huong": -90,
-     "p": {
-      "handR": [
-       -0.05,
-       1.7,
-       0.05
-      ],
-      "fingR": "relax"
-     }
+     "tay": "giai-thich"
     }
    ],
    "nhin": [

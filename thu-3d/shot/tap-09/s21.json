@@ -12,7 +12,7 @@
       0,
       9.6
      ],
-     "huong": 180,
+     "huong": 0,
      "tay": "sau"
     },
     {
@@ -21,10 +21,10 @@
       0,
       9.6
      ],
-     "huong": 0,
+     "huong": 160,
      "tay": "sau",
      "t0": 1.4,
-     "tu_huong": 180
+     "tu_huong": 0
     }
    ],
    "nhin": [

@@ -148,3 +148,44 @@ s04: ton chìm 0.16m → bù
 s03: ton chìm 0.16m → bù
 s05: ton chìm 0.16m → bù
 s06: khung trống (không thấy nhân vật nào) t=2.0
+s17: khung trống (không thấy nhân vật nào) t=0.0
+s17: khung trống (không thấy nhân vật nào) t=0.5
+s17: khung trống (không thấy nhân vật nào) t=1.0
+s17: khung trống (không thấy nhân vật nào) t=1.5
+s17: khung trống (không thấy nhân vật nào) t=2.0
+s17: khung trống (không thấy nhân vật nào) t=2.5
+s17: khung trống (không thấy nhân vật nào) t=3.0
+s20: khung trống (không thấy nhân vật nào) t=0.0
+s20: khung trống (không thấy nhân vật nào) t=0.5
+s20: khung trống (không thấy nhân vật nào) t=1.0
+s20: khung trống (không thấy nhân vật nào) t=2.5
+s20: khung trống (không thấy nhân vật nào) t=3.0
+s23: khung trống (không thấy nhân vật nào) t=0.0
+s24: khung trống (không thấy nhân vật nào) t=4.0
+s26: khung trống (không thấy nhân vật nào) t=0.0
+s35: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s36: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s37: đèn quá mạnh ở mặt → đã hạ đèn còn 18%
+s38: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
+s39: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s45: đèn quá mạnh ở mặt → đã hạ đèn còn 58%
+s45: đèn quá mạnh ở mặt → đã hạ đèn còn 59%
+s46: me chìm 0.03m → bù
+s47: khung trống (không thấy nhân vật nào) t=0.0
+s47: khung trống (không thấy nhân vật nào) t=0.5
+s47: khung trống (không thấy nhân vật nào) t=1.0
+s52: đèn quá mạnh ở mặt → đã hạ đèn còn 43%
+s52: đèn quá mạnh ở mặt → đã hạ đèn còn 44%
+s58: đèn quá mạnh ở mặt → đã hạ đèn còn 35%
+s58: người đang nói (th) mất đầu khỏi khung t=3.5
+s58: người đang nói (th) mất đầu khỏi khung t=4.0
+s58: người đang nói (th) mất đầu khỏi khung t=4.5
+s58: người đang nói (th) mất đầu khỏi khung t=5.0
+s58: người đang nói (th) mất đầu khỏi khung t=5.5
+s58: đèn quá mạnh ở mặt → đã hạ đèn còn 35%
+s58: người đang nói (th) mất đầu khỏi khung t=3.5
+s58: người đang nói (th) mất đầu khỏi khung t=4.0
+s58: người đang nói (th) mất đầu khỏi khung t=4.5
+s58: người đang nói (th) mất đầu khỏi khung t=5.0
+s58: người đang nói (th) mất đầu khỏi khung t=5.5
