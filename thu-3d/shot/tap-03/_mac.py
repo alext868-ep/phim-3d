@@ -43,3 +43,4 @@ def mac(S):
     # s23: ngất xong chỉ thấy đế giày, người hơi lơ lửng -> hạ sát bậc, cắt góc ngang thấy cả người
     s['s23']['nv']['vl']['hd'][1].update(vi=[40.0, 0.45], cao=16.08)
     s['s23']['may'].append(dict(t=1.75, vi=[38.3, 17.45, 1.3], nhin=[40.0, 16.3, -0.2], fov=42))
+    s['s15']['may'] = [dict(t=0, vi={'nv': 'mv', 'bo': 'dau', 'goc': 48, 'xa': 0.95, 'cao': -0.22}, nhin={'nv': 'mv', 'bo': 'dau'}, fov=32)]  # trước chỉ thấy gáy người trung niên

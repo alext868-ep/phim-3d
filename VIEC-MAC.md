@@ -175,21 +175,21 @@ Mô tả: `truyen/tom-tat-chuong-51-70.md`. (Bản Khởi Điểm hiện hành g
 
 ## Chương 71–80 (lô mới — Tập 32 →)
 Mô tả: `truyen/tom-tat-chuong-71-80.md`.
-- [ ] vuong-lam-24t-toc-dai — **VL sau 4 năm bế quan** (~24 trông ~20): **tóc đen dài tới eo** buông xoã, da trắng, mắt sáng lạnh; áo đỏ nội môn cũ đã bạc màu → về sau đổi **áo xanh đen thường** (tự quyết) — biến thể từ `vuong-lam-20t-ao-do`
-- [ ] lich-hai — **Lịch Hải** (tam sư huynh Huyền Đạo Tông): trung niên ~40, **áo đen**, mắt như điện, râu ngắn, đạp **phi kiếm xanh lục nhỏ**
-- [ ] tu-phi — **Từ Phi** (= Từ sư muội ~19): **áo tím Huyền Đạo Tông**, bím tóc to đã búi lên, mày ngài mắt sáng, yêu kiều hơn — biến thể từ `tu-su-muoi`
-- [ ] tieu-su-de-hd — tiểu sư đệ Huyền Đạo Tông: cậu bé 8–9 tuổi, áo tím nhỏ, mặt tròn, nhát
-- [ ] lieu-tam — **Liễu Tam** đại tiêu đầu: ~45, không vạm vỡ mà rắn chắc, râu quai nón tỉa gọn, áo chẽn nâu + đai da, cưỡi ngựa
-- [ ] duong-sam — **Dương Sâm** tiêu sư: ~20, tinh tráng, tóc buộc cao, áo chẽn xám xanh, cười nhếch
-- [ ] luu-lao-ngu — **Lưu Lão Ngũ**: ~35, **mặt đen**, to con, áo chẽn đen
-- [ ] vuong-tien-sinh — **Vương tiên sinh** thư sinh tướng số: ~45, **áo lam**, mặt trắng **trán rộng**, râu ba chòm
-- [ ] tieu-su — tiêu sư/ hộ vệ (quần chúng, 1 mẫu): áo chẽn xám, khăn đầu, đao
-- [ ] tong-hanh — **Tống Hành "Kền kền"**: lão ~60 **gầy như que củi**, mũi khoằm, áo đen
-- [ ] hac-y-nhan — hắc y nhân (quần chúng, 1 mẫu): áo đen bó, khăn che nửa mặt
-- [ ] truong-ho-28t — **Trương Hổ ~28**: mặt **âm trầm, mấy vết sẹo sâu**, áo đen đại đương gia — biến thể từ `truong-ho` (lớn lên)
-- [ ] bach-trien — **Bạch Triển**: trung niên ~40, **áo trắng**, mặt xanh xao, môi đỏ (hút huyết), mắt dị quang
-- [ ] de-tu-dang-gia — đệ tử Đằng gia gác cổng (1 mẫu): áo vàng nhạt, tươi cười
-- [ ] tu-si-truc-co-dang — tu sĩ Trúc Cơ ~30 mặt âm trầm (Đằng gia thành): áo bào xám bạc, tay áo rộng
+- [x] vuong-lam-24t-toc-dai — (Mac xong 02/01/2027, biến thể .vrm) **VL sau 4 năm bế quan** (~24 trông ~20): **tóc đen dài tới eo** buông xoã, da trắng, mắt sáng lạnh; áo đỏ nội môn cũ đã bạc màu → về sau đổi **áo xanh đen thường** (tự quyết) — biến thể từ `vuong-lam-20t-ao-do`
+- [x] lich-hai — (Mac xong 02/01/2027, biến thể .vrm) **Lịch Hải** (tam sư huynh Huyền Đạo Tông): trung niên ~40, **áo đen**, mắt như điện, râu ngắn, đạp **phi kiếm xanh lục nhỏ**
+- [x] tu-phi — (Mac xong 02/01/2027, biến thể .vrm) **Từ Phi** (= Từ sư muội ~19): **áo tím Huyền Đạo Tông**, bím tóc to đã búi lên, mày ngài mắt sáng, yêu kiều hơn — biến thể từ `tu-su-muoi`
+- [x] tieu-su-de-hd — (Mac xong 02/01/2027, biến thể .vrm) tiểu sư đệ Huyền Đạo Tông: cậu bé 8–9 tuổi, áo tím nhỏ, mặt tròn, nhát
+- [x] lieu-tam — (Mac xong 02/01/2027, biến thể .vrm) **Liễu Tam** đại tiêu đầu: ~45, không vạm vỡ mà rắn chắc, râu quai nón tỉa gọn, áo chẽn nâu + đai da, cưỡi ngựa
+- [x] duong-sam — (Mac xong 02/01/2027, biến thể .vrm) **Dương Sâm** tiêu sư: ~20, tinh tráng, tóc buộc cao, áo chẽn xám xanh, cười nhếch
+- [x] luu-lao-ngu — (Mac xong 02/01/2027, biến thể .vrm) **Lưu Lão Ngũ**: ~35, **mặt đen**, to con, áo chẽn đen
+- [x] vuong-tien-sinh — (Mac xong 02/01/2027, biến thể .vrm) **Vương tiên sinh** thư sinh tướng số: ~45, **áo lam**, mặt trắng **trán rộng**, râu ba chòm
+- [x] tieu-su — (Mac xong 02/01/2027, biến thể .vrm) tiêu sư/ hộ vệ (quần chúng, 1 mẫu): áo chẽn xám, khăn đầu, đao
+- [x] tong-hanh — (Mac xong 02/01/2027, biến thể .vrm) **Tống Hành "Kền kền"**: lão ~60 **gầy như que củi**, mũi khoằm, áo đen
+- [x] hac-y-nhan — (Mac xong 02/01/2027, biến thể .vrm) hắc y nhân (quần chúng, 1 mẫu): áo đen bó, khăn che nửa mặt
+- [x] truong-ho-28t — (Mac xong 02/01/2027, biến thể .vrm) **Trương Hổ ~28**: mặt **âm trầm, mấy vết sẹo sâu**, áo đen đại đương gia — biến thể từ `truong-ho` (lớn lên)
+- [x] bach-trien — (Mac xong 02/01/2027, biến thể .vrm) **Bạch Triển**: trung niên ~40, **áo trắng**, mặt xanh xao, môi đỏ (hút huyết), mắt dị quang
+- [x] de-tu-dang-gia — (Mac xong 02/01/2027, biến thể .vrm) đệ tử Đằng gia gác cổng (1 mẫu): áo vàng nhạt, tươi cười
+- [x] tu-si-truc-co-dang — (Mac xong 02/01/2027, biến thể .vrm) tu sĩ Trúc Cơ ~30 mặt âm trầm (Đằng gia thành): áo bào xám bạc, tay áo rộng
 - Phim-3d lo: hang núi trọc bịt đá phủ dây leo, mặc tinh thú (thú đen có tinh thể trên lưng — tự quyết), đoàn xe ngựa tiêu cục, phi kiếm đổi màu + vỏ kiếm đen, tiên xà (que gỗ đen), ngọc phù chín ký hiệu vàng, Đằng gia thành (thị trấn tu chân).
 - Tập 32 cần: **vuong-lam-24t-toc-dai**, **lich-hai**, **tu-phi**, **tieu-su-de-hd** (làm trước) + cha-gia, me-gia.
 - Tập 33 cần: **lieu-tam**, **duong-sam**, **luu-lao-ngu**, **vuong-tien-sinh**, **tieu-su** (1 mẫu). Phim-3d lo: ngựa ×~20 + xe ngựa ×~12, cờ tiêu "Uy Vũ", lều, lửa trại.

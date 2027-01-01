@@ -201,8 +201,9 @@ function cay(parent, pos, s = 1, seed = 1) {
   const than = mesh(new THREE.CylinderGeometry(0.1 * s, 0.22 * s, 2.3 * s, 9, 4), m.goToi, g, [0, 1.15 * s, 0], { outline: 0.012, rot: [0, 0, nghieng] });
   { const P = than.geometry.attributes.position; for (let i = 0; i < P.count; i++) { const y = P.getY(i) / s; P.setX(i, P.getX(i) + Math.sin(y * 1.6 + seed) * 0.06 * s); if (y < -0.9) { const k = 1 + (-0.9 - y) * 1.8; P.setX(i, P.getX(i) * k); P.setZ(i, P.getZ(i) * k); } } than.geometry.computeVertexNormals(); }
   for (let b = 0; b < 3; b++) { const a = b * 2.1 + hash(seed, b) ; const L = (0.7 + hash(seed, b + 3) * 0.5) * s; const c = mesh(new THREE.CylinderGeometry(0.03 * s, 0.07 * s, L, 6), m.goToi, g, [Math.cos(a) * L * 0.35, (1.9 + b * 0.25) * s, Math.sin(a) * L * 0.35], { outline: 0.008 }); c.rotation.set(Math.sin(a) * 0.9, 0, -Math.cos(a) * 0.9); }
-  const c0 = [0x2c4a1e, 0x34502a, 0x3a4a1c][seed % 3], c1 = [0x7fa04a, 0x8aa85a, 0x9aa848][seed % 3];
-  const N = 7 + (seed % 3);
+  const bo = ((Math.round(seed) % 3) + 3) % 3; // seed âm/lẻ từng làm tán trắng bệch
+  const c0 = [0x2c4a1e, 0x34502a, 0x3a4a1c][bo], c1 = [0x7fa04a, 0x8aa85a, 0x9aa848][bo];
+  const N = 7 + bo;
   for (let i = 0; i < N; i++) { const a = i / N * 6.28 + hash(i, seed) * 0.8, rr = i === 0 ? 0 : (0.45 + hash(i, seed + 1) * 0.55) * s; const r = (i === 0 ? 1.05 : 0.55 + hash(i, seed + 4) * 0.45) * s;
     const y = (i === 0 ? 3.0 : 2.3 + hash(i, seed + 2) * 1.3) * s; mesh(cumLa(r, seed * 7 + i, c0, c1), _laCay, g, [Math.cos(a) * rr + nghieng * -1.2 * s, y, Math.sin(a) * rr], { outline: 0.018 }); }
   return g;
