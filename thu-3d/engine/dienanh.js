@@ -17,16 +17,16 @@ export const PRESET = {
   'hoang-hon': { troi: [0.5, 0.5, 0.95], phoi: 1.0, tm: 'agx', tp: 1.25, bh: 1.05, keyNv: 0.7, key: 1.3, fill: 0.8, rim: [0xff8a5a, 1.8], vien: [0.6, 0.3, 0.2, 3.0], bong: [0.55, 0.55, 0.85],
     suong: { mau: [0.45, 0.42, 0.7], dac: 0.02, tu: 8, max: 0.6 }, nen: { lanh: 0.4, nhat: 0.2, toi: 0.12 }, tach: { bong: [0.018, 0.012, 0.072], sang: [0.072, 0.024, -0.018], can: 0.45 },
     bloom: { manh: 0.65, nguong: 1.3, rong: 0.6 }, tia: 0.45, gian: 0.03, vignette: 0.48 },
-  'dem-trang': { vet: 0.35, ao: 3.0, troi: [0.35, 0.45, 0.95], keyNv: 0.7, keyNvMau: 0xffc890, den: 0.045, troi_toi: 0.2, phoi: 0.92, tm: 'agx', tp: 1.35, bh: 1.0, key: 1.25, fill: 0.6, rim: [0x9ab8ff, 2.0], vien: [0.25, 0.35, 0.62, 3.5], bong: [0.5, 0.58, 0.95],
+  'dem-trang': { do_max: 1.0, vet: 0.35, ao: 3.0, troi: [0.35, 0.45, 0.95], keyNv: 0.7, keyNvMau: 0xffc890, den: 0.045, troi_toi: 0.2, phoi: 0.92, tm: 'agx', tp: 1.35, bh: 1.0, key: 1.25, fill: 0.6, rim: [0x9ab8ff, 2.0], vien: [0.25, 0.35, 0.62, 3.5], bong: [0.5, 0.58, 0.95],
     suong: { mau: [0.12, 0.17, 0.32], dac: 0.03, tu: 6, max: 0.6 }, nen: { lanh: 0.3, nhat: 0.25, toi: 0.2 }, tach: { bong: [0, 0.018, 0.06], sang: [0.048, 0.03, 0], can: 0.6 },
     bloom: { manh: 0.9, nguong: 1.3, rong: 0.6 }, tia: 0.25, gian: 0.035, vignette: 0.55 },
-  'hang': { vet: 0.25, ao: 4.5, phoi: 1.15, tm: 'agx', tp: 1.35, bh: 0.95, key: 1.5, fill: 0.5, rim: [0x9fd0ff, 1.5], vien: [0.3, 0.45, 0.55, 3.0], bong: [0.45, 0.55, 0.7],
+  'hang': { do_max: 1.0, vet: 0.25, ao: 4.5, phoi: 1.15, tm: 'agx', tp: 1.35, bh: 0.95, key: 1.5, fill: 0.5, rim: [0x9fd0ff, 1.5], vien: [0.3, 0.45, 0.55, 3.0], bong: [0.45, 0.55, 0.7],
     suong: { mau: [0.16, 0.22, 0.26], dac: 0.05, tu: 3, max: 0.65 }, nen: { lanh: 0.3, nhat: 0.3, toi: 0.3 }, tach: { bong: [0, 0.024, 0.042], sang: [0.06, 0.042, 0], can: 0.55 },
     bloom: { manh: 0.75, nguong: 1.3, rong: 0.5 }, tia: 0.9, gian: 0.035, vignette: 0.6 },
-  'trong-nha': { vet: 0.2, ao: 4.0, phoi: 1.1, tm: 'agx', tp: 1.2, bh: 1.05, key: 1.2, fill: 0.7, rim: [0xbcd4ff, 1.3], vien: [0.35, 0.4, 0.55, 3.2], bong: [0.6, 0.62, 0.85],
+  'trong-nha': { do_max: 1.0, vet: 0.2, ao: 4.0, phoi: 1.1, tm: 'agx', tp: 1.2, bh: 1.05, key: 1.2, fill: 0.7, rim: [0xbcd4ff, 1.3], vien: [0.35, 0.4, 0.55, 3.2], bong: [0.6, 0.62, 0.85],
     suong: { mau: [0.35, 0.3, 0.28], dac: 0.03, tu: 4, max: 0.35 }, nen: { lanh: 0.25, nhat: 0.2, toi: 0.2 }, tach: { bong: [0, 0.018, 0.048], sang: [0.06, 0.03, -0.006], can: 0.5 },
     bloom: { manh: 0.7, nguong: 1.3, rong: 0.55 }, tia: 0.55, gian: 0.03, vignette: 0.5 },
-  'le-hoi': { vet: 0.45, ao: 3.0, phoi: 1.1, tm: 'agx', tp: 1.2, bh: 1.2, key: 1.15, fill: 0.7, rim: [0x88aaff, 1.6], vien: [0.3, 0.38, 0.65, 3.2], bong: [0.55, 0.55, 0.9],
+  'le-hoi': { do_max: 1.0, vet: 0.45, ao: 3.0, phoi: 1.1, tm: 'agx', tp: 1.2, bh: 1.2, key: 1.15, fill: 0.7, rim: [0x88aaff, 1.6], vien: [0.3, 0.38, 0.65, 3.2], bong: [0.55, 0.55, 0.9],
     suong: { mau: [0.2, 0.2, 0.38], dac: 0.022, tu: 8, max: 0.5 }, nen: { lanh: 0.3, nhat: 0.15, toi: 0.12 }, tach: { bong: [0, 0.012, 0.06], sang: [0.072, 0.03, -0.012], can: 0.5 },
     bloom: { manh: 1.0, nguong: 1.3, rong: 0.65 }, tia: 0.2, gian: 0.03, vignette: 0.5 },
   'nui-tien': { troi: [0.6, 0.72, 1.0], phoi: 1.05, troi_toi: 0.3, tm: 'aces', tp: 1.2, den: 0.03, bh: 1.25, key: 1.3, fill: 0.75, rim: [0xfff0d8, 1.5], vien: [0.45, 0.45, 0.4, 3.4], bong: [0.6, 0.7, 0.95],
@@ -263,6 +263,10 @@ export class DienAnh {
       const Ls = []; let sum = 0, ws = 0; for (let y = 0; y < 18; y++) for (let x = 0; x < 32; x++) { const v = this.bufDo[(y * 32 + x) * 4] / 255 * 14 - 10; const w = 1 - 0.6 * Math.hypot((x - 15.5) / 16, (y - 8.5) / 9); sum += v * w; ws += w; Ls.push(v); }
       Ls.sort((a, b) => a - b); const tb = Math.pow(2, sum / ws), p95 = Math.pow(2, Ls[Math.floor(Ls.length * 0.95)]);
       let kp = Math.pow((p.muc_xam ?? 0.2) / Math.max(tb, 1e-3), p.do_manh ?? 0.35); if (p95 * kp > 2.5) kp *= Math.pow(2.5 / (p95 * kp), 0.5);
+      // ưu tiên mặt chủ thể (như đo sáng điểm vào mặt): mặt không vượt ngưỡng → da còn khối sáng-tối, không trắng bệch
+      if (this._tamMat) { const q = this._tamMat.clone().add(V(0, 0.05, 0)).project(cam); if (q.z < 1 && Math.abs(q.x) < 1 && Math.abs(q.y) < 1) { const cx = Math.round((q.x * 0.5 + 0.5) * 31), cy = Math.round((q.y * 0.5 + 0.5) * 17); let lm = 0, nm = 0;
+        for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) { const x = cx + dx, y = cy + dy; if (x < 0 || y < 0 || x > 31 || y > 17) continue; lm = Math.max(lm, Math.pow(2, this.bufDo[(y * 32 + x) * 4] / 255 * 14 - 10)); nm++; }
+        const mm = (p.mat_max ?? 0.85) / p.phoi; if (nm && lm * kp > mm) kp = mm / lm; } }
       kp = clamp(kp, p.do_min ?? 0.6, p.do_max ?? 1.3); this.phoiTD = this.cat || this._daDo === undefined ? kp : lerp(this.phoiTD, kp, 0.12); this._daDo = 1; }
     u.phoi.value = p.phoi * (this.phoiTD || 1) * (0.88 + 0.12 * kng);
     u.tMau.value = mau.texture; this.quad.material = this.mCham; r.setRenderTarget(null); r.render(this.sc2, this.cam2);
