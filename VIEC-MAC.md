@@ -14,7 +14,7 @@ node ghep_tong.mjs                        # khi đủ tap-01..06 → xuat/tien-n
 ```
 (Đọc `thu-3d/ENGINE.md`; tập nào sẵn ghi trong `xuat/TIEN-DO.md` dòng "SẴN ĐỂ MAC RENDER". Trên Mac render tự dùng GPU Metal; đặt `CPU=1` nếu lỗi đồ hoạ.)
 Vòng lặp: git pull → tập "SẴN ĐỂ MAC RENDER" mà chưa có `xuat/tap-NN.mp4` (hoặc CHO-NHAN-VAT ghi cần render lại) → render → tự xem vài khung → commit `xuat/tap-NN.mp4` (>90MB thì nén lại; bản ghép tổng >90MB thì KHÔNG commit, chỉ gửi bản nén) → gửi chủ dự án → ghi 1 dòng vào `xuat/TIEN-DO.md` mục "Mac". Máy chủ không còn tạo tệp khoá `xuat/dang-render-tap-*.txt`.
-Lưu ý: `xuat/tap-01.mp4` đã có (máy chủ dựng trước khi đổi phân công) — chỉ cần render lại các shot ghi trong CHO-NHAN-VAT rồi `--ghep`. **Không chạy lại `giong.py tap-01`** (giọng Tập 1 giữ bản cũ khớp video đã có).
+Lưu ý: cả 6 tập là **bản dài 5–6 phút** (chủ dự án chốt); bản Tập 1 cũ 2'27" đã xoá — render Tập 1 mới từ đầu. Giọng do máy chủ làm sẵn (`giong/` + `giong.json`), Mac **không chạy `giong.py`**.
 
 ## ⚡ LÀM THEO MẪU (hướng đối tượng — chủ dự án yêu cầu): nhân vật sau chỉ ~5 phút
 Không tạo từ đầu mỗi nhân vật. Làm một lần bộ MẪU GỐC, sau đó mọi nhân vật = copy mẫu + sửa vài điểm.

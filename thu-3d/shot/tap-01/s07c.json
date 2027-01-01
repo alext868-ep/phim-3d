@@ -1,0 +1,133 @@
+{
+ "dai": 6.5,
+ "boicanh": "nha-vuong",
+ "gio": "dem",
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "chen",
+   "vi": [
+    0.6,
+    0.78,
+    0.55
+   ]
+  }
+ ],
+ "nv": {
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.95,
+      0.42,
+      0.6
+     ],
+     "huong": 90,
+     "tay": "chen"
+    }
+   ],
+   "cam": [
+    [
+     "chen",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ct"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.6
+     }
+    ]
+   ]
+  },
+  "ct": {
+   "ma": "chu-tu",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.95,
+      0.42,
+      0.6
+     ],
+     "huong": -90,
+     "tay": "chen"
+    }
+   ],
+   "cam": [
+    [
+     "chen",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:cha"
+    ]
+   ],
+   "bieucam": [
+    [
+     3.4,
+     {
+      "happy": 0.0
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.0,
+    1.35,
+    2.4
+   ],
+   "nhin": [
+    0.0,
+    1.05,
+    0.6
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "cha",
+   "nv": "cha",
+   "at": 0.3,
+   "text": "Lão Tứ, đường xa vất vả. Uống chén rượu cho ấm bụng đã."
+  },
+  {
+   "vai": "ct",
+   "nv": "ct",
+   "text": "Nhị ca, hôm nay em tới là có chuyện lớn."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "de",
+    0.08
+   ]
+  ],
+  "sfx": [
+   [
+    "go",
+    0.4,
+    0.15
+   ]
+  ]
+ },
+ "ma": "s07c"
+}

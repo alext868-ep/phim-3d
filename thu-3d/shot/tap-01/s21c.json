@@ -1,0 +1,97 @@
+{
+ "dai": 6.5,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "den": true
+ },
+ "nv": {
+  "me": {
+   "ma": "me",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.6,
+      0.5,
+      -1.2
+     ],
+     "huong": 90,
+     "tay": "sach-dui"
+    }
+   ],
+   "cam": [
+    [
+     "tay-nai",
+     "leftHand",
+     {
+      "pos": [
+       0.05,
+       -0.02,
+       0.1
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -0.3,
+      0.6,
+      -1.2
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.6
+     }
+    ],
+    [
+     3.5,
+     {
+      "sad": 0.8,
+      "blink": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.8,
+    1.2,
+    0.3
+   ],
+   "nhin": [
+    -0.6,
+    0.8,
+    -1.2
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.5,
+   "text": "Đêm cuối cùng ở nhà, mẹ cậu thức trắng. Từng chiếc áo, từng củ khoai… được gói thật chặt."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "de",
+    0.12
+   ]
+  ],
+  "nhac": "buon",
+  "nhac_to": 0.35
+ },
+ "ma": "s21c"
+}

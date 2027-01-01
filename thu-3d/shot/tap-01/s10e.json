@@ -1,0 +1,153 @@
+{
+ "dai": 7.0,
+ "boicanh": "nha-vuong",
+ "gio": "dem",
+ "nv": {
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.95,
+      0.42,
+      0.6
+     ],
+     "huong": 90,
+     "tay": "dui",
+     "dung_day": 0.2
+    },
+    {
+     "hd": "quy",
+     "t0": 1.3,
+     "vi": [
+      -0.2,
+      1.35
+     ],
+     "huong": 90,
+     "quy": 0.5
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ct"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.4,
+      "happy": 0.3
+     }
+    ]
+   ]
+  },
+  "me": {
+   "ma": "me",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.32,
+      0.42,
+      -0.05
+     ],
+     "huong": 0,
+     "tay": "dui",
+     "dung_day": 0.3
+    },
+    {
+     "hd": "quy",
+     "t0": 1.5,
+     "vi": [
+      0.2,
+      1.55
+     ],
+     "huong": 80,
+     "quy": 0.5
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ct"
+    ]
+   ]
+  },
+  "ct": {
+   "ma": "chu-tu",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.95,
+      0.42,
+      0.6
+     ],
+     "huong": -90,
+     "tay": "ban",
+     "dung_day": 1.6
+    },
+    {
+     "hd": "trao",
+     "t0": 2.6,
+     "vi": [
+      0.75,
+      1.3
+     ],
+     "huong": -90,
+     "cui": 0.4
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:cha"
+    ]
+   ],
+   "bieucam": [
+    [
+     1.8,
+     {
+      "surprised": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.3,
+    1.5,
+    4.2
+   ],
+   "nhin": [
+    0.2,
+    0.9,
+    1.0
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ct",
+   "nv": "ct",
+   "at": 2.6,
+   "text": "Nhị ca, nhị tẩu, đừng! Thiết Trụ cũng là cháu ruột của em mà!"
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "de",
+    0.06
+   ]
+  ]
+ },
+ "ma": "s10e"
+}

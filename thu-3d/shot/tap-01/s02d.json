@@ -1,0 +1,141 @@
+{
+ "dai": 6.0,
+ "boicanh": "duong-lang",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0,
+      0.42,
+      1.5
+     ],
+     "huong": 25,
+     "tay": "sach-dui"
+    }
+   ],
+   "cam": [
+    [
+     "sach",
+     "leftHand",
+     {
+      "pos": [
+       0.06,
+       -0.02,
+       0.05
+      ],
+      "rot": [
+       0,
+       0,
+       1.5
+      ]
+     }
+    ]
+   ],
+   "gio_toc": [
+    0.6,
+    0,
+    0.3
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:nd"
+    ]
+   ],
+   "bieucam": [
+    [
+     1.5,
+     {
+      "happy": 0.6
+     }
+    ]
+   ]
+  },
+  "nd": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -4.5,
+      0.3
+     ],
+     "den": [
+      -1.4,
+      0.6
+     ],
+     "t0": 0,
+     "t1": 2.4,
+     "tay": "cam"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -1.4,
+      0.6
+     ],
+     "huong": 60,
+     "tay": "vay",
+     "t0": 2.4
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.6,
+    1.3,
+    4.4
+   ],
+   "nhin": [
+    -0.8,
+    1.0,
+    1.0
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dl2",
+   "nv": "nd",
+   "at": 1.2,
+   "to": 1.2,
+   "text": "Thiết Trụ! Lại ngồi mơ màng đấy à? Về ăn cơm đi kẻo mẹ mày ra tận đây tìm!"
+  },
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "text": "Dạ, cháu về ngay đây chú!"
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.1
+   ]
+  ]
+ },
+ "ma": "s02d"
+}

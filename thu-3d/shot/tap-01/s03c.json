@@ -1,0 +1,88 @@
+{
+ "dai": 6.0,
+ "boicanh": "duong-lang",
+ "gio": "chang-vang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      1.5,
+      2.5
+     ],
+     "den": [
+      -4.5,
+      4.0
+     ],
+     "t0": 0,
+     "t1": 6.0,
+     "tay": "om-sach"
+    }
+   ],
+   "cam": [
+    [
+     "sach",
+     "leftHand",
+     {
+      "pos": [
+       0.02,
+       0.02,
+       0.06
+      ],
+      "rot": [
+       1.4,
+       0,
+       0
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     3.5,
+     [
+      20,
+      4,
+      -20
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3.0,
+    1.2,
+    8.0
+   ],
+   "nhin": [
+    -1.0,
+    1.0,
+    3.0
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.4,
+   "text": "Con đường mòn dẫn vào núi ấy… cậu đã nhìn nó suốt mười lăm năm, mà chưa một lần bước qua."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.12
+   ]
+  ],
+  "nhac": "lang",
+  "nhac_to": 0.4
+ },
+ "ma": "s03c"
+}

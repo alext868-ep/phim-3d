@@ -1,0 +1,152 @@
+{
+ "dai": 6.5,
+ "boicanh": "duong-lang",
+ "gio": "sang",
+ "hu": [
+  {
+   "loai": "xe-ngua",
+   "ten": "xe",
+   "duong": [
+    [
+     0,
+     -4,
+     20,
+     90
+    ],
+    [
+     10,
+     34,
+     20,
+     90
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "theo": "xe",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.25,
+      0.9,
+      -0.2
+     ],
+     "huong": -90,
+     "tay": "dui",
+     "p": {
+      "handL": [
+       0.12,
+       0.9,
+       0.35
+      ],
+      "fingL": "fist"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "tay-nai",
+     "leftHand",
+     {
+      "pos": [
+       0.02,
+       -0.08,
+       0.05
+      ]
+     }
+    ]
+   ],
+   "gio_toc": [
+    -1.2,
+    0,
+    0
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      40,
+      6,
+      -10
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.3
+     }
+    ]
+   ]
+  },
+  "ct": {
+   "ma": "chu-tu",
+   "theo": "xe",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0,
+      0.98,
+      1.0
+     ],
+     "huong": 0,
+     "tay": "ban",
+     "p": {
+      "head": [
+       0,
+       -0.6,
+       0
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    10,
+    2.4,
+    14
+   ],
+   "nhin": [
+    8,
+    1.5,
+    20
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.4,
+   "text": "Con đường ngày nào cậu chỉ dám nhìn từ xa… giờ cậu đang đi trên chính nó."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "vo-ngua",
+    0,
+    0.2,
+    7
+   ]
+  ],
+  "nhac": "lang",
+  "nhac_to": 0.4
+ },
+ "ma": "s24e"
+}

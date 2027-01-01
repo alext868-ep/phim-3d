@@ -248,6 +248,7 @@ shot('s25a', dai=4.4, boicanh='cong-nui', gio='sang-suong', may=[dict(t=0, vi=[0
      am=dict(nen=[['gio', 0.12]], sfx=[['trong-nho', 0.3, 0.3], ['trong-nho', 1.3, 0.3], ['chuong-cao', 2.2, 0.3, 2.5]], nhac='huyen', nhac_to=0.5))
 shot('s25b', dai=0.8, boicanh='cong-nui', gio='sang-suong', may=[dict(t=0, vi=[0.6, 2.4, 2.0], nhin=[2, 8, -30], fov=40)], hk=dict(fade_vao=0.01, loc='brightness(0)'), am=dict(sfx=[['chuong', 0.0, 0.25, 2.0]], nhac='im'))
 
+import sys; sys.path.insert(0, D); from _them import them; them(S)  # bản dài 5–6 phút
 for s in S:
     json.dump(s, open(os.path.join(D, s['ma'] + '.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 json.dump(dict(ma='tap-01', tieu_de='Tiên Nghịch — Tập 1: Ly hương', shots=[s['ma'] for s in S], them_cuoi=3), open(os.path.join(D, 'tap.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)

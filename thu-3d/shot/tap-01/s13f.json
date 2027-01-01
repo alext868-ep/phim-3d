@@ -1,0 +1,95 @@
+{
+ "dai": 5.5,
+ "boicanh": "nha-vuong",
+ "gio": "sang",
+ "nv": {
+  "me": {
+   "ma": "me",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7.5,
+      1.9
+     ],
+     "huong": 100,
+     "tay": "chap",
+     "p": {
+      "spine": [
+       0.1,
+       0,
+       0.15
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.8
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "gai-dau",
+     "vi": [
+      7.9,
+      2.2
+     ],
+     "huong": -100
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:me"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    7.7,
+    1.45,
+    3.5
+   ],
+   "nhin": [
+    7.7,
+    1.35,
+    2.0
+   ],
+   "fov": 36
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "me",
+   "nv": "me",
+   "at": 0.3,
+   "to": 0.7,
+   "text": "Thầy ấy ngày trước còn chê con ngốc nhất lớp đấy, nhớ không?"
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "dam-dong",
+    0.15
+   ]
+  ]
+ },
+ "ma": "s13f"
+}

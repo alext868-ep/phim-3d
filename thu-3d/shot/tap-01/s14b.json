@@ -1,0 +1,110 @@
+{
+ "dai": 7.0,
+ "boicanh": "quang-truong",
+ "gio": "chieu",
+ "nv": {
+  "tt": {
+   "ma": "tam-to",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.5,
+      3.0
+     ],
+     "huong": -100,
+     "tay": "cam"
+    }
+   ],
+   "cam": [
+    [
+     "gay",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:cha"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.3
+     }
+    ]
+   ]
+  },
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.3,
+      3.1
+     ],
+     "huong": 80,
+     "tay": "chap",
+     "cui": 0.45
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tt"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2.9,
+    1.5,
+    5.6
+   ],
+   "nhin": [
+    2.9,
+    1.2,
+    3.0
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "gia",
+   "nv": "tt",
+   "at": 0.3,
+   "text": "Lão nhị… nhà chú có phúc, có phúc lắm."
+  },
+  {
+   "vai": "cha",
+   "nv": "cha",
+   "text": "Tam tổ phụ, mời người lên ghế trên!"
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "dam-dong",
+    0.3
+   ]
+  ],
+  "nhac": "le-hoi",
+  "nhac_to": 0.45
+ },
+ "ma": "s14b"
+}

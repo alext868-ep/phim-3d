@@ -1,0 +1,107 @@
+{
+ "dai": 8.0,
+ "boicanh": "nha-vuong",
+ "gio": "dem",
+ "bc": {
+  "bat": false
+ },
+ "nv": {
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.95,
+      0.42,
+      0.6
+     ],
+     "huong": 90,
+     "tay": "chen"
+    }
+   ],
+   "cam": [
+    [
+     "chen",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ct"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.3
+     }
+    ]
+   ]
+  },
+  "ct": {
+   "ma": "chu-tu",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.95,
+      0.42,
+      0.6
+     ],
+     "huong": -90,
+     "tay": "chen"
+    }
+   ],
+   "cam": [
+    [
+     "chen",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:cha"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.0,
+    1.4,
+    2.6
+   ],
+   "nhin": [
+    0.0,
+    1.0,
+    0.6
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ct",
+   "nv": "ct",
+   "at": 0.4,
+   "text": "Năm đó nhị ca bị đuổi khỏi đại trạch, em còn nhỏ, chẳng giúp được gì. Lần này… coi như em trả món nợ ấy."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "de",
+    0.12
+   ]
+  ],
+  "nhac": "em",
+  "nhac_to": 0.3
+ },
+ "ma": "s12b"
+}

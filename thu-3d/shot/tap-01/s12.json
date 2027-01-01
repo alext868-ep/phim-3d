@@ -2,6 +2,9 @@
  "dai": 3.6,
  "boicanh": "trong-nha",
  "gio": "dem",
+ "bc": {
+  "bong": true
+ },
  "nv": {
   "vl": {
    "ma": "vuong-lam-15t",
@@ -74,8 +77,5 @@
   "nhac": "em",
   "nhac_to": 0.3
  },
- "ma": "s12",
- "bc": {
-  "bong": true
- }
+ "ma": "s12"
 }

@@ -6,7 +6,7 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 FF = os.environ.get('FFMPEG') or (r'C:\ProgramData\chocolatey\bin\ffmpeg.exe' if os.name == 'nt' else 'ffmpeg')
 FPS = 24
-# vai: (giọng, tốc độ, cao độ, âm lượng) — tốc độ đã tăng ~20% từ Tập 2 cho nhịp thoại anime (Tập 1 giữ bản cũ đã dựng)
+# vai: (giọng, tốc độ, cao độ, âm lượng) — tốc độ tăng ~20% cho nhịp thoại anime (áp cho cả 6 tập)
 VAI = {
     'dan': ('vi-VN-NamMinhNeural', '+8%', '-12Hz', '+0%'),   # dẫn truyện: trầm, chậm
     'vl': ('vi-VN-NamMinhNeural', '+20%', '+14Hz', '+0%'),    # Vương Lâm 15 tuổi

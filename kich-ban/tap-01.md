@@ -68,3 +68,29 @@ VL = vuong-lam-15t · CHA · ME · CT = chu-tu · BC = bac-ca · VT = vuong-trac
 **Sửa so với bản 2D:** chữ nhá tập sau đổi "Ngày tuyển chọn" → **"Tập sau: Tiên nhân"** (theo tên chương 2). Tổng ≈ 129 s (giữ thời lượng từng shot của kịch bản kỹ thuật; chỉnh theo độ dài giọng đọc).
 
 ## Nhân vật cần cho tập: VL, CHA, ME, CT, BC, VT, DL, TT, (bóng tiên nhân = truong-su-huynh tô đen). Bối cảnh: B01–B09.
+
+## BẢN DÀI 5–6 PHÚT (chủ dự án chốt) — shot bổ sung (chèn sau shot ghi trong ngoặc)
+Nguồn tình tiết: `00-tom-tat-chuong.md` mục Chương 1 (các ý bị lược ở bản ngắn). Mã shot trong `thu-3d/shot/tap-01/` (bộ sinh `_them.py`).
+| Shot (sau) | s | Nội dung | Thoại |
+|---|---|---|---|
+| S02c (S02b) | 6 | VL lật sách bên bờ đá | DẪN: nhà thợ mộc khá giả, cha mẹ cho đi học thay vì ra đồng |
+| S02d (S02c) | 6 | người làng vác cuốc đi qua gọi | DL: "Thiết Trụ! Lại ngồi mơ màng…" — VL: "Dạ, cháu về ngay!" |
+| S03c (S03b) | 6 | VL ôm sách đi về, ngoái nhìn lối vào núi | DẪN: con đường mòn nhìn suốt mười lăm năm |
+| S04c/d (S04b) | 6+5 | VL đáp cha; mẹ gọi vào ăn | VL: "Sách thầy đồ cho, con học gần thuộc hết rồi." — MẸ: "…hôm nay có thịt đấy." |
+| S05c (S05b) | 4.5 | cha đứng dậy nghe vó ngựa | CHA: "Chắc lão Tứ tới rồi. Bà nó, thêm đôi đũa!" |
+| S07c (S07b) | 6.5 | cha rót rượu mời chú Tư | CHA: "…uống chén rượu cho ấm bụng." — CT: "…có chuyện lớn." |
+| S08c (S08b) | 8 | chú Tư giải thích Hằng Nhạc Phái, 3 suất tiến cử | CT: "Hằng Nhạc Phái là môn phái tiên nhân trên núi cao…" |
+| S10d (S10c) | 7.5 | mẹ hỏi tiên nhân có thật | MẸ/CT: người áo trắng đạp kiếm bay qua núi |
+| S10e (S10d) | 7 | **cha mẹ định quỳ lạy, chú Tư đỡ dậy** (truyện) | CT: "Thiết Trụ cũng là cháu ruột của em mà!" |
+| S12b/c (S12) | 8+5.5 | **cha và chú Tư uống rượu đêm** | CT: trả món nợ năm cha bị đuổi khỏi đại trạch — CHA: "Cạn chén này!" |
+| S13c (S13b) | 6.5 | **dân mười dặm tám xã** kéo tới | DẪN |
+| S13d (S13c) | 6 | **cha mẹ đáp lễ** | CHA: "Có chút quà mọn…" |
+| S13e/f (S13d) | 7+5.5 | **thầy đồ tới nhận là thầy của VL**; mẹ trêu con | THẦY ĐỒ / MẸ |
+| S14b (S14) | 7 | **Tam tổ phụ** tới, cha mời ghế trên | TT / CHA |
+| S19d (S19c) | 8.5 | **cha nâng chén trước toàn tiệc** (tự xưng Vương Thiên Thuỷ) | CHA |
+| S21c (S21a) | 6.5 | **đêm trước khi đi**: mẹ thức soạn tay nải | DẪN |
+| S22d (S22c) | 7.5 | VL quỳ lạy cha mẹ trước cổng | VL: "…đợi con về." |
+| S24d/e (S24b) | 9+6.5 | **trên xe ngựa với chú Tư** | CT: "Thiết Trụ, sợ không?…" — DẪN |
+| S17b (S17) | 5.5 | cận CHA lặng người nghe Bác Cả khoe con (phản ứng) | — |
+| S20c (S20b) | 6.5 | VL một mình dưới chiếc đèn lồng cuối cùng | VL (nghĩ): "Số của ta… không phải do ngươi định." |
+Nhân vật thêm: thầy đồ (`thay-do`, mượn mẫu `ngu-thuc` đổi màu áo).

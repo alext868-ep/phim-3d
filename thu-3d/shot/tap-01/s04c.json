@@ -1,0 +1,157 @@
+{
+ "dai": 6.0,
+ "boicanh": "nha-vuong",
+ "gio": "chang-vang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.1,
+      0.45
+     ],
+     "huong": 200,
+     "tay": "om-sach"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:cha"
+    ]
+   ],
+   "cam": [
+    [
+     "sach",
+     "leftHand",
+     {
+      "pos": [
+       0.02,
+       0.02,
+       0.06
+      ],
+      "rot": [
+       1.4,
+       0,
+       0
+      ]
+     }
+    ]
+   ],
+   "gat": [
+    [
+     0.6,
+     0.15
+    ]
+   ],
+   "bieucam": [
+    [
+     0.4,
+     {
+      "happy": 0.4
+     }
+    ]
+   ]
+  },
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      3.6,
+      -1.45
+     ],
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.12,
+       1.2,
+       0.5
+      ],
+      "elbowR": [
+       -0.5,
+       -0.5,
+       -0.2
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "tau",
+     "rightHand",
+     {
+      "rot": [
+       1.5,
+       0,
+       0
+      ],
+      "khoi": 0.25
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     3.6,
+     {
+      "happy": 0.4
+     }
+    ]
+   ],
+   "gat": [
+    [
+     3.8,
+     0.12
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.08,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.3,
+   "text": "Con biết rồi cha. Sách thầy đồ cho, con học gần thuộc hết rồi."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.08
+   ]
+  ]
+ },
+ "ma": "s04c"
+}

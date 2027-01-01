@@ -1,0 +1,121 @@
+{
+ "dai": 5.5,
+ "boicanh": "nha-vuong",
+ "gio": "dem",
+ "bc": {
+  "bat": false
+ },
+ "nv": {
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.95,
+      0.42,
+      0.6
+     ],
+     "huong": 90,
+     "tay": "chen",
+     "p": {
+      "handR": [
+       -0.2,
+       0.98,
+       0.42
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "chen",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ct"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.5,
+      "happy": 0.2
+     }
+    ]
+   ]
+  },
+  "ct": {
+   "ma": "chu-tu",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.95,
+      0.42,
+      0.6
+     ],
+     "huong": -90,
+     "tay": "chen"
+    }
+   ],
+   "cam": [
+    [
+     "chen",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:cha"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "cha",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 0.9
+   },
+   "nhin": {
+    "nv": "cha",
+    "bo": "dau"
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "cha",
+   "nv": "cha",
+   "at": 0.4,
+   "text": "Lão Tứ… anh chẳng biết nói gì hơn. Cạn chén này!"
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "de",
+    0.12
+   ]
+  ],
+  "sfx": [
+   [
+    "go",
+    3.6,
+    0.2
+   ]
+  ]
+ },
+ "ma": "s12c"
+}

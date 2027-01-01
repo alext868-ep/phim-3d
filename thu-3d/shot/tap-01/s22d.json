@@ -1,0 +1,142 @@
+{
+ "dai": 7.5,
+ "boicanh": "nha-vuong",
+ "gio": "sang-suong",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      7.7,
+      2.1
+     ],
+     "huong": -100,
+     "quy": 0.5,
+     "lay": 1.2,
+     "giu": 1.6
+    }
+   ],
+   "cam": [
+    [
+     "tay-nai",
+     "leftHand",
+     {
+      "pos": [
+       0.02,
+       -0.08,
+       0.05
+      ]
+     }
+    ]
+   ]
+  },
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.8,
+      2.5
+     ],
+     "huong": 80,
+     "tay": "cam"
+    }
+   ],
+   "cam": [
+    [
+     "tau",
+     "rightHand",
+     {
+      "rot": [
+       1.5,
+       0,
+       0
+      ],
+      "khoi": 0.2
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.5
+     }
+    ]
+   ]
+  },
+  "me": {
+   "ma": "me",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.9,
+      1.6
+     ],
+     "huong": 80,
+     "tay": "lau-mat"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.8
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    7.6,
+    1.1,
+    4.4
+   ],
+   "nhin": [
+    7.2,
+    0.8,
+    2.0
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.4,
+   "text": "Cha, mẹ, con đi đây. Cha mẹ ở nhà giữ gìn sức khoẻ… đợi con về."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "cop",
+    2.0,
+    0.25
+   ]
+  ],
+  "nhac": "buon",
+  "nhac_to": 0.4
+ },
+ "ma": "s22d"
+}

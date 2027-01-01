@@ -12,7 +12,7 @@ node ghep_tong.mjs                     # khi đủ 6 tập → xuat/tien-nghich-
 ## Trạng thái từng tập (máy chủ)
 | Tập | Shot | Giọng | Dài (theo giọng) | Trạng thái |
 |---|---|---|---|---|
-| 01 Ly hương | 48 | xong (giữ bản cũ) | 147 s | **ĐANG VIẾT DÀI LẠI 5–6 phút — Mac CHƯA render (bản cũ 2,5 phút bỏ)** |
+| 01 Ly hương | 72 | xong (bản dài, giọng mới) | 307 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-01 --song 3` (bản cũ 2'27" đã xoá khỏi xuat/) |
 | 02 Tiên nhân | 65 | xong (bản dài) | 321 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-02 --song 3` |
 | 03 Vô tình | 63 | xong (bản dài) | 308 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-03 --song 3` |
 | 04 Thế lợi | 55 | xong | 361 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-04 --song 3` |
@@ -24,7 +24,7 @@ Ghi chú:
 - Tập nào dài hơn kịch bản là do thoại dài; giọng từ Tập 2 đã tăng tốc ~20%.
 - Shot cần render lại khi có .vrm mới: `xuat/CHO-NHAN-VAT.md`.
 
-Tổng dự kiến ≈ 24 phút. Thứ tự render gợi ý: 02 → 03 → 04 → 05 → 06 → `node ghep_tong.mjs`.
+Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04, 06 (đã sẵn từ trước) → 01 → 02 → 03 → 05 → `node ghep_tong.mjs`.
 
 ## Mac
 (Mac ghi 1 dòng mỗi tập render xong ở đây.)
