@@ -362,3 +362,24 @@ s47: khung trống (không thấy nhân vật nào) t=2.0 — đang có thoại
 s47: khung trống (không thấy nhân vật nào) t=2.5 — đang có thoại
 s47: khung trống (không thấy nhân vật nào) t=3.0
 s48: vl chìm 0.16m → bù
+s50: vl chìm 0.16m → bù
+s49: vl chìm 0.16m → bù
+s49: khung trống (không thấy nhân vật nào) t=0.0
+s49: khung trống (không thấy nhân vật nào) t=0.5 — đang có thoại
+s49: khung trống (không thấy nhân vật nào) t=1.0 — đang có thoại
+s49: khung trống (không thấy nhân vật nào) t=1.5 — đang có thoại
+s49: khung trống (không thấy nhân vật nào) t=2.0 — đang có thoại
+s49: khung trống (không thấy nhân vật nào) t=2.5 — đang có thoại
+s49: khung trống (không thấy nhân vật nào) t=3.0 — đang có thoại
+s49: khung trống (không thấy nhân vật nào) t=3.5 — đang có thoại
+s49: khung trống (không thấy nhân vật nào) t=4.0 — đang có thoại
+s49: khung trống (không thấy nhân vật nào) t=8.0 — đang có thoại
+s49: khung trống (không thấy nhân vật nào) t=8.5 — đang có thoại
+s49: khung trống (không thấy nhân vật nào) t=9.0 — đang có thoại
+s49: khung trống (không thấy nhân vật nào) t=9.5 — đang có thoại
+s49: khung trống (không thấy nhân vật nào) t=10.0 — đang có thoại
+s49: khung trống (không thấy nhân vật nào) t=10.5
+s51: vl chìm 0.16m → bù
+s52: vl chìm 0.16m → bù
+s53: vl lọt vào đồ vật → đẩy ra 0.21m
+s53: đèn quá mạnh ở mặt → đã hạ đèn còn 31%

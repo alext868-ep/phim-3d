@@ -51,6 +51,12 @@
  ],
  "ma": "s48",
  "dienanh": {
-  "tia_sang": 0.1
+  "tia_sang": 0,
+  "vet": 0,
+  "bloom": {
+   "manh": 0.15
+  },
+  "phoi": 0.9,
+  "den": 0.05
  }
 }

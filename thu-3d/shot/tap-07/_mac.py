@@ -69,3 +69,11 @@ def mac(S):
     for m in ('s48', 's50'): s[m]['dienanh'] = dict(s[m].get('dienanh') or {}, tia_sang=0.1)
     s['s54']['dienanh'] = dict(s['s54'].get('dienanh') or {}, phoi=1.45, den=0.01)
     may('s54', (0, [-8.2, 1.5, 4.6], [-1.6, 1.75, -0.2], 48)); s['s54']['nv']['vl']['hd'][0]['den'] = [-5.5, 0.6]
+    # nháp lượt 3: châu cháy trắng, nắng phủ mặt, hai tay dính nhau quanh lá bùa, Trương Hổ co quắp lúc ngồi dậy, đom đóm loé thành đèn
+    s['s02']['dienanh'] = dict(phoi=0.6, vet=0, bloom=dict(manh=0.25))
+    for m in ('s48', 's49', 's50'): s[m]['dienanh'] = dict(tia_sang=0, vet=0, bloom=dict(manh=0.15), phoi=0.9, den=0.05)
+    s['s54']['dienanh']['vet'] = 0
+    t = s['s53']['nv']['th']; t['hd'] = [dict(t['hd'][1], t0=0)]; t['nhin'] = [[0, 'nv:vl']]
+    s['s52']['nv']['vl']['hd'][0]['p'] = dict(handR=[-0.14, 1.16, 0.3], fingR='cam'); s['s52']['nv']['vl']['nhin'] = [[0, [-0.95, 1.1, 2.3]]]
+    may('s52', (0, *theo('vl', 22, 1.15, 0.02, -0.2), 32))
+    s['s52']['nv']['vl']['cam'][0][2]['rot'] = [1.4, 0, 1.5]

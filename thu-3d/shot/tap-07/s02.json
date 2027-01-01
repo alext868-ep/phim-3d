@@ -48,5 +48,12 @@
    "text": "Cậu giữ một bí mật: hạt châu đá cứu mạng mình."
   }
  ],
- "ma": "s02"
+ "ma": "s02",
+ "dienanh": {
+  "phoi": 0.6,
+  "vet": 0,
+  "bloom": {
+   "manh": 0.25
+  }
+ }
 }

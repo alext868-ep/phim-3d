@@ -79,5 +79,14 @@
    "text": "Ngươi là Vương Lâm? Hoá ra là ngươi. Hừ — người tu tiên phải dứt bỏ trần duyên. Ngươi vướng bận trần tục thế này, cả đời đừng mong bước vào tiên môn!"
   }
  ],
- "ma": "s49"
+ "ma": "s49",
+ "dienanh": {
+  "tia_sang": 0,
+  "vet": 0,
+  "bloom": {
+   "manh": 0.15
+  },
+  "phoi": 0.9,
+  "den": 0.05
+ }
 }
