@@ -71,3 +71,7 @@ s33: khung trống (không thấy nhân vật nào) t=3.0
 s33: khung trống (không thấy nhân vật nào) t=3.5
 s33: khung trống (không thấy nhân vật nào) t=4.0
 s33: khung trống (không thấy nhân vật nào) t=4.5
+s41: khung trống (không thấy nhân vật nào) t=0.0
+s52: đèn quá mạnh ở mặt → đã hạ đèn còn 50%
+s52: đèn quá mạnh ở mặt → đã hạ đèn còn 48%
+s52: đèn quá mạnh ở mặt → đã hạ đèn còn 49%

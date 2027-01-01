@@ -1,0 +1,11 @@
+s07: máy quay nằm trong khối (2.5,-2.3)…(2.7,2.3) t=0.0
+s07: máy quay nằm trong khối (2.5,-2.3)…(2.7,2.3) t=0.5
+s07: máy quay nằm trong khối (2.5,-2.3)…(2.7,2.3) t=1.0
+s07: máy quay nằm trong khối (2.5,-2.3)…(2.7,2.3) t=1.5
+s07: máy quay nằm trong khối (2.5,-2.3)…(2.7,2.3) t=2.0
+s07: máy quay nằm trong khối (2.5,-2.3)…(2.7,2.3) t=2.5
+s07: máy quay nằm trong khối (2.5,-2.3)…(2.7,2.3) t=3.0
+s07: máy quay nằm trong khối (2.5,-2.3)…(2.7,2.3) t=3.5
+s08: khung trống (không thấy nhân vật nào) t=2.5
+s09: vl lơ lửng 0.19m → bù
+s10: vl lơ lửng 0.19m → bù

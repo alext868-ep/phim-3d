@@ -21,3 +21,4 @@ def mac(S):
     hd('s54', 'vl')[1].update(vi=[-0.9, -0.35], huong=70); may('s54', (0, [0.5, 1.5, 0.6], [-0.9, 0.75, -1.0], 42))
     for h in hd('s56', 'vl'):
         if h['hd'] == 'nam': h.update(vi=[-0.9, -0.35], huong=70, nghieng=True)
+    may('s41', (0, [-1.35, 1.2, 0.5], [-0.05, 0.68, -0.55], 48))  # bản nét: mất nửa đầu
