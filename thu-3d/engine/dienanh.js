@@ -79,6 +79,9 @@ const FS_VET = `// vệt loé ngang kiểu ống anamorphic: gom điểm rất s
 uniform sampler2D tMau; uniform vec2 res; uniform float nguong; varying vec2 vUv;
 void main(){ vec3 s = vec3(0.); float ws = 0.; for (int i=-24;i<=24;i++){ float x = float(i); float w = exp(-abs(x)/9.); vec3 c = texture2D(tMau, vUv + vec2(x*6./res.x, 0.)).rgb; if (!(dot(c, vec3(1.)) < 1e4) || !(dot(c, vec3(1.)) >= 0.)) continue; /* điểm hỏng số (NaN/vô cực) kéo thành vệt đen ngang */ float L = dot(c, vec3(.2126,.7152,.0722)); s += c*max(L - nguong, 0.)/max(L, 1e-3)*w; ws += w; }
   gl_FragColor = vec4(s/ws*16., 1.); }`;
+const FS_DO = `// đo sáng: log độ chói (mã hoá 0..1) vùng giữa khung, trọng số giữa nặng hơn
+uniform sampler2D tMau; varying vec2 vUv; void main(){ vec3 c = vec3(0.); for (int i=0;i<4;i++) for (int j=0;j<4;j++) c += texture2D(tMau, vUv + (vec2(float(i), float(j)) - 1.5)/vec2(128., 72.)).rgb; c /= 16.;
+  float L = max(dot(c, vec3(.2126,.7152,.0722)), 1e-4); gl_FragColor = vec4(clamp((log2(L) + 10.)/14., 0., 1.), 0., 0., 1.); }`;
 const FS_CHAM = `// chấm màu cuối
 uniform sampler2D tMau, tSau, tTia, tVet; uniform float vetManh; uniform vec3 vetMau; uniform vec2 res; uniform float near, far, phoi, tp, bh, tmKieu, gian, khung, tiaManh;
 uniform vec3 tachBong, tachSang, suongMau, tiaMau; uniform float tachCan, suongDac, suongTu, suongMax, nenLanh, nenNhat, nenToi, nenTu;
@@ -155,6 +158,8 @@ export class DienAnh {
       uniforms: { tMau: { value: null }, tSau: { value: dt }, tam: { value: new THREE.Vector2(0.5, 0.8) }, manh: { value: 1 }, nguong: { value: 0.9 }, near: { value: 0.05 }, far: { value: 400 } } });
     this.rtVet = new THREE.WebGLRenderTarget(Math.max(2, W >> 2), Math.max(2, H >> 2), { type: THREE.HalfFloatType });
     this.mVet = new THREE.ShaderMaterial({ vertexShader: VS, fragmentShader: FS_VET, depthTest: false, depthWrite: false, uniforms: { tMau: { value: null }, res: { value: new THREE.Vector2(W, H) }, nguong: { value: 2.0 } } });
+    this.rtDo = new THREE.WebGLRenderTarget(32, 18); this.bufDo = new Uint8Array(32 * 18 * 4); this.phoiTD = 1;
+    this.mDo = new THREE.ShaderMaterial({ vertexShader: VS, fragmentShader: FS_DO, depthTest: false, depthWrite: false, uniforms: { tMau: { value: null } } });
     const s = p.suong, n = p.nen, t = p.tach;
     this.mCham = new THREE.ShaderMaterial({ vertexShader: VS, fragmentShader: FS_CHAM, depthTest: false, depthWrite: false,
       uniforms: { tMau: { value: null }, tSau: { value: dt }, tTia: { value: this.rtTia.texture }, tVet: { value: null }, vetManh: { value: 0 }, vetMau: { value: new THREE.Vector3(0.55, 0.7, 1.0) }, res: { value: new THREE.Vector2(W, H) }, near: { value: 0.05 }, far: { value: 400 },
@@ -201,6 +206,7 @@ export class DienAnh {
   capNhat(t, frame, o = {}) {
     const k = this.k, cam = k.camera, p = this.p;
     const tam = o.tam || this._sunTam || V(); // điểm chủ thể (ngực nhân vật chính)
+    this._tamMat = o.tam ? o.tam.clone().add(V(0, 0.5, 0)) : null;
     if (this.AS && this._sunOff) { const s = this.AS.sun; s.target.position.copy(tam); s.position.copy(tam).addScaledVector(this._sunOff.clone().normalize(), 45); const d = Math.max(10, Math.min(20, (o.xaMay || 6) * 1.6));
       Object.assign(s.shadow.camera, { left: -d, right: d, top: d, bottom: -d, near: 1, far: 110 }); s.shadow.camera.updateProjectionMatrix(); }
     if (this.rim) { const f = V(0, 0, -1).applyQuaternion(cam.quaternion); f.y = 0; f.normalize(); const r = V(1, 0, 0).applyQuaternion(cam.quaternion);
@@ -234,20 +240,31 @@ export class DienAnh {
     r.setRenderTarget(this.rt); r.clear(); r.render(k.scene, cam);
     let mau = this.rt; if (this.ao) { this.ao.render(r, this.rtAO, this.rt); mau = this.rtAO; }
     // bloom cộng thẳng vào rt (UnrealBloomPass dùng độc lập: readBuffer = rt)
-    if (p.bloom.manh > 0) { this.bloom.strength = p.bloom.manh; this.bloom.threshold = p.bloom.nguong; this.bloom.radius = p.bloom.rong; this.bloom.render(r, null, mau, 0, false); }
+    // ngược nắng: mặt trời nằm sát sau chủ thể trên màn hình → tự hạ tia, bloom, phơi sáng (hết phủ trắng mặt)
+    let kng = 1; if (this.AS && this._tamMat && p.nguoc_nang !== false) { const sd = (this.AS.g?.sunDir ? V(...this.AS.g.sunDir).normalize() : this._sunOff.clone().normalize()); const f0 = V(0, 0, -1).applyQuaternion(cam.quaternion);
+      if (f0.dot(sd) > 0.15) { const sp = cam.position.clone().addScaledVector(sd, 200).project(cam), hp = this._tamMat.clone().project(cam); const a = cam.aspect || 1.78; kng = clamp(Math.hypot((sp.x - hp.x) * a, sp.y - hp.y) / 0.9); kng = kng * kng * (3 - 2 * kng); } }
+    this.kng = kng;
+    if (p.bloom.manh > 0) { this.bloom.strength = p.bloom.manh * (0.2 + 0.8 * kng); this.bloom.threshold = p.bloom.nguong; this.bloom.radius = p.bloom.rong; this.bloom.render(r, null, mau, 0, false); }
     // tia sáng: tâm = mặt trời/ trăng chiếu lên màn hình (chỉ khi ở trước máy)
     const tiaManh = p.tia ?? 0; const u = this.mCham.uniforms; u.tiaManh.value = 0;
     if (tiaManh > 0 && this.AS) { const sd = (this.AS.g?.sunDir ? V(...this.AS.g.sunDir).normalize() : this._sunOff.clone().normalize()); const sp = cam.position.clone().addScaledVector(sd, 200).project(cam);
       const f = V(0, 0, -1).applyQuaternion(cam.quaternion); const truoc = f.dot(sd);
       if (truoc > -0.1) { this.mTia.uniforms.tam.value.set(sp.x * 0.5 + 0.5, sp.y * 0.5 + 0.5); this.mTia.uniforms.tMau.value = mau.texture; this.mTia.uniforms.near.value = cam.near; this.mTia.uniforms.far.value = cam.far;
         this.mTia.uniforms.manh.value = 2.2; this.mTia.uniforms.nguong.value = 0.55; this.quad.material = this.mTia; r.setRenderTarget(this.rtTia); r.render(this.sc2, this.cam2);
-        const lech = Math.hypot(sp.x, sp.y); u.tiaManh.value = tiaManh * clamp((truoc + 0.1) / 0.5) * clamp(1.8 - lech * 0.6); u.tiaMau.value.set(...hexRGB(this.AS.sun.color.getHex())).multiplyScalar(1.2); } }
+        const lech = Math.hypot(sp.x, sp.y); u.tiaManh.value = tiaManh * clamp((truoc + 0.1) / 0.5) * clamp(1.8 - lech * 0.6) * kng * kng; u.tiaMau.value.set(...hexRGB(this.AS.sun.color.getHex())).multiplyScalar(1.2); } }
     // sóng
     let n = 0; for (const s of this.song) { const dt = t - s.t0; if (dt < 0 || dt > 1.2 / s.toc || n >= 4) continue; const q = s.vi.clone().project(cam); if (q.z > 1) continue;
       u.song.value[n++].set(q.x * 0.5 + 0.5, q.y * 0.5 + 0.5, dt * s.toc * 0.9, s.manh * (1 - dt * s.toc / 1.2)); }
     u.songN.value = n;
     const vm = p.vet ?? 0; u.vetManh.value = vm; u.tVet.value = this.rtVet.texture;
     if (vm > 0) { this.mVet.uniforms.tMau.value = mau.texture; this.mVet.uniforms.nguong.value = p.vet_nguong ?? 1.5; this.quad.material = this.mVet; r.setRenderTarget(this.rtVet); r.render(this.sc2, this.cam2); }
+    // đo sáng tự động (như máy quay thật): kéo trung bình về độ xám 18%, giữ vùng sáng không cháy; mượt theo khung, cắt cảnh thì nhảy ngay
+    if (p.do_sang !== false) { this.mDo.uniforms.tMau.value = mau.texture; this.quad.material = this.mDo; r.setRenderTarget(this.rtDo); r.render(this.sc2, this.cam2); r.readRenderTargetPixels(this.rtDo, 0, 0, 32, 18, this.bufDo);
+      const Ls = []; let sum = 0, ws = 0; for (let y = 0; y < 18; y++) for (let x = 0; x < 32; x++) { const v = this.bufDo[(y * 32 + x) * 4] / 255 * 14 - 10; const w = 1 - 0.6 * Math.hypot((x - 15.5) / 16, (y - 8.5) / 9); sum += v * w; ws += w; Ls.push(v); }
+      Ls.sort((a, b) => a - b); const tb = Math.pow(2, sum / ws), p95 = Math.pow(2, Ls[Math.floor(Ls.length * 0.95)]);
+      let kp = Math.pow((p.muc_xam ?? 0.2) / Math.max(tb, 1e-3), p.do_manh ?? 0.35); if (p95 * kp > 2.5) kp *= Math.pow(2.5 / (p95 * kp), 0.5);
+      kp = clamp(kp, p.do_min ?? 0.6, p.do_max ?? 1.3); this.phoiTD = this.cat || this._daDo === undefined ? kp : lerp(this.phoiTD, kp, 0.12); this._daDo = 1; }
+    u.phoi.value = p.phoi * (this.phoiTD || 1) * (0.88 + 0.12 * kng);
     u.tMau.value = mau.texture; this.quad.material = this.mCham; r.setRenderTarget(null); r.render(this.sc2, this.cam2);
   }
 }

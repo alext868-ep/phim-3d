@@ -58,6 +58,8 @@ tương phản đường cong S, điểm đen, trời tối dần ở mép trên
 Preset: `chieu-ta` `hoang-hon` `dem-trang` `hang` `trong-nha` `le-hoi` `nui-tien` `sang` `suong-som` `tran-dau` `may-xam` (tham số trong `PRESET`, sửa một chỗ đổi cả phim).
 Tự chọn: hang/ đáy vực → hang; trong nhà → trong-nha (đêm → dem-trang); đêm → dem-trang; chạng vạng/ hoàng hôn → hoang-hon; sáng sương → suong-som; núi/ Hằng Nhạc chiều → chieu-ta, sáng → nui-tien.
 Ngưỡng bloom mọi preset 1,3 (da/ áo trắng dưới đèn không loé; chỉ hiệu ứng phép, đèn, mặt trời toả). Tia sáng tự che theo độ sâu: nhân vật đứng trước nắng chỉ có viền, không bị phủ trắng.
+**Đo sáng tự động** (lượt 6): mỗi khung đo độ chói giữa khung, kéo về xám 18% + giữ vùng sáng không cháy (hạt châu, áo trắng, lửa), mượt theo khung, cắt cảnh thì nhảy ngay. Chỉnh `"dienanh": {"muc_xam": 0.2, "do_manh": 0.35, "do_min": 0.6, "do_max": 1.3}`; tắt `"do_sang": false` (vd cảnh cố ý tối/ loé).
+**Chống ngược nắng**: mặt trời trên màn hình nằm sát sau đầu chủ thể → tự hạ tia sáng, bloom, phơi sáng (không cần chỉnh tay `tia_sang: 0` từng cảnh nữa). Tắt: `"nguoc_nang": false`.
 Vệt loé ngang kiểu ống anamorphic (điểm rất sáng: đèn lồng, phép, mặt trời → vệt xanh ngang mảnh): mặc định ở `dem-trang` 0,35, `le-hoi` 0,45, `tran-dau` 0,4, `hang` 0,25, `trong-nha` 0,2; chỉnh `"dienanh": {"vet": 0.5, "vet_nguong": 1.5}`, tắt `"vet": 0`.
 Che khuất môi trường **N8AO** (CC0, gói `n8ao` — Mac chạy `npm i` trong `thu-3d/` một lần): mặc định 2.5, `hang` 4.5, `trong-nha` 4, đêm/ lễ hội 3; đổi/ tắt: `"dienanh": {"ao": 0}`. Thiếu gói thì tự bỏ (in `KIEM`).
 Nhép miệng theo âm tiết tiếng Việt: khi `giong.json` có `vis` (chạy `python de-xuat/viseme_vi.py tap-NN --ghi` sau `giong.py`) engine tự dùng, không thì nhép sin như cũ.

@@ -253,7 +253,7 @@ window.renderFrame = (frame) => {
     let dof = k.camera.userData.dof; const dcf = S.dienanh?.dof; if (dcf && !dof) { const nf = NV[dcf.nv] || (ct && { diem: () => ct.p }); if (nf) dof = { tieu: nf.diem('dau').distanceTo(k.camera.position), mo: dcf.mo ?? 1 }; }
     if (dcf === false) dof = null;
     DA.capNhat(t, frame, { tam, xaMay, dof, nv: ct && NV[ct.id || k.camera.userData.chuThe] });
-    DA.ve(tt, frame);
+    DA.cat = cut || frame === 0; DA.ve(tt, frame);
   } else k.renderer.render(k.scene, k.camera);
   // hậu kỳ
   const o = { bars: S.hk?.bars ?? 0.06, vignette: S.hk?.vignette ?? 0.4, loc: S.hk?.loc };

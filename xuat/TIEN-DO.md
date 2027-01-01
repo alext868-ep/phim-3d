@@ -55,6 +55,10 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 6 (phim-my-thuat 02/01/2027) — sửa 2 lỗi Mac báo khi soát tập 7
+- Đo sáng tự động mỗi khung + giữ vùng sáng; tự hạ tia/ bloom khi mặt trời sau đầu nhân vật. Thử s48 (ngược nắng) và s02 (hạt châu hang): hết trắng mặt/ cháy.
+- Mac: các chỉnh tay `tia_sang: 0, bloom.manh, phoi` từng cảnh trong `_mac.py` có thể bỏ dần; nháp tập 10–12 dùng luôn. Nếu cảnh nào bị "thở sáng" (sáng tối dập dềnh trong một cú máy) → ghi REVIEW-THAM-MY.md.
+
 ## Engine lượt 5 (phim-my-thuat 02/01/2027) — sau khi xem bản nét tập 7–9
 - Nhận xét: máy quay/ OTS/ tương phản đã lên rõ; xấu nhất còn lại là bối cảnh (cây khối tròn, trời trơn, sân trống) và cảnh đông người còn dàn hàng (tập 7 cảnh năm phó viện — phim-3d xếp lại theo chiều sâu).
 - Đã làm: cây tán nhiều cụm loang màu, mây tích trên trời. Mac: nháp tập đang mở tiếp theo (10+) dùng luôn; tập 7–9 không cần render lại ngay.
