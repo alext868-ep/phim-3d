@@ -166,7 +166,12 @@ export function datTuThe(nv, p) {
     const up = B(sd + 'UpperArm'), lo = B(sd + 'LowerArm'), hd = B(sd + 'Hand');
     if (hT) {
       const pole = p[sd === 'left' ? 'elbowL' : 'elbowR'] || V(k * 0.6, -0.5, -0.4);
-      const T = hT.isWorld ? hT : L(hT); const rq = root.getWorldQuaternion(new THREE.Quaternion());
+      const T = hT.isWorld ? hT.clone() : L(hT);
+      if (!hT.isWorld) { // tay thả cạnh hông: đẩy bàn tay ra hết tầm theo đúng hướng vai->tay để cánh tay gần thẳng (không thành dáng chống nạnh vì tay VRoid dài hơn mẫu)
+        const w = clamp((0.91 - hT.y) / 0.04) * clamp((hT.y - 0.7) / 0.06) * clamp((Math.abs(hT.x) - 0.13) / 0.05) * clamp((0.3 - Math.abs(hT.z)) / 0.12);
+        if (w > 0) { const A = up.getWorldPosition(new THREE.Vector3()); const D = T.clone().sub(A), len = D.length(); const R = (lo.position.length() + hd.position.length()) * up.getWorldScale(_a).x * 0.975; if (R > len) T.addScaledVector(D, (R / len - 1) * w); }
+      }
+      const rq = root.getWorldQuaternion(new THREE.Quaternion());
       ik2(up, lo, hd, T, T.clone().add(pole.clone().multiplyScalar(s * root.scale.x).applyQuaternion(rq)));
     }
     else { up.rotation.set(0.05, 0, -k * 1.3); lo.rotation.set(0, -k * 0.25, 0); }
