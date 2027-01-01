@@ -1,0 +1,100 @@
+{
+ "dai": 3.6,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "th2": {
+   "ma": "ton-hao",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.6,
+      0.0
+     ],
+     "huong": 90,
+     "p": {
+      "cao": 0.6,
+      "handL": [
+       0.2,
+       1.7,
+       0.2
+      ],
+      "fingL": "cam",
+      "handR": [
+       -0.1,
+       1.3,
+       0.4
+      ],
+      "fingR": "sword"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "bom-den",
+     "leftHand"
+    ],
+    [
+     "bom-den",
+     "leftHand",
+     {
+      "pos": [
+       0.08,
+       0.04,
+       0
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 1,
+    "aa": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "th2",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "th2",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "kd3",
+   "text": "Xem tiên thuật của ta!",
+   "to": 1.3,
+   "at": 0.6,
+   "nv": "th2"
+  }
+ ],
+ "ma": "s14"
+}

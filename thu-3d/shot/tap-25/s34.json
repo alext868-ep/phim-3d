@@ -1,0 +1,143 @@
+{
+ "dai": 4.6,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -6.2,
+    1.0
+   ],
+   "n": 36,
+   "r": 2.2,
+   "dx": 0.8,
+   "dz": 1.6,
+   "huong": 90
+  }
+ ],
+ "quan_chung": 10,
+ "quan_chung_mau": [
+  [
+   0.1,
+   0.1,
+   0.12
+  ],
+  [
+   0.95,
+   0.95,
+   0.97
+  ],
+  [
+   0.75,
+   0.18,
+   0.14
+  ],
+  [
+   0.5,
+   0.2,
+   0.62
+  ]
+ ],
+ "nv": {
+  "d1": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.0,
+      0.4
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.9
+   }
+  },
+  "vt": {
+   "ma": "vuong-trac-21t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.2,
+      -1.8
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ltu"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.4
+   }
+  },
+  "ltu": {
+   "ma": "lu-tung",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.0,
+      -0.4
+     ],
+     "huong": 90,
+     "tay": "sau",
+     "cao": 0.6
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "d1",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "d1",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "kd",
+   "text": "Lữ Tung! Ngũ sư huynh Lữ Tung! Nghe nói hai mươi năm trước huynh ấy đã tầng sáu — huynh ấy ra trận, Hằng Nhạc thắng chắc!",
+   "to": 1.1,
+   "at": 0.2,
+   "nv": "d1"
+  }
+ ],
+ "ma": "s34"
+}

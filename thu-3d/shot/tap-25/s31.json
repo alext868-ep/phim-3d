@@ -1,0 +1,103 @@
+{
+ "dai": 4.0,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "ltu": {
+   "ma": "lu-tung",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.0,
+      -0.4
+     ],
+     "huong": 90,
+     "tay": "sau",
+     "cao": 0.6
+    }
+   ]
+  },
+  "tc": {
+   "ma": "truong-cuong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.4,
+      0.6
+     ],
+     "huong": 80,
+     "tay": "sau",
+     "cao": 0.6
+    }
+   ]
+  },
+  "tyh": {
+   "ma": "tu-y-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.2,
+      -1.2
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "cao": 0.6
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ltu",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ltu",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "chu": [
+  {
+   "text": "Lữ Tung — ngũ sư huynh, hạch tâm đệ tử",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tc",
+   "text": "Huyền Đạo Tông? Hừ — hai mươi năm trước Lữ mỗ thua. Lần này — tuyệt đối không!",
+   "at": 0.6,
+   "nv": "ltu"
+  }
+ ],
+ "ma": "s31"
+}

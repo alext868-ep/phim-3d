@@ -1,0 +1,68 @@
+{
+ "dai": 2.6,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "cm": {
+   "ma": "chuong-mon",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.2,
+      -1.6
+     ],
+     "huong": 80,
+     "tay": "sau"
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.8
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "cm",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "cm",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "gia",
+   "text": "Âu Dương đạo hữu — ông đang đùa sao?",
+   "at": 0.3,
+   "nv": "cm"
+  }
+ ],
+ "ma": "s42"
+}

@@ -1,0 +1,118 @@
+{
+ "dai": 4.0,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "hao-quang",
+   "nv": "hm",
+   "tu": 1.6,
+   "den": 4,
+   "mau": "vang",
+   "manh": 0.6
+  }
+ ],
+ "nv": {
+  "hm": {
+   "ma": "hua-moc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      0.0
+     ],
+     "huong": -90,
+     "tay": "buong",
+     "cao": 0.6
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.6,
+      0.0
+     ],
+     "huong": -90,
+     "p": {
+      "cao": 0.6,
+      "handR": [
+       -0.2,
+       1.2,
+       0.3
+      ],
+      "handL": [
+       0.2,
+       1.2,
+       0.3
+      ],
+      "fingR": "cam",
+      "fingL": "cam"
+     },
+     "t0": 0.6
+    }
+   ],
+   "cam": [
+    [
+     "phu-do",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.14
+      ],
+      "tu": 1.2
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "hm",
+    "bo": "nguc",
+    "goc": -15,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "hm",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "huyen-ao",
+    1.2,
+    0.3,
+    2.5
+   ]
+  ]
+ },
+ "ma": "s37"
+}

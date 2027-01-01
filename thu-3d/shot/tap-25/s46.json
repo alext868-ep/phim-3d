@@ -1,0 +1,67 @@
+{
+ "dai": 4.6,
+ "boicanh": "thuong-tung",
+ "gio": "may-xam",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "ad": {
+   "ma": "au-duong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.2,
+      -1.6
+     ],
+     "huong": -90,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ad",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ad",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "bc",
+   "text": "Chính vì nể tình xưa — Huyền Đạo Tông ta mới không cưỡng đoạt, mà để lại cho Hằng Nhạc một phần thể diện qua cuộc giao lưu này.",
+   "at": 0.2,
+   "nv": "ad"
+  }
+ ],
+ "ma": "s46"
+}

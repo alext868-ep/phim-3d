@@ -1,0 +1,91 @@
+{
+ "dai": 4.6,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      0.0
+     ],
+     "huong": -90,
+     "tay": "buong",
+     "cao": 0.6,
+     "p": {
+      "head": [
+       0,
+       0.3,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "happy": 0.5
+   }
+  },
+  "th2": {
+   "ma": "ton-hao",
+   "mau": [
+    0.06,
+    0.06,
+    0.06
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      0.0
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "cao": 0.6
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "tap-chat",
+   "nv": "th2",
+   "tu": -2,
+   "den": 5
+  }
+ ],
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "ls",
+   "th2"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Chiêu của Tôn Hạo sư huynh lợi hại quá! Đây là chiêu gì thế? Tự bạo đại pháp? Haizz — ta đã dặn rồi mà: phích lịch đạn không phải lần nào cũng nổ đúng lúc!",
+   "to": 1.1,
+   "at": 0.2,
+   "nv": "ls"
+  }
+ ],
+ "ma": "s18"
+}

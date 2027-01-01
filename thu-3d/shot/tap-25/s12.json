@@ -1,0 +1,83 @@
+{
+ "dai": 3.6,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.6,
+      0.0
+     ],
+     "huong": -90,
+     "p": {
+      "cao": 0.6,
+      "handR": [
+       -0.5,
+       1.3,
+       0.2
+      ],
+      "handL": [
+       0.5,
+       1.3,
+       0.2
+      ],
+      "fingR": "palm",
+      "fingL": "palm"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.9
+   }
+  },
+  "th2": {
+   "ma": "ton-hao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      0.0
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "cao": 0.6
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "ls",
+   "th2"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Tôn Hạo sư huynh — tới đi! Tung tiên thuật lấp lánh nhất của huynh ra — dốc hết sức mà đánh vào ta!",
+   "to": 1.1,
+   "at": 0.2,
+   "nv": "ls"
+  }
+ ],
+ "ma": "s12"
+}

@@ -1,0 +1,121 @@
+{
+ "dai": 4.0,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "khoi",
+   "vi": [
+    -1.6,
+    1.0,
+    0
+   ],
+   "tu": -2,
+   "mau": [
+    0.5,
+    0.6,
+    0.45
+   ]
+  },
+  {
+   "loai": "tap-chat",
+   "nv": "th2",
+   "tu": -2,
+   "den": 4
+  },
+  {
+   "loai": "suong-den",
+   "nv": "th2",
+   "tu": -5,
+   "an": 99
+  }
+ ],
+ "nv": {
+  "th2": {
+   "ma": "ton-hao",
+   "mau": [
+    0.06,
+    0.06,
+    0.06
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      0.0
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "cao": 0.6
+    }
+   ],
+   "khong_chop": false,
+   "bieucam": [
+    [
+     0,
+     {
+      "surprised": 1
+     }
+    ],
+    [
+     1.6,
+     {
+      "blink": 1
+     }
+    ],
+    [
+     1.9,
+     {
+      "surprised": 0.8,
+      "sad": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "th2",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "th2",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "kd3",
+   "text": "Bom… chưa ném mà… sao đã nổ? Chẳng lẽ… ta bóp mạnh tay quá?",
+   "nghi": true,
+   "at": 0.8,
+   "nv": "th2"
+  }
+ ],
+ "ma": "s17"
+}

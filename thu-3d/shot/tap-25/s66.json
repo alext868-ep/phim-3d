@@ -1,0 +1,185 @@
+{
+ "dai": 5.0,
+ "boicanh": "thuong-tung",
+ "gio": "may-xam",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -6.2,
+    1.0
+   ],
+   "n": 36,
+   "r": 2.2,
+   "dx": 0.8,
+   "dz": 1.6,
+   "huong": 90
+  },
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    6.2,
+    1.0
+   ],
+   "n": 30,
+   "r": 2.2,
+   "dx": 0.8,
+   "dz": 1.6,
+   "huong": -90
+  },
+  {
+   "loai": "vet-nut",
+   "vi": [
+    4.6,
+    0.61,
+    0.6
+   ],
+   "huong": 180,
+   "dai": 16,
+   "tu": -5,
+   "toc": 0.1
+  }
+ ],
+ "quan_chung": 10,
+ "quan_chung_mau": [
+  [
+   0.1,
+   0.1,
+   0.12
+  ],
+  [
+   0.95,
+   0.95,
+   0.97
+  ],
+  [
+   0.75,
+   0.18,
+   0.14
+  ],
+  [
+   0.5,
+   0.2,
+   0.62
+  ]
+ ],
+ "nv": {
+  "tnb": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.6,
+      0.6
+     ],
+     "huong": -90,
+     "tay": "sau"
+    }
+   ]
+  },
+  "cm": {
+   "ma": "chuong-mon",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.2,
+      -1.6
+     ],
+     "huong": 80,
+     "tay": "sau"
+    }
+   ]
+  },
+  "ma": {
+   "ma": "ma-truong-lao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.4,
+      -0.8
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "kiem-bac",
+     "rightHand",
+     {
+      "scale": 3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    5,
+    12
+   ],
+   "nhin": [
+    0,
+    1,
+    0
+   ],
+   "fov": 50,
+   "den": {
+    "vi": [
+     0,
+     7,
+     16
+    ],
+    "fov": 54
+   }
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.6
+ },
+ "chu": [
+  {
+   "text": "Hết lô chương 41–50",
+   "kieu": "giua",
+   "tu": 3.8,
+   "den": 5.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Năm trăm năm trước — Hằng Nhạc thống lĩnh giới tu chân Triệu quốc. Hôm nay, có người đứng trên chính đất của họ mà nói: chẳng qua cũng chỉ thế.",
+   "at": 0.3
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "trong",
+    3.6,
+    0.6
+   ]
+  ],
+  "nhac": "cang",
+  "nhac_to": 0.4
+ },
+ "ma": "s66"
+}

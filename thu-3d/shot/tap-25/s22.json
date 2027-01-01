@@ -1,0 +1,77 @@
+{
+ "dai": 3.6,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "ad": {
+   "ma": "au-duong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.2,
+      -1.6
+     ],
+     "huong": -90,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ls"
+    ],
+    [
+     1.0,
+     "nv:cm"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ad",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ad",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "bc",
+   "text": "Hoàng Long đạo hữu — Tôn Hạo tự mình dùng pháp không khéo, cũng chưa thấy được thực lực thật. Hay trận này tính hoà?",
+   "at": 0.3,
+   "nv": "ad"
+  }
+ ],
+ "ma": "s22"
+}

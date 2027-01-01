@@ -1,0 +1,90 @@
+{
+ "dai": 5.0,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "th2": {
+   "ma": "ton-hao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.6,
+      -0.6
+     ],
+     "huong": 80,
+     "tay": "buong",
+     "p": {
+      "handL": [
+       0.2,
+       1.0,
+       0.2
+      ],
+      "fingL": "fist"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      6,
+      1.5,
+      1
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "th2",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "th2",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "kd3",
+   "text": "Giờ chẳng ai dám lên — ta lên, chắc chắn được chưởng môn để mắt! Có bom trong tay, thua cũng giữ được thể diện.",
+   "nghi": true,
+   "at": 0.2,
+   "nv": "th2"
+  },
+  {
+   "vai": "dan",
+   "text": "Mấy hôm nay hắn tự tin đã nắm vững kỹ thuật ném."
+  }
+ ],
+ "ma": "s05"
+}

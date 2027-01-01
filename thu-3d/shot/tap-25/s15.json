@@ -1,0 +1,99 @@
+{
+ "dai": 2.6,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "phi-kiem",
+   "duong": [
+    [
+     0,
+     0.4,
+     1.5,
+     0.3
+    ],
+    [
+     0.6,
+     2.6,
+     1.5,
+     -0.4
+    ]
+   ],
+   "mau": "do",
+   "co": 0.8
+  }
+ ],
+ "nv": {
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      0.0
+     ],
+     "huong": -90,
+     "tay": "buong",
+     "cao": 0.6,
+     "p": {
+      "spine": [
+       0,
+       0,
+       0.35
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 1,
+    "aa": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ls",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ls",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Nổ!",
+   "nghi": true,
+   "to": 1.2,
+   "at": 1.2,
+   "nv": "ls"
+  }
+ ],
+ "ma": "s15"
+}

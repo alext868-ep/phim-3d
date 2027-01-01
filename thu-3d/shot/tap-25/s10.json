@@ -1,0 +1,93 @@
+{
+ "dai": 3.0,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      4.6,
+      0.6
+     ],
+     "den": [
+      1.6,
+      0.0
+     ],
+     "t0": 0,
+     "t1": 1.2,
+     "cao": 0.6
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      0.0
+     ],
+     "huong": -90,
+     "tay": "buong",
+     "cao": 0.6,
+     "t0": 1.2
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.7
+   }
+  },
+  "th2": {
+   "ma": "ton-hao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      0.0
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "cao": 0.6
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.6,
+    8.5
+   ],
+   "nhin": [
+    0,
+    1.6,
+    0
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Tôn Hạo à Tôn Hạo — tự ngươi chuốc lấy đấy. Lần này cho ngươi mất sạch mặt mũi!",
+   "nghi": true,
+   "at": 1.2,
+   "nv": "ls"
+  }
+ ],
+ "ma": "s10"
+}

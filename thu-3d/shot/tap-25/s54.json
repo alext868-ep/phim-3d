@@ -1,0 +1,130 @@
+{
+ "dai": 3.6,
+ "boicanh": "thuong-tung",
+ "gio": "may-xam",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "ban-tay-khi",
+   "nv": "ltu",
+   "dich": "hm",
+   "tu": -5,
+   "chop": 0.8
+  }
+ ],
+ "nv": {
+  "ltu": {
+   "ma": "lu-tung",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.0,
+      -0.4
+     ],
+     "huong": 90,
+     "p": {
+      "cao": 0.6,
+      "handR": [
+       -0.1,
+       1.2,
+       0.5
+      ],
+      "fingR": "fist"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.6,
+    "happy": 0.3
+   }
+  },
+  "hm": {
+   "ma": "hua-moc",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.6,
+      0.0
+     ],
+     "huong": -90,
+     "p": {
+      "cao": 0.6,
+      "spine": [
+       0.3,
+       0,
+       0
+      ],
+      "handR": [
+       -0.2,
+       1.5,
+       0.2
+      ],
+      "handL": [
+       0.2,
+       1.5,
+       0.2
+      ],
+      "fingR": "palm",
+      "fingL": "palm"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "aa": 0.5
+   }
+  }
+ },
+ "cham": [
+  [
+   1.0,
+   3.0,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ltu",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.4,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ltu",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tc",
+   "text": "Trò vặt!",
+   "to": 1.2,
+   "at": 0.2,
+   "nv": "ltu"
+  }
+ ],
+ "ma": "s54"
+}
