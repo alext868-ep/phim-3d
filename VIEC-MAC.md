@@ -114,9 +114,9 @@ Mô tả chi tiết: `kich-ban/nhan-vat-c11-50.md`. Sắp theo thứ tự xuất
 - [x] vuong-hao-dong-tu — (Tập 11) Vương Hạo làm đồng tử đan phòng: **áo cộc (tiểu quái) nâu đất** xắn tay, tạp dề vải, mặt lấm muội than — biến thể từ `vuong-hao` → `vuong-hao-dong-tu.vrm`/`-xem.jpg`
 
 ### Lô chương 21–30 (Tập 11–15)
-- [ ] truong-su-huynh-ao-den — (Tập 14) Trương sư huynh lên **áo đen** (Ngưng Khí tầng 5), ~27 tuổi, mặt góc cạnh hơn, ánh mắt bớt lạnh; **áo đen viền bạc tay rộng**, đai bạc, quan ngọc trắng giữ nguyên — biến thể từ `truong-su-huynh`
-- [ ] nu-ky-danh — (Tập 15) nữ ký danh đệ tử ~18 tuổi có nhan sắc, mắt lúng liếng, tóc búi lệch cài hoa giấy, **áo ký danh xám** bó eo — 1 mẫu nữ quần chúng áo xám (máy chủ nhuộm/đổi tóc ra nhiều người) — biến thể từ `thieu-nu-linh-can` (đổi áo xám + tóc)
-- [ ] vuong-hao-ao-da — (Tập 15) Vương Hạo mùa đông: **mũ da lông** úp tai, **áo da** lót lông nâu, má đỏ vì lạnh — biến thể từ `vuong-hao-dong-tu`
+- [x] truong-su-huynh-ao-den — (Tập 14) Trương sư huynh lên **áo đen** (Ngưng Khí tầng 5), ~27 tuổi, mặt góc cạnh hơn, ánh mắt bớt lạnh; **áo đen viền bạc tay rộng**, đai bạc, quan ngọc trắng giữ nguyên — biến thể từ `truong-su-huynh`
+- [x] nu-ky-danh — (Tập 15) nữ ký danh đệ tử ~18 tuổi có nhan sắc, mắt lúng liếng, tóc búi lệch cài hoa giấy, **áo ký danh xám** bó eo — 1 mẫu nữ quần chúng áo xám (máy chủ nhuộm/đổi tóc ra nhiều người) — biến thể từ `thieu-nu-linh-can` (đổi áo xám + tóc)
+- [x] vuong-hao-ao-da — (Tập 15) Vương Hạo mùa đông: **mũ da lông** úp tai, **áo da** lót lông nâu, má đỏ vì lạnh — biến thể từ `vuong-hao-dong-tu`
 
 ## Ghi chú từ phim-3d (01/01/2027)
 - [x] (Mac đã xuất lại, giấy phép mới: thương mại doanh nghiệp + cho sửa/phân phối lại + ai cũng dùng được) vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.
