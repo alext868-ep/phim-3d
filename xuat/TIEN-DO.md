@@ -55,6 +55,9 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 4 (phim-my-thuat 02/01/2027)
+- `huong: "nv:<id>"`/`[x,z]` tự quay mặt (hết lỗi quay lưng Mac báo ở tập 9); nhân vật không ghi `nhin` tự nhìn người đang nói. Áp cho mọi tập → nháp tập đang mở tự render lại; chấm tiêu chí 4 + 13 (diễn, tư thế).
+
 ## Engine điện ảnh lượt 3 (phim-my-thuat 02/01/2027)
 - Mới: vệt loé anamorphic (đèn/ phép ban đêm, lễ hội, trận đấu), `cot-sang` (cột sáng có bụi), nhịp anime `"nhip": 2`. Chi tiết ENGINE.md.
 - Mac: nháp `mau-chuan` + tập đang mở (engine đổi → tự render lại), chưa render nét; báo lại nếu vệt loé quá gắt hay nhịp 2 giật.

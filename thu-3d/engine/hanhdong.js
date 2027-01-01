@@ -287,18 +287,25 @@ export const HD = {
   'nhin-xa'(nv, u, a) { const p = coBan(a); tayPose(p, a.tay); p.head = [-0.15, 0, 0]; return p; },
 };
 
+
+// huong/ tu_huong dạng "nv:th" (quay mặt về nhân vật) hoặc [x, z] (quay về điểm) → độ. Hết lỗi đoán sai 0/180 làm hai người quay lưng nhau.
+function viTriNv(ctx, id) { const o = ctx?.nv?.[id]; const dd = ctx?.defs?.[id]; const a = (dd?.hd || [])[0] || {}; const v = a.vi || a.tu || (a.ghe ? [a.ghe[0], a.ghe[2]] : null);
+  if (o && (o.root.position.x || o.root.position.z)) return [o.root.position.x, o.root.position.z]; return v ? [v[0], v.length > 2 && a.hd !== 'dung' ? v[2] : v[1]] : null; }
+function gocToi(a, dich, ctx, id) { const p = typeof dich === 'string' ? viTriNv(ctx, dich.replace(/^nv:/, '')) : dich; const me = a.vi || a.tu; if (!p || !me) return 0; return Math.atan2(p[0] - me[0], p[1] - me[1]) * 180 / Math.PI + (a.lech_huong || 0); }
+function giaiHuong(a, nv, ctx) { if (!a || (typeof a.huong !== 'string' && !Array.isArray(a.huong) && typeof a.tu_huong !== 'string')) return a; const b = { ...a };
+  if (typeof a.huong === 'string' || Array.isArray(a.huong)) b.huong = gocToi(a, a.huong, ctx); if (typeof a.tu_huong === 'string') b.tu_huong = gocToi(a, a.tu_huong, ctx); return b; }
 // ---------- đánh giá một nhân vật tại thời điểm t ----------
 const LINE_ON = (ctx, id, t) => !!(ctx.dangNoi && ctx.dangNoi(id, t));
 export function tuThe(nv, d, t, ctx) {
   const list = d.hd || [{ hd: 'dung' }];
   let i = 0; for (let k = 0; k < list.length; k++) if ((list[k].t0 ?? 0) <= t) i = k;
-  const cur = list[i]; const fn = HD[cur.hd] || HD.dung;
+  const cur = giaiHuong(list[i], nv, ctx); const fn = HD[cur.hd] || HD.dung;
   let p = fn(nv, t - (cur.t0 ?? 0), { ...d, ...cur }, ctx);
   // trộn mềm 0.35 s sang hành động mới (trừ khi hành động tự lo chuyển)
   const prev = list[i - 1];
   if (prev && !cur.cat && !(cur.hd === 'ngoi' && cur.tu_dung)) {
     const bl = cur.tron ?? 0.35; const k = (t - (cur.t0 ?? 0)) / bl;
-    if (k < 1 && prev) { const pp = (HD[prev.hd] || HD.dung)(nv, (cur.t0 ?? 0) - (prev.t0 ?? 0), { ...d, ...prev }, ctx); p = tron(pp, p, sm(k)); }
+    if (k < 1 && prev) { const pp = (HD[prev.hd] || HD.dung)(nv, (cur.t0 ?? 0) - (prev.t0 ?? 0), { ...d, ...giaiHuong(prev, nv, ctx) }, ctx); p = tron(pp, p, sm(k)); }
   }
   p.spine = [...(p.spine || [0, 0, 0])]; p.neck = [...(p.neck || [0, 0, 0])]; p.head = [...(p.head || [0, 0, 0])];
   // đứng: dồn trọng tâm một chân (contrapposto) — tắt bằng "trong_tam": 0
@@ -310,7 +317,12 @@ export function tuThe(nv, d, t, ctx) {
   const br = Math.sin((t + hash(ctx.seed || 1, nv.ma.length) * 3) * 2 * Math.PI / (d.tho || 3.4));
   p.spine[0] += 0.014 * br; p.chest = [...(p.chest || [0, 0, 0])]; p.chest[0] += 0.008 * br;
   // quay đầu nhìn
-  const look = giaTri(d.nhin, t);
+  let look = giaTri(d.nhin, t);
+  if (!d.nhin && !d.nen && d.tu_nhin !== false && ctx.defs) { // không ghi nhin: người nghe nhìn người đang nói; người nói nhìn người gần nhất
+    const chinh = Object.keys(ctx.defs).filter(id => id !== nv.id && !ctx.defs[id].nen && ctx.nv[id]);
+    const noi = chinh.find(id => LINE_ON(ctx, id, t)); if (noi) look = 'nv:' + noi;
+    else if (LINE_ON(ctx, nv.id, t) && chinh.length) { const me = nv.root.position; look = 'nv:' + chinh.reduce((a, b) => ctx.nv[a].root.position.distanceTo(me) <= ctx.nv[b].root.position.distanceTo(me) ? a : b); }
+  }
   if (look) {
     const tgt = diemNhin(look, ctx, nv); if (tgt) {
       nv.root.updateMatrixWorld(true);
@@ -334,7 +346,7 @@ export function tuThe(nv, d, t, ctx) {
       p.head[0] += 0.045 * Math.sin(t * 4.3 + sd) + 0.03 * Math.sin(t * 1.7); p.spine[1] = (p.spine[1] || 0) + 0.05 * Math.sin(t * 0.9 + sd); p.head[2] = (p.head[2] || 0) + 0.04 * Math.sin(t * 0.7 + sd);
       const cur = (d.hd || [])[0] || {}; const tay = cur.tay; const dung = ['dung', 'nhin-xa', undefined].includes(cur.hd) && (!tay || tay === 'buong');
       if (dung && p.handR && !p.handR.isWorld) { const g = sm(clamp((Math.sin(t * 1.1 + sd) - 0.2) / 0.5)); p.handR = p.handR.clone().lerp(V(-0.2, 1.02, 0.3), g * 0.85); p.elbowR = V(-0.7, -0.5, 0.1); if (g > 0.3) p.fingR = 'palm'; }
-    } else { const look = giaTri(d.nhin, t); if (typeof look === 'string' && look.startsWith('nv:')) { const id = look.split(':')[1]; if (ctx.mieng && LINE_ON(ctx, id, t)) p.head[0] += 0.07 * Math.max(0, Math.sin(t * 1.9 + sd)) ** 3; } }
+    } else { if (typeof look === 'string' && look.startsWith('nv:')) { const id = look.split(':')[1]; if (ctx.mieng && LINE_ON(ctx, id, t)) p.head[0] += 0.07 * Math.max(0, Math.sin(t * 1.9 + sd)) ** 3; } }
   }
   const vs = m > 0 ? ctx.vis?.(nv.id, t) : null; const VIS = { a: 'aa', i: 'ih', u: 'ou', e: 'ee', o: 'oh' };
   if (vs && vs[0] != null) { const [c, c0] = vs; // nhép theo âm tiết tiếng Việt; '-' = khép môi
