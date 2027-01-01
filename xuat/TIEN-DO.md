@@ -175,6 +175,7 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - tap-15: xong 02/01/2027 05:10, 5'58", 1080p, engine lượt 9. Tự soát 59 cảnh, mọi tiêu chí ≥ 3; to nhất −0,4 dB. Đã sửa: khách quay lưng với Vương Lâm, máy quay chui vách làm đen nửa cảnh, người bỏ đi khi lời chưa hết.
 - tap-16: xong 02/01/2027 05:30, 5'50", 1080p, engine lượt 11. Tự soát 56 cảnh, mọi tiêu chí ≥ 3; to nhất −0,5 dB. Đã sửa: máy quay trong vách làm đen nửa cảnh, hai người ngồi sát che nhau, tay che mặt.
 - tap-17: xong 02/01/2027 05:50, 6'27", 1080p, engine lượt 11. Tự soát 59 cảnh, mọi tiêu chí ≥ 3; to nhất −0,5 dB. Đã sửa: mũi lòi khỏi sương đen, màu ban ngày gắt, người bỏ đi khi lời chưa hết.
+- tap-01: bản nét mới 02/01/2027 06:10, 5'13", 1080p, engine lượt 13. Xem lại 74 cảnh, mọi tiêu chí ≥ 3; to nhất −0,4 dB. Thay bản cũ trên Releases.
 - Engine: tự hạ tay (lượt 7) đã thêm ngoại lệ khi đang cầm đồ đưa lên miệng (uống hồ lô) và hạ dần theo mức che để tay không giật. Tư thế `lau-mat` và ngồi `an` đã hạ tay về đúng mặt/ngực. Khe núi: mép vực dời ra đúng x = 0, sương mỏng bớt.
 - Mẫu chuẩn m01–m04: nháp mới (engine lượt 6) đã lên Releases `mau-chuan-nhap.mp4`, chờ chủ dự án xem.
 - Engine lượt 3: vệt loé đẹp ở hạt châu, đèn; hơi gắt khi có đom đóm/hạt bay sát máy ban đêm (tập 7 s54 đã tắt `vet`). Nên bỏ qua hạt nhỏ gần máy.

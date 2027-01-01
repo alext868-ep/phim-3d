@@ -356,3 +356,12 @@ s26: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
 s26b: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
 s27: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
 s27b: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s28: tay tsh che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s32: khung trống (không thấy nhân vật nào) t=8.0 — đang có thoại
+s32: khung trống (không thấy nhân vật nào) t=8.5 — đang có thoại
+s32: khung trống (không thấy nhân vật nào) t=9.0 — đang có thoại
+s32: khung trống (không thấy nhân vật nào) t=9.5 — đang có thoại
+s32: khung trống (không thấy nhân vật nào) t=10.0 — đang có thoại
+s32: khung trống (không thấy nhân vật nào) t=10.5 — đang có thoại
+s32: khung trống (không thấy nhân vật nào) t=11.0
+s32: khung trống (không thấy nhân vật nào) t=11.5
