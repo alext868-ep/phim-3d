@@ -1,6 +1,6 @@
 # Tập 8 — "Dị biến" (Chương 13–14)
 
-~4'40" · 58 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` · tóm tắt `truyen/tom-tat-chuong-11-20.md`.
+~4'40" · 60 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` · tóm tắt `truyen/tom-tat-chuong-11-20.md`.
 Mã: VL = vuong-lam-15t-ao-xam · TON = ton-dai-tru · LUU = hoang-thu-lang · TH = truong-ho · CHA · ME · C6 = chu-sau · NT = ngu-thuc · TT = tam-to · NQ1 = nu-quyen (bà mai) · KH = khách/dân làng · CHAU (5 → 6 → 7 mây).
 Ký hiệu engine: `CHẬM` quay chậm · `VA` khung va chạm · `CHÚ THÍCH` tên.
 
@@ -67,7 +67,7 @@ Trưởng lão (quyền lực) đến từ **phải-trên**. VL chạy về nhà
 
 #### S08-11 · 3.4s · TCN TON · MÁY: YÊN
 - Diễn: TON **dở khóc dở cười** — khoé miệng giật, nhưng cằm hơi ngẩng lên khoái chí.
-- DẪN: "Tôn trưởng lão thật ra chỉ là hạng bét trong hàng nhị đại đệ tử, đệ tử tam đại còn coi thường. Vì thế mới bị giao việc xét phép về nhà của ký danh. Bị sợ hãi thế này — lão khoái lắm."
+- DẪN: "Đối phương càng run sợ — càng chứng tỏ kính sợ lão. Thật ra trưởng lão ở Hằng Nhạc chẳng đáng giá gì: mọi đệ tử nhị đại, với ký danh đều là 'trưởng lão'; còn nội môn thì phần lớn gọi là 'sư thúc'. Tôn trưởng lão trong hàng nhị đại chẳng có địa vị, thực lực thuộc hạng bét, đến đệ tử tam đại cũng coi thường — nên mới bị giao việc xét phép về nhà của ký danh. Bị sợ hãi thế này — lão khoái lắm."
 
 #### S08-12 · 3.0s · TRUNG · MÁY: YÊN
 - TON (nghiêm mặt): "Vương Lâm ở viện nào?" — LUU: "Ở… ở Thổ tự phó viện góc bắc…"
@@ -141,6 +141,10 @@ Trưởng lão (quyền lực) đến từ **phải-trên**. VL chạy về nhà
 #### S08-27 · 3.4s · TRUNG khách ở cổng · MÁY: YÊN
 - Dàn cảnh: 6–8 khách/họ hàng (C6, NT, TT, NQ1 + KH) đứng bên phải cổng.
 - Diễn: tất cả **đông cứng** (chén rượu khựng, quạt dừng), há miệng → 1.2s đồng loạt **ồ** lên, xúm lại.
+
+#### S08-27b · 4.6s · TRUNG C6 + KH · MÁY: YÊN
+- Diễn: C6 chen lên trước, vỗ vai CHA (vừa ra cổng, mép trái), chỉ VL; một KH bên cạnh gật gù tiếp lời.
+- C6: "Nhị ca! Vương Lâm về rồi kìa! Nhìn thằng bé xem — **nhất biểu nhân tài**, trông là biết **cốt cách tiên nhân**!" — KH: "Chứ sao! Hồi đó tiên nhân nhìn nhầm, về sau chẳng phải **hối hận** rồi nhận nó làm đệ tử đấy thôi! Vương gia ta sau này **trông cả vào ba đứa nó** đấy!"
 
 #### S08-28 · 4.8s · TRUNG TT · MÁY: YÊN
 - Diễn: TT chống gậy, **vuốt bộ râu bạc**, cười tít mắt, gật gù.
@@ -275,6 +279,10 @@ Trưởng lão (quyền lực) đến từ **phải-trên**. VL chạy về nhà
 - NGHĨ VL: "Bảy… Nếu mình không tỉnh dậy kịp — Trương Hổ đã chết cóng." (ngưng) "Mình không sao… có lẽ vì mình uống nước ngâm châu mỗi ngày." (ngưng) "Mỗi đám mây… là gì?"
 - Nhấn: tò mò và **sợ**.
 
+#### S08-57b · 3.6s · CẬN VL · MÁY: YÊN
+- Diễn: ngoài cửa sổ mưa vẫn rơi; VL nhìn mưa, rồi nhìn châu — do dự, **lắc đầu**, nhét châu vào **túi trong áo** mẹ khâu.
+- NGHĨ VL: "Muốn biết các đám mây có tác dụng gì… đem ra ngoài cho nó hút mưa là biết ngay." (ngưng) "Không được. **Dị tượng lớn thế** — người khác mà để ý thì xong." — trời dần hửng, trăng mờ ló.
+
 #### S08-58 · 4.0s · TRUNG sáng · MÁY: YÊN
 - Bối cảnh/giờ: sáng xám, mưa lất phất ngoài cửa.
 - Diễn: TH **bật dậy như lò xo**, chạy tới bàn, dốc ấm nước — **không một giọt**; ngơ ngác nhìn chăn khô nhăn.
@@ -286,3 +294,6 @@ Trưởng lão (quyền lực) đến từ **phải-trên**. VL chạy về nhà
 **Tổng ≈ 214 s hình + khoảng thở giọng → ~4'40".** Máy chuyển động: S08-19, S08-22 (theo người chạy), S08-57 (kết) → **55/58 shot máy yên**.
 **Khối đặc sắc:** S08-05 (mây lành bảy màu), S08-07 (quát như sấm), S08-14 (sóng thần thức), S08-16…23 (chạy bằng phù: ánh trắng chân, vệt sáng, bầy sói giạt), S08-50…57 (**dị biến: nước bay lơ lửng hoá đốm sáng lao vào châu**, CHẬM).
 **Nhân vật cần:** VL áo xám, TON, LUU, TH, CHA, ME, C6, NT, TT, NQ1, KH/dân làng, (sói ×4). **Bối cảnh:** B34, B26, B29, B36/B19, B37, B38 (B03+B05 ngày thọ), B07, B39. **Đạo cụ:** thiên lý phù, hồ lô nước suối, tấm vải xanh, gói thuốc lá sợi, băng chữ THỌ, quà chất đống, kim chỉ, CHAU (6 → 7 mây). **Hiệu ứng mới:** mây bảy màu, sóng thần thức, ánh trắng từ chân + vệt tàn ảnh, sương giá trên người, nước bay lơ lửng hoá đốm sáng, nước chảy ngược về châu.
+
+## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
+- Đối chiếu chữ gốc chương 13–14: S08-11 thêm ý "trưởng lão chẳng đáng giá — mọi nhị đại với ký danh đều là trưởng lão, nội môn gọi sư thúc; đối phương càng sợ lão càng khoái"; thêm S08-27b (hai câu tâng bốc đầu tiên: "nhất biểu nhân tài", "tiên nhân nhìn nhầm rồi hối hận, Vương gia trông cả vào ba đứa"); thêm S08-57b (VL muốn thả châu ra hút mưa nhưng sợ dị tượng, thôi).
