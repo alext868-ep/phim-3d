@@ -95,5 +95,6 @@
    "fov": 44
   }
  ],
- "ma": "s05"
+ "ma": "s05",
+ "cuu_khung": false
 }

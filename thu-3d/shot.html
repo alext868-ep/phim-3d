@@ -281,10 +281,13 @@ window.renderFrame = (frame) => {
   // chống tay che mặt (lỗi lặp nhiều nhất khi viết shot): bàn tay nằm trước mặt trên màn hình, gần máy hơn mặt → hạ tay xuống trước ngực/ sang bên
   if (S.chong_che !== false) { const TAYCO = new Set(['lau-mat', 'tay-cam', 'vuot-rau', 'gai-dau', 'tay-nai']);
     for (const [id, d] of Object.entries(defs)) { if (d.nen || d.che_mat) continue; const nv = NV[id], p = window._tuThe?.[id]; if (!nv || !p || !nv.vrm.scene.visible) continue;
-      const cur = (d.hd || [])[kiemTra.hdIdx(d, t)] || {}; if (TAYCO.has(cur.tay)) continue;
+      const cur = (d.hd || [])[kiemTra.hdIdx(d, t)] || {};
+      if (cur.tay === 'vuot-rau' && p.handR && !p.handR.isWorld) { const hr = nv.root.worldToLocal(nv.diem('dau')).divideScalar(nv.s); const y = hr.y - 0.22 - 0.05 * (0.5 + 0.5 * Math.sin(t * 1.6)); if (p.handR.y > y) { p.handR = p.handR.clone(); p.handR.y = y; p.handR.z = Math.max(p.handR.z, hr.z + 0.17); datTuThe(nv, p); } } // ông cụ thấp/ còng: tay vuốt râu phải theo cằm, không lên trán (Mac)
+      if (TAYCO.has(cur.tay)) continue;
       const H = nv.diem('dau').add(V(0, -0.05, 0)); const hs = H.clone().project(k.camera); if (hs.z > 1 || Math.abs(hs.x) > 1.1 || Math.abs(hs.y) > 1.1) continue;
       const dH = H.distanceTo(k.camera.position); const rMan = 0.13 / dH / Math.tan(deg(k.camera.fov) / 2); let sua = false;
-      for (const [bo, key] of [['rightHand', 'handR'], ['leftHand', 'handL']]) { const T = nv.B(bo)?.getWorldPosition(V()); if (!T || !p[key] || p[key].isWorld) continue;
+      for (const [bo, key] of [['rightHand', 'handR'], ['leftHand', 'handL']]) { let T = nv.B(bo)?.getWorldPosition(V()); if (!T || !p[key] || p[key].isWorld) continue;
+        const KT = nv.B(bo === 'rightHand' ? 'rightLowerArm' : 'leftLowerArm')?.getWorldPosition(V()); if (KT) { let g = 9; const T0 = T; for (const u of [0, 0.25, 0.5, 0.75]) { const q = T0.clone().lerp(KT, u), s = q.clone().project(k.camera), l = Math.hypot((s.x - hs.x) * k.camera.aspect, s.y - hs.y) + u * 0.02; if (l < g && q.distanceTo(k.camera.position) < dH - 0.04) { g = l; T = q; } } } // cả cẳng tay/ ống tay áo che mặt cũng tính (Mac)
         const ts = T.clone().project(k.camera); const lech = Math.hypot((ts.x - hs.x) * k.camera.aspect, ts.y - hs.y); if (lech > rMan * 1.1 || T.distanceTo(k.camera.position) > dH - 0.04) continue;
         if ((d.cam || []).some(c => c[1] === bo) && T.distanceTo(H) < 0.27) continue; // đang cầm đồ đưa lên miệng (uống hồ lô, ăn) → giữ nguyên
         const hl = nv.root.worldToLocal(H.clone()).divideScalar(nv.s); const h = p[key].clone(); const w = Math.min(1, (rMan * 1.1 - lech) / (rMan * 0.35)); h.y = Math.min(h.y, hl.y - 0.42); h.z = Math.max(h.z, hl.z + 0.2); p[key] = p[key].clone().lerp(h, w); sua = true; } // hạ dần theo mức che, tay không giật

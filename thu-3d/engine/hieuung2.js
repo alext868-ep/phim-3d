@@ -321,12 +321,16 @@ export function retKhong(k, o) {
     if (i === 0) for (const sd of [-1, 1]) { const r = new THREE.Mesh(new THREE.ConeGeometry(0.08 * co, 1.4 * co, 6), dauM); r.position.set(0.4 * co * sd, 0.2 * co, 0.9 * co); r.rotation.x = 1.2; d.add(r); const e = new THREE.Mesh(new THREE.SphereGeometry(0.12 * co, 8, 6), new THREE.MeshBasicMaterial({ color: 0xff3010 })); e.position.set(0.35 * co * sd, 0.3 * co, 0.6 * co); d.add(e); }
     g.add(d); DOT.push([d, L]); }
   const D = o.duong; const viTri = t => { let i = 0; while (i < D.length - 2 && t > D[i + 1][0]) i++; const a = D[i], b = D[i + 1] || a; const u = clamp((t - a[0]) / ((b[0] - a[0]) || 1), 0, 1); return V(lerp(a[1], b[1], u), lerp(a[2], b[2], u), lerp(a[3], b[3], u)); };
-  k.capNhat.push(t => { const on = t >= (o.tu ?? -1) && t <= (o.den ?? 1e9); g.visible = on; if (!on) return; const nam = o.nam != null && t >= o.nam;
-    for (let i = 0; i < N; i++) { const [d, L] = DOT[i]; const tt = t - i * 0.045; let p = viTri(tt); const h = viTri(tt + 0.05).sub(p); if (h.lengthSq() < 1e-6) h.set(0, 0, 1);
-      if (nam) { const P0 = viTri(o.nam); const dir = viTri(o.nam - 0.3).sub(P0); if (dir.lengthSq() < 1e-6) dir.set(1, 0, 0); dir.y = 0; dir.normalize(); p = P0.clone().addScaledVector(dir, i * 1.5 * co).add(V(0, 0.6 * co, Math.sin(i * 0.3) * 1.5 * co)); h.copy(dir).multiplyScalar(-1); }
-      else p.add(V(0, Math.sin(t * 1.5 + i * 0.25) * 0.4 * co, Math.sin(t * 2 + i * 0.35) * 0.6 * co));
-      d.position.copy(p); d.lookAt(p.clone().add(h)); for (const [c, sd] of L) { c.rotation.z = sd * (0.9 + 0.5 * Math.sin(t * 14 + i * 0.6)); c.rotation.x = 0.4 * Math.cos(t * 14 + i * 0.6); } }
-    if (!nam) { const c0 = viTri(t - N * 0.02); for (let i = 0; i < 60; i++) k.DUST.emit(c0.clone().add(V((hash(i, 1) - 0.5) * N * 1.2 * co, -3.5 * co - hash(i, 2) * 2 * co, (hash(i, 3) - 0.5) * 10 * co)), 3.2 * co, [0.16, 0.16, 0.2], 0.28); } });
+  // thân trải theo QUÃNG ĐƯỜNG (không theo giây): bay chậm/ lượn tại chỗ thân vẫn dài, không dồn cục; đường ngắn thì thân vắt ngang theo o.than
+  const Q = D.map(d => V(d[1], d[2], d[3])), LD = [0]; for (let i = 1; i < Q.length; i++) LD.push(LD[i - 1] + Q[i].distanceTo(Q[i - 1])); const tong = LD[LD.length - 1], CACH = 1.15 * co;
+  const sau = o.than ? V(...o.than).normalize() : tong < 10 * co ? V(1, 0.1, -0.3).normalize() : Q[0].clone().sub(Q[1]).normalize(); const ngang = V(-sau.z, 0, sau.x).normalize();
+  const quang = t => { let i = 0; while (i < D.length - 2 && t > D[i + 1][0]) i++; const a = D[i], b = D[i + 1] || a; return lerp(LD[i], LD[i + 1] ?? LD[i], clamp((t - a[0]) / ((b[0] - a[0]) || 1), 0, 1)); };
+  const taiQ = s => { if (s <= 0 || Q.length < 2) return Q[0].clone().addScaledVector(sau, -s); let i = 0; while (i < Q.length - 2 && s > LD[i + 1]) i++; return Q[i].clone().lerp(Q[i + 1], clamp((s - LD[i]) / ((LD[i + 1] - LD[i]) || 1), 0, 1)); };
+  k.capNhat.push(t => { const on = t >= (o.tu ?? -1) && t <= (o.den ?? 1e9); g.visible = on; if (!on) return; const nam = o.nam != null && t >= o.nam; const un = nam ? clamp((t - o.nam) / 0.5, 0, 1) : 0; const sh = quang(t);
+    const P = []; for (let i = 0; i < N; i++) { const bien = Math.min(1, i / 8); const p = taiQ(sh - i * CACH).addScaledVector(ngang, Math.sin(t * 1.3 - i * 0.22) * 3.2 * co * bien).add(V(0, Math.sin(t * 1.6 - i * 0.3) * 1.5 * co * bien, 0));
+      if (un) { const P0 = viTri(o.nam); const dir = viTri(o.nam - 0.3).sub(P0); dir.y = 0; if (dir.lengthSq() < 1e-6) dir.set(1, 0, 0); dir.normalize(); p.lerp(P0.clone().addScaledVector(dir, i * 1.5 * co).add(V(0, 0.6 * co, Math.sin(i * 0.3) * 1.5 * co)), un); } P.push(p); }
+    for (let i = 0; i < N; i++) { const [d, L] = DOT[i]; d.position.copy(P[i]); d.lookAt(i ? P[i - 1] : P[0].clone().multiplyScalar(2).sub(P[1])); const nhip = nam ? 2 : 14; for (const [c, sd] of L) { c.rotation.z = sd * (0.9 + 0.5 * Math.sin(t * nhip + i * 0.6)); c.rotation.x = 0.4 * Math.cos(t * nhip + i * 0.6); } }
+    if (!nam) for (let i = 0; i < 90; i++) { const c0 = P[Math.floor(hash(i, 1) * N)]; k.DUST.emit(c0.clone().add(V((hash(i, 4) - 0.5) * 6 * co, -2.2 * co - hash(i, 2) * 1.8 * co, (hash(i, 3) - 0.5) * 6 * co)), 4.2 * co, [0.13, 0.13, 0.17], 0.22); } });
 }
 // rồng tím hoá từ kiếm quang: dải hạt tím cuộn quanh bầu trời, đầu có sừng, gầm (sóng tím): o {tam:[x,y,z], r, tu, den, gam, thu (giây thu về thành kiếm tới o.ve)}
 export function rongTim(k, o) {
