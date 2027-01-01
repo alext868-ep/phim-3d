@@ -96,23 +96,8 @@
       -0.85
      ],
      "huong": 0,
-     "tay": "tau-nghi"
+     "tay": "dui"
     }
-   ],
-   "cam": [
-    [
-     "tau",
-     "rightHand",
-     {
-      "rot": [
-       1.5,
-       0,
-       0
-      ],
-      "khoi": 0.0,
-      "lua": 0.0
-     }
-    ]
    ],
    "nhin": [
     [

@@ -14,23 +14,8 @@
       -0.85
      ],
      "huong": 0,
-     "tay": "tau-nghi"
+     "tay": "dui"
     }
-   ],
-   "cam": [
-    [
-     "tau",
-     "rightHand",
-     {
-      "rot": [
-       1.5,
-       0,
-       0
-      ],
-      "khoi": 0.0,
-      "lua": 0.0
-     }
-    ]
    ],
    "nhin": [
     [
@@ -81,20 +66,20 @@
    "vi": {
     "nv": "cha",
     "bo": "dau",
-    "goc": 20,
-    "xa": 0.8
+    "goc": 15,
+    "xa": 1.0,
+    "cao": 0.02
    },
    "nhin": {
     "nv": "cha",
     "bo": "dau",
     "lech": [
      0,
-     -0.1,
+     -0.08,
      0
     ]
    },
-   "fov": 32,
-   "lac": 0.2
+   "fov": 34
   }
  ],
  "thoai": [

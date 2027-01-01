@@ -23,3 +23,16 @@ def mac(S):
     s['s37c']['may'][1] = dict(t=1.0, vi=[8.0, 1.5, 1.0], nhin=[6.6, 1.2, 0], fov=46)
     # s41: cây che nhân vật
     s['s41']['may'] = [dict(t=0, vi=[-6.2, 2.6, 8.2], nhin=[-1.2, 0.9, -0.4], fov=42)]
+    # --- vòng 2 (xem nháp 480p): đầu người bị cắt khỏi khung ---
+    s['s04']['may'] = [dict(t=0, vi=[12.6, 6.6, 4.8], nhin=[10.5, 5.1, 0], fov=40)]
+    s['s06b']['may'] = [dict(t=0, vi=[3.9, 3.4, 5.4], nhin=[3.7, 2.4, 0], fov=42)]
+    s['s07']['may'] = [dict(t=0, vi=[15.2, 7.8, 4.2], nhin=[14.9, 6.95, 0], fov=38)]
+    s['s14']['may'] = [dict(t=0, vi=[25.4, 12.4, 3.9], nhin=[26.5, 11.65, -0.2], fov=40)]
+    s['s24']['may'] = [dict(t=0, vi=[47.4, 19.9, 2.9], nhin=[42.0, 17.7, 0.2], fov=42)]
+    s['s27b']['may'] = [dict(t=0, vi=[45.6, 19.6, 5.9], nhin=[48.0, 18.35, 2.8], fov=40)]
+    s['s27c']['may'] = [dict(t=0, vi=[45.9, 18.9, 5.1], nhin=[48.1, 18.45, 2.9], fov=40)]
+    s['s38b']['may'] = [dict(t=0, vi=[-2.6, 1.1, 3.4], nhin=[-3.0, 1.35, 0], fov=46)]
+    # s11b: "từng người một" -> thêm một người ngồi cao hơn, tới cuối mới bị đưa đi (không để bậc đá trống)
+    s['s11b']['nv']['k2'] = dict(ma='thi-sinh-1', hd=[dict(hd='ngoi-bet', vi=[29.1, 0.3], cao=12.01, huong=200)], an=[[0, False], [7.0, True]], bieucam_co=dict(sad=0.9))
+    s['s11b']['hu'].append(dict(loai='truong-hong', a=[29.2, 13.0, 0.5], b=[-10, 2, 10], tu=7.0, den=7.7, co=0.4))
+    s['s11b']['may'] = [dict(t=0, vi=[25.6, 13.0, 4.6], nhin=[28.2, 11.8, 0.3], fov=40)]

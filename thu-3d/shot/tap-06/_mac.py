@@ -19,3 +19,18 @@ def mac(S):
                        dict(t=5.5, vi=dict(nv='ly', bo='dau', goc=-15, xa=1.5), nhin=dict(nv='ly', bo='dau', lech=[0, -0.15, 0]), fov=36),
                        dict(t=11, vi=[-4.3, 1.9, 1.0], nhin=[-1.2, 1.2, -3.0], fov=44),
                        dict(t=15.5, vi=dict(nv='ly', bo='dau', goc=10, xa=1.1), nhin=dict(nv='ly', bo='dau', lech=[0, -0.08, 0]), fov=32)]
+    # --- vòng 2 (xem nháp 480p) ---
+    s['s13']['nv']['vl']['hd'][0]['tu'] = [0.6, -14, 1.4]; s['s13']['may'][0]['vi'] = [5, -21, 10]
+    # s17: mất đầu -> lùi máy, thấy cả người đang xoa sương lên chân
+    s['s17']['may'] = [dict(t=0, vi=[1.3, 1.1, 3.6], nhin=[0.2, 0.55, 1.6], fov=36)]
+    # s19: thấy mặt nghiêng, mắt mở khi nghe tiếng cha
+    s['s19']['may'] = [dict(t=0, vi=[-0.5, 0.45, 0.5], nhin=dict(nv='vl', bo='dau'), fov=36)]
+    # s25: giữ người đứng trước miệng hang tới hết shot (trước quay lại góc trống)
+    s['s25']['may'] = s['s25']['may'][:2]; s['s25']['nv']['tsh']['an'] = [[0, True], [1.35, False]]
+    # s40: lão giả áo gấm nói mà ra khỏi khung
+    s['s40']['may'] = [dict(t=0, vi=[0.6, 1.7, 2.8], nhin=[-0.75, 1.0, -1.8], fov=48)]
+    # s48: Vương Lâm đi khỏi khung -> máy nhìn theo
+    s['s48']['may'][0]['nhin'] = dict(nv='vl', bo='nguc', lech=[0.3, 0, 0])
+    # s51: đi xuyên giường -> dừng cạnh giường, cắt sang cảnh nằm
+    s['s51']['nv']['vl']['hd'] = [dict(hd='di', tu=[0.5, 1.9], den=[0.05, -0.5], t0=0, t1=1.8), dict(hd='dung', t0=1.8, vi=[0.05, -0.5], huong=-90, tay='buong'), dict(hd='nam', t0=2.3, vi=[-0.9, -0.3], huong=0, cao=0.48, cat=True)]
+    s['s51']['may'] = [dict(t=0, vi=[1.6, 1.5, 1.6], nhin=[-0.3, 0.8, -0.8], fov=46), dict(t=2.3, vi=[0.7, 1.35, -0.3], nhin=[-0.9, 0.6, -1.2], fov=46)]

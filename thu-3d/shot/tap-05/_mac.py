@@ -22,3 +22,12 @@ def mac(S):
     # s40, s45: tay áo / đầu gối che tay -> nhìn chếch bên, thấy bàn tay
     s['s40']['may'] = [dict(t=0, vi=dict(nv='vl', bo='tayT', goc=40, xa=0.8, cao=0.25), nhin=dict(nv='vl', bo='tayT'), fov=32)]
     s['s45']['may'] = [dict(t=0, vi=dict(nv='vl', bo='tayP', goc=-40, xa=0.8, cao=0.3), nhin=dict(nv='vl', bo='tayP'), fov=32)]
+    # --- vòng 2 (xem nháp 480p) ---
+    for x in S:  # trong xe ngựa: cán tẩu che ngang mặt cha -> cha để tay lên đùi, không cầm tẩu
+        c = (x.get('nv') or {}).get('cha')
+        if x.get('boicanh') == 'trong-xe' and c:
+            c.pop('cam', None)
+            for h in c['hd']: h['tay'] = 'dui'
+    s['s10']['may'] = [dict(t=0, vi=dict(nv='cha', bo='dau', goc=15, xa=1.0, cao=0.02), nhin=dict(nv='cha', bo='dau', lech=[0, -0.08, 0]), fov=34)]
+    # s21, s22: gần 1 giây đầu chưa có ai trong khung
+    s['s21']['nv']['vl']['hd'][0]['tu'] = [-2.7, 0.5]; s['s22']['nv']['vl']['hd'][0]['tu'] = [-1.5, 2.3]
