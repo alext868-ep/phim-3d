@@ -91,3 +91,6 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Releases `phim-moi-nhat`: đã lên 6 bản nháp, 6 bản nét, `vroid-sao-luu.zip` (38 tệp .vroid); đối chiếu sha256 khớp hết.
 - Ghép tổng chương 1–10: xong, 32'50", 1080p 308MB + bản nén 720p 93MB, đã lên Releases, sha256 khớp.
 - Mac sẵn sàng cho máy chủ dọn lịch sử git (xuat/MAC-SAN-SANG-DON.txt); Mac dừng git tới khi có xuat/DA-DON-LICH-SU.txt.
+
+## Kịch bản chương 11–50 (phiên kịch bản)
+- Tập 07: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-07.md, chương 11–12 "Tiên phù")
