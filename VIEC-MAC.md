@@ -66,7 +66,7 @@ Mô tả chi tiết từng nhân vật: `kich-ban/nhan-vat-c1-10.md` (truyện t
 - [x] hoang-y-de-tu — (Tập 6) đệ tử áo vàng quần chúng: dùng luôn hoang-thu-lang đổi mặt (hoặc bỏ qua — máy chủ đổi màu) — biến thể từ hoang-thu-lang, đổi mặt → `hoang-y-de-tu.vrm`/`.vroid`/`-xem.jpg`
 - [x] truong-ho — (Tập 6) Trương Hổ 15–16 tuổi, ký danh đệ tử, gầy nhom, má hóp, mắt mệt nhưng lanh, tóc búi rối dây vải, áo ký danh XÁM bạc màu có mụn vá — tự thiết kế → `truong-ho.vrm`/`.vroid`/`-xem.jpg`
 - [ ] ky-danh-de-tu — (Tập 6) ký danh đệ tử quần chúng: dùng luôn truong-ho (KHÔNG cần làm thêm — máy chủ đổi màu/tóc) — biến thể từ truong-ho
-- [ ] vuong-lam-15t-ao-xam — (Tập 6) biến thể Vương Lâm 15t mặc áo ký danh đệ tử Hằng Nhạc: áo xám trơn tay hẹp, đai xám, thẻ bài gỗ đeo hông, dây đeo hạt châu lộ ở cổ (ẩn trong áo) — biến thể từ vuong-lam-15t
+- [x] vuong-lam-15t-ao-xam — (Tập 6) biến thể Vương Lâm 15t mặc áo ký danh đệ tử Hằng Nhạc: áo xám trơn tay hẹp, đai xám, thẻ bài gỗ đeo hông, dây đeo hạt châu lộ ở cổ (ẩn trong áo) — biến thể từ vuong-lam-15t → `vuong-lam-15t-ao-xam.vrm`/`.vroid`/`-xem.jpg`
   - Ghi chú Mac (vuong-lam-15t-ao-xam): dây hạt châu không nằm trong .vrm (hạt châu là đạo cụ của phim-3d), gắn vào xương neck khi cần lộ.
 - Không làm bằng VRoid (phim-3d tự lo, ghi để biết): bạch hổ (Tập 5), chim bay (Tập 5), hạt châu Thiên Nghịch (đạo cụ, Tập 5–6).
 
