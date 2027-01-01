@@ -132,3 +132,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 23: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-23.md, chương 46–47a "Thiên Nghịch")
 - Tập 24: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-24.md, chương 47b–48 "Thương Tùng phong")
 - Tập 25: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-25.md, chương 49–50 "Tự bạo") · **hết lô chương 41–50 — xong kịch bản chương 11–50 (Tập 7–25)**
+- ⚠ Bổ sung trung thành nguyên tác CHƯA có trong shot (kịch bản đã sửa sau khi shot được viết) — máy chủ thêm vào trước khi render nét: **Tập 08** S08-11 (lời dẫn "trưởng lão chẳng đáng giá…"), S08-27b, S08-57b · **Tập 09** S09-57b, S09-58 (câu "tưởng mình hoá hư không"), S09-61b · **Tập 10** S10-25 (luật sưu hồn đủ), S10-40b, S10-42b. Chi tiết ở mục "Rà soát trung thành nguyên tác" cuối mỗi kich-ban/tap-NN.md.
