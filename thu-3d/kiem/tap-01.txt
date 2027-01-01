@@ -209,3 +209,34 @@ s19b: đèn quá mạnh ở mặt → đã hạ đèn còn 53%
 s20a: đèn quá mạnh ở mặt → đã hạ đèn còn 55%
 s21c: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
 s21c: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s01b2: khung trống (không thấy nhân vật nào) t=0.0
+s01b2: khung trống (không thấy nhân vật nào) t=0.5
+s01b2: khung trống (không thấy nhân vật nào) t=1.0
+s01b2: khung trống (không thấy nhân vật nào) t=1.5
+s02d: tay nd che mặt t=2.6 → engine hạ tay (sửa shot cho gọn)
+s03c: khung trống (không thấy nhân vật nào) t=4.5 — đang có thoại
+s03c: khung trống (không thấy nhân vật nào) t=5.0
+s03c: khung trống (không thấy nhân vật nào) t=5.5
+s04d: me chìm 0.24m → bù
+s04d: tay cha che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s05c: đèn quá mạnh ở mặt → đã hạ đèn còn 53%
+s06: khung trống (không thấy nhân vật nào) t=0.0
+s06: khung trống (không thấy nhân vật nào) t=0.5
+s08b: đèn quá mạnh ở mặt → đã hạ đèn còn 58%
+s08b: đèn quá mạnh ở mặt → đã hạ đèn còn 57%
+s08b: đèn quá mạnh ở mặt → đã hạ đèn còn 59%
+s08a: đèn quá mạnh ở mặt → đã hạ đèn còn 57%
+s08a: đèn quá mạnh ở mặt → đã hạ đèn còn 56%
+s08a: đèn quá mạnh ở mặt → đã hạ đèn còn 58%
+s09: đèn quá mạnh ở mặt → đã hạ đèn còn 55%
+s09: đèn quá mạnh ở mặt → đã hạ đèn còn 56%
+s10e: đèn quá mạnh ở mặt → đã hạ đèn còn 53%
+s10e: đèn quá mạnh ở mặt → đã hạ đèn còn 46%
+s10e: đèn quá mạnh ở mặt → đã hạ đèn còn 51%
+s12c: đèn quá mạnh ở mặt → đã hạ đèn còn 55%
+s12c: đèn quá mạnh ở mặt → đã hạ đèn còn 56%
+s13f: vl lọt vào đồ vật → đẩy ra 0.10m
+s16a: khung trống (không thấy nhân vật nào) t=0.0
+s16a: khung trống (không thấy nhân vật nào) t=0.5
+s19a: khung trống (không thấy nhân vật nào) t=0.0
+s19a: khung trống (không thấy nhân vật nào) t=0.5

@@ -45,6 +45,9 @@ Thêm: T5 s02 hổ rình nên quay góc nghiêng qua bụi (mặt thẳng mẫu 
 | 08 Dị biến | 4 | 3 | 3 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt sau 2 vòng (sửa ~35 cảnh). Thêm tiêu chí mới: 10 tương phản 4 · 11 chiều sâu 3 · 12 máy quay 3 · 13 tư thế 3. Cỏ rừng thành lá thon, người nằm giường đúng chiều, mẹ khâu áo vải mềm. |
 | 09 Sư phụ | 4 | 3 | 3 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt sau 2 vòng (sửa ~50 cảnh: hướng đứng, hồ lô che mặt, người đứng chắn cửa). Thêm: 10 tương phản 4 · 11 chiều sâu 3 · 12 máy quay 3 · 13 tư thế 3. |
 | 10 Hồ lô | 4 | 3 | 3 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt sau 2 vòng (tay che mặt, máy bị che). Thêm: 10 tương phản 4 · 11 chiều sâu 4 · 12 máy quay 3 · 13 tư thế 3. Engine lượt 6. |
+| 11 Đoạt Linh | 4 | 3 | 3 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt sau 2 vòng. Thêm: 10 tương phản 4 · 11 chiều sâu 3 · 12 máy quay 3 · 13 tư thế 3. |
+| 12 Mười mây | 4 | 3 | 3 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt sau 2 vòng (máy đứng ngoài vách, nằm úp mặt). Thêm: 10 tương phản 4 · 11 chiều sâu 3 · 12 máy quay 3 · 13 tư thế 3. |
+| 13 Ngưng khí | 4 | 3 | 3 | 3 | 3 | 4 | 4 | 3 | 4 | Đạt sau 2 vòng (phòng Lưu hở vách, hạt sáng cháy trắng, đầu bị cắt). Thêm: 10 tương phản 4 · 11 chiều sâu 3 · 12 máy quay 3 · 13 tư thế 3. Cảnh bóng rìu trên vách rất đẹp. |
 
 (Mac chấm 02/01/2027 trên nháp 480p; mọi mục ≥ 3 → cho render 1080p.)
 

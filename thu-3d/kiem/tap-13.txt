@@ -77,3 +77,4 @@ s51: khung trống (không thấy nhân vật nào) t=1.0
 s51: khung trống (không thấy nhân vật nào) t=1.5
 s51: khung trống (không thấy nhân vật nào) t=2.0
 s51: khung trống (không thấy nhân vật nào) t=2.5
+s43: tay th che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
