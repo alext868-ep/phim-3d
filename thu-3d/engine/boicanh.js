@@ -28,10 +28,10 @@ function troi(k, g) {
   const m = new THREE.ShaderMaterial({
     side: THREE.BackSide, depthWrite: false, fog: false,
     uniforms: { top: { value: top }, mid: { value: mid }, hor: { value: hor }, sd: { value: new THREE.Vector3(...g.sunDir).normalize() }, moon: { value: g.moon ? 1 : 0 } },
-    vertexShader: `varying vec3 vp; void main(){ vp = normalize(position); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
-    fragmentShader: `varying vec3 vp; uniform vec3 top, mid, hor, sd; uniform float moon;
+    vertexShader: `varying vec3 vpTho; void main(){ vpTho = position; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
+    fragmentShader: `varying vec3 vpTho; uniform vec3 top, mid, hor, sd; uniform float moon;
       float h2(vec2 p){ return fract(sin(dot(p, vec2(127.1,311.7)))*43758.5453); }
-      void main(){ float h = vp.y; vec3 c = mix(hor, mid, smoothstep(-0.02, .18, h)); c = mix(c, top, smoothstep(.15, .65, h));
+      void main(){ vec3 vp = normalize(vpTho); /* chuẩn hoá từng điểm ảnh: quầng trăng/nắng không gãy thành ô vuông theo lưới vòm */ float h = vp.y; vec3 c = mix(hor, mid, smoothstep(-0.02, .18, h)); c = mix(c, top, smoothstep(.15, .65, h));
         float s = max(0., dot(vp, sd)); c += (moon > .5 ? vec3(.5,.6,.9)*pow(s, 60.)*.6 : vec3(1.,.65,.35)*pow(s, 18.)*.7);
         if (moon > .5) { vec2 q = floor(vp.xz/(vp.y+1.2)*380.); float st = step(.9965, h2(q)); c += vec3(st)*smoothstep(.1,.4,h)*.9; }
         // mây dải mỏng
