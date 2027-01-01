@@ -1,0 +1,199 @@
+{
+ "dai": 4.6,
+ "boicanh": "chinh-vien",
+ "gio": "chang-vang",
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      4.4,
+      0.6
+     ],
+     "huong": -100,
+     "p": {
+      "handR": [
+       -0.1,
+       1.2,
+       0.4
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hoa-vang",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.7
+   }
+  },
+  "chu": {
+   "ma": "chu-su-ty",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.3,
+      0.9
+     ],
+     "huong": 80,
+     "tay": "chap"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  },
+  "tu": {
+   "ma": "tu-su-muoi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.0,
+      -0.6
+     ],
+     "huong": -20,
+     "tay": "khoanh"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.3,
+    "angry": 0.2
+   }
+  },
+  "mn": {
+   "ma": "mat-ngua",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      5.2,
+      1.6
+     ],
+     "huong": -120
+    }
+   ],
+   "bieucam_co": {
+    "blink": 0.5
+   },
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      1.6
+     ],
+     "huong": 100,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:mn"
+    ],
+    [
+     1.0,
+     "nv:tu"
+    ],
+    [
+     2.4,
+     "nv:vt"
+    ]
+   ],
+   "bieucam_co": {
+    "neutral": 1
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "anh-sang",
+   "vi": [
+    6.8,
+    1.0,
+    -1.0
+   ],
+   "mau": 16738864,
+   "manh": 4,
+   "xa": 6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    3.2,
+    1.4,
+    4.2
+   ],
+   "nhin": [
+    3.4,
+    1.2,
+    0.6
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "text": "Là nàng… thiếu nữ được chọn ngày ấy.",
+   "nghi": true,
+   "at": 1.0
+  }
+ ],
+ "chu": [
+  {
+   "text": "Tập sau: Đoạt Linh",
+   "kieu": "giua",
+   "tu": 3.6,
+   "den": 4.6
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "trong",
+    3.5,
+    0.6
+   ]
+  ]
+ },
+ "ma": "s62"
+}

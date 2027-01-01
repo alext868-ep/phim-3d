@@ -1,0 +1,93 @@
+{
+ "dai": 4.2,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.0,
+      1.2
+     ],
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.05,
+       1.15,
+       0.38
+      ],
+      "handL": [
+       0.08,
+       1.0,
+       0.4
+      ],
+      "fingR": "cam",
+      "fingL": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "ho-lo-kho",
+     "rightHand",
+     {
+      "rot": [
+       2.0,
+       0,
+       0
+      ]
+     }
+    ],
+    [
+     "bat",
+     "leftHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ton:tayT"
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.7,
+    "angry": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "tayP",
+    "goc": 20,
+    "xa": 0.6,
+    "cao": 0.15
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "tayP",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "text": "Linh khí tan sạch… Nó chỉ tình cờ biến đổi. Thằng ngốc nhặt được… làm gì có cái thứ hai. Một tháng trời của ta!",
+   "nghi": true,
+   "at": 0.3
+  }
+ ],
+ "ma": "s39"
+}

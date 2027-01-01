@@ -132,11 +132,11 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 
 ## Kịch bản chương 11–50 (phiên kịch bản)
 - Tập 07: MAC ĐÃ RENDER XONG (nháp + nét) — 56 shot, ~314 s (giọng xong). `node dung_tap.mjs tap-07 --song 3 --w 854 --h 480`. Nhân vật tạm: ton-dai-tru (mượn ly-truong-lao nhuộm đen-xanh rêu), bach-y-de-tu (mượn thanh-nien-kiem-linh-cac) — xem CHO-NHAN-VAT.md.
-- Tập 08: **MAC ĐÃ RENDER XONG (nét 1080p, 02/01/2027)**, còn chờ máy chủ thêm shot + giọng: S08-11 (câu thêm), S08-27b, S08-57b — — 58 shot, ~297 s (giọng xong). `node dung_tap.mjs tap-08 --song 3 --w 854 --h 480`. Mới: chạy bằng phù (chân loé trắng, tàn ảnh), bầy sói, chợ huyện, nhà mừng thọ (băng 壽), đêm dị biến (nước bay lơ lửng hút vào châu).
-- Tập 09: **MAC ĐÃ RENDER XONG (nét 1080p, 02/01/2027)**, còn chờ máy chủ thêm shot + giọng: S09-57b, S09-58 (câu thêm), S09-61b — — 68 shot, ~451 s (giọng xong). `node dung_tap.mjs tap-09 --song 3 --w 854 --h 480`. Mới: mưa bị châu hút, nhìn xuyên thấu, bay mây bảy màu, đấu trí tra hỏi, linh áp, cấm chế nghiền đá, tơ linh khí "kiến bò".
-- Tập 10: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-10.md, chương 18–20 "Hồ lô") · **hết lô chương 11–20**
-- Tập 11: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-11.md, chương 21–22 "Đoạt Linh")
-- Tập 12: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-12.md, chương 23–24 "Mười mây")
+- Tập 08: **MAC ĐÃ RENDER XONG (nét 1080p, 02/01/2027)** · máy chủ ĐÃ THÊM xong (giọng xong) S08-11 (câu thêm), s27b, s57b → **Mac render bổ sung 3 shot này rồi ghép lại** — nay 60 shot, ~333 s. `node dung_tap.mjs tap-08 --song 3 --w 854 --h 480`.
+- Tập 09: **MAC ĐÃ RENDER XONG (nét 1080p, 02/01/2027)** · máy chủ ĐÃ THÊM xong (giọng xong) s57b, S09-58 (câu thêm), s61b → **Mac render bổ sung 3 shot này rồi ghép lại** — nay 70 shot, ~490 s. `node dung_tap.mjs tap-09 --song 3 --w 854 --h 480`.
+- Tập 10: **SẴN ĐỂ MAC RENDER (nháp)** — 64 shot, ~454 s (giọng xong; có s40b, s42b theo bản rà soát). `node dung_tap.mjs tap-10 --song 3 --w 854 --h 480`. Mới: khối nội công (linh thạch toả tơ, cầu linh khí, trọc khí phá), sưu hồn, đuổi khỏi Chính Viện (lốc gió), hốc giấu hồ lô, Hoả viện. · **hết lô chương 11–20**
+- Tập 11: **SẴN ĐỂ MAC RENDER (nháp)** — 56 shot, ~341 s (giọng xong). `node dung_tap.mjs tap-11 --song 3 --w 854 --h 480`. Mới: giàn hồ lô, linh dịch xanh trong bát, tán công (tơ xanh thoát ra, khói xám), gân xanh, uống sương suýt nổ.
+- Tập 12: **SẴN ĐỂ MAC RENDER (nháp)** — 56 shot, ~250 s (giọng xong). `node dung_tap.mjs tap-12 --song 3 --w 854 --h 480`. Mới: mộng cảnh B43 (không gian lam, vô số vật phát sáng), không gian rạn như kính, nhảy trong mộng, châu chữ số cổ.
 - Tập 13: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-13.md, chương 25–26 "Ngưng khí")
 - Tập 14: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-14.md, chương 27–28 "Tạp Vụ Xứ")
 - Tập 15: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-15.md, chương 29–30 "Hắc Tâm Vương") · **hết lô chương 21–30**

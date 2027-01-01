@@ -1,0 +1,96 @@
+{
+ "dai": 3.6,
+ "boicanh": "suoi-nui",
+ "gio": "trua",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0.6,
+      -0.6
+     ],
+     "cao": 0.2,
+     "huong": 200
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0.4,
+      0.2
+     ],
+     "huong": 200,
+     "tay": "buong",
+     "t0": 1.0
+    },
+    {
+     "hd": "di",
+     "tu": [
+      0.4,
+      0.2
+     ],
+     "den": [
+      -4,
+      2.2
+     ],
+     "t0": 2.4,
+     "t1": 3.6
+    }
+   ],
+   "nhin": [
+    [
+     1.4,
+     [
+      3.2,
+      2.4,
+      -2.6
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     1.4,
+     {
+      "happy": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.6,
+    1.4,
+    3.2
+   ],
+   "nhin": [
+    0.6,
+    1.0,
+    -0.4
+   ],
+   "fov": 42
+  }
+ ],
+ "chu": [
+  {
+   "text": "Trưa",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "text": "Lão già không tự dưng cho ta ra ngoài… chắc đang núp đâu đây.",
+   "nghi": true,
+   "at": 1.2
+  }
+ ],
+ "ma": "s10"
+}

@@ -1,0 +1,71 @@
+{
+ "dai": 4.4,
+ "boicanh": "suoi-nui",
+ "gio": "sang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0.6,
+      -0.6
+     ],
+     "cao": 0.2,
+     "huong": 200
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "to-linh-khi",
+   "nv": "vl",
+   "tu": 0.5,
+   "den": 4.4,
+   "tu_vung": [
+    -3,
+    3,
+    -3,
+    2
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "text": "Linh khí ở đây đậm hơn trong phòng. Ngưng Khí — nói trắng ra là tích linh khí vào người. Tư chất ta kém, mỗi lần hút được ít… thì ta bù bằng thời gian.",
+   "nghi": true,
+   "at": 0.2
+  },
+  {
+   "vai": "dan",
+   "text": "Cậu đoán không sai. Ngưng Khí kỳ — đúng là như thế."
+  }
+ ],
+ "ma": "s09"
+}

@@ -1,0 +1,61 @@
+{
+ "dai": 2.4,
+ "boicanh": "trong-nha",
+ "gio": "sang-suong",
+ "bc": {
+  "cuaSang": "#e8e0c8"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.9,
+      -1.2
+     ],
+     "cao": 0.48,
+     "huong": 90
+    }
+   ],
+   "bieucam": [
+    [
+     1.2,
+     {
+      "sad": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.4,
+    1.5,
+    1.0
+   ],
+   "nhin": [
+    0.2,
+    1.2,
+    -1.0
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.4
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "text": "Vẫn chẳng có gì.",
+   "nghi": true,
+   "at": 1.0
+  }
+ ],
+ "ma": "s27"
+}

@@ -1,0 +1,101 @@
+{
+ "dai": 2.6,
+ "boicanh": "chinh-vien",
+ "gio": "chang-vang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.2,
+      3.0
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vh"
+    ]
+   ]
+  },
+  "vh": {
+   "ma": "vuong-hao-dong-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.8,
+      3.4
+     ],
+     "huong": -120,
+     "tay": "buong"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      1.8,
+      3.4
+     ],
+     "den": [
+      6.6,
+      -0.8
+     ],
+     "t0": 0.9,
+     "t1": 2.6,
+     "chuky": 0.55
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.5
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "anh-sang",
+   "vi": [
+    6.8,
+    1.0,
+    -1.0
+   ],
+   "mau": 16738864,
+   "manh": 4,
+   "xa": 6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    3.2,
+    1.4,
+    4.2
+   ],
+   "nhin": [
+    3.4,
+    1.2,
+    0.6
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tam",
+   "text": "Vương Hạo!",
+   "vong": true,
+   "at": 0.2
+  },
+  {
+   "vai": "vh",
+   "text": "Dạ! Tới ngay!",
+   "nv": "vh"
+  }
+ ],
+ "ma": "s26"
+}

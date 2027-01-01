@@ -1,0 +1,101 @@
+{
+ "dai": 4.0,
+ "boicanh": "chinh-vien",
+ "gio": "chang-vang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.2,
+      3.0
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vh"
+    ]
+   ]
+  },
+  "vh": {
+   "ma": "vuong-hao-dong-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.8,
+      3.4
+     ],
+     "huong": -120,
+     "tay": "buong",
+     "p": {
+      "head": [
+       0.25,
+       0,
+       0
+      ],
+      "handR": [
+       -0.05,
+       1.7,
+       0.05
+      ],
+      "fingR": "relax"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "anh-sang",
+   "vi": [
+    6.8,
+    1.0,
+    -1.0
+   ],
+   "mau": 16738864,
+   "manh": 4,
+   "xa": 6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vh",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.85,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vh",
+   "text": "Hôm ở đại trạch, em định nói đỡ cho anh mấy câu… mà cha em trừng mắt, ý là không muốn em dây vào. Anh đừng trách em nhé.",
+   "at": 0.2,
+   "nv": "vh"
+  }
+ ],
+ "ma": "s23"
+}

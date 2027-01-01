@@ -1,0 +1,111 @@
+{
+ "dai": 3.4,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": true
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  },
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    -0.2,
+    0.06,
+    -0.75
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "linh-dich",
+   "vi": [
+    -0.2,
+    0.09,
+    -0.75
+   ],
+   "tu": 0,
+   "muc": 0.6
+  },
+  {
+   "loai": "vat",
+   "ten": "hat-chau-9",
+   "vi": [
+    -0.2,
+    0.09,
+    -0.75
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.9,
+      -1.2
+     ],
+     "cao": 0.48,
+     "huong": 90,
+     "p": {
+      "handL": [
+       0.05,
+       0.3,
+       0.3
+      ],
+      "handR": [
+       -0.05,
+       0.3,
+       0.3
+      ],
+      "fingL": "cam",
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "linh-thach",
+     "rightHand"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.8,
+    1.2,
+    0.8
+   ],
+   "nhin": [
+    -0.8,
+    0.7,
+    -1.1
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Hai tháng nay cậu vẫn chưa dẫn được linh khí vào người — nhưng kiểu thở này, giờ thành thói quen, ngay cả khi không tĩnh toạ.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s36"
+}

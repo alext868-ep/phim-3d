@@ -1,0 +1,105 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.9,
+      -1.2
+     ],
+     "cao": 0.48,
+     "huong": 90
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.9
+     }
+    ],
+    [
+     2.0,
+     {
+      "surprised": 0.8
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "gan-xanh",
+   "nv": "vl",
+   "tu": 0,
+   "den": 3.6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.65,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    0,
+    0.03
+   ],
+   [
+    1.0,
+    0.03
+   ],
+   [
+    2.0,
+    0.03
+   ],
+   [
+    3.0,
+    0.03
+   ]
+  ],
+  "loe": [
+   [
+    2.0,
+    0.3
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Hít vào là hút… vậy thở ngược — có phải là xả ra?",
+   "nghi": true,
+   "at": 2.1,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s48"
+}

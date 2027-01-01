@@ -1,0 +1,126 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "cuaSang": "#f0e0b0"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.2,
+      -0.9
+     ],
+     "huong": 20
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.5,
+    "blink": 0.6
+   }
+  },
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tay-vai",
+     "vi": [
+      0.3,
+      -0.4
+     ],
+     "huong": -140,
+     "nv": "vl",
+     "vai": "phai"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "angry": 0.3
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.15,
+    1.0,
+    -0.75
+   ],
+   "tu": 0.4,
+   "mau": "lam",
+   "co": 0.4
+  },
+  {
+   "loai": "vat",
+   "ten": "linh-thach",
+   "vi": [
+    -0.2,
+    0.05,
+    -0.35
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "linh-thach",
+   "vi": [
+    -0.2,
+    0.05,
+    -1.45
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "linh-thach",
+   "vi": [
+    0.35,
+    0.05,
+    -0.9
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "linh-thach",
+   "vi": [
+    -0.75,
+    0.05,
+    -0.9
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.4,
+    1.3,
+    0.6
+   ],
+   "nhin": [
+    -0.1,
+    0.8,
+    -0.8
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "text": "Thổ nạp mau! Ta giúp ngươi hấp thu.",
+   "at": 0.6
+  },
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "text": "Lần này lão phu bỏ vốn lớn rồi đấy — sau này ngươi phải trả lại hết!",
+   "nghi": true
+  }
+ ],
+ "ma": "s32"
+}

@@ -1,0 +1,113 @@
+{
+ "dai": 4.0,
+ "boicanh": "suoi-nui",
+ "gio": "sang",
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "ngoi-xom",
+     "vi": [
+      3.2,
+      -2.65
+     ],
+     "cao": 2.32,
+     "huong": -120
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.6
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0.6,
+      -0.6
+     ],
+     "cao": 0.2,
+     "huong": 200
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "thu",
+   "ten": "chim",
+   "duong": [
+    [
+     0,
+     6,
+     4.5,
+     -5
+    ],
+    [
+     2.2,
+     3.3,
+     2.95,
+     -2.6
+    ]
+   ],
+   "lich": [
+    [
+     0,
+     "bay",
+     {}
+    ]
+   ],
+   "an": [
+    [
+     2.2,
+     true
+    ]
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.2,
+    0.6,
+    1.4
+   ],
+   "nhin": [
+    2.8,
+    2.2,
+    -2.4
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "text": "Thằng ranh! Bảo đi tìm hồ lô — nó ngồi chờ hồ lô trôi xuống thật!",
+   "to": 0.7,
+   "at": 0.3
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "chim",
+    2.0,
+    0.3,
+    0.6
+   ]
+  ]
+ },
+ "ma": "s08"
+}

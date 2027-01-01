@@ -1,0 +1,143 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "hai_giuong": true,
+  "cuaSang": "#2a3048",
+  "bong": false
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -0.9,
+      0.2
+     ],
+     "huong": 200,
+     "quy": 0.01,
+     "p": {
+      "handR": [
+       -0.05,
+       0.95,
+       0.3
+      ],
+      "fingR": "cam",
+      "head": [
+       0,
+       0.5,
+       0
+      ]
+     }
+    },
+    {
+     "hd": "quy",
+     "t0": 2.2,
+     "vi": [
+      -0.9,
+      0.2
+     ],
+     "huong": 200,
+     "quy": 0.01,
+     "p": {
+      "handR": [
+       -0.05,
+       0.95,
+       0.3
+      ],
+      "fingR": "cam",
+      "spine": [
+       0.2,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-7",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.02
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      2.4,
+      1.5,
+      -0.9
+     ]
+    ],
+    [
+     1.4,
+     "nv:vl:tayP"
+    ]
+   ],
+   "bieucam": [
+    [
+     1.4,
+     {
+      "sad": 0.4
+     }
+    ],
+    [
+     2.2,
+     {
+      "angry": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -35,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 0.3,
+   "text": "Muốn biết các đám mây có tác dụng gì… đem ra ngoài cho nó hút mưa là biết ngay. Không được. Dị tượng lớn thế — người khác mà để ý thì xong.",
+   "nghi": true
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.3
+   ]
+  ]
+ },
+ "ma": "s57b"
+}

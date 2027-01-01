@@ -1,0 +1,152 @@
+{
+ "dai": 3.2,
+ "boicanh": "hnp-khu",
+ "gio": "sang",
+ "nv": {
+  "a": {
+   "ma": "ky-danh-de-tu",
+   "mau": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.2,
+      -1.2
+     ],
+     "huong": -10,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      2,
+      1.4,
+      0.3
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.5,
+    "happy": 0.3
+   }
+  },
+  "b": {
+   "ma": "ky-danh-de-tu",
+   "mau": [
+    0.45,
+    0.43,
+    0.42
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.0,
+      -1.4
+     ],
+     "huong": -30,
+     "tay": "khoanh"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      2,
+      1.4,
+      0.3
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.4,
+    "happy": 0.5
+   }
+  },
+  "c": {
+   "ma": "ky-danh-de-tu",
+   "mau": [
+    0.55,
+    0.55,
+    0.53
+   ],
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      5.8,
+      0.42,
+      -1.6
+     ],
+     "huong": -40,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      3,
+      1.4,
+      0.3
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    5.8,
+    0,
+    -1.6
+   ],
+   "cao": 0.42
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    4.6,
+    1.5,
+    1.6
+   ],
+   "nhin": [
+    5.0,
+    1.2,
+    -1.4
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "kd",
+   "nv": "a",
+   "text": "Phế vật đi tới đâu cũng là phế vật!",
+   "at": 0.2
+  },
+  {
+   "vai": "dl2",
+   "nv": "b",
+   "text": "Tao làm ký danh bốn năm rồi! Nó hơn tao chỗ nào?!"
+  },
+  {
+   "vai": "gia",
+   "nv": "c",
+   "text": "Mày mới bốn năm, tao mười hai năm… Chờ đấy, nội môn hay tỉ thí lắm — rồi xem trò cười."
+  }
+ ],
+ "ma": "s05"
+}

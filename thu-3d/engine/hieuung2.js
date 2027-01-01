@@ -1,6 +1,6 @@
 // Hiệu ứng tiên thuật chương 11–20: thổ nạp (hai làn khí trắng cuộn như rồng), mây lành bảy màu dưới chân, phù dán chân loé trắng,
 // cấm chế (vòm tím loé, đá nát thành bụi), châu hút nước (giọt nước bay lơ lửng rồi hoá đốm sáng lao vào châu), sương giá phủ người, thần thức quét.
-import { THREE, V, V3, clamp, lerp, hash } from './core.js';
+import { THREE, V, V3, clamp, lerp, hash, toon, deg } from './core.js';
 const trong = (t, o) => t >= (o.tu ?? 0) && t <= (o.den ?? 1e9);
 const mau7 = [[1, 0.35, 0.35], [1, 0.65, 0.3], [1, 0.95, 0.4], [0.45, 1, 0.5], [0.4, 0.85, 1], [0.5, 0.5, 1], [0.85, 0.5, 1]];
 
@@ -123,4 +123,76 @@ export function ranKinh(k, o) {
   k.capNhat.push(t => { const d = t - (o.tu ?? 0); if (d < 0 || t > (o.den ?? (o.tu ?? 0) + 1.2)) return; const c = k.camera; const f = V(0, 0, -1).applyQuaternion(c.quaternion), r = V(1, 0, 0).applyQuaternion(c.quaternion), u = V(0, 1, 0).applyQuaternion(c.quaternion);
     const C = c.position.clone().addScaledVector(f, 1.2); const len = Math.min(1, d / 0.5);
     for (const p of VET) { const n = Math.floor(len * (p.length - 1)); for (let j = 0; j < n; j++) for (let q = 0; q < 4; q++) { const a = p[j], b = p[j + 1], w = q / 4; k.FX.emit(C.clone().addScaledVector(r, a[0] + (b[0] - a[0]) * w).addScaledVector(u, a[1] + (b[1] - a[1]) * w), 0.012, [0.95, 0.97, 1], 0.9); } } });
+}
+
+// ===== chương 25–26: đột phá Ngưng Khí tầng một, ba pháp thuật sơ cấp, bàn tay vô hình =====
+const BO_THAN = ['head', 'neck', 'chest', 'spine', 'hips', 'leftUpperArm', 'rightUpperArm', 'leftLowerArm', 'rightLowerArm', 'leftHand', 'rightHand', 'leftUpperLeg', 'rightUpperLeg'];
+const xuong = (nv, b) => { const n = nv.vrm.humanoid.getNormalizedBoneNode(b); return n ? n.getWorldPosition(V()) : null; };
+// kiến bò: đốm sáng li ti bò trên da, từ thưa → dày đặc như thuỷ triều (o.tu → o.day); o {nv, tu, den, day, mau}
+export function kienBo(k, ctx, o) {
+  k.capNhat.push(t => { if (!trong(t, o)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const u = clamp((t - (o.tu ?? 0)) / ((o.day ?? 3) - (o.tu ?? 0) || 1), 0, 1); const n = Math.floor(4 + u * u * 26);
+    for (let j = 0; j < BO_THAN.length - 1; j++) { const A = xuong(nv, BO_THAN[j]), B = xuong(nv, BO_THAN[j + 1]); if (!A || !B) continue;
+      for (let i = 0; i < n; i++) { const ph = (t * (0.4 + hash(i, j) * 0.5) + hash(i, j + 7)) % 1; const p = A.clone().lerp(B, ph).add(V(Math.sin(i * 7.1 + j) * 0.07, Math.cos(i * 3.3 + t * 2) * 0.05, Math.cos(i * 5.7 + j) * 0.07));
+        k.FX.emit(p, 0.016 + u * 0.012, o.mau || [0.85, 1, 0.9], 0.6 + 0.4 * Math.sin(t * 13 + i)); } } });
+}
+// tạp chất đen rịn ra từ lỗ chân lông, chảy xuống; khói hôi xám nhạt bốc lên: o {nv, tu, den}
+export function tapChat(k, ctx, o) {
+  k.capNhat.push(t => { if (!trong(t, o)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const d = t - (o.tu ?? 0), u = clamp(d / 2, 0, 1);
+    for (let j = 0; j < BO_THAN.length; j++) { const A = xuong(nv, BO_THAN[j]); if (!A) continue;
+      for (let i = 0; i < 3 + Math.floor(u * 6); i++) { const ph = (t * 0.25 + hash(i, j)) % 1; const p = A.clone().add(V((hash(i, j + 1) - 0.5) * 0.16, (hash(i, j + 2) - 0.5) * 0.12 - ph * 0.12, (hash(i, j + 3) - 0.5) * 0.16));
+        k.DUST.emit(p, 0.018 + ph * 0.012, [0.05, 0.045, 0.04], 0.9); }
+      if (j % 2 === 0) for (let i = 0; i < 3; i++) { const ph = (t * 0.3 + hash(i, j + 9)) % 1; k.DUST.emit(A.clone().add(V((hash(i, j + 4) - 0.5) * 0.2 + Math.sin(ph * 5) * 0.05, ph * 0.6, (hash(i, j + 5) - 0.5) * 0.2)), 0.1 + ph * 0.2, [0.45, 0.44, 0.4], 0.22 * (1 - ph) * u); } } });
+}
+// quầng sáng trắng bạc toả từ trong người (đột phá): cầu sáng ở ngực phình ra + vòng sóng trắng lan trên mặt đất + tia sáng: o {nv, tu, den}
+export function quangBac(k, ctx, o) {
+  k.capNhat.push(t => { if (!trong(t, o)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const d = t - (o.tu ?? 0); const C = nv.diem('nguc'); const g = C.clone(); g.y = 0.05;
+    const a = Math.min(1, d / 0.6) * (0.8 + 0.2 * Math.sin(t * 7)); const Cf = C.clone().addScaledVector(k.camera.position.clone().sub(C).normalize(), 0.45); // đẩy quầng ra trước người (không bị thân che)
+    for (let q = 0; q < 3; q++) k.FX.emit(Cf, 0.9 + q * 1.0 + a * 0.9, [0.85, 0.9, 1], (0.75 - q * 0.15) * a); k.FX.emit(Cf, 0.35, [1, 1, 1], 1.0 * a); k.FX.emit(C, 3.2, [0.7, 0.8, 1], 0.35 * a);
+    for (let i = 0; i < 48; i++) { const an = i / 48 * 6.283 + t * 0.2, r = 0.15 + ((t * 0.5 + hash(i, 1)) % 1) * 0.6; k.FX.emit(C.clone().add(V(Math.cos(an) * r, Math.sin(an * 2 + t) * 0.15 + (hash(i, 2) - 0.5) * 0.9 * r, Math.sin(an) * r)), 0.03, [0.92, 0.95, 1], 0.7 * a); }
+    for (let w = 0; w < 3; w++) { const ph = ((d * 0.45 + w / 3) % 1); const R = ph * 9; if (d < w * 0.7) continue; for (let i = 0; i < 90; i++) { const an = i / 90 * 6.283; k.FX.emit(g.clone().add(V(Math.cos(an) * R, 0.05 + Math.sin(ph * 3.14) * 0.3, Math.sin(an) * R)), 0.12 + ph * 0.25, [0.88, 0.93, 1], 0.8 * (1 - ph)); } }
+    for (let i = 0; i < 10; i++) { const an = hash(i, 5) * 6.283 + t * 0.3; for (let s = 1; s < 10; s++) k.FX.emit(C.clone().add(V(Math.cos(an) * s * 0.25, (hash(i, 6) - 0.3) * s * 0.16, Math.sin(an) * s * 0.25)), 0.08, [1, 1, 1], 0.6 * a * (1 - s / 10)); } });
+}
+// đốm lửa tí hon ở đầu ngón tay (hoả cầu thuật hỏng): o {nv, tu, den, tay:'tayP'} — loé lên rồi tắt phụt thành sợi khói
+export function luaNgon(k, ctx, o) {
+  k.capNhat.push(t => { const nv = ctx.nv[o.nv]; if (!nv) return; const d = t - (o.tu ?? 0), dd = (o.den ?? (o.tu ?? 0) + 0.5) - (o.tu ?? 0); if (d < 0 || d > dd + 1.2) return;
+    const h = nv.diem(o.tay || 'tayP'); const f = V(0, 0, 1).applyQuaternion(nv.root.getWorldQuaternion(new THREE.Quaternion())); const p = h.addScaledVector(f, 0.08).add(V(0, 0.04, 0));
+    if (d <= dd) { const a = Math.sin(Math.PI * Math.min(1, d / dd)); k.FX.emit(p, 0.05 * a + 0.01, [1, 0.6, 0.2], 0.95); k.FX.emit(p.clone().add(V(0, 0.015, 0)), 0.025 * a, [1, 0.95, 0.7], 1); k.FX.emit(p, 0.2 * a, [1, 0.45, 0.1], 0.3 * a); }
+    else { const u = (d - dd) / 1.2; for (let i = 0; i < 6; i++) k.DUST.emit(p.clone().add(V(Math.sin(i + u * 4) * 0.02 * u, u * 0.25 + i * 0.02, 0)), 0.02 + u * 0.05, [0.6, 0.6, 0.62], 0.35 * (1 - u)); } });
+}
+// vết nứt mảnh bò trên mặt đá (địa liệt thuật yếu): o {vi, huong, dai, tu, toc} — nhánh nứt đen mọc dần + bụi
+export function vetNut(k, o) {
+  const C = V3(o.vi), L = o.dai ?? 0.35, g = new THREE.Group(); g.position.copy(C); g.rotation.y = deg(o.huong ?? 0); k.scene.add(g); const mat = new THREE.MeshBasicMaterial({ color: 0x141010 }); const DOAN = [];
+  let x = 0, z = 0, a = 0; for (let i = 0; i < 9; i++) { a += (hash(i, 3) - 0.5) * 1.1; const l = L / 9; const m = new THREE.Mesh(new THREE.PlaneGeometry(l * 1.05, 0.006 + (1 - i / 9) * 0.006), mat); m.rotation.set(-Math.PI / 2, 0, -a); m.position.set(x + Math.cos(a) * l / 2, 0.003, z + Math.sin(a) * l / 2); g.add(m); DOAN.push(m); x += Math.cos(a) * l; z += Math.sin(a) * l;
+    if (i % 3 === 1) { const b = new THREE.Mesh(new THREE.PlaneGeometry(l * 0.8, 0.004), mat); const ab = a + (i % 2 ? 0.9 : -0.9); b.rotation.set(-Math.PI / 2, 0, -ab); b.position.set(x + Math.cos(ab) * l * 0.4, 0.003, z + Math.sin(ab) * l * 0.4); g.add(b); DOAN.push(b); } }
+  k.capNhat.push(t => { const u = clamp((t - (o.tu ?? 0)) / (o.toc ?? 0.8), 0, 1); const n = Math.floor(u * DOAN.length); DOAN.forEach((m, i) => m.visible = i < n);
+    const d = t - (o.tu ?? 0); if (d > 0 && d < 1.2) for (let i = 0; i < 10; i++) { const m = DOAN[Math.floor(hash(i, 7) * Math.max(1, n))]; if (!m) continue; const p = m.getWorldPosition(V()); k.DUST.emit(p.add(V(0, 0.02 + d * 0.1 * hash(i, 8), 0)), 0.04 + d * 0.06, [0.6, 0.57, 0.52], 0.4 * (1 - d / 1.2)); } });
+}
+// dẫn lực thuật: hòn sỏi rung rồi nhấc lên lơ lửng, vệt khí mờ như bàn tay trong suốt ôm lấy: o {vi, tu, len (s), cao, den, roi}
+export function danLuc(k, o) {
+  const C = V3(o.vi); const soi = new THREE.Mesh(new THREE.DodecahedronGeometry(o.co ?? 0.045, 0), toon(0x8a8478)); soi.castShadow = true; soi.scale.set(1.2, 0.8, 1); k.scene.add(soi);
+  k.capNhat.push(t => { const d = t - (o.tu ?? 0), len = o.len ?? 1.0; let y = 0, rung = 0; if (d > 0 && d < 0.6) rung = 0.006; if (d >= 0.6) y = (o.cao ?? 0.2) * Math.min(1, (d - 0.6) / len); if (o.roi != null && t > o.roi) y = Math.max(0, y - (t - o.roi) * 3); if (o.den != null && t > o.den) y = Math.max(0, y * (1 - (t - o.den) * 4));
+    soi.position.set(C.x + Math.sin(t * 60) * rung, C.y + 0.035 + y + (y > 0 ? Math.sin(t * 3) * 0.008 : 0), C.z + Math.cos(t * 53) * rung); soi.rotation.y = y * 3; if (d > 0.6) k.DUST.emit(V(C.x, C.y + 0.012, C.z), 0.09 * (1 - y * 2), [0.05, 0.05, 0.04], 0.35); // bóng dưới sỏi cho thấy đang lơ lửng
+    if (d > 0 && y > 0.005 || (d > 0 && d < 0.6)) { const P = soi.position; for (let f = 0; f < 5; f++) { const an = -0.9 + f * 0.45; for (let s = 0; s < 5; s++) k.FX.emit(P.clone().add(V(Math.sin(an) * (0.05 + s * 0.02), -0.04 + s * 0.025 + Math.cos(an) * 0.02, Math.cos(an) * 0.03)), 0.025, [0.8, 0.9, 1], 0.5); } k.FX.emit(P, 0.18, [0.75, 0.85, 1], 0.3); } });
+}
+// bàn tay vô hình khổng lồ (dẫn lực thuật dồn hết sức): luồng khí trong suốt từ tay người thi triển (o.nv) phóng tới, thành bàn tay chộp lấy o.dich;
+//   o {nv, dich, tu (phóng), chop (chộp), chap (bắt đầu chập chờn), tan (vỡ vụn), den}
+export function banTayKhi(k, ctx, o) {
+  const NGON = []; for (let f = 0; f < 5; f++) { const x = -0.32 + f * 0.16, dai = f === 0 ? 0.35 : [0, 0.55, 0.62, 0.58, 0.45][f]; NGON.push([x, dai, f === 0]); }
+  k.capNhat.push(t => { const d = t - (o.tu ?? 0); if (d < 0 || t > (o.den ?? 1e9)) return; const A = ctx.nv[o.nv], B = ctx.nv[o.dich]; if (!A || !B) return;
+    const tay = A.diem('tayP'), dich = B.diem('nguc'); const dir = dich.clone().sub(tay); const L = dir.length(); dir.normalize(); const side = V(0, 1, 0).cross(dir).normalize(), up = dir.clone().cross(side).normalize();
+    const phong = clamp(d / 0.5, 0, 1); const chop = o.chop != null ? clamp((t - o.chop) / 0.35, 0, 1) : 0; const tan = o.tan != null ? clamp((t - o.tan) / 0.6, 0, 1) : 0;
+    let sang = 0.85 * (1 - tan); if (o.chap != null && t > o.chap) sang *= 0.45 + 0.55 * Math.abs(Math.sin(t * 17 + Math.sin(t * 5) * 3));
+    for (let i = 0; i < 60; i++) { const u = ((t * 1.4 + i / 60) % 1) * phong; const p = tay.clone().addScaledVector(dir, u * L * 0.8).addScaledVector(side, Math.sin(u * 12 + i) * 0.05 * (1 + u)).addScaledVector(up, Math.cos(u * 9 + i) * 0.05 * (1 + u)); k.FX.emit(p, 0.03 + u * 0.05, [0.82, 0.9, 1], sang * 0.8); }
+    if (phong < 1) return; const tam = dich.clone().addScaledVector(dir, -0.1); const co = 1.0 - chop * 0.35; const vo = tan > 0 ? tan * 0.9 : 0;
+    for (let i = 0; i < 90; i++) { const an = i / 90 * 6.283; const p = tam.clone().addScaledVector(dir, -0.15).addScaledVector(side, Math.cos(an) * 0.42 * co).addScaledVector(up, Math.sin(an) * 0.34 * co); if (vo) p.add(V((hash(i, 1) - 0.5) * vo, (hash(i, 2) - 0.5) * vo, (hash(i, 3) - 0.5) * vo)); k.FX.emit(p, 0.06, [0.85, 0.92, 1], sang); }
+    for (let i = 0; i < 40; i++) { const p = tam.clone().addScaledVector(dir, -0.15).addScaledVector(side, (hash(i, 11) - 0.5) * 0.7 * co).addScaledVector(up, (hash(i, 12) - 0.5) * 0.55 * co + Math.sin(t * 3 + i) * 0.02); k.FX.emit(p, 0.09, [0.7, 0.82, 1], sang * 0.35); }
+    for (const [x, dai, cai] of NGON) { const cong = 0.2 + chop * 1.3; for (let s = 0; s < 14; s++) { const u = s / 13; const ang = u * cong; const p = tam.clone().addScaledVector(side, (cai ? -0.42 : x) * co).addScaledVector(up, (cai ? -0.1 : 0.3) * co + Math.sin(ang) * dai * 0.6 * (cai ? -0.5 : 1)).addScaledVector(dir, -0.15 + (1 - Math.cos(ang)) * dai * 0.8 - u * 0.05 + (cai ? u * dai * 0.6 : 0));
+        if (vo) p.add(V((hash(s, x * 10 + 5) - 0.5) * vo, (hash(s, x * 10 + 6) - 0.5) * vo - vo * 0.3, (hash(s, x * 10 + 7) - 0.5) * vo)); k.FX.emit(p, 0.075, [0.88, 0.94, 1], sang * 1.1); } }
+    k.FX.emit(tam, 1.3, [0.6, 0.75, 1], sang * 0.3); if (chop > 0 && tan === 0) for (let i = 0; i < 16; i++) k.DUST.emit(tam.clone().add(V((hash(i, 4) - 0.5) * 0.8, (hash(i, 5) - 0.5) * 1.0, (hash(i, 6) - 0.5) * 0.8)), 0.15, [0.8, 0.85, 0.95], 0.06); });
+}
+// nước đen loang trôi xuôi khi giặt áo tạp chất: o {vi, huong [dx, dz], tu, den, dai}
+export function nuocDen(k, o) {
+  const C = V3(o.vi), dv = V(o.huong?.[0] ?? 1, 0, o.huong?.[1] ?? 0).normalize(), sd = V(-dv.z, 0, dv.x); const L = o.dai ?? 3;
+  k.capNhat.push(t => { if (!trong(t, o)) return; const a = Math.min(1, (t - (o.tu ?? 0)) / 0.8);
+    for (let i = 0; i < 70; i++) { const ph = (t * 0.35 + hash(i, 1)) % 1; const p = C.clone().addScaledVector(dv, ph * L).addScaledVector(sd, (hash(i, 2) - 0.5) * (0.15 + ph * 0.7) + Math.sin(ph * 6 + i) * 0.05); p.y = C.y + 0.01; k.DUST.emit(p, 0.08 + ph * 0.18, [0.08, 0.08, 0.07], 0.55 * a * (1 - ph)); } });
 }

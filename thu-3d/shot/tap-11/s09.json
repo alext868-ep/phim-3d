@@ -1,0 +1,167 @@
+{
+ "dai": 5.0,
+ "boicanh": "bai-khao-hach",
+ "gio": "trua",
+ "nv": {
+  "a": {
+   "ma": "de-tu-hnp",
+   "mau": [
+    0.78,
+    0.22,
+    0.2
+   ],
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.2,
+      0
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.3,
+       1.5,
+       0.5
+      ],
+      "fingR": "sword"
+     }
+    }
+   ]
+  },
+  "b": {
+   "ma": "de-tu-hnp",
+   "mau": [
+    0.7,
+    0.2,
+    0.2
+   ],
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.2,
+      0
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.1,
+       1.3,
+       0.6
+      ],
+      "handL": [
+       0.1,
+       1.3,
+       0.6
+      ],
+      "fingR": "palm",
+      "fingL": "palm"
+     }
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "kiem-quang",
+   "a": [
+    -1.0,
+    1.4,
+    0
+   ],
+   "b": [
+    0,
+    1.3,
+    0
+   ],
+   "tu": 0.6,
+   "den": 1.6
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.6,
+    1.3,
+    0
+   ],
+   "tu": 0.6,
+   "mau": "vang",
+   "co": 1.0
+  },
+  {
+   "loai": "bui-no",
+   "vi": [
+    0.1,
+    1.3,
+    0
+   ],
+   "tu": 1.6,
+   "co": 0.8
+  },
+  {
+   "loai": "ban",
+   "vi": [
+    0,
+    0,
+    -3
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 1.0
+  },
+  {
+   "loai": "vat",
+   "ten": "ngoc-boi",
+   "vi": [
+    0,
+    1.05,
+    -3
+   ]
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    1.15,
+    -3
+   ],
+   "tu": 0,
+   "mau": "lam",
+   "co": 0.4
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.8,
+    5
+   ],
+   "nhin": [
+    0,
+    1.2,
+    -1
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "va": [
+   [
+    1.6,
+    0.5
+   ]
+  ],
+  "loc": "sepia(0.2)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Cuối mỗi năm, nội môn đệ tử tỉ thí. Kẻ thắng được tặng pháp bảo. Tranh hai thứ: mười người mạnh nhất toàn nội môn — và 'tân nhân vương' trong số đệ tử mới vào năm đó.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s09"
+}

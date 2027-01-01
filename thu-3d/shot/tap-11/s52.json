@@ -1,0 +1,86 @@
+{
+ "dai": 4.6,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "cuaSang": "#f0e0b0"
+ },
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tay-vai",
+     "vi": [
+      0.3,
+      -0.4
+     ],
+     "huong": -140,
+     "nv": "vl",
+     "vai": "phai"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0.3,
+      -0.4
+     ],
+     "huong": 20,
+     "tay": "sau",
+     "t0": 2.2,
+     "tu_huong": -140
+    }
+   ],
+   "bieucam": [
+    [
+     2.2,
+     {
+      "sad": 0.6
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.2,
+      -0.9
+     ],
+     "huong": 20
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.4,
+    1.3,
+    0.6
+   ],
+   "nhin": [
+    -0.1,
+    0.8,
+    -0.8
+   ],
+   "fov": 42
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.6)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Muốn khử hoá linh thảo chỉ có hai cách: dùng thật nhiều linh khí mài dần — cách Tôn Đại Trụ làm rồi bỏ dở vì tiếc thuốc. Hoặc tán công — xả sạch linh khí trong người. Giờ cậu đã có đủ linh khí để xả.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s52"
+}

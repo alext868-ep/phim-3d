@@ -1,0 +1,198 @@
+{
+ "dai": 5.0,
+ "boicanh": "vuon-thuoc",
+ "gio": "chang-vang",
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -2.0,
+      3.7
+     ],
+     "huong": -76,
+     "p": {
+      "handR": [
+       -0.3,
+       1.3,
+       0.2
+      ],
+      "fingR": "relax"
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -2.0,
+      3.7
+     ],
+     "huong": -76,
+     "p": {
+      "handR": [
+       -0.05,
+       1.3,
+       0.45
+      ],
+      "handL": [
+       0.05,
+       1.3,
+       0.45
+      ],
+      "fingR": "fist",
+      "fingL": "fist",
+      "spine": [
+       0.15,
+       0,
+       0
+      ]
+     },
+     "t0": 2.6
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "gio_toc": [
+    [
+     2.6,
+     [
+      0,
+      2.5,
+      0
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.6
+     }
+    ],
+    [
+     2.6,
+     {
+      "angry": 1,
+      "aa": 0.6
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.6,
+      4.1
+     ],
+     "huong": 104,
+     "tay": "buong",
+     "p": {
+      "spine": [
+       0.2,
+       0,
+       0
+      ],
+      "head": [
+       0.15,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "cuon-gio",
+   "tam": [
+    -2.0,
+    0,
+    3.7
+   ],
+   "tu": 2.6,
+   "den": 3.8,
+   "r": 1.2,
+   "cao": 0.6
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -1.2,
+    0.0,
+    3.0
+   ],
+   "rot": [
+    0,
+    0,
+    1.5
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.8,
+    0.8,
+    5.0
+   ],
+   "nhin": [
+    -2.1,
+    1.55,
+    3.7
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    2.6,
+    0.15
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "text": "Ta cần… cái hồ lô… đầy linh khí… như cái trước! Ngươi mang cho ta cái hồ lô dại này — thì được cái rắm gì!!",
+   "at": 0.3
+  },
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "text": "Cả ngày bị thằng ranh này dắt mũi! Lão phu còn ngu ngốc hái mấy quả về!",
+   "nghi": true
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "cop",
+    0.6,
+    0.3
+   ],
+   [
+    "gio-manh",
+    2.6,
+    0.3,
+    1.2
+   ]
+  ]
+ },
+ "ma": "s20"
+}

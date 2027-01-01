@@ -1,0 +1,89 @@
+{
+ "dai": 3.6,
+ "boicanh": "chinh-vien",
+ "gio": "chang-vang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -3,
+      4
+     ],
+     "den": [
+      0.5,
+      2.2
+     ],
+     "t0": 0,
+     "t1": 2.2
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0.5,
+      2.2
+     ],
+     "huong": 100,
+     "tay": "buong",
+     "t0": 2.2
+    }
+   ],
+   "bieucam": [
+    [
+     2.4,
+     {
+      "angry": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "anh-sang",
+   "vi": [
+    6.8,
+    1.0,
+    -1.0
+   ],
+   "mau": 16738864,
+   "manh": 4,
+   "xa": 6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -2.0,
+    1.6,
+    6.5
+   ],
+   "nhin": [
+    2.5,
+    1.5,
+    0
+   ],
+   "fov": 46
+  }
+ ],
+ "chu": [
+  {
+   "text": "Đan phòng — Chính Viện",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vt",
+   "text": "Chu sư tỷ…",
+   "vong": true,
+   "at": 2.4
+  }
+ ],
+ "ma": "s52"
+}

@@ -1,0 +1,163 @@
+{
+ "dai": 6.0,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048"
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.4,
+    0,
+    -0.6
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  },
+  {
+   "loai": "den-dau",
+   "vi": [
+    0.6,
+    0.74,
+    -0.7
+   ]
+  },
+  {
+   "loai": "den-dau",
+   "vi": [
+    0.2,
+    0.74,
+    -0.75
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.4,
+      0.45,
+      0.05
+     ],
+     "huong": 180,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.05,
+       0.85,
+       0.45
+      ],
+      "handL": [
+       0.08,
+       0.85,
+       0.42
+      ],
+      "fingR": "chi",
+      "fingL": "cam",
+      "spine": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.4,
+      0.45,
+      0.05
+     ],
+     "huong": 180,
+     "tay": "dui",
+     "t0": 3.6,
+     "p": {
+      "handR": [
+       -0.05,
+       0.95,
+       0.3
+      ],
+      "fingR": "cam",
+      "head": [
+       -0.2,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "sach",
+     "leftHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0.4,
+      0.76,
+      -0.45
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.4
+     }
+    ],
+    [
+     3.6,
+     {
+      "blink": 1
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.3,
+   "text": "Ngưng khí — là thổ nạp linh khí trời đất, tích vào trong người, cải biến thể chất phàm nhân. Đây cũng là chỗ thử thách thiên tư nhất: linh căn đầy đủ thì hút linh khí nhanh; thiên tư bình thường — rất có thể cả đời không lên nổi quá tầng ba… có người đến tầng một cũng không tới được."
+  },
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "text": "Như nhặt được báu vật…",
+   "nghi": true
+  }
+ ],
+ "ma": "s57b"
+}

@@ -1,0 +1,149 @@
+{
+ "dai": 4.4,
+ "boicanh": "chinh-vien",
+ "gio": "dem",
+ "nv": {
+  "vh": {
+   "ma": "vuong-hao-dong-tu",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      6.0,
+      -0.8
+     ],
+     "huong": -110,
+     "p": {
+      "handL": [
+       0.12,
+       1.0,
+       0.35
+      ],
+      "handR": [
+       -0.12,
+       1.0,
+       0.35
+      ],
+      "fingL": "palm",
+      "fingR": "palm"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.5,
+    "happy": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      2.0,
+      1.6
+     ],
+     "den": [
+      5.2,
+      -0.3
+     ],
+     "t0": 0.4,
+     "t1": 2.0
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      5.2,
+      -0.3
+     ],
+     "huong": 70,
+     "p": {
+      "handR": [
+       -0.05,
+       1.0,
+       0.4
+      ],
+      "fingR": "cam"
+     },
+     "t0": 2.0
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      5.2,
+      -0.3
+     ],
+     "huong": 70,
+     "tay": "chap",
+     "t0": 3.0,
+     "cui": 0.2
+    }
+   ],
+   "bieucam": [
+    [
+     3.0,
+     {
+      "happy": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "anh-sang",
+   "vi": [
+    6.8,
+    1.0,
+    -1.0
+   ],
+   "mau": 16738864,
+   "manh": 4,
+   "xa": 6
+  },
+  {
+   "loai": "vat",
+   "ten": "linh-thach",
+   "vi": [
+    5.75,
+    1.02,
+    -0.62
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "linh-thach",
+   "vi": [
+    5.85,
+    1.02,
+    -0.78
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    4.0,
+    1.5,
+    1.8
+   ],
+   "nhin": [
+    5.6,
+    1.2,
+    -0.5
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Tình nghĩa của Vương Hạo… ta nhớ.",
+   "nghi": true,
+   "at": 3.0,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s30"
+}

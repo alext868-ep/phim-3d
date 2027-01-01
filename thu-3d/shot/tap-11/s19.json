@@ -1,0 +1,75 @@
+{
+ "dai": 3.4,
+ "boicanh": "chinh-vien",
+ "gio": "chang-vang",
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.4,
+      0.6
+     ],
+     "huong": 80,
+     "tay": "sau",
+     "p": {
+      "head": [
+       0.25,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.8,
+    "sad": 0.2
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "anh-sang",
+   "vi": [
+    6.8,
+    1.0,
+    -1.0
+   ],
+   "mau": 16738864,
+   "manh": 4,
+   "xa": 6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vt",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Hạo là đồng tử của Tam sư huynh, lo hết việc vặt ở đan phòng. Đắc tội nó — đãi ngộ mỗi tháng sẽ bị bớt xén không ít.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s19"
+}

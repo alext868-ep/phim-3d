@@ -1,0 +1,132 @@
+{
+ "dai": 6.0,
+ "boicanh": "hnp-khu",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      4,
+      0.2
+     ],
+     "den": [
+      11,
+      0.0
+     ],
+     "t0": 0,
+     "t1": 6.0,
+     "chuky": 0.6
+    }
+   ],
+   "cam": [
+    [
+     "tay-nai",
+     "leftHand",
+     {
+      "pos": [
+       0.02,
+       0.1,
+       0.0
+      ]
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     3.0,
+     {
+      "happy": 0.3
+     }
+    ]
+   ]
+  },
+  "k1": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7.5,
+      -2.6
+     ],
+     "huong": 150,
+     "tay": "khoanh"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  },
+  "k2": {
+   "ma": "nu-ky-danh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      8.3,
+      -2.4
+     ],
+     "huong": 170,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -40,
+    "xa": 2.6,
+    "cao": 0.1
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc"
+   },
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.2,
+   "text": "Tu tiên rất khó — tốn vô số thời gian. Thiên tư kém một chút, một đời mấy chục năm căn bản không đủ. Trúc Cơ trở lên càng khỏi nói: ngoài linh khí dồi dào, còn phải có cơ duyên trời cho và ngộ tính — thiếu một thứ cũng không được."
+  },
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "text": "Linh khí… quan trọng nhất. Nhìn cái cách Tôn Đại Trụ quý cái hồ lô — nước ngâm châu hẳn đậm linh khí lắm. Chỗ giấu còn ba hồ lô sương — chắc còn đậm hơn! Bị đuổi ra — khỏi bị lão rình. Tốt quá.",
+   "nghi": true
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "dam-dong",
+    0.15
+   ]
+  ]
+ },
+ "ma": "s42b"
+}

@@ -1,0 +1,168 @@
+{
+ "dai": 4.0,
+ "boicanh": "chinh-vien",
+ "gio": "chang-vang",
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.4,
+      0.6
+     ],
+     "huong": -100,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 1
+   }
+  },
+  "chu": {
+   "ma": "chu-su-ty",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.3,
+      0.9
+     ],
+     "huong": 80,
+     "tay": "chap",
+     "cui": 0.25
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.8,
+    "blink": 0.6
+   }
+  },
+  "tu": {
+   "ma": "tu-su-muoi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.0,
+      -0.6
+     ],
+     "huong": -20,
+     "tay": "khoanh"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.2,
+    "happy": 0.3
+   }
+  },
+  "mn": {
+   "ma": "mat-ngua",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      5.2,
+      1.6
+     ],
+     "huong": -120
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "happy": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      1.6
+     ],
+     "huong": 100,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      1.6
+     ],
+     "huong": 100,
+     "tay": "chap",
+     "t0": 0.8,
+     "cui": 0.2
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.8
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "anh-sang",
+   "vi": [
+    6.8,
+    1.0,
+    -1.0
+   ],
+   "mau": 16738864,
+   "manh": 4,
+   "xa": 6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    3.2,
+    1.4,
+    4.2
+   ],
+   "nhin": [
+    3.4,
+    1.2,
+    0.6
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Vương Trác, xem ra ta hiểu lầm ngươi thật rồi. Được — lòng tốt của ngươi, Vương Lâm ta khắc ghi trong lòng. Cảm ơn nhé.",
+   "at": 0.4,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s16"
+}

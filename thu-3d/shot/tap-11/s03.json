@@ -1,0 +1,179 @@
+{
+ "dai": 4.6,
+ "boicanh": "chinh-vien",
+ "gio": "chang-vang",
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.4,
+      0.6
+     ],
+     "huong": -100,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  },
+  "chu": {
+   "ma": "chu-su-ty",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.3,
+      0.9
+     ],
+     "huong": 80,
+     "tay": "chap"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.3
+   }
+  },
+  "tu": {
+   "ma": "tu-su-muoi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.0,
+      -0.6
+     ],
+     "huong": -20,
+     "tay": "khoanh"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.2,
+    "happy": 0.3
+   }
+  },
+  "mn": {
+   "ma": "mat-ngua",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      5.2,
+      1.6
+     ],
+     "huong": -120,
+     "p": {
+      "head": [
+       -0.25,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.5,
+    "blink": 0.4
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      1.6
+     ],
+     "huong": 100,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "anh-sang",
+   "vi": [
+    6.8,
+    1.0,
+    -1.0
+   ],
+   "mau": 16738864,
+   "manh": 4,
+   "xa": 6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "mn",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 1.1,
+    "cao": -0.1
+   },
+   "nhin": {
+    "nv": "mn",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Vương sư đệ bế quan mấy tháng không biết rồi — đây là trò cười lớn nhất Hằng Nhạc dạo này. Đúng như Từ sư muội nói: nó toàn dùng trò vô sỉ mới lọt vào nội môn.",
+   "at": 0.3,
+   "nv": "mn"
+  }
+ ],
+ "ma": "s03",
+ "chu": [
+  {
+   "text": "sư huynh mặt ngựa — nội môn",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.5
+  }
+ ]
+}

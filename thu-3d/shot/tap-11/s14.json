@@ -1,0 +1,176 @@
+{
+ "dai": 5.4,
+ "boicanh": "chinh-vien",
+ "gio": "chang-vang",
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.4,
+      0.6
+     ],
+     "huong": -100,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  },
+  "chu": {
+   "ma": "chu-su-ty",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.3,
+      0.9
+     ],
+     "huong": 80,
+     "tay": "chap"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.3
+   }
+  },
+  "tu": {
+   "ma": "tu-su-muoi",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      4.2,
+      0.1
+     ],
+     "huong": -20,
+     "p": {
+      "handR": [
+       -0.05,
+       1.05,
+       0.35
+      ],
+      "fingR": "cam",
+      "spine": [
+       0.1,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.6,
+    "sad": 0.3
+   }
+  },
+  "mn": {
+   "ma": "mat-ngua",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      5.2,
+      1.6
+     ],
+     "huong": -120
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "happy": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      1.6
+     ],
+     "huong": 100,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "anh-sang",
+   "vi": [
+    6.8,
+    1.0,
+    -1.0
+   ],
+   "mau": 16738864,
+   "manh": 4,
+   "xa": 6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tu",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tu",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "nu",
+   "text": "Vương Trác ca ca, hắn không hiểu lòng tốt của huynh, huynh đừng giận! Huynh là người tốt, thông minh hơn hắn — đợi sau này hắn chịu thiệt tự nhiên sẽ hiểu. Nhà muội cũng có họ hàng như thế đấy!",
+   "at": 0.2,
+   "nv": "tu"
+  }
+ ],
+ "ma": "s14"
+}

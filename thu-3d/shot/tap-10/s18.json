@@ -1,0 +1,133 @@
+{
+ "dai": 4.0,
+ "boicanh": "rung",
+ "gio": "hoang-hon",
+ "hu": [
+  {
+   "loai": "gian-ho-lo",
+   "vi": [
+    1.5,
+    0,
+    -1.2
+   ],
+   "huong": 10
+  }
+ ],
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.8,
+      -0.5
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.05,
+       1.6,
+       0.35
+      ],
+      "fingR": "cam",
+      "head": [
+       -0.3,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.8,
+      -0.5
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.1,
+       1.15,
+       0.3
+      ],
+      "handL": [
+       0.1,
+       1.15,
+       0.3
+      ],
+      "fingR": "cam",
+      "fingL": "cam"
+     },
+     "t0": 1.8
+    }
+   ],
+   "an": [
+    [
+     3.6,
+     true
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.5,
+    "sad": 0.3
+   },
+   "cam": [
+    [
+     "ho-lo",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.02
+      ]
+     }
+    ],
+    [
+     "ho-lo",
+     "leftHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.02
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": -35,
+    "xa": 1.4,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "text": "Bình thường… bình thường hết… Chẳng lẽ linh khí phải ngâm nước mới ra?",
+   "nghi": true,
+   "at": 0.3
+  }
+ ],
+ "ma": "s18"
+}

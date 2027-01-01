@@ -172,14 +172,21 @@ shot('s57', dai=4.4, **NHO, nv=dict(vl=dict(ma=VL, hd=[ngoi([-0.9, 0.48, -0.6], 
      hu=[dict(loai='vat', ten='ao-do', vi=[-0.9, 0.52, -1.3]), dict(loai='vat', ten='tui', vi=[-0.9, 0.5, -1.7])], may=[dict(t=0, vi=[0.6, 1.2, -0.1], nhin=[-0.9, 0.8, -0.8], fov=40)],
      thoai=[dan(0.3, 'Ngưng Khí tam thiên — công pháp cơ bản nhất. Ngưng Khí kỳ có mười lăm tầng; luyện tới tầng ba mới được đọc phần sau.')])
 S[-1]['nv']['vl']['cam'] = [['sach', 'rightHand']]
+shot('s57b', dai=6.0, **NHO, hu=[dict(loai='ban', vi=[0.4, 0, -0.6], w=1.0, d=0.6, h=0.72), dict(loai='den-dau', vi=[0.6, 0.74, -0.7]), dict(loai='den-dau', vi=[0.2, 0.74, -0.75])],
+     nv=dict(vl=dict(ma=VL, hd=[ngoi([0.4, 0.45, 0.05], 180, p=dict(handR=[-0.05, 0.85, 0.45], handL=[0.08, 0.85, 0.42], fingR='chi', fingL='cam', spine=[0.35, 0, 0])), ngoi([0.4, 0.45, 0.05], 180, t0=3.6, p=dict(handR=[-0.05, 0.95, 0.3], fingR='cam', head=[-0.2, 0, 0]))],
+     cam=[['sach', 'leftHand']], nhin=[[0, [0.4, 0.76, -0.45]]], bieucam=[[0, dict(happy=0.4)], [3.6, dict(blink=1)]])), may=[cam('vl', goc=-30, xa=1.1, fov=34)],
+     thoai=[dan(0.3, 'Ngưng khí — là thổ nạp linh khí trời đất, tích vào trong người, cải biến thể chất phàm nhân. Đây cũng là chỗ thử thách thiên tư nhất: linh căn đầy đủ thì hút linh khí nhanh; thiên tư bình thường — rất có thể cả đời không lên nổi quá tầng ba… có người đến tầng một cũng không tới được.'), nghi(None, 'Như nhặt được báu vật…')])
 VLT = lambda **k: dict(ma=VLD, hd=[dict(hd='toa-thien', vi=[-0.9, -1.2], cao=0.48, huong=90, **k)])
-shot('s58', dai=4.6, **NHO, nv=dict(vl=VLT()), may=[cam('vl', bo='nguc', goc=40, xa=1.4, cao=0.2, fov=36)], thoai=[dan(0.3, "Hít vào dài — thở ra chỉ bằng một phần ba. 'Nhất trường đoản tam'. Lần đầu linh khí vào người, sẽ thấy như kiến bò.")])
+shot('s58', dai=4.6, **NHO, nv=dict(vl=VLT()), may=[cam('vl', bo='nguc', goc=40, xa=1.4, cao=0.2, fov=36)], thoai=[dan(0.3, "Hít vào dài — thở ra chỉ bằng một phần ba. 'Nhất trường đoản tam' — kiểu thở trái lẽ thường, để hút linh khí nhanh nhất. Lần đầu linh khí vào người, sẽ thấy như kiến bò — đừng căng thẳng, thả lỏng thân tâm, tưởng tượng mình hoá thành hư không, hoà vào trời đất.")])
 shot('s59', dai=3.2, **NHO, nv=dict(vl={**VLT(), 'bieucam': [[1.0, dict(sad=0.6, aa=0.4)], [2.2, dict(angry=0.3)]]}), may=[cam('vl', goc=40, xa=0.8, fov=30)], hk=dict(fade_ra=0.3),
      thoai=[nghi(1.0, 'Chẳng thấy gì cả… Nội môn toàn người linh căn đầy đủ — sách này viết cho họ. Không sao. Thử tiếp.')], am=dict(sfx=[['tach', 0.8, 0.2]]))
 shot('s60', dai=2.6, boicanh='trong-nha', gio='chang-vang', bc=dict(cuaSang='#f0d8a8'), nv=dict(vl=VLT()), may=[dict(t=0, vi=[1.4, 1.5, 1.0], nhin=[0.2, 1.2, -1.0], fov=46)], chu=[dict(text='Sáng hôm sau', kieu='goc', tu=0.2, den=2.6)], hk=dict(fade_vao=0.4))
 VS = VUON('sang-suong')
 shot('s61', dai=4.0, **VS, nv=dict(vl=dict(ma=VLD, hd=[di([4.2, -4.2], [1.0, -0.6], 0, 2.4), dung([1.0, -0.6], 200, t0=2.4, p=dict(head=[-0.2, 0, 0]))], bieucam=[[2.4, dict(relaxed=0.6, blink=0.7)]])),
      may=[dict(t=0, vi=[-2.2, 1.5, 3.4], nhin=[2.0, 1.0, -2.0], fov=44)])
+shot('s61b', dai=5.0, **VS, nv=dict(vl=dict(ma=VLD, hd=[dung([1.0, -0.6], 200, p=dict(handR=[-0.05, 1.55, 0.12], fingR='palm', head=[-0.2, 0, 0])), dung([1.0, -0.6], 200, t0=1.2, p=dict(head=[0, -0.6, 0])), dung([1.0, -0.6], 200, t0=3.0)],
+     bieucam=[[0, dict(aa=1, blink=1)], [1.2, dict(sad=0.4)], [3.0, dict(angry=0.3)]])), may=[cam('vl', goc=-25, xa=1.1, fov=34)],
+     thoai=[nghi(1.2, 'Giá lúc này được uống mấy ngụm nước suối trong hồ lô… đâu đến nỗi mệt thế này. Chưa được khinh suất. Chỗ giấu châu với mấy hồ lô sương — ta lục gần nửa ngọn núi mới tìm ra. Có người tình cờ đi ngang… cũng tuyệt đối không phát hiện được.')])
 shot('s62', dai=4.4, **VS, nv=dict(vl=dict(ma=VLD, hd=[dict(hd='toa-thien', vi=[1.0, -0.6], huong=200)])), hu=[dict(loai='to-linh-khi', nv='vl', tu=0.3, den=4.4, tu_vung=[-3, 4, -4, 2])], cham=[[0.8, 3.6, 0.6]],
      may=[cam('vl', bo='nguc', goc=30, xa=1.2, cao=0.15, fov=34)], am=dict(sfx=[['huyen-ao', 0.6, 0.2, 3.4]]))
 shot('s63', dai=2.4, **VS, nv=dict(vl=dict(ma=VLD, hd=[dict(hd='toa-thien', vi=[1.0, -0.6], huong=200)], bieucam=[[0.6, dict(happy=0.8, blink=1)]])), hu=[dict(loai='to-linh-khi', nv='vl', tu=0, den=2.4, tu_vung=[-3, 4, -4, 2])],

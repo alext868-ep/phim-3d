@@ -1,0 +1,110 @@
+{
+ "dai": 5.0,
+ "boicanh": "suoi-nui",
+ "gio": "chieu",
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "ngoi-xom",
+     "vi": [
+      3.2,
+      -2.65
+     ],
+     "cao": 2.32,
+     "huong": -120,
+     "p": {
+      "handR": [
+       -0.05,
+       1.35,
+       0.25
+      ],
+      "fingR": "fist",
+      "head": [
+       0.2,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "aa": 0.8,
+      "blink": 1
+     }
+    ],
+    [
+     1.6,
+     {
+      "sad": 0.7,
+      "blink": 0.5
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0.6,
+      -0.6
+     ],
+     "cao": 0.2,
+     "huong": 200
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.2,
+    0.6,
+    1.4
+   ],
+   "nhin": [
+    2.8,
+    2.2,
+    -2.4
+   ],
+   "fov": 46
+  },
+  {
+   "t": 2.5,
+   "vi": [
+    1.6,
+    2.6,
+    -0.8
+   ],
+   "nhin": [
+    3.1,
+    2.5,
+    -2.6
+   ],
+   "fov": 36
+  }
+ ],
+ "chu": [
+  {
+   "text": "Một tháng",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 5.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.2,
+   "text": "Một tháng. Ngày nào cũng rình. Ngày nào cũng thất vọng. Tính khí lão mỗi ngày một tệ."
+  }
+ ],
+ "ma": "s38"
+}

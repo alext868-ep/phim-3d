@@ -1,0 +1,99 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "cuaSang": "#f0e0b0"
+ },
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.4,
+      0.6
+     ],
+     "huong": 180,
+     "p": {
+      "handL": [
+       0.1,
+       1.1,
+       0.35
+      ],
+      "handR": [
+       -0.1,
+       1.1,
+       0.35
+      ],
+      "fingL": "cam",
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "bat-thuoc",
+     "rightHand",
+     {
+      "pos": [
+       0.05,
+       0,
+       0.05
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.9,
+    "aa": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    0.3,
+    0.08
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "text": "Ta hại ngươi được chắc? Bảo uống thì uống! Nếu không phải muốn ngươi mau đạt tầng một — ngươi tưởng ta thức cả đêm, tốn bao dược liệu quý mà nấu bát thuốc này?",
+   "at": 0.2
+  }
+ ],
+ "ma": "s29"
+}

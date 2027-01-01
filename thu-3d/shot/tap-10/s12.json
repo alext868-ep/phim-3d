@@ -1,0 +1,101 @@
+{
+ "dai": 3.6,
+ "boicanh": "vuon-thuoc",
+ "gio": "trua",
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.0,
+      3.7
+     ],
+     "huong": -76,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.4,
+    "sad": 0.2
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -6.2,
+      4.2
+     ],
+     "den": [
+      -3.6,
+      4.1
+     ],
+     "t0": 0,
+     "t1": 1.2
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -3.6,
+      4.1
+     ],
+     "huong": 104,
+     "tay": "buong",
+     "t0": 1.2
+    }
+   ],
+   "nhin": [
+    [
+     1.2,
+     "nv:ton"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.4,
+    1.5,
+    6.2
+   ],
+   "nhin": [
+    -2.8,
+    1.3,
+    3.9
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "text": "Đồ nhi, sáng nay tìm được hồ lô chưa?",
+   "at": 1.2
+  },
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "text": "Sư phụ, sáng nay con ngồi chờ bên suối suốt, chẳng thấy cái hồ lô nào. Chiều con đi xem tiếp, biết đâu may."
+  },
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "text": "Ngươi nhắm mắt ngồi cả buổi — hồ lô có trôi ngay trước mặt ngươi cũng chẳng thấy!",
+   "nghi": true
+  }
+ ],
+ "ma": "s12"
+}

@@ -1,0 +1,76 @@
+{
+ "dai": 3.0,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -3.4,
+      3.2
+     ],
+     "huong": 100,
+     "p": {
+      "handR": [
+       -0.3,
+       1.5,
+       0.2
+      ],
+      "fingR": "relax"
+     }
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "cam-che",
+   "vi": [
+    -5,
+    0,
+    3.8
+   ],
+   "r": 1.5,
+   "tu": 0.4,
+   "huong": 90
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.2,
+    1.5,
+    6.8
+   ],
+   "nhin": [
+    -4.2,
+    1.2,
+    3.4
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.2,
+   "text": "Tôn trưởng lão nhận Vương Lâm làm đệ tử — chỉ vì muốn moi thêm những hồ lô đầy linh khí."
+  }
+ ],
+ "ma": "s01"
+}

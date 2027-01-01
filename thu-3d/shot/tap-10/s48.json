@@ -1,0 +1,111 @@
+{
+ "dai": 5.2,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048"
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.4,
+    0,
+    -0.6
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.4,
+      0.45,
+      0.05
+     ],
+     "huong": 180,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.02,
+       1.0,
+       0.35
+      ],
+      "handL": [
+       0.05,
+       0.98,
+       0.35
+      ],
+      "fingR": "cam",
+      "fingL": "sword"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-9",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.02
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl:tayP"
+    ]
+   ],
+   "bieucam": [
+    [
+     3.0,
+     {
+      "surprised": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "tayP",
+    "goc": -20,
+    "xa": 0.42,
+    "cao": 0.08
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "tayP",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "text": "Chín đám mây. Núi ẩm nhiều — nó hút không ít hơi nước. Chỗ trống này… chắc là đám thứ mười — có lẽ là cuối cùng.",
+   "nghi": true,
+   "at": 0.5
+  }
+ ],
+ "ma": "s48"
+}

@@ -1,0 +1,105 @@
+{
+ "dai": 4.4,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048"
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.4,
+    0,
+    -0.6
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.4,
+      0.45,
+      0.05
+     ],
+     "huong": 180,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0.3,
+      0.8,
+      -0.55
+     ]
+    ],
+    [
+     1.2,
+     [
+      0.55,
+      0.8,
+      -0.7
+     ]
+    ],
+    [
+     2.4,
+     [
+      0.3,
+      0.8,
+      -0.55
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     2.6,
+     {
+      "surprised": 0.5,
+      "happy": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "text": "Châu cần hơi nước để thêm mây. Nếu đổ hết ba hồ lô sương này lên châu… có thúc được đám mây thứ mười ngay không? Mười mây rồi — sẽ xảy ra chuyện gì?",
+   "nghi": true,
+   "at": 0.3
+  }
+ ],
+ "ma": "s50"
+}

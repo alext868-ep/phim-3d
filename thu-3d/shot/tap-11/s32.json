@@ -1,0 +1,139 @@
+{
+ "dai": 4.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": true
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  },
+  {
+   "loai": "vat",
+   "ten": "hat-chau-9",
+   "vi": [
+    0.35,
+    0.76,
+    -0.45
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    0.55,
+    0.74,
+    -0.6
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    0.7,
+    0.74,
+    -0.45
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.5,
+      0.45,
+      0.15
+     ],
+     "huong": 180,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0.6,
+      0.8,
+      -0.55
+     ]
+    ],
+    [
+     1.4,
+     [
+      0.35,
+      0.8,
+      -0.45
+     ]
+    ],
+    [
+     2.8,
+     [
+      0.6,
+      0.8,
+      -0.55
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.4
+     }
+    ],
+    [
+     2.4,
+     {
+      "happy": 0.3,
+      "surprised": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.85,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Sương là gốc rễ tu luyện sau này — hết sương, tu luyện sẽ chậm lắm… Nhưng nếu châu có đám mây thứ mười — biết đâu có dị biến. Sương hết thì lại tích.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s32"
+}

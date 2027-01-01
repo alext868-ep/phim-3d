@@ -1,0 +1,73 @@
+{
+ "dai": 5.6,
+ "boicanh": "bai-khao-hach",
+ "gio": "sang",
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    10,
+    8,
+    30
+   ],
+   "nhin": [
+    38,
+    38,
+    -70
+   ],
+   "fov": 40,
+   "den": {
+    "nhin": [
+     38,
+     60,
+     -70
+    ]
+   }
+  }
+ ],
+ "chu": [
+  {
+   "text": "Ngưng Khí",
+   "kieu": "nho",
+   "y": 0.82,
+   "tu": 0.2,
+   "den": 1.2
+  },
+  {
+   "text": "Trúc Cơ",
+   "kieu": "nho",
+   "y": 0.66,
+   "tu": 1.2,
+   "den": 2.2
+  },
+  {
+   "text": "Kết Đan — 2 vị, hậu sơn",
+   "kieu": "nho",
+   "y": 0.5,
+   "tu": 2.2,
+   "den": 3.4
+  },
+  {
+   "text": "Nguyên Anh",
+   "kieu": "nho",
+   "y": 0.36,
+   "tu": 3.4,
+   "den": 4.4
+  },
+  {
+   "text": "Hoá Thần",
+   "kieu": "nho",
+   "y": 0.22,
+   "tu": 4.4,
+   "den": 5.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.2,
+   "text": "Tu tiên có năm cảnh giới: Ngưng Khí, Trúc Cơ, Kết Đan, Nguyên Anh, Hoá Thần. Cả Hằng Nhạc chỉ có hai vị Kết Đan, bế quan ở hậu sơn. Trúc Cơ chưa tới mười người. Còn lại đều ở Ngưng Khí — như Tôn Đại Trụ, mới tầng năm."
+  }
+ ],
+ "ma": "s42"
+}

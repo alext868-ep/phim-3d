@@ -1,0 +1,85 @@
+{
+ "dai": 3.6,
+ "boicanh": "chinh-vien",
+ "gio": "chang-vang",
+ "nv": {
+  "vh": {
+   "ma": "vuong-hao-dong-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.0,
+      -0.8
+     ],
+     "huong": -110,
+     "tay": "chong-hong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ]
+   ]
+  },
+  "vt": {
+   "ma": "vuong-trac-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.4,
+      0.6
+     ],
+     "huong": -60,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "anh-sang",
+   "vi": [
+    6.8,
+    1.0,
+    -1.0
+   ],
+   "mau": 16738864,
+   "manh": 4,
+   "xa": 6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vh",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vh",
+   "text": "Hôm nay Đoạt Linh Đan chưa ra lò, các ngươi chờ đấy. Chủ nhân luyện xong, ta sẽ gọi từng người vào.",
+   "at": 0.2,
+   "nv": "vh"
+  }
+ ],
+ "ma": "s18"
+}

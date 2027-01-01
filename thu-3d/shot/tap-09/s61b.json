@@ -1,0 +1,114 @@
+{
+ "dai": 5.0,
+ "boicanh": "vuon-thuoc",
+ "gio": "sang-suong",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      -0.6
+     ],
+     "huong": 200,
+     "tay": "buong",
+     "p": {
+      "handR": [
+       -0.05,
+       1.55,
+       0.12
+      ],
+      "fingR": "palm",
+      "head": [
+       -0.2,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      -0.6
+     ],
+     "huong": 200,
+     "tay": "buong",
+     "t0": 1.2,
+     "p": {
+      "head": [
+       0,
+       -0.6,
+       0
+      ]
+     }
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      -0.6
+     ],
+     "huong": 200,
+     "tay": "buong",
+     "t0": 3.0
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "aa": 1,
+      "blink": 1
+     }
+    ],
+    [
+     1.2,
+     {
+      "sad": 0.4
+     }
+    ],
+    [
+     3.0,
+     {
+      "angry": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 1.2,
+   "text": "Giá lúc này được uống mấy ngụm nước suối trong hồ lô… đâu đến nỗi mệt thế này. Chưa được khinh suất. Chỗ giấu châu với mấy hồ lô sương — ta lục gần nửa ngọn núi mới tìm ra. Có người tình cờ đi ngang… cũng tuyệt đối không phát hiện được.",
+   "nghi": true
+  }
+ ],
+ "ma": "s61b"
+}

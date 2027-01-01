@@ -1,0 +1,95 @@
+{
+ "dai": 5.0,
+ "boicanh": "vuon-thuoc",
+ "gio": "dem",
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.0,
+      1.0
+     ],
+     "huong": 160,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.6,
+    "happy": 0.2
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "den-long",
+   "vi": [
+    -0.2,
+    2.0,
+    0.4
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  },
+  {
+   "t": 1.6,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 1.0
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau"
+   },
+   "fov": 32,
+   "den": {
+    "fov": 30
+   }
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.6)"
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "text": "Tiếc con thì không bắt được sói. Chỉ còn cách cuối. Để nó đạt tầng một — thành tu sĩ rồi — dù phải tụt một tầng tu vi, ta cũng dùng sưu hồn thuật lên nó!",
+   "nghi": true,
+   "at": 0.2
+  },
+  {
+   "vai": "dan",
+   "text": "Sưu hồn — tiên thuật đơn giản mà độc ác. Bị sưu hồn, mười phần tám chín hồn phi phách tán; nhẹ nhất cũng ngây dại suốt đời. Chưa tới Kết Đan mà dùng lên phàm nhân sẽ bị phản phệ y như vậy. Với tu sĩ thì không bị hạn chế ấy — có điều cả đời chỉ dùng được tối đa ba lần, lần nào dùng tu vi cũng tụt lùi."
+  }
+ ],
+ "am": {
+  "nhac": "cang",
+  "nhac_to": 0.35
+ },
+ "ma": "s25"
+}

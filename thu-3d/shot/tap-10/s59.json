@@ -1,0 +1,197 @@
+{
+ "dai": 3.6,
+ "boicanh": "chinh-vien",
+ "gio": "chang-vang",
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      4.4,
+      0.6
+     ],
+     "huong": -100,
+     "p": {
+      "handR": [
+       -0.1,
+       1.2,
+       0.4
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hoa-vang",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:chu"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.7
+   }
+  },
+  "chu": {
+   "ma": "chu-su-ty",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.3,
+      0.9
+     ],
+     "huong": 80,
+     "tay": "chap"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  },
+  "tu": {
+   "ma": "tu-su-muoi",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      4.0,
+      -0.6
+     ],
+     "huong": -60,
+     "p": {
+      "handR": [
+       -0.05,
+       1.45,
+       0.15
+      ],
+      "fingR": "cam"
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      4.0,
+      -0.6
+     ],
+     "huong": -60,
+     "p": {
+      "handR": [
+       -0.3,
+       1.35,
+       0.45
+      ],
+      "fingR": "sword"
+     },
+     "t0": 1.0
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.7,
+    "happy": 0.3
+   }
+  },
+  "mn": {
+   "ma": "mat-ngua",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      5.2,
+      1.6
+     ],
+     "huong": -120
+    }
+   ],
+   "bieucam_co": {
+    "blink": 0.5
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      1.6
+     ],
+     "huong": 100,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ]
+   ],
+   "bieucam_co": {
+    "neutral": 1
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "anh-sang",
+   "vi": [
+    6.8,
+    1.0,
+    -1.0
+   ],
+   "mau": 16738864,
+   "manh": 4,
+   "xa": 6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tu",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tu",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "nu",
+   "nv": "tu",
+   "text": "Vương Lâm? A — ngươi chính là Vương Lâm! Cái đứa nhờ tự sát mới thành ký danh, lại nhờ nịnh nọt mới thành đệ tử Tôn sư thúc — là ngươi đấy à!",
+   "at": 0.3
+  }
+ ],
+ "ma": "s59"
+}

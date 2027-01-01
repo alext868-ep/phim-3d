@@ -1,0 +1,136 @@
+{
+ "dai": 3.4,
+ "boicanh": "chinh-vien",
+ "gio": "sang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      11.0
+     ],
+     "huong": 0,
+     "p": {
+      "spine": [
+       0.6,
+       0,
+       0
+      ],
+      "handR": [
+       -0.1,
+       0.35,
+       0.4
+      ],
+      "fingR": "cam"
+     },
+     "t0": 0
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      11.0
+     ],
+     "huong": 180,
+     "tay": "buong",
+     "t0": 1.0
+    },
+    {
+     "hd": "di",
+     "tu": [
+      0,
+      11.0
+     ],
+     "den": [
+      0.5,
+      15
+     ],
+     "t0": 1.8,
+     "t1": 3.4
+    }
+   ],
+   "cam": [
+    [
+     "tay-nai",
+     "leftHand",
+     {
+      "pos": [
+       0.02,
+       0.1,
+       0.0
+      ]
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     1.2,
+     {
+      "happy": 0.5
+     }
+    ]
+   ]
+  },
+  "by": {
+   "ma": "bach-y-de-tu",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -4.6,
+      2.1
+     ],
+     "cao": 2.48,
+     "huong": 60
+    }
+   ],
+   "bieucam_co": {
+    "happy": 1,
+    "aa": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2.0,
+    1.4,
+    14
+   ],
+   "nhin": [
+    -0.5,
+    1.6,
+    8
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.2,
+   "text": "Không lâu sau, Tôn Đại Trụ quên luôn mình từng có một đệ tử."
+  },
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "text": "Tự do rồi.",
+   "nghi": true
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "cuoi-xa",
+    0.2,
+    0.3,
+    1.4
+   ]
+  ]
+ },
+ "ma": "s41"
+}

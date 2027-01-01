@@ -1,0 +1,76 @@
+{
+ "dai": 3.6,
+ "boicanh": "vuon-thuoc",
+ "gio": "chang-vang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.6,
+      4.1
+     ],
+     "huong": 104,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ton"
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "surprised": 0.3
+   }
+  },
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.0,
+      3.7
+     ],
+     "huong": -76,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.85,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "text": "Con… con cũng không biết linh khí là gì. Sư phụ bảo tìm được hồ lô thì cho linh thạch… hay sư phụ nói cho con biết — linh khí là cái gì ạ?",
+   "at": 0.2
+  }
+ ],
+ "ma": "s22"
+}

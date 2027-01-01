@@ -1,0 +1,86 @@
+{
+ "dai": 3.6,
+ "boicanh": "chinh-vien",
+ "gio": "sang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      6.0,
+      -1.0
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.05,
+       1.1,
+       0.45
+      ],
+      "fingR": "palm"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "linh-thach",
+     "rightHand"
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    6.5,
+    0,
+    -1.0
+   ],
+   "w": 0.8,
+   "d": 0.6,
+   "h": 0.9
+  },
+  {
+   "loai": "vat",
+   "ten": "linh-thach",
+   "vi": [
+    6.4,
+    0.95,
+    -1.1
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "tayP",
+    "goc": 30,
+    "xa": 0.6,
+    "cao": 0.15
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "tayP",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.3,
+   "text": "Ngày mười mỗi tháng, nội môn đệ tử lên đan phòng lĩnh một mảnh hạ phẩm linh thạch và một viên Đoạt Linh Đan. Mười mảnh đổi được một khối."
+  }
+ ],
+ "ma": "s44"
+}

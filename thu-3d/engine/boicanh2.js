@@ -1,7 +1,7 @@
 // Bối cảnh chương 11–20 (dựng sẵn theo truyen/tom-tat-chuong-11-20.md): suối núi ngoài Đông Môn, vườn thuốc Chính Viện,
 // cổng/ sân Chính Viện + đan phòng, kho chum khổng lồ Tạp Vụ Xứ. Đăng ký thẳng vào BOICANH (import module này là đủ).
 import { THREE, V, V3, clamp, lerp, rnd, hash, toon, mesh, box, canvasTex, deg } from './core.js';
-import { BOICANH, nuiXa, cay, nha, maiCong, hangRao, denLong, chum, coPhuon, chauCay } from './boicanh.js';
+import { BOICANH, nuiXa, cay, nha, maiCong, hangRao, denLong, chum, coPhuon, chauCay, denDau, banGhe, ghe } from './boicanh.js';
 import { nhieu, daMat, daKhoi } from './chatlieu.js';
 
 const co = (k) => { const t = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#5d7a34'; g.fillRect(0, 0, w, h); const r = rnd(21); for (let i = 0; i < 2600; i++) { g.fillStyle = `rgba(${[[80, 110, 40], [120, 140, 60], [50, 70, 30], [100, 90, 50]][i % 4]},${0.25 + r() * 0.35})`; g.fillRect(r() * w, r() * h, 1 + r() * 3, 2 + r() * 6); } }); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(40, 40); return toon(0xffffff, t); };
@@ -200,12 +200,84 @@ BOICANH['mong-canh'] = (k, o) => {
   s.traverse(x => { if (x.isMesh && x.geometry?.type === 'SphereGeometry' && x.geometry.parameters?.radius >= 200) x.visible = false; }); // tắt bầu trời
   if (k.moon) k.moon.visible = false;
   const mo = canvasTex(256, 256, (g, w, h) => { const gr = g.createRadialGradient(w / 2, h / 2, 4, w / 2, h / 2, w / 2); gr.addColorStop(0, 'rgba(60,80,150,0.85)'); gr.addColorStop(0.35, 'rgba(40,52,110,0.55)'); gr.addColorStop(1, 'rgba(10,12,34,0)'); g.fillStyle = gr; g.fillRect(0, 0, w, h); });
-  const san = new THREE.Mesh(new THREE.CircleGeometry(40, 48), new THREE.MeshBasicMaterial({ map: mo, transparent: true, depthWrite: false })); // sương mỏng mờ dần ra xa (không mép cứng) san.rotation.x = -Math.PI / 2; san.receiveShadow = true; s.add(san);
+  const san = new THREE.Mesh(new THREE.CircleGeometry(40, 48), new THREE.MeshBasicMaterial({ map: mo, transparent: true, depthWrite: false })); san.rotation.x = -Math.PI / 2; san.receiveShadow = true; s.add(san); // sương mỏng mờ dần ra xa (không mép cứng)
   const mauV = [[0.75, 0.85, 1], [0.6, 0.75, 1], [1, 0.92, 0.7], [0.85, 0.7, 1], [0.7, 1, 0.9]];
   const VAT = []; for (let i = 0; i < 260; i++) { const a = hash(i, 1) * 6.283, r = 2.2 + Math.pow(hash(i, 2), 0.7) * 45, y = 0.4 + Math.pow(hash(i, 3), 1.4) * 22; VAT.push([Math.cos(a) * r, y, Math.sin(a) * r, 0.06 + hash(i, 4) * (r > 20 ? 2.2 : 0.5), mauV[i % 5], hash(i, 5) * 6]); }
-  for (let i = 0; i < 40; i++) { const [x, y, z, c, m] = VAT[i]; const cau = mesh(i % 3 ? new THREE.SphereGeometry(c * 0.6, 12, 10) : new THREE.OctahedronGeometry(c * 0.7, 0), new THREE.MeshBasicMaterial({ color: new THREE.Color(...m) }), s, [x, y, z], { cast: false, outline: false }); }
-  k.capNhat.push(t => { for (const [x, y, z, c, m, ph] of VAT) { const p = V(x + Math.sin(t * 0.2 + ph) * 0.3, y + Math.sin(t * 0.35 + ph) * 0.25, z); k.FX.emit(p, c * 1.6, m, 0.55); if (y < 6) k.DUST.emit(V(p.x, 0.02, p.z), c * 1.2, m, 0.12); }
+  // o.rung [t0, t1]: quầng đột phá lan ra — vật phát sáng rung theo sóng (gần rung trước); o.dong t: từ lúc này thấy linh khí cuộn chảy bên trong từng vật (mắt mới sau Ngưng Khí)
+  const CAU = []; for (let i = 0; i < 40; i++) { const [x, y, z, c, m] = VAT[i]; CAU.push(mesh(i % 3 ? new THREE.SphereGeometry(c * 0.6, 12, 10) : new THREE.OctahedronGeometry(c * 0.7, 0), new THREE.MeshBasicMaterial({ color: new THREE.Color(...m) }), s, [x, y, z], { cast: false, outline: false })); }
+  const rung = (t, x, z, ph) => { if (!o.rung || t < o.rung[0] || t > o.rung[1] + 1) return 0; const r = Math.hypot(x, z), song = (t - o.rung[0]) * 14; const a = Math.max(0, 1 - Math.abs(r - song) / 6) + (r < song ? 0.25 * Math.max(0, 1 - (t - o.rung[1])) : 0); return a * 0.12 * Math.sin(t * 40 + ph * 7); };
+  k.capNhat.push(t => { CAU.forEach((m, i) => { const [x, y, z, , , ph] = VAT[i]; const d = rung(t, x, z, ph); m.position.set(x + Math.sin(t * 0.2 + ph) * 0.3 + d, y + Math.sin(t * 0.35 + ph) * 0.25 + d * 0.6, z); }); });
+  k.capNhat.push(t => { const dong = o.dong != null && t >= o.dong; for (const [x, y, z, c, m, ph] of VAT) { const d = rung(t, x, z, ph); const p = V(x + Math.sin(t * 0.2 + ph) * 0.3 + d, y + Math.sin(t * 0.35 + ph) * 0.25 + d * 0.6, z); k.FX.emit(p, c * 1.6 * (1 + Math.abs(d) * 4), m, 0.55 + Math.abs(d) * 3); if (y < 6) k.DUST.emit(V(p.x, 0.02, p.z), c * 1.2, m, 0.12);
+      if (dong && c < 0.6 && Math.hypot(x, z) < 9) for (let j = 0; j < 6; j++) { const a = t * (1.5 + j * 0.3) + j * 1.05 + ph; k.FX.emit(p.clone().add(V(Math.cos(a) * c * 0.45, Math.sin(a * 1.3) * c * 0.35, Math.sin(a) * c * 0.45)), c * 0.12, [1, 1, 1], 0.9); } }
     for (let i = 0; i < 300; i++) { const p = V((hash(i, 11) - 0.5) * 40, hash(i, 12) * 12, (hash(i, 13) - 0.5) * 40); p.y += Math.sin(t * 0.4 + i) * 0.2; k.FX.emit(p, 0.03, [0.8, 0.88, 1], 0.5 * (0.5 + 0.5 * Math.sin(t * 2 + i))); } });
   const vien = new THREE.DirectionalLight(0x8aa8ff, 1.2); vien.position.set(-3, 4, -4); s.add(vien); const am = new THREE.HemisphereLight(0x5a6ab0, 0x141834, 0.7); s.add(am);
   return {};
+};
+
+// ---------- bóng người in trên giấy cửa / vách (đèn dầu phía sau): o {vi, huong, w, h, kieu: 'cai' (TH đứng vung tay cãi, LUU ngồi) | 'riu' (bóng giơ rìu bổ xuống, bóng kia gục — không quay trực diện), tu, vach} ----------
+export function bongNguoi(k, o) {
+  const W = o.w ?? 1.0, H = o.h ?? 0.75; const cv = document.createElement('canvas'); cv.width = 512; cv.height = Math.round(512 * H / W); const g = cv.getContext('2d'); const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
+  const pl = mesh(new THREE.PlaneGeometry(W, H), new THREE.MeshBasicMaterial({ map: tex, transparent: !!o.vach, depthWrite: !o.vach, toneMapped: false }), k.scene, o.vi, { rot: [0, deg(o.huong ?? 0), 0], cast: false, outline: false });
+  const cw = cv.width, ch = cv.height; const nguoi = (x, y, s, fn) => { g.save(); g.translate(x, y); g.scale(s, s); fn(); g.restore(); };
+  const than = (ngoi) => { g.beginPath(); g.ellipse(0, -152, 14, 17, 0, 0, 7); g.fill(); g.fillRect(-6, -137, 12, 10); g.beginPath(); g.moveTo(-27, -128); g.quadraticCurveTo(0, -134, 27, -128); g.lineTo(19, -66); g.lineTo(ngoi ? 44 : 30, ngoi ? -44 : 0); g.lineTo(ngoi ? -22 : -30, ngoi ? -44 : 0); g.lineTo(-19, -66); g.closePath(); g.fill(); g.beginPath(); g.ellipse(0, -160, 7, 6, 0, 0, 7); g.fill(); if (ngoi) { g.fillRect(-22, -52, 70, 14); g.fillRect(36, -50, 11, 50); } };
+  const tay = (x, y, a, l = 70) => { g.save(); g.translate(x, y); g.rotate(a); g.fillRect(0, -5, l * 0.5, 10); g.translate(l * 0.5, 0); g.rotate(0.25); g.fillRect(0, -4, l * 0.5, 8); g.restore(); };
+  k.capNhat.push(t => { const d = t - (o.tu ?? 0);
+    if (o.vach) { g.clearRect(0, 0, cw, ch); const gr = g.createRadialGradient(cw * 0.5, ch * 0.8, 20, cw * 0.5, ch * 0.6, cw * 0.7); gr.addColorStop(0, 'rgba(255,190,110,0.45)'); gr.addColorStop(1, 'rgba(120,70,30,0.0)'); g.fillStyle = gr; g.fillRect(0, 0, cw, ch); }
+    else { const gr = g.createRadialGradient(cw * 0.5, ch * 0.7, 10, cw * 0.5, ch * 0.5, cw * 0.75); gr.addColorStop(0, '#ffd89a'); gr.addColorStop(1, '#c88a48'); g.fillStyle = gr; g.fillRect(0, 0, cw, ch); }
+    g.fillStyle = o.vach ? 'rgba(20,10,5,0.8)' : 'rgba(40,22,10,0.82)'; g.filter = o.vach ? 'blur(5px)' : 'blur(2px)';
+    const sc = ch / 260, day = ch * 0.98;
+    if ((o.kieu || 'cai') === 'cai') {
+      const vung = Math.sin(t * 5) * 0.35 + Math.sin(t * 2.3) * 0.2;
+      nguoi(cw * 0.32, day, sc, () => { than(false); tay(-26, -110, Math.PI + 0.9, 60); tay(26, -110, -0.5 + vung, 75); });
+      nguoi(cw * 0.66, day, sc * 0.95, () => { g.scale(-1, 1); than(true); tay(-26, -105, Math.PI + 1.3, 55); tay(26, -105, 1.2, 50); });
+    } else {
+      const up = clamp(d / 0.6, 0, 1), chem = clamp((d - 0.6) / 0.8, 0, 1), gue = clamp((d - 1.4) / 0.6, 0, 1);
+      const a = lerp(-0.4, -2.5, up) + chem * 2.9; // góc tay cầm rìu: giơ cao → bổ xuống
+      nguoi(cw * 0.62, day, sc * 1.15, () => { g.scale(-1, 1); than(false); g.save(); g.translate(20, -112); g.rotate(a); g.fillRect(0, -5, 60, 10); g.fillRect(50, -3, 70, 6); g.beginPath(); g.moveTo(112, -3); g.lineTo(134, -20); g.quadraticCurveTo(142, 0, 136, 16); g.lineTo(114, 4); g.fill(); g.restore(); });
+      nguoi(cw * 0.36, day + gue * 30 * sc, sc * 1.05, () => { g.rotate(-gue * 1.3); than(false); tay(-26, -110, Math.PI + 0.5 - gue, 65); tay(26, -110, -0.3 + gue, 65); });
+    }
+    g.filter = 'none';
+    if (!o.vach) { g.strokeStyle = '#2a1a10'; g.lineWidth = 10; for (let i = 0; i <= 4; i++) { g.beginPath(); g.moveTo(i * cw / 4, 0); g.lineTo(i * cw / 4, ch); g.stroke(); } for (let i = 0; i <= 3; i++) { g.beginPath(); g.moveTo(0, i * ch / 3); g.lineTo(cw, i * ch / 3); g.stroke(); } }
+    tex.needsUpdate = true; });
+  return pl;
+}
+
+// ---------- phòng Lưu (B26 phòng trong): cửa ở vách TRÁI (x=-2.6, z 0), TH dán lưng vách PHẢI (x=2.6), bàn + đèn dầu sau-giữa (0.3,·,-1.5), ghế LUU (0.2,·,-0.55) quay sang phải,
+//     giường sát vách sau-trái (-1.5,·,-1.75) có ngăn bí mật (o.ngan t: bật ra), o.dap t: cửa bị đạp tung bật vào trong (gỗ vụn, bụi); o.cuaMo: cửa đã vỡ mở sẵn;
+//     o.bongVach {tu}: bóng rìu trên vách sau (đèn dầu hắt) ----------
+BOICANH['phong-luu'] = (k, o) => {
+  const s = k.scene; const go = toon(0x6a4a30), goT = toon(0x3e2a1c), tuong = toon(0x8a7456);
+  const san = canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#5a4030'; g.fillRect(0, 0, w, h); for (let i = 0; i < 8; i++) { g.fillStyle = i % 2 ? '#644834' : '#553c2c'; g.fillRect(0, i * 32, w, 30); } g.fillStyle = 'rgba(20,10,5,0.5)'; for (let i = 0; i < 8; i++) g.fillRect(0, i * 32 + 30, w, 2); });
+  san.wrapS = san.wrapT = THREE.RepeatWrapping; san.repeat.set(2, 2); mesh(new THREE.PlaneGeometry(5.2, 4.6), toon(0xffffff, san), s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
+  box(s, 5.2, 2.7, 0.1, tuong, [0, 1.35, -2.3], { outline: false }); box(s, 0.1, 2.7, 4.6, tuong, [2.6, 1.35, 0], { outline: false });
+  box(s, 0.1, 2.7, 1.8, tuong, [-2.6, 1.35, -1.4], { outline: false }); box(s, 0.1, 2.7, 1.8, tuong, [-2.6, 1.35, 1.4], { outline: false }); box(s, 0.1, 0.6, 1.0, tuong, [-2.6, 2.4, 0], { outline: false });
+  if (o.tuongTruoc) box(s, 5.2, 2.7, 0.1, tuong, [0, 1.35, 2.3], { outline: false });
+  mesh(new THREE.PlaneGeometry(5.2, 4.6), goT, s, [0, 2.7, 0], { rot: [Math.PI / 2, 0, 0], cast: false });
+  for (const z of [-1.2, 0.2, 1.6]) box(s, 5.2, 0.14, 0.16, goT, [0, 2.62, z], { outline: false });
+  for (const [x, z, w, d] of [[0, -2.24, 5.2, 0.04], [2.54, 0, 0.04, 4.6]]) box(s, w, 0.6, d, goT, [x, 0.3, z], { outline: false, cast: false }); // ván chân tường
+  for (const z of [-0.55, 0.55]) box(s, 0.14, 2.1, 0.14, goT, [-2.58, 1.05, z]); box(s, 0.14, 0.14, 1.24, goT, [-2.58, 2.1, 0]);
+  // ngoài cửa: sân đêm xanh trăng
+  mesh(new THREE.PlaneGeometry(6, 6), new THREE.MeshBasicMaterial({ color: 0x1c2438 }), s, [-5.6, 1.5, 0], { rot: [0, Math.PI / 2, 0], cast: false, outline: false });
+  mesh(new THREE.PlaneGeometry(3, 6), toon(0x3a3e48), s, [-4.1, 0.001, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
+  // cánh cửa: bản lề ở mép z=-0.5; đạp → xoay vào trong + gỗ vụn văng
+  const cua = new THREE.Group(); cua.position.set(-2.58, 0, -0.5); s.add(cua); box(cua, 0.06, 2.0, 1.0, go, [0, 1.0, 0.5]); for (const y of [0.5, 1.5]) box(cua, 0.08, 0.08, 0.96, goT, [0.01, y, 0.5]);
+  const VUN = []; for (let i = 0; i < 14; i++) { const v = box(s, 0.03 + hash(i, 1) * 0.05, 0.02, 0.15 + hash(i, 2) * 0.25, go, [-2.5, 1, 0], { outline: 0.003 }); v.visible = false; VUN.push(v); }
+  k.capNhat.push(t => { let a = o.cuaMo ? 1.35 : 0; if (o.dap != null && t >= o.dap) { const u = clamp((t - o.dap) / 0.35, 0, 1); a = 1.35 * (1 - Math.pow(1 - u, 3)) + Math.sin(clamp((t - o.dap - 0.35) * 9, 0, 9)) * 0.06 * Math.exp(-(t - o.dap) * 3); }
+    cua.rotation.y = a;
+    if (o.dap != null) { const d = t - o.dap; VUN.forEach((v, i) => { v.visible = d > 0 && d < 3; if (!v.visible) return; const tt = Math.min(d, 0.9); const vx = 1.5 + hash(i, 3) * 2.5, vy = 1 + hash(i, 4) * 2.5, vz = (hash(i, 5) - 0.5) * 3; v.position.set(-2.5 + vx * tt, Math.max(0.02, 1.0 + hash(i, 6) * 0.8 + vy * tt - 4.9 * tt * tt), vz * tt); v.rotation.set(d * 9 * hash(i, 7), d * 7, d * 5 * hash(i, 8)); });
+      if (d > 0 && d < 1.2) for (let i = 0; i < 40; i++) { const r = d * (0.6 + hash(i, 9) * 1.4); k.DUST.emit(V(-2.45 + r * 0.7, 0.3 + hash(i, 10) * 1.8, (hash(i, 11) - 0.5) * 2 * r), 0.3 + d * 0.6, [0.6, 0.55, 0.48], 0.45 * (1 - d / 1.2)); } } });
+  // bàn + đèn dầu + ghế Lưu (quay sang phải) + đồ đạc
+  banGhe(s, [0.3, 0, -1.5], 0, { w: 1.2, d: 0.6, h: 0.75 }); if (o.den !== false) denDau(k, s, [0.55, 0.78, -1.55]); if (o.ghe !== false) ghe(s, [0.2, 0, -0.55], 0.45, Math.PI / 2);
+  for (const [x, z] of [[0.05, -1.45], [0.2, -1.6]]) mesh(new THREE.CylinderGeometry(0.04, 0.03, 0.07, 10), toon(0xd8ccb4), s, [x, 0.815, z], { outline: 0.003 });
+  box(s, 0.22, 0.04, 0.3, toon(0x3a4a6a), [-0.05, 0.8, -1.6], { rot: [0, 0.3, 0], outline: 0.003 }); // sổ sách
+  // giường + ngăn bí mật dưới ván
+  box(s, 1.9, 0.42, 1.0, go, [-1.5, 0.21, -1.75]); box(s, 1.85, 0.06, 0.95, toon(0x8a7a60), [-1.5, 0.45, -1.75], { outline: false }); box(s, 0.45, 0.12, 0.3, toon(0x6a3a2a), [-2.2, 0.53, -1.8], { outline: 0.004 });
+  const ngan = new THREE.Group(); ngan.position.set(-1.2, 0.12, -1.24); s.add(ngan); box(ngan, 0.5, 0.18, 0.4, goT, [0, 0, -0.2]); box(ngan, 0.52, 0.2, 0.03, go, [0, 0, 0.01]);
+  k.capNhat.push(t => { ngan.position.z = -1.24 + (o.ngan != null ? 0.32 * clamp((t - o.ngan) / 0.4, 0, 1) : 0); });
+  // củi góc phải sau, tranh chữ trên vách
+  for (let i = 0; i < 6; i++) mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.8, 7), toon(i % 2 ? 0x8a6a48 : 0x7a5a3c), s, [2.2 - (i % 3) * 0.13, 0.06 + Math.floor(i / 3) * 0.12, -1.9], { rot: [Math.PI / 2, 0, 0.1], outline: 0.003 });
+  const tranh = canvasTex(96, 240, (g, w, h) => { g.fillStyle = '#d8ccae'; g.fillRect(0, 0, w, h); g.fillStyle = '#5a2a1a'; g.font = 'bold 44px serif'; g.textAlign = 'center'; ['財', '源'].forEach((c, i) => g.fillText(c, w / 2, 90 + i * 80)); });
+  mesh(new THREE.PlaneGeometry(0.35, 0.85), toon(0xffffff, tranh), s, [1.3, 1.7, -2.24], { cast: false, outline: false });
+  if (o.bongVach) bongNguoi(k, { vi: [0.4, 1.35, -2.23], w: 3.6, h: 2.5, kieu: 'riu', vach: true, tu: o.bongVach.tu ?? 0 });
+  return { cua: [-2.6, 0, 0] };
 };

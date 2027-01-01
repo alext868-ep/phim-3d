@@ -1,0 +1,73 @@
+{
+ "dai": 2.6,
+ "boicanh": "suoi-nui",
+ "gio": "chieu",
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "ngoi-xom",
+     "vi": [
+      3.2,
+      -2.65
+     ],
+     "cao": 2.32,
+     "huong": -120
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      6,
+      1,
+      -1.5
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.9
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "hk": {
+  "tan_anh": [
+   [
+    1.6,
+    2.6
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "text": "Lộ rồi!",
+   "at": 0.3
+  }
+ ],
+ "ma": "s16"
+}

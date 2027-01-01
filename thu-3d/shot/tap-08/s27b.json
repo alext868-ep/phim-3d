@@ -1,0 +1,129 @@
+{
+ "dai": 4.6,
+ "boicanh": "nha-vuong",
+ "gio": "trua",
+ "bc": {
+  "tho": true
+ },
+ "nv": {
+  "c6": {
+   "ma": "chu-sau",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.2,
+      0.6
+     ],
+     "huong": -100,
+     "tay": "chen"
+    },
+    {
+     "hd": "tu-the",
+     "t0": 0.4,
+     "vi": [
+      10.0,
+      0.7
+     ],
+     "huong": -100,
+     "p": {
+      "handL": [
+       0.35,
+       1.35,
+       0.35
+      ],
+      "fingL": "chi"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "chen",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 1,
+    "aa": 0.3
+   }
+  },
+  "kh": {
+   "ma": "dan-lang-3",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      11.4,
+      2.2
+     ],
+     "huong": -100,
+     "tay": "khoanh"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     2.4,
+     {
+      "happy": 0.8
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      9.6,
+      1.5
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    8.7,
+    1.55,
+    -0.9
+   ],
+   "nhin": [
+    10.7,
+    1.4,
+    1.2
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "bc",
+   "nv": "c6",
+   "at": 0.3,
+   "text": "Nhị ca! Vương Lâm về rồi kìa! Nhìn thằng bé xem — nhất biểu nhân tài, trông là biết cốt cách tiên nhân!"
+  },
+  {
+   "vai": "dl2",
+   "nv": "kh",
+   "text": "Chứ sao! Hồi đó tiên nhân nhìn nhầm, về sau chẳng phải hối hận rồi nhận nó làm đệ tử đấy thôi! Vương gia ta sau này trông cả vào ba đứa nó đấy!"
+  }
+ ],
+ "ma": "s27b"
+}

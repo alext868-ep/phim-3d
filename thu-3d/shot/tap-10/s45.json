@@ -1,0 +1,68 @@
+{
+ "dai": 3.0,
+ "boicanh": "suoi-nui",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0.6,
+      -0.6
+     ],
+     "cao": 0.2,
+     "huong": 200
+    }
+   ]
+  },
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "ngoi-xom",
+     "vi": [
+      3.2,
+      -2.65
+     ],
+     "cao": 2.32,
+     "huong": -120
+    }
+   ],
+   "an": [
+    [
+     1.5,
+     true
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.6,
+    1.4,
+    3.2
+   ],
+   "nhin": [
+    1.6,
+    1.4,
+    -1.4
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.2
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.2,
+   "text": "Tôn Đại Trụ còn rình thêm hơn mười ngày… rồi mới chết hẳn lòng."
+  }
+ ],
+ "ma": "s45"
+}

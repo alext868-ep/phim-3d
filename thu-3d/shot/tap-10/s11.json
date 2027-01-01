@@ -1,0 +1,112 @@
+{
+ "dai": 3.0,
+ "boicanh": "suoi-nui",
+ "gio": "trua",
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "ngoi-xom",
+     "vi": [
+      3.2,
+      -2.65
+     ],
+     "cao": 2.32,
+     "huong": -120
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      3.2,
+      -2.65
+     ],
+     "huong": -120,
+     "p": {
+      "handR": [
+       -0.35,
+       1.6,
+       0.2
+      ],
+      "fingR": "cam",
+      "spine": [
+       -0.2,
+       0,
+       0.3
+      ]
+     },
+     "t0": 0.5,
+     "cao": 2.32
+    },
+    {
+     "hd": "dung-kiem",
+     "t0": 2.2,
+     "duong": [
+      [
+       2.2,
+       3.2,
+       2.3,
+       -2.65
+      ],
+      [
+       3.0,
+       -8,
+       4,
+       3
+      ]
+     ],
+     "lech": 0
+    }
+   ],
+   "bieucam_co": {
+    "angry": 1
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "la-bay",
+   "n": 30,
+   "tam": [
+    3.2,
+    2.6,
+    -2.6
+   ],
+   "r": 1,
+   "toc": 2
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.2,
+    1.6,
+    0.4
+   ],
+   "nhin": [
+    3.0,
+    2.6,
+    -2.5
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "tan_anh": [
+   [
+    2.2,
+    3.0
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "nv": "ton",
+   "text": "Lão phu ngồi ngây trên cây cả buổi sáng cùng với nó! Được — ta cùng ngươi lì! Một ngày không xong thì một tháng, một tháng không xong thì một năm!",
+   "at": 0.6
+  }
+ ],
+ "ma": "s11"
+}

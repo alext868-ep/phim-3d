@@ -1,0 +1,100 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.9,
+      -1.2
+     ],
+     "cao": 0.48,
+     "huong": 90
+    }
+   ],
+   "bieucam": [
+    [
+     2.4,
+     {
+      "sad": 0.6,
+      "aa": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    -0.2,
+    0.06,
+    -0.75
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "vat",
+   "ten": "hat-chau-9",
+   "vi": [
+    -0.2,
+    0.09,
+    -0.75
+   ]
+  },
+  {
+   "loai": "tan-cong",
+   "nv": "vl",
+   "dich": [
+    -0.2,
+    0.11,
+    -0.75
+   ],
+   "tu": 0,
+   "den": 3.6,
+   "xam": 1.2
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.9,
+    1.2,
+    0.5
+   ],
+   "nhin": [
+    -0.85,
+    0.9,
+    -1.1
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Thứ cuối cùng thoát ra không còn là linh khí — là hoá linh thảo Tôn Đại Trụ từng bỏ vào cơm cậu. Hạt châu không thèm hút.",
+   "at": 0.3
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "cop",
+    2.6,
+    0.2
+   ]
+  ]
+ },
+ "ma": "s51"
+}
