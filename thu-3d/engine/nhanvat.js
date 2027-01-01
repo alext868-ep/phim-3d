@@ -55,6 +55,10 @@ export const daDungTam = new Set();
 
 async function coTep(url) { try { const r = await fetch(url, { method: 'HEAD' }); return r.ok; } catch { return false; } }
 
+// chống cháy sáng: nhiều đèn cộng lại > 1 thì da bị cắt thành trắng bệch → nén phần sáng quá ngưỡng, giữ nguyên sắc màu
+function chongChay(x) { const d = 'gl_FragColor = vec4( col, diffuseColor.a );', f = x.fragmentShader; if (!f || x._cc) return; const i = f.lastIndexOf(d); if (i < 0) return; x._cc = true;
+  x.fragmentShader = f.slice(0, i) + 'float mx = max( col.r, max( col.g, col.b ) ); if ( mx > 0.6 ) col *= ( 0.6 + 0.34 * ( 1.0 - exp( -( mx - 0.6 ) / 0.34 ) ) ) / mx;\n  ' + f.slice(i); x.needsUpdate = true; }
+
 export class NhanVat {
   static async nap(scene, ma, o = {}) {
     const nv = new NhanVat(); nv.ma = ma; const cfg = { ...(TAM[ma] || TAM['dan-lang-1']), ...(o.tam || {}) };
@@ -67,6 +71,7 @@ export class NhanVat {
     vrm.scene.traverse(m => {
       if (!m.isMesh) return; m.castShadow = true; m.frustumCulled = false;
       const ms = Array.isArray(m.material) ? m.material : [m.material];
+      for (const x of ms) chongChay(x);
       if (ms.every(x => HIDE.test(x.name))) m.visible = false;
       if ((nv.muon || o.nhuom) && !nv.tam && (o.tam || TAM[ma])) { // mẫu mượn của Mac: nhuộm áo theo màu của vai cho quần chúng khác nhau
         const c = cfg.cloth, mx = Math.max(...c, 1e-3), n = c.map(v => o.nhuom ? v / mx : 0.25 + 0.75 * v / mx);

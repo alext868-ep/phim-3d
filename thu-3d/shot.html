@@ -121,7 +121,7 @@ const gioTai = (pos, t) => { const w = GIO_NHA ? V(0, 0, 0) : V(-0.35, 0, 0.22).
 // ---- đêm: viền sáng lạnh (rim) trên nhân vật + đèn ấm đi theo máy → giữ không khí đêm nhưng mặt rõ ----
 const DEM = /dem/.test(k.gio) || S.hk?.dem;
 if (DEM || k.gio === 'chang-vang') {
-  for (const nv of Object.values(NV)) nv.vrm.scene.traverse(m => { if (!m.isMesh) return; for (const x of [].concat(m.material)) { if (x.parametricRimColorFactor) { x.parametricRimColorFactor.setRGB(0.45, 0.55, 0.85); x.parametricRimFresnelPowerFactor = 3.0; x.parametricRimLiftFactor = 0.08; x.rimLightingMixFactor = 0.35; } } });
+  for (const nv of Object.values(NV)) nv.vrm.scene.traverse(m => { if (!m.isMesh) return; for (const x of [].concat(m.material)) { if (x.parametricRimColorFactor) { x.parametricRimColorFactor.setRGB(0.22, 0.27, 0.42); x.parametricRimFresnelPowerFactor = 4.5; x.parametricRimLiftFactor = 0.02; x.rimLightingMixFactor = 0.35; } } });
   const fill = new THREE.PointLight(0xffd2a0, DEM ? 2.2 : 1.2, 9, 1.3); k.scene.add(fill);
   const vien = new THREE.DirectionalLight(0x9ab4ff, DEM ? 1.4 : 0.8); k.scene.add(vien); k.scene.add(vien.target);
   k.capNhat.unshift(() => { const c = k.camera, r = V(1, 0, 0).applyQuaternion(c.quaternion), f = V(0, 0, -1).applyQuaternion(c.quaternion); fill.position.copy(c.position).addScaledVector(r, 0.9).add(V(0, 0.6, 0)).addScaledVector(f, 0.8);
