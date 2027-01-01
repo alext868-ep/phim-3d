@@ -71,3 +71,8 @@ Tóm tắt: `truyen/tom-tat-chuong-11-20.md` (…21-30, 31-40, 41-50). Nhân v�
 | 8 | Dị biến | 13–14 | Tôn trưởng lão đạp mây bảy màu tra · chạy bằng phù ánh trắng; về làng họ hàng tâng bốc; **nước bay lơ lửng lao vào châu** · châu 7 mây |
 | 9 | Sư phụ | 15–17 | Lưu quay ngoắt nịnh · **đấu trí tra hỏi hồ lô**, nhận đệ tử; cấm chế tím nghiền đá · linh khí "kiến bò" lần đầu |
 | 10 | Hồ lô | 18–20 | ký danh ghen · mèo vờn chuột, **trọc khí phá linh khí**, bị trục xuất · châu 9 mây; gặp Vương Trác ở đan phòng |
+| 11 | Đoạt Linh | 21–22 | khẩu chiến đan phòng, Vương Hạo dúi đan · uống sương bừa — **mạch máu nổi như sâu, tán công** · mây thứ mười hiện lúc VL ngủ |
+| 12 | Mười mây | 23–24 | đập bát vỡ · **mộng cảnh vô biên**, nhảy trong mộng → ngoài đời, **đèn dầu đo: gấp mười lần thời gian** · hồ lô mới lừa được mộng cảnh |
+| 13 | Ngưng khí | 25–26 | một năm trong hai tháng · **đột phá tầng một**; ba pháp thuật · **án mạng: dẫn lực giữ Lưu, Trương Hổ bổ rìu**, trao phù lạ, bỏ trốn |
+| 14 | Tạp Vụ Xứ | 27–28 | xoá dấu, khẩu quyết tầng hai thất bại · Trương sư huynh áo đen giao quản Tạp Vụ Xứ · **báo thù hài**, ký danh quỳ rạp |
+| 15 | Hắc Tâm Vương | 29–30 | đấu tố, chia việc, công khai đòi hối lộ · **tầng hai**, nhấc tảng đá · **tuyết dạt quanh người**; Vương Hạo hỏi mượn tiên phù |
