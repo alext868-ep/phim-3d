@@ -51,3 +51,13 @@ Nối tiếp `kich-ban/boi-canh-c1-10.md` (B01–B29 giữ mã). Mã mới từ 
 | B49 | hang tu luyện ở hậu sơn | hang nhỏ, **một giường đá**, trên vách **một tay nắm đá** — kéo thì **phiến đá lớn hạ xuống bịt cửa** (ầm ầm); tối, chỉ khe sáng quanh phiến đá | tối; mở cửa: nắng chói ùa vào | 18, 19 |
 | B17 (thêm) | Kiếm Linh Các — bên trong | trong nhà: **giá gỗ cắm hàng chục cổ kiếm** toả kiếm ý (ánh lam lạnh lăn tăn); **thanh thứ ba bên phải: "Cự Phú"** — tấm ván chữ nhật rộng hai bàn tay dài ba thước **mạ vàng chói**, chuôi khảm **hai viên kim cương to**, tua kiếm chỉ vàng, tấm thẻ gỗ đặt trên; thần thức bị giới hạn 3 trượng (vòng mờ quanh người) | trong nhà tối, kiếm phát sáng | 20 |
 | B50 | bầu trời Hằng Nhạc (đón Huyền Đạo Tông) | **thiên túc ngô công** dài ~100 trượng đạp mây đen, sấm chớp quanh; **rồng tím** (Tử Nhạc tiên kiếm) cuộn trên không; dưới là quảng trường B47 | ngày, mây đen theo rết | 20 |
+
+## Lô chương 41–50 (Tập 21–25)
+| Mã | Bối cảnh | Đồ vật chính | Giờ / ánh sáng | Tập |
+|---|---|---|---|---|
+| B47 (thêm) | quảng trường trước đại điện | **bậc thềm góc sân** (VL + Chu sư tỷ ngồi phơi nắng), hành lang cột có bóng râm, **con rết nằm im** phía sau quảng trường | ngày nắng → chiều vàng | 21 |
+| B42 (thêm) | đan phòng — **cửa hông** | cửa gỗ nhỏ bên trái, khe cửa hắt lửa lò; lối chạy ra sau núi | chạng vạng | 22 |
+| B51 | **khách phòng Huyền Đạo Tông** | sân nhỏ trước dãy phòng khách ngói xanh, đèn lồng treo, **bức vách** (bị bom nổ nứt mạng nhện, đen tro), bãi trống thử bom | đêm đèn lồng | 22, 23 |
+| B43 (thêm) | mộng cảnh — **trạng thái tối** | mọi vật phát sáng tắt, **bóng tối tuyệt đối**; chỉ viền lam mờ trên người VL + **quầng đỏ thẫm** (Tư Đồ Nam) trên cao; ảo ảnh lửa đỏ / đảo tu chân lơ lửng / tinh không | tối | 23, 24 |
+| B52 | **Thương Tùng phong** | **cầu đá vòm trăng khuyết** nối đỉnh chính giữa biển mây; tùng cổ thụ; **thạch đài** ~20×20 m cao ngang ngực; **tám khối bạch ngọc** cao ~6 m dựng vòng quanh đài, khắc chi chít cảnh tiền nhân đánh trận (khi sát ý bùng: khí trắng lạnh như đao + ảo giác trời đỏ chiến trường); khu đứng hai phái trái/phải | sáng sớm mây trắng → chưởng môn vén mây: nắng vàng | 24, 25 |
+| làng (hồi ức sepia) | bờ suối lật đá bắt rết, núi tuyết đốn gỗ, buồng nhà cũ đèn dầu (cha ốm), hiên nhà **trời mưa** (cha đau khớp) | | sepia | 22 |
