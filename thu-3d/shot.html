@@ -134,6 +134,7 @@ if (DEM || k.gio === 'chang-vang') {
   k.capNhat.unshift(() => { const c = k.camera, r = V(1, 0, 0).applyQuaternion(c.quaternion), f = V(0, 0, -1).applyQuaternion(c.quaternion); fill.position.copy(c.position).addScaledVector(r, 0.9).add(V(0, 0.6, 0)).addScaledVector(f, 0.8);
     vien.position.copy(c.position).addScaledVector(f, 12).add(V(0, 5, 0)).addScaledVector(r, -3); vien.target.position.copy(c.position).addScaledVector(f, 3); });
 }
+ctx.dangNoi = (id, t0) => { const t = ctx.tt ?? t0; return LINES.some(l => l.nv === id && t >= l.at && t < l.at + (l.dur || 0)); };
 ctx.mieng = (id, t0) => { const t = ctx.tt ?? t0;
   for (const l of LINES) if (l.nv === id && t >= l.at && t < l.at + (l.dur || 0)) { const e = l.env || []; return e[Math.floor((t - l.at) * FPS)] ?? 0.3; }
   return 0;

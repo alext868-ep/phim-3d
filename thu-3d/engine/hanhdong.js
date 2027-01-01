@@ -242,6 +242,7 @@ export const HD = {
 };
 
 // ---------- đánh giá một nhân vật tại thời điểm t ----------
+const LINE_ON = (ctx, id, t) => !!(ctx.dangNoi && ctx.dangNoi(id, t));
 export function tuThe(nv, d, t, ctx) {
   const list = d.hd || [{ hd: 'dung' }];
   let i = 0; for (let k = 0; k < list.length; k++) if ((list[k].t0 ?? 0) <= t) i = k;
@@ -276,6 +277,14 @@ export function tuThe(nv, d, t, ctx) {
   if (d.bieucam_co) Object.assign(ex, d.bieucam_co);
   // nhép miệng
   const m = ctx.mieng?.(nv.id, t) || 0;
+  if (!d.khong_dien) {
+    const sd = hash(nv.ma.length, 13) * 6;
+    if (m > 0 || (ctx.mieng && LINE_ON(ctx, nv.id, t))) { // đang nói cả câu (kể cả khoảng lặng giữa câu)
+      p.head[0] += 0.045 * Math.sin(t * 4.3 + sd) + 0.03 * Math.sin(t * 1.7); p.spine[1] = (p.spine[1] || 0) + 0.05 * Math.sin(t * 0.9 + sd); p.head[2] = (p.head[2] || 0) + 0.04 * Math.sin(t * 0.7 + sd);
+      const cur = (d.hd || [])[0] || {}; const tay = cur.tay; const dung = ['dung', 'nhin-xa', undefined].includes(cur.hd) && (!tay || tay === 'buong');
+      if (dung && p.handR && !p.handR.isWorld) { const g = sm(clamp((Math.sin(t * 1.1 + sd) - 0.2) / 0.5)); p.handR = p.handR.clone().lerp(V(-0.2, 1.02, 0.3), g * 0.85); p.elbowR = V(-0.7, -0.5, 0.1); if (g > 0.3) p.fingR = 'palm'; }
+    } else { const look = giaTri(d.nhin, t); if (typeof look === 'string' && look.startsWith('nv:')) { const id = look.split(':')[1]; if (ctx.mieng && LINE_ON(ctx, id, t)) p.head[0] += 0.07 * Math.max(0, Math.sin(t * 1.9 + sd)) ** 3; } }
+  }
   if (m > 0) { const vw = Math.sin(t * 24 * 1.7 + nv.ma.length) * 0.5 + 0.5; ex.aa = Math.max(ex.aa || 0, clamp(m * 1.1 * (0.55 + 0.45 * vw))); ex.oh = Math.max(ex.oh || 0, clamp(m * 0.5 * (1 - vw))); ex.ih = Math.max(ex.ih || 0, clamp(m * 0.3 * vw)); }
   for (const [tg, q] of (d.gat || [])) { const x = (t - tg) / 0.4; if (x > 0 && x < 1) p.head[0] += q * Math.sin(Math.PI * x); }
   // chớp mắt tự nhiên

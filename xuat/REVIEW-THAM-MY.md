@@ -22,6 +22,11 @@ Tiêu chí: **1** bối cảnh chiều sâu · **2** ánh sáng · **3** đạo 
 5. **Đáy vực (T6 s14–s29) + sân Kiếm Linh Các (T3 s28–s41)** — đá là hình nón trơn trên nền nâu đặc; sân đất trống trơn. → Đáy vực: đá lồi lõm phủ rêu, đất phủ lá mục, 60 bụi dương xỉ, khúc gỗ đổ; vách vực vân đá. Sân Kiếm Linh Các: đá rêu quanh sân, lối lát đá dẫn tới cửa, hai hàng rào.
 Thêm: T5 s02 hổ rình nên quay góc nghiêng qua bụi (mặt thẳng mẫu sói-hổ trông như chó) — máy chủ đã ghi trong `_loi.py`, nhưng lớp `_mac.py` của Mac chạy sau đang đặt máy gần chính diện → **Mac xem lại, ưu tiên góc nghiêng**.
 
+## Đã làm thêm (02/01/2027, máy chủ)
+- Bãi khảo hạch: 2 lều vải có bàn, 2 giá binh khí, ghế dài chờ, cây tán tròn xen thông (hết "công viên thông").
+- Phòng (trong-nha, mọi tập): ván ốp chân tường, tranh chữ 道心恒, kệ chum, giá treo áo, rương, chiếu.
+- Diễn (mọi tập): người đang nói tự gật nhẹ, đảo người, tay phải cử chỉ theo nhịp (khi đứng buông tay); người nghe đang nhìn người nói thỉnh thoảng gật.
+
 ## Việc còn lại (chưa dưới 3, làm khi có thời gian)
 - T2/T4 bãi khảo hạch: thông + cờ lặp lại — thêm lều, giá binh khí, thí sinh ngồi chờ.
 - T6 phòng ký danh (s51–s56): tường trơn — thêm kệ, giá treo áo, chum nước.
