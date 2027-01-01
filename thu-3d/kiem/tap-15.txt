@@ -59,3 +59,4 @@ s57: máy quay nằm trong khối (2.5,-2.3)…(2.7,2.3) t=4.0
 s57: khung trống (không thấy nhân vật nào) t=4.5 — đang có thoại
 s57: khung trống (không thấy nhân vật nào) t=5.0
 s58: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s03: qc10 chìm 0.24m → bù; qc11 chìm 0.24m → bù

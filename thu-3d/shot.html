@@ -199,6 +199,24 @@ const sangMat = () => {
 // ---- kiểm tra tự động khi render (in 'KIEM …', dung_tap.mjs gom vào kiem/tap-NN.txt) ----
 const CANH = []; const daCanh = new Set(); const canh = (m) => { if (daCanh.has(m)) return; daCanh.add(m); CANH.push(m); console.warn('KIEM ' + S.ma + ': ' + m); };
 const rayK = new THREE.Raycaster(); const khoiLon = KT.nen.concat([]); k.scene.traverse(o => { if (o.isMesh && !o.isSkinnedMesh && o.geometry?.type === 'BoxGeometry') { const bb = new THREE.Box3().setFromObject(o); const sz = bb.getSize(V()); if (sz.y > 1.5 && (sz.x > 1.5 || sz.z > 1.5)) khoiLon.push(o); } });
+// máy quay kiểu điện ảnh (ots, can, hai-nguoi…) rơi ra sau vách: thử đổi sang bên kia trục, vẫn chắn thì kéo máy về phía người và mở góc cho cỡ hình giữ nguyên
+const thongDen = (c) => { // tỉ lệ đoạn thông từ mặt chủ thể tới máy (1 = không vướng)
+  const nv = ctx.nv[c.nv]; if (!nv) return 1; const q = nv.diem('dau'); const d = k.camera.position.clone().sub(q); const L = d.length(); if (L < 0.2) return 1;
+  rayK.set(q, d.normalize()); rayK.far = L + 0.1; const h = rayK.intersectObjects(khoiLon.filter(o => { for (let x = o; x; x = x.parent) if (!x.visible) return false; return true; }), false).find(x => x.distance > 0.05);
+  return h ? Math.max(0.12, (h.distance - 0.12) / L) : 1;
+};
+const benVach = {};
+const neVach = (i, t) => {
+  const c = (S.may || [])[i]; if (!c || !c.kieu || c.kieu === 'duong' || c.xuyen_vach) return; const cam = k.camera;
+  const thu = (ben) => { const M = S.may.slice(); M[i] = { ...c, ben }; datMay(cam, M, t, ctx, DAI); return thongDen(c); };
+  const b0 = c.ben ?? 1;
+  if (benVach[i] === undefined) { const r0 = thongDen(c); let b = b0; if (r0 < 1 && c.doi) { const r1 = thu(-b0); b = r1 > r0 + 0.05 ? -b0 : b0; } benVach[i] = b; thu(b); }
+  else if (benVach[i] !== b0) thu(benVach[i]);
+  const r = thongDen(c); if (r >= 1) return;
+  const q = ctx.nv[c.nv].diem('dau'); cam.position.lerpVectors(q, cam.position.clone(), r);
+  cam.fov = Math.min(62, 2 * Math.atan(Math.tan(cam.fov * Math.PI / 360) / r) * 180 / Math.PI); if (cam.userData.dof) cam.userData.dof.tieu *= r;
+  cam.updateProjectionMatrix(); cam.updateMatrixWorld(true);
+};
 const kiemKhung = (tt, t) => {
   const cam = k.camera; cam.updateMatrixWorld(true); const fr = new THREE.Frustum().setFromProjectionMatrix(new THREE.Matrix4().multiplyMatrices(cam.projectionMatrix, cam.matrixWorldInverse));
   // máy quay nằm trong khối đặc (tường, nhà)?
@@ -245,6 +263,7 @@ window.renderFrame = (frame) => {
     if (d.tay_sung) { const sc = giaTri(d.tay_sung, t) ?? 1; for (const b of ['rightHand', 'rightLowerArm']) nv.vrm.humanoid.getRawBoneNode(b)?.scale.setScalar(b === 'rightHand' ? sc : 1 + (sc - 1) * 0.3); }
   }
   const cam = datMay(k.camera, S.may || [{ t: 0, vi: [0, 1.6, 6], nhin: [0, 1, 0] }], t, ctx, DAI);
+  neVach(cam, t);
   const cut = cam !== lastShot; lastShot = cam; TC(cam, k.camera);
   // chống tay che mặt (lỗi lặp nhiều nhất khi viết shot): bàn tay nằm trước mặt trên màn hình, gần máy hơn mặt → hạ tay xuống trước ngực/ sang bên
   if (S.chong_che !== false) { const TAYCO = new Set(['lau-mat', 'tay-cam', 'vuot-rau', 'gai-dau', 'tay-nai']);
