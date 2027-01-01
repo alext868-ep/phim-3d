@@ -41,5 +41,6 @@ Thêm: T5 s02 hổ rình nên quay góc nghiêng qua bụi (mặt thẳng mẫu 
 | 04 Thế lợi | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 4 | Đạt. Cảnh đêm hơi tối nhưng đọc rõ mặt. |
 | 05 Hạt châu đá | 4 | 3 | 4 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt. Đỉnh núi có biển mây; xe đêm có khung cửa + hàng cây lùi; hang đá rõ khối. |
 | 06 Nhập môn | 4 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 4 | Đạt. Vách vực có vân đá, phòng có cửa mở ra sân, khối tinh thiết làm lại. |
+| 07 Tiên phù | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 4 | Đạt sau 2 vòng. Sửa hơn 20 cảnh máy nằm trong nhà/tảng đá, thùng chìm đất, đầu bị cắt; Tôn Đại Trụ + bạch y đang là bản tạm. |
 
 (Mac chấm 02/01/2027 trên nháp 480p; mọi mục ≥ 3 → cho render 1080p.)
