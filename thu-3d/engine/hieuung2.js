@@ -1,6 +1,6 @@
 // Hiệu ứng tiên thuật chương 11–20: thổ nạp (hai làn khí trắng cuộn như rồng), mây lành bảy màu dưới chân, phù dán chân loé trắng,
 // cấm chế (vòm tím loé, đá nát thành bụi), châu hút nước (giọt nước bay lơ lửng rồi hoá đốm sáng lao vào châu), sương giá phủ người, thần thức quét.
-import { THREE, V, V3, clamp, lerp, hash, toon, deg } from './core.js';
+import { THREE, V, V3, clamp, lerp, hash, toon, deg, canvasTex } from './core.js';
 const trong = (t, o) => t >= (o.tu ?? 0) && t <= (o.den ?? 1e9);
 const mau7 = [[1, 0.35, 0.35], [1, 0.65, 0.3], [1, 0.95, 0.4], [0.45, 1, 0.5], [0.4, 0.85, 1], [0.5, 0.5, 1], [0.85, 0.5, 1]];
 
@@ -418,20 +418,28 @@ export function thuyMac(k, ctx, o) {
 
 // ===== chương 51: mãng xà đen của Chu Bằng =====
 // rắn đen vọt ra từ tay áo o.nv (o.tu), gặp gió lớn dần (o.lon: giây phình to), cuộn quanh tâm o.tam bán kính o.r, đầu khổng lồ cúi xuống nhìn o.dich; o.hut [t0,t1]: hít — dòng xoáy chỉ quanh o.dich
-export function mangXa(k, ctx, o) {
-  const N = 70, g = new THREE.Group(); k.scene.add(g); const vay = new THREE.MeshStandardMaterial({ color: 0x0c0c10, metalness: 0.55, roughness: 0.28 }); const DOT = [];
-  for (let i = 0; i < N; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(1, 14, 10), vay); m.castShadow = true; g.add(m); DOT.push(m); }
-  const mat = []; for (const sd of [-1, 1]) { const e = new THREE.Mesh(new THREE.SphereGeometry(0.2, 10, 8), new THREE.MeshBasicMaterial({ color: 0xd8f040 })); g.add(e); mat.push([e, sd]); }
-  const C = V3(o.tam || [0, 0, 0]), R = o.r ?? 7, H = o.cao ?? 14;
+export function mangXa(k, ctx, o) { // mãng xà đen: thân ống liền có vảy, bụng xám, đầu dẹt + hàm + mắt sáng khe dọc + lưỡi chẻ
+  const N = 96, VG = 14, g = new THREE.Group(); k.scene.add(g);
+  const vay = canvasTex(256, 256, (c, w, h) => { c.fillStyle = '#15151b'; c.fillRect(0, 0, w, h); for (let y = 0; y < 9; y++) for (let x = -1; x < 9; x++) { const X = x * 32 + (y % 2) * 16, Y = y * 32; c.beginPath(); c.moveTo(X + 16, Y - 2); c.quadraticCurveTo(X + 33, Y + 14, X + 16, Y + 34); c.quadraticCurveTo(X - 1, Y + 14, X + 16, Y - 2); c.fillStyle = (x * 7 + y * 3) % 5 ? '#262833' : '#33303f'; c.fill(); c.strokeStyle = '#08080b'; c.lineWidth = 3; c.stroke(); c.beginPath(); c.moveTo(X + 11, Y + 8); c.quadraticCurveTo(X + 7, Y + 14, X + 12, Y + 22); c.strokeStyle = 'rgba(150,160,200,0.45)'; c.lineWidth = 2; c.stroke(); } }, [3, 46]);
+  const mv = new THREE.MeshStandardMaterial({ map: vay, metalness: 0.25, roughness: 0.42 }), md = new THREE.MeshStandardMaterial({ color: 0x1b1c24, metalness: 0.25, roughness: 0.4 }), mb = new THREE.MeshStandardMaterial({ color: 0x5a5560, roughness: 0.7 }), mm = new THREE.MeshBasicMaterial({ color: 0xe8d23a }), ml = new THREE.MeshBasicMaterial({ color: 0x050505 }), mo = new THREE.MeshBasicMaterial({ color: 0xa01c24 }), mr = new THREE.MeshStandardMaterial({ color: 0xe9e2cf, roughness: 0.5 });
+  const geo = new THREE.BufferGeometry(), pos = new Float32Array(N * (VG + 1) * 3), uv = [], id = []; for (let i = 0; i < N; i++) for (let q = 0; q <= VG; q++) { uv.push(q / VG, i / (N - 1)); if (i < N - 1 && q < VG) { const a = i * (VG + 1) + q; id.push(a, a + 1, a + VG + 1, a + 1, a + VG + 2, a + VG + 1); } }
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3)); geo.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); geo.setIndex(id); mv.side = THREE.DoubleSide; const than = new THREE.Mesh(geo, mv); than.frustumCulled = false; than.castShadow = true; g.add(than);
+  const dauR = new THREE.Group(); g.add(dauR); const bo = (ge, mt, p, s, r, cha = dauR) => { const m = new THREE.Mesh(ge, mt); m.position.set(...p); m.scale.set(...s); if (r) m.rotation.set(...r); m.castShadow = true; cha.add(m); return m; }; const cau = new THREE.SphereGeometry(1, 22, 16); // đầu nhìn về +z, đơn vị = bán kính thân
+  bo(cau, md, [0, 0.18, 0.35], [1.25, 0.72, 1.35]); bo(cau, md, [0, 0.1, 1.45], [0.85, 0.5, 1.15]); const ham = new THREE.Group(); ham.position.set(0, -0.15, 0.1); dauR.add(ham); bo(cau, mb, [0, -0.16, 1.05], [0.82, 0.24, 1.35], null, ham); bo(cau, mo, [0, 0.0, 1.1], [0.66, 0.14, 1.15], null, ham);
+  for (const sd of [-1, 1]) { bo(cau, mm, [sd * 0.82, 0.48, 1.02], [0.16, 0.23, 0.27], [0, sd * 0.5, 0]); bo(cau, ml, [sd * 0.93, 0.49, 1.1], [0.07, 0.2, 0.06], [0, sd * 0.5, 0]); bo(cau, md, [sd * 0.78, 0.72, 0.95], [0.26, 0.13, 0.5], [0.25, 0, -sd * 0.35]); bo(new THREE.ConeGeometry(0.09, 0.62, 8), mr, [sd * 0.42, -0.3, 2.05], [1, 1, 1], [Math.PI, 0, 0]); bo(cau, ml, [sd * 0.24, 0.32, 2.5], [0.07, 0.05, 0.07]); }
+  const luoi = new THREE.Group(); ham.add(luoi); bo(new THREE.BoxGeometry(0.09, 0.03, 1.3), mo, [0, 0.12, 2.6], [1, 1, 1], null, luoi); for (const sd of [-1, 1]) bo(new THREE.BoxGeometry(0.05, 0.03, 0.5), mo, [sd * 0.1, 0.12, 3.42], [1, 1, 1], [0, sd * 0.4, 0], luoi);
+  const C = V3(o.tam || [0, 0, 0]), R = o.r ?? 7, H = o.cao ?? 14, TR = V(0, 1, 0);
   k.capNhat.push(t => { const d = t - (o.tu ?? 0); g.visible = d >= 0 && t <= (o.den ?? 1e9); if (!g.visible) return; const nv = ctx.nv[o.nv]; const goc = nv ? nv.diem('tayP') : C.clone().add(V(0, 1.2, 0));
-    const lon = clamp((d - 0.4) / (o.lon ?? 2.4), 0, 1), day = 0.06 + lon * 1.5; const D = typeof o.dich === 'string' ? ctx.nv[o.dich]?.diem('dau') : o.dich && V3(o.dich);
-    let dau = null, huong = null;
-    for (let i = 0; i < N; i++) { const u = i / (N - 1); // 0 = đầu, 1 = đuôi
-      const a = u * 9 + t * 0.15, r = R * lon * (0.35 + 0.65 * u) + 0.2, y = H * lon * (1 - u) * 0.9 + 0.5;
-      const xa = C.clone().add(V(Math.cos(a) * r, y, Math.sin(a) * r)); const gan = goc.clone().add(V(Math.cos(u * 12 + t * 3) * 0.2 * u, -u * 0.3, Math.sin(u * 12) * 0.2 * u)).addScaledVector(V(1, 0, 0), u * 1.2 * (1 - lon));
-      const p = gan.lerp(xa, lon); if (i === 0 && D && lon > 0.5) p.lerp(D.clone().add(V(0, 3 * lon, -2.5 * lon)), (lon - 0.5) * 0.8);
-      const rr = day * (i === 0 ? 1.5 : 1.15 - u * 0.9); DOT[i].position.copy(p); DOT[i].scale.set(rr, rr * 0.85, rr * (i === 0 ? 1.6 : 1)); if (i === 0) dau = p; if (i === 1) huong = dau.clone().sub(p).normalize(); }
-    DOT[0].lookAt(dau.clone().add(huong)); const ng = V(-huong.z, 0, huong.x).normalize();
-    for (const [e, sd] of mat) { e.position.copy(dau).addScaledVector(ng, sd * day * 0.7).addScaledVector(huong, day * 0.8).add(V(0, day * 0.5, 0)); e.scale.setScalar(Math.max(0.3, day)); }
+    const lon = ((x) => x * x * (3 - 2 * x))(clamp((d - 0.4) / (o.lon ?? 2.4), 0, 1)), moc = clamp(d / 0.8, 0, 1), day = 0.045 + lon * 0.85; const D = typeof o.dich === 'string' ? ctx.nv[o.dich]?.diem('dau') : o.dich && V3(o.dich);
+    const hn = nv ? V(Math.sin(nv.goc ?? 0), 0, Math.cos(nv.goc ?? 0)) : V(1, 0, 0); // hướng trườn ra khi còn nhỏ
+    const P = []; for (let i = 0; i < N; i++) { const u = i / (N - 1); const a = u * 9 + t * 0.15, r = R * (0.35 + 0.65 * u);
+      const xa = C.clone().add(V(Math.cos(a) * r, H * (1 - u) * 0.9 + 0.5 + Math.sin(t * 1.3 + u * 7) * 0.25, Math.sin(a) * r)); const s = (1 - u) * 1.5 * moc; // trườn từ tay áo: u=1 ở tay, u=0 là đầu
+      const gan = goc.clone().addScaledVector(hn, s * 0.75).add(V(0, Math.sin(s * 2.2) * 0.22 + s * 0.12, 0)).add(V(hn.z, 0, -hn.x).multiplyScalar(Math.sin(s * 5 - t * 5) * 0.13 * s));
+      const p = gan.lerp(xa, lon); if (D && lon > 0.5 && u < 0.3) { const w = (1 - u / 0.3); p.lerp(D.clone().add(V(-0.6 * (1 - w), 2.3 + 3 * (1 - w), -2.0 - 4 * (1 - w))), w * w * (3 - 2 * w) * (lon - 0.5) * 2); } P.push(p); }
+    const T = V(), A = V(), B = V(); for (let i = 0; i < N; i++) { const u = i / (N - 1); T.copy(P[Math.max(0, i - 1)]).sub(P[Math.min(N - 1, i + 1)]).normalize(); A.crossVectors(TR, T); if (A.lengthSq() < 1e-4) A.set(1, 0, 0); A.normalize(); B.crossVectors(T, A); const rr = day * (u < 0.06 ? 0.72 + u * 3 : u < 0.35 ? 0.9 + (u - 0.06) * 0.6 : Math.max(0.03, 1.08 * (1 - Math.pow((u - 0.35) / 0.65, 2))));
+      for (let q = 0; q <= VG; q++) { const f = q / VG * 6.28318, ca = Math.cos(f) * rr, sa = Math.sin(f) * rr * 0.88, n = (i * (VG + 1) + q) * 3; pos[n] = P[i].x + A.x * ca + B.x * sa; pos[n + 1] = P[i].y + A.y * ca + B.y * sa; pos[n + 2] = P[i].z + A.z * ca + B.z * sa; } }
+    geo.attributes.position.needsUpdate = true; geo.computeVertexNormals();
+    const dau = P[0], huong = P[0].clone().sub(P[2]).normalize(); if (D && lon > 0.5) huong.lerp(D.clone().sub(dau).normalize(), 0.85).normalize(); dauR.position.copy(dau); dauR.scale.setScalar(day); dauR.lookAt(dau.clone().add(huong));
+    const ha = o.hut && t >= o.hut[0] && t <= o.hut[1] ? 0.75 : 0.22 + 0.12 * Math.sin(t * 2.3); ham.rotation.x = ha; luoi.visible = (t * 1.1) % 1 < 0.45; luoi.rotation.x = Math.sin(t * 30) * 0.06 - ha * 0.4;
     if (o.hut && D && t >= o.hut[0] && t <= o.hut[1]) for (let i = 0; i < 80; i++) { const ph = (t * 1.6 + hash(i, 1)) % 1; const a = hash(i, 2) * 6.283 + ph * 8; const r = 1.2 * (1 - ph); const p = D.clone().add(V(Math.cos(a) * r, (hash(i, 3) - 0.5) * 1.6 * (1 - ph), Math.sin(a) * r)).lerp(dau, ph * ph); k.DUST.emit(p, 0.15, [0.15, 0.15, 0.2], 0.55 * (1 - ph)); } });
 }
