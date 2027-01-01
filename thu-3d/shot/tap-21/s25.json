@@ -1,0 +1,100 @@
+{
+ "dai": 5.0,
+ "boicanh": "chinh-vien",
+ "gio": "trua",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    2.6,
+    2.6
+   ],
+   "n": 24,
+   "r": 2.2,
+   "dx": 1.0,
+   "dz": 1.0,
+   "huong": -100
+  }
+ ],
+ "quan_chung": 8,
+ "quan_chung_mau": [
+  [
+   0.5,
+   0.2,
+   0.62
+  ],
+  [
+   0.45,
+   0.18,
+   0.55
+  ]
+ ],
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac-21t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      0.6
+     ],
+     "huong": 40,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:lp"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  },
+  "lp": {
+   "ma": "nam-thuy-linh-can",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      1.6
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "vt",
+   "lp"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "vt",
+   "text": "Các vị sư huynh sư tỷ Huyền Đạo Tông vừa nói con rết nghìn chân thích ăn thú sống — mấy ngày các vị ở Hằng Nhạc, việc cho nó ăn cứ giao cho chúng tôi. Tôi có một sư đệ rất hợp với việc này.",
+   "to": 1.1,
+   "at": 0.3,
+   "nv": "vt"
+  }
+ ],
+ "ma": "s25"
+}

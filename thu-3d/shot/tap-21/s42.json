@@ -1,0 +1,111 @@
+{
+ "dai": 3.0,
+ "boicanh": "chinh-vien",
+ "gio": "trua",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "suong-gia",
+   "nv": "vl",
+   "tu": 0,
+   "den": 1.4
+  },
+  {
+   "loai": "soi-khi",
+   "nv": "vl",
+   "tu": 1.2,
+   "soi": 99,
+   "den": 2.4
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    -2.5,
+    1.4,
+    0.4
+   ],
+   "tu": 1.6
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.5,
+      0.4
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     0.2,
+     {
+      "sad": 0.4
+     }
+    ],
+    [
+     1.8,
+     {
+      "relaxed": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "ma": "s42"
+}

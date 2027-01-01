@@ -1,0 +1,113 @@
+{
+ "dai": 4.0,
+ "boicanh": "nha-vuong",
+ "gio": "chieu",
+ "nv": {
+  "ba": {
+   "ma": "dan-lang-2",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -1.0,
+      0.35,
+      0.6
+     ],
+     "huong": 90,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.05,
+       0.6,
+       0.4
+      ],
+      "handL": [
+       0.05,
+       0.6,
+       0.4
+      ],
+      "spine": [
+       0.4,
+       0,
+       0
+      ]
+     },
+     "dao": {
+      "handR": [
+       0,
+       0.08,
+       0,
+       2
+      ]
+     }
+    }
+   ],
+   "tam": {
+    "cloth": [
+     0.4,
+     0.38,
+     0.35
+    ],
+    "hair": [
+     0.85,
+     0.85,
+     0.85
+    ]
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    -1.0,
+    0,
+    0.6
+   ],
+   "cao": 0.35,
+   "huong": 90
+  },
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    -0.5,
+    0.0,
+    0.6
+   ],
+   "co": 2.0
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.6,
+    1.0,
+    1.6
+   ],
+   "nhin": [
+    -0.7,
+    0.5,
+    0.6
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.6) brightness(1.02)",
+  "vignette": 0.35,
+  "fade_vao": 0.25,
+  "fade_ra": 0.25
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Phải rồi — ở làng có một bài thuốc dân gian người già truyền lại: nấu mấy vị thảo dược, vo thành viên, cho rết ăn — rết sẽ nhả độc ra.",
+   "nghi": true,
+   "at": 0.2,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s11"
+}

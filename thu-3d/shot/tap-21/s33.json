@@ -1,0 +1,106 @@
+{
+ "dai": 4.6,
+ "boicanh": "chinh-vien",
+ "gio": "trua",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -3.5,
+    0.5
+   ],
+   "n": 30,
+   "r": 2.6,
+   "dx": 1.0,
+   "dz": 1.3,
+   "huong": 60
+  }
+ ],
+ "quan_chung": 8,
+ "quan_chung_mau": [
+  [
+   0.1,
+   0.1,
+   0.12
+  ],
+  [
+   0.95,
+   0.95,
+   0.97
+  ],
+  [
+   0.75,
+   0.18,
+   0.14
+  ]
+ ],
+ "nv": {
+  "d1": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.4,
+      -0.2
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.8
+   }
+  },
+  "d2": {
+   "ma": "tu-y-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.8,
+      0.4
+     ],
+     "huong": 200,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "d1",
+   "d2"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "thoai": [
+  {
+   "vai": "kd",
+   "text": "Ta còn đang nghĩ Vương Trác nói ai — quả nhiên là Vương Lâm!",
+   "at": 0.2,
+   "nv": "d1"
+  },
+  {
+   "vai": "kd2",
+   "text": "Việc này hợp với hắn thật — với thiên tư ấy, tu luyện đúng là phí thời gian!",
+   "nv": "d2"
+  }
+ ],
+ "ma": "s33"
+}

@@ -1,0 +1,66 @@
+{
+ "dai": 3.6,
+ "boicanh": "chinh-vien",
+ "gio": "trua",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac-21t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      0.6
+     ],
+     "huong": -100,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  },
+  "lp": {
+   "ma": "nam-thuy-linh-can",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      1.6
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "vt",
+   "lp"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "thoai": [
+  {
+   "vai": "vt",
+   "text": "Không sao đâu, Liễu sư huynh. Người tu tiên há vì nguy hiểm mà chùn bước? Các vị là khách quý — việc tạp dịch, tự nhiên chúng tôi phải lo.",
+   "at": 0.2,
+   "nv": "vt"
+  }
+ ],
+ "ma": "s27"
+}

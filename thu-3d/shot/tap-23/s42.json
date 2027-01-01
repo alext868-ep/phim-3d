@@ -1,0 +1,71 @@
+{
+ "dai": 6.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "hat-chau-so",
+   "vi": [
+    0,
+    2.2,
+    -3
+   ],
+   "co": 5
+  },
+  {
+   "loai": "ngu-hanh",
+   "vi": [
+    0,
+    2.2,
+    -3
+   ],
+   "r": 1.4,
+   "tu": 0.4
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.8,
+    1.6,
+    1.6
+   ],
+   "nhin": [
+    0,
+    2.0,
+    -3
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Ta nghiên cứu bao năm — có chút lĩnh ngộ: hạt châu này phải nhận chủ mới hiện ra tác dụng — phải đủ ngũ hành: kim, mộc, thuỷ, hoả, thổ.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s42"
+}

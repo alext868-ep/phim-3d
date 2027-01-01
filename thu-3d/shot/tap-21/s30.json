@@ -1,0 +1,71 @@
+{
+ "dai": 2.6,
+ "boicanh": "chinh-vien",
+ "gio": "trua",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "lp": {
+   "ma": "nam-thuy-linh-can",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      1.6
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam": [
+    [
+     0.3,
+     {
+      "surprised": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "lp",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "lp",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Đã vậy… phiền các sư huynh Hằng Nhạc.",
+   "at": 0.8,
+   "nv": "lp"
+  }
+ ],
+ "ma": "s30"
+}

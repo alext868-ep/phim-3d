@@ -1,0 +1,120 @@
+{
+ "dai": 3.0,
+ "boicanh": "hnp-khu",
+ "gio": "dem",
+ "bc": {
+  "nhaNam": false
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    10.0,
+    0.9
+   ],
+   "n": 40,
+   "r": 2.6,
+   "dx": 1.3,
+   "dz": 0.9,
+   "huong": 0
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    7.5,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    10.9,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    14.3,
+    2.3,
+    -2.2
+   ]
+  }
+ ],
+ "quan_chung": 10,
+ "quan_chung_mau": [
+  [
+   0.1,
+   0.1,
+   0.12
+  ],
+  [
+   0.95,
+   0.95,
+   0.97
+  ],
+  [
+   0.75,
+   0.18,
+   0.14
+  ],
+  [
+   0.5,
+   0.2,
+   0.62
+  ]
+ ],
+ "nv": {
+  "nd": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      8.8,
+      2.2
+     ],
+     "huong": 150,
+     "tay": "khoanh"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.4,
+    "happy": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "nd",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "nd",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "kd",
+   "text": "Chẳng qua một thanh sắt thường pha thêm ít toái linh kim — thế mà đem ra bán! Huyền Đạo Tông cũng chỉ đến thế!",
+   "at": 0.2,
+   "nv": "nd"
+  }
+ ],
+ "ma": "s29"
+}

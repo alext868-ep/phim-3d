@@ -1,0 +1,76 @@
+{
+ "dai": 5.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "to-linh-khi",
+   "nv": "vl",
+   "tu": 0,
+   "den": 5,
+   "tu_vung": [
+    -5,
+    5,
+    -5,
+    5
+   ],
+   "mau": [
+    1,
+    0.35,
+    0.2
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 1.5,
+    "cao": 0.2
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 36
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Không thì với cái thiên tư của ngươi — ba mươi năm cũng đừng mong tới được mức này.",
+   "at": 0.2
+  },
+  {
+   "vai": "vl",
+   "text": "Những đốm sáng… là hắn.",
+   "nghi": true,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s37"
+}

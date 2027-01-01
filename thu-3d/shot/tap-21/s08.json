@@ -1,0 +1,77 @@
+{
+ "dai": 4.6,
+ "boicanh": "chinh-vien",
+ "gio": "trua",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "dh": {
+   "ma": "dao-hu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.2,
+      -3.2
+     ],
+     "huong": 150,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ]
+   ]
+  },
+  "vt": {
+   "ma": "vuong-trac-21t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      -1.0
+     ],
+     "huong": -30,
+     "tay": "om-quyen"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "dh",
+   "vt"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "gia",
+   "text": "Vương Trác — đệ tử Huyền Đạo Tông giao cho ngươi tiếp đãi. Có sai sót — vi sư không tha!",
+   "at": 0.2,
+   "nv": "dh"
+  },
+  {
+   "vai": "vt",
+   "text": "Sư phụ yên tâm — các sư huynh sư tỷ Huyền Đạo Tông, đệ tử nhất định tiếp đãi chu đáo.",
+   "nv": "vt"
+  }
+ ],
+ "ma": "s08"
+}

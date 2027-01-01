@@ -1,0 +1,72 @@
+{
+ "dai": 2.6,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    5,
+    -6
+   ],
+   "r": 3,
+   "tu": -5
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3,
+    "sad": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Tiền bối, vãn bối…",
+   "at": 0.6,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s27"
+}

@@ -1,0 +1,334 @@
+{
+ "dai": 3.4,
+ "boicanh": "hnp-khu",
+ "gio": "dem",
+ "bc": {
+  "nhaNam": false
+ },
+ "hu": [
+  {
+   "loai": "den-long",
+   "vi": [
+    7.5,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    10.9,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    14.3,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    9.6,
+    0,
+    0.0
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    9.719999999999999,
+    0,
+    0.0
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    9.84,
+    0,
+    0.0
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    9.959999999999999,
+    0,
+    0.0
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    10.08,
+    0,
+    0.0
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    10.2,
+    0,
+    0.0
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    10.32,
+    0,
+    0.0
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    10.44,
+    0,
+    0.0
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    9.6,
+    0,
+    0.13
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    9.719999999999999,
+    0,
+    0.13
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    9.84,
+    0,
+    0.13
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    9.959999999999999,
+    0,
+    0.13
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    10.08,
+    0,
+    0.13
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    10.2,
+    0,
+    0.13
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    10.32,
+    0,
+    0.13
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    10.44,
+    0,
+    0.13
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    9.6,
+    0,
+    0.26
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    9.719999999999999,
+    0,
+    0.26
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    9.84,
+    0,
+    0.26
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    9.959999999999999,
+    0,
+    0.26
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    10.08,
+    0,
+    0.26
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    10.2,
+    0,
+    0.26
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    10.32,
+    0,
+    0.26
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    10.44,
+    0,
+    0.26
+   ]
+  }
+ ],
+ "nv": {
+  "th2": {
+   "ma": "ton-hao",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      9.4,
+      1.4
+     ],
+     "huong": 120,
+     "p": {
+      "handR": [
+       -0.05,
+       1.1,
+       0.3
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "bom-den",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:th2:tayP"
+    ]
+   ]
+  },
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.0,
+      0.6
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "th2",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "th2",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Ngươi mà nhìn ra? Trừ trưởng lão trong tông — đến đại sư huynh cũng không thấy được bí mật bên trong!",
+   "nghi": true,
+   "at": 0.6,
+   "nv": "ls"
+  }
+ ],
+ "ma": "s47"
+}

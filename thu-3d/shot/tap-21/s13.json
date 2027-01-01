@@ -1,0 +1,111 @@
+{
+ "dai": 2.6,
+ "boicanh": "chinh-vien",
+ "gio": "trua",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    -4.6,
+    0,
+    3.4
+   ],
+   "cao": 0.35,
+   "huong": 30
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    -3.8999999999999995,
+    0,
+    3.6
+   ],
+   "cao": 0.35,
+   "huong": 40
+  },
+  {
+   "loai": "vat",
+   "ten": "cu-phu",
+   "vi": [
+    -5.1,
+    0,
+    3.6
+   ],
+   "rot": [
+    0,
+    0.6,
+    0.15
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -4.6,
+      0.35,
+      3.4
+     ],
+     "huong": 30,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:chu"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  },
+  "chu": {
+   "ma": "chu-su-ty",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -3.8999999999999995,
+      0.35,
+      3.6
+     ],
+     "huong": 40,
+     "tay": "dui"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "vl",
+   "chu"
+  ],
+  "mo": "hai-nguoi",
+  "ong": 42
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Sư tỷ quá lời. Ta thấy đa số đều chuyên tâm tu luyện cả.",
+   "at": 0.2,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s13"
+}

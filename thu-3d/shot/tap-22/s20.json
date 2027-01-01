@@ -1,0 +1,96 @@
+{
+ "dai": 2.6,
+ "boicanh": "chinh-vien",
+ "gio": "chang-vang",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.2,
+      3.7
+     ],
+     "huong": -100,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vh"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.4
+   }
+  },
+  "vh": {
+   "ma": "vuong-hao-20t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.0,
+      3.6
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "vl",
+   "vh"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Vương Hạo — nói cho ta nghe, rốt cuộc là chuyện gì?",
+   "at": 0.2,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s20"
+}

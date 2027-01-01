@@ -1,0 +1,102 @@
+{
+ "dai": 3.0,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": true,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    0.3,
+    0.76,
+    -0.5
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    0.5,
+    0.76,
+    -0.5
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    0.7,
+    0.76,
+    -0.5
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.5,
+      0.45,
+      0.15
+     ],
+     "huong": 180,
+     "tay": "dui"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Thì ra… thần thức còn dùng được như thế. Trước giờ ta không hề biết.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s06"
+}

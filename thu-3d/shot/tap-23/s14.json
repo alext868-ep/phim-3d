@@ -1,0 +1,70 @@
+{
+ "dai": 4.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam": [
+    [
+     1.6,
+     {
+      "angry": 0.5,
+      "sad": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "toc": [
+   0,
+   1.6,
+   0.5,
+   0.5
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Chẳng lẽ… thật sự không lưu thần thức vào hạt châu được?",
+   "to": 0.7,
+   "at": 1.8,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s14"
+}

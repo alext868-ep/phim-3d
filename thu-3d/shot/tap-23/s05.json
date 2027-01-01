@@ -1,0 +1,122 @@
+{
+ "dai": 5.0,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": true,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    0.3,
+    0.76,
+    -0.5
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    0.5,
+    0.76,
+    -0.5
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    0.7,
+    0.76,
+    -0.5
+   ]
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.5,
+    0.82,
+    -0.5
+   ],
+   "tu": 0.6,
+   "mau": "vang",
+   "co": 0.06
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.5,
+      0.45,
+      0.15
+     ],
+     "huong": 180,
+     "tay": "dui",
+     "p": {
+      "spine": [
+       0.3,
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.55,
+    1.05,
+    -0.2
+   ],
+   "nhin": [
+    0.5,
+    0.8,
+    -0.5
+   ],
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.6) brightness(0.9)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Nói trắng ra — trong quả bom có lưu một đạo thần thức của Lý Sơn. Nhờ nó, hắn muốn nổ là nổ.",
+   "at": 0.4
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "chuong-cao",
+    0.6,
+    0.15,
+    2.0
+   ]
+  ]
+ },
+ "ma": "s05"
+}

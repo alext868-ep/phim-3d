@@ -1,0 +1,135 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": true,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    0.3,
+    0.76,
+    -0.5
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    0.5,
+    0.76,
+    -0.5
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bom-den",
+   "vi": [
+    0.7,
+    0.76,
+    -0.5
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "hat-chau-so",
+   "vi": [
+    0.75,
+    0.76,
+    -0.6
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.5,
+      0.45,
+      0.15
+     ],
+     "huong": 180,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0.5,
+      0.8,
+      -0.5
+     ]
+    ],
+    [
+     1.4,
+     [
+      0.75,
+      0.8,
+      -0.6
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     1.6,
+     {
+      "surprised": 0.5,
+      "happy": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Thần thức đã dùng được như vậy… thế ngưng tụ thần thức lên hạt châu — có được không?",
+   "nghi": true,
+   "at": 1.4,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s08"
+}

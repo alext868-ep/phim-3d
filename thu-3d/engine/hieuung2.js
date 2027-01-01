@@ -328,7 +328,7 @@ export function retKhong(k, o) {
   const taiQ = s => { if (s <= 0 || Q.length < 2) return Q[0].clone().addScaledVector(sau, -s); let i = 0; while (i < Q.length - 2 && s > LD[i + 1]) i++; return Q[i].clone().lerp(Q[i + 1], clamp((s - LD[i]) / ((LD[i + 1] - LD[i]) || 1), 0, 1)); };
   k.capNhat.push(t => { const on = t >= (o.tu ?? -1) && t <= (o.den ?? 1e9); g.visible = on; if (!on) return; const nam = o.nam != null && t >= o.nam; const un = nam ? clamp((t - o.nam) / 0.5, 0, 1) : 0; const sh = quang(t);
     const P = []; for (let i = 0; i < N; i++) { const bien = Math.min(1, i / 8); const p = taiQ(sh - i * CACH).addScaledVector(ngang, Math.sin(t * 1.3 - i * 0.22) * 3.2 * co * bien).add(V(0, Math.sin(t * 1.6 - i * 0.3) * 1.5 * co * bien, 0));
-      if (un) { const P0 = viTri(o.nam); const dir = viTri(o.nam - 0.3).sub(P0); dir.y = 0; if (dir.lengthSq() < 1e-6) dir.set(1, 0, 0); dir.normalize(); p.lerp(P0.clone().addScaledVector(dir, i * 1.5 * co).add(V(0, 0.6 * co, Math.sin(i * 0.3) * 1.5 * co)), un); } P.push(p); }
+      if (un) { const P0 = viTri(o.nam); const dir = o.than ? V(o.than[0], 0, o.than[2] ?? o.than[1]) : viTri(o.nam - 0.3).sub(P0); dir.y = 0; if (dir.lengthSq() < 1e-6) dir.set(1, 0, 0); dir.normalize(); p.lerp(P0.clone().addScaledVector(dir, i * 1.5 * co).add(V(0, 0.6 * co, Math.sin(i * 0.3) * 1.5 * co)), un); } P.push(p); }
     for (let i = 0; i < N; i++) { const [d, L] = DOT[i]; d.position.copy(P[i]); d.lookAt(i ? P[i - 1] : P[0].clone().multiplyScalar(2).sub(P[1])); const nhip = nam ? 2 : 14; for (const [c, sd] of L) { c.rotation.z = sd * (0.9 + 0.5 * Math.sin(t * nhip + i * 0.6)); c.rotation.x = 0.4 * Math.cos(t * nhip + i * 0.6); } }
     if (!nam) for (let i = 0; i < 90; i++) { const c0 = P[Math.floor(hash(i, 1) * N)]; k.DUST.emit(c0.clone().add(V((hash(i, 4) - 0.5) * 6 * co, -2.2 * co - hash(i, 2) * 1.8 * co, (hash(i, 3) - 0.5) * 6 * co)), 4.2 * co, [0.13, 0.13, 0.17], 0.22); } });
 }
@@ -355,4 +355,25 @@ export function khiDen(k, o) {
     for (let i = 0; i < 60; i++) { const ph = (t * 1.6 + hash(i, 1)) % 1; if (ph > u) continue; const p = A.clone().lerp(B, ph); p.y += Math.sin(ph * Math.PI) * 0.4 + Math.sin(t * 9 + i) * 0.03; k.DUST.emit(p, 0.08 + ph * 0.05, [0.06, 0.05, 0.06], 0.8); }
     if (u >= 1) for (let i = 0; i < 30; i++) { const ph = (t * 0.6 + hash(i, 2)) % 1; k.DUST.emit(B.clone().add(V((hash(i, 3) - 0.5) * 0.6, ph * 0.7, (hash(i, 4) - 0.5) * 0.6)), 0.25 + ph * 0.4, [0.08, 0.06, 0.07], 0.6 * (1 - ph)); }
     if (o.hut != null && t >= o.hut) for (let i = 0; i < 40; i++) { const ph = (t * 1.3 + hash(i, 5)) % 1; const p = B.clone().lerp(A, ph); k.DUST.emit(p, 0.06, [0.35, 0.03, 0.04], 0.75); } });
+}
+
+// ===== chương 46–47a: Tư Đồ Nam trong Thiên Nghịch châu =====
+// quầng đỏ thẫm trong bóng tối (Tư Đồ Nam nói): khối sáng đỏ mờ lớn, thở theo lời, o.noi [[t0,t1],...] bùng lên khi nói; o.ha: hạ thấp tới o.ha_vi: o {vi, r, tu, den, noi, ha, ha_vi}
+export function quangDo(k, o) {
+  const C0 = V3(o.vi || [0, 6, -6]), R = (o.r ?? 3) * 1.6; k.capNhat.push(t => { if (!trong(t, o)) return; const noi = (o.noi || []).some(q => t >= q[0] && t <= q[1]); const a = 0.6 + (noi ? 0.35 + 0.25 * Math.sin(t * 17) : 0.1 * Math.sin(t * 2));
+    const C = o.ha != null && t >= o.ha ? C0.clone().lerp(V3(o.ha_vi || [0, 1.6, -2.5]), clamp((t - o.ha) / 1.2, 0, 1)) : C0;
+    k.FX.emit(C, R * 2.4 * a, [0.8, 0.1, 0.05], 0.45); k.FX.emit(C, R * 1.2 * a, [1, 0.25, 0.1], 0.5); k.FX.emit(C, R * 0.5 * a, [1, 0.5, 0.3], 0.5);
+    for (let i = 0; i < 60; i++) { const an = hash(i, 1) * 6.283 + t * 0.3, r = R * (0.5 + hash(i, 2) * 0.8); k.FX.emit(C.clone().add(V(Math.cos(an) * r, Math.sin(an * 1.7) * r * 0.5, Math.sin(an) * r * 0.4)), 0.15, [1, 0.3, 0.12], 0.5 * a); } });
+}
+// năm vầng ngũ hành xoay quanh một điểm (kim, mộc, thuỷ, hoả, thổ): o {vi, r, tu, den}
+export function nguHanh(k, o) {
+  const C = V3(o.vi), R = o.r ?? 1.2, M = [[1, 0.85, 0.3], [0.35, 1, 0.4], [0.3, 0.6, 1], [1, 0.3, 0.15], [0.8, 0.6, 0.3]];
+  k.capNhat.push(t => { if (!trong(t, o)) return; M.forEach((m, j) => { const a0 = j / 5 * 6.283 + t * 0.5; const P = C.clone().add(V(Math.cos(a0) * R, Math.sin(a0 * 2) * 0.15, Math.sin(a0) * R)); k.FX.emit(P, 0.35, m, 0.7);
+    for (let i = 0; i < 30; i++) { const a = i / 30 * 6.283; k.FX.emit(P.clone().add(V(Math.cos(a) * 0.25, Math.sin(a) * 0.25, 0)), 0.05, m, 0.6); } }); k.FX.emit(C, 0.4, [0.7, 0.7, 0.72], 0.5); });
+}
+// đảo lơ lửng xếp bậc thang (tu chân quốc cấp 1…6) — ảo ảnh vàng nhạt trong bóng tối; o.nang [t, cap]: đảo cấp đó bay lên một bậc
+export function daoTang(k, o) {
+  const g = new THREE.Group(); k.scene.add(g); const mat = new THREE.MeshBasicMaterial({ color: 0xf0d890, transparent: true, opacity: 0.45, depthWrite: false, blending: THREE.AdditiveBlending }); const C = V3(o.vi || [0, 0, -8]); const D = [];
+  for (let i = 0; i < 6; i++) { const m = new THREE.Mesh(new THREE.ConeGeometry(0.9 + (5 - i) * 0.25, 1.2, 7), mat); m.rotation.x = Math.PI; m.position.copy(C).add(V((i % 2 ? 1 : -1) * (1.4 + i * 0.2), 0.6 + i * 1.6, -i * 0.8)); g.add(m); D.push(m); }
+  k.capNhat.push(t => { g.visible = trong(t, o); D.forEach((m, i) => { m.position.y = C.y + 0.6 + i * 1.6 + Math.sin(t * 0.6 + i) * 0.12; if (o.nang && i === o.nang[1] && t >= o.nang[0]) m.position.y += 1.6 * clamp((t - o.nang[0]) / 1.2, 0, 1); k.FX.emit(m.position.clone().add(V(0, 0.6, 0)), 1.4 + (5 - i) * 0.3, [1, 0.9, 0.6], 0.25); }); });
 }

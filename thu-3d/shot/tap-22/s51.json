@@ -1,0 +1,90 @@
+{
+ "dai": 4.0,
+ "boicanh": "hnp-khu",
+ "gio": "dem",
+ "bc": {
+  "nhaNam": false
+ },
+ "hu": [
+  {
+   "loai": "den-long",
+   "vi": [
+    7.5,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    10.9,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    14.3,
+    2.3,
+    -2.2
+   ]
+  }
+ ],
+ "nv": {
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.0,
+      0.6
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:th2"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.9
+   }
+  },
+  "th2": {
+   "ma": "ton-hao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      9.4,
+      1.4
+     ],
+     "huong": 120,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "ls",
+   "th2"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Thế nào, sư huynh — bom của ta lợi hại chứ? Nhưng Lý Sơn ta là người thật thà — nói trước: bảo bối này không phải lần nào cũng nổ!",
+   "at": 0.2,
+   "nv": "ls"
+  }
+ ],
+ "ma": "s51"
+}

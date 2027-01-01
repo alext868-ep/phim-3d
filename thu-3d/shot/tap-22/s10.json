@@ -1,0 +1,102 @@
+{
+ "dai": 3.4,
+ "boicanh": "chinh-vien",
+ "gio": "chieu",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "ret",
+   "duong": [
+    [
+     0,
+     2.6,
+     0.6,
+     1.6
+    ],
+    [
+     1,
+     2.6,
+     0.6,
+     1.6
+    ]
+   ],
+   "than": [
+    0.15,
+    1
+   ],
+   "co": 1.2,
+   "dot": 48,
+   "nam": 0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.6,
+      0.7
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -7.5,
+    1.2,
+    4.6
+   ],
+   "nhin": [
+    3.0,
+    2.0,
+    -0.6
+   ],
+   "fov": 54
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Nhưng nó to quá… ta so với nó chẳng đáng là gì. Lấy độc không được — còn bị thương.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s10"
+}

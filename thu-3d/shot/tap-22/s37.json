@@ -1,0 +1,87 @@
+{
+ "dai": 4.0,
+ "boicanh": "hnp-khu",
+ "gio": "dem",
+ "bc": {
+  "nhaNam": false
+ },
+ "hu": [
+  {
+   "loai": "den-long",
+   "vi": [
+    7.5,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    10.9,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    14.3,
+    2.3,
+    -2.2
+   ]
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      11.2,
+      1.6
+     ],
+     "huong": -160,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.5,
+    "happy": 0.2
+   }
+  },
+  "b": {
+   "ma": "de-tu-huyen-dao-nu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      11.8,
+      1.0
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4
+   }
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "a",
+   "b"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ở Huyền Đạo Tông, Lý Sơn nổi tiếng chế đủ thứ quái đồ — ít ai dám chọc, vì chẳng ai muốn ăn một quả bom thối.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s37"
+}

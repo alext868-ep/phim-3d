@@ -1,0 +1,97 @@
+{
+ "dai": 3.0,
+ "boicanh": "chinh-vien",
+ "gio": "chang-vang",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "tam": {
+   "ma": "tam-su-huynh",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      9.0,
+      -1.0
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.2,
+       1.0,
+       0.5
+      ],
+      "fingR": "cam",
+      "spine": [
+       0.2,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      9.0,
+      -1.0
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.3,
+       1.1,
+       0.6
+      ],
+      "fingR": "palm"
+     },
+     "t0": 1.2
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    8.2,
+    0,
+    -1.0
+   ],
+   "co": 1.4
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    7.0,
+    1.6,
+    0.4
+   ],
+   "nhin": [
+    8.6,
+    1.1,
+    -1.0
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.5) hue-rotate(180deg) brightness(0.8)",
+  "vignette": 0.4
+ },
+ "ma": "s14"
+}

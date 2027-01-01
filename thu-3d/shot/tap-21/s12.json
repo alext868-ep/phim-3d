@@ -1,0 +1,125 @@
+{
+ "dai": 3.4,
+ "boicanh": "chinh-vien",
+ "gio": "trua",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    -4.6,
+    0,
+    3.4
+   ],
+   "cao": 0.35,
+   "huong": 30
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    -3.8999999999999995,
+    0,
+    3.6
+   ],
+   "cao": 0.35,
+   "huong": 40
+  },
+  {
+   "loai": "vat",
+   "ten": "cu-phu",
+   "vi": [
+    -5.1,
+    0,
+    3.6
+   ],
+   "rot": [
+    0,
+    0.6,
+    0.15
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -4.6,
+      0.35,
+      3.4
+     ],
+     "huong": 30,
+     "tay": "dui"
+    }
+   ]
+  },
+  "chu": {
+   "ma": "chu-su-ty",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -3.0,
+      2.2
+     ],
+     "den": [
+      -3.8999999999999995,
+      3.6
+     ],
+     "t0": 0,
+     "t1": 1.4
+    },
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -3.8999999999999995,
+      0.35,
+      3.6
+     ],
+     "huong": 40,
+     "tay": "dui",
+     "t0": 1.4
+    }
+   ],
+   "nhin": [
+    [
+     1.4,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "chu",
+   "vl"
+  ],
+  "mo": "hai-nguoi",
+  "ong": 42
+ },
+ "thoai": [
+  {
+   "vai": "nkd",
+   "text": "Vương sư đệ — muội vẫn muốn tìm dịp chúc mừng đệ lên tầng ba. Trong nội môn, ít ai khổ tu như đệ.",
+   "at": 1.5,
+   "nv": "chu"
+  }
+ ],
+ "ma": "s12"
+}

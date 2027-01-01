@@ -1,0 +1,116 @@
+{
+ "dai": 5.0,
+ "boicanh": "hnp-khu",
+ "gio": "dem",
+ "bc": {
+  "nhaNam": false
+ },
+ "hu": [
+  {
+   "loai": "den-long",
+   "vi": [
+    7.5,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    10.9,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    14.3,
+    2.3,
+    -2.2
+   ]
+  }
+ ],
+ "nv": {
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      10.0,
+      0.6
+     ],
+     "huong": 40,
+     "p": {
+      "handR": [
+       -0.3,
+       1.3,
+       0.4
+      ],
+      "fingR": "palm"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.8
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      11.6,
+      2.6
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "ls",
+   "vl"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Nhất là các sư đệ tu vi thấp — thứ này với các ngươi hiệu quả nhất! Có một quả trong tay — sau này ai dám bắt nạt ngươi?",
+   "to": 1.1,
+   "at": 0.2,
+   "nv": "ls"
+  }
+ ],
+ "ma": "s43"
+}

@@ -1,0 +1,107 @@
+{
+ "dai": 3.6,
+ "boicanh": "hnp-khu",
+ "gio": "dem",
+ "bc": {
+  "nhaNam": false
+ },
+ "hu": [
+  {
+   "loai": "den-long",
+   "vi": [
+    7.5,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    10.9,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    14.3,
+    2.3,
+    -2.2
+   ]
+  }
+ ],
+ "nv": {
+  "tr": {
+   "ma": "de-tu-hnp",
+   "mau": [
+    0.12,
+    0.12,
+    0.14
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      9.6,
+      1.3
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "kiem-tien",
+     "rightHand"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 1,
+    "aa": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tr",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tr",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "kd2",
+   "text": "Lý sư huynh nói sai rồi! Ta mua cái kiếm nát này đâu phải để sưu tầm — mà về tặng cha ta. Nhà ta mổ lợn — dùng nó vừa khéo!",
+   "to": 1.1,
+   "at": 0.2,
+   "nv": "tr"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "cuoi-xa",
+    2.6,
+    0.4,
+    1.0
+   ]
+  ]
+ },
+ "ma": "s31"
+}

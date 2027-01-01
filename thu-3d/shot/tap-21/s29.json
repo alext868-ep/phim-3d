@@ -1,0 +1,82 @@
+{
+ "dai": 2.4,
+ "boicanh": "chinh-vien",
+ "gio": "trua",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "tnb": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.0,
+      2.8
+     ],
+     "huong": -110,
+     "tay": "buong",
+     "p": {
+      "handR": [
+       -0.05,
+       1.2,
+       0.2
+      ],
+      "fingR": "fist"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1,
+      5
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tnb",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tnb",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "cop",
+    0.6,
+    0.1
+   ]
+  ]
+ },
+ "ma": "s29"
+}

@@ -1,0 +1,116 @@
+{
+ "dai": 4.0,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": true,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  },
+  {
+   "loai": "vat",
+   "ten": "hat-chau-so",
+   "vi": [
+    0.75,
+    0.76,
+    -0.6
+   ]
+  },
+  {
+   "loai": "to-linh-khi",
+   "nv": "vl",
+   "tu": 0.3,
+   "den": 3.0,
+   "tu_vung": [
+    0.7,
+    0.8,
+    -0.65,
+    -0.55
+   ],
+   "mau": [
+    0.7,
+    0.8,
+    1
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.5,
+      0.45,
+      0.15
+     ],
+     "huong": 180,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.05,
+       0.85,
+       0.4
+      ],
+      "fingR": "sword"
+     }
+    }
+   ],
+   "bieucam": [
+    [
+     2.6,
+     {
+      "angry": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.1,
+    1.1,
+    -0.1
+   ],
+   "nhin": [
+    0.75,
+    0.8,
+    -0.6
+   ],
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "toc": [
+   1.0,
+   3.0,
+   0.5,
+   0.5
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Chẳng có gì… vẫn bình thường như mọi khi.",
+   "nghi": true,
+   "at": 2.6,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s09"
+}

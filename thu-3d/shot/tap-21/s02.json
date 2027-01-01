@@ -1,0 +1,61 @@
+{
+ "dai": 2.6,
+ "boicanh": "chinh-vien",
+ "gio": "trua",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.5,
+    8
+   ],
+   "nhin": [
+    0,
+    1.5,
+    0
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0)"
+ },
+ "chu": [
+  {
+   "text": "TIÊN NGHỊCH",
+   "phu": "Tập 21: Ngô công",
+   "kieu": "tieu-de",
+   "tu": 0.2,
+   "den": 2.4
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "trong",
+    0.2,
+    0.6
+   ],
+   [
+    "chuong",
+    0.3,
+    0.3,
+    2.5
+   ]
+  ],
+  "nhac": "im"
+ },
+ "ma": "s02"
+}

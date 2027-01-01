@@ -1,0 +1,160 @@
+{
+ "dai": 3.0,
+ "boicanh": "chinh-vien",
+ "gio": "trua",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    2.6,
+    2.6
+   ],
+   "n": 24,
+   "r": 2.2,
+   "dx": 1.0,
+   "dz": 1.0,
+   "huong": -100
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    -4.6,
+    0,
+    3.4
+   ],
+   "cao": 0.35,
+   "huong": 30
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    -3.8999999999999995,
+    0,
+    3.6
+   ],
+   "cao": 0.35,
+   "huong": 40
+  },
+  {
+   "loai": "vat",
+   "ten": "cu-phu",
+   "vi": [
+    -5.1,
+    0,
+    3.6
+   ],
+   "rot": [
+    0,
+    0.6,
+    0.15
+   ]
+  }
+ ],
+ "quan_chung": 8,
+ "quan_chung_mau": [
+  [
+   0.5,
+   0.2,
+   0.62
+  ],
+  [
+   0.45,
+   0.18,
+   0.55
+  ]
+ ],
+ "nv": {
+  "lp": {
+   "ma": "nam-thuy-linh-can",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      1.6
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ]
+  },
+  "lm": {
+   "ma": "lieu-mi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.6,
+      1.2
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ]
+  },
+  "tnb": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.0,
+      2.8
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -4.6,
+      0.35,
+      3.4
+     ],
+     "huong": 30,
+     "tay": "dui"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3.0,
+    1.4,
+    5.4
+   ],
+   "nhin": [
+    2.4,
+    1.4,
+    1.8
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Họ hiểu ra ngay: tên Vương Lâm này — đắc tội Vương Trác rồi.",
+   "at": 0.4
+  }
+ ],
+ "ma": "s32"
+}

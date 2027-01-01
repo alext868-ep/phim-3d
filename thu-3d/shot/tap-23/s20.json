@@ -1,0 +1,74 @@
+{
+ "dai": 3.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    5,
+    -6
+   ],
+   "r": 3,
+   "tu": -5
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "tay": "om-quyen",
+     "p": {
+      "spine": [
+       0.3,
+       0,
+       0
+      ],
+      "head": [
+       -0.3,
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2.4,
+    0.9,
+    2.6
+   ],
+   "nhin": [
+    0,
+    2.0,
+    -2
+   ],
+   "fov": 50
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Vãn bối Vương Lâm — không biết tiền bối là…?",
+   "at": 0.4,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s20"
+}

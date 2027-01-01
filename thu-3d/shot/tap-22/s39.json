@@ -1,0 +1,151 @@
+{
+ "dai": 5.6,
+ "boicanh": "hnp-khu",
+ "gio": "dem",
+ "bc": {
+  "nhaNam": false
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    10.0,
+    0.9
+   ],
+   "n": 40,
+   "r": 2.6,
+   "dx": 1.3,
+   "dz": 0.9,
+   "huong": 0
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    7.5,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    10.9,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    14.3,
+    2.3,
+    -2.2
+   ]
+  }
+ ],
+ "quan_chung": 10,
+ "quan_chung_mau": [
+  [
+   0.1,
+   0.1,
+   0.12
+  ],
+  [
+   0.95,
+   0.95,
+   0.97
+  ],
+  [
+   0.75,
+   0.18,
+   0.14
+  ],
+  [
+   0.5,
+   0.2,
+   0.62
+  ]
+ ],
+ "nv": {
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      10.0,
+      0.6
+     ],
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.4,
+       1.4,
+       0.4
+      ],
+      "fingR": "palm",
+      "handL": [
+       0.4,
+       1.3,
+       0.4
+      ],
+      "fingL": "palm"
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      10.0,
+      0.6
+     ],
+     "huong": 20,
+     "p": {
+      "handR": [
+       -0.3,
+       1.5,
+       0.3
+      ],
+      "fingR": "chi"
+     },
+     "t0": 2.6
+    }
+   ],
+   "bieucam_co": {
+    "happy": 1,
+    "aa": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ls",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.4,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ls",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Các sư huynh Hằng Nhạc — người xưa nói giết người chẳng qua đầu rơi xuống đất. Ta thì nói — giết người sao sướng bằng làm người ta buồn nôn!",
+   "to": 1.1,
+   "at": 0.2,
+   "nv": "ls"
+  }
+ ],
+ "ma": "s39"
+}

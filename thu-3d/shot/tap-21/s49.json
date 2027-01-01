@@ -1,0 +1,92 @@
+{
+ "dai": 3.0,
+ "boicanh": "hnp-khu",
+ "gio": "chieu",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "bc": {
+  "nhaNam": false
+ },
+ "nv": {
+  "d": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      8.8,
+      1.0
+     ],
+     "huong": -100,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:th2"
+    ]
+   ]
+  },
+  "th2": {
+   "ma": "ton-hao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      8.6,
+      0.0
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "d",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "d",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Ký danh? Nhưng ta thấy hắn mặc áo đỏ — là nội môn đệ tử của Hằng Nhạc mà?",
+   "at": 0.3,
+   "nv": "d"
+  }
+ ],
+ "ma": "s49"
+}

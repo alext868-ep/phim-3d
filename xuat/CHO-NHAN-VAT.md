@@ -164,5 +164,56 @@ Nhân vật đã có .vrm: au-duong, bac-ca, bach-y-de-tu, cam-bao-lao, cha, cha
 | s57 | vuong-lam-20t-ao-do |  |
 | s58 | vuong-lam-20t-ao-do |  |
 
+## tap-23
+| shot | nhân vật tạm | ghi chú |
+|---|---|---|
+| s03 | vuong-lam-20t-ao-do |  |
+| s04 | vuong-lam-20t-ao-do |  |
+| s05 | vuong-lam-20t-ao-do |  |
+| s06 | vuong-lam-20t-ao-do |  |
+| s07 | vuong-lam-20t-ao-do |  |
+| s08 | vuong-lam-20t-ao-do |  |
+| s09 | vuong-lam-20t-ao-do |  |
+| s10 | vuong-lam-20t-ao-do |  |
+| s11 | vuong-lam-20t-ao-do |  |
+| s12 | vuong-lam-20t-ao-do |  |
+| s13 | vuong-lam-20t-ao-do |  |
+| s14 | vuong-lam-20t-ao-do |  |
+| s15 | vuong-lam-20t-ao-do |  |
+| s16 | vuong-lam-20t-ao-do |  |
+| s17 | vuong-lam-20t-ao-do |  |
+| s18 | vuong-lam-20t-ao-do |  |
+| s19 | vuong-lam-20t-ao-do |  |
+| s20 | vuong-lam-20t-ao-do |  |
+| s21 | vuong-lam-20t-ao-do |  |
+| s22 | vuong-lam-20t-ao-do |  |
+| s23 | vuong-lam-20t-ao-do |  |
+| s24 | vuong-lam-20t-ao-do |  |
+| s25 | vuong-trac-21t |  |
+| s26 | vuong-lam-20t-ao-do |  |
+| s27 | vuong-lam-20t-ao-do |  |
+| s28 | vuong-lam-20t-ao-do |  |
+| s29 | vuong-lam-20t-ao-do |  |
+| s30 | vuong-lam-20t-ao-do |  |
+| s31 | vuong-lam-20t-ao-do |  |
+| s32 | vuong-lam-20t-ao-do |  |
+| s33 | vuong-lam-20t-ao-do |  |
+| s34 | vuong-lam-20t-ao-do |  |
+| s35 | vuong-lam-20t-ao-do |  |
+| s36 | vuong-lam-20t-ao-do |  |
+| s37 | vuong-lam-20t-ao-do |  |
+| s38 | vuong-lam-20t-ao-do |  |
+| s40 | vuong-lam-20t-ao-do |  |
+| s41 | vuong-lam-20t-ao-do |  |
+| s42 | vuong-lam-20t-ao-do |  |
+| s43 | vuong-lam-20t-ao-do |  |
+| s44 | vuong-lam-20t-ao-do |  |
+| s45 | vuong-lam-20t-ao-do |  |
+| s46 | vuong-lam-20t-ao-do |  |
+| s47 | vuong-lam-20t-ao-do |  |
+| s48 | vuong-lam-20t-ao-do |  |
+| s49 | vuong-lam-20t-ao-do |  |
+| s52 | vuong-lam-20t-ao-do |  |
+
 ## Mã nhân vật còn thiếu .vrm
 beo-kiem-linh-cac, truong-cuong, vuong-lam-20t-ao-do, vuong-trac-21t

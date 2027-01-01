@@ -1,0 +1,82 @@
+{
+ "dai": 3.0,
+ "boicanh": "chinh-vien",
+ "gio": "trua",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "ret",
+   "duong": [
+    [
+     0,
+     22,
+     28,
+     -42
+    ],
+    [
+     3,
+     20,
+     28,
+     -40
+    ]
+   ],
+   "co": 1.6,
+   "dot": 48
+  },
+  {
+   "loai": "rong-tim",
+   "tam": [
+    0,
+    30,
+    -25
+   ],
+   "r": 28,
+   "tu": -6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -6,
+    1.4,
+    8
+   ],
+   "nhin": [
+    0,
+    24,
+    -25
+   ],
+   "fov": 62
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Huyền Đạo Tông tới Hằng Nhạc bằng một con rết nghìn chân dài trăm trượng. Trong đoàn khách — một đôi đơn thuỷ linh căn, và một người trung niên áo xám mà ai cũng kính sợ.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

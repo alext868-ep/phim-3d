@@ -1,0 +1,29 @@
+{
+ "dai": 3.0,
+ "boicanh": "dinh-nui",
+ "gio": "trang-dem",
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.0,
+    4
+   ],
+   "nhin": [
+    20,
+    6,
+    -30
+   ],
+   "fov": 50
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ba ngày sau — giao lưu chính thức. Ở Thương Tùng phong.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s53"
+}

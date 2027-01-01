@@ -1,0 +1,199 @@
+{
+ "dai": 5.6,
+ "boicanh": "hnp-khu",
+ "gio": "dem",
+ "bc": {
+  "nhaNam": false
+ },
+ "hu": [
+  {
+   "loai": "den-long",
+   "vi": [
+    7.5,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    10.9,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    14.3,
+    2.3,
+    -2.2
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      11.6,
+      2.6
+     ],
+     "huong": -150,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      11.6,
+      2.6
+     ],
+     "huong": -150,
+     "p": {
+      "handR": [
+       -0.05,
+       1.0,
+       0.4
+      ],
+      "fingR": "cam"
+     },
+     "t0": 3.2
+    },
+    {
+     "hd": "di",
+     "tu": [
+      11.6,
+      2.6
+     ],
+     "den": [
+      15,
+      3.4
+     ],
+     "t0": 4.4,
+     "t1": 5.6
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ],
+    [
+     "bom-den",
+     "rightHand",
+     {
+      "tu": 3.4
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.3
+   }
+  },
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      11.0,
+      2.0
+     ],
+     "huong": 30,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      11.0,
+      2.0
+     ],
+     "huong": 30,
+     "p": {
+      "handR": [
+       -0.1,
+       1.0,
+       0.45
+      ],
+      "fingR": "cam"
+     },
+     "t0": 2.8
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "cam": [
+    [
+     "bom-den",
+     "rightHand",
+     {
+      "den": 3.2
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "kieu": "hai-nguoi",
+   "nv": "vl",
+   "doi": "ls"
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Được — đổi hai quả. Nhưng ta không có bảo bối gì — chỉ có ít linh phù trong phái.",
+   "at": 0.2,
+   "nv": "vl"
+  },
+  {
+   "vai": "tsh",
+   "text": "Khác thường thật — chỉ cần trên người ngươi có bom, sau này gặp lại, ta sẽ tìm dịp cho ngươi nhớ suốt đời.",
+   "nghi": true,
+   "nv": "ls"
+  }
+ ],
+ "chu": [
+  {
+   "text": "Tập sau: Thiên Nghịch",
+   "kieu": "giua",
+   "tu": 4.4,
+   "den": 5.6
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.5
+ },
+ "am": {
+  "sfx": [
+   [
+    "trong",
+    4.2,
+    0.6
+   ]
+  ],
+  "nhac": "cang",
+  "nhac_to": 0.3
+ },
+ "ma": "s58"
+}

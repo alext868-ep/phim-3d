@@ -1,0 +1,73 @@
+{
+ "dai": 3.6,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    5,
+    -6
+   ],
+   "r": 3,
+   "tu": -5,
+   "ha": -5,
+   "ha_vi": [
+    0,
+    1.6,
+    -2.4
+   ],
+   "noi": [
+    [
+     0.2,
+     3.6
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.8,
+    1.5,
+    1.6
+   ],
+   "nhin": [
+    0,
+    1.5,
+    -1.2
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Không tự nghĩ được à, cái gì cũng hỏi hỏi hỏi! Thôi — nghe cho kỹ đây!",
+   "at": 0.2
+  }
+ ],
+ "ma": "s32"
+}

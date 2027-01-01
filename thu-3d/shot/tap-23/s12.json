@@ -1,0 +1,60 @@
+{
+ "dai": 3.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "tay": "buong"
+    },
+    {
+     "hd": "toa-thien",
+     "t0": 1.0,
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    1.5,
+    3.0
+   ],
+   "nhin": [
+    0,
+    0.9,
+    0
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Thời gian không nhiều.",
+   "nghi": true,
+   "at": 1.2,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s12"
+}

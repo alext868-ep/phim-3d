@@ -1,0 +1,77 @@
+{
+ "dai": 4.6,
+ "boicanh": "chinh-vien",
+ "gio": "trua",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "ad": {
+   "ma": "au-duong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.6,
+      -2.8
+     ],
+     "huong": -100,
+     "tay": "sau",
+     "p": {
+      "head": [
+       0,
+       0,
+       0.15
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  },
+  "tcl": {
+   "ma": "tan-co-loi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.1,
+      -2.3
+     ],
+     "huong": -120,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "ad",
+   "tcl"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "thoai": [
+  {
+   "vai": "bc",
+   "text": "Nếu Hằng Nhạc chỉ có chừng này đệ tử — trận này chắc thắng. Nhưng đám cáo già ấy xảo quyệt lắm, át chủ bài toàn giấu tới phút chót.",
+   "nghi": true,
+   "at": 0.2,
+   "nv": "ad"
+  }
+ ],
+ "ma": "s04"
+}

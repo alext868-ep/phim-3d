@@ -1,0 +1,78 @@
+{
+ "dai": 3.0,
+ "boicanh": "hnp-khu",
+ "gio": "dem",
+ "bc": {
+  "nhaNam": false
+ },
+ "nv": {
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      10.0,
+      0.6
+     ],
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.15,
+       1.3,
+       0.35
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "bom-den",
+     "rightHand"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ls",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ls",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Lý Sơn của Huyền Đạo Tông bán bom thối cho đệ tử Hằng Nhạc — quả bom nổ hay không là do hắn. Vương Lâm nhìn ra — và mua ba quả.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

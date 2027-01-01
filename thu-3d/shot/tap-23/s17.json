@@ -1,0 +1,95 @@
+{
+ "dai": 3.6,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "than-thuc",
+   "nv": "vl",
+   "tu": 1.6,
+   "r": 8
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.3,
+       1.2,
+       0.35
+      ],
+      "handL": [
+       0.3,
+       1.2,
+       0.35
+      ],
+      "fingR": "palm",
+      "fingL": "palm",
+      "spine": [
+       -0.1,
+       0,
+       0
+      ]
+     },
+     "t0": 0.6
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Chuyện gì thế này…?",
+   "nghi": true,
+   "at": 0.6,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s17"
+}

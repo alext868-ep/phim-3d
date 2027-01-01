@@ -1,0 +1,86 @@
+{
+ "dai": 3.4,
+ "boicanh": "chinh-vien",
+ "gio": "trua",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "cm": {
+   "ma": "chuong-mon",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -0.4,
+      -3.6
+     ],
+     "huong": 80,
+     "p": {
+      "handR": [
+       -0.5,
+       1.1,
+       0.4
+      ],
+      "fingR": "palm"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  },
+  "ad": {
+   "ma": "au-duong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.6,
+      -2.8
+     ],
+     "huong": -100,
+     "tay": "sau"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      2.6,
+      -2.8
+     ],
+     "den": [
+      0.6,
+      -5.5
+     ],
+     "t0": 2.4,
+     "t1": 3.4
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "cm",
+   "ad"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "thoai": [
+  {
+   "vai": "gia",
+   "text": "Âu Dương đạo hữu — các đệ tử đi đường vất vả, cho chúng xuống nghỉ. Mấy lão già chúng ta vào điện tụ họp — mời!",
+   "at": 0.2,
+   "nv": "cm"
+  }
+ ],
+ "ma": "s07"
+}

@@ -1,0 +1,80 @@
+{
+ "dai": 4.0,
+ "boicanh": "chinh-vien",
+ "gio": "trua",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "lp": {
+   "ma": "nam-thuy-linh-can",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      1.6
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.3
+   }
+  },
+  "vt": {
+   "ma": "vuong-trac-21t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      0.6
+     ],
+     "huong": -100,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "lp",
+   "vt"
+  ],
+  "mo": "can"
+ },
+ "chu": [
+  {
+   "text": "Liễu Phong — Huyền Đạo Tông, đơn thuỷ linh căn",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Vương Trác sư huynh — việc này e không ổn. Rết nghìn chân dã tính chưa thuần, người lạ cho ăn — sẽ có nguy hiểm.",
+   "at": 0.3,
+   "nv": "lp"
+  }
+ ],
+ "ma": "s26"
+}

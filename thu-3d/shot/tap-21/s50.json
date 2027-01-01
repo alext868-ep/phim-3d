@@ -1,0 +1,90 @@
+{
+ "dai": 4.0,
+ "boicanh": "hnp-khu",
+ "gio": "chieu",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "bc": {
+  "nhaNam": false
+ },
+ "nv": {
+  "th2": {
+   "ma": "ton-hao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      8.6,
+      0.0
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 1,
+    "aa": 0.4
+   }
+  },
+  "d": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      8.8,
+      1.0
+     ],
+     "huong": -100,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "th2",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "th2",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "kd3",
+   "text": "Ta chưa nói hết! Thằng phế vật này không biết dùng cách hạ tiện gì lấy lòng được một sư thúc, chẳng bao lâu được nhận làm đệ tử thật. Nhưng dù vậy — vẫn là phế vật!",
+   "at": 0.2,
+   "nv": "th2"
+  }
+ ],
+ "ma": "s50"
+}

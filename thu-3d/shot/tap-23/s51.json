@@ -1,0 +1,46 @@
+{
+ "dai": 4.6,
+ "boicanh": "duong-lang",
+ "gio": "chieu",
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "hat-chau-so",
+   "vi": [
+    0.0,
+    0.05,
+    0.4
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.4,
+    0.6,
+    1.4
+   ],
+   "nhin": [
+    0,
+    0.05,
+    0.4
+   ],
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.5)",
+  "vignette": 0.35,
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Viên đá xám nhặt được trong xác một con chim năm ấy… thì ra có tên.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s51"
+}

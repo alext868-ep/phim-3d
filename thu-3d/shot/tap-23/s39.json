@@ -1,0 +1,197 @@
+{
+ "dai": 6.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "hat-chau-so",
+   "vi": [
+    0,
+    3,
+    -6
+   ],
+   "co": 6
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    3,
+    -6
+   ],
+   "tu": 0,
+   "mau": "tim",
+   "co": 1.5
+  },
+  {
+   "loai": "kiem-quang",
+   "a": [
+    6,
+    1,
+    -8
+   ],
+   "b": [
+    0,
+    3,
+    -6
+   ],
+   "tu": 0.5,
+   "den": 1.2,
+   "mau": "do"
+  },
+  {
+   "loai": "kiem-quang",
+   "a": [
+    -6,
+    2,
+    -9
+   ],
+   "b": [
+    0,
+    3,
+    -6
+   ],
+   "tu": 1.0,
+   "den": 1.7,
+   "mau": "tim"
+  },
+  {
+   "loai": "kiem-quang",
+   "a": [
+    6,
+    3,
+    -10
+   ],
+   "b": [
+    0,
+    3,
+    -6
+   ],
+   "tu": 1.5,
+   "den": 2.2,
+   "mau": "vang"
+  },
+  {
+   "loai": "kiem-quang",
+   "a": [
+    -6,
+    4,
+    -11
+   ],
+   "b": [
+    0,
+    3,
+    -6
+   ],
+   "tu": 2.0,
+   "den": 2.7,
+   "mau": "do"
+  },
+  {
+   "loai": "kiem-quang",
+   "a": [
+    6,
+    5,
+    -12
+   ],
+   "b": [
+    0,
+    3,
+    -6
+   ],
+   "tu": 2.5,
+   "den": 3.2,
+   "mau": "tim"
+  },
+  {
+   "loai": "kiem-quang",
+   "a": [
+    -6,
+    6,
+    -13
+   ],
+   "b": [
+    0,
+    3,
+    -6
+   ],
+   "tu": 3.0,
+   "den": 3.7,
+   "mau": "vang"
+  },
+  {
+   "loai": "bui-no",
+   "vi": [
+    0,
+    3,
+    -6
+   ],
+   "tu": 4.0,
+   "co": 3,
+   "mau": [
+    1,
+    0.3,
+    0.1
+   ]
+  }
+ ],
+ "cham": [
+  [
+   1.0,
+   5.0,
+   0.55
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.5,
+    4
+   ],
+   "nhin": [
+    0,
+    3,
+    -6
+   ],
+   "fov": 50
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.7) sepia(0.3)",
+  "vignette": 0.4
+ },
+ "am": {
+  "sfx": [
+   [
+    "keng",
+    0.6,
+    0.4
+   ],
+   [
+    "keng",
+    1.6,
+    0.4
+   ],
+   [
+    "no",
+    4.0,
+    0.6
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Ngươi tưởng lão phu muốn ở đây sao? Năm xưa — chính là để cướp cái bảo vật thần bí đột nhiên xuất hiện ở tu chân liên minh này… nhục thân ta bị đánh nát, chỉ còn nguyên thần chui vào hạt châu…",
+   "at": 0.2
+  }
+ ],
+ "ma": "s39"
+}

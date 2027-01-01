@@ -1,0 +1,75 @@
+{
+ "dai": 5.6,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    5,
+    -6
+   ],
+   "r": 3,
+   "tu": -5,
+   "noi": [
+    [
+     0.2,
+     5.6
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.6,
+    0.4,
+    2.2
+   ],
+   "nhin": [
+    0,
+    3.5,
+    -3
+   ],
+   "fov": 56
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    4.6,
+    0.1
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Tên của lão phu — ngươi, một tiểu bối của tu chân quốc cấp ba, không đủ tư cách biết! Gần ba mươi năm — lại có lão phu âm thầm giúp, có ngày nào ngươi chịu soi kỹ hạt châu đâu? Hừ!",
+   "at": 0.2
+  }
+ ],
+ "ma": "s22"
+}

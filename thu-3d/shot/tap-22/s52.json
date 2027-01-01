@@ -1,0 +1,103 @@
+{
+ "dai": 3.4,
+ "boicanh": "hnp-khu",
+ "gio": "dem",
+ "bc": {
+  "nhaNam": false
+ },
+ "hu": [
+  {
+   "loai": "den-long",
+   "vi": [
+    7.5,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    10.9,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    14.3,
+    2.3,
+    -2.2
+   ]
+  }
+ ],
+ "nv": {
+  "th2": {
+   "ma": "ton-hao",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      9.6,
+      1.2
+     ],
+     "huong": 160,
+     "p": {
+      "handR": [
+       -0.1,
+       1.0,
+       0.4
+      ],
+      "fingR": "cam"
+     }
+    }
+   ]
+  },
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.0,
+      0.8
+     ],
+     "huong": -20,
+     "tay": "khoanh"
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.4
+     }
+    ],
+    [
+     1.8,
+     {
+      "happy": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "kieu": "hai-nguoi",
+   "nv": "ls",
+   "doi": "th2"
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Mua sáu tặng ba… thôi, ngươi là người đầu tiên giao dịch — tặng thêm một.",
+   "to": 0.7,
+   "at": 1.6,
+   "nv": "ls"
+  }
+ ],
+ "ma": "s52"
+}

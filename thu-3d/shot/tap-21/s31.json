@@ -1,0 +1,120 @@
+{
+ "dai": 3.6,
+ "boicanh": "chinh-vien",
+ "gio": "trua",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    -4.6,
+    0,
+    3.4
+   ],
+   "cao": 0.35,
+   "huong": 30
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    -3.8999999999999995,
+    0,
+    3.6
+   ],
+   "cao": 0.35,
+   "huong": 40
+  },
+  {
+   "loai": "vat",
+   "ten": "cu-phu",
+   "vi": [
+    -5.1,
+    0,
+    3.6
+   ],
+   "rot": [
+    0,
+    0.6,
+    0.15
+   ]
+  }
+ ],
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac-21t",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.0,
+      0.6
+     ],
+     "huong": -120,
+     "p": {
+      "handR": [
+       -0.3,
+       1.4,
+       0.5
+      ],
+      "fingR": "chi"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.7,
+    "angry": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -4.6,
+      0.35,
+      3.4
+     ],
+     "huong": 30,
+     "tay": "dui"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2.2,
+    1.6,
+    2.6
+   ],
+   "nhin": [
+    -2.6,
+    1.2,
+    1.6
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vt",
+   "text": "Vương Lâm sư đệ — việc cho rết nghìn chân ăn, giao cho ngươi đấy! Ngươi nhớ cẩn thận nhé!",
+   "to": 1.3,
+   "at": 0.3,
+   "nv": "vt"
+  }
+ ],
+ "ma": "s31"
+}

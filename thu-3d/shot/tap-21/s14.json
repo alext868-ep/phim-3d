@@ -1,0 +1,112 @@
+{
+ "dai": 5.0,
+ "boicanh": "chinh-vien",
+ "gio": "trua",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    -4.6,
+    0,
+    3.4
+   ],
+   "cao": 0.35,
+   "huong": 30
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    -3.8999999999999995,
+    0,
+    3.6
+   ],
+   "cao": 0.35,
+   "huong": 40
+  },
+  {
+   "loai": "vat",
+   "ten": "cu-phu",
+   "vi": [
+    -5.1,
+    0,
+    3.6
+   ],
+   "rot": [
+    0,
+    0.6,
+    0.15
+   ]
+  }
+ ],
+ "nv": {
+  "chu": {
+   "ma": "chu-su-ty",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -3.8999999999999995,
+      0.35,
+      3.6
+     ],
+     "huong": 40,
+     "tay": "dui",
+     "p": {
+      "head": [
+       -0.3,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -4.6,
+      0.35,
+      3.4
+     ],
+     "huong": 30,
+     "tay": "dui"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "chu",
+   "vl"
+  ],
+  "mo": "can",
+  "ong": 42
+ },
+ "thoai": [
+  {
+   "vai": "nkd",
+   "text": "Vương sư đệ đừng tự hạ mình. Bốn năm bế quan ở hậu sơn, gần như ai cũng hay ra ngoài — riêng đệ muội hiếm khi thấy. Tu luyện khô khan lắm… nói thật lòng — muội phục đệ.",
+   "at": 0.3,
+   "nv": "chu"
+  }
+ ],
+ "ma": "s14"
+}

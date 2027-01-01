@@ -1,0 +1,105 @@
+{
+ "dai": 4.6,
+ "boicanh": "suoi-nui",
+ "gio": "chieu",
+ "nv": {
+  "a": {
+   "ma": "dan-lang-1",
+   "co": 0.7,
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.6,
+      2.6
+     ],
+     "huong": 180,
+     "p": {
+      "spine": [
+       0.7,
+       0,
+       0
+      ],
+      "handR": [
+       -0.1,
+       0.25,
+       0.4
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.8
+   }
+  },
+  "b": {
+   "ma": "dan-lang-2",
+   "co": 0.7,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.8,
+      2.9
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "thu",
+   "ten": "ga",
+   "vi": [
+    -1.2,
+    0,
+    3.6
+   ],
+   "huong": 180
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.2,
+    1.2,
+    5.0
+   ],
+   "nhin": [
+    -1.2,
+    0.5,
+    2.6
+   ],
+   "fov": 42
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.6) brightness(1.02)",
+  "vignette": 0.35,
+  "fade_vao": 0.25,
+  "fade_ra": 0.25
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Trẻ con trong làng hay lật đá bắt rết con chơi, bắt cho gà ăn. Bị cắn thì sưng đỏ, rửa nước mấy bận, nằm nhà vài hôm — là khỏi.",
+   "at": 0.2
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "suoi",
+    0.25
+   ]
+  ]
+ },
+ "ma": "s04"
+}

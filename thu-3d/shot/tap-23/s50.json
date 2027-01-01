@@ -1,0 +1,69 @@
+{
+ "dai": 4.0,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": true,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "w": 1.0,
+   "d": 0.6,
+   "h": 0.72
+  },
+  {
+   "loai": "vat",
+   "ten": "hat-chau-so",
+   "vi": [
+    0.5,
+    0.76,
+    -0.5
+   ]
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.5,
+    0.8,
+    -0.5
+   ],
+   "tu": 1.4,
+   "mau": "do",
+   "co": 0.05
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.55,
+    0.95,
+    -0.3
+   ],
+   "nhin": [
+    0.5,
+    0.78,
+    -0.5
+   ],
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Thiên Nghịch châu.",
+   "nghi": true,
+   "at": 2.0,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s50"
+}

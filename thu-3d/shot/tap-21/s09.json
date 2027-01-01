@@ -1,0 +1,106 @@
+{
+ "dai": 3.6,
+ "boicanh": "chinh-vien",
+ "gio": "trua",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "dh": {
+   "ma": "dao-hu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.2,
+      -3.2
+     ],
+     "huong": 110,
+     "tay": "sau"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      -1.2,
+      -3.2
+     ],
+     "den": [
+      0,
+      -5.6
+     ],
+     "t0": 2.6,
+     "t1": 3.6
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    2.6,
+    2.6
+   ],
+   "n": 24,
+   "r": 2.2,
+   "dx": 1.0,
+   "dz": 1.0,
+   "huong": -100
+  }
+ ],
+ "quan_chung": 8,
+ "quan_chung_mau": [
+  [
+   0.5,
+   0.2,
+   0.62
+  ],
+  [
+   0.45,
+   0.18,
+   0.55
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dh",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "gia",
+   "text": "Các sư điệt Huyền Đạo Tông cần gì cứ nói với Vương Trác. Lão phu già rồi, không chen vào chỗ người trẻ nữa — các ngươi giao lưu nhiều vào.",
+   "at": 0.2,
+   "nv": "dh"
+  }
+ ],
+ "ma": "s09"
+}

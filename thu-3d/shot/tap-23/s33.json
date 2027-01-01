@@ -1,0 +1,91 @@
+{
+ "dai": 6.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    5,
+    -6
+   ],
+   "r": 3,
+   "tu": -5,
+   "ha": -5,
+   "ha_vi": [
+    0,
+    1.6,
+    -2.4
+   ]
+  },
+  {
+   "loai": "dao-tang",
+   "vi": [
+    0,
+    0,
+    -8
+   ],
+   "tu": 0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "tay": "buong",
+     "p": {
+      "head": [
+       -0.4,
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.2,
+    0.8,
+    3.0
+   ],
+   "nhin": [
+    0,
+    3,
+    -6
+   ],
+   "fov": 54,
+   "den": {
+    "nhin": [
+     0,
+     7,
+     -8
+    ],
+    "fov": 60
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Linh động kỳ — là cách tu chân quốc cấp bốn trở lên gọi chung người mới tu, tương đương Ngưng Khí của các ngươi. Rồi tới Trúc Cơ, Kết Đan, Nguyên Anh… Anh Biến — là cảnh giới trên Hoá Thần!",
+   "at": 0.2
+  }
+ ],
+ "ma": "s33"
+}

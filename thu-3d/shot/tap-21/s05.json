@@ -1,0 +1,88 @@
+{
+ "dai": 5.0,
+ "boicanh": "chinh-vien",
+ "gio": "trua",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "cm": {
+   "ma": "chuong-mon",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.4,
+      -3.6
+     ],
+     "huong": 60,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:lp"
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "angry": 0.2
+   }
+  },
+  "lp": {
+   "ma": "nam-thuy-linh-can",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      1.6
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "cm",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "cm",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "gia",
+   "text": "Năm trăm năm — Hằng Nhạc sa sút tới mức này, kém cả Huyền Đạo Tông vốn vô danh năm xưa, thua liền mấy trận. Tưởng lần này chắc thắng… ai ngờ họ lại có hai đệ tử đơn thuỷ linh căn.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "cm"
+  }
+ ],
+ "ma": "s05"
+}

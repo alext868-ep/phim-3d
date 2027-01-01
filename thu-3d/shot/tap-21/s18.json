@@ -1,0 +1,116 @@
+{
+ "dai": 4.0,
+ "boicanh": "chinh-vien",
+ "gio": "trua",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    -4.6,
+    0,
+    3.4
+   ],
+   "cao": 0.35,
+   "huong": 30
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    -3.8999999999999995,
+    0,
+    3.6
+   ],
+   "cao": 0.35,
+   "huong": 40
+  },
+  {
+   "loai": "vat",
+   "ten": "cu-phu",
+   "vi": [
+    -5.1,
+    0,
+    3.6
+   ],
+   "rot": [
+    0,
+    0.6,
+    0.15
+   ]
+  }
+ ],
+ "nv": {
+  "chu": {
+   "ma": "chu-su-ty",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -3.8999999999999995,
+      0.35,
+      3.6
+     ],
+     "huong": 40,
+     "tay": "dui",
+     "p": {
+      "head": [
+       0,
+       -0.5,
+       0
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.9
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "chu",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "chu",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "nkd",
+   "text": "Vương sư đệ — muội thấy tầng ba của đệ cũng tới đỉnh rồi, lúc nào cũng có thể đột phá. Chắc chẳng bao lâu nữa… đệ sẽ vượt muội.",
+   "at": 0.6,
+   "nv": "chu"
+  }
+ ],
+ "ma": "s18"
+}

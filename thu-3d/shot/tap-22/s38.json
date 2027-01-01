@@ -1,0 +1,101 @@
+{
+ "dai": 4.0,
+ "boicanh": "hnp-khu",
+ "gio": "dem",
+ "bc": {
+  "nhaNam": false
+ },
+ "hu": [
+  {
+   "loai": "den-long",
+   "vi": [
+    7.5,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    10.9,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    14.3,
+    2.3,
+    -2.2
+   ]
+  }
+ ],
+ "nv": {
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.0,
+      0.6
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.3
+     }
+    ],
+    [
+     2.0,
+     {
+      "happy": 0.8
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ls",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ls",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Lần này ta bỏ vốn lớn — nhưng vẫn câu cũ: các vị tuyệt đối không được dùng ở giao lưu ba ngày tới, không thì ta không bán!",
+   "at": 0.2,
+   "nv": "ls"
+  },
+  {
+   "vai": "tsh",
+   "text": "Lũ ngốc — ta càng dặn, các ngươi càng dùng. Tới lúc đó có trò hay xem.",
+   "nghi": true,
+   "nv": "ls"
+  }
+ ],
+ "ma": "s38"
+}

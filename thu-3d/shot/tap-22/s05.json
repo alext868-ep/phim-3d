@@ -1,0 +1,160 @@
+{
+ "dai": 5.0,
+ "boicanh": "rung",
+ "gio": "may-xam",
+ "bc": {
+  "tuyet": true
+ },
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 1.0
+  }
+ ],
+ "nv": {
+  "cha": {
+   "ma": "cha",
+   "co": 0.97,
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.4,
+      0.2
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.1,
+       1.5,
+       0.3
+      ],
+      "handL": [
+       0.1,
+       1.45,
+       0.3
+      ],
+      "fingR": "fist",
+      "fingL": "fist"
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.4,
+      0.2
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.1,
+       0.8,
+       0.6
+      ],
+      "handL": [
+       0.1,
+       0.8,
+       0.6
+      ]
+     },
+     "t0": 0.5
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.4,
+      0.2
+     ],
+     "huong": 90,
+     "p": {
+      "spine": [
+       0.5,
+       0,
+       0
+      ],
+      "handR": [
+       -0.05,
+       1.0,
+       0.25
+      ],
+      "fingR": "fist"
+     },
+     "t0": 2.8
+    }
+   ],
+   "cam": [
+    [
+     "riu",
+     "rightHand",
+     {
+      "rot": [
+       1.5708,
+       0,
+       0
+      ],
+      "den": 2.8
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     2.8,
+     {
+      "sad": 0.8,
+      "aa": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.6,
+    1.4,
+    2.6
+   ],
+   "nhin": [
+    0.6,
+    1.0,
+    0.2
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.6) brightness(1.02)",
+  "vignette": 0.35,
+  "fade_vao": 0.25,
+  "fade_ra": 0.25
+ },
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.4
+   ]
+  ],
+  "sfx": [
+   [
+    "go-duc",
+    0.6,
+    0.3
+   ],
+   [
+    "go-duc",
+    1.6,
+    0.3
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Năm xưa nhà còn nghèo, cha cậu không có tiền mua gỗ, phải tự lên núi đốn. Trên núi hàn khí nặng — cha bị phong hàn nhập thể, suýt mất mạng.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s05"
+}

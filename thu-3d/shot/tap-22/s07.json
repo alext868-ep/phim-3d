@@ -1,0 +1,103 @@
+{
+ "dai": 4.6,
+ "boicanh": "nha-vuong",
+ "gio": "may-xam",
+ "hu": [
+  {
+   "loai": "mua",
+   "tu": 0,
+   "den": 4.6
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    0.6,
+    0,
+    -2.2
+   ],
+   "huong": 180
+  }
+ ],
+ "nv": {
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.6,
+      0.45,
+      -2.2
+     ],
+     "huong": 180,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.15,
+       0.5,
+       0.25
+      ],
+      "handL": [
+       0.15,
+       0.5,
+       0.25
+      ],
+      "spine": [
+       0.3,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "tau",
+     "leftHand"
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.6,
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    1.2,
+    0.2
+   ],
+   "nhin": [
+    0.6,
+    0.8,
+    -2.2
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.6) brightness(1.02)",
+  "vignette": 0.35,
+  "fade_vao": 0.25,
+  "fade_ra": 0.25
+ },
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.2
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Cha khỏi bệnh, nhưng để lại bệnh căn — mỗi lần trời mưa, đau khắp người. Thầy lang bảo: độc rết làm dịu được.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s07"
+}

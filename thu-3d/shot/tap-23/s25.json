@@ -1,0 +1,116 @@
+{
+ "dai": 5.6,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    5,
+    -6
+   ],
+   "r": 3,
+   "tu": -5,
+   "noi": [
+    [
+     0.2,
+     5.6
+    ]
+   ]
+  },
+  {
+   "loai": "bui-no",
+   "vi": [
+    1.5,
+    1.0,
+    -4
+   ],
+   "tu": 1.6,
+   "co": 1.2,
+   "mau": [
+    1,
+    0.3,
+    0.1
+   ]
+  },
+  {
+   "loai": "quang-bac",
+   "nv": "vl",
+   "tu": 99
+  }
+ ],
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac-21t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.5,
+      -4
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "an": [
+    [
+     2.2,
+     true
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 1,
+    "sad": 0.8
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.6,
+    0.6
+   ],
+   "nhin": [
+    1.5,
+    1.2,
+    -4
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.4) sepia(0.5) hue-rotate(-30deg)",
+  "vignette": 0.4
+ },
+ "am": {
+  "sfx": [
+   [
+    "no",
+    1.6,
+    0.4
+   ],
+   [
+    "gio-manh",
+    1.6,
+    0.3,
+    3.0
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Nhất là thằng Vương Trác kia — theo tính ta, đã rút hồn phách nó ném vào luyện ngục luân hồi, rồi tới nhà nó diệt môn sạch sẽ!",
+   "at": 0.2
+  }
+ ],
+ "ma": "s25"
+}

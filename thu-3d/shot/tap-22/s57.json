@@ -1,0 +1,150 @@
+{
+ "dai": 4.0,
+ "boicanh": "hnp-khu",
+ "gio": "dem",
+ "bc": {
+  "nhaNam": false
+ },
+ "hu": [
+  {
+   "loai": "den-long",
+   "vi": [
+    7.5,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    10.9,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    14.3,
+    2.3,
+    -2.2
+   ]
+  },
+  {
+   "loai": "than-thuc",
+   "nv": "ls",
+   "tu": 0.8,
+   "r": 2
+  }
+ ],
+ "nv": {
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      11.0,
+      2.0
+     ],
+     "huong": 30,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      10.8,
+      1.8
+     ],
+     "huong": 30,
+     "tay": "buong",
+     "t0": 0.3
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     0.2,
+     {
+      "surprised": 0.7
+     }
+    ],
+    [
+     2.0,
+     {
+      "relaxed": 0.3
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      11.6,
+      2.6
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ls",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ls",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Một ánh mắt… mà như bị nhìn thấu bí mật trong lòng?! Rõ ràng là tầng ba… Chắc là ảo giác.",
+   "nghi": true,
+   "at": 0.8,
+   "nv": "ls"
+  }
+ ],
+ "ma": "s57"
+}
