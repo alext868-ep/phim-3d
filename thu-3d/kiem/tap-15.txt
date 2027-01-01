@@ -60,3 +60,40 @@ s57: khung trống (không thấy nhân vật nào) t=4.5 — đang có thoại
 s57: khung trống (không thấy nhân vật nào) t=5.0
 s58: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
 s03: qc10 chìm 0.24m → bù; qc11 chìm 0.24m → bù
+s08: đèn quá mạnh ở mặt → đã hạ đèn còn 16%
+s08: đèn quá mạnh ở mặt → đã hạ đèn còn 17%
+s21: người đang nói (vl) mất đầu khỏi khung t=4.5
+s21: người đang nói (vl) mất đầu khỏi khung t=5.0
+s21: người đang nói (vl) mất đầu khỏi khung t=5.5
+s21: người đang nói (vl) mất đầu khỏi khung t=6.0
+s21: người đang nói (vl) mất đầu khỏi khung t=6.5
+s21: người đang nói (vl) mất đầu khỏi khung t=7.0
+s21: người đang nói (vl) mất đầu khỏi khung t=7.5
+s21: người đang nói (vl) mất đầu khỏi khung t=8.0
+s21: người đang nói (vl) mất đầu khỏi khung t=8.5
+s26: khung trống (không thấy nhân vật nào) t=9.0
+s27: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 17%
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 29%
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 50%
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 58%
+s32: máy mốc 0 bị vật chắn → tiến qua  (k1, t=4.7)
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 57%
+s38: vl lọt vào đồ vật → đẩy ra 0.15m
+s46: đèn quá mạnh ở mặt → đã hạ đèn còn 44%
+s46: đèn quá mạnh ở mặt → đã hạ đèn còn 45%
+s46: đèn quá mạnh ở mặt → đã hạ đèn còn 47%
+s46: đèn quá mạnh ở mặt → đã hạ đèn còn 48%
+s46: đèn quá mạnh ở mặt → đã hạ đèn còn 42%
+s46: đèn quá mạnh ở mặt → đã hạ đèn còn 40%
+s46: đèn quá mạnh ở mặt → đã hạ đèn còn 43%
+s47: be lọt vào đồ vật → đẩy ra 0.26m
+s47: máy mốc 0 cắt đầu → ngóc máy (be, t=0.0)
+s47: đèn quá mạnh ở mặt → đã hạ đèn còn 52%
+s53: người đang nói (vl) mất đầu khỏi khung t=2.5
+s53: người đang nói (vl) mất đầu khỏi khung t=3.0
+s53: người đang nói (vl) mất đầu khỏi khung t=3.5
+s56: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s57: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s58: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
