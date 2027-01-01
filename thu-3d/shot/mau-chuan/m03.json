@@ -2,10 +2,7 @@
  "dai": 8.5,
  "boicanh": "hnp-khu",
  "gio": "trang-dem",
- "dienanh": {
-  "preset": "dem-trang",
-  "phoi_sang": 1.2
- },
+ "dienanh": "dem-trang",
  "nv": {
   "vl": {
    "ma": "vuong-lam-15t-ao-xam",
@@ -27,7 +24,7 @@
       -0.6
      ],
      "huong": -158,
-     "tay": "om-nguc"
+     "tay": "sau"
     }
    ],
    "nhin": [

@@ -33,7 +33,7 @@ const TAY = {
   'tay-cam': () => ({ handL: V(-0.08, 1.02, 0.16), handR: V(-0.02, 1.36, 0.12), elbowL: V(0.5, -0.6, 0.3), elbowR: V(-0.3, -0.8, 0.3), fingL: 'om', fingR: 'om', wristR: [0, 0, 0.9] }), // tay chống cằm suy nghĩ
   'chi': () => ({ handL: V(0.2, 0.84, 0.02), handR: V(-0.2, 1.3, 0.5), elbowR: V(-0.5, -0.5, 0), fingR: 'sword', wristR: [0, 0, 0.2] }), // chỉ tay về trước
   'giai-thich': (u) => { const w = Math.sin(u * 1.7); return { handL: V(0.18, 1.0 + 0.02 * w, 0.26), handR: V(-0.2, 1.04 - 0.03 * w, 0.3), elbowL: V(0.7, -0.5, 0), elbowR: V(-0.7, -0.5, 0), fingL: 'palm', fingR: 'palm', wristL: [0, 0, -0.5], wristR: [0, 0, -0.6] }; },
-  'om-nguc': () => ({ handL: V(0.2, 0.84, 0.02), handR: V(0.02, 1.16, 0.15), elbowR: V(-0.6, -0.6, 0), fingR: 'palm', wristR: [0, 0, 1.2] }),
+  'om-nguc': () => ({ handL: V(0.2, 0.84, 0.02), handR: V(0.0, 0.98, 0.18), elbowR: V(-0.7, -0.5, 0), fingR: 'relax', wristR: [0, 0, 0.9] }),
   'nam-chuoi': () => ({ handL: V(0.16, 0.92, 0.06), handR: V(0.1, 0.94, 0.12), elbowL: V(0.6, 0, -0.2), elbowR: V(-0.4, -0.4, 0.2), fingL: 'fist', fingR: 'fist' }), // tay đặt lên chuôi kiếm bên hông trái
   'cam-kiem': () => ({ handL: V(0.2, 0.84, 0.02), handR: V(-0.22, 0.86, 0.1), elbowR: V(-0.5, 0, -0.4), fingR: 'fist', wristR: [0.3, 0, 0] }),
   'vung-tay': (u) => { const k = sm(clamp(u / 0.35)); return { handL: V(0.2, 0.84, 0.02), handR: V(lerp(-0.05, -0.55, k), lerp(1.2, 1.3, k), lerp(0.25, 0.35, k)), elbowR: V(-0.6, -0.4, 0), fingR: 'palm', wristR: [0, 0, -0.8] }; }, // phất tay áo ra chiêu

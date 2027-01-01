@@ -17,7 +17,7 @@ export const PRESET = {
   'hoang-hon': { troi: [0.5, 0.5, 0.95], phoi: 1.0, tm: 'agx', tp: 1.25, bh: 1.05, keyNv: 0.7, key: 1.3, fill: 0.8, rim: [0xff8a5a, 1.8], vien: [0.6, 0.3, 0.2, 3.0], bong: [0.55, 0.55, 0.85],
     suong: { mau: [0.45, 0.42, 0.7], dac: 0.02, tu: 8, max: 0.6 }, nen: { lanh: 0.4, nhat: 0.2, toi: 0.12 }, tach: { bong: [0.018, 0.012, 0.072], sang: [0.072, 0.024, -0.018], can: 0.45 },
     bloom: { manh: 0.65, nguong: 1.0, rong: 0.6 }, tia: 0.7, gian: 0.03, vignette: 0.48 },
-  'dem-trang': { ao: 3.0, troi: [0.35, 0.45, 0.95], phoi: 1.15, tm: 'agx', tp: 1.3, bh: 1.0, key: 1.25, fill: 0.6, rim: [0x9ab8ff, 2.0], vien: [0.25, 0.35, 0.62, 3.5], bong: [0.5, 0.58, 0.95],
+  'dem-trang': { ao: 3.0, troi: [0.35, 0.45, 0.95], keyNv: 0.5, keyNvMau: 0xffc890, den: 0.045, troi_toi: 0.2, phoi: 0.92, tm: 'agx', tp: 1.35, bh: 1.0, key: 1.25, fill: 0.6, rim: [0x9ab8ff, 2.0], vien: [0.25, 0.35, 0.62, 3.5], bong: [0.5, 0.58, 0.95],
     suong: { mau: [0.12, 0.17, 0.32], dac: 0.03, tu: 6, max: 0.6 }, nen: { lanh: 0.3, nhat: 0.25, toi: 0.2 }, tach: { bong: [0, 0.018, 0.06], sang: [0.048, 0.03, 0], can: 0.6 },
     bloom: { manh: 0.9, nguong: 0.8, rong: 0.6 }, tia: 0.25, gian: 0.035, vignette: 0.55 },
   'hang': { ao: 4.5, phoi: 1.15, tm: 'agx', tp: 1.35, bh: 0.95, key: 1.5, fill: 0.5, rim: [0x9fd0ff, 1.5], vien: [0.3, 0.45, 0.55, 3.0], bong: [0.45, 0.55, 0.7],

@@ -50,8 +50,8 @@ SHOTS['m02'] = {
 
 # m03 — CẬN MẶT ĐÊM TRĂNG: trăng lạnh làm key + viền, đèn cột ấm phía sau; trung 50 mm qua cành lá → cận 85 mm → đặc tả mắt 135 mm, xoá phông mạnh (đèn thành đốm bokeh)
 SHOTS['m03'] = {
-  "dai": 8.5, "boicanh": "hnp-khu", "gio": "trang-dem", "dienanh": {"preset": "dem-trang", "phoi_sang": 1.2},
-  "nv": {"vl": {"ma": "vuong-lam-15t-ao-xam", "hd": [{"hd": "dung", "vi": [9.4, -0.6], "huong": -158, "tay": "buong"}, {"hd": "dung", "t0": 3.6, "vi": [9.4, -0.6], "huong": -158, "tay": "om-nguc"}],
+  "dai": 8.5, "boicanh": "hnp-khu", "gio": "trang-dem", "dienanh": "dem-trang",
+  "nv": {"vl": {"ma": "vuong-lam-15t-ao-xam", "hd": [{"hd": "dung", "vi": [9.4, -0.6], "huong": -158, "tay": "buong"}, {"hd": "dung", "t0": 3.6, "vi": [9.4, -0.6], "huong": -158, "tay": "sau"}],
                  "nhin": [[0, [-60, 70, -180]]], "bieucam": [[0, {"relaxed": 0.3}], [5.0, {"sad": 0.35, "relaxed": 0.2}]], "gio_toc": [[0, [0.4, 0.1, 0.3]]]}},
   "may": [
     {"t": 0, "kieu": "trung", "nv": "vl", "ong": 50, "goc": 40, "tien_canh": {"loai": "la", "ben": "phai", "xa": 0.8}, "dof": 0.7},
