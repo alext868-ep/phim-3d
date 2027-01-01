@@ -39,3 +39,9 @@ s28: qc1 chìm 0.30m → bù; qc3 chìm 0.30m → bù
 s35: qc5 chìm 0.30m → bù
 s37: máy mốc 0 cắt đầu → ngóc máy (hm, t=0.0)
 s44: qc8 chìm 0.30m → bù
+s52: tay ltu che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s54: tay ltu che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s62: tc chìm 0.30m → bù
+s65: tnb chìm 0.30m → bù
+s64: qc0 chìm 0.30m → bù
+s66: tnb chìm 0.30m → bù; qc9 chìm 0.30m → bù

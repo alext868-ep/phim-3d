@@ -20,3 +20,9 @@ def mac(S):
     for x in S:
         for d in (x.get('nv') or {}).values():
             if d.get('ma') == 'tu-y-hnp': d['co'] = 1.15  # người lớn, trước đứng cạnh Trương Cuồng trông như trẻ con
+    for m, td in (('s18', 0.06), ('s21', 0.06)): s[m]['nv']['th2']['toi'] = td; s[m]['nv']['th2'].pop('mau', None)
+    v, n = theo('cm', 34, 1.5, 0.0, -0.22); s['s26']['may'] = [dict(t=0, vi=v, nhin=n, fov=38)]; s['s26']['nv']['cm']['hd'][0]['p']['handR'] = [-0.28, 1.1, 0.4]
+    for m in ('s65', 's66'):  # khe nứt chạy ngang mặt đài, rộng đủ thấy từ trên cao
+        for h in s[m]['hu']:
+            if h['loai'] == 'vet-nut': h.update(vi=[3.95, 0.605, 0.6], dai=8.3)
+            if h['loai'] == 'bui-no': h['co'] = 0.7
