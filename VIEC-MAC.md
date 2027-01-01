@@ -14,4 +14,32 @@ Cách làm mỗi nhân vật: VRoid Studio, theo tờ mẫu trong `nhan-vat/*.jp
 - [ ] dan-lang — 3–4 dân làng nam/nữ đơn giản (áo vải nâu/xám/xanh), dùng làm vai quần chúng — tự thiết kế
 
 ## Chương 2–10
-(phiên kịch bản sẽ thêm ở đây)
+Mô tả chi tiết từng nhân vật: `kich-ban/nhan-vat-c1-10.md` (truyện tả ít → phần lớn là thiết kế riêng, giữ đúng chỗ truyện có tả). Chưa có tờ mẫu ảnh: làm thẳng theo mô tả. Sắp theo thứ tự xuất hiện (tập đầu tiên ghi trong ngoặc).
+- [ ] tam-to — (Tập 1, 4) Tam tổ thúc ~75 tuổi, bậc cao nhất họ Vương, tóc bạc trắng búi gọn trâm gỗ, râu bạc dài tới ngực, lưng hơi còng, chống gậy gỗ đầu rồng, áo dài nâu sẫm + áo khoác xám tro — tự thiết kế
+- [ ] vuong-hao — (Tập 2) Vương Hạo 15 tuổi, con chú Ba, da ngăm, mặt tròn "đầu hổ", mắt to láu lỉnh, lông mày rậm, tóc ngắn búi củ tỏi trên đỉnh buộc dây đỏ, áo vải vàng đất cộc tay + quần nâu, bụng áo độn phồng (giấu hộp ngọc) — tự thiết kế
+- [ ] truong-su-huynh — (Tập 2) Trương sư huynh (đệ tử Hằng Nhạc Phái họ Trương) ~22 tuổi, mặt lạnh góc cạnh, mày sắc, mắt hẹp sáng, tóc đen dài buộc cao đuôi ngựa + quan ngọc trắng nhỏ, áo đệ tử Hằng Nhạc trắng tay rộng viền xanh lam, đai lam, kiếm đeo lưng — tự thiết kế (mẫu áo đệ tử dùng chung)
+- [ ] tam-su-huynh — (Tập 2) Tam sư huynh (người chủ trì tuyển chọn) ~45 tuổi, "tiên phong đạo cốt", mặt dài lạnh, râu ba chòm đen gọn, tóc búi cao cài trâm ngọc đen, áo bào ĐEN tay rộng viền bạc, đai bạc — tự thiết kế
+- [ ] thieu-nu-linh-can — (Tập 2) thiếu nữ 15 tuổi đạt linh căn, thanh tú, mắt to sáng, tóc đen hai búi nhỏ + tóc xoã lưng, dây buộc hồng, áo vải hồng phấn + váy trắng — tự thiết kế
+- [ ] thi-sinh — (Tập 2–3) 4–6 thí sinh 15–16 tuổi nam/nữ (quần chúng), áo vải nhiều màu thường dân (xám, nâu, xanh đậm, chàm), kiểu tóc khác nhau; có thể biến thể từ dan-lang — tự thiết kế
+- [ ] de-tu-hnp — (Tập 2–6) 3 đệ tử Hằng Nhạc Phái quần chúng (2 nam 1 nữ), cùng áo trắng viền lam như truong-su-huynh, mặt lạnh, khác kiểu tóc — biến thể từ truong-su-huynh
+- [ ] trung-nien-mat-vang — (Tập 3) người trung niên mặt vàng như sáp ~50 tuổi, gầy, mắt buồn thương cảm, râu thưa, tóc búi lỏng dây vải, áo bào xám tro giản dị tay rộng — tự thiết kế
+- [ ] nu-de-tu — (Tập 3) nữ đệ tử Hằng Nhạc ~25 tuổi (ký danh lâu năm, gốc võ), mặt lạnh rắn rỏi, tóc buộc cao gọn, áo trắng viền lam bó tay kiểu võ, xà cạp — biến thể từ de-tu-hnp
+- [ ] thanh-nien-kiem-linh-cac — (Tập 3) thanh niên áo trắng coi Kiếm Linh Các ~24 tuổi, mặt trắng nhợt, mắt khinh người, tóc xoã buộc nửa, áo trắng tinh không viền, quạt/phất trần không cần — biến thể từ truong-su-huynh, đổi mặt + tóc
+- [ ] chu-sau — (Tập 4) Chú Sáu (em thứ sáu của Cha) ~35 tuổi, béo bụng phệ, mặt tròn đỏ, ria mép, mũ vải tròn, áo lụa nâu đỏ căng bụng — tự thiết kế
+- [ ] ngu-thuc — (Tập 4) Ngũ thúc (chú thứ năm của Cha, bậc trên) ~60 tuổi, gầy, mắt híp nhỏ ti hí, râu dê bạc, mũ đen, áo dài xanh rêu — tự thiết kế
+- [ ] tam-thuc — (Tập 4) Chú Ba (em thứ ba của Cha, cha Vương Hạo) ~38 tuổi, da ngăm, mặt tròn giống Vương Hạo, râu quai nón ngắn, khăn đầu nâu, áo vải vàng đất sang hơn — tự thiết kế
+- [ ] nu-quyen — (Tập 4) 3 phụ nữ họ hàng 35–50 tuổi (quần chúng, có một bà mai mặt phấn son), búi tóc cao cài hoa/trâm, áo lụa màu tươi (đỏ mận, xanh ngọc, vàng nghệ) — tự thiết kế
+- [ ] vuong-lam-15t-rach — (Tập 3, 5, 6) biến thể Vương Lâm 15t: cùng mặt/tóc, áo xám nâu rách toạc thành dải, vết máu khô ở tay/gối/ống chân, tóc rối xoã bớt — biến thể từ vuong-lam-15t (chỉ đổi áo/texture)
+- [ ] ma-truong-lao — (Tập 6) Mã trưởng lão ~65 tuổi, mặt đỏ au, lông mày rậm bạc, râu ngắn bạc, nóng tính, quan vàng nhỏ, áo bào đỏ thẫm viền đen — tự thiết kế
+- [ ] trung-nien-mat-lanh — (Tập 6) vị trung niên mặt lạnh trong nhóm trưởng lão (người nhận khối tinh thiết của Chú Tư) ~45 tuổi, mặt vuông lạnh, khoé miệng hơi cười, tóc búi quan bạc, áo bào lam sẫm — tự thiết kế
+- [ ] cam-bao-lao — (Tập 6) lão giả áo gấm ~70 tuổi, bụng tròn, mặt hồng hào ung dung, râu bạc chải mượt, áo gấm vàng nâu hoa văn mây, cầm chén trà — tự thiết kế
+- [ ] ly-truong-lao — (Tập 6) Lý trưởng lão ~90 tuổi, mặt đầy nếp nhăn, hay nhắm mắt, tóc + râu bạc dài, áo bào trắng ngà giản dị — tự thiết kế
+- [ ] hoang-thu-lang — (Tập 6) gã áo vàng coi Tạp Vụ Xứ (biệt danh "Hoàng Thử Lang") ~25 tuổi, mặt nhọn "mắt giặc mũi chuột", mắt ti hí đảo, ria lưa thưa, tóc búi lệch, áo đệ tử VÀNG đất viền nâu — tự thiết kế
+- [ ] hoang-y-de-tu — (Tập 6) đệ tử áo vàng coi dãy nhà ký danh (quần chúng), mặt chán đời — biến thể từ hoang-thu-lang, đổi mặt
+- [ ] truong-ho — (Tập 6) Trương Hổ 15–16 tuổi, ký danh đệ tử, gầy nhom, má hóp, mắt mệt nhưng lanh, tóc búi rối dây vải, áo ký danh XÁM bạc màu có mụn vá — tự thiết kế
+- [ ] ky-danh-de-tu — (Tập 6) 3–4 ký danh đệ tử quần chúng, cùng áo xám như truong-ho, mặt mệt, có người vác đòn gánh/xách thùng — biến thể từ truong-ho
+- [ ] vuong-lam-15t-ao-xam — (Tập 6) biến thể Vương Lâm 15t mặc áo ký danh đệ tử Hằng Nhạc: áo xám trơn tay hẹp, đai xám, thẻ bài gỗ đeo hông, dây đeo hạt châu lộ ở cổ (ẩn trong áo) — biến thể từ vuong-lam-15t
+- Không làm bằng VRoid (phim-3d tự lo, ghi để biết): bạch hổ (Tập 5), chim bay (Tập 5), hạt châu Thiên Nghịch (đạo cụ, Tập 5–6).
+
+## Ghi chú từ phim-3d (01/01/2027)
+- [ ] vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.
