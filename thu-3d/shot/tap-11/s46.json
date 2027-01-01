@@ -4,7 +4,8 @@
  "gio": "dem",
  "bc": {
   "cuaSang": "#2a3048",
-  "den": true
+  "den": true,
+  "tuongTruoc": true
  },
  "nv": {
   "vl": {
@@ -44,20 +45,20 @@
    "vi": {
     "nv": "vl",
     "bo": "nguc",
-    "goc": 55,
-    "xa": 0.95,
-    "cao": 0.2
+    "goc": 50,
+    "xa": 1.35,
+    "cao": 0.1
    },
    "nhin": {
     "nv": "vl",
     "bo": "nguc",
     "lech": [
      0,
-     -0.04,
+     0.05,
      0
     ]
    },
-   "fov": 32
+   "fov": 38
   }
  ],
  "am": {

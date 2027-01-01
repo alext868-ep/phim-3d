@@ -4,7 +4,8 @@
  "gio": "dem",
  "bc": {
   "cuaSang": "#2a3048",
-  "den": false
+  "den": false,
+  "tuongTruoc": true
  },
  "hu": [
   {
@@ -42,9 +43,9 @@
      "tay": "dui",
      "p": {
       "handR": [
-       -0.02,
-       1.42,
-       0.12
+       -0.05,
+       1.08,
+       0.14
       ],
       "fingR": "cam"
      }
@@ -87,7 +88,7 @@
     "nv": "vl",
     "bo": "dau",
     "goc": -20,
-    "xa": 0.6,
+    "xa": 0.7,
     "cao": 0
    },
    "nhin": {
@@ -99,22 +100,27 @@
      0
     ]
    },
-   "fov": 28
+   "fov": 30
   },
   {
    "t": 1.6,
    "vi": {
     "nv": "vl",
-    "bo": "tayP",
-    "goc": -10,
-    "xa": 0.4,
-    "cao": 0.06
+    "bo": "dau",
+    "goc": -35,
+    "xa": 0.55,
+    "cao": 0.02
    },
    "nhin": {
     "nv": "vl",
-    "bo": "tayP"
+    "bo": "dau",
+    "lech": [
+     0,
+     0.0,
+     0
+    ]
    },
-   "fov": 26
+   "fov": 30
   }
  ],
  "am": {

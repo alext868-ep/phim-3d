@@ -4,7 +4,8 @@
  "gio": "dem",
  "bc": {
   "cuaSang": "#3a4a6a",
-  "den": false
+  "den": false,
+  "tuongTruoc": true
  },
  "hu": [
   {
@@ -80,5 +81,11 @@
    ]
   ]
  },
- "ma": "s55"
+ "ma": "s55",
+ "dienanh": {
+  "vet": 0,
+  "bloom": {
+   "manh": 0.25
+  }
+ }
 }

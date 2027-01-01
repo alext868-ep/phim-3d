@@ -36,7 +36,7 @@ BOICANH['suoi-nui'] = (k, o) => {
   for (let i = 0; i < 40; i++) { const a = hash(i, 21) * 6.283, r = 7 + hash(i, 22) * 22; const x = Math.cos(a) * r, z = Math.sin(a) * r - 2; if (z > 6 && Math.abs(x) < 6) continue; cay(s, [x, 0.5 + (r - 7) * 0.05, z], 1.2 + hash(i, 23) * 1.2, i + 200); }
   const tc = new THREE.Group(); tc.position.set(4.2, 0, -2.8); s.add(tc); const vo = toon(0x4a3626);
   mesh(new THREE.CylinderGeometry(0.22, 0.34, 4.2, 9), vo, tc, [0, 2.1, 0], { outline: 0.01 }); const canh = mesh(new THREE.CylinderGeometry(0.09, 0.14, 2.0, 7), vo, tc, [-0.9, 2.2, 0.15], { rot: [0, 0, 1.35], outline: 0.008 });
-  for (let i = 0; i < 7; i++) mesh(new THREE.IcosahedronGeometry(0.9 + hash(i, 31) * 0.5, 1), toon(i % 2 ? 0x5f7f34 : 0x44602a), tc, [(hash(i, 32) - 0.6) * 2.4, 3.8 + hash(i, 33) * 1.2, (hash(i, 34) - 0.5) * 2], { scale: [1, 0.75, 1], outline: 0.02 });
+  for (let i = 0; i < 7; i++) mesh(new THREE.IcosahedronGeometry(0.9 + hash(i, 31) * 0.5, 1), toon(i % 2 ? 0x5f7f34 : 0x44602a), tc, [(hash(i, 32) - 0.6) * 2.4, 4.7 + hash(i, 33) * 1.1, (hash(i, 34) - 0.5) * 2], { scale: [1, 0.75, 1], outline: 0.02 });
   k.canhNgoi = V(3.2, 2.32, -2.65);
   buiCo(s, 140, [-10, 10, -6, 6], 3);
   nuiXa(k, { lop: [[120, 40, '#7a8aa0', 3], [170, 60, '#98a8bc', 5]] });
@@ -150,7 +150,7 @@ BOICANH['hoc-giau'] = (k, o) => {
   for (let i = 0; i < 9; i++) mesh(new THREE.IcosahedronGeometry(1.2 + hash(i, 1) * 0.6, 1), toon(i % 2 ? 0x55733a : 0x3f5a2a), g, [(hash(i, 2) - 0.5) * 4, 5 + hash(i, 3) * 1.5, (hash(i, 4) - 0.3) * 2.5], { scale: [1, 0.7, 1], outline: 0.02 });
   for (const x of [-0.6, 0, 0.6]) mesh(new THREE.CircleGeometry(0.2, 10), toon(0x3a2a1a), s, [0.4 + x, 0.012, -0.9], { rot: [-Math.PI / 2, 0, 0], cast: false, outline: false }); // ba hốc đất
   for (let i = 0; i < 10; i++) daKhoi(s, [(hash(i, 5) - 0.5) * 8, 0, -1.5 + (hash(i, 6) - 0.5) * 3], 0.15 + hash(i, 7) * 0.35, i + 130, { reu: 0.7 });
-  k.capNhat.push(t => { for (let i = 0; i < 60; i++) { const x = -6 + hash(i, 8) * 12 + Math.sin(t * 0.1 + i) * 0.5, z = -2 + hash(i, 9) * 6; k.DUST.emit(V(x, 0.3 + hash(i, 10) * 1.6, z), 1.2 + hash(i, 11) * 1.5, [0.9, 0.92, 0.95], 0.08); } }); // sương mù sớm
+  k.capNhat.push(t => { for (let i = 0; i < 60; i++) { const x = -6 + hash(i, 8) * 12 + Math.sin(t * 0.1 + i) * 0.5, z = -2 + hash(i, 9) * 6; k.DUST.emit(V(x, 0.3 + hash(i, 10) * 1.6, z), 1.2 + hash(i, 11) * 1.5, [0.9, 0.92, 0.95], 0.032); } }); // sương mù sớm (đậm quá thì nuốt mất người)
   return { hoc: [0.4, 0, -0.9] };
 };
 

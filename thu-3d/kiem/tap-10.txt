@@ -114,3 +114,54 @@ s46: khung trống (không thấy nhân vật nào) t=0.0
 s46: khung trống (không thấy nhân vật nào) t=0.5
 s52: khung trống (không thấy nhân vật nào) t=0.0
 s52: khung trống (không thấy nhân vật nào) t=0.5
+s10: người đang nói (vl) mất đầu khỏi khung t=3.0
+s10: khung trống (không thấy nhân vật nào) t=3.0 — đang có thoại
+s10: người đang nói (vl) mất đầu khỏi khung t=3.5
+s10: khung trống (không thấy nhân vật nào) t=3.5 — đang có thoại
+s10: khung trống (không thấy nhân vật nào) t=4.0
+s11: người đang nói (ton) mất đầu khỏi khung t=4.5
+s11: khung trống (không thấy nhân vật nào) t=4.5 — đang có thoại
+s11: người đang nói (ton) mất đầu khỏi khung t=5.0
+s11: khung trống (không thấy nhân vật nào) t=5.0 — đang có thoại
+s11: người đang nói (ton) mất đầu khỏi khung t=5.5
+s11: khung trống (không thấy nhân vật nào) t=5.5 — đang có thoại
+s11: người đang nói (ton) mất đầu khỏi khung t=6.0
+s11: khung trống (không thấy nhân vật nào) t=6.0 — đang có thoại
+s11: người đang nói (ton) mất đầu khỏi khung t=6.5
+s11: khung trống (không thấy nhân vật nào) t=6.5 — đang có thoại
+s11: người đang nói (ton) mất đầu khỏi khung t=7.0
+s11: khung trống (không thấy nhân vật nào) t=7.0 — đang có thoại
+s11: người đang nói (ton) mất đầu khỏi khung t=7.5
+s11: khung trống (không thấy nhân vật nào) t=7.5 — đang có thoại
+s11: người đang nói (ton) mất đầu khỏi khung t=8.0
+s11: khung trống (không thấy nhân vật nào) t=8.0 — đang có thoại
+s11: người đang nói (ton) mất đầu khỏi khung t=8.5
+s11: khung trống (không thấy nhân vật nào) t=8.5 — đang có thoại
+s11: người đang nói (ton) mất đầu khỏi khung t=9.0
+s11: khung trống (không thấy nhân vật nào) t=9.0 — đang có thoại
+s11: người đang nói (ton) mất đầu khỏi khung t=9.5
+s11: khung trống (không thấy nhân vật nào) t=9.5 — đang có thoại
+s11: khung trống (không thấy nhân vật nào) t=10.0
+s13: khung trống (không thấy nhân vật nào) t=0.0
+s13: khung trống (không thấy nhân vật nào) t=3.0
+s13: khung trống (không thấy nhân vật nào) t=3.5
+s14: khung trống (không thấy nhân vật nào) t=0.0
+s14: khung trống (không thấy nhân vật nào) t=0.5
+s14: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s14: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s28: đèn quá mạnh ở mặt → đã hạ đèn còn 49%
+s28: đèn quá mạnh ở mặt → đã hạ đèn còn 52%
+s30: đèn quá mạnh ở mặt → đã hạ đèn còn 52%
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 50%
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 49%
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 55%
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 54%
+s36: đèn quá mạnh ở mặt → đã hạ đèn còn 48%
+s36: đèn quá mạnh ở mặt → đã hạ đèn còn 51%
+s36: đèn quá mạnh ở mặt → đã hạ đèn còn 52%
+s36: đèn quá mạnh ở mặt → đã hạ đèn còn 53%
+s35: đèn quá mạnh ở mặt → đã hạ đèn còn 50%
+s35: đèn quá mạnh ở mặt → đã hạ đèn còn 49%
+s39: ton chìm 0.16m → bù
+s46: khung trống (không thấy nhân vật nào) t=0.0
+s46: khung trống (không thấy nhân vật nào) t=0.5

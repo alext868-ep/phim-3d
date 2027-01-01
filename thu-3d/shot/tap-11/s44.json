@@ -4,7 +4,8 @@
  "gio": "dem",
  "bc": {
   "cuaSang": "#2a3048",
-  "den": true
+  "den": true,
+  "tuongTruoc": true
  },
  "nv": {
   "vl": {
@@ -65,19 +66,19 @@
     "nv": "vl",
     "bo": "nguc",
     "goc": 20,
-    "xa": 0.9,
-    "cao": 0.1
+    "xa": 1.35,
+    "cao": 0.05
    },
    "nhin": {
     "nv": "vl",
     "bo": "nguc",
     "lech": [
      0,
-     -0.04,
+     0.02,
      0
     ]
    },
-   "fov": 32
+   "fov": 38
   }
  ],
  "hk": {
@@ -120,5 +121,11 @@
    ]
   ]
  },
- "ma": "s44"
+ "ma": "s44",
+ "dienanh": {
+  "vet": 0,
+  "bloom": {
+   "manh": 0.25
+  }
+ }
 }

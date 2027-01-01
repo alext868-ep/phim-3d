@@ -4,7 +4,8 @@
  "gio": "dem",
  "bc": {
   "cuaSang": "#2a3048",
-  "den": false
+  "den": false,
+  "tuongTruoc": true
  },
  "hu": [
   {
@@ -42,9 +43,9 @@
      "tay": "dui",
      "p": {
       "handR": [
-       -0.02,
-       1.05,
-       0.35
+       -0.06,
+       0.82,
+       0.34
       ],
       "fingR": "cam"
      }

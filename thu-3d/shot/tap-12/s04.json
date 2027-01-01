@@ -4,7 +4,8 @@
  "gio": "dem",
  "bc": {
   "cuaSang": "#2a3048",
-  "den": false
+  "den": false,
+  "tuongTruoc": true
  },
  "hu": [
   {
@@ -42,14 +43,14 @@
      "tay": "dui",
      "p": {
       "handR": [
-       -0.02,
-       1.05,
-       0.35
+       -0.06,
+       0.9,
+       0.36
       ],
       "handL": [
-       0.05,
-       1.02,
-       0.35
+       0.08,
+       0.88,
+       0.36
       ],
       "fingR": "cam",
       "fingL": "sword"
@@ -91,21 +92,21 @@
    "t": 0,
    "vi": {
     "nv": "vl",
-    "bo": "tayP",
-    "goc": -20,
-    "xa": 0.45,
-    "cao": 0.08
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.0,
+    "cao": 0.05
    },
    "nhin": {
     "nv": "vl",
-    "bo": "tayP",
+    "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.2,
      0
     ]
    },
-   "fov": 28
+   "fov": 34
   }
  ],
  "thoai": [
