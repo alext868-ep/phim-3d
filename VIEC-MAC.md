@@ -11,6 +11,7 @@ export FFMPEG=~/bin/ffmpeg
 node dung_tap.mjs tap-NN --song 3        # render các shot chưa có/đã đổi + ghép → xuat/tap-NN.mp4
 ```
 (Đọc `thu-3d/ENGINE.md` và `xuat/TIEN-DO.md` để biết tập nào đã sẵn giọng/shot. Trên Mac render tự dùng GPU Metal; đặt `CPU=1` nếu lỗi đồ hoạ.)
+CHỐNG TRÙNG VIỆC với máy chủ: trước khi render tập NN, tạo `xuat/dang-render-tap-NN.txt` (ghi "Mac" + giờ), commit + push ngay; render xong xoá tệp đó rồi commit `xuat/tap-NN.mp4`. Thấy tệp khoá của máy chủ thì bỏ qua tập đó. Máy chủ đang render tạm tới khi Mac vào việc (~20h).
 Vòng lặp: git pull → tập nào có shot + giọng mà chưa có `xuat/tap-NN.mp4` (hoặc `xuat/CHO-NHAN-VAT.md` ghi cần render lại) → render → tự xem vài khung → commit `xuat/tap-NN.mp4` (nếu >90MB thì nén lại) → push → báo 1 dòng trong `xuat/TIEN-DO.md` mục "Mac". Xen kẽ với việc tạo nhân vật còn lại bên dưới (ưu tiên nhân vật nào tập sắp render cần).
 
 ## ⚡ LÀM THEO MẪU (hướng đối tượng — chủ dự án yêu cầu): nhân vật sau chỉ ~5 phút
