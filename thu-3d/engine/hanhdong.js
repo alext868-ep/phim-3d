@@ -24,7 +24,30 @@ const TAY = {
   'xach-thung': () => ({ handR: V(-0.24, 0.74, 0.04), elbowR: V(-0.3, 0, -0.2), fingR: 'fist', handL: V(0.2, 0.86, 0.06), fingL: 'relax' }),
   thien: () => ({ handL: V(0.02, 0.0, 0.2), handR: V(-0.02, 0.0, 0.2), elbowL: V(0.7, -0.3, 0.2), elbowR: V(-0.7, -0.3, 0.2), fingL: 'palm', fingR: 'palm' }), // (toạ độ y do 'toa-thien' đặt lại theo hông)
   'lau-mat': () => ({ handL: V(0.2, 0.82, 0.02), handR: V(-0.04, 1.36, 0.1), elbowR: V(-0.5, -0.6, 0.1), fingR: 'om', wristR: [0, 0, 0.6] }),
+  // ---- tư thế cổ trang/ tiên hiệp tự nhiên (phim-my-thuat) ----
+  'om-quyen': () => ({ handL: V(0.0, 1.1, 0.24), handR: V(-0.02, 1.08, 0.22), elbowL: V(0.9, -0.3, 0), elbowR: V(-0.9, -0.3, 0), fingL: 'palm', fingR: 'fist', wristL: [0, 0, 1.3], wristR: [0, 0, 0.9] }), // bão quyền: tay trái ốp nắm đấm phải trước ngực
+  'ket-an': (u) => ({ handL: V(0.015, 1.12, 0.2), handR: V(-0.015, 1.12, 0.2), elbowL: V(0.7, -0.5, 0), elbowR: V(-0.7, -0.5, 0), fingL: 'seal', fingR: 'seal', wristL: [0, 0, 1.5], wristR: [0, 0, 1.5] }), // hai tay kết ấn trước ngực
+  'ket-an-1': (u) => ({ handL: V(0.03, 0.88, -0.16), handR: V(-0.06, 1.34, 0.24), elbowL: V(0.6, 0, -0.3), elbowR: V(-0.7, -0.6, 0), fingL: 'om', fingR: 'sword', wristR: [0, 0, 1.4] }), // kiếm chỉ trước mặt, tay kia sau lưng
+  'mot-tay-sau': () => ({ handL: V(0.04, 0.88, -0.16), handR: V(-0.1, 0.98, 0.16), elbowL: V(0.6, 0, -0.3), elbowR: V(-0.6, -0.4, 0), fingL: 'om', fingR: 'relax', wristR: [0, 0, 0.5] }), // bậc trên: một tay chắp sau lưng, tay kia trước bụng
+  'vuot-rau': (u) => ({ handL: V(0.04, 0.88, -0.16), handR: V(-0.02, 1.3 - 0.05 * (0.5 + 0.5 * Math.sin(u * 1.6)), 0.14), elbowL: V(0.6, 0, -0.3), elbowR: V(-0.6, -0.6, 0), fingL: 'om', fingR: 'om', wristR: [0, 0, 0.8] }),
+  'tay-cam': () => ({ handL: V(-0.08, 1.02, 0.16), handR: V(-0.02, 1.36, 0.12), elbowL: V(0.5, -0.6, 0.3), elbowR: V(-0.3, -0.8, 0.3), fingL: 'om', fingR: 'om', wristR: [0, 0, 0.9] }), // tay chống cằm suy nghĩ
+  'chi': () => ({ handL: V(0.2, 0.84, 0.02), handR: V(-0.2, 1.3, 0.5), elbowR: V(-0.5, -0.5, 0), fingR: 'sword', wristR: [0, 0, 0.2] }), // chỉ tay về trước
+  'giai-thich': (u) => { const w = Math.sin(u * 1.7); return { handL: V(0.18, 1.0 + 0.02 * w, 0.26), handR: V(-0.2, 1.04 - 0.03 * w, 0.3), elbowL: V(0.7, -0.5, 0), elbowR: V(-0.7, -0.5, 0), fingL: 'palm', fingR: 'palm', wristL: [0, 0, -0.5], wristR: [0, 0, -0.6] }; },
+  'om-nguc': () => ({ handL: V(0.2, 0.84, 0.02), handR: V(0.02, 1.16, 0.15), elbowR: V(-0.6, -0.6, 0), fingR: 'palm', wristR: [0, 0, 1.2] }),
+  'nam-chuoi': () => ({ handL: V(0.16, 0.92, 0.06), handR: V(0.1, 0.94, 0.12), elbowL: V(0.6, 0, -0.2), elbowR: V(-0.4, -0.4, 0.2), fingL: 'fist', fingR: 'fist' }), // tay đặt lên chuôi kiếm bên hông trái
+  'cam-kiem': () => ({ handL: V(0.2, 0.84, 0.02), handR: V(-0.22, 0.86, 0.1), elbowR: V(-0.5, 0, -0.4), fingR: 'fist', wristR: [0.3, 0, 0] }),
+  'vung-tay': (u) => { const k = sm(clamp(u / 0.35)); return { handL: V(0.2, 0.84, 0.02), handR: V(lerp(-0.05, -0.55, k), lerp(1.2, 1.3, k), lerp(0.25, 0.35, k)), elbowR: V(-0.6, -0.4, 0), fingR: 'palm', wristR: [0, 0, -0.8] }; }, // phất tay áo ra chiêu
 };
+// trọng tâm tự nhiên (contrapposto): dồn trọng lượng lên một chân, hông nghiêng, vai nghiêng ngược, đổi chân chậm theo thời gian
+export function trongTam(p, t, ben, chuKy = 9, manh = 1) {
+  const ph = (t / chuKy) % 1; const w = ben * (ph < 0.5 ? 1 : -1) * 1; // đổi chân mỗi nửa chu kỳ, chuyển mềm 1.4 s
+  const x = t % (chuKy / 2), chuyen = chuKy / 2 - x < 1.4 ? sm((x - (chuKy / 2 - 1.4)) / 1.4) : 0; const v = lerp(w, -w, chuyen) * manh;
+  p.hipX = (p.hipX || 0) + 0.028 * v; p.hipRoll = (p.hipRoll || 0) + 0.055 * v; p.drop = (p.drop || 0) + 0.008 * Math.abs(v);
+  p.spine = [...(p.spine || [0, 0, 0])]; p.spine[2] -= 0.04 * v; p.chest = [...(p.chest || [0, 0, 0])]; p.chest[2] -= 0.03 * v; p.head = [...(p.head || [0, 0, 0])]; p.head[2] += 0.03 * v;
+  const tu = v > 0 ? 'footR' : 'footL'; const f = p[tu]; if (f?.isVector3) p[tu] = f.clone().add(V((v > 0 ? -0.035 : 0.035) * Math.abs(v), 0, 0.07 * Math.abs(v))); // chân nghỉ hơi bước ra trước
+  p.hipYaw = (p.hipYaw || 0) + 0.05 * v;
+  return p;
+}
 function tayPose(p, kind, u = 0) { if (kind && TAY[kind]) Object.assign(p, TAY[kind](u)); }
 const tron = (a, b, k) => { // trộn hai tư thế (số, mảng, Vector3)
   if (k <= 0) return a; if (k >= 1) return b; const o = { ...a };
@@ -272,6 +295,11 @@ export function tuThe(nv, d, t, ctx) {
     if (k < 1 && prev) { const pp = (HD[prev.hd] || HD.dung)(nv, (cur.t0 ?? 0) - (prev.t0 ?? 0), { ...d, ...prev }, ctx); p = tron(pp, p, sm(k)); }
   }
   p.spine = [...(p.spine || [0, 0, 0])]; p.neck = [...(p.neck || [0, 0, 0])]; p.head = [...(p.head || [0, 0, 0])];
+  // đứng: dồn trọng tâm một chân (contrapposto) — tắt bằng "trong_tam": 0
+  if (['dung', 'nhin-xa'].includes(cur.hd || 'dung') && !cur.cui && cur.tu_huong == null && (d.trong_tam ?? cur.trong_tam) !== 0) {
+    const h = hash(nv.ma.length * 7 + (nv.id || '').length, 21); const ben = (d.trong_tam ?? cur.trong_tam) || (h < 0.5 ? 1 : -1);
+    const kp = prev && !cur.cat ? sm((t - (cur.t0 ?? 0)) / 0.5) : 1; trongTam(p, t + h * 5, ben, 8 + h * 5, 0.9 * kp);
+  }
   // thở
   const br = Math.sin((t + hash(ctx.seed || 1, nv.ma.length) * 3) * 2 * Math.PI / (d.tho || 3.4));
   p.spine[0] += 0.014 * br; p.chest = [...(p.chest || [0, 0, 0])]; p.chest[0] += 0.008 * br;

@@ -18,6 +18,7 @@ import { BOICANH, anhSang, ghe, banGhe, denDau, khoi, xeNgua, denLong, nguoiDon,
 import { phiKiem, vetSang, laBay, buiNang, domSang, camDo, doVat, duong, kiemQuang, truongHong, cuonGio, loeDau, bayMau, loeDiem, vetMau, songKhi, hut, suong, buiNo, tiaLua, haoQuang, vetChem } from './engine/hieuung.js';
 import { datMay, tienCanh } from './engine/mayquay.js';
 import { DienAnh, chuThe } from './engine/dienanh.js';
+import { phapTran, kiemKhi, vongChem, vetTay, vaCham, hatLinh } from './engine/hieuung3.js';
 import { taoHo, nguaXe, taoThu } from './engine/thucanh.js';
 import './engine/boicanh2.js'; // bối cảnh chương 11–20 (tự đăng ký vào BOICANH)
 import { thoNap, mayBay, phuChan, camChe, hutNuoc, suongGia, thanThuc, phuBay } from './engine/hieuung2.js';
@@ -68,6 +69,12 @@ for (const [i, h] of (S.hu || []).entries()) {
   else if (h.loai === 'ban-tron') { for (const q of h.vi) { const g = new THREE.Group(); g.position.set(q[0], q[2] || 0, q[1]); k.scene.add(g); const top = new THREE.Mesh(new THREE.CylinderGeometry(0.75, 0.75, 0.06, 24), new THREE.MeshToonMaterial({ color: 0x8a5a38 })); top.position.y = 0.74; top.castShadow = top.receiveShadow = true; g.add(top); const chan = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.2, 0.72, 10), new THREE.MeshToonMaterial({ color: 0x5a3a24 })); chan.position.y = 0.36; g.add(chan); for (let i = 0; i < 5; i++) { const b = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.07, 0.05, 12), new THREE.MeshToonMaterial({ color: [0xd8ccb4, 0xc09060, 0x8a3a2a][i % 3] })); b.position.set(Math.cos(i * 1.26) * 0.35, 0.8, Math.sin(i * 1.26) * 0.35); g.add(b); } if (h.nguoi) for (let i = 0; i < (h.nguoi || 0); i++) { const a = i / h.nguoi * 6.283 + q[0]; nguoiDon(k.scene, [q[0] + Math.cos(a) * 1.15, q[2] || 0, q[1] + Math.sin(a) * 1.15], [0x6a5a48, 0x4a5a6a, 0x7a4a3a, 0x5a6a4a, 0x8a7a5a][i % 5], 0.95, -a - Math.PI / 2); } } }
   else if (h.loai === 'day-treo') { const A = V3(h.a), B = V3(h.b); const L = A.distanceTo(B); const c = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, L, 5), new THREE.MeshToonMaterial({ color: 0x8a7a60 })); c.position.copy(A.clone().lerp(B, 0.5)); c.quaternion.setFromUnitVectors(V(0, 1, 0), B.clone().sub(A).normalize()); k.scene.add(c); }
   else if (h.loai === 'kiem-quang') kiemQuang(k, h);
+  else if (h.loai === 'phap-tran') phapTran(k, h);
+  else if (h.loai === 'kiem-khi') kiemKhi(k, h);
+  else if (h.loai === 'vong-chem') vongChem(k, h);
+  else if (h.loai === 'vet-tay') vetTay(k, h);
+  else if (h.loai === 'va-cham') vaCham(k, h);
+  else if (h.loai === 'hat-linh') hatLinh(k, h);
   else if (h.loai === 'cam-che') camChe(k, h);
   else if (h.loai === 'phu-bay') phuBay(k, h, doVat);
   else if (h.loai === 'hut-nuoc') hutNuoc(k, h);
@@ -97,7 +104,7 @@ await Promise.all(Object.entries(defs).map(async ([id, d]) => {
   if (d.toi) nv.vrm.scene.traverse(m => { if (m.isMesh) { const ms = Array.isArray(m.material) ? m.material : [m.material]; ms.forEach(x => { x.color?.multiplyScalar(d.toi); x.shadeColorFactor?.multiplyScalar(d.toi); }); } });
   for (const c of d.cam || []) camDo(k, nv, c[0], c[1] || 'rightHand', c[2] || {});
 }));
-const ctx = { nv: NV, camera: k.camera, seed: (S.ma || 'x').length };
+const ctx = { nv: NV, camera: k.camera, seed: (S.ma || 'x').length }; k._ctx = ctx;
 // ---- quần chúng VRM: chọn ít chỗ trong khung hình (ít mà thật), nhuộm áo khác nhau, nhịp sống nhẹ ----
 {
   const chinh = Object.values(defs).map(d => { const a = (d.hd || [])[0] || {}; const v = a.vi || a.tu; if (a.ghe) return [a.ghe[0], a.ghe[2]]; return v ? [v[0], v.length > 2 && a.hd !== 'dung' ? v[2] : v[1]] : null; }).filter(Boolean);
@@ -135,7 +142,7 @@ if (GIO_NHA) { AS.sun.intensity *= 0.45; k.scene.traverse(o => { if (o.isHemisph
 // ---- đêm: viền sáng lạnh (rim) trên nhân vật + đèn ấm đi theo máy → giữ không khí đêm nhưng mặt rõ ----
 const DEM = /dem/.test(k.gio) || S.hk?.dem;
 const DA = S.dienanh === false ? null : new DienAnh(k, S.dienanh, { gio: k.gio, boicanh: S.boicanh });
-if (DA) { DA.dungAnhSang(AS, NV); if (S.hk?.vignette == null) S.hk = { ...(S.hk || {}), vignette: DA.p.vignette };
+if (DA) { k.DA = DA; DA.dungAnhSang(AS, NV); if (S.hk?.vignette == null) S.hk = { ...(S.hk || {}), vignette: DA.p.vignette };
   for (const [ti, v, m, tc] of S.hk?.song || []) DA.themSong(ti, typeof v === 'string' ? (NV[v.split(':')[1]]?.diem('nguc') || V()) : V3(v), m ?? 1, tc ?? 1.2);
   if (DEM) { const fill = new THREE.PointLight(0xffd2a0, 1.6, 9, 1.3); k.scene.add(fill); k.capNhat.unshift(() => { const c = k.camera, r = V(1, 0, 0).applyQuaternion(c.quaternion), f = V(0, 0, -1).applyQuaternion(c.quaternion); fill.position.copy(c.position).addScaledVector(r, 0.9).add(V(0, 0.6, 0)).addScaledVector(f, 0.8); }); } }
 const TC = tienCanh(k, S.may || []);
@@ -214,7 +221,7 @@ window.renderFrame = (frame) => {
   const cam = datMay(k.camera, S.may || [{ t: 0, vi: [0, 1.6, 6], nhin: [0, 1, 0] }], t, ctx, DAI);
   const cut = cam !== lastShot; lastShot = cam; TC(cam, k.camera);
   for (const [id, d] of Object.entries(defs)) {
-    const nv = NV[id]; if (!nv) continue; if (nv.vrm.lookAt) { const lk = giaTri(d.mat, t) ?? giaTri(d.nhin, t); nv.vrm.lookAt.target = lk === 'may' ? k.camera : null; nv.vrm.lookAt.autoUpdate = lk === 'may'; }
+    const nv = NV[id]; if (!nv) continue; if (nv.vrm.lookAt) { const lk = giaTri(d.mat, t) ?? giaTri(d.nhin, t); if (lk === 'may') { nv.vrm.lookAt.target = k.camera; nv.vrm.lookAt.autoUpdate = true; } else if (nv._lookTgt && d.mat_theo !== false) { nv._mt = nv._mt || new THREE.Object3D(); nv._mt.position.copy(nv._lookTgt); nv._mt.updateMatrixWorld(true); nv.vrm.lookAt.target = nv._mt; nv.vrm.lookAt.autoUpdate = true; } else { nv.vrm.lookAt.target = null; nv.vrm.lookAt.autoUpdate = false; } } // mắt nhìn theo mục tiêu
     if (lastFrame < 0) { for (let i = 0; i < 72; i++) nv.vrm.update(1 / FPS / 2); } else { nv.vrm.update(dt / 2); nv.vrm.update(dt / 2); }
   }
   k.FX.begin(); k.DUST.begin();
