@@ -41,3 +41,5 @@
 ## Nhân vật: Vương Lâm 15 tuổi
 - Tệp: `nhan-vat/vuong-lam-15t.vrm` (VRM 1.0), tệp nguồn để sửa tiếp: `nhan-vat/vuong-lam-15t.vroid`.
 - Tự tạo bằng VRoid Studio 2.18.1 theo tờ mẫu `../nhan-vat/vuong-lam-15t-goc.jpg`, dùng mẫu tóc/áo/giày có sẵn của VRoid; hoạ tiết áo, đai, quần, giày đã sửa lại.
+- Dùng trong `scene.html` (`vl-doi-thuong-10s.mp4`) và vai Vương Lâm trong `danh.html` (`vl-danh-nhau-10s.mp4`).
+- Vai Vương Trác trong `danh.html` vẫn là Seed-san: video đánh nhau **vẫn phải ghi công** "Seed-san model by VirtualCast, Inc.".

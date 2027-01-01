@@ -138,7 +138,7 @@ scene.add(dust);
 
 // ---------- nhân vật ----------
 const loader = new GLTFLoader(); loader.register(p => new VRMLoaderPlugin(p));
-const gltf = await loader.loadAsync('/tai-ve/Seed-san.vrm');
+const gltf = await loader.loadAsync('/nhan-vat/vuong-lam-15t.vrm');
 const vrm = gltf.userData.vrm;
 VRMUtils.removeUnnecessaryVertices(gltf.scene);
 const root = new THREE.Group(); root.add(vrm.scene); scene.add(root);
@@ -198,9 +198,23 @@ function legIK(hy, hz, ay, az) {
 }
 function setLeg(side, hipY, hipZ, ay, az, pitch = 0) {
   const ik = legIK(hipY, hipZ, ay, az);
-  B(side + 'UpperLeg').rotation.set(-(ik.thigh - pitch), 0, 0);
+  B(side + 'UpperLeg').rotation.set(-(ik.thigh + pitch), 0, 0); // hông ngả trước → đùi phải bù thêm về trước
   B(side + 'LowerLeg').rotation.set(ik.knee, 0, 0);
-  B(side + 'Foot').rotation.set(ik.thigh - ik.knee - pitch, 0, 0);
+  B(side + 'Foot').rotation.set(ik.thigh - ik.knee, 0, 0);
+}
+
+// IK tay: đưa cổ tay tới T, khuỷu hướng về Pole (toạ độ thế giới)
+function aimBone(b, restLocal, dir) {
+  const q = b.parent.getWorldQuaternion(new THREE.Quaternion()).invert();
+  b.quaternion.setFromUnitVectors(restLocal.clone().normalize(), dir.clone().applyQuaternion(q).normalize()); b.updateMatrixWorld(true);
+}
+function armIK(up, lo, end, T, Pole) {
+  const A = up.getWorldPosition(new THREE.Vector3()), l1 = lo.position.length(), l2 = end.position.length();
+  const D = T.clone().sub(A), d = clamp(D.length(), 0.02, l1 + l2 - 1e-3), dir = D.normalize();
+  const a = (l1 * l1 - l2 * l2 + d * d) / (2 * d), h = Math.sqrt(Math.max(0, l1 * l1 - a * a));
+  const n = Pole.clone().sub(A); n.addScaledVector(dir, -n.dot(dir)).normalize();
+  const E = A.clone().addScaledVector(dir, a).addScaledVector(n, h);
+  aimBone(up, lo.position, E.clone().sub(A)); aimBone(lo, end.position, A.clone().addScaledVector(dir, d).sub(E));
 }
 
 // ---------- kịch bản thời gian ----------
@@ -260,7 +274,8 @@ function pose(t, frame) {
     root.position.copy(STAND); root.rotation.y = SIT_HEADING;
     const u = seg(t, T_TURN_END, T_SIT_END);
     // khớp háng đi lùi & xuống ghế
-    const hz = -SEAT_BACK * sm(u * 1.1), hy = lerp(hj - 0.02, SEAT_HIPJ_Y, u);
+    const hz = -SEAT_BACK * sm(u * 1.1);
+    const hy = Math.min(lerp(hj - 0.02, SEAT_HIPJ_Y, u), footH + Math.sqrt((L1 + L2 - 0.004) ** 2 - (Math.abs(hz) + 0.04) ** 2)); // không để chân bị kéo lê
     // nghiêng người về trước giữa chừng để giữ thăng bằng
     const lean = 0.45 * Math.sin(Math.PI * clamp(u * 1.05)) + 0.06 * u;
     pitch = 0;
@@ -290,6 +305,23 @@ function pose(t, frame) {
   B('rightLowerArm').rotation.set(0, elbow, 0);
   B('leftHand').rotation.set(0, 0, -0.1); B('rightHand').rotation.set(0, 0, 0.1);
   for (const sd of ['left', 'right']) for (const f of ['Index', 'Middle', 'Ring', 'Little']) for (const k of ['Proximal', 'Intermediate']) { const b = B(sd + f + k); if (b) b.rotation.z = (sd === 'left' ? -1 : 1) * 0.3; }
+
+  // ---- ngồi: đặt hai tay lên đùi ----
+  const sitU = t < T_TURN_END ? 0 : seg(t, T_TURN_END + 0.45, T_SIT_END);
+  if (sitU > 0) {
+    root.updateMatrixWorld(true);
+    for (const sd of ['left', 'right']) {
+      const s = sd === 'left' ? 1 : -1, up = B(sd + 'UpperArm'), lo = B(sd + 'LowerArm'), hd = B(sd + 'Hand');
+      const fk = [up, lo, hd].map(b => b.quaternion.clone());
+      const T = wp(sd + 'UpperLeg').lerp(wp(sd + 'LowerLeg'), 0.5); T.y += 0.1;
+      const out = new THREE.Vector3(s, 0, 0).applyQuaternion(root.quaternion), back = new THREE.Vector3(0, 0, -1).applyQuaternion(root.quaternion);
+      T.addScaledVector(out, 0.03);
+      armIK(up, lo, hd, T, T.clone().addScaledVector(out, 0.35).addScaledVector(back, 0.5));
+      const q = hd.parent.getWorldQuaternion(new THREE.Quaternion()).invert();
+      hd.quaternion.copy(q.multiply(root.quaternion.clone()).multiply(new THREE.Quaternion().setFromEuler(new THREE.Euler(0, -s * 1.75, 0))));
+      [up, lo, hd].forEach((b, i) => { const k = b.quaternion.clone(); b.quaternion.copy(fk[i]).slerp(k, sitU); });
+    }
+  }
 
   // ---- biểu cảm ----
   const em = vrm.expressionManager;

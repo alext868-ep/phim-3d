@@ -195,19 +195,29 @@ for (let i = 0; i < 46; i++) {
 const loader = new GLTFLoader(); loader.register(p => new VRMLoaderPlugin(p));
 const HIDE = /arm_mat|arm_plastic|armgear|backpack|robo_face|green_emit|anim_logo|glass/;
 async function loadChar(opt) {
-  const gltf = await loader.loadAsync('/tai-ve/Seed-san.vrm');
+  const gltf = await loader.loadAsync(opt.file || '/tai-ve/Seed-san.vrm');
   const vrm = gltf.userData.vrm; VRMUtils.removeUnnecessaryVertices(gltf.scene);
   const root = new THREE.Group(); root.add(vrm.scene); scene.add(root);
   vrm.scene.traverse(o => {
     if (!o.isMesh) return; o.castShadow = true; o.frustumCulled = false;
     const ms = Array.isArray(o.material) ? o.material : [o.material];
     if (ms.every(m => HIDE.test(m.name))) o.visible = false;
-    for (const m of ms) {
+    if (!opt.file) for (const m of ms) {
       if (/huku/.test(m.name)) { m.color?.setRGB(...opt.cloth); m.shadeColorFactor?.setRGB(...opt.clothShade); }
       if (/hair/.test(m.name)) { m.color?.setRGB(...opt.hair); m.shadeColorFactor?.setRGB(...opt.hairShade); }
       if (/armgear|arm_plastic|green_emit|wear_metal/.test(m.name)) { m.color?.setRGB(...opt.trim); m.shadeColorFactor?.setRGB(opt.trim[0] * .5, opt.trim[1] * .5, opt.trim[2] * .5); m.emissive?.setRGB(0, 0, 0); }
     }
   });
+  // VRoid: vẻ "angry" có sẵn nhe răng → chỉ giữ chân mày + mắt, miệng mím
+  const ang = vrm.expressionManager.getExpression('angry');
+  if (opt.file && ang) for (const b of ang.binds) {
+    const d = b.primitives?.[0]?.morphTargetDictionary; if (!d) continue;
+    const ks = Object.keys(d), find = e => ks.find(k => k.endsWith(e));
+    const brw = find('BRW_Angry'), eye = find('EYE_Angry'), mth = find('MTH_Down'); if (!brw || !eye) continue;
+    const extra = [[eye, 1], [mth, 0.5]].filter(([k]) => k);
+    b.index = d[brw]; for (const [k, w] of extra) ang.addBind(Object.assign(Object.create(Object.getPrototypeOf(b)), b, { index: d[k], weight: w }));
+    break;
+  }
   const B = n => vrm.humanoid.getNormalizedBoneNode(n);
   root.updateMatrixWorld(true);
   const wp = n => B(n).getWorldPosition(new THREE.Vector3());
@@ -215,7 +225,7 @@ async function loadChar(opt) {
   for (const j of ch.joints) { j._g0 = j.settings.gravityPower; j._d0 = j.settings.gravityDir.clone(); j._s0 = j.settings.stiffness; }
   return ch;
 }
-const VL = await loadChar({ cloth: [0.48, 0.43, 0.37], clothShade: [0.26, 0.22, 0.2], hair: [0.2, 0.2, 0.24], hairShade: [0.08, 0.08, 0.12], trim: [0.25, 0.32, 0.5] });
+const VL = await loadChar({ file: '/nhan-vat/vuong-lam-15t.vrm' }); // giữ nguyên màu trong tệp
 const VT = await loadChar({ cloth: [1.0, 0.98, 0.93], clothShade: [0.72, 0.68, 0.7], hair: [0.42, 0.28, 0.18], hairShade: [0.2, 0.12, 0.08], trim: [0.85, 0.65, 0.2] });
 VT.root.scale.setScalar(1.04);
 
@@ -259,7 +269,7 @@ function pose(ch, p) {
   const fwd = V(0, 0, 1);
   // chân
   for (const sd of ['left', 'right']) {
-    const f = p[sd === 'left' ? 'footL' : 'footR'];
+    const f = p[sd === 'left' ? 'footL' : 'footR'].clone(); f.y += ch.footH - 0.076; // kịch bản viết theo cổ chân Seed-san
     const tgt = L(f); const pole = L(f.clone().add(V(sd === 'left' ? 0.15 : -0.15, 0.45, 1.0)));
     ik2(B(sd + 'UpperLeg'), B(sd + 'LowerLeg'), B(sd + 'Foot'), tgt, pole);
     // bàn chân phẳng theo mặt đất (hoặc duỗi khi bay)
@@ -270,7 +280,7 @@ function pose(ch, p) {
   // tay
   for (const sd of ['left', 'right']) {
     const s = sd === 'left' ? 1 : -1;
-    const hT = p[sd === 'left' ? 'handL' : 'handR'];
+    const hT = p[sd === 'left' ? 'handL' : 'handR']?.clone(); if (hT) hT.y *= ch.head0 / 1.332; // cao thấp theo vóc người (gốc: Seed-san)
     const up = B(sd + 'UpperArm'), lo = B(sd + 'LowerArm'), hd = B(sd + 'Hand');
     if (hT) {
       const pole = p[sd === 'left' ? 'elbowL' : 'elbowR'] || V(s * 0.6, -0.5, -0.4);
@@ -678,7 +688,7 @@ window.renderFrame = (frame) => {
   post(t, frame, cut);
   return out.toDataURL('image/jpeg', 0.92);
 };
-window._rig = { ok: 1 };
+window._rig = { ok: 1, VL: { footH: VL.footH, head: VL.head0, hips: VL.restHips.y }, VT: { footH: VT.footH, head: VT.head0, hips: VT.restHips.y } };
 window._meshInfo = [];
 window.setEnv = () => { };
 window.ready = true;
