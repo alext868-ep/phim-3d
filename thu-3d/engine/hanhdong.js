@@ -20,6 +20,9 @@ const TAY = {
   'chong-hong': () => ({ handL: V(0.17, 0.92, 0.0), handR: V(-0.17, 0.92, 0.0), elbowL: V(1, 0, -0.2), elbowR: V(-1, 0, -0.2), fingL: 'fist', fingR: 'fist' }),
   'tau': () => ({ handL: V(0.2, 0.82, 0.02), handR: V(-0.06, 1.2, 0.2), elbowR: V(-0.6, -0.6, 0), fingR: 'cam' }),
   'tay-nai': () => ({ handL: V(0.14, 1.32, -0.02), handR: V(-0.2, 0.82, 0.02), elbowL: V(0.5, -0.5, 0.2), fingL: 'fist' }),
+  ganh: () => ({ handR: V(-0.17, 1.4, 0.26), elbowR: V(-0.6, -0.4, 0.1), fingR: 'fist', handL: V(0.2, 0.86, 0.08), fingL: 'relax' }), // gánh đòn trên vai phải, tay phải giữ đòn
+  'xach-thung': () => ({ handR: V(-0.24, 0.74, 0.04), elbowR: V(-0.3, 0, -0.2), fingR: 'fist', handL: V(0.2, 0.86, 0.06), fingL: 'relax' }),
+  thien: () => ({ handL: V(0.02, 0.0, 0.2), handR: V(-0.02, 0.0, 0.2), elbowL: V(0.7, -0.3, 0.2), elbowR: V(-0.7, -0.3, 0.2), fingL: 'palm', fingR: 'palm' }), // (toạ độ y do 'toa-thien' đặt lại theo hông)
   'lau-mat': () => ({ handL: V(0.2, 0.82, 0.02), handR: V(-0.04, 1.36, 0.1), elbowR: V(-0.5, -0.6, 0.1), fingR: 'om', wristR: [0, 0, 0.6] }),
 };
 function tayPose(p, kind, u = 0) { if (kind && TAY[kind]) Object.assign(p, TAY[kind](u)); }
@@ -237,6 +240,20 @@ export const HD = {
     p.legRot = { left: [-1.8, 0, 0.1], right: [-1.8, 0, -0.1], leftK: 2.2, rightK: 2.2 }; p.handL = V(0.15, 0.9, 0.35); p.handR = V(-0.15, 0.9, 0.35); p.fingL = p.fingR = 'fist'; p.spine = [0.6, 0, 0]; p.head = [0.5, 0, 0];
     if (x >= 1) { const q = HD.nam(nv, u, { ...a, vi: [p.pos.x, p.pos.z], cao: 0, nghieng: true }); return tron(p, q, seg(u, a.lan || 0.9, (a.lan || 0.9) + 0.3)); }
     return p;
+  },
+  'toa-thien'(nv, u, a) { // ngồi xếp bằng tĩnh toạ (thổ nạp): a.vi [x,z], a.cao = mặt ngồi; hai tay đặt lên gối, lòng bàn tay ngửa; thở chậm
+    const k = unitK(nv); const p = HD.ngoi(nv, u, { ...a, tay: 'dui', ghe: [a.vi[0], 0.1 * k, a.vi[1]] }); const hy = 0.1 + 0.085; // gốc đặt ở a.cao (mặt đá), hông cao hơn gốc 0.1
+    p.footL = V(-0.16, F + 0.01, 0.2); p.footR = V(0.16, F + 0.06, 0.16); p.kneeL = V(1.0, 0.15, 0.35); p.kneeR = V(-1.0, 0.15, 0.35); // bàn chân gác dưới gối bên kia, gối dạt hai bên
+    p.handL = V(0.2, hy + 0.06, 0.24); p.handR = V(-0.2, hy + 0.06, 0.24); p.elbowL = V(0.7, -0.3, -0.3); p.elbowR = V(-0.7, -0.3, -0.3); p.fingL = p.fingR = 'palm'; p.wristL = [0, 0, -0.4]; p.wristR = [0, 0, -0.4];
+    const br = Math.sin(u * 2 * Math.PI / 5.5); p.spine = [0.02 + 0.02 * br, 0, 0]; p.chest = [0.015 * br, 0, 0]; p.head = [0.08, 0, 0]; p.expr = { blink: a.mo_mat ? 0 : 1, relaxed: 0.4 }; return p;
+  },
+  'ngoi-xom'(nv, u, a) { // ngồi xổm (vd Tôn trưởng lão rình trên cành): a.vi [x,z], a.cao = chỗ đặt chân
+    const p = coBan(a); p.drop = 0.42; p.footL = V(0.14, F, 0.08); p.footR = V(-0.14, F, 0.02); p.kneeL = V(0.3, 0, 1); p.kneeR = V(-0.3, 0, 1); p.hipPitch = 0.5; p.spine = [0.45, 0, 0]; p.head = [-0.35, 0, 0];
+    p.handL = V(0.2, 0.55, 0.32); p.handR = V(-0.2, 0.55, 0.32); p.elbowL = V(0.6, 0, 0); p.elbowR = V(-0.6, 0, 0); p.fingL = p.fingR = 'relax'; return p;
+  },
+  'mu-nuoc'(nv, u, a) { // quỳ bên suối múc nước bằng thùng/ vốc nước: a.vi, a.huong; tay chìa ra trước, lên xuống theo nhịp
+    const p = HD.quy(nv, 9, { ...a, quy: 0.01 }); const w = 0.5 - 0.5 * Math.cos(u * 2 * Math.PI / (a.chuky || 2.2));
+    p.spine = [0.55, 0, 0]; p.head = [-0.2, 0, 0]; p.handL = V(0.14, 0.05 + 0.3 * w, 0.62 - 0.15 * w); p.handR = V(-0.14, 0.05 + 0.3 * w, 0.62 - 0.15 * w); p.elbowL = V(0.6, -0.3, 0); p.elbowR = V(-0.6, -0.3, 0); p.fingL = p.fingR = 'cam'; return p;
   },
   'nhin-xa'(nv, u, a) { const p = coBan(a); tayPose(p, a.tay); p.head = [-0.15, 0, 0]; return p; },
 };

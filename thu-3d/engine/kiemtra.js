@@ -5,7 +5,7 @@
 //  - mọi điều chỉnh in ra console 'KIEM …' (render.mjs in lại vào log của Mac) và lưu window._kiem
 import { THREE, V } from './core.js';
 
-export const DAT = new Set(['dung', 'di', 'tu-the', 'nhin-xa', 'tay-vai', 'om', 'vac-ghe', 'quy', 'ngoi-bet', 'kum-num', 'trao', 'xoa-dau', 'cuoi-lon', 'dang', 'gai-dau', 'bi-day', 'nga', 'nam', 'nam-ngat']);
+export const DAT = new Set(['dung', 'di', 'tu-the', 'nhin-xa', 'tay-vai', 'om', 'vac-ghe', 'quy', 'ngoi-bet', 'kum-num', 'trao', 'xoa-dau', 'cuoi-lon', 'dang', 'gai-dau', 'bi-day', 'nga', 'nam', 'nam-ngat', 'toa-thien', 'mu-nuoc', 'ngoi-xom']);
 const DUNG_YEN = new Set(['dung', 'tu-the', 'nhin-xa', 'tay-vai', 'om', 'trao', 'xoa-dau', 'cuoi-lon', 'gai-dau', 'kum-num', 'vac-ghe', 'quy']);
 
 export function hdIdx(d, t) { const l = d.hd || []; let i = 0; for (let k = 0; k < l.length; k++) if ((l[k].t0 ?? 0) <= t) i = k; return i; }
