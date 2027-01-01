@@ -47,7 +47,8 @@ Mô tả chi tiết từng nhân vật: `kich-ban/nhan-vat-c1-10.md` (truyện t
   - Ghi chú Mac (truong-su-huynh): kiếm không nằm trong .vrm để còn rút ra được; gắn đạo cụ vào xương upperChest.
 - [x] tam-su-huynh — (Tập 2) Tam sư huynh (người chủ trì tuyển chọn) ~45 tuổi, "tiên phong đạo cốt", mặt dài lạnh, râu ba chòm đen gọn, tóc búi cao cài trâm ngọc đen, áo bào ĐEN tay rộng viền bạc, đai bạc — tự thiết kế → `tam-su-huynh.vrm`/`.vroid`/`-xem.jpg`
 - [x] thieu-nu-linh-can — (Tập 2) thiếu nữ 15 tuổi đạt linh căn, thanh tú, mắt to sáng, tóc đen hai búi nhỏ + tóc xoã lưng, dây buộc hồng, áo vải hồng phấn + váy trắng — tự thiết kế → `thieu-nu-linh-can.vrm`/`.vroid`/`-xem.jpg`
-- [ ] thi-sinh — (Tập 2–3) thí sinh quần chúng: dùng luôn dan-lang (KHÔNG cần làm thêm — máy chủ đổi màu) — tự thiết kế
+- [x] thi-sinh — (Tập 2–3) thí sinh quần chúng: dùng luôn dan-lang (KHÔNG cần làm thêm — máy chủ đổi màu) — tự thiết kế
+  - Ghi chú Mac (thi-sinh): dùng lại dan-lang-1.vrm / dan-lang-2.vrm, không làm tệp riêng.
 - [x] de-tu-hnp — (Tập 2–6) 1 đệ tử Hằng Nhạc quần chúng (nam), áo trắng viền lam như truong-su-huynh — chỉ 1 mẫu, máy chủ nhân bản — biến thể từ truong-su-huynh → `de-tu-hnp.vrm`/`.vroid`/`-xem.jpg`
 - [x] trung-nien-mat-vang — (Tập 3) người trung niên mặt vàng như sáp ~50 tuổi, gầy, mắt buồn thương cảm, râu thưa, tóc búi lỏng dây vải, áo bào xám tro giản dị tay rộng — tự thiết kế → `trung-nien-mat-vang.vrm`/`.vroid`/`-xem.jpg`
 - [x] nu-de-tu — (Tập 3) nữ đệ tử Hằng Nhạc ~25 tuổi (ký danh lâu năm, gốc võ), mặt lạnh rắn rỏi, tóc buộc cao gọn, áo trắng viền lam bó tay kiểu võ, xà cạp — biến thể từ de-tu-hnp → `nu-de-tu.vrm`/`.vroid`/`-xem.jpg`
@@ -65,7 +66,8 @@ Mô tả chi tiết từng nhân vật: `kich-ban/nhan-vat-c1-10.md` (truyện t
 - [x] hoang-thu-lang — (Tập 6) gã áo vàng coi Tạp Vụ Xứ (biệt danh "Hoàng Thử Lang") ~25 tuổi, mặt nhọn "mắt giặc mũi chuột", mắt ti hí đảo, ria lưa thưa, tóc búi lệch, áo đệ tử VÀNG đất viền nâu — tự thiết kế → `hoang-thu-lang.vrm`/`.vroid`/`-xem.jpg`
 - [x] hoang-y-de-tu — (Tập 6) đệ tử áo vàng quần chúng: dùng luôn hoang-thu-lang đổi mặt (hoặc bỏ qua — máy chủ đổi màu) — biến thể từ hoang-thu-lang, đổi mặt → `hoang-y-de-tu.vrm`/`.vroid`/`-xem.jpg`
 - [x] truong-ho — (Tập 6) Trương Hổ 15–16 tuổi, ký danh đệ tử, gầy nhom, má hóp, mắt mệt nhưng lanh, tóc búi rối dây vải, áo ký danh XÁM bạc màu có mụn vá — tự thiết kế → `truong-ho.vrm`/`.vroid`/`-xem.jpg`
-- [ ] ky-danh-de-tu — (Tập 6) ký danh đệ tử quần chúng: dùng luôn truong-ho (KHÔNG cần làm thêm — máy chủ đổi màu/tóc) — biến thể từ truong-ho
+- [x] ky-danh-de-tu — (Tập 6) ký danh đệ tử quần chúng: dùng luôn truong-ho (KHÔNG cần làm thêm — máy chủ đổi màu/tóc) — biến thể từ truong-ho
+  - Ghi chú Mac (ky-danh-de-tu): dùng lại truong-ho.vrm, không làm tệp riêng.
 - [x] vuong-lam-15t-ao-xam — (Tập 6) biến thể Vương Lâm 15t mặc áo ký danh đệ tử Hằng Nhạc: áo xám trơn tay hẹp, đai xám, thẻ bài gỗ đeo hông, dây đeo hạt châu lộ ở cổ (ẩn trong áo) — biến thể từ vuong-lam-15t → `vuong-lam-15t-ao-xam.vrm`/`.vroid`/`-xem.jpg`
   - Ghi chú Mac (vuong-lam-15t-ao-xam): dây hạt châu không nằm trong .vrm (hạt châu là đạo cụ của phim-3d), gắn vào xương neck khi cần lộ.
 - Không làm bằng VRoid (phim-3d tự lo, ghi để biết): bạch hổ (Tập 5), chim bay (Tập 5), hạt châu Thiên Nghịch (đạo cụ, Tập 5–6).

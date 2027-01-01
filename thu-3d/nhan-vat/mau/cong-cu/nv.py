@@ -195,14 +195,15 @@ def da(V,c3):
     for i in(V.idx('N00.BodySkin'),V.idx('N00.FaceSkin'),V.idx('N00.NoseLighting')):
         k=cols(V,i)
         for idb,c in zip(k[-3:],c3): setc(V,i,idb,hx(c))
-DA={'trang':None,'ngam':('#c58e6c','#e6bd98','#efcfae'),'sam':('#b17a58','#d3a27c','#deb391'),'vang':('#cfae6c','#ead79c','#f2e4b4'),'do':('#d98d78','#f0bba6','#f6cdb9'),'hong':('#e9a795','#f9dccd','#fdeade'),'nhot':('#dcc9c0','#f5ece6','#fcf6f2'),'gia':('#d3a487','#ecceb4','#f4dfca'),'lanh':('#e2b49c','#f5e2d3','#fbefe4')}
+DA={'trang':None,'tai':('#c9a57a','#ecd3ac','#f5e6c8'),'hongdo':('#dd907c','#f6cbb8','#fadccc'),'ngam':('#c58e6c','#e6bd98','#efcfae'),'sam':('#b17a58','#d3a27c','#deb391'),'vang':('#cfae6c','#ead79c','#f2e4b4'),'do':('#d98d78','#f0bba6','#f6cdb9'),'hong':('#e9a795','#f9dccd','#fdeade'),'nhot':('#dcc9c0','#f5ece6','#fcf6f2'),'gia':('#d3a487','#ecceb4','#f4dfca'),'lanh':('#e2b49c','#f5e2d3','#fbefe4')}
 def giay_phep(V,ten):   # ai cung dung, thuong mai (doanh nghiep), cho sua + phan phoi lai
     for e in V.top:
         if e[0]==6:
             q=parse(e[2]); m=[x for x in q if x[0]==2][0]; m[2]=ser([M(1,[S(1,ten)]),M(3,[S(1,'phim-3d')]),[7,2,b''],[8,0,2],[11,0,2],[15,0,1],[16,0,2]]); e[2]=ser(q)
-def bien_the(ma,ten,goc,ao=None,dai=None,vet=False,mat=None):   # copy nguyen nhan vat, chi doi ao (giu mat, toc, dang ao)
+def bien_the(ma,ten,goc,ao=None,ao_shape=None,dai=None,vet=False,mat=None):   # copy nguyen nhan vat, chi doi ao (giu mat, toc, dang ao)
     V=Vroid(TAM+goc+'.vroid'); bl=V.t['Common.AdditionalClothingTemplate']
     if mat: V.param(**mat)
+    if ao_shape: V.shape(V.idx('N00.Onepiece'),**ao_shape)
     if ao:
         d_=vai.dai(*(dai or ('#54403a',))); a=vai.ao(**ao); a.alpha_composite(d_); V.setpng(V.idx('N00.Onepiece'),0,a); V.setpng(bl[0],0,d_); V.setpng(bl[1],0,Image.new('RGBA',(2048,2048),(0,0,0,0)))
     if vet:

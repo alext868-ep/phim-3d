@@ -76,14 +76,14 @@ def d16(T,t6,g): toc_vuot(T,t6,HM,xoa=False); bui_cao(T,t6,HM,r=.03,h=.052); qua
 nv('trung-nien-mat-lanh',ten='Trung nien mat lanh',cao=178,da_='lanh',dau=d16,bo_mai=True,skin=dict(nhan=1),mat=dict(mandibleSize=.7,chinOutlineMale=.8,eyeSizeYShrink=.45,eyelidStraightUpper=.6,eyebrowRotateInner=.2,mouthCornerUp=.45),body=dict(shoulderBroad=.6),mat_mau='#39465c',
   ao=dict(mau='#26395c',lot='#eef0f2',co='#15223b',co_hv='cuon',hv_mau='#8b9dbd',gau='#15223b',gau_hv='cuon',gau_rong=90,tay_rong=100,dai_tua=False),ao_shape=RONG,dai=('#15223b','ngoc','#ccd0da'),quan=dict(mau='#1b2740',hem=1.),giay='#14161c')
 def d17(T,t6,g): toc_vuot(T,t6,HM,xoa=False); bui_cao(T,t6,HM,r=.028,h=.05); quan_mu(T,t6,g('#d6a83e','#fff0a8'),g('#3f9c78','#a7e8cb'),r=.03,tram=.06); rau(T,t6,HM,'muot',1.)
-nv('cam-bao-lao',ten='Cam bao lao gia',cao=169,da_='hong',dau=d17,bo_mai=True,skin=dict(nhan=1.6),mat=dict(faceMale=1,chinFullCheeked=.9,chinRound=.6,eyeSizeYShrink=.4,eyeOutsideDown=.3,mouthCornerUp=.5),body=dict(waistScaleMag=1,neckShort=.5),mat_mau='#4a3a30',**TRANG,
+nv('cam-bao-lao',ten='Cam bao lao gia',cao=169,da_='hongdo',dau=d17,bo_mai=True,skin=dict(nhan=1.6),mat=dict(faceMale=1,chinFullCheeked=.9,chinRound=.6,eyeSizeYShrink=.4,eyeOutsideDown=.3,mouthCornerUp=.5),body=dict(waistScaleMag=1,neckShort=.5),mat_mau='#4a3a30',**TRANG,
   ao=dict(mau='#a87d3a',lot='#f6ead0',co='#5e3b1e',co_hv='cuon',hv_mau='#d9b65a',gau='#5e3b1e',gau_hv='cuon',gau_rong=100,tay_rong=100,nen_hv='may',nen_mau='#d4ad5e',dai_tua=False,ngoc='#3f9c78'),ao_shape=dict(RONG,**BUNG),dai=('#5e3b1e','ngoc','#4ba582'),quan=dict(mau='#4a321c',hem=1.),giay='#2c211a')
 def d18(T,t6,g): toc_vuot(T,t6,HM); bui_cao(T,t6,HM,r=.024,h=.042); day_buoc(T,t6,g('#d8cfb8'),r=.024); rau(T,t6,HM,'dai',1.8)
 nv('ly-truong-lao',ten='Ly truong lao',mau='kho1',cao=170,da_='gia',dau=d18,bo_mai=True,long_may_to=.8,skin=dict(nhan=3.2,ma_hop=1),mat=dict(faceMale=1,eyeSizeYShrink=1,eyeDrooping=.6,eyelidStraightUpper=.5,chinSlim=.4),mat_mau='#5a5048',toc='#e6e7ea',bong='#ffffff',long_may='#cfd0d4',
   ao=dict(mau='#ede5d0',lot='#fbf8ef',co='#d2c6a6',dai='#d2c6a6'),ao_shape=RONG,dai=('#d2c6a6',),quan=dict(mau='#dbd1b8',hem=1.),giay='#8c7f66')
 def d19(T,t6,g): c=(.022,.196,-.06); bui_cao(T,t6,HM,c=c,r=.027,h=.05,d=np.array([.35,.9,-.25])/1.0); day_buoc(T,t6,g('#6b4a24'),c=c,r=.027,d=np.array([.35,.9,-.25])/1.0); rau(T,t6,HM,'rialua')
 VANG=dict(mau='#c99f45',lot='#f3e8c8',co='#6b4a24',gau='#6b4a24',gau_rong=56,tay_rong=70,dai='#6b4a24')
-nv('hoang-thu-lang',ten='Hoang Thu Lang',cao=170,da_='vang',dau=d19,mat=dict(eyeSizeYShrink=.9,eyeSizeXShrink=.4,eyeJitome=.7,eyeOutsideUp=.5,eyePosIn=.3,chinSlim=.6,chinSharp=.9,noseBridgeNarrow=.4,mouthCornerUp=.5,eyebrowRotateInner=.35),mat_mau='#3a2f26',
+nv('hoang-thu-lang',ten='Hoang Thu Lang',cao=170,da_='tai',dau=d19,mat=dict(eyeSizeYShrink=.9,eyeSizeXShrink=.4,eyeJitome=.7,eyeOutsideUp=.5,eyePosIn=.3,chinSlim=.6,chinSharp=.9,noseBridgeNarrow=.4,mouthCornerUp=.5,eyebrowRotateInner=.35),mat_mau='#3a2f26',
   ao=VANG,ao_shape=dict(RONG,ArmWide00=15,ArmWide01=45),dai=('#6b4a24',),quan=dict(mau='#5c4226',hem=1.),giay='#33271e')
 nv('hoang-y-de-tu',ten='Hoang y de tu',cao=173,da_='lanh',dau=lambda T,t6,g:(bui_cao(T,t6,HM,r=.029,h=.05),day_buoc(T,t6,g('#6b4a24'),r=.029)),mat=dict(eyeSizeYShrink=.55,eyeDrooping=.4,eyebrowDrooping=.4,mouthCornerDown=.3),mat_mau='#4a3a30',
   ao=VANG,ao_shape=dict(RONG,ArmWide00=15,ArmWide01=45),dai=('#6b4a24',),quan=dict(mau='#5c4226',hem=1.),giay='#33271e')
@@ -97,7 +97,7 @@ nv('truong-ho',ten='Truong Ho',cao=168,da_='lanh',dau=d20,skin=dict(ma_hop=1.3),
 BT['vuong-lam-15t']=dict(ten='Vuong Lam 15 tuoi',goc='vuong-lam-goc')
 BT['mau-nam-thieu-nien']=dict(ten='Mau nam thieu nien',goc='vuong-lam-goc')
 BT['vuong-lam-15t-rach']=dict(ten='Vuong Lam 15t ao rach',goc='vuong-lam-goc',vet=True,ao=dict(mau='#77695c',lot='#cfc4ae',co='#4f4338',dai='#54403a',lai=1500,rach=.75,vet_mau=True),dai=('#54403a',))
-BT['vuong-lam-15t-ao-xam']=dict(ten='Vuong Lam 15t ao xam',goc='vuong-lam-goc',ao=dict(XAM,the_bai=True),dai=('#6c6f74',))
+BT['vuong-lam-15t-ao-xam']=dict(ten='Vuong Lam 15t ao xam',goc='vuong-lam-goc',ao=dict(XAM,the_bai=True),ao_shape=dict(ArmFat=-80,ArmWideFlat00=100,ArmWideFlat01=100,ArmWide00=-60,ArmWide01=-90),dai=('#6c6f74',))
 def f(m):
     try: (bien_the if m in BT else dung)(m,**(BT.get(m) or DS[m])); return m
     except Exception as e: import traceback; return m+' LOI '+traceback.format_exc()[-500:]
