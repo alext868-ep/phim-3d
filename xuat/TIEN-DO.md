@@ -57,6 +57,7 @@ tap-04: không có lỗi mới.
 
 ## NÂNG TẦM ĐIỆN ẢNH (phim-my-thuat 02/01/2027) — Mac render SHOT MẪU CHUẨN TRƯỚC cho chủ dự án xem
 Chủ dự án: "vẫn xấu" → engine mới bật cho MỌI shot: hậu kỳ HDR (AgX/ACES, bloom, god rays, sương chiều sâu lạnh, tách nền, tách màu nóng-lạnh, bokeh, sóng méo hình), đèn key phụ short-lighting + viền, bóng đổ ôm chủ thể; máy quay điện ảnh (`kieu`: ots, hai-nguoi, can, goc-thap, toan-canh…, ống kính mm, trục 180°, bố cục 1/3, tiền cảnh); contrapposto tự động, mắt nhìn theo mục tiêu, tư thế cổ trang mới; hiệu ứng shader (pháp trận, kiếm khí, va chạm có đá vỡ). Chi tiết `thu-3d/ENGINE.md` mục ĐIỆN ẢNH.
+0. `cd thu-3d && npm i` (gói mới n8ao — che khuất môi trường; thiếu thì engine tự bỏ AO).
 1. **TRƯỚC HẾT — shot mẫu chuẩn (36 s, mốc chất lượng mới):**
 ```bash
 node dung_tap.mjs mau-chuan --w 854 --h 480     # nháp → xuat/mau-chuan-nhap.mp4 → gửi chủ dự án xem ngay
