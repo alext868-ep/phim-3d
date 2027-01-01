@@ -19,15 +19,20 @@ Engine mới: quay chậm theo đoạn (`cham`), khung va chạm (`hk.va` → ch
 4. Ôm: bỏ ôm vòng tay; giờ đứng/quỳ cách ra, nắm tay (nếu người kia chắp tay) hoặc đặt tay lên vai. Tay khoanh/chắp đẩy ra trước bớt xuyên áo. Tập 3 s31 giãn hàng thí sinh.
 5. Bối cảnh: thêm chum vại, cờ phướn bay, đèn lồng cột (có ánh sáng), chậu cây, giỏ, đống củi, bàn ghế khảo hạch; mặt đất loang màu + cỏ/sỏi; mây bông trôi (đại trạch, bãi khảo hạch, Kiếm Linh Các, khu Hằng Nhạc, làng).
 
+## Vải áo + lớp/ vị trí (01/01/2027, lượt 2) — mọi tập render lại
+- Vạt/ tà áo: engine tự chỉnh xương vạt áo của mẫu VRoid (mềm, nặng, có cản), collider đùi/ ống chân/ hông/ mặt đất/ mặt ghế (khi ngồi) → rủ khi đứng, đung đưa khi đi/ quay, bay theo gió nền ngoài trời và gió giật của hiệu ứng (nổ bụi, sóng khí, lốc, kiếm quang/ trường hồng đáp). Vải hâm nóng 72 bước cố định đầu shot, mỗi khung 2 bước nhỏ → ổn định, không giật khi cắt. Trong nhà không gió.
+- Tay áo: mẫu không có xương lắc → Mac thu gọn tay áo (VIEC-MAC.md mục Vải áo).
+- Kiểm tra tự động khi nạp shot (`engine/kiemtra.js`): tấm phẳng sát đất có polygonOffset (hết nhấp nháy); dò mặt đất dưới chân → bù nhân vật chìm/ lơ lửng (thềm, bậc); nhân vật đứng yên lọt vào bàn/ ghế/ chum/ cột → đẩy ra; quần chúng không đặt vào đồ vật. Mỗi lần bù in `KIEM …` — `dung_tap.mjs` gom vào `thu-3d/kiem/tap-NN.txt` → **Mac commit kèm thư mục kiem/** để máy chủ sửa tận gốc trong shot.
+
 ## Trạng thái từng tập (máy chủ)
 | Tập | Shot | Giọng | Dài (theo giọng) | Trạng thái |
 |---|---|---|---|---|
-| 01 Ly hương | 74 | xong (bản dài + rà soát) | 310 s | **Mac render lại tap-01** (cả tập, engine đổi) → `node dung_tap.mjs tap-01 --song 3` |
-| 02 Tiên nhân | 68 | xong (bản dài + rà soát hành động) | 328 s | **Mac render lại tap-02** (cả tập, engine đổi) → `node dung_tap.mjs tap-02 --song 3` |
-| 03 Vô tình | 67 | xong (bản dài + rà soát hành động) | 316 s | Mac đang khoá render → **render lại sau khi xong** (cả tập, engine đổi + s31 giãn hàng thí sinh) → `node dung_tap.mjs tap-03 --song 3` |
-| 04 Thế lợi | 55 | xong (rà soát nhẹ) | 361 s | **Mac render lại tap-04** (cả tập: engine đổi + bàn chủ quay ra sân) → `node dung_tap.mjs tap-04 --song 3` |
-| 05 Hạt châu đá | 66 | xong (bản dài + rà soát hành động) | 309 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-05 --song 3` |
-| 06 Nhập môn | 58 | xong (rà soát hành động) | 327 s | **Mac render lại tap-06** (cả tập, engine đổi) → `node dung_tap.mjs tap-06 --song 3` |
+| 01 Ly hương | 74 | xong (bản dài + rà soát) | 310 s | **Mac render lại tap-01** (engine: vải áo + bù vị trí) → `node dung_tap.mjs tap-01 --song 3` |
+| 02 Tiên nhân | 68 | xong (bản dài + rà soát hành động) | 328 s | **Mac render lại tap-02** (engine: vải áo + bù vị trí) → `node dung_tap.mjs tap-02 --song 3` |
+| 03 Vô tình | 67 | xong (bản dài + rà soát hành động) | 316 s | **Mac render lại tap-03** (engine: vải áo + bù vị trí) → `node dung_tap.mjs tap-03 --song 3` |
+| 04 Thế lợi | 55 | xong (rà soát nhẹ) | 361 s | **Mac render lại tap-04** (engine + s54 cả nhà không đi xuyên bàn tiệc) → `node dung_tap.mjs tap-04 --song 3` |
+| 05 Hạt châu đá | 66 | xong (bản dài + rà soát hành động) | 309 s | Mac đang khoá render → **render lại sau khi xong** (engine đổi) → `node dung_tap.mjs tap-05 --song 3` |
+| 06 Nhập môn | 58 | xong (rà soát hành động) | 327 s | **Mac render lại tap-06** (engine: vải áo + bù vị trí) → `node dung_tap.mjs tap-06 --song 3` |
 
 Ghi chú:
 - Mọi nhân vật đã có .vrm của Mac (quần chúng mượn mẫu `dan-lang-1/2`, `nu-quyen`, `truong-ho`, `de-tu-hnp`, engine tự nhuộm màu áo). Vương Lâm dùng bản `-rach` (Tập 3 bò bậc, Tập 5–6 sau khi rơi vực) và `-ao-xam` (Tập 6 cuối).

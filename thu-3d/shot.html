@@ -12,12 +12,13 @@
 <script type="module">
 // Chạy một shot từ tệp mô tả JSON: node render.mjs --shot shot/tap-01/s04.json
 import { THREE, V, V3, clamp, seg, lin, lerp, deg, hash, taoKhung, makePoints, HauKy } from './engine/core.js';
-import { NhanVat, datTuThe, daDungTam } from './engine/nhanvat.js';
+import { NhanVat, datTuThe, daDungTam, ngoiVai } from './engine/nhanvat.js';
 import { tuThe, giaTri } from './engine/hanhdong.js';
 import { BOICANH, anhSang, ghe, banGhe, denDau, khoi, xeNgua, denLong, nguoiDon, bachHo, CHO_NGUOI, chum, coPhuon, dongCui, chauCay, denCot } from './engine/boicanh.js';
 import { phiKiem, vetSang, laBay, buiNang, domSang, camDo, doVat, duong, kiemQuang, truongHong, cuonGio, loeDau, bayMau, loeDiem, vetMau, songKhi, hut, suong, buiNo, tiaLua, haoQuang, vetChem } from './engine/hieuung.js';
 import { datMay } from './engine/mayquay.js';
 import { chiaPhuDe } from './engine/phude.js';
+import * as kiemTra from './engine/kiemtra.js';
 
 const P = new URLSearchParams(location.search);
 const W = +(P.get('w') || 1920), H = +(P.get('h') || 1080), FPS = +(P.get('fps') || 24);
@@ -75,6 +76,8 @@ for (const [i, h] of (S.hu || []).entries()) {
   else if (h.loai === 'loe-diem') loeDiem(k, h);
   else if (h.loai === 'anh-sang') { const l = new THREE.PointLight(h.mau || 0xffa050, h.manh || 3, h.xa || 8, 1.5); l.position.set(...h.vi); k.scene.add(l); }
 }
+// ---- kiểm tra lớp/ vị trí (tự động) ----
+const KT = kiemTra.lap(k);  // chống z-fighting cho tấm phẳng sát đất + danh sách mặt đất/ đồ vật
 // nhân vật
 const NV = {}; const defs = S.nv || {};
 await Promise.all(Object.entries(defs).map(async ([id, d]) => {
@@ -92,15 +95,29 @@ const ctx = { nv: NV, camera: k.camera, seed: (S.ma || 'x').length };
   const MAU = [[0.4, 0.55, 0.95], [0.95, 0.4, 0.32], [0.5, 0.85, 0.5], [1, 0.88, 0.55], [0.72, 0.58, 0.95], [0.75, 0.75, 0.75], [0.95, 0.65, 0.4]];
   const MAX = S.quan_chung ?? 6; const chon = [];
   const ung = CHO_NGUOI.map((c, i) => { let best = 1e9; for (const m of mays) { const p = V(c.vi[0], 1.0, c.vi[2]); if (!m.f.containsPoint(p)) continue; best = Math.min(best, m.p.distanceTo(p)); } return { ...c, i, d: best - (c.uuTien ? 3 : 0) }; }).filter(c => c.d < 22).sort((a, b) => a.d - b.d);
-  for (const c of ung) { if (chon.length >= MAX) break; if (chinh.some(q => Math.hypot(q[0] - c.vi[0], q[1] - c.vi[2]) < 0.75)) continue; if (chon.some(q => Math.hypot(q.vi[0] - c.vi[0], q.vi[2] - c.vi[2]) < 0.7)) continue; chon.push(c); }
+  for (const c of ung) { if (chon.length >= MAX) break; if (KT.trongVat(c.vi[0], c.vi[2], 0.3)) continue; if (chinh.some(q => Math.hypot(q[0] - c.vi[0], q[1] - c.vi[2]) < 0.75)) continue; if (chon.some(q => Math.hypot(q.vi[0] - c.vi[0], q.vi[2] - c.vi[2]) < 0.7)) continue; chon.push(c); }
   const ten = Object.keys(defs)[0];
   await Promise.all(chon.map(async (c, j) => {
     const id = 'qc' + j, ma = POOL[(c.i * 5 + j) % POOL.length], h = hash(c.i, 17);
-    const d = { ma, nen: true, hd: [{ hd: 'dung', vi: [c.vi[0], c.vi[2]], cao: c.vi[1] || 0, huong: c.huong * 180 / Math.PI, tay: ['buong', 'sau', 'khoanh', 'buong'][(c.i + j) % 4] }], tho: 3 + h * 1.5, pha: h * 6.28 };
+    const d = { ma, nen: true, hd: [{ hd: 'dung', vi: [c.vi[0], c.vi[2]], ...(c.vi[1] ? { cao: c.vi[1] } : {}), huong: c.huong * 180 / Math.PI, tay: ['buong', 'sau', 'khoanh', 'buong'][(c.i + j) % 4] }], tho: 3 + h * 1.5, pha: h * 6.28 };
     if (ten && hash(c.i, 5) < 0.6) d.nhin = [[0, null], [0.4 + h * 1.5, 'nv:' + ten]];
     const nv = await NhanVat.nap(k.scene, ma, { tam: { cloth: MAU[(c.i + j * 3) % MAU.length] }, nhuom: true }); NV[id] = nv; nv.id = id; defs[id] = d;
   }));
 }
+const BU = kiemTra.bu(KT, defs, S);  // {id: {dy, dx, dz}} + console.warn('KIEM ...')
+// ---- gió: gió nền ngoài trời (có cơn) + gió giật theo hiệu ứng (nổ, sóng khí, lốc, kiếm quang đáp xuống) → vạt áo/ tóc bay
+const GIO_NHA = /trong-nha|trong-xe|hang|dai-dien|lo-ren/.test(S.boicanh || '');
+const gioTai = (pos, t) => { const w = GIO_NHA ? V(0, 0, 0) : V(-0.35, 0, 0.22).multiplyScalar((S.gio_nen ?? 1) * (0.55 + 0.35 * Math.sin(t * 1.1 + pos.x) + 0.2 * Math.sin(t * 2.9 + pos.z)));
+  for (const h of S.hu || []) {
+    let c = null, t0 = h.tu ?? 0, m = 0, xoay = false;
+    if (h.loai === 'bui-no' || h.loai === 'song-khi') { c = h.vi; m = 4 * (h.co || 1); }
+    else if (h.loai === 'kiem-quang' || h.loai === 'truong-hong') { c = h.b; t0 = h.den ?? 0; m = 3.5 * (h.co || 1); }
+    else if (h.loai === 'cuon-gio') { c = h.tam; m = 3; xoay = true; }
+    if (!c) continue; const C = V(c[0], 0, c.length > 2 ? c[2] : c[1]); if (h.loai === 'song-khi' && c.length === 3) C.set(c[0], 0, c[2]);
+    const d = V(pos.x - C.x, 0, pos.z - C.z); const L = d.length() || 0.01; const fall = 1 / (1 + L * L / 6);
+    if (xoay) { if (t >= t0 && t <= (h.den ?? t0 + 2)) w.add(V(-d.z, 0.6, d.x).normalize().multiplyScalar(m * fall)); continue; }
+    if (t >= t0 && t < t0 + 2.5) w.add(d.normalize().multiplyScalar(m * fall * Math.exp(-(t - t0) * 2.2)).add(V(0, 0.4 * m * fall * Math.exp(-(t - t0) * 2.2), 0)));
+  } return w; };
 // ---- đêm: viền sáng lạnh (rim) trên nhân vật + đèn ấm đi theo máy → giữ không khí đêm nhưng mặt rõ ----
 const DEM = /dem/.test(k.gio) || S.hk?.dem;
 if (DEM || k.gio === 'chang-vang') {
@@ -132,6 +149,9 @@ window.renderFrame = (frame) => {
     if (d.theo && xe[d.theo]) { const g = xe[d.theo]; g.updateMatrixWorld(true); p.pos = g.localToWorld(p.pos.clone()); p.heading += g.rotation.y; if (g.userData.chay) p.pos.y += 0.012 * Math.abs(Math.sin(t * 9)); }
     if (d.theo_nv && NV[d.theo_nv.nv]) { const o = NV[d.theo_nv.nv]; o.root.updateMatrixWorld(true); p.pos = o.root.localToWorld(V3(d.theo_nv.lech || [0, 0, 0])); p.heading += o.root.rotation.y; }
     if (d.nen) { const ph = d.pha || 0; p.spine[2] += 0.035 * Math.sin(t * 0.7 + ph); p.head[1] += 0.18 * Math.sin(t * 0.3 + ph); p.head[0] += 0.05 * Math.sin(t * 0.45 + ph * 2); p.pos.x += 0.015 * Math.sin(t * 0.7 + ph); }
+    const b = BU[id]; if (b) { p.pos.x += b.dx; p.pos.z += b.dz; if (kiemTra.DAT.has(((d.hd || [])[kiemTra.hdIdx(d, t)] || {}).hd)) p.pos.y += b.dy; }
+    p.wind = (p.wind ? p.wind.clone() : V(0, 0, 0)).add(gioTai(p.pos, t));
+    ngoiVai(nv, ((d.hd || [])[kiemTra.hdIdx(d, t)] || {}).hd === 'ngoi');
     datTuThe(nv, p);
     nv.vrm.scene.visible = !(d.an && giaTri(d.an, t));
     if (d.tay_sung) { const sc = giaTri(d.tay_sung, t) ?? 1; for (const b of ['rightHand', 'rightLowerArm']) nv.vrm.humanoid.getRawBoneNode(b)?.scale.setScalar(b === 'rightHand' ? sc : 1 + (sc - 1) * 0.3); }
@@ -140,7 +160,7 @@ window.renderFrame = (frame) => {
   const cut = cam !== lastShot; lastShot = cam;
   for (const [id, d] of Object.entries(defs)) {
     const nv = NV[id]; if (nv.vrm.lookAt) { const lk = giaTri(d.mat, t) ?? giaTri(d.nhin, t); nv.vrm.lookAt.target = lk === 'may' ? k.camera : null; nv.vrm.lookAt.autoUpdate = lk === 'may'; }
-    const n = lastFrame < 0 ? 40 : 1; for (let i = 0; i < n; i++) nv.vrm.update(dt);
+    if (lastFrame < 0) { for (let i = 0; i < 72; i++) nv.vrm.update(1 / FPS / 2); } else { nv.vrm.update(dt / 2); nv.vrm.update(dt / 2); }
   }
   k.FX.begin(); k.DUST.begin();
   for (const f of k.capNhat) f(t, frame);

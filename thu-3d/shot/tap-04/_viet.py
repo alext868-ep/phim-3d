@@ -161,7 +161,7 @@ shot('s53', dai=3.6, **T('dem'), hu=DEN, nv=dict(cha=dict(ma=CHA, hd=[dict(hd='t
      may=[dict(t=0, vi=[0.2, 1.5, 3.0], nhin=[0.2, 1.35, 1.1], fov=36)], hk=dict(loc='saturate(0.66)'),
      thoai=[dict(vai='cha', nv='cha', at=0.2, text='Lão Tứ, nghe anh. Em còn vợ con, không đáng vì anh mà thế. Tấm lòng em — anh ghi nhớ cả đời. Anh chị đưa Thiết Trụ về nhà.')])
 shot('s54', dai=4.6, **T('chang-vang'), hu=DEN + [TIEC],
-     nv=dict(ct=dict(ma=CT, hd=[dict(hd='di', tu=[-0.5, 5.2], den=[-2.4, 8.6], t0=0, t1=4.6)]), vl=dict(ma=VL, hd=[dict(hd='di', tu=[0.1, 5.4], den=[-1.7, 8.8], t0=0.2, t1=4.6)]), cha=dict(ma=CHA, hd=[dict(hd='di', tu=[0.8, 5.6], den=[-1.0, 9.0], t0=0.3, t1=4.6)]), me=dict(ma=ME, hd=[dict(hd='di', tu=[1.3, 5.9], den=[-0.5, 9.2], t0=0.4, t1=4.6)])),
+     nv=dict(ct=dict(ma=CT, hd=[dict(hd='di', tu=[-0.6, 6.2], den=[-2.4, 8.6], t0=0, t1=4.6)]), vl=dict(ma=VL, hd=[dict(hd='di', tu=[0.1, 6.45], den=[-1.7, 8.8], t0=0.2, t1=4.6)]), cha=dict(ma=CHA, hd=[dict(hd='di', tu=[0.8, 6.6], den=[-1.0, 9.0], t0=0.3, t1=4.6)]), me=dict(ma=ME, hd=[dict(hd='di', tu=[1.4, 6.9], den=[-0.5, 9.2], t0=0.4, t1=4.6)])),
      may=[dict(t=0, vi=[4.5, 1.6, -1.5], nhin=[-0.8, 1.2, 7.4], fov=40)], hk=dict(loc='saturate(0.7)', fade_ra=0.5),
      thoai=[dict(vai='dl2', at=0.8, vong=True, to=0.6, text='…đồ thợ mộc…'), dict(vai='vt', at=2.2, vong=True, to=0.6, text='…phế vật…')], am=dict(sfx=[['cuoi-xa', 0.5, 0.4, 2.0]], nhac='buon', nhac_to=0.4))
 shot('s55', dai=4.0, boicanh='trong-nha', gio='dem', hu=[dict(loai='ban', vi=[0.6, 0, -2.0], w=0.8, d=0.5, h=0.6), dict(loai='vat', ten='chen', vi=[0.55, 0.65, -2.0]), dict(loai='vat', ten='sach', vi=[0.75, 0.625, -1.95], rot=[0, 0.3, 0])],

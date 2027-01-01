@@ -1,7 +1,7 @@
 // NhanVat: nạp .vrm theo mã (thiếu thì dùng tạm Seed-san/Twist đổi màu), tư thế bằng IK, biểu cảm, nhép miệng, cầm đồ
 import { THREE, V, clamp, lerp, hash } from './core.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-import { VRMLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
+import { VRMLoaderPlugin, VRMUtils, VRMSpringBoneCollider, VRMSpringBoneColliderShapeCapsule, VRMSpringBoneColliderShapeSphere, VRMSpringBoneColliderShapePlane } from '@pixiv/three-vrm';
 
 const loader = new GLTFLoader(); loader.register(p => new VRMLoaderPlugin(p));
 // Vai dùng tạm khi chưa có .vrm của Mac: mẫu gốc + màu áo/tóc + cỡ người
@@ -91,6 +91,7 @@ export class NhanVat {
     nv.footH = wp('leftFoot').y; nv.s = nv.restHips.y / 0.796; // tỉ lệ so với Seed-san (các số tư thế viết theo Seed-san)
     nv.L1 = wp('leftUpperLeg').distanceTo(wp('leftLowerLeg')); nv.L2 = wp('leftLowerLeg').distanceTo(wp('leftFoot'));
     nv.hipJ = wp('leftUpperLeg'); nv.headY = wp('head').y;
+    nv.vai = datVai(vrm); // vạt/tà áo rủ theo trọng lực, có cản, không xuyên chân/ đất/ ghế
     nv.joints = [...(vrm.springBoneManager?.joints || [])];
     for (const j of nv.joints) { j._g0 = j.settings.gravityPower; }
     nv.props = {}; return nv;
@@ -169,7 +170,33 @@ export function datTuThe(nv, p) {
     fingers(nv, sd, p[sd === 'left' ? 'fingL' : 'fingR'] || 'relax');
   }
   const em = nv.vrm.expressionManager; if (em) for (const k of EXPR) em.setValue(k, clamp((p.expr || {})[k] || 0));
-  const wind = p.wind || V(-0.3, 0, 0.2);
+  const wind = p.wind || V(0, 0, 0);
   const wdir = wind.clone().add(V(0, -0.35, 0)); const wpow = wdir.length(); wdir.normalize();
-  for (const j of nv.joints) { j.settings.gravityDir.copy(wdir); j.settings.gravityPower = j._g0 + wpow * 0.9; }
+  for (const j of nv.joints) { j.settings.gravityDir.copy(wdir); j.settings.gravityPower = Math.min(j._g0 + wpow * (j.vai ? 0.7 : 0.9), 2.6); }
 }
+
+// ---------- vải áo ----------
+// Mẫu VRoid của Mac có xương vạt áo J_Sec_*CoatSkirt* (3 tầng: trước/sau/hông mỗi bên) nhưng xuất ra cứng (stiffness 0.75, không trọng lực, không cản, không va chân).
+// Chỉnh lại: gốc vạt mềm vừa, đuôi vạt mềm hơn + nặng hơn (rủ xuống, đung đưa khi đi/quay, bay khi có gió); thêm collider đùi/ống chân/hông để vải không xuyên chân.
+// Tay áo KHÔNG có xương lò xo trong mẫu → không lắc được bằng code (đã ghi cho Mac: thu gọn tay áo). Tóc: thêm chút nặng + cản cho đỡ rung.
+export const VAI = { goc: { stiffness: 0.3, gravityPower: 0.3, dragForce: 0.32, hitRadius: 0.03 }, duoi: { stiffness: 0.16, gravityPower: 0.45, dragForce: 0.3, hitRadius: 0.035 } };
+function datVai(vrm) {
+  const sbm = vrm.springBoneManager; if (!sbm) return;
+  const raw = n => vrm.humanoid.getRawBoneNode(n);
+  const capsule = (b, c, r) => { if (!b || !c) return null; const col = new VRMSpringBoneCollider(new VRMSpringBoneColliderShapeCapsule({ offset: new THREE.Vector3(0, 0, 0), tail: c.position.clone(), radius: r })); col.name = 'vai-chan'; b.add(col); return col; };
+  const legs = [capsule(raw('leftUpperLeg'), raw('leftLowerLeg'), 0.085), capsule(raw('rightUpperLeg'), raw('rightLowerLeg'), 0.085), capsule(raw('leftLowerLeg'), raw('leftFoot'), 0.06), capsule(raw('rightLowerLeg'), raw('rightFoot'), 0.06)].filter(Boolean);
+  const h = raw('hips'); if (h) { const sp = new VRMSpringBoneCollider(new VRMSpringBoneColliderShapeSphere({ offset: new THREE.Vector3(0, -0.02, -0.01), radius: 0.12 })); sp.name = 'vai-hong'; h.add(sp); legs.push(sp); }
+  const phang = (cha, y) => { const c = new VRMSpringBoneCollider(new VRMSpringBoneColliderShapePlane({ offset: new THREE.Vector3(0, y, 0), normal: new THREE.Vector3(0, 1, 0) })); cha.add(c); return c; };
+  legs.push(phang(vrm.scene, 0.02)); // mặt đất dưới chân: vạt không chui xuống đất khi quỳ/ ngồi bệt
+  const ghe = h ? phang(h, -0.07) : null; // mặt ghế: chỉ bật khi đang ngồi (xem ngoiVai)
+  const nhomChan = { name: 'chan-vai', colliders: legs };
+  for (const j of sbm.joints) {
+    const nm = j.bone?.name || '';
+    if (/CoatSkirt|Sleeve/.test(nm)) { Object.assign(j.settings, /end/.test(nm) ? VAI.duoi : VAI.goc); j.colliderGroups = [...j.colliderGroups, nhomChan]; j.vai = true; }
+    else if (/Hair/.test(nm)) { j.settings.dragForce = Math.max(j.settings.dragForce, 0.4); j.settings.gravityPower = Math.max(j.settings.gravityPower, 0.06); }
+  }
+  sbm._isSortedJointsDirty = true;
+  return { nhom: nhomChan, ghe, sbm, ngoi: false };
+}
+// bật/tắt mặt ghế cho vạt áo khi nhân vật ngồi
+export function ngoiVai(nv, on) { const v = nv.vai; if (!v || !v.ghe || v.ngoi === on) return; v.ngoi = on; const L = v.nhom.colliders; if (on) L.push(v.ghe); else L.splice(L.indexOf(v.ghe), 1); v.sbm._isSortedJointsDirty = true; }
