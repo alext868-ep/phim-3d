@@ -2,6 +2,13 @@
 
 Cách làm mỗi nhân vật: VRoid Studio, theo tờ mẫu trong `nhan-vat/*.jpg` và mô tả trong `01-nhan-vat.md` (hoặc mô tả ở dòng dưới). Giữ cùng phong cách với `thu-3d/nhan-vat/vuong-lam-15t.vrm`. Xuất VRM, cho phép thương mại. Lưu `thu-3d/nhan-vat/<mã>.vrm` + `<mã>.vroid` + ảnh xem thử `<mã>-xem.jpg` (thẳng + nghiêng + cận mặt). Làm xong đánh `[x]`, commit + push, rồi làm mục tiếp theo. Hết mục thì `git pull` chờ mục mới (phiên kịch bản sẽ thêm nhân vật chương 2–10).
 
+## 🧹 GỌN NHẸ DUNG LƯỢNG (chủ dự án chốt 01/01/2027)
+- **Video KHÔNG commit vào git nữa** (đã chặn trong .gitignore). Render xong: `gh release upload phim-moi-nhat xuat/tap-NN.mp4 --clobber -R alext868-ep/phim-3d` (bản mới ghi đè bản cũ). Xem/tải: https://github.com/alext868-ep/phim-3d/releases/tag/phim-moi-nhat. Bản tổng cũng upload như vậy. Sau lần pull này các tệp xuat/*.mp4 trên máy sẽ bị git gỡ khỏi theo dõi — bản gốc đã có trên Releases.
+- **.vroid chỉ giữ trên Mac**: chép toàn bộ thu-3d/nhan-vat/**/*.vroid ra thư mục ngoài repo (vd ~/phim-vroid/) TRƯỚC, rồi `git rm --cached` các .vroid + thêm `thu-3d/nhan-vat/**/*.vroid` vào .gitignore, commit + push. Thỉnh thoảng nén ~/phim-vroid thành zip và `gh release upload phim-moi-nhat vroid-sao-luu.zip --clobber`.
+- **.vrm nhẹ đi**: xuất lại mọi .vrm với giảm texture xuống 1024 (VRoid: Xuất → giảm kích thước texture / gộp atlas 1024), giữ giấy phép thương mại. Mục tiêu mỗi tệp ~4–5MB.
+- Bản mới thay bản cũ thì xoá bản cũ (giọng, shot, ảnh thử), không để rác.
+- Sắp tới máy chủ sẽ LÀM SẠCH LỊCH SỬ git một lần (xoá video/ tệp nặng cũ khỏi lịch sử, đẩy đè). Khi Mac xong việc đang dở: commit + push hết, tạo tệp `xuat/MAC-SAN-SANG-DON.txt`, push, rồi DỪNG git tới khi thấy trên GitHub có tệp `xuat/DA-DON-LICH-SU.txt`; khi đó chạy `git fetch && git reset --hard origin/main` (đã push hết nên không mất gì) rồi làm tiếp.
+
 ## 🔁 RENDER KÈM TỰ REVIEW + TỰ SỬA (chủ dự án yêu cầu 01/01/2027)
 Mac không chỉ render rồi báo lỗi: trong lúc render phải xem lại từng đoạn (trích khung/ xem nhanh). Đoạn nào lỗi hoặc chưa ổn (khung trống, xuyên người, lơ lửng, mặt cháy sáng, phụ đề dài, vải áo cứng, tóc xuyên, sai thứ tự, góc quay vô nghĩa…) thì TỰ SỬA luôn trong shot/engine (thu-3d/shot/tap-NN/, thu-3d/engine/, thu-3d/*.mjs|html) → render lại đúng shot đó (--chi sXX) → review lại → đến khi ổn mới ghép và push.
 - Tập đang có tệp khoá của Mac (xuat/dang-render-tap-NN.txt) thì Mac được sửa shot của tập đó; máy chủ không đụng tập đang khoá.
