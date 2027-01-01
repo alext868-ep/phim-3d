@@ -94,6 +94,7 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 1–6: bản nét 1080p vòng thẩm mỹ 02/01/2027 xong, đã xem lại từng cảnh, lên Releases, sha256 khớp, mở khoá (313 · 330 · 320 · 364 · 312 · 330 giây). Tập 3 s23 đổi góc máy.
 - Tập 07: nháp + bản nét 1080p xong 02/01/2027 01:25, 5'17", 57MB, lên Releases. Tôn Đại Trụ + bạch y là bản tạm, có bản đúng mặt sẽ render lại s29 s42 s44 s45 s55 s56.
 - Engine điện ảnh: Mac đã thử trên cả tập 7, còn 2 lỗi cháy sáng mặt (đêm, ngược nắng) — xem cuối `REVIEW-THAM-MY.md`.
+- Nâng cấp nhân vật đợt 1 (02/01/2027): 11 nhân vật tập 8–11, ưu tiên Vương Lâm áo đỏ/áo xám: nếp áo + vải dệt, mắt có chiều sâu, tóc có sợi và viền sáng, má/môi, Vương Lâm có quần dài thay chân trần. Làm bằng `nhan-vat/mau/cong-cu/lamdep.py`, ảnh so `vuong-lam-15t-ao-do-truoc-sau.jpg`. Chưa đổi lưới mặt/tóc và biểu cảm (cần VRoid). Chưa có tập nào cần render lại; tập 1–7 để đợt nâng cấp sau.
 
 ## Kịch bản chương 11–50 (phiên kịch bản)
 - Tập 07: MAC ĐÃ RENDER XONG (nháp + nét) — 56 shot, ~314 s (giọng xong). `node dung_tap.mjs tap-07 --song 3 --w 854 --h 480`. Nhân vật tạm: ton-dai-tru (mượn ly-truong-lao nhuộm đen-xanh rêu), bach-y-de-tu (mượn thanh-nien-kiem-linh-cac) — xem CHO-NHAN-VAT.md.
