@@ -1,16 +1,16 @@
 s07: khung trống (không thấy nhân vật nào) t=3.0
-s08: đèn quá mạnh ở mặt → đã hạ đèn còn 45%
-s08: đèn quá mạnh ở mặt → đã hạ đèn còn 58%
-s08: đèn quá mạnh ở mặt → đã hạ đèn còn 59%
 s07b: người đang nói (vl) mất đầu khỏi khung t=7.5
 s07b: người đang nói (vl) mất đầu khỏi khung t=8.0
 s07b: người đang nói (vl) mất đầu khỏi khung t=8.5
+s08: đèn quá mạnh ở mặt → đã hạ đèn còn 45%
+s08: đèn quá mạnh ở mặt → đã hạ đèn còn 58%
+s08: đèn quá mạnh ở mặt → đã hạ đèn còn 59%
 s11: khung trống (không thấy nhân vật nào) t=0.0
 s10: đèn quá mạnh ở mặt → đã hạ đèn còn 48%
 s10: đèn quá mạnh ở mặt → đã hạ đèn còn 47%
+s12b: ct chìm 0.20m → bù; vl chìm 0.20m → bù
 s13: vt lọt vào đồ vật → đẩy ra 0.21m
 s13: đèn quá mạnh ở mặt → đã hạ đèn còn 49%
-s12b: ct chìm 0.20m → bù; vl chìm 0.20m → bù
 s14: vt lọt vào đồ vật → đẩy ra 0.21m
 s19: vt lọt vào đồ vật → đẩy ra 0.21m
 s32: khung trống (không thấy nhân vật nào) t=8.0 — đang có thoại

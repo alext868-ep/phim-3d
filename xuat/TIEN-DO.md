@@ -74,3 +74,6 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - .vrm gọn nhẹ: xong 01/01/2027. 30 tệp, cả thư mục 449 → 153MB (mỗi tệp 4–6,6MB), texture tối đa 1024, giữ nguyên giấy phép doanh nghiệp + cho phép chỉnh sửa. Làm bằng `thu-3d/gon_vrm.py` chạy thẳng lên .vrm, KHÔNG mở VRoid: sau này xuất lại .vrm nào từ .vroid thì phải chạy `python3 gon_vrm.py nhan-vat/<mã>.vrm`. `vuong-lam-15t-blender.vrm` của máy chủ để nguyên.
 - Vải áo: xong 01/01/2027. Tay áo loe thu về ôm tay (cùng gon_vrm.py). Tay áo không lắc được vì VRoid không có xương cho tay áo; vạt áo lắc do engine lo.
 - Engine: quần chúng giờ hiện ở mọi góc máy (trước chỉ xét 3 thời điểm nên cảnh nhiều góc bị trống người), câu thoại sau tới thì phụ đề trước tự nhường chỗ, mây cảnh trăng hết vệt cắt đứng.
+- Engine hạt: THREE.Points → tấm vuông instanced (GPU Mac chặn cỡ điểm 511 px, mây/khói 1080p vỡ thành đốm tròn). Thú: mắt bạch hổ đỏ đúng chỗ con mắt.
+- Thú T1/T2/T5: nháp đã duyệt, chỉnh máy + vị trí hổ tập 5 (s02 s04 s05 s05b s06) trong `_mac.py`; đã có trong bản nét.
+- Tập 1–6: bản nét 1080p xong + đã xem lại từng cảnh, mở khoá (313 · 330 · 320 · 364 · 312 · 330 giây).

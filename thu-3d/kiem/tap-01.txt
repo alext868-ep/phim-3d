@@ -12,11 +12,10 @@ s05b: đèn quá mạnh ở mặt → đã hạ đèn còn 29%
 s05b: đèn quá mạnh ở mặt → đã hạ đèn còn 30%
 s05c: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
 s05c: đèn quá mạnh ở mặt → đã hạ đèn còn 21%
-s07a: đèn quá mạnh ở mặt → đã hạ đèn còn 41%
-s07a: đèn quá mạnh ở mặt → đã hạ đèn còn 42%
 s06: khung trống (không thấy nhân vật nào) t=0.0
 s06: khung trống (không thấy nhân vật nào) t=0.5
-s06: khung trống (không thấy nhân vật nào) t=1.0
+s07a: đèn quá mạnh ở mặt → đã hạ đèn còn 41%
+s07a: đèn quá mạnh ở mặt → đã hạ đèn còn 42%
 s07b: đèn quá mạnh ở mặt → đã hạ đèn còn 29%
 s07b: đèn quá mạnh ở mặt → đã hạ đèn còn 30%
 s08a: đèn quá mạnh ở mặt → đã hạ đèn còn 20%
@@ -51,4 +50,3 @@ s19b: đèn quá mạnh ở mặt → đã hạ đèn còn 53%
 s20a: đèn quá mạnh ở mặt → đã hạ đèn còn 55%
 s21c: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
 s21c: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
-s24e: khung trống (không thấy nhân vật nào) t=0.0
