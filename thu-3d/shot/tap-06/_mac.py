@@ -40,3 +40,8 @@ def mac(S):
     s['s43']['nv']['ml']['hd'][0]['p'].update(fingL='palm')
     s['s43']['nv']['ml']['cam'] = [['tinh-thiet', 'leftHand', dict(pos=[0.1, 0.07, 0.0])]]
     s['s43']['may'] = [dict(t=0, vi=dict(nv='ml', bo='tayT', goc=0, xa=0.6, cao=0.3), nhin=dict(nv='ml', bo='tayT', lech=[0, 0.05, 0]), fov=32)]
+    # s43: hạ tay xuống, máy chếch lên -> khối tinh thiết rõ, không che mặt; s30: có tường + cửa ra vào sau lưng
+    s['s43']['nv']['ml']['hd'][0]['p'].update(handL=[0.06, 0.8, 0.36])
+    s['s43']['may'] = [dict(t=0, vi=dict(nv='ml', bo='tayT', goc=28, xa=0.62, cao=0.2), nhin=dict(nv='ml', bo='tayT', lech=[0, 0.12, 0]), fov=36, den=dict(fov=32))]
+    s['s30']['bc'] = dict(s['s30'].get('bc') or {}, tuongTruoc=True)
+    s['s43']['nv']['ml']['cam'] = [['tinh-thiet', 'leftHand', dict(pos=[0.1, 0.045, 0.0])]]
