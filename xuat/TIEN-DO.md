@@ -55,6 +55,11 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 18 (phim-my-thuat 02/01/2027) — sau khi xem bản nét tập 18
+- Mặt xanh lục/ tím tái trong hang và cảnh đêm → giữ màu da ấm (không nhuộm bóng lạnh lên da). Thử tập 18 s34: mặt về màu ngà.
+- Ghi chú cho phim-3d: `to-linh-khi` (tập 18 s36, s39) phủ hạt sáng trùm đầu làm mặt trắng — giảm độ sáng/ bán kính hạt quanh đầu khi máy cận.
+- Mac: nháp tập đang mở dùng luôn; tập 18 các cảnh hang (s30–s41) nên render lại khi rảnh.
+
 ## Engine lượt 17 (phim-my-thuat 02/01/2027)
 - OTS tự mở góc khi hai người sát nhau/ ngồi (Mac báo ống 60 cắt đầu, phải ghi `ong: 42` tay). Thử tập 16 s04 bỏ `ong`: đủ đầu. Shot mới bỏ trống `ong` là được.
 
