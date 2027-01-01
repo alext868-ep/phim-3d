@@ -62,3 +62,12 @@ DẪN nam trầm (NamMinh −8%) · VL thiếu niên (NamMinh +10% pitch) · CHA
 - Trong môn: **sư huynh / sư đệ / sư thúc**; trưởng lão gọi nhau "**Mã trưởng lão**, **Lý trưởng lão**".
 - Vương Trác với VL: **"mày – tao"** (khinh), tự xưng **"bổn thiếu gia"** trước người ngoài. Vương Hạo: **"tiểu gia"**, gọi VL **"anh Thiết Trụ"**.
 - Trong họ: Cha gọi Chú Tư **"chú Tư / lão Tứ"**, Chú Tư gọi Cha **"nhị ca"**; Bác Cả gọi Cha **"nhị đệ / lão nhị"**; họ hàng gọi Cha **"nhị ca / lão nhị"**, gọi Mẹ **"nhị tẩu"**.
+
+## Chia tập chương 11–50 (phiên kịch bản, 02/01/2027) — độ dài theo nội dung (~4'30"–5')
+Tóm tắt: `truyen/tom-tat-chuong-11-20.md` (…21-30, 31-40, 41-50). Nhân vật/bối cảnh: `kich-ban/nhan-vat-c11-50.md`, `kich-ban/boi-canh-c11-50.md`. Mỗi tập mở bằng 2–3 shot "Tập trước" + tiêu đề; lần đầu xuất hiện có CHÚ THÍCH tên; mốc thời gian bằng chữ góc.
+| Tập | Tên | Chương | Móc / cao trào / kết |
+|---|---|---|---|
+| 7 | Tiên phù | 11–12 | chum to bằng cả phòng · thổ nạp rồng khí trắng, châu ngâm nước · cỏ thuốc héo nơi VL đứng |
+| 8 | Dị biến | 13–14 | Tôn trưởng lão đạp mây bảy màu tra · chạy bằng phù ánh trắng; về làng họ hàng tâng bốc; **nước bay lơ lửng lao vào châu** · châu 7 mây |
+| 9 | Sư phụ | 15–17 | Lưu quay ngoắt nịnh · **đấu trí tra hỏi hồ lô**, nhận đệ tử; cấm chế tím nghiền đá · linh khí "kiến bò" lần đầu |
+| 10 | Hồ lô | 18–20 | ký danh ghen · mèo vờn chuột, **trọc khí phá linh khí**, bị trục xuất · châu 9 mây; gặp Vương Trác ở đan phòng |
