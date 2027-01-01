@@ -8,11 +8,11 @@
 | 1 | Ly hương | 1 | ~2'10" | bóng tiên nhân bay ngang trăng | Vương Trác sỉ nhục → VL thề với cha | xe đi, nhá "Ngày tuyển chọn" |
 | 2 | Tiên nhân | 2–3 | ~2'50" | "Không hợp lệ" ×3 (cảnh thử linh căn nhảy trước) | tay áo đen đặt lên đầu VL: "Không hợp lệ!" | VL bước lên bậc đá; nhá "Bậc thang vô tình" |
 | 3 | Vô tình | 4 | ~2'30" | thí sinh trượt chân rơi, ô quang chộp giữa không | VL bò máu tới cách đỉnh 10 trượng — "Hết giờ!"; Kiếm Linh Các hất văng | "Không hợp lệ. Kế tiếp."; nhá tiệc mừng ở nhà |
-| 4 | Thế lợi | 5–6–7 (đầu) | ~3'00" | trường hồng rơi giữa tiệc, cả sân im phắc | họ hàng trở mặt → Cha vớ ghế, Chú Tư doạ → **lời thề của VL** | cả nhà rời đại trạch; nhá "đêm để thư" |
+| 4 | Thế lợi | 5–6–7 (đầu) | ~3'05" | trường hồng rơi giữa tiệc, cả sân im phắc | họ hàng trở mặt → Cha vớ ghế, Chú Tư doạ → **lời thề của VL** | cả nhà rời đại trạch; nhá "đêm để thư" |
 | 5 | Hạt châu đá | 7 (cuối) – 8 | ~2'40" | bạch hổ vồ — VL nhảy vực (nhảy trước), rồi quay lại đêm để thư | phong nhãn hút vào hang; ăn chim sống; hạt châu | sương chữa tay: "Hạt châu này nhất định là bảo bối!" |
-| 6 | Nhập môn | 9–10 | ~3'00" | dây áo đứt, VL rơi xuống đá (nhảy trước) | "Thiết Trụ, con ở đâu?" — cha tìm thấy; trưởng lão phá lệ (khối tinh thiết) | Trương Hổ: "Hoàng Thử Lang… mai huynh sẽ biết"; nhá gánh nước |
+| 6 | Nhập môn | 9–10 | ~3'20" (rút được 3'00") | dây áo đứt, VL rơi xuống đá (nhảy trước) | "Thiết Trụ, con ở đâu?" — cha tìm thấy; trưởng lão phá lệ (khối tinh thiết) | Trương Hổ: "Hoàng Thử Lang… mai huynh sẽ biết"; nhá gánh nước |
 
-Tổng ~16 phút. Xuất `xuat/tap-NN.mp4`, ghép `xuat/tien-nghich-chuong-1-10.mp4` (phim-3d lo).
+Tổng ~16,5 phút (Tập 1: 48 shot · 2: 57 · 3: 42 · 4: 55 · 5: 48 · 6: 57 = **307 shot**). Xuất `xuat/tap-NN.mp4`, ghép `xuat/tien-nghich-chuong-1-10.mp4` (phim-3d lo).
 
 ## Trục hành trình (giữ cả 6 tập)
 - **PHẢI = thế giới tiên / Hằng Nhạc Phái / tương lai.** **TRÁI = nhà, làng, gia tộc, quá khứ.**
