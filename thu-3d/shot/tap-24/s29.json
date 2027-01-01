@@ -1,0 +1,128 @@
+{
+ "dai": 3.6,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -6.2,
+    1.0
+   ],
+   "n": 36,
+   "r": 2.2,
+   "dx": 0.8,
+   "dz": 1.6,
+   "huong": 90
+  }
+ ],
+ "quan_chung": 10,
+ "quan_chung_mau": [
+  [
+   0.1,
+   0.1,
+   0.12
+  ],
+  [
+   0.95,
+   0.95,
+   0.97
+  ],
+  [
+   0.75,
+   0.18,
+   0.14
+  ],
+  [
+   0.5,
+   0.2,
+   0.62
+  ]
+ ],
+ "nv": {
+  "dh": {
+   "ma": "dao-hu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.6,
+      -2.4
+     ],
+     "huong": 60,
+     "tay": "sau"
+    }
+   ]
+  },
+  "vt": {
+   "ma": "vuong-trac-21t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.2,
+      -1.8
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "happy": 0.2
+   }
+  },
+  "th2": {
+   "ma": "ton-hao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.6,
+      -1.2
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.4
+   }
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "dh",
+   "vt"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "gia",
+   "text": "Liên hoa kiếm khí vốn nổi tiếng về công kích — các ngươi xem cho kỹ, học hỏi nhiều vào.",
+   "at": 0.2,
+   "nv": "dh"
+  },
+  {
+   "vai": "vt",
+   "text": "Liên hoa kiếm khí? Hừ — tiểu gia cũng biết. Đợi ta luyện năm năm — nhất định hơn hắn.",
+   "nghi": true,
+   "nv": "vt"
+  }
+ ],
+ "ma": "s29"
+}

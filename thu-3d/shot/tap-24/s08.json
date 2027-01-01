@@ -1,0 +1,151 @@
+{
+ "dai": 4.0,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -6.2,
+    1.0
+   ],
+   "n": 36,
+   "r": 2.2,
+   "dx": 0.8,
+   "dz": 1.6,
+   "huong": 90
+  },
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    6.2,
+    1.0
+   ],
+   "n": 30,
+   "r": 2.2,
+   "dx": 0.8,
+   "dz": 1.6,
+   "huong": -90
+  }
+ ],
+ "quan_chung": 10,
+ "quan_chung_mau": [
+  [
+   0.1,
+   0.1,
+   0.12
+  ],
+  [
+   0.95,
+   0.95,
+   0.97
+  ],
+  [
+   0.75,
+   0.18,
+   0.14
+  ],
+  [
+   0.5,
+   0.2,
+   0.62
+  ]
+ ],
+ "nv": {
+  "cm": {
+   "ma": "chuong-mon",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.2,
+      -1.6
+     ],
+     "huong": 80,
+     "tay": "sau"
+    }
+   ]
+  },
+  "ma": {
+   "ma": "ma-truong-lao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.4,
+      -0.8
+     ],
+     "huong": 80,
+     "tay": "sau"
+    }
+   ]
+  },
+  "ad": {
+   "ma": "au-duong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.2,
+      -1.6
+     ],
+     "huong": -90,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  },
+  "tcl": {
+   "ma": "tan-co-loi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.4,
+      -0.8
+     ],
+     "huong": -90,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    5.5,
+    15
+   ],
+   "nhin": [
+    0,
+    1.5,
+    0
+   ],
+   "fov": 52
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Thương Tùng phong là nơi hai vị sư tổ Kết Đan bế quan quanh năm — linh khí không kém hậu sơn. Tám khối bạch ngọc khắc lại lịch sử huy hoàng của Hằng Nhạc.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s08"
+}

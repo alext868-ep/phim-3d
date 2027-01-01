@@ -1,0 +1,112 @@
+{
+ "dai": 3.6,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    6.2,
+    1.0
+   ],
+   "n": 30,
+   "r": 2.2,
+   "dx": 0.8,
+   "dz": 1.6,
+   "huong": -90
+  }
+ ],
+ "quan_chung": 10,
+ "quan_chung_mau": [
+  [
+   0.1,
+   0.1,
+   0.12
+  ],
+  [
+   0.95,
+   0.95,
+   0.97
+  ],
+  [
+   0.75,
+   0.18,
+   0.14
+  ],
+  [
+   0.5,
+   0.2,
+   0.62
+  ]
+ ],
+ "nv": {
+  "d1": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.6,
+      1.4
+     ],
+     "huong": -100,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.8
+   }
+  },
+  "d2": {
+   "ma": "de-tu-huyen-dao-nu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.0,
+      2.2
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "d1",
+   "d2"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "thoai": [
+  {
+   "vai": "kd",
+   "text": "Một tên tầng sáu cỏn con mà đòi đấu với Liễu sư huynh — ta biết ngay, trận đầu này thắng chắc!",
+   "at": 0.2,
+   "nv": "d1"
+  },
+  {
+   "vai": "nkd",
+   "text": "Phải đấy! Thuỷ mạc của Liễu sư huynh — ai phá nổi!",
+   "nv": "d2"
+  }
+ ],
+ "ma": "s47"
+}

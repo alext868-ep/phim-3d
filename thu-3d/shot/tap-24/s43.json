@@ -1,0 +1,111 @@
+{
+ "dai": 3.6,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "tl": {
+   "ma": "trieu-long",
+   "hd": [
+    {
+     "hd": "bi-day",
+     "vi": [
+      -2.8,
+      0.0
+     ],
+     "huong": 90,
+     "den": [
+      -4.6,
+      0.2
+     ],
+     "bay": 1.2,
+     "cao": 1.6
+    },
+    {
+     "hd": "nga",
+     "t0": 1.4,
+     "vi": [
+      -4.6,
+      0.2
+     ],
+     "huong": 90,
+     "day": 99
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "bui-no",
+   "vi": [
+    -4.6,
+    0,
+    0.2
+   ],
+   "tu": 1.3,
+   "co": 0.7
+  }
+ ],
+ "cham": [
+  [
+   0.4,
+   2.4,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -2.0,
+    1.6,
+    4.4
+   ],
+   "nhin": [
+    -3.6,
+    1.0,
+    0
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "va": [
+   [
+    1.3,
+    0.3
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Trên người mấy lỗ xuyên thủng — may không trúng chỗ hiểm, không nguy tới tính mạng.",
+   "at": 2.0
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "cop",
+    1.3,
+    0.5
+   ]
+  ]
+ },
+ "ma": "s43"
+}

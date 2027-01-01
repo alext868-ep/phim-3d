@@ -1,0 +1,100 @@
+{
+ "dai": 3.4,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "than-thuc",
+   "nv": "vl",
+   "tu": 1.6,
+   "r": 7
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.2,
+      3.2
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ]
+   ]
+  },
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.0,
+      2.4
+     ],
+     "huong": 80,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "ton",
+   "vl"
+  ],
+  "mo": "can",
+  "ong": 42
+ },
+ "chu": [
+  {
+   "text": "???",
+   "kieu": "nho",
+   "y": 0.25,
+   "tu": 2.0,
+   "den": 3.4
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "text": "Đồ nhi — xem cho kỹ. Lần này kịch liệt hơn hẳn mọi lần đấy. Lần đầu tiên Huyền Đạo Tông ngông cuồng tới thế!",
+   "at": 0.2,
+   "nv": "ton"
+  }
+ ],
+ "ma": "s23"
+}

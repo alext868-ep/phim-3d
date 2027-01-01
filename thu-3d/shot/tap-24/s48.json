@@ -1,0 +1,105 @@
+{
+ "dai": 3.6,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    6.2,
+    1.0
+   ],
+   "n": 30,
+   "r": 2.2,
+   "dx": 0.8,
+   "dz": 1.6,
+   "huong": -90
+  }
+ ],
+ "quan_chung": 10,
+ "quan_chung_mau": [
+  [
+   0.1,
+   0.1,
+   0.12
+  ],
+  [
+   0.95,
+   0.95,
+   0.97
+  ],
+  [
+   0.75,
+   0.18,
+   0.14
+  ],
+  [
+   0.5,
+   0.2,
+   0.62
+  ]
+ ],
+ "nv": {
+  "d3": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.4,
+      0.4
+     ],
+     "huong": -100,
+     "tay": "khoanh"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.6,
+    "angry": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "d3",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "d3",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "kd2",
+   "text": "Chứ sao — Hằng Nhạc năm sau kém năm trước. Mấy hôm nay ta quan sát mãi nội môn của họ — chẳng thấy một ai đáng để ta ngại!",
+   "at": 0.2,
+   "nv": "d3"
+  }
+ ],
+ "ma": "s48"
+}

@@ -1,0 +1,66 @@
+{
+ "dai": 2.6,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "tl": {
+   "ma": "trieu-long",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      0.0
+     ],
+     "huong": 90,
+     "tay": "om-quyen",
+     "cao": 0.6
+    }
+   ]
+  },
+  "lp": {
+   "ma": "nam-thuy-linh-can",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      0.0
+     ],
+     "huong": -90,
+     "tay": "buong",
+     "cao": 0.6
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "tl",
+   "lp"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "kd3",
+   "text": "Liễu sư huynh — mời!",
+   "at": 0.3,
+   "nv": "tl"
+  }
+ ],
+ "ma": "s25"
+}

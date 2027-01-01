@@ -1,0 +1,110 @@
+{
+ "dai": 4.0,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {
+  "ngoc_sang": -2
+ },
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "song-khi",
+   "vi": [
+    5.2,
+    0,
+    -1.6
+   ],
+   "huong": [
+    1,
+    0,
+    0
+   ],
+   "tu": 0.5
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "ad",
+   "tu": 0.5,
+   "den": 4,
+   "mau": "trang",
+   "manh": 0.5
+  }
+ ],
+ "nv": {
+  "ad": {
+   "ma": "au-duong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.2,
+      -1.6
+     ],
+     "huong": -90,
+     "tay": "sau"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      5.2,
+      -1.6
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.6,
+       1.3,
+       0.3
+      ],
+      "fingR": "palm"
+     },
+     "t0": 0.3
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ad",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ad",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "bc",
+   "text": "Hoàng Long đạo hữu — tám khối bạch ngọc của quý phái, lần nào thấy ta cũng cảm khái khác nhau. Quả không hổ là trọng bảo!",
+   "at": 1.0,
+   "nv": "ad"
+  }
+ ],
+ "ma": "s12"
+}

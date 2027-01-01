@@ -347,3 +347,21 @@ BOICANH['hang-da'] = (k, o) => {
   if (o.lanQuang !== false) { const l = new THREE.PointLight(0x7af0d0, 1.2, 4, 1.5); l.position.set(0.6, 0.6, -1.0); s.add(l); k.capNhat.push(t => k.FX.emit(V(0.6, 0.55, -1.0), 0.18, [0.5, 1, 0.85], 0.8)); } // viên đá lân quang
   return { tayNam: [-1.9, 1.05, 0] };
 };
+
+// ---------- B52 Thương Tùng phong: đỉnh núi có tùng cổ thụ, thạch đài vuông giữa (0,0) cao 0.6 rộng 8x8, tám khối bạch ngọc khổng lồ đứng vòng quanh (bán kính 9); biển mây dưới chân.
+//     o.cau: thêm cây cầu đá vòm cong như trăng khuyết vắt qua biển mây (từ (-40, ·, 0) tới (-8, ·, 0)); o.ngoc_sang t: bạch ngọc bừng sáng; o.may_re t: mây quanh đỉnh rẽ ra ----------
+BOICANH['thuong-tung'] = (k, o) => {
+  const s = k.scene; const da = daMat('#8a8478', 0.2, 8);
+  const dinh = new THREE.Mesh(new THREE.CylinderGeometry(16, 22, 6, 40, 1), da); dinh.position.y = -3; dinh.receiveShadow = true; s.add(dinh);
+  box(s, 8, 0.6, 8, daMat('#b8b2a6', 0.15, 3), [0, 0.3, 0], { outline: 0.02 }); for (const [x, z, r] of [[0, 4.6, 0], [0, -4.6, 0], [4.6, 0, 1.5708], [-4.6, 0, 1.5708]]) box(s, 2.4, 0.3, 1.2, daMat('#a8a296', 0.2, 2), [x, 0.15, z], { rot: [0, r, 0], outline: 0.01 }); // bậc lên đài
+  const ngoc = new THREE.MeshStandardMaterial({ color: 0xf2f0ea, roughness: 0.35, metalness: 0.05, emissive: 0x000000 }); const NG = [];
+  for (let i = 0; i < 8; i++) { const a = i / 8 * 6.283 + 0.39; const m = new THREE.Mesh(new THREE.BoxGeometry(2.2, 6.5, 1.0), ngoc); m.position.set(Math.cos(a) * 10, 3.25, Math.sin(a) * 10); m.lookAt(0, 3.25, 0); m.castShadow = true; s.add(m); NG.push(m);
+    const kh = canvasTex(128, 384, (g, w, h) => { g.fillStyle = '#eeeae0'; g.fillRect(0, 0, w, h); g.strokeStyle = 'rgba(120,110,90,0.55)'; g.lineWidth = 3; const r = rnd(i + 5); for (let q = 0; q < 14; q++) { g.beginPath(); g.moveTo(r() * w, r() * h); g.bezierCurveTo(r() * w, r() * h, r() * w, r() * h, r() * w, r() * h); g.stroke(); } });
+    const f = new THREE.Mesh(new THREE.PlaneGeometry(2.0, 6.2), new THREE.MeshBasicMaterial({ map: kh, transparent: true, opacity: 0.8 })); f.position.set(0, 0, 0.51); m.add(f); }
+  for (let i = 0; i < 14; i++) { const a = hash(i, 1) * 6.283, r = 12 + hash(i, 2) * 3; cay(s, [Math.cos(a) * r, 0, Math.sin(a) * r], 1.3 + hash(i, 3) * 0.6, i + 400); }
+  const MAY = []; for (let i = 0; i < 60; i++) { const a = hash(i, 5) * 6.283, r = 20 + hash(i, 6) * 40; MAY.push([Math.cos(a) * r, -4 - hash(i, 7) * 6, Math.sin(a) * r, 6 + hash(i, 8) * 8]); }
+  k.capNhat.push(t => { const re = o.may_re != null ? clamp((t - o.may_re) / 2, 0, 1) : 0; for (const [x, y, z, c] of MAY) { const f = 1 + re * 0.6; k.DUST.emit(V(x * f + Math.sin(t * 0.1 + c) * 2, y, z * f), c * 1.6, [0.96, 0.97, 1], 0.55); }
+    if (o.ngoc_sang != null && t >= o.ngoc_sang) { const u = clamp((t - o.ngoc_sang) / 0.8, 0, 1); ngoc.emissive.setRGB(0.5 * u, 0.5 * u, 0.55 * u); for (const m of NG) for (let q = 0; q < 14; q++) { const ph = (t * 0.8 + hash(q, m.id)) % 1; k.FX.emit(m.position.clone().lerp(V(0, 1.5, 0), ph).add(V(0, (hash(q, 3) - 0.5) * 4, 0)), 0.25, [0.95, 0.97, 1], 0.5 * u * (1 - ph)); } } });
+  if (o.cau) { const cauM = daMat('#9a948a', 0.2, 6); for (let i = 0; i <= 40; i++) { const u = i / 40; const x = -44 + u * 36, y = -1.5 + Math.sin(u * Math.PI) * 5; box(s, 0.95, 0.5, 3.0, cauM, [x, y, 0], { rot: [0, 0, Math.cos(u * Math.PI) * 0.45], outline: 0.008 }); if (i % 2 === 0) for (const z of [-1.55, 1.55]) box(s, 0.12, 0.6, 0.12, cauM, [x, y + 0.5, z], { outline: 0.004 }); } k.cau = u => V(-44 + u * 36, -1.25 + Math.sin(u * Math.PI) * 5, 0); }
+  nuiXa(k, { lop: [[120, 30, '#8a9ab0', 3], [170, 50, '#a8b6c8', 5]] }); return { dai: [0, 0.6, 0] };
+};

@@ -1,0 +1,97 @@
+{
+ "dai": 5.6,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    3,
+    -6
+   ],
+   "r": 4,
+   "tu": 0,
+   "noi": [
+    [
+     0,
+     5.6
+    ]
+   ]
+  },
+  {
+   "loai": "bui-no",
+   "vi": [
+    1.2,
+    2.5,
+    -5
+   ],
+   "tu": 2.0,
+   "co": 1.5,
+   "mau": [
+    1,
+    0.4,
+    0.1
+   ]
+  },
+  {
+   "loai": "tia-lua",
+   "vi": [
+    1.2,
+    2.5,
+    -5
+   ],
+   "tu": 2.0,
+   "mau": "do",
+   "n": 60,
+   "co": 1.0
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.6,
+    3.0
+   ],
+   "nhin": [
+    0,
+    3,
+    -6
+   ],
+   "fov": 50
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.2) hue-rotate(-15deg)",
+  "vignette": 0.4
+ },
+ "am": {
+  "sfx": [
+   [
+    "no",
+    2.0,
+    0.5
+   ],
+   [
+    "gio-manh",
+    0.2,
+    0.3,
+    5.0
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Lão là đệ nhất cường giả Chu Tước quốc — tu chân quốc cấp sáu. Tu vi sâu không lường được. Ngang ngược, kiêu căng — hễ chướng mắt là giết.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s04"
+}

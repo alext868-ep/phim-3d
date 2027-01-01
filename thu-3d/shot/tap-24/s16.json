@@ -1,0 +1,79 @@
+{
+ "dai": 3.6,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "ad": {
+   "ma": "au-duong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.2,
+      -1.6
+     ],
+     "huong": -90,
+     "tay": "sau"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      5.2,
+      -1.6
+     ],
+     "huong": 90,
+     "tay": "sau",
+     "t0": 0.2,
+     "tu_huong": -90,
+     "xoay": 0.5
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  },
+  "tcl": {
+   "ma": "tan-co-loi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.4,
+      -0.8
+     ],
+     "huong": -100,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "ad",
+   "tcl"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "bc",
+   "text": "Vậy theo lệ cũ — trận thứ nhất, Huyền Đạo Tông ta cử người trước. Liễu Phong — ngươi lên!",
+   "at": 0.8,
+   "nv": "ad"
+  }
+ ],
+ "ma": "s16"
+}

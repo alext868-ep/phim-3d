@@ -353,7 +353,7 @@ export function rongTim(k, o) {
   const C = V3(o.tam || [0, 30, -20]), R = o.r ?? 25;
   k.capNhat.push(t => { if (!trong(t, o)) return; const d = t - (o.tu ?? 0); const lon = clamp(d / 1.5, 0, 1); const thu = o.thu != null ? clamp((t - o.thu) / 1.2, 0, 1) : 0; const dau = t * 0.5;
     for (let i = 0; i < 360; i++) { const u = i / 360; const a = dau - u * 4.5 * lon; const r = R * (0.3 + 0.7 * lon) * (1 - thu); const p = C.clone().add(V(Math.cos(a) * r, Math.sin(a * 2 + u * 3) * R * 0.12, Math.sin(a) * r * 0.5)); if (thu) p.lerp(V3(o.ve || [0, 2, 0]), thu);
-      const w = (1 - u) * 1.8 + 0.4; for (let q = 0; q < 2; q++) k.FX.emit(p.clone().add(V((hash(i, q) - 0.5) * w * 2, (hash(i, q + 5) - 0.5) * w * 2, (hash(i, q + 9) - 0.5) * w * 2)), (1.2 + w * 1.5) * (1 - thu * 0.8), i % 7 ? [0.6, 0.3, 1] : [0.9, 0.7, 1], 0.6 * (1 - thu * 0.7)); }
+      const w = (1 - u) * 1.8 + 0.4; for (let q = 0; q < 2; q++) k.FX.emit(p.clone().add(V((hash(i, q) - 0.5) * w * 2, (hash(i, q + 5) - 0.5) * w * 2, (hash(i, q + 9) - 0.5) * w * 2)), (1.2 + w * 1.5) * (1 - thu * 0.8) * (o.co ?? 1), i % 7 ? (o.mau || [0.6, 0.3, 1]) : (o.mau2 || [0.9, 0.7, 1]), 0.6 * (1 - thu * 0.7)); }
     if (!thu) { const H = C.clone().add(V(Math.cos(dau) * R * (0.3 + 0.7 * lon), Math.sin(dau * 2) * R * 0.12, Math.sin(dau) * R * (0.3 + 0.7 * lon) * 0.5)); k.FX.emit(H, 4, [0.8, 0.6, 1], 0.6);
       for (const s of [-1, 1]) { for (let j = 0; j < 8; j++) k.FX.emit(H.clone().add(V(s * (1 + j * 0.4), 1.5 + j * 0.5, 0)), 0.5, [1, 0.9, 1], 0.8); k.FX.emit(H.clone().add(V(s * 0.8, 0.5, 1)), 0.6, [1, 1, 0.6], 1); }
       if (o.gam != null && t >= o.gam && t < o.gam + 1.5) { const g = (t - o.gam) / 1.5; for (let i = 0; i < 120; i++) { const a = i / 120 * 6.283; k.FX.emit(H.clone().add(V(Math.cos(a) * g * 40, Math.sin(a) * g * 20, -g * 20)), 1.5, [0.7, 0.4, 1], 0.5 * (1 - g)); } } } });
@@ -392,4 +392,23 @@ export function daoTang(k, o) {
   const g = new THREE.Group(); k.scene.add(g); const mat = new THREE.MeshBasicMaterial({ color: 0xf0d890, transparent: true, opacity: 0.45, depthWrite: false, blending: THREE.AdditiveBlending }); const C = V3(o.vi || [0, 0, -8]); const D = [];
   for (let i = 0; i < 6; i++) { const m = new THREE.Mesh(new THREE.ConeGeometry(0.9 + (5 - i) * 0.25, 1.2, 7), mat); m.rotation.x = Math.PI; m.position.copy(C).add(V((i % 2 ? 1 : -1) * (1.4 + i * 0.2), 0.6 + i * 1.6, -i * 0.8)); g.add(m); D.push(m); }
   k.capNhat.push(t => { g.visible = trong(t, o); D.forEach((m, i) => { m.position.y = C.y + 0.6 + i * 1.6 + Math.sin(t * 0.6 + i) * 0.12; if (o.nang && i === o.nang[1] && t >= o.nang[0]) m.position.y += 1.6 * clamp((t - o.nang[0]) / 1.2, 0, 1); k.FX.emit(m.position.clone().add(V(0, 0.6, 0)), 1.4 + (5 - i) * 0.3, [1, 0.9, 0.6], 0.25); }); });
+}
+
+// ===== chương 47b–48: giao lưu Thương Tùng phong =====
+// sen kiếm: từ chân o.nv nở ra n đoá sen trắng sữa bay lên phình to quanh người; o.ban [t0,t1]: sen xoay tít bắn mưa kiếm khí xanh về o.dich (điểm/ nv); o {nv, tu, n, ban, dich}
+export function senKiem(k, ctx, o) {
+  const N = o.n ?? 9; k.capNhat.push(t => { if (!trong(t, o)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const C = nv.root.getWorldPosition(V()); const d = t - (o.tu ?? 0); const ban = o.ban && t >= o.ban[0] && t <= o.ban[1]; const xoay = ban ? t * 6 : t * 0.8;
+    const D = typeof o.dich === 'string' ? ctx.nv[o.dich]?.diem('nguc') : o.dich && V3(o.dich);
+    for (let j = 0; j < N; j++) { const mo = clamp((d - j * 0.12) / 0.6, 0, 1); if (mo <= 0) continue; const a = j / N * 6.283 + xoay; const P = C.clone().add(V(Math.cos(a) * (0.6 + mo * 1.2), 0.2 + mo * (1.0 + (j % 3) * 0.5), Math.sin(a) * (0.6 + mo * 1.2))); const R = 0.15 + mo * 0.45;
+      for (let q = 0; q < 8; q++) { const b = q / 8 * 6.283 + t; k.FX.emit(P.clone().add(V(Math.cos(b) * R, 0.05 * Math.sin(b * 2), Math.sin(b) * R)), 0.25 + R * 0.5, [1, 0.97, 0.92], 0.8); } k.FX.emit(P, R * 2.0, [0.95, 1, 0.95], 0.5);
+      if (ban && D) for (let q = 0; q < 4; q++) { const ph = (t * 2.4 + hash(q, j)) % 1; const p = P.clone().lerp(D.clone().add(V((hash(q, j + 3) - 0.5) * 1.6, (hash(q, j + 4) - 0.5) * 1.2, (hash(q, j + 5) - 0.5) * 1.6)), ph); k.FX.emit(p, 0.2, [0.4, 1, 0.6], 0.95); k.FX.emit(p.clone().lerp(P, 0.05), 0.12, [0.6, 1, 0.75], 0.7); } } });
+}
+// thuỷ mạc: giọt nước từ bốn phương tụ về thành màn nước cầu vồng trước o.nv (hướng về o.huong [dx,dz]); o.hut [t0,t1]: kiếm khí chìm vào như mưa rơi hồ; o.phan [t0,t1]: bắn ngược mưa kiếm khí về o.dich
+export function thuyMac(k, ctx, o) {
+  k.capNhat.push(t => { if (!trong(t, o)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const C = nv.diem('nguc'); const h = V(o.huong?.[0] ?? -1, 0, o.huong?.[1] ?? 0).normalize(); const ng = V(-h.z, 0, h.x); const M = C.clone().addScaledVector(h, 1.2); const d = t - (o.tu ?? 0); const tu = clamp((d - 0.6) / 1.0, 0, 1);
+    if (d < 1.8) for (let i = 0; i < 80; i++) { const ph = clamp((d - hash(i, 1) * 0.6) / 1.0, 0, 1); const A = M.clone().add(V((hash(i, 2) - 0.5) * 30, 2 + hash(i, 3) * 12, (hash(i, 4) - 0.5) * 30)); k.FX.emit(A.lerp(M, ph * ph), 0.18, [0.7, 0.9, 1], 0.9 * (1 - ph * 0.5)); }
+    if (tu > 0) { for (let i = 0; i < 260; i++) { const x = (hash(i, 5) - 0.5) * 3.2, y = (hash(i, 6) - 0.5) * 2.6; const gon = Math.sin(Math.hypot(x, y) * 6 - t * 5) * 0.05; const p = M.clone().addScaledVector(ng, x).add(V(0, y + 0.2, 0)).addScaledVector(h, gon); const hue = (x + 1.6) / 3.2; k.FX.emit(p, 0.22, [0.5 + 0.5 * Math.sin(hue * 6), 0.7 + 0.3 * Math.sin(hue * 6 + 2), 1], 0.5 * tu); } k.FX.emit(M, 2.4, [0.55, 0.8, 1], 0.25 * tu);
+      if (o.hut && t >= o.hut[0] && t <= o.hut[1]) for (let i = 0; i < 20; i++) { const ph = (t * 1.5 + hash(i, 7)) % 1; const p = M.clone().addScaledVector(ng, (hash(i, 8) - 0.5) * 3).add(V(0, (hash(i, 9) - 0.5) * 2.4, 0)); for (let q = 0; q < 12; q++) { const a = q / 12 * 6.283; k.FX.emit(p.clone().addScaledVector(ng, Math.cos(a) * ph * 0.4).add(V(0, Math.sin(a) * ph * 0.4, 0)), 0.04, [0.6, 0.9, 1], 0.6 * (1 - ph)); } }
+      const D = typeof o.dich === 'string' ? ctx.nv[o.dich]?.diem('nguc') : o.dich && V3(o.dich);
+      if (o.phan && D && t >= o.phan[0] && t <= o.phan[1]) for (let i = 0; i < 40; i++) { const ph = (t * 2.2 + hash(i, 10)) % 1; const A = M.clone().addScaledVector(ng, (hash(i, 11) - 0.5) * 3).add(V(0, (hash(i, 12) - 0.5) * 2.4, 0)); const p = A.lerp(D.clone().add(V((hash(i, 13) - 0.5) * 1.4, (hash(i, 14) - 0.5) * 1.2, (hash(i, 15) - 0.5) * 1.4)), ph); k.FX.emit(p, 0.2, [0.4, 1, 0.6], 0.95); } } });
 }

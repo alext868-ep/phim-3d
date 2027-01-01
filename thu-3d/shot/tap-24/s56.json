@@ -1,0 +1,171 @@
+{
+ "dai": 4.6,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -6.2,
+    1.0
+   ],
+   "n": 36,
+   "r": 2.2,
+   "dx": 0.8,
+   "dz": 1.6,
+   "huong": 90
+  }
+ ],
+ "quan_chung": 10,
+ "quan_chung_mau": [
+  [
+   0.1,
+   0.1,
+   0.12
+  ],
+  [
+   0.95,
+   0.95,
+   0.97
+  ],
+  [
+   0.75,
+   0.18,
+   0.14
+  ],
+  [
+   0.5,
+   0.2,
+   0.62
+  ]
+ ],
+ "nv": {
+  "th2": {
+   "ma": "ton-hao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.6,
+      -1.2
+     ],
+     "huong": 80,
+     "tay": "buong"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      -6.6,
+      -1.2
+     ],
+     "den": [
+      -5.6,
+      -0.6
+     ],
+     "t0": 0.4,
+     "t1": 1.4
+    }
+   ],
+   "cam": [
+    [
+     "bom-den",
+     "leftHand"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  },
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.4,
+      1.2
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ],
+   "bieucam": [
+    [
+     2.6,
+     {
+      "happy": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "th2",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "th2",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32,
+   "den": {
+    "fov": 30
+   }
+  }
+ ],
+ "chu": [
+  {
+   "text": "Tập sau: Tự bạo",
+   "kieu": "giua",
+   "tu": 3.4,
+   "den": 4.6
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.5
+ },
+ "thoai": [
+  {
+   "vai": "kd3",
+   "text": "Chưởng môn — đệ tử bất tài — xin ra trận thứ hai!",
+   "to": 1.2,
+   "at": 1.4,
+   "nv": "th2"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "trong",
+    3.2,
+    0.6
+   ]
+  ],
+  "nhac": "cang",
+  "nhac_to": 0.35
+ },
+ "ma": "s56"
+}

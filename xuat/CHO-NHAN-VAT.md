@@ -215,5 +215,42 @@ Nhân vật đã có .vrm: au-duong, bac-ca, bach-y-de-tu, cam-bao-lao, cha, cha
 | s49 | vuong-lam-20t-ao-do |  |
 | s52 | vuong-lam-20t-ao-do |  |
 
+## tap-24
+| shot | nhân vật tạm | ghi chú |
+|---|---|---|
+| s01 | vuong-lam-20t-ao-do |  |
+| s03 | vuong-lam-20t-ao-do |  |
+| s05 | vuong-lam-20t-ao-do |  |
+| s06 | vuong-lam-20t-ao-do |  |
+| s07 | vuong-lam-20t-ao-do |  |
+| s15 | vuong-trac-21t |  |
+| s23 | vuong-lam-20t-ao-do |  |
+| s29 | vuong-trac-21t |  |
+| s49 | vuong-lam-20t-ao-do |  |
+| s52 | vuong-lam-20t-ao-do |  |
+| s54 | vuong-trac-21t |  |
+
+## tap-25
+| shot | nhân vật tạm | ghi chú |
+|---|---|---|
+| s20 | vuong-lam-20t-ao-do, vuong-trac-21t |  |
+| s27 | lu-tung, truong-cuong |  |
+| s28 | vuong-trac-21t |  |
+| s31 | lu-tung, truong-cuong |  |
+| s32 | lu-tung, truong-cuong, vuong-lam-20t-ao-do |  |
+| s33 | lu-tung, truong-cuong |  |
+| s34 | lu-tung, vuong-trac-21t |  |
+| s47 | vuong-lam-20t-ao-do |  |
+| s50 | lu-tung |  |
+| s51 | lu-tung |  |
+| s52 | lu-tung |  |
+| s53 | lu-tung |  |
+| s54 | lu-tung |  |
+| s56 | lu-tung |  |
+| s57 | vuong-lam-20t-ao-do |  |
+| s58 | lu-tung |  |
+| s60 | lu-tung |  |
+| s62 | truong-cuong |  |
+
 ## Mã nhân vật còn thiếu .vrm
-beo-kiem-linh-cac, truong-cuong, vuong-lam-20t-ao-do, vuong-trac-21t
+beo-kiem-linh-cac, lu-tung, truong-cuong, vuong-lam-20t-ao-do, vuong-trac-21t

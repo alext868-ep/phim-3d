@@ -1,0 +1,108 @@
+{
+ "dai": 4.6,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "ma": {
+   "ma": "ma-truong-lao",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -4.9,
+      0.6
+     ],
+     "huong": 180,
+     "quy": 0.4,
+     "p": {
+      "handR": [
+       -0.1,
+       0.5,
+       0.5
+      ],
+      "fingR": "palm"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.7,
+    "sad": 0.4
+   }
+  },
+  "tl": {
+   "ma": "trieu-long",
+   "hd": [
+    {
+     "hd": "nam",
+     "vi": [
+      -4.8,
+      -0.1
+     ],
+     "huong": 90,
+     "cao": 0
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -4.8,
+    0.3,
+    -0.1
+   ],
+   "tu": 0.6,
+   "mau": "do",
+   "co": 0.3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -4.8,
+    0.3,
+    -0.1
+   ],
+   "tu": 1.4,
+   "mau": "do",
+   "co": 0.3
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3.2,
+    1.3,
+    1.6
+   ],
+   "nhin": [
+    -4.8,
+    0.5,
+    0.2
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "bc",
+   "text": "Hay cho một chiêu thuỷ mạc phản xạ! Không có thực lực tầng tám trở lên — không thể phá nổi. Đệ tử ta học nghệ chưa tinh — trận này Hằng Nhạc nhận thua!",
+   "at": 0.3,
+   "nv": "ma"
+  }
+ ],
+ "ma": "s46"
+}

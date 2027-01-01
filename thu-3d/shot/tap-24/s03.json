@@ -1,0 +1,81 @@
+{
+ "dai": 4.6,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    4,
+    -4
+   ],
+   "r": 2.5,
+   "tu": 0,
+   "noi": [
+    [
+     0.5,
+     4.0
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": {
+      "head": [
+       -0.3,
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2.0,
+    1.2,
+    2.6
+   ],
+   "nhin": [
+    0,
+    1.6,
+    -1.5
+   ],
+   "fov": 50
+  }
+ ],
+ "chu": [
+  {
+   "text": "Ba ngày trước giao lưu",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 4.4
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ba ngày ấy, Vương Lâm gần như không bước ra khỏi cửa — phần lớn thời gian ở trong mộng cảnh, trò chuyện với Tư Đồ Nam.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s03"
+}

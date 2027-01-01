@@ -1,0 +1,66 @@
+{
+ "dai": 3.0,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "lp": {
+   "ma": "nam-thuy-linh-can",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      0.0
+     ],
+     "huong": -90,
+     "tay": "om-quyen",
+     "cao": 0.6
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "lp",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "lp",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "text": "Huyền Đạo Tông Liễu Phong — xin thỉnh giáo Hằng Nhạc!",
+   "to": 1.1,
+   "at": 0.3,
+   "nv": "lp"
+  }
+ ],
+ "ma": "s18"
+}

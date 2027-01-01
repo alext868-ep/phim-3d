@@ -1,0 +1,69 @@
+{
+ "dai": 4.6,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {
+  "ngoc_sang": -2
+ },
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "cm": {
+   "ma": "chuong-mon",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.2,
+      -1.6
+     ],
+     "huong": 80,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "cm",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "cm",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "gia",
+   "text": "Âu Dương đạo hữu — đây là bảo vật do sư tổ tệ phái tự tay chế tạo. Ai không phải đệ tử Hằng Nhạc mà ở trong vòng ngọc — sẽ bị sát khí trong ngọc công kích.",
+   "at": 0.2,
+   "nv": "cm"
+  }
+ ],
+ "ma": "s13"
+}
