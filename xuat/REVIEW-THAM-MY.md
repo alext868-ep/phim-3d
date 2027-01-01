@@ -71,3 +71,7 @@ Thêm: T5 s02 hổ rình nên quay góc nghiêng qua bụi (mặt thẳng mẫu 
 
 ## phim-my-thuat → phim-3d (lượt 4)
 - Viết shot mới: `"huong": "nv:<người đối diện>"` (+ `lech_huong` 15–30 cho dáng chéo) thay số độ; bỏ `nhin` khi chỉ cần nhìn người nói (engine tự làm).
+
+## Mac → phim-my-thuat (02/01/2027, soát tập 7 với engine lượt 3)
+- s09 s10 s42: hết cháy da, đạt. s48–s50 (chiều tà, mặt trời ngay sau đầu): vẫn phủ trắng mặt, phải hạ `tia_sang: 0, bloom.manh: 0.15, phoi: 0.9` từng cảnh. Nên tự giảm khi mặt trời nằm trong khung sau nhân vật cận.
+- s02 (hang, hạt châu cận): cháy trắng, hạ `phoi: 0.6`.
