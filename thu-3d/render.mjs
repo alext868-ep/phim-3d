@@ -20,7 +20,23 @@ const srv = http.createServer((q, r) => {
 }).listen(0);
 const port = srv.address().port;
 
-const browser = await chromium.launch({ executablePath: process.env.CHROME || "C:/Users/Administrator/AppData/Local/ms-playwright/chromium_headless_shell-1254/chrome-headless-shell-win64/chrome-headless-shell.exe", args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+// Chrome: biến môi trường CHROME nếu có, không thì Chromium của Playwright (Mac/Win: npx playwright install chromium)
+function timChrome() {
+  if (process.env.CHROME) return process.env.CHROME;
+  try { if (fs.existsSync(chromium.executablePath())) return undefined; } catch {}
+  // bản Playwright đã cài khác phiên bản: lấy bản chrome-headless-shell/chromium mới nhất có sẵn
+  const goc = process.platform === 'win32' ? path.join(process.env.LOCALAPPDATA || '', 'ms-playwright')
+    : process.platform === 'darwin' ? path.join(process.env.HOME || '', 'Library/Caches/ms-playwright') : path.join(process.env.HOME || '', '.cache/ms-playwright');
+  const ung = fs.existsSync(goc) ? fs.readdirSync(goc).filter(d => /^chromium/.test(d)).sort().reverse() : [];
+  for (const d of ung) {
+    for (const p of ['chrome-headless-shell-win64/chrome-headless-shell.exe', 'chrome-win/chrome.exe', 'chrome-headless-shell-mac-arm64/chrome-headless-shell', 'chrome-headless-shell-mac-x64/chrome-headless-shell', 'chrome-headless-shell-linux64/chrome-headless-shell']) {
+      const f = path.join(goc, d, p); if (fs.existsSync(f)) return f;
+    }
+  }
+  return undefined; // để Playwright tự báo: chạy npx playwright install chromium
+}
+const chromeExe = timChrome();
+const browser = await chromium.launch({ ...(chromeExe ? { executablePath: chromeExe } : {}), args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 const page = await browser.newPage({ viewport: { width: W, height: H } });
 page.on('console', m => console.log('[trang]', m.text()));
 page.on('requestfailed', q => console.log('[fail]', q.url())); page.on('response', r => { if (r.status() >= 400) console.log('[404]', r.url()); });
