@@ -380,6 +380,12 @@ export const BOICANH = {
     // cửa sổ giấy trên tường phải (nhìn ra sân), vẽ bóng hai người cụng chén
     const cv = document.createElement('canvas'); cv.width = 512; cv.height = 384; const cg = cv.getContext('2d'); const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
     const win = mesh(new THREE.PlaneGeometry(1.6, 1.2), new THREE.MeshBasicMaterial({ map: tex }), s, [2.42, 1.55, -0.9], { rot: [0, -Math.PI / 2, 0], cast: false });
+    if (!/dem|chang-vang/.test(k.gio) && o.nang_cua !== false) { // ban ngày: nắng lọt ô cửa sổ → cột sáng có bụi + vệt nắng ô lưới trên sàn + đèn rọi ấm (phim-my-thuat)
+      tiaSang(k, [2.36, 1.55, -0.9], [0.55, 0.02, -0.7], 0.55, 0.95, { manh: 0.12, bui: 55, mau: 0xffe6c0 });
+      const sp = new THREE.SpotLight(0xffd9a8, 9, 9, 0.42, 0.6, 1.6); sp.position.set(4.6, 3.1, -0.9); sp.target.position.set(0.5, 0, -0.7); sp.userData.khongTinh = 1; s.add(sp); s.add(sp.target);
+      const lt = canvasTex(256, 192, (g, w, h) => { g.clearRect(0, 0, w, h); g.fillStyle = 'rgba(255,225,170,0.4)'; for (let i = 0; i < 4; i++) for (let j = 0; j < 3; j++) g.fillRect(8 + i * 61, 8 + j * 61, 54, 54); });
+      const vet = mesh(new THREE.PlaneGeometry(1.9, 1.3), new THREE.MeshBasicMaterial({ map: lt, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, polygonOffset: true, polygonOffsetFactor: -2 }), s, [0.75, 0.006, -0.75], { rot: [-Math.PI / 2, 0, Math.PI / 2], cast: false, receive: false });
+      vet.scale.set(1.25, 1, 1); }
     for (const [dy, dz, h, w] of [[0.63, 0, 0.06, 1.72], [-0.63, 0, 0.06, 1.72], [0, 0.83, 1.32, 0.06], [0, -0.83, 1.32, 0.06]]) box(s, 0.06, h, w, m.goToi, [2.43, 1.55 + dy, -0.9 + dz], { outline: false });
     const moonL = new THREE.SpotLight(0x9ab8ff, 14, 8, 0.6, 0.6, 1.2); moonL.position.set(2.6, 1.9, -0.9); moonL.target.position.set(-0.9, 0.4, -1.2); moonL.castShadow = true; moonL.shadow.mapSize.set(1024, 1024); moonL.shadow.bias = -0.002; moonL.shadow.normalBias = 0.04; s.add(moonL); s.add(moonL.target);
     if (!o.bong) { cg.fillStyle = o.cuaSang || '#e8d8b0'; cg.fillRect(0, 0, 512, 384); cg.strokeStyle = '#3a2a1c'; cg.lineWidth = 8; for (let i = 0; i <= 4; i++) { cg.beginPath(); cg.moveTo(i * 128, 0); cg.lineTo(i * 128, 384); cg.stroke(); cg.beginPath(); cg.moveTo(0, i * 96); cg.lineTo(512, i * 96); cg.stroke(); } tex.needsUpdate = true; }
