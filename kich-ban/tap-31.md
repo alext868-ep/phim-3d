@@ -204,7 +204,7 @@ Sân B55: cổng **phải** (VL vào từ phải), xưởng mộc góc **trái**
 
 #### S31-46 · 4.0s · TOÀN làng đêm · MÁY: lùi chậm 8% — kết tập
 - Diễn: cả làng chìm trong đêm yên; chữ Phúc trên cổng dưới đèn lồng.
-- ÂT: dế kêu, sáo trúc → đen. Chữ: "**Hết phần Hằng Nhạc**".
+- ÂT: dế kêu, sáo trúc → đen. Chữ: "**Hết phần Hằng Nhạc**" → "Tập sau: **Bốn năm**".
 
 ---
 **Tổng ≈ 180 s hình + khoảng thở giọng → ~4'00"** (46 shot). Máy chuyển động: S31-46 (lùi kết) → **45/46 shot máy yên**.
