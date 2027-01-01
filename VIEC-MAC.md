@@ -2,6 +2,12 @@
 
 Cách làm mỗi nhân vật: VRoid Studio, theo tờ mẫu trong `nhan-vat/*.jpg` và mô tả trong `01-nhan-vat.md` (hoặc mô tả ở dòng dưới). Giữ cùng phong cách với `thu-3d/nhan-vat/vuong-lam-15t.vrm`. Xuất VRM, cho phép thương mại. Lưu `thu-3d/nhan-vat/<mã>.vrm` + `<mã>.vroid` + ảnh xem thử `<mã>-xem.jpg` (thẳng + nghiêng + cận mặt). Làm xong đánh `[x]`, commit + push, rồi làm mục tiếp theo. Hết mục thì `git pull` chờ mục mới (phiên kịch bản sẽ thêm nhân vật chương 2–10).
 
+## 🔁 RENDER KÈM TỰ REVIEW + TỰ SỬA (chủ dự án yêu cầu 01/01/2027)
+Mac không chỉ render rồi báo lỗi: trong lúc render phải xem lại từng đoạn (trích khung/ xem nhanh). Đoạn nào lỗi hoặc chưa ổn (khung trống, xuyên người, lơ lửng, mặt cháy sáng, phụ đề dài, vải áo cứng, tóc xuyên, sai thứ tự, góc quay vô nghĩa…) thì TỰ SỬA luôn trong shot/engine (thu-3d/shot/tap-NN/, thu-3d/engine/, thu-3d/*.mjs|html) → render lại đúng shot đó (--chi sXX) → review lại → đến khi ổn mới ghép và push.
+- Tập đang có tệp khoá của Mac (xuat/dang-render-tap-NN.txt) thì Mac được sửa shot của tập đó; máy chủ không đụng tập đang khoá.
+- Sửa engine dùng chung: commit + push NGAY (commit nhỏ, ghi rõ sửa gì) để máy chủ pull về, tránh đè nhau; trước khi sửa engine thì git pull.
+- Ghi 1 dòng tóm tắt đã sửa gì vào mục "## Mac" trong xuat/TIEN-DO.md.
+
 ## 🎬 RENDER TRÊN MAC (chủ dự án chốt) — MÁY CHỦ KHÔNG RENDER NỮA
 Phân công: **máy chủ Windows** = việc tốn suy nghĩ/viết: kịch bản, shot (`thu-3d/shot/tap-NN/`), engine, giọng edge-tts (`thu-3d/giong/` + `shot/tap-NN/giong.json`). **Mac** = mọi việc xử lý nặng: **render + trộn âm (`am_tap.py`) + ghép từng tập + ghép tổng**.
 Cài 1 lần (không Homebrew): Node.js LTS (.pkg ở nodejs.org); ffmpeg bản dựng sẵn (evermeet.cx/ffmpeg → `~/bin/ffmpeg`); python3 có sẵn + `pip3 install --user numpy` (am_tap.py cần numpy).
@@ -18,6 +24,8 @@ Lưu ý: cả 6 tập là **bản dài 5–6 phút** (chủ dự án chốt); b�
 
 ## 👘 VẢI ÁO (chủ dự án yêu cầu 01/01/2027)
 Tà áo, vạt áo, tay áo phải cử động và rủ theo trọng lực. Khi rảnh giữa các lượt render: mở từng .vroid → cấu hình xương lắc (Bone/ lắc lư) cho tay áo, vạt áo, tà áo (trọng lực vừa, độ cứng thấp, có va chạm với đùi/tay) → xuất lại .vrm (giữ giấy phép thương mại). Chỗ vải to khó lắc đẹp thì CẮT NGẮN/ THU NHỎ vạt và tay áo. Ưu tiên nhân vật chính: vuong-lam-15t (+rach, +ao-xam), vuong-trac, cha, me, chu-tu, bac-ca. Xong nhân vật nào thì ghi vào xuat/CHO-NHAN-VAT.md để render lại shot có nhân vật đó.
+**Máy chủ đã kiểm (01/01/2027):** mọi .vrm đều CÓ xương vạt áo `J_Sec_*CoatSkirt*` (trước/sau/hông, 3 tầng) nhưng xuất ra cứng (độ cứng 0.75, không trọng lực, không cản, không collider chân). Engine giờ TỰ chỉnh khi nạp: vạt mềm + nặng, có cản, collider đùi/ống chân/hông/mặt đất/mặt ghế, gió nền + gió giật theo hiệu ứng → **Mac KHÔNG cần chỉnh lắc vạt áo nữa.**
+**Việc Mac cần làm thật:** TAY ÁO không có xương lắc (VRoid không gắn xương lắc cho tay áo được) → tay áo luôn cứng theo cánh tay. Vì vậy trong VRoid **thu gọn tay áo**: ống tay ôm vừa cánh tay, dài tới cổ tay, KHÔNG loe rộng/ rủ dài (tay áo rộng sẽ cứng như ống và xuyên thân khi khoanh/ chắp tay). Vạt áo giữ dài tới gối–bắp chân là được (đã lắc được). Nếu muốn tay áo lắc thật: thêm phụ kiện “tay áo rủ” dạng tóc (Hair/ Accessory có xương lắc) gắn ở cổ tay — làm thử cho vuong-lam-15t trước, đặt tên xương chứa chữ `Sleeve`, máy chủ sẽ chỉnh thông số.
 
 ## ⚡ LÀM THEO MẪU (hướng đối tượng — chủ dự án yêu cầu): nhân vật sau chỉ ~5 phút
 Không tạo từ đầu mỗi nhân vật. Làm một lần bộ MẪU GỐC, sau đó mọi nhân vật = copy mẫu + sửa vài điểm.
