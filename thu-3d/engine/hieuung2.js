@@ -48,9 +48,9 @@ export function suongGia(k, ctx, o) {
   k.capNhat.push(t => { if (!trong(t, o)) return; const nv = ctx.nv[o.nv]; if (!nv) return; for (const b of ['head', 'chest', 'hips', 'leftUpperArm', 'rightUpperArm', 'leftUpperLeg', 'rightUpperLeg']) { const bn = nv.vrm.humanoid.getNormalizedBoneNode(b); if (!bn) continue; const p = bn.getWorldPosition(V());
     for (let i = 0; i < 8; i++) k.FX.emit(p.clone().add(V((hash(i, 1) - 0.5) * 0.25, (hash(i, 2) - 0.5) * 0.2, (hash(i, 3) - 0.5) * 0.25)), 0.03, [0.9, 0.95, 1], 0.5 + 0.4 * Math.sin(t * 5 + i)); } });
 }
-// thần thức quét: vòng sóng trong suốt lan ra từ người/ điểm: o {vi, tu, r}
+// thần thức quét: vòng sóng trong suốt lan ra từ người/ điểm: o {vi hoặc nv, tu, r}
 export function thanThuc(k, o) {
-  const C = V3(o.vi), R = o.r ?? 6; k.capNhat.push(t => { const d = t - (o.tu ?? 0); if (d < 0 || d > 1.6) return; const r = R * d / 1.6; for (let i = 0; i < 90; i++) { const a = i / 90 * 6.283; for (const y of [0.3, 1.2, 2.1]) k.FX.emit(C.clone().add(V(Math.cos(a) * r, y, Math.sin(a) * r)), 0.05, [0.7, 0.85, 1], 0.35 * (1 - d / 1.6)); } });
+  let C = o.vi ? V3(o.vi) : null; const R = o.r ?? 6; k.capNhat.push(t => { const d = t - (o.tu ?? 0); if (d < 0 || d > 1.6) return; if (!o.vi) { const nv = k._ctx?.nv[o.nv]; if (!nv) return; C = nv.root.position.clone(); } const r = R * d / 1.6; for (let i = 0; i < 90; i++) { const a = i / 90 * 6.283; for (const y of [0.3, 1.2, 2.1]) k.FX.emit(C.clone().add(V(Math.cos(a) * r, y, Math.sin(a) * r)), 0.05, [0.7, 0.85, 1], 0.35 * (1 - d / 1.6)); } });
 }
 // tờ phù bay (ch.12): lượn xoay như lá từ o.a tới o.b trong [tu, den], chạm đất loé viền vàng
 export function phuBay(k, o, doVat) {
