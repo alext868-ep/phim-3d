@@ -111,3 +111,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 22: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-22.md, chương 43–45 "Độc rết")
 - Tập 23: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-23.md, chương 46–47a "Thiên Nghịch")
 - Tập 24: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-24.md, chương 47b–48 "Thương Tùng phong")
+- Tập 25: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-25.md, chương 49–50 "Tự bạo") · **hết lô chương 41–50 — xong kịch bản chương 11–50 (Tập 7–25)**

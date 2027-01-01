@@ -81,3 +81,8 @@ Tóm tắt: `truyen/tom-tat-chuong-11-20.md` (…21-30, 31-40, 41-50). Nhân v�
 | 18 | Hậu sơn | 35–36 | trưởng lão mỉa Tôn · **màn sáng "Khai — Khứ"**, vách đá tổ ong · 2 năm = 13 năm, tầng ba, **bình cảnh tầng bốn** · bay xuống bằng dẫn lực; Vương Trác, Tôn Hạo gây sự |
 | 19 | Bốn năm | 37–38 | **"đại đạo vô tình"** · Trương Cuồng như bóng ma bên sông · VL lớn lên 15 → 20 · "hay ta đã vượt tầng ba?" · **hàng trăm cửa đá đồng loạt sập** · Tôn nhận đệ tử thật, bắt chọn phi kiếm cho oai |
 | 20 | Cự Phú | 39–40 | **bước qua cấm chế Kiếm Linh Các** (phục hận), phi kiếm "ván cửa mạ vàng" · **rết nghìn chân trăm trượng vs rồng tím** · đơn thuỷ linh căn, Liễu Mi · người trung niên áo xám |
+| 21 | Ngô công | 41–42 | chưởng môn thấy người trung niên, quyết gọi áo tím · **bậc thềm: Chu sư tỷ tâm sự**, gương mặt già của cha mẹ · Vương Trác đẩy việc cho rết ăn · **mắt rết — hàn ý**, khí đen làm thú tan |
+| 22 | Độc rết | 43–45 | **hồi ức cha bệnh phong hàn** — ý lấy độc rết · **Vương Hạo tu công pháp tà** · **Lý Sơn bán bom thối** — VL nhìn ra bom do hắn điều khiển, mua ba quả |
+| 23 | Thiên Nghịch | 46–47a | bọc thần thức quanh bom → soi châu · **mộng cảnh tắt dây chuyền → giọng Tư Đồ Nam** · tu chân quốc cấp 1–6, đốm sáng = nguyên anh tinh hoa, ngũ hành nhận chủ |
+| 24 | Thương Tùng phong | 47b–48 | cầu đá trăng khuyết, **sát ý tám khối bạch ngọc** · **Liễu Phong vs Triệu Long: liên hoa kiếm khí vs thuỷ mạc phản xạ** · Tôn Hạo xin ra trận |
+| 25 | Tự bạo | 49–50 | **"tự bạo đại pháp"** · ba áo tím từ pháp trận · **"thuỷ tổ Hằng Nhạc đều đã chết"** · **Lữ Tung vs Hứa Mộc: huyết long linh bảo** · trường hồng đen bẻ kiếm; "Hằng Nhạc chẳng qua cũng chỉ thế" (hết chương 50) |
