@@ -98,5 +98,16 @@
   "nhac": "huyen",
   "nhac_to": 0.5
  },
- "ma": "s10b"
+ "ma": "s10b",
+ "dienanh": {
+  "phoi": 0.72,
+  "vet": 0,
+  "bloom": {
+   "manh": 0.2
+  },
+  "suong": {
+   "dac": 0.004,
+   "max": 0.25
+  }
+ }
 }

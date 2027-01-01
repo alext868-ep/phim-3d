@@ -23,7 +23,7 @@ const TAY = {
   ganh: () => ({ handR: V(-0.15, 1.12, 0.27), elbowR: V(-0.35, -1, 0.1), fingR: 'fist', handL: V(0.2, 0.86, 0.08), fingL: 'relax' }), // gánh đòn trên vai phải, tay phải giữ đòn
   'xach-thung': () => ({ handR: V(-0.24, 0.74, 0.04), elbowR: V(-0.3, 0, -0.2), fingR: 'fist', handL: V(0.2, 0.86, 0.06), fingL: 'relax' }),
   thien: () => ({ handL: V(0.02, 0.0, 0.2), handR: V(-0.02, 0.0, 0.2), elbowL: V(0.7, -0.3, 0.2), elbowR: V(-0.7, -0.3, 0.2), fingL: 'palm', fingR: 'palm' }), // (toạ độ y do 'toa-thien' đặt lại theo hông)
-  'lau-mat': () => ({ handL: V(0.2, 0.82, 0.02), handR: V(-0.04, 1.36, 0.1), elbowR: V(-0.5, -0.6, 0.1), fingR: 'om', wristR: [0, 0, 0.6] }),
+  'lau-mat': () => ({ handL: V(0.2, 0.82, 0.02), handR: V(-0.06, 1.2, 0.15), elbowR: V(-0.5, -0.6, 0.1), fingR: 'om', wristR: [0, 0, 0.6] }),
   // ---- tư thế cổ trang/ tiên hiệp tự nhiên (phim-my-thuat) ----
   'om-quyen': () => ({ handL: V(0.01, 1.06, 0.27), handR: V(-0.02, 1.05, 0.24), elbowL: V(0.9, -0.2, 0), elbowR: V(-0.9, -0.2, 0), fingL: 'om', fingR: 'fist', wristL: [0, 0, 1.0], wristR: [0, 0, 1.0] }), // bão quyền: tay trái ốp nắm đấm phải trước ngực
   'ket-an': (u) => ({ handL: V(0.015, 1.12, 0.2), handR: V(-0.015, 1.12, 0.2), elbowL: V(0.7, -0.5, 0), elbowR: V(-0.7, -0.5, 0), fingL: 'seal', fingR: 'seal', wristL: [0, 0, 1.5], wristR: [0, 0, 1.5] }), // hai tay kết ấn trước ngực
@@ -109,7 +109,7 @@ export const HD = {
     const hy = seat / k + 0.085; // chiều cao khớp háng khi ngồi
     if (a.tay === 'tau') { sitP.handR = V(-0.06, hy + 0.46, 0.22); sitP.elbowR = V(-0.7, -0.6, 0); sitP.fingR = 'cam'; sitP.wristR = [0, 0, 0]; }
     if (a.tay === 'tau-nghi') { sitP.handR = V(-0.13, hy + 0.2, 0.26); sitP.fingR = 'cam'; sitP.wristR = [0, 0, 0]; }
-    if (a.tay === 'an') { sitP.handR = V(-0.08, hy + 0.36, 0.27); sitP.handL = V(0.06, hy + 0.3, 0.24); sitP.fingR = 'cam'; sitP.fingL = 'om'; sitP.spine = [0.18, 0, 0]; sitP.wristL = [0, 0, 1.2]; }
+    if (a.tay === 'an') { sitP.handR = V(-0.1, hy + 0.27, 0.27); sitP.handL = V(0.06, hy + 0.21, 0.24); sitP.fingR = 'cam'; sitP.fingL = 'om'; sitP.spine = [0.18, 0, 0]; sitP.wristL = [0, 0, 1.2]; }
     if (a.tay === 'gap') { const g = 0.5 + 0.5 * Math.sin(u * 2.2); sitP.handR = V(-0.12 - 0.15 * g, hy + 0.34, 0.3 + 0.12 * g); sitP.fingR = 'cam'; sitP.spine = [0.2, 0, 0]; }
     if (a.tay === 'om-sach') Object.assign(sitP, { handL: V(0.07, hy + 0.32, 0.18), handR: V(-0.07, hy + 0.3, 0.18), fingL: 'om', fingR: 'om', wristL: [0, 0, 0.6], wristR: [0, 0, 0.6] });
     if (a.tay === 'sach-dui') Object.assign(sitP, { handL: V(0.1, hy + 0.14, 0.24), handR: V(-0.1, hy + 0.14, 0.24), fingL: 'om', fingR: 'om' });

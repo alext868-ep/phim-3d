@@ -17,3 +17,5 @@ def mac(S):
     s['s22d']['may'] = [dict(t=0, vi=[6.5, 1.45, 5.0], nhin=[7.25, 0.95, 2.0], fov=42)]
     s['s22d']['nv']['me']['hd'][0]['vi'] = [6.2, 2.0]
     s['s14']['quan_chung'] = 16  # tiệc họ hàng kéo đến mà bàn trống trơn
+    # --- vòng 3 (engine lượt 6) ---
+    s['s10b']['dienanh'] = dict(phoi=0.72, vet=0, bloom=dict(manh=0.2), suong=dict(dac=0.004, max=0.25))  # biển mây chiều cháy vàng, người cưỡi kiếm chìm trong sương
