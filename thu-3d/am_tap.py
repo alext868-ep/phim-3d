@@ -6,7 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import am_thanh as A
 from am_thanh import SR, mix_into, nhieu, t_
 
-FF = r'C:\ProgramData\chocolatey\bin\ffmpeg.exe'
+FF = os.environ.get('FFMPEG') or (r'C:\ProgramData\chocolatey\bin\ffmpeg.exe' if os.name == 'nt' else 'ffmpeg')
 
 
 def doc(f):

@@ -37,7 +37,7 @@ function timChrome() {
   return undefined; // để Playwright tự báo: chạy npx playwright install chromium
 }
 const chromeExe = timChrome();
-const browser = await chromium.launch({ ...(chromeExe ? { executablePath: chromeExe } : {}), args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+const browser = await chromium.launch({ ...(chromeExe ? { executablePath: chromeExe } : {}), args: [...(process.platform === 'darwin' && !process.env.CPU ? ['--use-angle=metal', '--enable-gpu-rasterization'] : ['--use-gl=angle', '--use-angle=swiftshader']), '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 const page = await browser.newPage({ viewport: { width: W, height: H } });
 page.on('console', m => console.log('[trang]', m.text()));
 page.on('requestfailed', q => console.log('[fail]', q.url())); page.on('response', r => { if (r.status() >= 400) console.log('[404]', r.url()); });

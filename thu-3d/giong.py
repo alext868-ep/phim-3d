@@ -4,7 +4,7 @@ import sys, os, json, hashlib, subprocess, time, math
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-FF = r'C:\ProgramData\chocolatey\bin\ffmpeg.exe'
+FF = os.environ.get('FFMPEG') or (r'C:\ProgramData\chocolatey\bin\ffmpeg.exe' if os.name == 'nt' else 'ffmpeg')
 FPS = 24
 # vai: (giọng, tốc độ, cao độ, âm lượng)
 VAI = {

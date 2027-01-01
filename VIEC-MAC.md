@@ -2,6 +2,17 @@
 
 Cách làm mỗi nhân vật: VRoid Studio, theo tờ mẫu trong `nhan-vat/*.jpg` và mô tả trong `01-nhan-vat.md` (hoặc mô tả ở dòng dưới). Giữ cùng phong cách với `thu-3d/nhan-vat/vuong-lam-15t.vrm`. Xuất VRM, cho phép thương mại. Lưu `thu-3d/nhan-vat/<mã>.vrm` + `<mã>.vroid` + ảnh xem thử `<mã>-xem.jpg` (thẳng + nghiêng + cận mặt). Làm xong đánh `[x]`, commit + push, rồi làm mục tiếp theo. Hết mục thì `git pull` chờ mục mới (phiên kịch bản sẽ thêm nhân vật chương 2–10).
 
+## 🎬 RENDER TRÊN MAC (chủ dự án giao 01/01/2027) — Mac có GPU, nhanh hơn máy chủ nhiều
+Máy chủ Windows lo: kịch bản, shot (`thu-3d/shot/tap-NN/`), engine, giọng đọc + âm thanh. **Mac lo: render + ghép video.**
+Cài 1 lần (không Homebrew): Node.js LTS (.pkg ở nodejs.org); ffmpeg bản dựng sẵn (evermeet.cx/ffmpeg → giải nén, đặt ở ~/bin/ffmpeg, rồi `export FFMPEG=~/bin/ffmpeg`); python3 có sẵn (chỉ cần nếu giọng/âm chưa có).
+```bash
+cd thu-3d && npm install && npx playwright install chromium
+export FFMPEG=~/bin/ffmpeg
+node dung_tap.mjs tap-NN --song 3        # render các shot chưa có/đã đổi + ghép → xuat/tap-NN.mp4
+```
+(Đọc `thu-3d/ENGINE.md` và `xuat/TIEN-DO.md` để biết tập nào đã sẵn giọng/shot. Trên Mac render tự dùng GPU Metal; đặt `CPU=1` nếu lỗi đồ hoạ.)
+Vòng lặp: git pull → tập nào có shot + giọng mà chưa có `xuat/tap-NN.mp4` (hoặc `xuat/CHO-NHAN-VAT.md` ghi cần render lại) → render → tự xem vài khung → commit `xuat/tap-NN.mp4` (nếu >90MB thì nén lại) → push → báo 1 dòng trong `xuat/TIEN-DO.md` mục "Mac". Xen kẽ với việc tạo nhân vật còn lại bên dưới (ưu tiên nhân vật nào tập sắp render cần).
+
 ## ⚡ LÀM THEO MẪU (hướng đối tượng — chủ dự án yêu cầu): nhân vật sau chỉ ~5 phút
 Không tạo từ đầu mỗi nhân vật. Làm một lần bộ MẪU GỐC, sau đó mọi nhân vật = copy mẫu + sửa vài điểm.
 1. Tạo trước các mẫu gốc (lưu `thu-3d/nhan-vat/mau/`):

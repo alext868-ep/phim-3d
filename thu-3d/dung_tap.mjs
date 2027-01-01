@@ -1,7 +1,7 @@
 // Dựng cả tập: render từng shot (song song) -> mp4 từng shot -> ghép + âm thanh + thẻ ghi công -> ../xuat/tap-NN.mp4
 //   node dung_tap.mjs tap-01 [--w 1920 --h 1080] [--chi s04,s05] [--lai] [--song 3] [--chi-ghep]
 import fs from 'node:fs'; import path from 'node:path'; import { spawn, spawnSync } from 'node:child_process'; import { fileURLToPath } from 'node:url';
-const ROOT = path.dirname(fileURLToPath(import.meta.url)); const FF = 'C:/ProgramData/chocolatey/bin/ffmpeg.exe';
+const ROOT = path.dirname(fileURLToPath(import.meta.url)); const FF = process.env.FFMPEG || (process.platform === 'win32' ? 'C:/ProgramData/chocolatey/bin/ffmpeg.exe' : 'ffmpeg');
 const tap = process.argv[2]; const A = Object.fromEntries(process.argv.slice(3).join(' ').split('--').filter(Boolean).map(s => { const [k, ...v] = s.trim().split(' '); return [k, v.join(' ') || true]; }));
 const W = +(A.w || 1920), H = +(A.h || 1080), SONG = +(A.song || 3);
 const SD = path.join(ROOT, 'shot', tap), KD = path.join(ROOT, 'khung-' + tap); fs.mkdirSync(KD, { recursive: true });
@@ -28,7 +28,7 @@ function chay(ma) {
 if (!A['chi-ghep']) { const q = [...can]; await Promise.all(Array.from({ length: SONG }, async () => { while (q.length) await chay(q.shift()); })); }
 if (chi && !A.ghep) process.exit(0);
 // âm thanh
-spawnSync('python', [path.join(ROOT, 'am_tap.py'), tap], { stdio: 'inherit' });
+spawnSync(process.platform === 'win32' ? 'python' : 'python3', [path.join(ROOT, 'am_tap.py'), tap], { stdio: 'inherit' });
 // thẻ ghi công cuối
 const tam = new Set(T.shots.flatMap(m => (fs.existsSync(path.join(KD, m + '.tam')) ? fs.readFileSync(path.join(KD, m + '.tam'), 'utf8') : '').split(',').map(s => s.replace(/"/g, '')).filter(Boolean)));
 const credit = [T.tieu_de || tap, 'Dựng 3D: three.js + @pixiv/three-vrm · Giọng: Microsoft Edge TTS · Nhạc, tiếng động tự tạo'];
