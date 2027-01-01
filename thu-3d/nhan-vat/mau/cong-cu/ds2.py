@@ -94,6 +94,36 @@ def d20(T,t6,g):
 XAM=dict(mau='#8f9296',lot='#d9d8d2',co='#6c6f74',dai='#6c6f74')
 nv('truong-ho',ten='Truong Ho',cao=168,da_='lanh',dau=d20,skin=dict(ma_hop=1.3),mat=dict(chinSlim=.8,eyeSizeYShrink=.15,eyeOutsideDown=.2,eyebrowDrooping=.2),mat_mau='#4a3a30',
   ao=dict(XAM,va=[(560,1380,85),(1280,1300,70),(1180,900,64)],the_bai=True),ao_shape=HEP,dai=('#6c6f74',),quan=dict(mau='#5d6064',hem=.95),giay='#3a3632')
+# ---- CHUONG 11-20
+DO=dict(mau='#b5352c',lot='#ffffff',co='#f4efe8',gau='#f4efe8',gau_rong=56,tay_rong=70,dai='#7c211d')
+DO_SH=dict(RONG,ArmWide00=15,ArmWide01=45); DO_Q=dict(mau='#8d2b25',ung='#2b2022',ung_y=.62)
+def e1(T,t6,g): toc_vuot(T,t6,HM); bui_cao(T,t6,HM,r=.026,h=.046); tram_ngang(T,t6,g('#4fa37c','#b9f0d4'),(0,.215,-.066),L=.07); rau(T,t6,HM,'de',.7)
+nv('ton-dai-tru',ten='Ton Dai Tru',cao=169,da_='gia',dau=e1,bo_mai=True,long_may_to=.3,skin=dict(nhan=3.2,ma_hop=1.2),mat=dict(faceMale=1,eyeSizeYShrink=.25,eyeJitome=.45,eyeOutsideUp=.45,eyebrowRotateInner=.4,eyebrowGather=.4,chinSlim=.7,chinSharp=.5,mouthCornerDown=.35,noseBridgeNarrow=.3),mat_mau='#8a6a1e',**TRANG,
+  ao=dict(mau='#232327',lot='#e6e2d6',co='#4d6140',co_hv='cuon',hv_mau='#87a06c',gau='#4d6140',gau_hv='cuon',gau_rong=90,tay_rong=90,dai_tua=False,tui='#6b6f58'),ao_shape=RONG,dai=('#4d6140','ngoc','#87b08a'),quan=dict(mau='#1c1c1f',hem=1.),giay='#151517')
+def e2(T,t6,g):
+    c=(.03,.194,-.062); d=np.array([.45,.85,-.28]); d/=np.linalg.norm(d); mai_dai(T,t6,HM,dai=.22); bui_cao(T,t6,HM,c=c,r=.029,h=.052,d=d); day_buoc(T,t6,g('#4f86bf','#9cc4ea'),c=c,r=.029,d=d)
+nv('bach-y-de-tu',ten='Bach y de tu',mau='kho1',mai='kho2',cao=177,da_='trang',toc='#3a3236',bong='#77696f',dau=e2,mat=dict(eyeSizeYShrink=.4,eyeDrooping=.35,eyeOutsideUp=.55,eyelidStraightUpper=.55,eyebrowRotateInner=.15,mouthCornerUp=.3,chinSharp=.45,chinSlim=.2),mat_mau='#54606e',
+  ao=dict(HN,gau_rong=50,tay_rong=70),ao_shape=DO_SH,dai=('#4f86bf',),quan=dict(mau='#eef0f3',ung='#2d3a50',ung_y=.62),giay='#2d3a50')
+def e5(T,t6,g):   # bim toc to tha truoc vai trai
+    bui_cao(T,t6,HM,c=(0,.196,-.06),r=.03,h=.03); day_buoc(T,t6,g('#c23a30','#ff8d80'),c=(0,.196,-.06),r=.03,duoi=False)
+    duong=np.array([[.078,.03,-.055],[.1,-.03,-.02],[.098,-.085,.045],[.088,-.15,.095],[.082,-.24,.108],[.08,-.34,.108],[.078,-.43,.1]]); t=np.linspace(0,1,len(duong)); u=np.linspace(0,1,40); D=np.stack([np.interp(u,t,duong[:,k]) for k in range(3)],1)
+    ke=np.ones(7)/7; D=np.stack([np.convolve(np.pad(D[:,k],3,mode='edge'),ke,'valid') for k in range(3)],1); S_=[]
+    for j in range(3):
+        f=u*math.pi*11+j*2*math.pi/3; q=D+np.stack([np.sin(f)*.0145,0*f,np.sin(2*f)*.008],1); S_.append(([p for p in q],[np.array([.35,0,1.])]*len(q),.03,.024,[(0,.9),(.6,1),(.92,.75),(1,.45)],60))
+    T.group('Bim',HM,S_,t6); e=D[-1]; b=D[-3]
+    T.group('Day bim',g('#c23a30','#ff8d80'),[([b+[0,.006,0],b-[0,.012,0]],[np.array([.3,0,1.])]*2,.036,.032,'deu',None)]+[([b,b+[s*.014,-.02,.016],b+[s*.024,-.06,.014]],[np.array([0,0,1.])]*3,.012,.003,'deu',None) for s in(-1,1)],t6)
+    T.group('Duoi bim',HM,[([e+[0,.01,0],e+[s*.006,-.03,.004],e+[s*.003,-.07,0]],[np.array([0,0,1.])]*3,.03,.02,'nhon',None) for s in(-1,0,1)],t6)
+nv('tu-su-muoi',ten='Tu su muoi',cao=158,da_='trang',nu=True,toc='#1f1d22',bong='#4c4c58',dau=e5,bo_sau=True,long_may_to=.75,mat=dict(eyeSizeY=.45,eyeSizeX=.25,mouthCornerUp=.35),mat_mau='#2a2226',
+  ao=dict(DO),ao_shape=dict(UnderTight=20,ArmFat=20,ArmWide01=40,AllVolume=-25,WestThin04=60),dai=('#7c211d',),quan=dict(mau='#f3ece4',hem=1.),giay='#7c211d')
+def e6(T,t6,g): bui_cao(T,t6,HM,c=(0,.192,-.065),r=.034,h=.05); day_buoc(T,t6,g('#f2f2f2','#ffffff'),c=(0,.192,-.065),r=.033,duoi=False); tram_ngang(T,t6,g('#eef5f0','#ffffff'),(0,.215,-.07),d=(1,.25,0),L=.08); mai_dai(T,t6,HM,dai=.26,x=.08)
+nv('chu-su-ty',ten='Chu su ty',mau='kho1',cao=163,da_='trang',nu=True,dau=e6,mat=dict(eyeSizeY=.6,eyeSizeX=.3,eyeOutsideDown=.15,eyebrowDrooping=.25,mouthCornerUp=.25,chinRoundness=.2),mat_mau='#6a4a7c',
+  ao=dict(DO,nen_hv='hoa',nen_mau='#c9564a'),ao_shape=dict(UnderTight=15,ArmFat=20,ArmWide01=50,AllVolume=-25,WestThin04=60),dai=('#f0e6d8',),quan=dict(mau='#f3ece4',hem=1.),giay='#e9ded0')
+def e7(T,t6,g): toc_vuot(T,t6,HM,xoa=False); bui_cao(T,t6,HM,r=.029,h=.064); day_buoc(T,t6,g('#d0382e','#ff8d80'),r=.03)
+nv('mat-ngua',ten='Mat ngua',cao=181,da_='tai',dau=e7,bo_mai=True,skin=dict(nhan=.5,ma_hop=1.2),mat=dict(chinDown=1,mandibleSize=.55,chinSlim=.35,faceMale=.8,noseShapeMale=.6,eyeJitome=.8,eyeSizeY=.15,eyeOutsideUp=.3,eyebrowRotateInner=.3,mouthCornerDown=.45),mat_mau='#3a2f26',
+  ao=dict(DO),ao_shape=DO_SH,dai=('#7c211d',),quan=DO_Q,giay='#2b2022')
+BT['vuong-lam-15t-ao-do']=dict(ten='Vuong Lam 15t ao do',goc='vuong-lam-goc',ao=dict(DO,tui='#8b8d92',dai_tua=False),ao_shape=dict(ArmFat=-80,ArmWideFlat00=100,ArmWideFlat01=100,ArmWide00=-60,ArmWide01=-90),dai=('#7c211d',))
+BT['vuong-trac-ao-do']=dict(ten='Vuong Trac ao do',goc='vuong-trac',ao=dict(DO,mau='#c0322c',co='#e9cf8e',co_hv='cuon',hv_mau='#b8862e',gau='#e9cf8e',gau_hv='cuon',gau_rong=80,tay_rong=80,nen_hv='cuon',nen_mau='#d4524a',dai_tua=False,ngoc='#2f9d6e'),dai=('#d9b460',))
+BT['vuong-hao-dong-tu']=dict(ten='Vuong Hao dong tu',goc='vuong-hao',muoi=True,ao=dict(mau='#86603f',lot='#d9c9a6',co='#5c3f28',tay_cat=330,lai=1480,dai='#4d3524',tay_gap='#6e4d31',tap_de='#b9a684',va=[(520,1300,70)]),dai=('#4d3524',))
 BT['vuong-lam-15t']=dict(ten='Vuong Lam 15 tuoi',goc='vuong-lam-goc')
 BT['mau-nam-thieu-nien']=dict(ten='Mau nam thieu nien',goc='vuong-lam-goc')
 BT['vuong-lam-15t-rach']=dict(ten='Vuong Lam 15t ao rach',goc='vuong-lam-goc',vet=True,ao=dict(mau='#77695c',lot='#cfc4ae',co='#4f4338',dai='#54403a',lai=1500,rach=.75,vet_mau=True),dai=('#54403a',))

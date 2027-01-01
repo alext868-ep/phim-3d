@@ -10,8 +10,8 @@ def blur(x,r):
     return x
 @functools.lru_cache(1)
 def goc():
-    try: z=np.load(__import__('tempfile').gettempdir()+'/goc-ao.npz'); return z['d'],z['low'],z['A']
-    except Exception: r=_goc(); np.savez(__import__('tempfile').gettempdir()+'/goc-ao.npz',d=r[0],low=r[1],A=r[2]); return r
+    try: z=np.load('goc.npz'); return z['d'],z['low'],z['A']
+    except Exception: r=_goc(); np.savez('goc.npz',d=r[0],low=r[1],A=r[2]); return r
 def _goc():
     a=np.asarray(Image.open('tex/ao1.png').convert('RGBA')).astype(float); L=a[...,:3].mean(-1); A=a[...,3].copy(); m=A>128
     w=blur(m*1.,40)+1e-3; low=blur(np.where(m,L,0),40)/w; d=L-low
@@ -57,7 +57,7 @@ def den(o,m,c,d=None):
 def vien(m,r):
     k=Image.fromarray((m*255).astype('uint8')); return m&~(np.asarray(k.filter(ImageFilter.MinFilter(2*r+1)))>128)
 def ao(mau,lot='#e8dec8',co=None,co_hv=None,hv_mau=None,gau=None,gau_hv=None,gau_rong=70,tay_rong=90,lai=2048,tay_cat=0,tay_gap=None,dai='#54403a',dai_kieu='thuong',
-       dai_tua=True,tap_de=None,ngoc=None,va=(),rach=0,mau_tay=None,nen_hv=None,nen_mau=None,mep=True,bui=0,mau_vat=None,chi=None,vet_mau=False,the_bai=False,seed=1):
+       dai_tua=True,tap_de=None,ngoc=None,va=(),rach=0,mau_tay=None,nen_hv=None,nen_mau=None,mep=True,bui=0,mau_vat=None,chi=None,vet_mau=False,the_bai=False,tui=None,seed=1):
     """ao giao linh. co/gau = mau vien; *_hv = ten hoa van; lai = y cat gau ao; tay_cat = cat tay ao (px); tap_de = mau tap de"""
     rng=np.random.default_rng(seed); d,low,A=goc(); A=A.copy(); o=np.zeros((H,W,4)); b=rgb(mau)
     lum=b.mean()/255; dd=d*(.55+.45*(1-lum)) if lum>.7 else d*max(.55,min(1,lum*1.8))
@@ -110,6 +110,10 @@ def ao(mau,lot='#e8dec8',co=None,co_hv=None,hv_mau=None,gau=None,gau_hv=None,gau
         dr.ellipse([x-36,1262,x+36,1356],fill=T(ngoc),outline=T(ngoc,.5),width=5); dr.ellipse([x-13,1290,x+13,1328],fill=T(mau),outline=T(ngoc,.5),width=4)
         dr.polygon([(x-10,1386),(x+10,1386),(x+17,1560),(x-17,1560)],fill=T('#cdbb86'),outline=T('#8f7b46'))
         for k in (-8,0,8): dr.line([(x+k//2,1392),(x+k,1556)],fill=T('#a8925a'),width=2)
+    if tui:   # tui tru vat deo hong: than bau, mieng that day
+        x,c=1290,T(tui); dr.line([(x,1150),(x,1235)],fill=T('#5a4630'),width=8); dr.polygon([(x-26,1222),(x+26,1222),(x+14,1262),(x-14,1262)],fill=T(tui,.9),outline=T(tui,.45)); dr.ellipse([x-56,1250,x+56,1385],fill=c,outline=T(tui,.45),width=6)
+        dr.line([(x-17,1260),(x+17,1260)],fill=T('#c9b27a'),width=10)
+        for k in (-26,0,26): dr.line([(x+k//3,1272),(x+k,1352)],fill=T(tui,.78),width=5)
     if the_bai:
         x=800; dr.line([(x,1150),(x,1230)],fill=T('#5a4630'),width=7); dr.rounded_rectangle([x-34,1226,x+34,1350],9,fill=T('#a97b45'),outline=T('#5a3f20'),width=5)
         for y in (1256,1282,1308): dr.line([(x-14,y),(x+14,y)],fill=T('#5a3f20'),width=5); dr.line([(x,1250),(x,1318)],fill=T('#5a3f20'),width=5)

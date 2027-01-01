@@ -1,7 +1,7 @@
 # dung nhan vat = mau + vai diem sua
 from toc import *; import vai, sys
 from PIL import Image, ImageDraw, ImageFilter
-import os; os.chdir(os.path.dirname(os.path.abspath(__file__))); TAM='./'; HM='a1979d8b222ec9389781d225b3fac866f475726a'
+TAM='/Users/tsun/Documents/phim-claude/vroid-tam/'; HM='a1979d8b222ec9389781d225b3fac866f475726a'
 hx=lambda h:[int(h.lstrip('#')[i:i+2],16)/255 for i in (0,2,4)]
 def setc(V,i,idb,c):
     n=[0]
@@ -200,7 +200,7 @@ def giay_phep(V,ten):   # ai cung dung, thuong mai (doanh nghiep), cho sua + pha
     for e in V.top:
         if e[0]==6:
             q=parse(e[2]); m=[x for x in q if x[0]==2][0]; m[2]=ser([M(1,[S(1,ten)]),M(3,[S(1,'phim-3d')]),[7,2,b''],[8,0,2],[11,0,2],[15,0,1],[16,0,2]]); e[2]=ser(q)
-def bien_the(ma,ten,goc,ao=None,ao_shape=None,dai=None,vet=False,mat=None):   # copy nguyen nhan vat, chi doi ao (giu mat, toc, dang ao)
+def bien_the(ma,ten,goc,ao=None,ao_shape=None,dai=None,vet=False,mat=None,muoi=False,nhan=0,dau=None,mat_mau=None,bo=(),cao=None):   # copy nguyen nhan vat, chi doi ao (giu mat, toc, dang ao)
     V=Vroid(TAM+goc+'.vroid'); bl=V.t['Common.AdditionalClothingTemplate']
     if mat: V.param(**mat)
     if ao_shape: V.shape(V.idx('N00.Onepiece'),**ao_shape)
@@ -213,6 +213,18 @@ def bien_the(ma,ten,goc,ao=None,ao_shape=None,dai=None,vet=False,mat=None):   # 
                 for cy in(.5,.66):
                     for _ in range(22): x,y,q=(cx+r.normal(0,.025))*W_,(cy+r.normal(0,.022))*H_,r.uniform(.002,.010)*W_; dr.ellipse([x-q,y-q,x+q,y+q*1.3],fill=(88,34,28,165))
             al=im.split()[3]; im=Image.alpha_composite(im,lay.filter(ImageFilter.GaussianBlur(W_/900))); im.putalpha(al); V.setpng(i,0,im)
+    g=lambda c,b=None:them_mat(V,hx(c),hx(b or c))
+    if cao: V.param(figureHeightMale=(178.1-cao)/15.6*.2863)
+    if mat_mau:
+        i=V.idx('N00.IrisPosition'); [setc(V,i,c,hx(mat_mau)) for c in cols(V,i)[-2:]]
+    if nhan: da_mat(V,nhan=nhan)
+    if muoi:   # lam muoi than tren ma, mui, tran
+        i=V.idx('N00.MouthLine'); im=img(V,i).resize((1024,1024)); lay=Image.new('RGBA',(1024,1024),(0,0,0,0)); dr=ImageDraw.Draw(lay); r=np.random.default_rng(9)
+        for cx,cy,n,s_ in((330,650,16,26),(705,690,12,22),(560,350,10,20),(520,575,5,10),(600,850,8,16)):
+            for _ in range(n): x,y,q=cx+r.normal(0,s_),cy+r.normal(0,s_*.55),r.uniform(5,17); dr.ellipse([x-q*1.5,y-q*.7,x+q*1.5,y+q*.7],fill=(62,54,48,105))
+        lay=lay.filter(ImageFilter.GaussianBlur(3.5)); lay.alpha_composite(im); V.setpng(i,0,lay)
+    for n in bo: bo_nhom(V,n)
+    if dau: T=Toc(); t6=tmpl6(V); dau(T,t6,g); gan(V,T)
     giay_phep(V,ten); V.save(TAM+ma+'.vroid'); return V
 def dung(ma,ten,mau='kho2',cao=170,da_='trang',toc='#2e2d33',bong='#5a5c68',ao=None,ao_shape=None,quan=None,giay='#2c2724',giay_shape=None,dai=None,mat=None,long_may=None,long_may_to=0,mat_mau=None,nu=False,dau=None,bo_mai=False,skin=None,lo_tay=False,body=None,luu=None,tat=None,mai=None,bo_sau=False):
     V=Vroid(TAM+mau+'.vroid'); g=lambda c,b=None:them_mat(V,hx(c),hx(b or c))
