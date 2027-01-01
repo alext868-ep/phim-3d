@@ -12,11 +12,11 @@ node ghep_tong.mjs                     # khi đủ 6 tập → xuat/tien-nghich-
 ## Trạng thái từng tập (máy chủ)
 | Tập | Shot | Giọng | Dài (theo giọng) | Trạng thái |
 |---|---|---|---|---|
-| 01 Ly hương | 48 | xong (giữ bản cũ) | 147 s | **ĐÃ CÓ `xuat/tap-01.mp4`** (máy chủ dựng trước khi đổi phân công). Mac: không cần làm gì, trừ khi CHO-NHAN-VAT ghi render lại. KHÔNG chạy `giong.py tap-01`. |
-| 02 Tiên nhân | 57 | xong | 258 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-02 --song 3` |
-| 03 Vô tình | 42 | xong | 166 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-03 --song 3` |
+| 01 Ly hương | 48 | xong (giữ bản cũ) | 147 s | **ĐANG VIẾT DÀI LẠI 5–6 phút — Mac CHƯA render (bản cũ 2,5 phút bỏ)** |
+| 02 Tiên nhân | 57 | xong | 258 s | **ĐANG VIẾT DÀI LẠI 5–6 phút — Mac CHƯA render** |
+| 03 Vô tình | 42 | xong | 166 s | **ĐANG VIẾT DÀI LẠI 5–6 phút — Mac CHƯA render** |
 | 04 Thế lợi | 55 | xong | 361 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-04 --song 3` |
-| 05 Hạt châu đá | 49 | xong | 209 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-05 --song 3` |
+| 05 Hạt châu đá | 49 | xong | 209 s | **ĐANG VIẾT DÀI LẠI 5–6 phút — Mac CHƯA render** |
 | 06 Nhập môn | 57 | xong | 326 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-06 --song 3` |
 
 Ghi chú:
