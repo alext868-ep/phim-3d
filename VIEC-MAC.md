@@ -19,7 +19,7 @@ Không tạo từ đầu mỗi nhân vật. Làm một lần bộ MẪU GỐC, s
 ## Chương 1
 - [x] vuong-lam-15t — Vương Lâm 15 tuổi — nhan-vat/vuong-lam-15t-goc.jpg (Mac đã làm)
 - [x] vuong-trac — Vương Trác 17 tuổi, đẹp trai kiêu ngạo, tóc dài nửa buộc mũ bạc nhỏ, áo lụa trắng thêu vàng nhạt, ngọc bội xanh — nhan-vat/vuong-trac-goc.jpg → `vuong-trac.vrm`/`.vroid`/`-xem.jpg`
-- [ ] cha — Vương Thiên Thuỷ ~40 tuổi, thợ mộc, mặt sạm nếp nhăn, râu lún phún, búi tóc đen điểm bạc, áo nâu xắn tay + tạp dề — nhan-vat/cha-vuong-thien-thuy-goc.jpg
+- [x] cha — Vương Thiên Thuỷ ~40 tuổi, thợ mộc, mặt sạm nếp nhăn, râu lún phún, búi tóc đen điểm bạc, áo nâu xắn tay + tạp dề — nhan-vat/cha-vuong-thien-thuy-goc.jpg → `cha.vrm`/`.vroid`/`-xem.jpg`
 - [ ] me — mẹ ~38 tuổi hiền, búi thấp cài trâm gỗ, áo vải xanh nhạt (KHÔNG vá) + tạp dề — nhan-vat/me-goc.jpg
 - [x] chu-tu — Chú Tư ~35 tuổi tinh tráng, râu ngắn gọn, búi tóc + khăn buộc đầu xanh đậm, áo đi đường xanh đậm, thắt lưng da, ủng — nhan-vat/chu-tu-goc.jpg → `chu-tu.vrm`/`.vroid`/`-xem.jpg`
 - [ ] bac-ca — Bác Cả ~55 tuổi, mặt gầy, râu dê, mắt híp tính toán, mũ ngọc, áo lụa tím đậm viền vàng — nhan-vat/bac-ca-goc.jpg
