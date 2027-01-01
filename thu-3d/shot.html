@@ -125,7 +125,7 @@ await Promise.all(Object.entries(defs).map(async ([id, d]) => {
   if (d.toi) nv.vrm.scene.traverse(m => { if (m.isMesh) { const ms = Array.isArray(m.material) ? m.material : [m.material]; ms.forEach(x => { x.color?.multiplyScalar(d.toi); x.shadeColorFactor?.multiplyScalar(d.toi); }); } });
   for (const c of d.cam || []) camDo(k, nv, c[0], c[1] || 'rightHand', c[2] || {});
 }));
-const ctx = { nv: NV, camera: k.camera, seed: (S.ma || 'x').length }; k._ctx = ctx; ctx.defs = defs;
+const ctx = { nv: NV, camera: k.camera, seed: (S.ma || 'x').length }; k._ctx = ctx; ctx.defs = defs; ctx.khungTuDong = S.khung_tu_dong;
 // ---- quần chúng VRM: chọn ít chỗ trong khung hình (ít mà thật), nhuộm áo khác nhau, nhịp sống nhẹ ----
 {
   const chinh = Object.values(defs).map(d => { const a = (d.hd || [])[0] || {}; const v = a.vi || a.tu; if (a.ghe) return [a.ghe[0], a.ghe[2]]; return v ? [v[0], v.length > 2 && a.hd !== 'dung' ? v[2] : v[1]] : null; }).filter(Boolean);

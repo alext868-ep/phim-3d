@@ -76,6 +76,21 @@ function kieuShot(q, ctx) {
   // khung 'tu': chừa khoảng nhìn — chủ thể lệch về phía ngược hướng mặt trên màn hình
   return { p, n, fov, xs, ys, nhinH: nv ? heading(nv) : 0, nv };
 }
+// tự đóng khung cho mốc máy viết tay: một chủ thể gần tâm, cận/ trung → đặt theo 1/3 chừa khoảng nhìn, mắt ở 1/3 trên, xoá phông nhẹ. Chỉ xoay máy (không đâm tường).
+function khungTuDong(cam, c, ctx) {
+  cam.updateMatrixWorld(true); const gan = [];
+  for (const [id, d] of Object.entries(ctx.defs || {})) { if (d.nen) continue; const nv = ctx.nv[id]; if (!nv || !nv.vrm?.scene.visible) continue; const H = nv.diem('dau'); const q = H.clone().project(cam); if (q.z > 1 || Math.abs(q.x) > 0.95 || Math.abs(q.y) > 0.95) continue; gan.push({ id, nv, H, q, d: H.distanceTo(cam.position) }); }
+  if (gan.length !== 1 && !(gan.length > 1 && gan.filter(g => Math.abs(g.q.x) < 0.45).length === 1)) return; // hai người trở lên trong khung: giữ nguyên bố cục người viết
+  const g = gan.length === 1 ? gan[0] : gan.find(x => Math.abs(x.q.x) < 0.45); if (g.d > 4.2 || Math.abs(g.q.x) > 0.2) return; // toàn cảnh hoặc đã lệch sẵn: để nguyên
+  const vt = Math.tan(deg(cam.fov) / 2), ht = vt * (cam.aspect || 16 / 9); const caoKhung = 2 * vt * g.d; // chiều cao khung tại chủ thể (m)
+  const f = truoc(g.nv.root.rotation.y); const ph = V(1, 0, 0).applyQuaternion(cam.quaternion); const sgn = f.dot(ph);
+  const xs = Math.abs(sgn) < 0.2 ? 0 : -Math.sign(sgn) * (caoKhung < 1.4 ? 0.3 : 0.22); const muc = caoKhung < 0.9 ? 0.2 : caoKhung < 1.6 ? 0.3 : 0.38; // mắt ở ~1/3 trên
+  const dx = xs - g.q.x, dy = muc - g.q.y;
+  if (Math.abs(dx) > 0.02) cam.rotateOnWorldAxis(V(0, 1, 0), Math.atan(dx * ht) * 0.9);
+  if (Math.abs(dy) > 0.02) cam.rotateX(-Math.atan(dy * vt) * 0.9);
+  if (!cam.userData.dof && caoKhung < 1.6) cam.userData.dof = { tieu: g.d, mo: caoKhung < 0.9 ? 0.7 : 0.35 };
+  cam.userData.chuThe = cam.userData.chuThe || g.id;
+}
 function dauKhung(x) { return x === 'trai' ? -0.33 : x === 'phai' ? 0.33 : x === 'giua' ? 0 : x; }
 
 function viTri(v, ctx) {
@@ -123,6 +138,7 @@ export function datMay(cam, list, t, ctx, dai) {
     if (c.lac) { const a = c.lac * 0.01; p.add(V(Math.sin(t * 1.3) * a, Math.sin(t * 1.7 + 1) * a, Math.sin(t * 1.1 + 2) * a)); }
     cam.fov = f; cam.position.copy(p); cam.lookAt(n);
     if (c.dof) { const nvF = ctx.nv[c.dof.nv]; const tieu = nvF ? nvF.diem('dau').distanceTo(p) : (c.dof.tieu ?? n.distanceTo(p)); cam.userData.dof = { tieu, mo: c.dof.mo ?? 1 }; }
+    if (c.khung !== 'giua' && c.khung !== false && ctx.khungTuDong !== false) khungTuDong(cam, c, ctx);
   }
   if (c.tay) { // rung tay máy: nhiều tần số, rất nhỏ (giống máy vác vai)
     const a = c.tay; const s = (f, k) => Math.sin(t * f + k) * 0.6 + Math.sin(t * f * 2.3 + k * 1.7) * 0.3 + Math.sin(t * f * 5.1 + k * 0.3) * 0.1;

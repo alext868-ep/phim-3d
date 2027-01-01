@@ -92,6 +92,7 @@ Tham số chung: `nv`, `doi`, `ong` (mm), `co` (toan/trung/can/dac-ta), `goc` (�
 **Tự chia góc máy cảnh thoại** (nhanh, đúng ngữ pháp điện ảnh): thay danh sách `may` bằng
 `"may": {"tu_dong": "doi-thoai", "nv": ["vl", "th"], "mo": "hai-nguoi" | "toan-canh" | "can", "ong": 60, "ben": 1, "tien_canh": "la"}`
 → cú mở thiết lập; mỗi câu cắt sang OTS người nói qua vai người nghe (câu thứ 3, 6… là cận người nói); câu > 3,2 s cắt giữa sang cận phản ứng người nghe; cuối là phản ứng. Cùng trục 180°. Cảnh đặc biệt (hành động, cảm xúc đinh) vẫn viết tay.
+**Tự đóng khung mốc viết tay** (lượt 9): mốc máy kiểu cũ (vi/nhin) có đúng một nhân vật chính gần tâm, cận/ trung (≤ 4,2 m) → engine xoay máy (không dời) đặt chủ thể theo 1/3 chừa khoảng nhìn, mắt ở 1/3 trên, xoá phông nhẹ. Giữ nguyên khi có ≥ 2 người giữa khung, toàn cảnh, hoặc người viết đã để lệch. Tắt một mốc: `"khung": "giua"` (hoặc `false`); cả shot: `"khung_tu_dong": false`.
 Mốc kiểu cũ (`vi`/`nhin`/`fov`) vẫn chạy; thêm được `ong`, `dof`, `tay`, `em`, `tien_canh`.
 
 **Nhịp anime "đánh trên hai"**: `"nhip": 2` (cả shot) hoặc trong từng nhân vật — tư thế/ biểu cảm đổi mỗi 2 khung, máy quay + hiệu ứng + tóc vải vẫn mượt từng khung (cảm giác anime vẽ tay). Dùng cho cảnh đánh/ hài; khoảnh khắc quay chậm để 1.

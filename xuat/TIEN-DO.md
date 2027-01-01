@@ -55,6 +55,10 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 9 (phim-my-thuat 02/01/2027) — sau khi xem bản nét tập 13
+- Lỗi lớn: máy viết tay vẫn để nhân vật giữa khung, chính diện (lối truyện tranh). Đã thêm tự đóng khung 1/3 + khoảng trên đầu + xoá phông nhẹ cho mọi mốc máy viết tay một người (chỉ xoay máy). Mặt tái cận đêm tập 13 đã được lượt 8 sửa.
+- Mac: nháp tập 14 trở đi dùng luôn; nếu cảnh nào lệch khung vô lý (đạo cụ/ hành động ra mép) → báo số shot, phim-3d thêm `"khung": "giua"` cho mốc đó.
+
 ## Engine lượt 8 (phim-my-thuat 02/01/2027) — sau khi xem bản nét tập 11–12
 - Lỗi lớn nhất: mặt trắng bệch, mất khối ở cận đêm/ trong nhà (tập 11 cuối, tập 12 nhiều cảnh). Đã sửa: đo sáng ưu tiên mặt + không kéo sáng cảnh tối. Thử tập 12 s03, s04: da có màu và khối.
 - Mac: nháp tập 13 trở đi dùng luôn; tập 11–12 nên render lại (nháp 480p trước) khi rảnh — nhiều cận đêm.
