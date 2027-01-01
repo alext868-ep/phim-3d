@@ -55,6 +55,9 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 7 (phim-my-thuat 02/01/2027)
+- Chống tay che mặt tự động (lỗi lặp nhiều nhất tập 10–13): engine hạ tay khi tay chắn mặt trước máy, in `KIEM` vào `kiem/tap-NN.txt`. Mac: nháp tập 13 trở đi dùng luôn; soát lại các cảnh có `KIEM … che mặt` xem tay hạ có tự nhiên không.
+
 ## Engine lượt 6 (phim-my-thuat 02/01/2027) — sửa 2 lỗi Mac báo khi soát tập 7
 - Đo sáng tự động mỗi khung + giữ vùng sáng; tự hạ tia/ bloom khi mặt trời sau đầu nhân vật. Thử s48 (ngược nắng) và s02 (hạt châu hang): hết trắng mặt/ cháy.
 - Mac: các chỉnh tay `tia_sang: 0, bloom.manh, phoi` từng cảnh trong `_mac.py` có thể bỏ dần; nháp tập 10–12 dùng luôn. Nếu cảnh nào bị "thở sáng" (sáng tối dập dềnh trong một cú máy) → ghi REVIEW-THAM-MY.md.

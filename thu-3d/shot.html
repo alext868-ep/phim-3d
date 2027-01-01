@@ -236,12 +236,22 @@ window.renderFrame = (frame) => {
     const b = BU[id]; if (b) { p.pos.x += b.dx; p.pos.z += b.dz; if (kiemTra.DAT.has(((d.hd || [])[kiemTra.hdIdx(d, t)] || {}).hd)) p.pos.y += b.dy; }
     p.wind = (p.wind ? p.wind.clone() : V(0, 0, 0)).add(gioTai(p.pos, t));
     ngoiVai(nv, ((d.hd || [])[kiemTra.hdIdx(d, t)] || {}).hd === 'ngoi');
-    datTuThe(nv, p);
+    datTuThe(nv, p); (window._tuThe ||= {})[id] = p;
     nv.vrm.scene.visible = !(d.an && giaTri(d.an, t));
     if (d.tay_sung) { const sc = giaTri(d.tay_sung, t) ?? 1; for (const b of ['rightHand', 'rightLowerArm']) nv.vrm.humanoid.getRawBoneNode(b)?.scale.setScalar(b === 'rightHand' ? sc : 1 + (sc - 1) * 0.3); }
   }
   const cam = datMay(k.camera, S.may || [{ t: 0, vi: [0, 1.6, 6], nhin: [0, 1, 0] }], t, ctx, DAI);
   const cut = cam !== lastShot; lastShot = cam; TC(cam, k.camera);
+  // chống tay che mặt (lỗi lặp nhiều nhất khi viết shot): bàn tay nằm trước mặt trên màn hình, gần máy hơn mặt → hạ tay xuống trước ngực/ sang bên
+  if (S.chong_che !== false) { const TAYCO = new Set(['lau-mat', 'tay-cam', 'vuot-rau', 'gai-dau', 'tay-nai']);
+    for (const [id, d] of Object.entries(defs)) { if (d.nen || d.che_mat) continue; const nv = NV[id], p = window._tuThe?.[id]; if (!nv || !p || !nv.vrm.scene.visible) continue;
+      const cur = (d.hd || [])[kiemTra.hdIdx(d, t)] || {}; if (TAYCO.has(cur.tay)) continue;
+      const H = nv.diem('dau').add(V(0, -0.05, 0)); const hs = H.clone().project(k.camera); if (hs.z > 1 || Math.abs(hs.x) > 1.1 || Math.abs(hs.y) > 1.1) continue;
+      const dH = H.distanceTo(k.camera.position); const rMan = 0.13 / dH / Math.tan(deg(k.camera.fov) / 2); let sua = false;
+      for (const [bo, key] of [['rightHand', 'handR'], ['leftHand', 'handL']]) { const T = nv.B(bo)?.getWorldPosition(V()); if (!T || !p[key] || p[key].isWorld) continue;
+        const ts = T.clone().project(k.camera); const lech = Math.hypot((ts.x - hs.x) * k.camera.aspect, ts.y - hs.y); if (lech > rMan * 1.1 || T.distanceTo(k.camera.position) > dH - 0.04) continue;
+        const hl = nv.root.worldToLocal(H.clone()).divideScalar(nv.s); const h = p[key].clone(); h.y = Math.min(h.y, hl.y - 0.42); h.z = Math.max(h.z, hl.z + 0.2); p[key] = h; sua = true; }
+      if (sua) { datTuThe(nv, p); if (!window._daCanhChe?.[id]) { (window._daCanhChe ||= {})[id] = 1; console.warn('KIEM ' + S.ma + ': tay ' + id + ' che mặt t=' + tt.toFixed(1) + ' → engine hạ tay (sửa shot cho gọn)'); } } } }
   for (const [id, d] of Object.entries(defs)) {
     const nv = NV[id]; if (!nv) continue; if (nv.vrm.lookAt) { const lk = giaTri(d.mat, t) ?? giaTri(d.nhin, t); if (lk === 'may') { nv.vrm.lookAt.target = k.camera; nv.vrm.lookAt.autoUpdate = true; } else if (nv._lookTgt && d.mat_theo !== false) { nv._mt = nv._mt || new THREE.Object3D(); nv._mt.position.copy(nv._lookTgt); nv._mt.updateMatrixWorld(true); nv.vrm.lookAt.target = nv._mt; nv.vrm.lookAt.autoUpdate = true; } else { nv.vrm.lookAt.target = null; nv.vrm.lookAt.autoUpdate = false; } } // mắt nhìn theo mục tiêu
     if (lastFrame < 0) { for (let i = 0; i < 72; i++) nv.vrm.update(1 / FPS / 2); } else { nv.vrm.update(dt / 2); nv.vrm.update(dt / 2); }
