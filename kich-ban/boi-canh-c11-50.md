@@ -67,3 +67,5 @@ Nối tiếp `kich-ban/boi-canh-c1-10.md` (B01–B29 giữ mã). Mã mới từ 
 |---|---|---|---|---|
 | B53 | gian nhà nội môn cũ của VL | dựng từ B41: phòng gỗ nhỏ lâu không ở — bụi mỏng, mạng nhện góc, giường gỗ, bàn, cửa sổ hướng tây | chiều, nắng xiên | 26, 27 |
 | B52 (thêm) | Thương Tùng phong sau trận | thạch đài **có vết nứt dài** lộ ánh đỏ sẫm; về sau (Tập 28): cầu đá gãy, núi bị ép lún | trời xám | 26 → |
+| B34 (thêm) | vườn thuốc Tôn — **bàn đá tròn + hai ghế đá** giữa vườn; chén trà sứ trắng trên bàn | chiều muộn → hoàng hôn đỏ → tối | 27 |
+| B44 (thêm) | khe núi sâu ngoài Hằng Nhạc (ném xác Tôn) | như B44, mép vực bên phải | chạng vạng tím, sương | 27 |
