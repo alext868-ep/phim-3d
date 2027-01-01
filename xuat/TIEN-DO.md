@@ -91,6 +91,8 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Releases `phim-moi-nhat`: đã lên 6 bản nháp, 6 bản nét, `vroid-sao-luu.zip` (38 tệp .vroid); đối chiếu sha256 khớp hết.
 - Ghép tổng chương 1–10: xong, 32'50", 1080p 308MB + bản nén 720p 93MB, đã lên Releases, sha256 khớp.
 - Mac sẵn sàng cho máy chủ dọn lịch sử git (xuat/MAC-SAN-SANG-DON.txt); Mac dừng git tới khi có xuat/DA-DON-LICH-SU.txt.
+- Tập 1–6: bản nét 1080p vòng thẩm mỹ 02/01/2027 xong, đã xem lại từng cảnh, lên Releases, sha256 khớp, mở khoá (313 · 330 · 320 · 364 · 312 · 330 giây). Tập 3 s23 đổi góc máy.
+- Tập 07: nháp + bản nét 1080p xong 02/01/2027 01:25, 5'17", 57MB, lên Releases. Tôn Đại Trụ + bạch y là bản tạm, có bản đúng mặt sẽ render lại s29 s42 s44 s45 s55 s56.
 
 ## Kịch bản chương 11–50 (phiên kịch bản)
 - Tập 07: **SẴN ĐỂ MAC RENDER (nháp)** — 56 shot, ~314 s (giọng xong). `node dung_tap.mjs tap-07 --song 3 --w 854 --h 480`. Nhân vật tạm: ton-dai-tru (mượn ly-truong-lao nhuộm đen-xanh rêu), bach-y-de-tu (mượn thanh-nien-kiem-linh-cac) — xem CHO-NHAN-VAT.md.
