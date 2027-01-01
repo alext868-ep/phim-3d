@@ -328,3 +328,25 @@ s07: khung trống (không thấy nhân vật nào) t=3.0
 s07b: người đang nói (vl) mất đầu khỏi khung t=7.5
 s07b: người đang nói (vl) mất đầu khỏi khung t=8.0
 s07b: người đang nói (vl) mất đầu khỏi khung t=8.5
+s08: tay ct che mặt t=3.0 → engine hạ tay (sửa shot cho gọn)
+s11: khung trống (không thấy nhân vật nào) t=0.0
+s12: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s12b: ct chìm 0.20m → bù; vl chìm 0.20m → bù
+s12b: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s13: vt lọt vào đồ vật → đẩy ra 0.21m
+s13: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s14: vt lọt vào đồ vật → đẩy ra 0.21m
+s14: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s15: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s16: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s16: tay vh che mặt t=0.7 → engine hạ tay (sửa shot cho gọn)
+s17: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s18b: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s18b: tay vh che mặt t=1.0 → engine hạ tay (sửa shot cho gọn)
+s18b: tay vl che mặt t=1.2 → engine hạ tay (sửa shot cho gọn)
+s19: vt lọt vào đồ vật → đẩy ra 0.21m
+s19: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s21: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s22: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s23: đèn quá mạnh ở mặt → đã hạ đèn còn 15%

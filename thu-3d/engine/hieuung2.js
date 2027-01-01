@@ -299,7 +299,7 @@ export function damBong(k, o) {
 // ===== chương 35–36 =====
 // màn sáng trắng khổng lồ (chưởng môn "Khai!"): vòm trắng úp xuống trùm vùng o.vi bán kính o.r từ o.tu (bung trong 0.6s); o.khu: gợn sóng lấp loá rồi biến mất
 export function manSang(k, o) {
-  const C = V3(o.vi), R = o.r ?? 5; const mat = new THREE.MeshBasicMaterial({ color: 0xfff8ec, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide });
+  const C = V3(o.vi), R = o.r ?? 5; const mat = new THREE.MeshBasicMaterial({ color: o.mau ?? 0xfff8ec, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide });
   const vom = new THREE.Mesh(new THREE.SphereGeometry(1, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2), mat); vom.position.copy(C); vom.visible = false; k.scene.add(vom);
   k.capNhat.push(t => { const d = t - (o.tu ?? 0); if (d < 0) { vom.visible = false; return; } const u = clamp(d / 0.6, 0, 1); const khu = o.khu != null ? clamp((t - o.khu) / 0.8, 0, 1) : 0; vom.visible = khu < 1;
     vom.scale.setScalar(R * (0.2 + 0.8 * u) * (1 + khu * 0.15)); mat.opacity = (0.35 + 0.1 * Math.sin(t * 9)) * (1 - khu) * u;
