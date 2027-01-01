@@ -134,6 +134,7 @@ for s in S:
                 if d.get('ma') == VL: d['ma'] = bien
 import sys; sys.path.insert(0, D); from _them import them; them(S)  # bản dài 5–6 phút
 from _sua import sua_tap; sua_tap(S); from _loi import sua_loi; sua_loi(S)  # lỗi Mac báo sau render  # rà soát: dễ hiểu + hành động
+from _mac import mac; mac(S)  # Mac sửa sau khi tự xem
 for s in S:
     json.dump(s, open(os.path.join(D, s['ma'] + '.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 json.dump(dict(ma='tap-05', tieu_de='Tiên Nghịch — Tập 5: Hạt châu đá', shots=[s['ma'] for s in S], them_cuoi=3), open(os.path.join(D, 'tap.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)

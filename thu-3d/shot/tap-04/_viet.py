@@ -169,6 +169,7 @@ shot('s55', dai=4.0, boicanh='trong-nha', gio='dem', hu=[dict(loai='ban', vi=[0.
      thoai=[dict(vai='dan', at=0.3, text='Đêm đó… Thiết Trụ để lại một lá thư.')], am=dict(nen=[['de', 0.12]], nhac='huyen', nhac_to=0.4))
 
 import sys; sys.path.insert(0, D); from _sua import sua_tap; sua_tap(S)  # rà soát: dễ hiểu + hành động
+from _mac import mac; mac(S)  # Mac sửa sau khi tự xem
 for s in S:
     s.pop('hu_them', None)
     json.dump(s, open(os.path.join(D, s['ma'] + '.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)

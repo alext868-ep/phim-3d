@@ -115,7 +115,7 @@ export const HD = {
     return q;
   },
   nam(nv, u, a) { // nằm ngửa trên giường: a.vi [x, z], a.cao = mặt giường
-    const p = coBan(a); p.rootX = -Math.PI / 2; p.rotOrder = a.nghieng ? 'XYZ' : 'YXZ'; p.pos.y = (a.cao || 0.45) + (a.nghieng ? 0.16 : 0.08) * unitK(nv);
+    const p = coBan(a); p.rootX = -Math.PI / 2; p.rotOrder = a.nghieng ? 'XYZ' : 'YXZ'; p.pos.y = (a.cao ?? 0.45) + (a.nghieng ? 0.16 : 0.08) * unitK(nv);
     p.footL = null; p.footR = null; p.legRot = { left: [0, 0, 0.04], right: [0, 0, -0.04] };
     p.handL = V(0.22, 0.62, 0.06); p.handR = V(-0.22, 0.62, 0.06); p.elbowL = V(0.8, 0, -0.2); p.elbowR = V(-0.8, 0, -0.2); p.fingL = p.fingR = 'relax'; // tay xuôi hai bên
     return p;

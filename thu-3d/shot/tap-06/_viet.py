@@ -158,6 +158,7 @@ for s in S:
         if s['ma'] in ds:
             for d in (s.get('nv') or {}).values():
                 if d.get('ma') == VL: d['ma'] = bien
+from _mac import mac; mac(S)  # Mac sửa sau khi tự xem
 for s in S:
     json.dump(s, open(os.path.join(D, s['ma'] + '.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 json.dump(dict(ma='tap-06', tieu_de='Tiên Nghịch — Tập 6: Nhập môn', shots=[s['ma'] for s in S], them_cuoi=3), open(os.path.join(D, 'tap.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)

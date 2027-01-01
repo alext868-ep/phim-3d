@@ -1,0 +1,24 @@
+# Sửa của Mac sau khi tự xem bản render. _viet.py gọi sau cùng (sau _sua) nên chạy lại bộ sinh không mất.
+def mac(S):
+    s = {x['ma']: x for x in S}
+    # s02: mất nửa đầu bạch hổ
+    s['s02']['may'] = [dict(t=0, vi=[-0.4, 1.35, -0.2], nhin=[-1.75, 1.05, -2.8], fov=40)]
+    # s13: mất đỉnh đầu
+    s['s13']['may'] = [dict(t=0, vi=[0.1, 1.5, 1.0], nhin=[0.1, 1.38, -0.8], fov=42, lac=0.2)]
+    # s15: ngồi dậy thì mất đầu
+    s['s15']['may'] = [dict(t=0, vi=[0.6, 1.2, -1.0], nhin=[-0.9, 0.7, -1.4], fov=40), dict(t=2.4, vi=[1.0, 1.25, -0.9], nhin=dict(nv='vl', bo='dau', lech=[0, -0.15, 0]), fov=38)]
+    # s16: cột che nhân vật
+    s['s16']['may'] = [dict(t=0, vi=[-0.6, 1.5, -0.6], nhin=dict(nv='vl', bo='nguc', lech=[0, 0.15, 0]), fov=42)]
+    # s17, s17b: chỉ thấy tay áo / mặt bàn -> thấy người viết, rồi thấy cả lá thư
+    s['s17']['may'] = [dict(t=0, vi=[1.75, 1.25, -2.15], nhin=[0.6, 0.9, -1.6], fov=44)]
+    s['s17b']['may'] = [dict(t=0, vi=[0.72, 1.2, -1.6], nhin=[0.6, 0.62, -1.97], fov=30)]
+    for m in ('s17', 's17b'):  # tờ thư chìm trong mặt bàn
+        for h in s[m]['hu']:
+            if h.get('ten') == 'thu': h['vi'] = [h['vi'][0], 0.665, h['vi'][2]]
+    # s25: người rơi ra ngoài khung
+    s['s25']['may'] = [dict(t=0, vi=[4, 8, 12], nhin=dict(nv='vl', bo='nguc'), fov=40)]
+    # s36: mất đầu khi quỳ
+    s['s36']['may'] = [dict(t=0, vi=[0.9, 1.3, 2.1], nhin=[-0.75, 0.7, 0.7], fov=46)]
+    # s40, s45: tay áo / đầu gối che tay -> nhìn chếch bên, thấy bàn tay
+    s['s40']['may'] = [dict(t=0, vi=dict(nv='vl', bo='tayT', goc=40, xa=0.8, cao=0.25), nhin=dict(nv='vl', bo='tayT'), fov=32)]
+    s['s45']['may'] = [dict(t=0, vi=dict(nv='vl', bo='tayP', goc=-40, xa=0.8, cao=0.3), nhin=dict(nv='vl', bo='tayP'), fov=32)]

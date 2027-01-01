@@ -39,15 +39,15 @@
    "vi": {
     "nv": "vl",
     "bo": "dau",
-    "goc": -30,
+    "goc": 140,
     "xa": 0.9,
-    "cao": 0.2
+    "cao": 0.45
    },
    "nhin": {
     "nv": "vl",
     "bo": "dau"
    },
-   "fov": 32
+   "fov": 36
   }
  ],
  "thoai": [
