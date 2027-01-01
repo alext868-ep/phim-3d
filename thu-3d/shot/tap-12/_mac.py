@@ -42,3 +42,4 @@ def mac(S):
     # s20: váy che mất hạt châu -> ngồi vào bàn như s21, máy sát hạt châu để đọc được chữ
     hd('s20')[:] = [dict(hd='ngoi', ghe=[0.5, 0.45, 0.15], huong=180, tay='dui', p=dict(handR=[-0.06, 0.86, 0.34], fingR='cam', spine=[0.15, 0, 0]))]
     may('s20', (0, *theo('vl', -25, 0.85, 0.02, -0.2), 28))
+    for m in ('s27', 's29'): s[m]['bc'].pop('tuongTruoc', None)  # máy đứng ngoài vách trước
