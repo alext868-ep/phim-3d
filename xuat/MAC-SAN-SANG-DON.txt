@@ -1,0 +1,1 @@
+Mac đã push hết, sẵn sàng cho dọn lịch sử git. 38 .vroid đã sao lưu ở Releases (vroid-sao-luu.zip), đối chiếu khớp bản trong git. Mac dừng git tới khi có xuat/DA-DON-LICH-SU.txt.

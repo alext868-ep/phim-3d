@@ -79,3 +79,5 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 1–6: bản nét 1080p xong + đã xem lại từng cảnh, mở khoá (313 · 330 · 320 · 364 · 312 · 330 giây).
 - Thẻ ghi công cuối tập: sửa font thiếu dấu tiếng Việt, ghép lại cả 6 tập (nháp + nét).
 - Releases `phim-moi-nhat`: đã lên 6 bản nháp, 6 bản nét, `vroid-sao-luu.zip` (38 tệp .vroid); đối chiếu sha256 khớp hết.
+- Ghép tổng chương 1–10: xong, 32'50", 1080p 308MB + bản nén 720p 93MB, đã lên Releases, sha256 khớp.
+- Mac sẵn sàng cho máy chủ dọn lịch sử git (xuat/MAC-SAN-SANG-DON.txt); Mac dừng git tới khi có xuat/DA-DON-LICH-SU.txt.
