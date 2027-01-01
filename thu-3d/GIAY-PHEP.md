@@ -43,3 +43,8 @@
 - Tự tạo bằng VRoid Studio 2.18.1 theo tờ mẫu `../nhan-vat/vuong-lam-15t-goc.jpg`, dùng mẫu tóc/áo/giày có sẵn của VRoid; hoạ tiết áo, đai, quần, giày đã sửa lại.
 - Dùng trong `scene.html` (`vl-doi-thuong-10s.mp4`) và vai Vương Lâm trong `danh.html` (`vl-danh-nhau-10s.mp4`).
 - Vai Vương Trác trong `danh.html` vẫn là Seed-san: video đánh nhau **vẫn phải ghi công** "Seed-san model by VirtualCast, Inc.".
+
+## Nhân vật Vương Lâm 15 tuổi — bản Blender (nhan-vat/vuong-lam-15t-blender.vrm)
+- **Tác phẩm phái sinh từ Seed-san** (VirtualCast, Inc., VRM Public License 1.0; meta gốc cho `modification: allowModificationRedistribution`, `commercialUsage: corporation`, `creditNotation: required`). Giữ nguyên điều khoản đó; **bắt buộc ghi công**: `Seed-san model by VirtualCast, Inc. (VRM Public License 1.0), modified`. Dòng ghi công cũng đã ghi vào meta của tệp .vrm.
+- Sửa bằng script `blender/tao_vuong_lam.py`: bỏ tay máy, ba lô, kính, logo; nhuộm áo/quần/tóc/mắt; nới tay áo rộng; thêm cổ chéo, thắt lưng vải, dải lưng, giày vải, dây buộc tóc; đuôi tóc dài, dày hơn, rủ xuống lưng.
+- Công cụ: Blender 4.5.18 LTS (GPL, tải từ download.blender.org, để ngoài repo tại `..\cong-cu\blender\`); VRM Add-on for Blender v4.10.8 (saturday06, tải từ GitHub releases) — giấy phép: "MIT License / Copyright (c) 2018 iCyP / Copyright (c) 2022 saturday06" (tệp `LICENSE_(OPTION1)_MIT.txt`). Công cụ chỉ dùng để dựng, không kèm theo sản phẩm.

@@ -41,7 +41,7 @@ const page = await browser.newPage({ viewport: { width: W, height: H } });
 page.on('console', m => console.log('[trang]', m.text()));
 page.on('requestfailed', q => console.log('[fail]', q.url())); page.on('response', r => { if (r.status() >= 400) console.log('[404]', r.url()); });
 page.on('pageerror', e => console.log('[lỗi trang]', e.message));
-await page.goto(`http://localhost:${port}/${A.page || 'scene.html'}?w=${W}&h=${H}&fps=${FPS}`);
+await page.goto(`http://localhost:${port}/${A.page || 'scene.html'}${(A.page || '').includes('?') ? '&' : '?'}w=${W}&h=${H}&fps=${FPS}`);
 await page.waitForFunction(() => window.ready, null, { timeout: 60000 });
 console.log('rig', JSON.stringify(await page.evaluate(() => window._rig)));
 if (A.info) console.log(await page.evaluate(() => window._meshInfo.join('\n')));
