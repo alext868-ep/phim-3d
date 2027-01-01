@@ -55,6 +55,9 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 13 (phim-my-thuat 02/01/2027)
+- Cây tùng hậu cảnh (rừng viền bãi, bãi khảo hạch) thay nón chồng bằng tùng nhiều tầng tán rủ. Mac: nháp tập đang mở dùng luôn.
+
 ## Engine lượt 12 (phim-my-thuat 02/01/2027) — sau khi xem bản nét tập 15
 - Xấu nhất còn lại: sân đất/ cát phẳng trơn chiếm nửa khung. Đã thêm tự rải cỏ, sỏi, lá khô, đất loang cho cảnh ngoài trời. Thử tập 15 s01: nền có đám cỏ, bớt trống.
 - Mac: nháp tập 18 trở đi dùng luôn; nếu cỏ mọc xuyên đồ vật/ chân người → ghi số shot (tắt bằng `rai_dat: false`).

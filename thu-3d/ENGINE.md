@@ -114,6 +114,7 @@ Màu: `lam` `tim` `vang` `do` `luc` `trang` `bac` `lua` `den` hoặc [r,g,b].
 
 ### Bối cảnh dùng chung (lượt 5)
 - `cay()` trong boicanh.js: thân cong + cành, tán nhiều cụm lá gồ ghề loang màu (tối dưới, sáng trên), viền mảnh — mọi bối cảnh dùng `cay` tự đẹp lên.
+- `tungDep(parent, x, z, co, seed)` (lượt 13): cây tùng 5–6 tầng tán rủ mép lởm chởm, sẫm dưới sáng ngọn — `biaRung` và tùng bãi khảo hạch đã dùng; bối cảnh mới dùng hàm này thay nón chồng.
 - Trời: mây tích fbm trên vòm (sáng theo hướng nắng, đáy xám xanh; đêm mờ tối) thay dải mây sin.
 
 - **Rải chi tiết mặt đất** (lượt 12, `engine/moitruong.js`): cảnh ngoài trời (hnp-khu, chinh-vien, vườn thuốc, làng, bãi khảo hạch, chợ, đường núi…) tự rải đám cỏ lún phún, sỏi, lá khô, mảng đất loang quanh nhân vật (bán kính 14 m); chỉ trên mặt đất trống (tránh lối đá, đồ vật, chân người). Chỉnh `"rai_dat": {"r": 14, "co": 1, "soi": 1, "la": 1, "loang": 1, "mau_co": [r,g,b], "tam": [x,z]}`; tắt `"rai_dat": false`; bật cho bối cảnh khác: `"rai_dat": {}`.

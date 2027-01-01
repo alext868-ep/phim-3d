@@ -212,9 +212,24 @@ function manSuong(k, s, mau, y) { // màn sương tròn bán kính 140 m, mờ d
   const hx = '#' + new THREE.Color(...mau).multiplyScalar(k.gio === 'dem' ? 1 : 0.93).getHexString(); const tx = canvasTex(8, 256, (c, w, h) => { const g = c.createLinearGradient(0, 0, 0, h); g.addColorStop(0, hx + '00'); g.addColorStop(0.28, hx + 'd0'); g.addColorStop(0.5, hx); g.addColorStop(1, hx); c.clearRect(0, 0, w, h); c.fillStyle = g; c.fillRect(0, 0, w, h); });
   const sm = mesh(new THREE.CylinderGeometry(140, 140, 64, 48, 1, true), new THREE.MeshBasicMaterial({ map: tx, transparent: true, side: THREE.BackSide, fog: false, depthWrite: false }), s, [0, y, 0], { cast: false }); sm.renderOrder = -1;
 }
+// cây tùng (phim-my-thuat): 5–6 tầng tán rủ, mép răng cưa lởm chởm, tầng dưới rộng sẫm → ngọn nhọn sáng; thân lộ dưới tán
+function tangTung(r, h, seed, c0, c1) {
+  const n = 14; const g = new THREE.ConeGeometry(r, h, n, 2, true); const P = g.attributes.position; const col = []; const A = new THREE.Color(c0), B = new THREE.Color(c1);
+  for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i), z = P.getZ(i); const day = y < -h * 0.45; const a = Math.atan2(z, x); const k = day ? 1 + 0.22 * Math.sin(a * 7 + seed) + 0.12 * (hash(i, seed) - 0.5) : 1;
+    P.setXYZ(i, x * k, y - (day ? 0.12 * h * (0.5 + 0.5 * Math.sin(a * 7 + seed * 2)) : 0), z * k); const u = (y / h + 0.5); const c = A.clone().lerp(B, u * 0.9); col.push(c.r, c.g, c.b); }
+  g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); g.computeVertexNormals(); return g;
+}
+const _laTung = toon(0xffffff, null, { vertexColors: true, side: THREE.DoubleSide });
+function tungDep(parent, x, z, sc, seed = 1) { seed = Math.abs(seed | 0) + 1;
+  const m = M(); const g = new THREE.Group(); g.position.set(x, 0, z); g.scale.setScalar(sc); g.rotation.y = hash(seed, 3) * 6.28; parent.add(g);
+  mesh(new THREE.CylinderGeometry(0.08, 0.2, 3.2, 7), m.goToi, g, [0, 1.6, 0], { outline: 0.01 });
+  const N = 5 + (seed % 2); const c0 = [0x1e3324, 0x243a26][seed % 2], c1 = [0x4a6e42, 0x567a48][seed % 2];
+  for (let q = 0; q < N; q++) { const u = q / (N - 1); const r = 1.35 * (1 - u * 0.8), h = 1.25 - u * 0.35; mesh(tangTung(r, h, seed * 5 + q, c0, c1), _laTung, g, [0, 1.3 + q * 0.62, 0], { outline: 0.015 }); }
+  return g;
+}
 function biaRung(s, g0, g1, n, r, seed = 1, tam = [0, 0]) { // vòng cung cây tùng + cây tán tròn ở rìa bãi (góc độ: 0 = +x, 90 = +z) → không lộ chân trời trống
   const m = M(); for (let i = 0; i < n; i++) { const a = deg(g0 + (g1 - g0) * (i + hash(i, seed) * 0.8) / n), d = r + hash(i, seed + 1) * r * 0.45, x = tam[0] + Math.cos(a) * d, z = tam[1] + Math.sin(a) * d; const c = 1.1 + hash(i, seed + 2) * 0.8;
-    if (i % 3) { const g = new THREE.Group(); g.position.set(x, 0, z); g.scale.setScalar(c); s.add(g); mesh(new THREE.CylinderGeometry(0.12, 0.2, 2, 7), m.goToi, g, [0, 1, 0]); for (let q = 0; q < 3; q++) mesh(new THREE.ConeGeometry(1.2 - q * 0.3, 1.4, 8), m.laToi, g, [0, 1.9 + q * 0.8, 0], { outline: 0.02 }); } else cay(s, [x, 0, z], c, i + seed); }
+    if (i % 3) tungDep(s, x, z, c * 0.95, i + seed); else cay(s, [x, 0, z], c, i + seed); }
 }
 function ruongBacThang(parent, tam, o = {}) { // bậc thang vòng cung trên sườn đồi
   const m = M(); const g = new THREE.Group(); g.position.set(...tam); g.rotation.y = deg(o.huong || 0); parent.add(g);
@@ -512,7 +527,7 @@ export const BOICANH = {
       box(s, 6, 1.2, 6, m.da, [81.5, 54, -60], { outline: 0.05, cast: false }); for (const x of [-1.7, 1.7]) box(s, 0.5, 4.4, 0.5, toon(0x9a2a1e), [80.5, 56.6, -60 + x], { outline: 0.03, cast: false }); maiCong(s, 2.2, 4.6, 1.2, [80.5, 58.9, -60], { lift: 0.5, over: 0.8 }); }
     // suối + tùng + hoa
     mesh(new THREE.PlaneGeometry(3, 90), new THREE.MeshBasicMaterial({ color: 0x9cc8e0 }), s, [-14, 0.02, -30], { rot: [-Math.PI / 2, 0, 0.3], cast: false });
-    const tung = (x, z, sc) => { const g = new THREE.Group(); g.position.set(x, 0, z); g.scale.setScalar(sc); s.add(g); mesh(new THREE.CylinderGeometry(0.15, 0.25, 2.4, 7), m.goToi, g, [0, 1.2, 0]); for (let i = 0; i < 3; i++) mesh(new THREE.ConeGeometry(1.4 - i * 0.35, 1.6, 8), m.laToi, g, [0, 2.2 + i * 0.9, 0], { outline: 0.02 }); };
+    const tung = (x, z, sc) => tungDep(s, x, z, sc * 1.05, Math.round(x * 7 + z * 3));
     for (let i = 0; i < 26; i++) { const x = (hash(i, 1) - 0.5) * 70, z = -12 - hash(i, 2) * 50; if (Math.abs(x) < 9 && z > -25) continue; tung(x, z, 1 + hash(i, 3)); }
     for (let i = 0; i < 80; i++) mesh(new THREE.SphereGeometry(0.06, 6, 4), toon([0xf0d060, 0xf08080, 0xffffff][i % 3]), s, [(hash(i, 5) - 0.5) * 30, 0.08, (hash(i, 6) - 0.5) * 20], { cast: false });
     banGhe(s, [-3.6, 0, -4.2], 0, { w: 1.6, d: 0.8, h: 0.75 }); for (const x of [-4.0, -3.2]) ghe(s, [x, 0, -4.9], 0.42, 0); for (const [x, z, c] of [[-6, -6, 0xb02a1a], [-1, -7, 0x2a5aa0], [4, -6.5, 0xb02a1a], [8, -5, 0xd0a030]]) coPhuon(k, s, [x, 0, z], c, 4.5); for (const [x, z] of [[-5.2, -4.6], [-5.6, -4.1]]) chum(s, [x, 0, z], 0.8); gio(s, [-2.6, 0, -4.6]); const leu = (x, z, r, c) => { const g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = r; s.add(g); mesh(new THREE.ConeGeometry(2.0, 1.2, 4, 1, true), toon(c, null, { side: THREE.DoubleSide }), g, [0, 2.6, 0], { rot: [0, Math.PI / 4, 0], outline: 0.01 }); for (const [a, b] of [[-1.3, -1.3], [1.3, -1.3], [-1.3, 1.3], [1.3, 1.3]]) box(g, 0.08, 2.0, 0.08, m.goToi, [a, 1.0, b]); mesh(new THREE.PlaneGeometry(2.6, 1.9), toon(c, null, { side: THREE.DoubleSide }), g, [0, 1.05, -1.3], { cast: false, outline: false }); banGhe(g, [0, 0, -0.4], 0, { w: 1.4, d: 0.6, h: 0.72 }); };
