@@ -250,3 +250,6 @@ Quảng trường: Hằng Nhạc **trái**, khách **phải**; con rết nằm *
 **Tổng ≈ 212 s hình + khoảng thở giọng → ~4'30"** (56 shot). Máy chuyển động: S21-56 (đẩy kết) → **55/56 shot máy yên**.
 **Khối đặc sắc:** S21-05/06 (chưởng môn thấy người trung niên, quyết gọi áo tím), S21-11…22 (**bậc thềm — khoảng lặng đẹp**: CHU tâm sự, gương mặt già của cha mẹ), S21-24 (ánh mắt ghen của VT trong bóng râm), S21-29 (người trung niên ho một tiếng), S21-40 (**tả rết cận cảnh**), S21-41…43 (**mắt rết — hàn ý — VL hoá giải — rết ngạc nhiên**), S21-45 (thần thức + dẫn lực bắt thú), S21-54 (**khí đen làm thú tan, hút cột máu**).
 **Nhân vật cần:** VL 20t, CM, DH, AD, TCL, LP, LM, TNB, **ADSM (mới)**, DTHD, VT 21t, CHU, TH2, nội môn ~30, CHA/ME già hơn (hồi ức — nhuộm tóc bạc), **NGO (rết)**, thú nhỏ ×2 (thỏ/chồn — phim-3d). **Bối cảnh:** B47 ngoài (quảng trường + bậc thềm góc + hành lang), rừng gần, lối đá trong phái. **Hiệu ứng mới:** hàn khí từ mắt rết + sương đóng trên áo tan, khí đen của rết làm tan vật, cột máu bị hút.
+
+## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
+- Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự.

@@ -31,6 +31,12 @@ Kiếm Linh Các: VL đi **trái → phải** tới căn nhà (như Tập 3). Co
 
 ## ĐOẠN B — KIẾM LINH CÁC
 
+#### S20-02b · 4.0s · TRUNG vườn Tôn · MÁY: YÊN
+- Bối cảnh: B34 chiều (tiếp Tập 19 S19-56).
+- Diễn: TON **gật gù hài lòng**, phẩy tay; VL cất lệnh bài, cung kính lui ra.
+- TON: "Tấm lệnh bài này ngươi **giữ luôn** — ra vào vườn thuốc tuỳ ý. Nhưng nhớ: không có lệnh ta, **thảo dược trong vườn không được đụng vào một cọng**, nghe chưa!"
+- NGHĨ VL: "Lão vẫn không ưa ta… chỉ vì thấy ta lên tầng ba, nên mới ít nhiều nhận ta là đồ đệ."
+
 #### S20-03 · 4.0s · TOÀN Kiếm Linh Các · MÁY: YÊN — vần hình Tập 3 S03-28
 - Bối cảnh: B17, ngày mây xám — **y như năm xưa**: căn nhà bình thường ở PHẢI, cửa mở tối, vạch đá 10/5/3 trượng.
 - Diễn: VL 20t (áo đỏ) **đi vào từ trái**, dừng, nhìn căn nhà.
@@ -273,3 +279,6 @@ Kiếm Linh Các: VL đi **trái → phải** tới căn nhà (như Tập 3). Co
 **Tổng ≈ 236 s hình + khoảng thở giọng → ~4'50"** (60 shot). Máy chuyển động: S20-20 (nâng khung lộ Cự Phú), S20-30 (ngẩng lộ con rết), S20-60 (đẩy kết) → **57/60 shot máy yên**.
 **Khối đặc sắc:** S20-13 (**phục hận: bước qua cấm chế 5–4–3–2–1 trượng** — vần hình đảo ngược Tập 3), S20-16 (gã mập bị hất văng hộc máu), S20-20/21 (**Cự Phú** — tấm ván mạ vàng khảm kim cương, cạo ra sắt thô), S20-30 (**rết nghìn chân trăm trượng** đạp mây đen sấm chớp), S20-35/36 (**kiếm quang tím hoá rồng tím gầm**), S20-43/44 (đôi đơn thuỷ linh căn — mị thuật), S20-47 (Đạo Hư quát tỉnh), S20-53 (chuyện lạ giới tu chân — minh hoạ hài), S20-59/60 (người trung niên áo xám).
 **Nhân vật cần:** VL 20t áo đỏ (đeo Cự Phú), TON, **BEO, DH, TONG, AD, TCL, LM, NTL, TNB, DTHD ×~25 (mới)**, CM, MA, SUTHUC, VT 21t, TU, CHU, nội môn ~40. **Bối cảnh:** B17 (ngoài + trong), B34, B47 ngoài, **B50 bầu trời**. **Đạo cụ:** lệnh bài Tôn, **Cự Phú**, tấm thẻ gỗ, phi kiếm bảy màu của Tôn (thoáng), **Tử Nhạc tiên kiếm**, hồ lô rượu của Tống. **Thú/hiệu ứng mới (phim-3d):** **thiên túc ngô công** (rết trăm trượng, nghìn chân, đạp mây đen, chớp quanh), **rồng tím** hoá từ kiếm quang, sóng cấm chế dày dần theo bước, hất văng vòng cung, viền sáng mị thuật, lớp sương che tu vi (chữ "???"), tranh minh hoạ hài.
+
+## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
+- Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự. Bổ sung S20-02b: Tôn cho giữ lệnh bài ra vào vườn, cấm đụng thảo dược; VL biết Tôn chỉ nhận mình vì tầng ba.
