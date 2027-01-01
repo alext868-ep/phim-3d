@@ -37,3 +37,7 @@
 - Hai nhân vật đều là Seed-san (VirtualCast, VRM Public License 1.0 — bắt buộc ghi công), đổi màu áo/tóc trong lúc chạy.
 - Bối cảnh, phi kiếm, pháp trận (chữ Hán vẽ bằng phông Microsoft YaHei có sẵn của Windows), hạt, khiên, kiếm khí: tự dựng bằng code (`danh.html`).
 - Âm thanh tự tạo bằng numpy (`am_danh.py`); tiếng hét "Phá!" bằng edge-tts.
+
+## Nhân vật: Vương Lâm 15 tuổi
+- Tệp: `nhan-vat/vuong-lam-15t.vrm` (VRM 1.0), tệp nguồn để sửa tiếp: `nhan-vat/vuong-lam-15t.vroid`.
+- Tự tạo bằng VRoid Studio 2.18.1 theo tờ mẫu `../nhan-vat/vuong-lam-15t-goc.jpg`, dùng mẫu tóc/áo/giày có sẵn của VRoid; hoạ tiết áo, đai, quần, giày đã sửa lại.
