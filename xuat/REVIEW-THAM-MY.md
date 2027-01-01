@@ -20,7 +20,7 @@ Tiêu chí: **1** bối cảnh chiều sâu · **2** ánh sáng · **3** đạo 
 3. **Đạo cụ không có hình khối** — xương là que/ viên bi, lá thư là tấm giấy trắng (T5 s17–s17b). → Bãi xương thật: xương dài có hai đầu khớp, sọ người/ thú có hốc mắt + hàm, lồng ngực có sống + sườn (vẫn bị hút theo hiệu ứng cũ); lá thư giấy ngả vàng, chữ viết tay theo dòng, nếp gấp ba, mép quăn.
 4. **Bậc đá Hằng Nhạc (T3 s01–s27)** — vách đá phẳng xám, mây/ sương trắng xoá che nửa khung, hoàng hôn đỏ rực cả chục shot. → Vách có vân đá + rêu + lồi lõm theo nhiễu; mây dời xuống dưới chân bậc, cách máy ≥ 9 m, mờ hơn; bảng màu hoàng hôn dịu (cam hồng, sương tím xám) cho mọi tập.
 5. **Đáy vực (T6 s14–s29) + sân Kiếm Linh Các (T3 s28–s41)** — đá là hình nón trơn trên nền nâu đặc; sân đất trống trơn. → Đáy vực: đá lồi lõm phủ rêu, đất phủ lá mục, 60 bụi dương xỉ, khúc gỗ đổ; vách vực vân đá. Sân Kiếm Linh Các: đá rêu quanh sân, lối lát đá dẫn tới cửa, hai hàng rào.
-Thêm: T5 s02 hổ rình đổi sang góc nghiêng qua bụi (mặt thẳng mẫu sói-hổ trông như chó).
+Thêm: T5 s02 hổ rình nên quay góc nghiêng qua bụi (mặt thẳng mẫu sói-hổ trông như chó) — máy chủ đã ghi trong `_loi.py`, nhưng lớp `_mac.py` của Mac chạy sau đang đặt máy gần chính diện → **Mac xem lại, ưu tiên góc nghiêng**.
 
 ## Việc còn lại (chưa dưới 3, làm khi có thời gian)
 - T2/T4 bãi khảo hạch: thông + cờ lặp lại — thêm lều, giá binh khí, thí sinh ngồi chờ.
