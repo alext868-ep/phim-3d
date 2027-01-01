@@ -1,0 +1,197 @@
+{
+ "dai": 4.2,
+ "boicanh": "nha-vuong",
+ "gio": "dem",
+ "bc": {
+  "denLong": true
+ },
+ "hu": [
+  {
+   "loai": "xe-ngua",
+   "ten": "xe",
+   "duong": [
+    [
+     0,
+     10.6,
+     0.8,
+     0
+    ],
+    [
+     10,
+     10.6,
+     0.8,
+     0
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "ct": {
+   "ma": "chu-tu",
+   "theo": "xe",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0,
+      0.98,
+      1.0
+     ],
+     "huong": 180,
+     "tay": "dui"
+    },
+    {
+     "hd": "ngoi",
+     "t0": 0.35,
+     "ghe": [
+      0,
+      0.98,
+      1.0
+     ],
+     "huong": 180,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.1,
+       1.5,
+       0.55
+      ],
+      "fingR": "palm"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     1.2,
+     {
+      "happy": 0.6,
+      "blink": 0.4
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "theo": "xe",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.15,
+      0.9,
+      -0.3
+     ],
+     "huong": 0,
+     "tay": "om-sach"
+    },
+    {
+     "hd": "gai-dau",
+     "t0": 3.0,
+     "vi": [
+      0.15,
+      -0.3
+     ],
+     "cao": 0.5,
+     "huong": 0
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      10,
+      1.2,
+      4
+     ]
+    ],
+    [
+     0.8,
+     "nv:ct"
+    ]
+   ],
+   "cam": [
+    [
+     "tay-nai",
+     "leftHand",
+     {
+      "pos": [
+       -0.05,
+       0.02,
+       0.08
+      ]
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "blink": 1
+     }
+    ],
+    [
+     0.8,
+     {
+      "blink": 0,
+      "sad": 0.2
+     }
+    ],
+    [
+     3.0,
+     {
+      "happy": 0.5,
+      "sad": 0
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    12.0,
+    1.7,
+    0.4
+   ],
+   "nhin": [
+    10.6,
+    1.45,
+    0.6
+   ],
+   "fov": 36,
+   "lac": 0.3
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ct",
+   "nv": "ct",
+   "at": 1.0,
+   "text": "Thiết Trụ, lần đầu xa nhà, thấy thế nào?"
+  },
+  {
+   "vai": "vl",
+   "nv": "vl",
+   "at": 2.2,
+   "text": "Chẳng thấy gì ạ… chỉ hơi sợ, không biết tiên nhân có nhận không."
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "de",
+    0.1
+   ]
+  ],
+  "nhac": "em",
+  "nhac_to": 0.3
+ },
+ "ma": "s08"
+}

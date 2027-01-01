@@ -1,0 +1,69 @@
+{
+ "dai": 1.6,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.4,
+      1.4
+     ],
+     "huong": 80,
+     "tay": "cam"
+    }
+   ],
+   "cam": [
+    [
+     "tay-nai",
+     "leftHand",
+     {
+      "pos": [
+       -0.02,
+       -0.08,
+       0.05
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:bc"
+    ],
+    [
+     0.7,
+     "nv:vh"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.2
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.8
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 30
+  }
+ ],
+ "ma": "s15"
+}

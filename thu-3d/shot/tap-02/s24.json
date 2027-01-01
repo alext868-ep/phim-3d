@@ -1,0 +1,147 @@
+{
+ "dai": 3.6,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.2,
+      2.9
+     ],
+     "huong": 200,
+     "tay": "khoanh"
+    },
+    {
+     "hd": "tu-the",
+     "t0": 1.0,
+     "vi": [
+      1.2,
+      2.9
+     ],
+     "huong": 200,
+     "p": {
+      "handR": [
+       -0.05,
+       0.85,
+       0.12
+      ],
+      "fingR": "cam",
+      "head": [
+       -0.12,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ],
+    [
+     1.0,
+     "nv:tsh"
+    ]
+   ],
+   "cam": [
+    [
+     "ngoc-boi",
+     "hips"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.4,
+      "angry": 0.3
+     }
+    ]
+   ]
+  },
+  "tsh": {
+   "ma": "truong-su-huynh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      0.2
+     ],
+     "huong": 0,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "neutral": 1
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.9,
+      2.2
+     ],
+     "huong": 180,
+     "tay": "cam"
+    }
+   ],
+   "cam": [
+    [
+     "tay-nai",
+     "leftHand",
+     {
+      "pos": [
+       -0.02,
+       -0.08,
+       0.05
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tsh"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.5,
+    0.75,
+    4.4
+   ],
+   "nhin": {
+    "nv": "vt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.2,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vt",
+   "nv": "vt",
+   "at": 0.9,
+   "text": "Đương nhiên. Linh căn của bổn thiếu gia, Đạo Hư tiên nhân khen không ngớt lời."
+  }
+ ],
+ "ma": "s24"
+}

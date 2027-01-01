@@ -1,0 +1,126 @@
+{
+ "dai": 3.6,
+ "boicanh": "bai-khao-hach",
+ "gio": "sang",
+ "nv": {
+  "tam": {
+   "ma": "tam-su-huynh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": -20,
+     "tay": "cam"
+    }
+   ],
+   "cam": [
+    [
+     "hop-ngoc",
+     "rightHand",
+     {
+      "pos": [
+       -0.06,
+       0.02,
+       0.05
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vh"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.4
+     }
+    ]
+   ]
+  },
+  "vh": {
+   "ma": "vuong-hao",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -0.5,
+      -0.3
+     ],
+     "huong": 160,
+     "quy": 0.01,
+     "cat": true
+    },
+    {
+     "hd": "di",
+     "t0": 3.0,
+     "tu": [
+      -0.5,
+      -0.3
+     ],
+     "den": [
+      3.5,
+      -0.6
+     ],
+     "t1": 3.6,
+     "chuky": 0.5
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tam"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 1.0
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.8,
+    1.3,
+    2.2
+   ],
+   "nhin": [
+    -0.2,
+    1.0,
+    -0.6
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tam",
+   "nv": "tam",
+   "at": 0.2,
+   "text": "Bên ta đang thiếu một đồng tử luyện đan. Thấy ngươi lanh lợi — có muốn làm dược đồng của ta?"
+  },
+  {
+   "vai": "vh",
+   "nv": "vh",
+   "text": "Muốn! Thượng tiên, con muốn!"
+  },
+  {
+   "vai": "tam",
+   "nv": "tam",
+   "text": "Làm dược đồng cũng được tu tiên thuật như đệ tử khác. Sang phải."
+  }
+ ],
+ "ma": "s48"
+}

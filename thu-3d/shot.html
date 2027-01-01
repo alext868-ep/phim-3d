@@ -11,11 +11,11 @@
 </head><body>
 <script type="module">
 // Chạy một shot từ tệp mô tả JSON: node render.mjs --shot shot/tap-01/s04.json
-import { THREE, V, V3, clamp, seg, lin, lerp, deg, taoKhung, makePoints, HauKy } from './engine/core.js';
+import { THREE, V, V3, clamp, seg, lin, lerp, deg, hash, taoKhung, makePoints, HauKy } from './engine/core.js';
 import { NhanVat, datTuThe, daDungTam } from './engine/nhanvat.js';
 import { tuThe, giaTri } from './engine/hanhdong.js';
-import { BOICANH, anhSang, ghe, banGhe, denDau, khoi, xeNgua, denLong } from './engine/boicanh.js';
-import { phiKiem, vetSang, laBay, buiNang, domSang, camDo, doVat, duong } from './engine/hieuung.js';
+import { BOICANH, anhSang, ghe, banGhe, denDau, khoi, xeNgua, denLong, nguoiDon } from './engine/boicanh.js';
+import { phiKiem, vetSang, laBay, buiNang, domSang, camDo, doVat, duong, kiemQuang, truongHong, cuonGio, loeDau, bayMau, loeDiem } from './engine/hieuung.js';
 import { datMay } from './engine/mayquay.js';
 
 const P = new URLSearchParams(location.search);
@@ -50,6 +50,13 @@ for (const [i, h] of (S.hu || []).entries()) {
     const pts = h.duong; const dfn = t => { const p = duong(pts.map(q => [q[0], q[1], 0, q[2]]), t); const a = duong(pts.map(q => [q[0], q[3], 0, 0]), t); return { pos: p, huong: deg(a.x) }; };
     xe[h.ten || 'xe'] = xeNgua(k, k.scene, { ...h, duong: dfn });
   }
+  else if (h.loai === 'nguoi') { const mau = [0x6a5a48, 0x4a5a6a, 0x7a4a3a, 0x5a6a4a, 0x8a7a5a, 0x5a5048]; (h.vi || []).forEach((q, j) => nguoiDon(k.scene, [q[0], 0, q[1]], mau[(j * 7 + 3) % mau.length], 0.95 + hash(j, 2) * 0.12, deg(q[2] ?? h.huong ?? 0))); }
+  else if (h.loai === 'dam-nguoi') { const mau = [0x6a5a48, 0x4a5a6a, 0x7a4a3a, 0x5a6a4a, 0x8a7a5a, 0x5a5048]; for (let j = 0; j < h.n; j++) { const a = hash(j, 1) * 6.283, r = Math.sqrt(hash(j, 2)) * (h.r || 2); nguoiDon(k.scene, [h.tam[0] + Math.cos(a) * r * (h.dx || 1), 0, h.tam[1] + Math.sin(a) * r * (h.dz || 1)], mau[j % mau.length], 0.93 + hash(j, 3) * 0.14, deg((h.huong ?? 0) + (hash(j, 4) - 0.5) * 30)); } }
+  else if (h.loai === 'kiem-quang') kiemQuang(k, h);
+  else if (h.loai === 'truong-hong') truongHong(k, h);
+  else if (h.loai === 'cuon-gio') cuonGio(k, h);
+  else if (h.loai === 'bay-mau') bayMau(k, h);
+  else if (h.loai === 'loe-diem') loeDiem(k, h);
   else if (h.loai === 'anh-sang') { const l = new THREE.PointLight(h.mau || 0xffa050, h.manh || 3, h.xa || 8, 1.5); l.position.set(...h.vi); k.scene.add(l); }
 }
 // nhân vật
@@ -64,6 +71,7 @@ ctx.mieng = (id, t) => {
   for (const l of LINES) if (l.nv === id && t >= l.at && t < l.at + (l.dur || 0)) { const e = l.env || []; return e[Math.floor((t - l.at) * FPS)] ?? 0.3; }
   return 0;
 };
+for (const h of (S.hu || [])) if (h.loai === 'loe-dau') loeDau(k, ctx, h);
 const hk = new HauKy(k);
 let lastFrame = -1, lastShot = -1;
 window._frames = Math.round(DAI * FPS);
@@ -75,6 +83,7 @@ window.renderFrame = (frame) => {
   for (const [id, d] of Object.entries(defs)) {
     const nv = NV[id]; const p = tuThe(nv, d, t, ctx);
     if (d.theo && xe[d.theo]) { const g = xe[d.theo]; g.updateMatrixWorld(true); p.pos = g.localToWorld(p.pos.clone()); p.heading += g.rotation.y; if (g.userData.chay) p.pos.y += 0.012 * Math.abs(Math.sin(t * 9)); }
+    if (d.theo_nv && NV[d.theo_nv.nv]) { const o = NV[d.theo_nv.nv]; o.root.updateMatrixWorld(true); p.pos = o.root.localToWorld(V3(d.theo_nv.lech || [0, 0, 0])); p.heading += o.root.rotation.y; }
     datTuThe(nv, p);
     nv.vrm.scene.visible = !(d.an && giaTri(d.an, t));
   }

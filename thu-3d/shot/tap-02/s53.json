@@ -1,0 +1,132 @@
+{
+ "dai": 5.0,
+ "boicanh": "bai-khao-hach",
+ "gio": "sang",
+ "nv": {
+  "tam": {
+   "ma": "tam-su-huynh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": 160,
+     "tay": "sau"
+    },
+    {
+     "hd": "tu-the",
+     "t0": 3.0,
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": 160,
+     "p": {
+      "handR": [
+       -0.45,
+       1.3,
+       0.3
+      ],
+      "fingR": "sword",
+      "elbowR": [
+       -0.6,
+       -0.4,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "neutral": 1
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "nguoi",
+   "vi": [
+    [
+     -9.0,
+     -1.6,
+     10
+    ],
+    [
+     -8.45,
+     -1.1,
+     10
+    ],
+    [
+     -7.9,
+     -1.6,
+     10
+    ],
+    [
+     -7.35,
+     -1.1,
+     10
+    ],
+    [
+     -6.8,
+     -1.6,
+     10
+    ],
+    [
+     -6.25,
+     -1.1,
+     10
+    ],
+    [
+     -5.699999999999999,
+     -1.6,
+     10
+    ],
+    [
+     -5.1499999999999995,
+     -1.1,
+     10
+    ],
+    [
+     -4.6,
+     -1.6,
+     10
+    ],
+    [
+     -4.05,
+     -1.1,
+     10
+    ]
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.2,
+    1.4,
+    1.5
+   ],
+   "nhin": {
+    "nv": "tam",
+    "bo": "nguc",
+    "lech": [
+     0,
+     0.1,
+     0
+    ]
+   },
+   "fov": 36
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tam",
+   "nv": "tam",
+   "at": 0.2,
+   "text": "Tu tiên, tư chất tuy quan trọng, nhưng nghị lực mới là then chốt. Các ngươi tư chất tầm thường — nếu có nghị lực, vẫn có thể làm ký danh đệ tử. Khảo hạch thứ hai: leo bậc đá này lên tới đỉnh. Hết ngày thứ ba chưa tới — là thất bại."
+  }
+ ],
+ "ma": "s53"
+}

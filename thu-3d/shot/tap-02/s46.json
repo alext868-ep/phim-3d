@@ -1,0 +1,93 @@
+{
+ "dai": 3.6,
+ "boicanh": "bai-khao-hach",
+ "gio": "sang",
+ "nv": {
+  "vh": {
+   "ma": "vuong-hao",
+   "hd": [
+    {
+     "hd": "dang",
+     "vi": [
+      -0.5,
+      -0.3
+     ],
+     "huong": 160,
+     "quy": true
+    }
+   ],
+   "cam": [
+    [
+     "hop-ngoc",
+     "rightHand",
+     {
+      "pos": [
+       -0.08,
+       0.02,
+       0.06
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tam"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.8
+     }
+    ]
+   ]
+  },
+  "tam": {
+   "ma": "tam-su-huynh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": -20,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vh"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.6,
+    0.9,
+    1.6
+   ],
+   "nhin": [
+    -0.5,
+    1.0,
+    -0.3
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vh",
+   "nv": "vh",
+   "at": 0.4,
+   "text": "Thượng tiên! Đây là cha tiểu tử tình cờ nhặt được trong núi, mở mãi không ra, tiểu tử đặc biệt mang tới dâng ngài!"
+  }
+ ],
+ "ma": "s46"
+}

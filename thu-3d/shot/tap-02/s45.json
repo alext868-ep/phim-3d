@@ -1,0 +1,102 @@
+{
+ "dai": 2.0,
+ "boicanh": "bai-khao-hach",
+ "gio": "sang",
+ "nv": {
+  "tam": {
+   "ma": "tam-su-huynh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": -35,
+     "tay": "sau"
+    },
+    {
+     "hd": "tu-the",
+     "t0": 0.05,
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": -35,
+     "tay": "sau",
+     "dat_tay": "vh",
+     "nang": 0.2
+    }
+   ],
+   "gat": [
+    [
+     1.0,
+     0.15
+    ]
+   ]
+  },
+  "vh": {
+   "ma": "vuong-hao",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -0.5,
+      -0.3
+     ],
+     "huong": 160,
+     "quy": 0.01,
+     "cat": true
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tam"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "loe-dau",
+   "nv": "vh",
+   "tu": 0.35,
+   "dai": 0.45,
+   "mau": "xam"
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.1,
+    1.5,
+    0.6
+   ],
+   "nhin": [
+    -0.45,
+    0.95,
+    -0.3
+   ],
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tam",
+   "nv": "tam",
+   "at": 0.8,
+   "text": "Tư chất kém một chút, không…"
+  }
+ ],
+ "ma": "s45"
+}

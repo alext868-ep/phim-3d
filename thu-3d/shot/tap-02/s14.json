@@ -1,0 +1,171 @@
+{
+ "dai": 3.6,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "nv": {
+  "bc": {
+   "ma": "bac-ca",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      1.0
+     ],
+     "huong": -70,
+     "tay": "sau"
+    },
+    {
+     "hd": "tu-the",
+     "t0": 1.2,
+     "vi": [
+      1.6,
+      1.0
+     ],
+     "huong": -70,
+     "tay": "sau",
+     "p": {
+      "handR": [
+       -0.45,
+       1.25,
+       0.25
+      ],
+      "fingR": "sword",
+      "elbowR": [
+       -0.6,
+       -0.4,
+       0
+      ],
+      "head": [
+       -0.12,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ],
+    [
+     1.2,
+     "nv:vt"
+    ],
+    [
+     2.2,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     2.4,
+     {
+      "angry": 0.6
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.4,
+      1.4
+     ],
+     "huong": 80,
+     "tay": "cam"
+    }
+   ],
+   "cam": [
+    [
+     "tay-nai",
+     "leftHand",
+     {
+      "pos": [
+       -0.02,
+       -0.08,
+       0.05
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:bc"
+    ]
+   ]
+  },
+  "vt": {
+   "ma": "vuong-trac",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.2,
+      -1.2
+     ],
+     "huong": -100,
+     "tay": "khoanh"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      10,
+      1.5,
+      -3
+     ]
+    ]
+   ],
+   "cam": [
+    [
+     "ngoc-boi",
+     "hips"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.2,
+    1.1,
+    3.4
+   ],
+   "nhin": {
+    "nv": "bc",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.15,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "bc",
+   "nv": "bc",
+   "at": 0.3,
+   "text": "Thiết Trụ, lát nữa tiên nhân tới, đừng có làm trò lạ. Anh Vương Trác làm gì, mày làm nấy — nghe rõ chưa!"
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "chim",
+    0.05
+   ]
+  ]
+ },
+ "ma": "s14"
+}

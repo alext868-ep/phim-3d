@@ -148,11 +148,33 @@ export const HD = {
     p.footL = V(0.13, F, 0.12); p.footR = V(-0.12, F, -0.14); p.drop = 0.06; p.handL = V(0.2, 0.9, -0.12); p.handR = V(-0.05, 1.12, 0.2); p.fingR = 'sword'; p.elbowR = V(-0.6, -0.5, 0);
     p.wind = V(-dir.x, 0.2, -dir.z).normalize().multiplyScalar(2.2); return p;
   },
-  'tu-the'(nv, u, a) { // tư thế tự do: a.p = {handR:[x,y,z], spine:[...], drop, ...}; a.dao = {handR:[dx,dy,dz,tanSo]} dao động; a.tay = tay dựng sẵn
+  'tu-the'(nv, u, a, ctx) { // tư thế tự do: a.p = {handR:[x,y,z], spine:[...], drop, ...}; a.dao = {handR:[dx,dy,dz,tanSo]} dao động; a.tay = tay dựng sẵn
     const p = coBan(a); tayPose(p, a.tay, u);
     for (const [key, v] of Object.entries(a.p || {})) p[key] = (Array.isArray(v) && /^(hand|foot|elbow|knee)/.test(key)) ? V(...v) : v;
+    if (a.dat_tay && ctx?.nv[a.dat_tay]) { const o = ctx.nv[a.dat_tay]; const T = o.diem('dau'); T.y += (0.12 + (a.nang ? a.nang * clamp(1 - u / 0.4) : 0)) * o.root.scale.x; T.isWorld = true; p.handR = T; p.elbowR = V(-0.7, 0.2, -0.2); p.fingR = 'palm'; p.wristR = [0, 0, 0.9]; }
     for (const [key, v] of Object.entries(a.dao || {})) if (p[key]?.isVector3) { const w = Math.sin(u * v[3] * 2 * Math.PI); p[key] = p[key].clone().add(V(v[0] * w, v[1] * w, v[2] * w)); }
     return p;
+  },
+  'cuoi-lon'(nv, u, a) { const p = coBan(a); tayPose(p, a.tay || 'chong-hong'); const k = 0.5 + 0.5 * Math.sin(u * 14); p.spine[0] -= 0.22 + 0.04 * k; p.head = [-0.25 - 0.05 * k, 0, 0]; p.expr = { happy: 1, aa: 0.6 + 0.3 * k }; return p; },
+  'kum-num'(nv, u, a) { const p = coBan(a); p.spine[0] += 0.45; p.hipPitch = 0.15; p.head = [-0.3, 0, 0]; p.drop = 0.05; const w = Math.sin(u * 9) * 0.03; p.handL = V(0.03 + w, 0.98, 0.3); p.handR = V(-0.03 - w, 0.98, 0.3); p.elbowL = V(0.6, -0.4, 0); p.elbowR = V(-0.6, -0.4, 0); p.fingL = p.fingR = 'om'; p.expr = { happy: 0.6 }; return p; },
+  'dang'(nv, u, a) { const p = coBan(a); const k = seg(u, 0, 0.35); p.handL = V(0.08, lerp(0.9, 1.75, k), lerp(0.1, 0.25, k)); p.handR = V(-0.08, lerp(0.9, 1.75, k), lerp(0.1, 0.25, k)); p.elbowL = V(0.6, -0.2, 0); p.elbowR = V(-0.6, -0.2, 0); p.fingL = p.fingR = 'cam'; p.wristL = [0, 0, 1.2]; p.wristR = [0, 0, 1.2]; if (a.quy) { const q = HD.quy(nv, 9, a); Object.assign(p, { drop: q.drop, footL: q.footL, footR: q.footR, kneeL: q.kneeL, kneeR: q.kneeR, toe: q.toe }); p.handL.y -= q.drop; p.handR.y -= q.drop; } return p; },
+  'gai-dau'(nv, u, a) { const p = coBan(a); tayPose(p, a.tay); const T = nv.diem('dau'); T.y += 0.06 * unitK(nv); T.x += Math.sin(u * 14) * 0.02; T.isWorld = true; p.handR = T; p.elbowR = V(-0.7, 0, 0.1); p.fingR = 'om'; p.expr = { happy: 0.6, blink: 0.3 }; return p; },
+  'nga'(nv, u, a) { // ngã xuống cỏ rồi bò dậy (a.day: giây bắt đầu dậy)
+    const p = coBan(a); const L1 = nv.L1 / nv.s, hipJu = nv.hipJ.y / nv.s; const f = seg(u, 0, 0.35), d = seg(u, a.day ?? 1.2, (a.day ?? 1.2) + 0.9);
+    const nam = { ...p, rootX: 1.35, pos: p.pos.clone().add(V(Math.sin(p.heading), 0, Math.cos(p.heading)).multiplyScalar(0.1)), footL: null, footR: null, legRot: { left: [-0.4, 0, 0.1], right: [0.2, 0, -0.1], leftK: 0.6, rightK: 0.3 }, handL: V(0.3, 1.1, 0.35), handR: V(-0.3, 1.1, 0.35) }; nam.pos.y = 0.12;
+    const bo = { ...HD.quy(nv, 0.6, a), spine: [0.5, 0, 0], handL: V(0.15, 0.05, 0.35), handR: V(-0.15, 0.05, 0.35), fingL: 'palm', fingR: 'palm' };
+    if (d <= 0) return tron(p, nam, f); return d < 0.5 ? tron(nam, bo, d * 2) : tron(bo, p, (d - 0.5) * 2);
+  },
+  'leo'(nv, u, a) { // leo bậc: a.tu [x,z,y], a.den [x,z,y], a.bac (độ cao bậc), a.met 0..2 (mệt dần)
+    const D = (a.t1 ?? 3) - (a.t0 ?? 0); const x = clamp(u / D); const A = V(a.tu[0], a.tu[2] || 0, a.tu[1]), Bp = V(a.den[0], a.den[2] || 0, a.den[1]);
+    const p = HD.di(nv, u, { ...a, tu: [A.x, A.z], den: [Bp.x, Bp.z], em: 0.15, chuky: (a.chuky || 1.0) * (1 + 0.4 * (a.met || 0)) });
+    const h = a.bac || 0.2, y = lerp(A.y, Bp.y, x); p.pos.y = Math.floor(y / h) * h + h * sm((y / h) % 1);
+    p.spine[0] += 0.15 + 0.15 * (a.met || 0); p.head[0] -= 0.1; if ((a.met || 0) > 1) { p.handL = V(0.15, 0.55, 0.3); p.handR = V(-0.15, 0.55, 0.3); }
+    return p;
+  },
+  'bi-kep'(nv, u, a) { // bị kẹp nách bay: thân nghiêng về trước, chân buông, tay quơ
+    const p = coBan(a); p.rootX = 0.9; p.footL = null; p.footR = null; p.legRot = { left: [0.3 + 0.1 * Math.sin(u * 7), 0, 0.1], right: [0.5 + 0.1 * Math.sin(u * 7 + 1), 0, -0.1], leftK: 0.4, rightK: 0.5 };
+    p.handL = V(0.35, 1.0, 0.25 + 0.05 * Math.sin(u * 9)); p.handR = V(-0.35, 1.0, 0.25); p.head = [-0.5, 0, 0]; p.wind = V(0, 0.3, -2.5); return p;
   },
   'nhin-xa'(nv, u, a) { const p = coBan(a); tayPose(p, a.tay); p.head = [-0.15, 0, 0]; return p; },
 };
@@ -197,7 +219,7 @@ export function tuThe(nv, d, t, ctx) {
   // chớp mắt tự nhiên
   if (!ex.blink && !d.khong_chop) { const per = 3.1 + hash(nv.ma.length, 7) * 1.8; const ph = (t + hash(nv.ma.length, 9) * per) % per; if (ph < 0.15) ex.blink = Math.sin(Math.PI * ph / 0.15); }
   p.expr = ex;
-  if (d.gio_toc) p.wind = V3(d.gio_toc);
+  if (d.gio_toc) { const g = giaTri(d.gio_toc, t); if (g) p.wind = V3(g); }
   return p;
 }
 // giá trị theo mốc [[t, v], ...] (bậc thang)

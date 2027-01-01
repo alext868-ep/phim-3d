@@ -1,0 +1,116 @@
+{
+ "dai": 3.6,
+ "boicanh": "bai-khao-hach",
+ "gio": "sang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.0,
+      0.5
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      1.6,
+      1.4,
+      -0.4
+     ]
+    ],
+    [
+     0.8,
+     "nv:vh"
+    ]
+   ]
+  },
+  "vh": {
+   "ma": "vuong-hao",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.35,
+      0.85
+     ],
+     "huong": 60,
+     "p": {
+      "handL": [
+       0.25,
+       1.05,
+       0.25
+      ],
+      "fingL": "cam",
+      "handR": [
+       -0.05,
+       0.98,
+       0.15
+      ],
+      "fingR": "om",
+      "spine": [
+       0.1,
+       0,
+       -0.1
+      ]
+     },
+     "dao": {
+      "handR": [
+       0.02,
+       0,
+       0,
+       2
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.7,
+      "surprised": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.2,
+    1.35,
+    1.9
+   ],
+   "nhin": [
+    -1.15,
+    1.3,
+    0.65
+   ],
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vh",
+   "nv": "vh",
+   "at": 0.3,
+   "to": 0.85,
+   "text": "Đây là chỗ tiên nhân ở đấy… Vương Hạo này nói gì cũng phải được chọn!"
+  }
+ ],
+ "ma": "s36"
+}

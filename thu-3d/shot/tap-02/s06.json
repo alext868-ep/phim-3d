@@ -1,0 +1,56 @@
+{
+ "dai": 2.8,
+ "boicanh": "bai-khao-hach",
+ "gio": "sang",
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.5,
+    8
+   ],
+   "nhin": [
+    0,
+    1.5,
+    0
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0)"
+ },
+ "chu": [
+  {
+   "text": "TIÊN NGHỊCH",
+   "phu": "Tập 2: Tiên nhân",
+   "kieu": "tieu-de",
+   "tu": 0.2,
+   "den": 2.6
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "trong",
+    0.2,
+    0.6
+   ],
+   [
+    "chuong",
+    0.3,
+    0.3,
+    2.5
+   ],
+   [
+    "vo-ngua",
+    2.2,
+    0.3,
+    0.6
+   ]
+  ],
+  "nhac": "im"
+ },
+ "ma": "s06"
+}

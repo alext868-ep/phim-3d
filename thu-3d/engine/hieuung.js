@@ -73,6 +73,8 @@ export function doVat(ten) {
   else if (ten === 'tay-nai') { mesh(new THREE.SphereGeometry(0.16, 14, 10), toon(0x6a7a8a), g, [0, 0, 0], { scale: [1.2, 0.85, 0.9], outline: 0.008 }); mesh(new THREE.TorusGeometry(0.06, 0.015, 6, 12), toon(0x6a7a8a), g, [0, 0.14, 0]); }
   else if (ten === 'gay') { mesh(new THREE.CylinderGeometry(0.013, 0.016, 1.0, 8), toon(0x6a4a2a), g, [0, -0.45, 0], { outline: 0.003 }); }
   else if (ten === 'bua') { mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.26, 8), toon(0x8a6a40), g, [0, 0.1, 0]); box(g, 0.1, 0.05, 0.05, toon(0x4a4a4a), [0, 0.22, 0]); }
+  else if (ten === 'hop-ngoc') { mesh(new THREE.BoxGeometry(0.2, 0.09, 0.14), toon(0x3a9a78), g, [0, 0, 0], { outline: 0.005 }); mesh(new THREE.BoxGeometry(0.21, 0.02, 0.15), toon(0x2a7a5a), g, [0, 0.05, 0]); mesh(new THREE.CircleGeometry(0.03, 12), new THREE.MeshBasicMaterial({ color: 0xffd060 }), g, [0, 0.062, 0], { rot: [-Math.PI / 2, 0, 0] }); }
+  else if (ten === 'ngoc-boi') { mesh(new THREE.TorusGeometry(0.03, 0.012, 8, 16), toon(0x4ac8a0), g, [0, -0.05, 0.02]); }
   else if (ten === 'chen') { mesh(new THREE.CylinderGeometry(0.03, 0.022, 0.045, 12), toon(0xd8ccb4), g, [0, 0, 0], { outline: 0.003 }); }
   else if (ten === 'qua') { mesh(new THREE.BoxGeometry(0.25, 0.18, 0.18), toon(0xa83020), g, [0, 0, 0], { outline: 0.006 }); mesh(new THREE.BoxGeometry(0.26, 0.04, 0.19), toon(0xd8b040), g, [0, 0.0, 0]); }
   return g;
@@ -92,3 +94,45 @@ export function khoiDong(k, fnPos, o = {}) { // khói bốc từ điểm di đ�
     for (let i = 0; i < hist.length; i += 2) { const ph = i / 60; const p = hist[i].clone(); p.y += ph * 0.9; p.x += Math.sin(ph * 6 + t) * 0.04 * (1 + ph * 3); k.DUST.emit(p, 0.04 + ph * 0.25, [0.9, 0.9, 0.92], (o.a || 0.3) * (1 - ph)); }
   });
 }
+
+// ---------- tiên pháp (Tập 2+) ----------
+// kiếm quang giáng: vệt lam trắng từ trời a lao xuống b (tu -> den), chạm đất loé + vòng sóng + bụi sáng tan
+export function kiemQuang(k, o) {
+  const A = V3(o.a), B = V3(o.b), col = MAU[o.mau || 'lam'], col2 = MAU[(o.mau || 'lam') + '2'] || MAU.trang;
+  k.capNhat.push(t => {
+    if (t < o.tu || t > o.den + 1.4) return;
+    const u = clamp((t - o.tu) / (o.den - o.tu)); const head = A.clone().lerp(B, eIn(u));
+    if (t <= o.den) { for (let j = 0; j < 50; j++) { const q = A.clone().lerp(B, eIn(Math.max(0, u - j * 0.012))); const a = 1 - j / 50; k.FX.emit(q, (o.co || 0.6) * (0.5 + a), j < 4 ? MAU.trang : col, a); } k.FX.emit(head, (o.co || 0.6) * 4, col, 0.6); }
+    else { const d = t - o.den; k.FX.emit(B.clone().add(V(0, 0.9, 0)), 3 * (1 - d / 1.4) + 0.5, col2, Math.max(0, 0.9 - d)); // bụi sáng tan
+      for (let i = 0; i < 80; i++) { const an = hash(i, 3) * 6.28, r = (0.3 + hash(i, 4)) * d * 2.2; const y = 0.2 + hash(i, 5) * 1.8 + d * 0.5 * hash(i, 6); k.FX.emit(V(B.x + Math.cos(an) * r, y, B.z + Math.sin(an) * r), 0.06, hash(i, 7) > 0.5 ? col : col2, Math.max(0, 1 - d / 1.2)); }
+      for (let i = 0; i < 40; i++) { const an = hash(i, 8) * 6.28, r = 0.2 + d * 3.5 * (0.6 + hash(i, 9) * 0.4); k.DUST.emit(V(B.x + Math.cos(an) * r, 0.08 + hash(i, 10) * 0.2, B.z + Math.sin(an) * r), 0.3 + d * 0.4, [0.75, 0.72, 0.65], 0.35 * Math.max(0, 1 - d / 1.3)); } }
+  });
+}
+// trường hồng: người hoá vệt cầu vồng bay từ a lên b (tu -> den)
+export function truongHong(k, o) {
+  const A = V3(o.a), B = V3(o.b); const bay = [[1, 0.5, 0.5], [1, 0.8, 0.4], [1, 1, 0.6], [0.5, 1, 0.6], [0.5, 0.85, 1], [0.6, 0.6, 1], [0.9, 0.6, 1]];
+  k.capNhat.push(t => {
+    if (t < o.tu || t > o.den + 0.8) return; const u = clamp((t - o.tu) / (o.den - o.tu)); const fade = t > o.den ? 1 - (t - o.den) / 0.8 : 1;
+    for (let j = 0; j < 70; j++) { const uu = Math.max(0, eIn(u) - j * 0.01); const q = A.clone().lerp(B, uu); for (let c = 0; c < 3; c++) k.FX.emit(q.clone().add(V(0, (c - 1) * 0.12 * (1 - j / 70), 0)), (o.co || 0.5) * (1 - j / 90), bay[(j + c * 2) % 7], 0.6 * (1 - j / 70) * fade); }
+    if (t <= o.den) k.FX.emit(A.clone().lerp(B, eIn(u)), (o.co || 0.5) * 4, MAU.trang, 0.7);
+  });
+}
+// gió cuộn quanh điểm (tay áo cuốn người)
+export function cuonGio(k, o) {
+  const C = V3(o.tam); k.capNhat.push(t => { if (t < o.tu || t > o.den) return; const u = (t - o.tu) / (o.den - o.tu);
+    for (let i = 0; i < 160; i++) { const ph = hash(i, 1) * 6.28 + t * 9; const r = (o.r || 1.2) * (0.5 + 0.5 * hash(i, 2)); const y = hash(i, 3) * (o.cao || 1.8) + u * 1.5;
+      k.FX.emit(V(C.x + Math.cos(ph) * r, C.y + y, C.z + Math.sin(ph) * r), 0.07, [0.9, 0.95, 1], 0.6 * Math.sin(Math.PI * u)); } });
+}
+// loé linh căn ở lòng bàn tay trên đỉnh đầu: mau 'xam' (trượt) | 'vang' (đạt)
+export function loeDau(k, ctx, o) {
+  const col = o.mau === 'vang' ? [1, 0.82, 0.35] : [0.82, 0.84, 0.88];
+  k.capNhat.push(t => { if (t < o.tu || t > o.tu + (o.dai || 0.6) + 0.6) return; const nv = ctx.nv[o.nv]; if (!nv) return;
+    const h = nv.diem('dau'); h.y += 0.12 * nv.root.scale.x; const d = t - o.tu; const a = d < (o.dai || 0.6) ? Math.sin(Math.PI * Math.min(1, d / 0.2)) : Math.max(0, 1 - (d - (o.dai || 0.6)) / 0.5);
+    k.FX.emit(h, (o.mau === 'vang' ? 1.4 : 0.7) * a, col, 0.75 * a); k.FX.emit(h, 0.25, [1, 1, 1], 0.9 * a);
+    if (o.mau === 'vang') for (let i = 0; i < 40; i++) { const ph = ((d * 0.7 + hash(i, 1)) % 1); k.FX.emit(h.clone().add(V((hash(i, 2) - 0.5) * 0.5, ph * 1.2, (hash(i, 3) - 0.5) * 0.5)), 0.04, col, a * (1 - ph)); } });
+}
+// ánh bảy màu đập nhịp (đỉnh núi/đại điện)
+export function bayMau(k, o) { const P = V3(o.vi); const bay = [[1, 0.4, 0.4], [1, 0.7, 0.3], [1, 1, 0.5], [0.4, 1, 0.5], [0.4, 0.8, 1], [0.5, 0.5, 1], [0.9, 0.5, 1]];
+  k.capNhat.push(t => { for (let i = 0; i < 7; i++) { const a = 0.5 + 0.5 * Math.sin(t * 2.2 + i * 0.9); k.FX.emit(P.clone().add(V(Math.cos(i * 0.9 + t * 0.3) * (o.r || 3), Math.sin(i * 1.3) * (o.r || 3) * 0.4, Math.sin(i * 0.9 + t * 0.3) * (o.r || 3))), (o.co || 8) * (0.6 + 0.4 * a), bay[i], 0.35 * a); } k.FX.emit(P, (o.co || 8) * 1.6, [1, 0.95, 0.85], 0.35); }); }
+// loé vàng nhỏ tại điểm (ấn phong trên hộp)
+export function loeDiem(k, o) { const P = V3(o.vi); k.capNhat.push(t => { const d = t - o.tu; if (d < 0 || d > 0.8) return; const a = Math.sin(Math.PI * d / 0.8); k.FX.emit(P, (o.co || 0.4) * (1 + d), MAU[o.mau || 'vang'], a); }); }

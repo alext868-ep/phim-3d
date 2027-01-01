@@ -1,0 +1,99 @@
+{
+ "dai": 2.0,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.4,
+      1.4
+     ],
+     "huong": 80,
+     "tay": "cam"
+    }
+   ],
+   "cam": [
+    [
+     "tay-nai",
+     "leftHand",
+     {
+      "pos": [
+       -0.02,
+       -0.08,
+       0.05
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tsh"
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.7
+   }
+  },
+  "tsh": {
+   "ma": "truong-su-huynh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      0.2
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "neutral": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.7
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau"
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.75)"
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "at": 0.3,
+   "nghi": true,
+   "text": "Đây là… tiên nhân?"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "tim",
+    0,
+    0.6,
+    2.0
+   ]
+  ]
+ },
+ "ma": "s20"
+}

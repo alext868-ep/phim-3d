@@ -1,0 +1,132 @@
+{
+ "dai": 3.2,
+ "boicanh": "bai-khao-hach",
+ "gio": "sang",
+ "nv": {
+  "tam": {
+   "ma": "tam-su-huynh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": -20,
+     "tay": "sau"
+    },
+    {
+     "hd": "tu-the",
+     "t0": 0.6,
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": -20,
+     "p": {
+      "handR": [
+       -0.05,
+       1.18,
+       0.32
+      ],
+      "handL": [
+       0.08,
+       1.15,
+       0.3
+      ],
+      "fingR": "cam",
+      "fingL": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hop-ngoc",
+     "rightHand",
+     {
+      "tu": 0.6,
+      "pos": [
+       -0.06,
+       0.02,
+       0.05
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vh"
+    ],
+    [
+     0.6,
+     [
+      0,
+      1.2,
+      -0.6
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0.6,
+     {
+      "surprised": 0.8
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.05,
+    1.32,
+    -0.62
+   ],
+   "tu": 1.4,
+   "co": 0.3
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tam",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.85
+   },
+   "nhin": {
+    "nv": "tam",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.15,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tam",
+   "nv": "tam",
+   "at": 0.9,
+   "text": "Ồ… linh chi ba trăm năm! Hộp này bị tu sĩ phong ấn — thảo nào cha ngươi không mở được."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "chuong-cao",
+    1.4,
+    0.25,
+    1.2
+   ]
+  ]
+ },
+ "ma": "s47"
+}

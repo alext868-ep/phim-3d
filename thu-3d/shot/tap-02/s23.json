@@ -1,0 +1,131 @@
+{
+ "dai": 3.4,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "nv": {
+  "tsh": {
+   "ma": "truong-su-huynh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      0.2
+     ],
+     "huong": 0,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "neutral": 1
+   },
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ]
+   ],
+   "gat": [
+    [
+     1.0,
+     0.12
+    ]
+   ],
+   "bieucam": [
+    [
+     0.4,
+     {
+      "happy": 0.2
+     }
+    ]
+   ]
+  },
+  "vt": {
+   "ma": "vuong-trac",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.2,
+      2.9
+     ],
+     "huong": 200,
+     "tay": "khoanh"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      1,
+      1.5,
+      8
+     ]
+    ],
+    [
+     0.9,
+     "nv:tsh"
+    ],
+    [
+     1.3,
+     [
+      3,
+      1.5,
+      6
+     ]
+    ]
+   ],
+   "gat": [
+    [
+     1.4,
+     -0.25
+    ]
+   ],
+   "cam": [
+    [
+     "ngoc-boi",
+     "hips"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.3,
+      "happy": 0.2
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tsh",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.0
+   },
+   "nhin": {
+    "nv": "tsh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.08,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsh",
+   "nv": "tsh",
+   "at": 0.5,
+   "text": "Vương sư đệ quả nhiên nhất biểu nhân tài, thảo nào Đạo Hư sư thúc để mắt."
+  }
+ ],
+ "ma": "s23"
+}

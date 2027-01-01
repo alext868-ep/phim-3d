@@ -1,0 +1,138 @@
+{
+ "dai": 3.6,
+ "boicanh": "bai-khao-hach",
+ "gio": "sang",
+ "nv": {
+  "tam": {
+   "ma": "tam-su-huynh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": -35,
+     "tay": "sau"
+    },
+    {
+     "hd": "tu-the",
+     "t0": 0.05,
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": -35,
+     "tay": "sau",
+     "dat_tay": "ts",
+     "nang": 0.2
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ts"
+    ]
+   ],
+   "bieucam": [
+    [
+     0.8,
+     {
+      "happy": 0.5
+     }
+    ]
+   ]
+  },
+  "ts": {
+   "ma": "vuong-trac",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.38,
+      -0.48
+     ],
+     "huong": 150,
+     "tay": "chap"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tam"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.3,
+      "surprised": 0.3
+     }
+    ],
+    [
+     1.0,
+     {
+      "happy": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "loe-dau",
+   "nv": "ts",
+   "tu": 0.35,
+   "dai": 0.9,
+   "mau": "vang"
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.9,
+    1.5,
+    3.0
+   ],
+   "nhin": [
+    -0.25,
+    1.35,
+    -0.6
+   ],
+   "fov": 36
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tam",
+   "nv": "tam",
+   "at": 1.0,
+   "text": "Ngươi tên gì?"
+  },
+  {
+   "vai": "vt",
+   "nv": "ts",
+   "at": 1.8,
+   "text": "Bẩm thượng tiên, tiểu tử Vương Trác."
+  },
+  {
+   "vai": "tam",
+   "nv": "tam",
+   "at": 3.2,
+   "text": "À, ngươi là Vương Trác mà Đạo Hư sư thúc nhắc tới. Sang phải."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "chuong-cao",
+    0.35,
+    0.35,
+    2
+   ]
+  ]
+ },
+ "ma": "s40"
+}

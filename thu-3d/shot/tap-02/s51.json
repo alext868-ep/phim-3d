@@ -1,0 +1,123 @@
+{
+ "dai": 3.4,
+ "boicanh": "bai-khao-hach",
+ "gio": "sang",
+ "nv": {
+  "tam": {
+   "ma": "tam-su-huynh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": -35,
+     "tay": "sau"
+    },
+    {
+     "hd": "tu-the",
+     "t0": 0.05,
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": -35,
+     "tay": "sau",
+     "dat_tay": "ts",
+     "nang": 0.2
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ts"
+    ]
+   ]
+  },
+  "ts": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.38,
+      -0.48
+     ],
+     "huong": 150,
+     "tay": "nam-tay"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tam"
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     0.9,
+     {
+      "surprised": 0.9
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "loe-dau",
+   "nv": "ts",
+   "tu": 0.5,
+   "dai": 0.45,
+   "mau": "xam"
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.1,
+    1.95,
+    0.2
+   ],
+   "nhin": [
+    -0.38,
+    1.2,
+    -0.48
+   ],
+   "fov": 36
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.55)"
+ },
+ "thoai": [
+  {
+   "vai": "tam",
+   "nv": "tam",
+   "at": 1.0,
+   "text": "Không hợp lệ!",
+   "vong": true
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "huyen-ao",
+    0.5,
+    0.2,
+    0.6
+   ],
+   [
+    "chuong-cao",
+    1.6,
+    0.25,
+    2.0
+   ]
+  ],
+  "nhac": "im"
+ },
+ "ma": "s51"
+}

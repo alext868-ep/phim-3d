@@ -1,0 +1,60 @@
+{
+ "dai": 3.0,
+ "boicanh": "bai-khao-hach",
+ "gio": "sang",
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    12.5,
+    0.8,
+    -9
+   ],
+   "nhin": [
+    30,
+    30,
+    -60
+   ],
+   "fov": 44,
+   "den": {
+    "vi": [
+     13.8,
+     1.6,
+     -11.2
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.5
+ },
+ "chu": [
+  {
+   "text": "Tập sau: Vô tình",
+   "kieu": "nho",
+   "y": 0.82,
+   "tu": 0.8,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "at": 0.3,
+   "text": "Ba ngày… một bậc thang không có điểm cuối."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "chuong",
+    0.2,
+    0.3,
+    3
+   ]
+  ],
+  "nhac": "huyen",
+  "nhac_to": 0.45
+ },
+ "ma": "s57"
+}

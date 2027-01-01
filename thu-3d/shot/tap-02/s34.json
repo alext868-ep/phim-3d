@@ -1,0 +1,161 @@
+{
+ "dai": 3.6,
+ "boicanh": "bai-khao-hach",
+ "gio": "sang",
+ "nv": {
+  "tam": {
+   "ma": "tam-su-huynh",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       14,
+       2.5,
+       -14
+      ],
+      [
+       1.0,
+       1.6,
+       0.0,
+       -0.4
+      ]
+     ],
+     "lech": -90
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      -0.4
+     ],
+     "huong": -80,
+     "tay": "sau",
+     "t0": 1.0
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tsh"
+    ],
+    [
+     2.0,
+     "nv:vt"
+    ]
+   ],
+   "bieucam": [
+    [
+     2.4,
+     {
+      "happy": 0.3
+     }
+    ]
+   ]
+  },
+  "tsh": {
+   "ma": "truong-su-huynh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -0.6
+     ],
+     "huong": 90,
+     "tay": "sau"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -0.6
+     ],
+     "huong": 90,
+     "tay": "chap",
+     "t0": 1.3
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tam"
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.0,
+      0.5
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vt": {
+   "ma": "vuong-trac",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.2,
+      0.2
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vh": {
+   "ma": "vuong-hao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      0.9
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.2,
+    1.4,
+    4.6
+   ],
+   "nhin": [
+    0.6,
+    1.2,
+    -0.4
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tam",
+   "nv": "tam",
+   "at": 1.2,
+   "text": "Trương sư đệ, ba đứa này là người Vương gia tiến cử?"
+  },
+  {
+   "vai": "tsh",
+   "nv": "tsh",
+   "at": 3.0,
+   "text": "Tam sư huynh, đúng là chúng."
+  }
+ ],
+ "ma": "s34"
+}

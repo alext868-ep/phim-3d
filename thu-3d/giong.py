@@ -15,6 +15,11 @@ VAI = {
     'ct': ('vi-VN-NamMinhNeural', '+10%', '-4Hz', '+10%'),   # chú Tư: sang sảng
     'bc': ('vi-VN-NamMinhNeural', '-12%', '-14Hz', '+0%'),   # bác Cả: kẻ cả
     'vt': ('vi-VN-NamMinhNeural', '-4%', '+6Hz', '+0%'),     # Vương Trác: kiêu
+    'vh': ('vi-VN-NamMinhNeural', '+14%', '+24Hz', '+0%'),   # Vương Hạo: nhanh, lanh lảnh
+    'tsh': ('vi-VN-NamMinhNeural', '-2%', '-4Hz', '+0%'),    # Trương sư huynh: lạnh, ngắn
+    'tam': ('vi-VN-NamMinhNeural', '-10%', '-10Hz', '+0%'),  # Tam sư huynh áo đen: vô cảm, đều
+    'nu': ('vi-VN-HoaiMyNeural', '-4%', '+2Hz', '+0%'),      # nữ đệ tử, lạnh
+    'gia': ('vi-VN-NamMinhNeural', '-14%', '-22Hz', '+0%'),  # trưởng lão già
     'dl1': ('vi-VN-HoaiMyNeural', '+10%', '+6Hz', '+0%'),    # dân làng nữ
     'dl2': ('vi-VN-NamMinhNeural', '-2%', '-8Hz', '-20%'),   # dân làng nam, xì xào
 }

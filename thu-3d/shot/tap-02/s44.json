@@ -1,0 +1,149 @@
+{
+ "dai": 3.4,
+ "boicanh": "bai-khao-hach",
+ "gio": "sang",
+ "nv": {
+  "tam": {
+   "ma": "tam-su-huynh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": -20,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vh"
+    ]
+   ],
+   "bieucam": [
+    [
+     2.6,
+     {
+      "happy": 0.9,
+      "aa": 0.4
+     }
+    ]
+   ]
+  },
+  "vh": {
+   "ma": "vuong-hao",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -1.6,
+      -4.5
+     ],
+     "den": [
+      -0.5,
+      -0.3
+     ],
+     "t0": 0,
+     "t1": 0.7,
+     "chuky": 0.5
+    },
+    {
+     "hd": "quy",
+     "t0": 0.7,
+     "vi": [
+      -0.5,
+      -0.3
+     ],
+     "huong": 160,
+     "quy": 0.3,
+     "lay": 0.4,
+     "giu": 0.15
+    },
+    {
+     "hd": "quy",
+     "t0": 1.55,
+     "vi": [
+      -0.5,
+      -0.3
+     ],
+     "huong": 160,
+     "quy": 0.01,
+     "lay": 0.0,
+     "giu": 0.15,
+     "cat": true
+    },
+    {
+     "hd": "quy",
+     "t0": 2.25,
+     "vi": [
+      -0.5,
+      -0.3
+     ],
+     "huong": 160,
+     "quy": 0.01,
+     "cat": true
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tam"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.9
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    1.0,
+    2.6
+   ],
+   "nhin": [
+    -0.3,
+    0.8,
+    -0.6
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vh",
+   "nv": "vh",
+   "at": 0.8,
+   "text": "Thượng tiên tiên phúc vĩnh hưởng, thọ tỷ thiên tề! Tiểu tử Vương Hạo… ngài thử bao nhiêu người mệt lắm rồi, hay ngài nghỉ chút đã? Tiểu tử không vội đâu!"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "cop",
+    1.1,
+    0.3
+   ],
+   [
+    "cop",
+    1.85,
+    0.3
+   ],
+   [
+    "cop",
+    2.55,
+    0.3
+   ]
+  ]
+ },
+ "ma": "s44"
+}

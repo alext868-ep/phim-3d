@@ -1,0 +1,96 @@
+{
+ "dai": 2.0,
+ "boicanh": "bai-khao-hach",
+ "gio": "sang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.0,
+      0.5
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      38,
+      75,
+      -70
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8,
+    "aa": 0.4
+   }
+  },
+  "vt": {
+   "ma": "vuong-trac",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.2,
+      0.0
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      38,
+      60,
+      -70
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.5
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "bay-mau",
+   "vi": [
+    38,
+    75,
+    -70
+   ],
+   "r": 4,
+   "co": 14
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 10,
+    "xa": 0.9
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0.2,
+     0,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "ma": "s33"
+}

@@ -1,0 +1,115 @@
+{
+ "dai": 2.4,
+ "boicanh": "nha-vuong",
+ "gio": "dem",
+ "bc": {
+  "denLong": true
+ },
+ "hu": [
+  {
+   "loai": "xe-ngua",
+   "ten": "xe",
+   "duong": [
+    [
+     0,
+     10.6,
+     0.8,
+     0
+    ],
+    [
+     10,
+     10.6,
+     0.8,
+     0
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "ct": {
+   "ma": "chu-tu",
+   "theo": "xe",
+   "hd": [
+    {
+     "hd": "cuoi-lon",
+     "vi": [
+      0,
+      1.0
+     ],
+     "cao": 0.56,
+     "huong": 180
+    },
+    {
+     "hd": "tu-the",
+     "t0": 1.2,
+     "vi": [
+      0,
+      1.0
+     ],
+     "cao": 0.56,
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.5,
+       1.3,
+       0.3
+      ],
+      "fingR": "sword",
+      "elbowR": [
+       -0.6,
+       -0.4,
+       0
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ],
+    [
+     1.2,
+     [
+      8,
+      1.5,
+      1.5
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    12.6,
+    1.6,
+    2.4
+   ],
+   "nhin": {
+    "nv": "ct",
+    "bo": "nguc"
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ct",
+   "nv": "ct",
+   "at": 0.3,
+   "text": "Thôi, nghĩ nhiều làm gì! Tới nhà chú rồi, ngủ đi, sáng mai chú đưa vào đại trạch."
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "ngua-hi",
+    0.2,
+    0.15
+   ]
+  ]
+ },
+ "ma": "s09"
+}

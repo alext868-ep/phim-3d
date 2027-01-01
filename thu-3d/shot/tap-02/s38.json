@@ -1,0 +1,87 @@
+{
+ "dai": 3.8,
+ "boicanh": "bai-khao-hach",
+ "gio": "sang",
+ "nv": {
+  "tam": {
+   "ma": "tam-su-huynh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "neutral": 1
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.3,
+      -7.2
+     ],
+     "huong": 0,
+     "tay": "nam-tay"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tam"
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -0.5,
+    -8.5
+   ],
+   "n": 26,
+   "r": 3.2,
+   "dx": 1.4,
+   "dz": 0.7,
+   "huong": 180
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.6,
+    0.9,
+    1.6
+   ],
+   "nhin": [
+    -0.3,
+    1.5,
+    -7
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tam",
+   "nv": "tam",
+   "at": 0.2,
+   "text": "Trong các ngươi, chỉ rất ít kẻ được chọn làm đệ tử Hằng Nhạc. Tu tiên, trước hết xem thiên tư. Ta gọi ai, kẻ đó lên."
+  }
+ ],
+ "am": {
+  "nhac": "cang",
+  "nhac_to": 0.3
+ },
+ "ma": "s38"
+}
