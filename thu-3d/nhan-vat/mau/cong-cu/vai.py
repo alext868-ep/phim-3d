@@ -49,6 +49,11 @@ def hoavan(kind='cuon'):
             for k in range(5):
                 t=k*2*np.pi/5; d.ellipse([x0+44*np.cos(t)-32,y0+44*np.sin(t)-32,x0+44*np.cos(t)+32,y0+44*np.sin(t)+32],outline=255,width=10)
             d.ellipse([x0-15,y0-15,x0+15,y0+15],fill=255)
+    if kind=='ret':  # ret nghin chan uon luon (Huyen Dao Tong)
+        f=lambda x:256+95*np.sin(x/S*2*np.pi); X=np.arange(0,S+1,32); d.line([(x,f(x)) for x in range(-16,S+17,8)],fill=255,width=20,joint='curve')
+        for x in X:
+            t=np.array([1,95*2*np.pi/S*np.cos(x/S*2*np.pi)]); t/=np.linalg.norm(t); n=np.array([-t[1],t[0]]); c=np.array([x,f(x)]); d.ellipse([*(c-17),*(c+17)],fill=255)
+            for g in(-1,1): d.line([tuple(c),tuple(c+g*n*40-t*8),tuple(c+g*n*62-t*26)],fill=255,width=8)
     return np.asarray(i.resize((128,128),Image.LANCZOS))/255.
 def lat(kind,u,v,s=1.):  # lay mau hoa van theo toa do (u,v)
     t=hoavan(kind); return t[(v/s).astype(int)%128,(u/s).astype(int)%128]

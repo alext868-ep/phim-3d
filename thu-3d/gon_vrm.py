@@ -4,7 +4,7 @@ import sys, json, struct, io, hashlib, numpy as np
 from PIL import Image
 T = {5126: 'f4', 5123: 'u2', 5125: 'u4', 5121: 'u1'}; K = {'SCALAR': 1, 'VEC2': 2, 'VEC3': 3, 'VEC4': 4, 'MAT4': 16}
 COT = dict(thuong=(0.085, 0.085), bao=(0.09, 0.115))  # bán kính tay áo (m) ở khuỷu, ở cổ tay
-BAO = 'truong-su-huynh-ao-den ton-dai-tru bac-ca cam-bao-lao ly-truong-lao ma-truong-lao tam-to tam-su-huynh trung-nien-mat-lanh trung-nien-mat-vang truong-su-huynh thanh-nien-kiem-linh-cac'.split()
+BAO = 'truong-su-huynh-ao-den ton-dai-tru chuong-mon au-duong tan-co-loi dao-hu tong-su-thuc truong-cuong bac-ca cam-bao-lao ly-truong-lao ma-truong-lao tam-to tam-su-huynh trung-nien-mat-lanh trung-nien-mat-vang truong-su-huynh thanh-nien-kiem-linh-cac'.split()
 def gon(f):
     d = open(f, 'rb').read(); n = struct.unpack('<I', d[12:16])[0]; J = json.loads(d[20:20 + n]); B = d[28 + n:]
     if J['asset'].get('extras', {}).get('gon'): return print(f, 'đã gọn, bỏ qua')
