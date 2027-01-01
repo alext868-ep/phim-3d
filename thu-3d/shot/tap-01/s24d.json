@@ -176,5 +176,16 @@
   "nhac": "lang",
   "nhac_to": 0.35
  },
- "ma": "s24d"
+ "ma": "s24d",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ }
 }

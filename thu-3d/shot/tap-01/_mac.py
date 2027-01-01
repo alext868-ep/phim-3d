@@ -19,3 +19,6 @@ def mac(S):
     s['s14']['quan_chung'] = 16  # tiệc họ hàng kéo đến mà bàn trống trơn
     # --- vòng 3 (engine lượt 6) ---
     s['s10b']['dienanh'] = dict(phoi=0.72, vet=0, bloom=dict(manh=0.2), suong=dict(dac=0.004, max=0.25))  # biển mây chiều cháy vàng, người cưỡi kiếm chìm trong sương
+    # buổi sáng nắng: cùng cách chỉnh màu dịu với tập 14–17 (mặt không cháy, bóng không đen kịt)
+    for x in S:
+        if x.get('gio') == 'sang' and x.get('boicanh') in ('nha-vuong', 'duong-lang') and not x.get('dienanh'): x['dienanh'] = dict(tm='agx', tp=1.17, bh=1.35, fill=1.25, mat_max=0.72, den=0.018, bloom=dict(manh=0.25))
