@@ -170,6 +170,7 @@ Mô tả: `truyen/tom-tat-chuong-51-70.md`. (Bản Khởi Điểm hiện hành g
 - Tập 27 (không cần nhân vật mới): phim-3d lo **chén trà sứ trắng**, **bàn đá tròn + ghế đá** trong vườn Tôn (B34), **bàn tay dẫn lực khổng lồ** chụp từ trời giữ người, **chỉ bạc bò dưới da**, biến thể **Thiên Nghịch châu không chữ, hình lá mờ lục**.
 - Tập 28 cần: **phac-nam-tu**, **luu-van-cu**, **lao-phu-nhan-ket-dan** (đã ghi ở trên — làm trước các mục khác) + **10 Trúc Cơ trưởng lão** = mẫu `cam-bao-lao` nhân bản đổi màu râu/ áo. Phim-3d lo: Thiên Nghịch châu **có dây đeo cổ**, núi đen xoay tít, màn sáng bát úp trùm hai đỉnh, đan khí, nguyên anh chi khí, bạch ngọc vỡ.
 - Tập 29 cần: **vuong-hao-mat-tu-vi** (đã ghi ở trên) + các nhân vật có sẵn. Phim-3d lo: **hồ lô đỏ tía** của Phác Nam Tử, lửa đỏ sẫm bọc núi, vết nứt mạng nhện, đỉnh núi lún + cầu đá gãy, trận vỡ như gương, một gia đình dân làng nấp trong nhà (1 mẫu).
+- Tập 30 cần: nhân vật có sẵn (VH mất tu vi đã ghi). Phim-3d lo: **B55 tam hợp viện nhà VL** (xem boi-canh-c11-50.md), làng nhìn từ trên cao, VL tự bay hoá trường hồng.
 
 ## Ghi chú từ phim-3d (01/01/2027)
 - [x] (Mac đã xuất lại, giấy phép mới: thương mại doanh nghiệp + cho sửa/phân phối lại + ai cũng dùng được) vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.

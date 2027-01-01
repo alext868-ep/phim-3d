@@ -71,3 +71,4 @@ Nối tiếp `kich-ban/boi-canh-c1-10.md` (B01–B29 giữ mã). Mã mới từ 
 | B44 (thêm) | khe núi sâu ngoài Hằng Nhạc (ném xác Tôn) | như B44, mép vực bên phải | chạng vạng tím, sương | 27 |
 | B54 | bầu trời Hằng Nhạc rộng (kiếp nạn) | toàn cảnh **Hằng Nhạc phong + Thương Tùng phong + cầu đá vòm** từ trên cao; núi đen khổng lồ treo trên; **màn sáng bát úp** trùm hai đỉnh | sáng trong → mây xám chì → tối như nhật thực | 28, 29 |
 | B52 (thêm 2) | Thương Tùng phong **sau khi trận vỡ** | đỉnh lún mấy chục trượng, tùng cổ thụ nghiêng đổ, **cầu đá gãy giữa** (hai mố cầu trơ trọi), mảnh bạch ngọc vỡ rải đài | trời xám | 29, 30 |
+| B55 | **tam hợp viện nhà VL** (sau 5 năm) | thay B03/B05: ba dãy nhà ngói mới quanh sân vuông, cổng gỗ có **chữ Phúc lớn** đỏ, góc sân xưởng mộc (bàn bào, phôi gỗ, tượng gỗ dở của học trò), bếp có ống khói; trong nhà chính: bàn ăn lớn | mờ sáng → ngày → khuya đèn dầu | 30, 31 |

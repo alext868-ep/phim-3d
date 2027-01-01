@@ -201,3 +201,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 27: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-27.md, chương 52–61 rút gọn "Chén trà")
 - Tập 28: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-28.md, chương 62 "Kiếp tới")
 - Tập 29: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-29.md, chương 63 "Cường thế")
+- Tập 30: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-30.md, chương 64–70 rút gọn phần 1 "Ba ngả đường")
