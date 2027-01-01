@@ -135,5 +135,17 @@ Mô tả chi tiết: `kich-ban/nhan-vat-c11-50.md`. Sắp theo thứ tự xuất
 - [x] de-tu-huyen-dao — (Tập 20) đệ tử Huyền Đạo Tông quần chúng (1 nam + 1 nữ), **áo tím**, mặt ưa nhìn — máy chủ nhuộm/nhân bản — biến thể từ `nam-thuy-linh-can` / `lieu-mi` (đổi mặt) → **XONG 02/01/2027** (2 tệp: `de-tu-huyen-dao-nam.vrm`, `de-tu-huyen-dao-nu.vrm`)
 - Không làm bằng VRoid (phim-3d lo): **thiên túc ngô công** (rết nghìn chân dài ~100 trượng, đen tuyền, đạp mây đen), **rồng tím** hoá từ Tử Nhạc tiên kiếm, phi kiếm **Cự Phú** (tấm ván mạ vàng khảm kim cương), phi kiếm bảy màu của Tôn, tiểu kiếm bạc (giao dịch hội).
 
+### Lô chương 41–50 (Tập 21–25)
+- [ ] vuong-hao-20t — (Tập 22) **Vương Hạo ~20 tuổi** (đồng tử đan phòng 4 năm sau): cao hơn, mặt tròn gầy bớt, **mắt hơi thâm quầng, da tái lạ** (dấu hiệu công pháp quỷ dị hút tinh khí), áo cộc nâu + tạp dề — biến thể từ `vuong-hao-dong-tu` (tăng tuổi)
+- [ ] ly-son — (Tập 22) **Lý Sơn** (Huyền Đạo Tông) ~20 tuổi, **mặt vuông, mày rậm, trông rất chính khí** nhưng mắt láu lỉnh, miệng dẻo; áo tím Huyền Đạo Tông, túi trữ vật căng phồng, thắt lưng treo lủng lẳng đồ lặt vặt — biến thể từ `nam-thuy-linh-can` (đổi mặt vuông, mày rậm)
+- [ ] au-duong-su-muoi — (Tập 21) **Âu Dương sư muội** (Huyền Đạo Tông) ~17 tuổi, **yêu kiều mong manh "như nước"**, má trắng hồng, cười khúc khích, tóc búi hai bên dải lụa tím, áo tím — biến thể từ `lieu-mi` (đổi mặt + tóc)
+- [ ] trieu-long — (Tập 24) **Triệu Long** ~30, đệ tử đắc ý của Mã trưởng lão, Ngưng Khí tầng 6: **vóc vừa, mặt đen sạm, vạm vỡ như võ giả giang hồ**, ít nói, tóc búi gọn khăn đen, **áo đen nội môn** — từ mẫu `mau-nam-trung-nien`
+- [ ] hua-moc — (Tập 25) **Hứa Mộc** (Huyền Đạo Tông) ~25 tuổi, **trắng trẻo, mày thanh mắt tú**, ít lời; áo tím — khi cởi áo lộ **lá bùa vàng sẫm dán trước ngực** (đạo cụ rời) — biến thể từ `nam-thuy-linh-can` (đổi mặt)
+- [ ] lu-tung — (Tập 25) **Lữ Tung — ngũ sư huynh áo tím** ~40 tuổi (thiên tài trăm năm của Hằng Nhạc), mặt **rắn rỏi, mày kiếm, râu ngắn đen**, khí thế mạnh, **áo tím viền vàng** như Trương Cuồng — biến thể từ `truong-cuong` (đổi mặt, già hơn)
+- [ ] tu-y-hnp — (Tập 25) hạch tâm đệ tử áo tím thứ ba của Hằng Nhạc (đi cùng Lữ Tung, Trương Cuồng) ~35, **nữ**, mặt lạnh kiêu, tóc búi cao trâm tím, áo tím — từ mẫu `mau-nu-trung-nien` (trẻ lại)
+- [ ] tu-do-nam — (Tập 23) **Tư Đồ Nam** — hồn lão quái trong hạt châu (chỉ hiện trong **hồi ức / hình ảo** trong mộng cảnh): trông ~60, **ngạo nghễ cuồng dã**, mày rậm xếch, **mắt đỏ rực**, tóc râu đen điểm bạc **bù xù tung bay**, **áo bào đỏ thẫm thêu chim Chu Tước lửa** — từ mẫu `mau-nam-gia`. (Trong mộng cảnh dựng dạng **bóng mờ trong suốt** — máy chủ làm shader.)
+- Quần chúng Tập 21–25: đôi nam nữ nội môn (dùng de-tu-hnp + nu-de-tu), "họ Triệu" mua kiếm (de-tu-hnp đổi mặt) — **không cần tệp mới**.
+- Không làm bằng VRoid (phim-3d lo): Tý Ngọ kim tiền kiếm (xâu tiền đồng ánh lam), phích lịch đạn (quả cầu đen), tín vật Hợp Hoan Tông, **đoá sen kiếm khí**, **thuỷ mạc**, **bàn tay tử mang**, 6 quả cầu vàng, **huyết long + lá bùa linh bảo**, **trường hồng đen** bẻ kiếm, tám khối bạch ngọc.
+
 ## Ghi chú từ phim-3d (01/01/2027)
 - [x] (Mac đã xuất lại, giấy phép mới: thương mại doanh nghiệp + cho sửa/phân phối lại + ai cũng dùng được) vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.
