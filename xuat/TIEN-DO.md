@@ -31,3 +31,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 
 ## Mac
 (Mac ghi 1 dòng mỗi tập render xong ở đây.)
+- tap-04: xong 01/01/2027 20:56, 6'04", 58MB, 1080p. Đã gồm 7 shot rà soát.
