@@ -1,0 +1,69 @@
+{
+ "dai": 3.6,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "soi-khi",
+   "nv": "vl",
+   "tu": 0,
+   "soi": 99,
+   "den": 3.6
+  },
+  {
+   "loai": "tho-nap",
+   "nv": "vl",
+   "tu": 0,
+   "den": 3.6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 35,
+    "xa": 1.4,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Một năm trong mộng cảnh — linh khí gấp mấy lần trước. Tầng một đã tới cực hạn.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s33"
+}

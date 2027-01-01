@@ -1,0 +1,86 @@
+{
+ "dai": 3.0,
+ "boicanh": "hnp-khu",
+ "gio": "may-xam",
+ "bc": {
+  "chum": false,
+  "nhaNam": false,
+  "tuyet": true
+ },
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.6
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.3,
+      -1.95
+     ],
+     "huong": 0,
+     "tay": "sau",
+     "cao": 0.25
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -5.3,
+      -1.95
+     ],
+     "huong": 0,
+     "tay": "sau",
+     "t0": 1.6,
+     "cao": 0.25,
+     "p": {
+      "head": [
+       0,
+       0.3,
+       0.1
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Tỉ thí nội môn… ta không đi. Có thời gian đó, vào mộng cảnh tu luyện còn hơn.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s42"
+}

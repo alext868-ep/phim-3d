@@ -1,0 +1,120 @@
+{
+ "dai": 5.6,
+ "boicanh": "phong-luu",
+ "gio": "chieu",
+ "bc": {
+  "cuaMo": false
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    0.15,
+    0.79,
+    -1.4
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    0.55,
+    0.79,
+    -1.35
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    1.6,
+    0,
+    -1.6
+   ],
+   "co": 0.5
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    0.15,
+    0.82,
+    -1.4
+   ],
+   "tu": 0
+  }
+ ],
+ "nv": {
+  "vh": {
+   "ma": "vuong-hao-ao-da",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.55,
+      0.45,
+      -0.75
+     ],
+     "huong": 200,
+     "tay": "dui",
+     "p": {
+      "spine": [
+       0.15,
+       0,
+       0.12
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.5,
+    "surprised": 0.2
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.2,
+      0.45,
+      -0.75
+     ],
+     "huong": 180,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vh"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "kieu": "can",
+   "nv": "vh",
+   "doi": "vl"
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vh",
+   "text": "Liên quan chứ! Anh ít giao du nên không biết — mỗi năm, một tháng trước tỉ thí, nội môn lén tổ chức một giao dịch hội nhỏ. Ai có bảo bối thì mang ra đổi. Nghe mấy người cũ nói — ở đó thứ gì cũng có: phi kiếm, pháp bảo, đan dược…",
+   "to": 0.8,
+   "at": 0.2,
+   "nv": "vh"
+  }
+ ],
+ "ma": "s09"
+}

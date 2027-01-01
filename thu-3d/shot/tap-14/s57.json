@@ -3,7 +3,8 @@
  "boicanh": "hnp-khu",
  "gio": "trua",
  "bc": {
-  "chum": false
+  "chum": false,
+  "nhaNam": false
  },
  "hu": [
   {
@@ -253,13 +254,13 @@
  ],
  "thoai": [
   {
-   "vai": "dl2",
+   "vai": "kd2",
    "text": "Hồi đó chúng đệ mắt chó mù, người tha cho chúng đệ đi! Đệ… đệ dập đầu cho người!",
    "at": 0.2,
    "nv": "k2"
   },
   {
-   "vai": "dl1",
+   "vai": "kd3",
    "text": "Vương sư huynh, bọn họ nói xấu người chứ đệ chưa từng! Đệ còn bênh người nữa!",
    "nv": "k3"
   }

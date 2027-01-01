@@ -1,0 +1,151 @@
+{
+ "dai": 3.6,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "bc": {
+  "chum": false,
+  "nhaNam": false
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -8,
+    4.5
+   ],
+   "n": 40,
+   "r": 3.2,
+   "dx": 1.5,
+   "dz": 0.9,
+   "huong": 180
+  }
+ ],
+ "nv": {
+  "tn3": {
+   "ma": "truong-ho",
+   "mau": [
+    0.44,
+    0.4,
+    0.36
+   ],
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -6.6,
+      1.2
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.1,
+       1.2,
+       0.5
+      ],
+      "fingR": "chi",
+      "handL": [
+       0.2,
+       1.0,
+       0.3
+      ],
+      "fingL": "fist"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tn2"
+    ],
+    [
+     2.2,
+     [
+      -5.0,
+      1.2,
+      -2.05
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.9
+   }
+  },
+  "tn2": {
+   "ma": "truong-ho",
+   "mau": [
+    0.5,
+    0.42,
+    0.34
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.9,
+      1.3
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tn3"
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.7
+   }
+  }
+ },
+ "quan_chung": 12,
+ "quan_chung_mau": [
+  [
+   0.52,
+   0.5,
+   0.46
+  ],
+  [
+   0.6,
+   0.56,
+   0.5
+  ],
+  [
+   0.45,
+   0.46,
+   0.48
+  ],
+  [
+   0.58,
+   0.52,
+   0.44
+  ]
+ ],
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "tn3",
+   "tn2"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "chu": [
+  {
+   "text": "Triệu Tiểu Nhị · Triệu Tiểu Tam — hai anh em",
+   "kieu": "goc",
+   "tu": 0.4,
+   "den": 3.4
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "kd2",
+   "text": "Triệu Tiểu Nhị! Hồi đó chửi hăng nhất là mày! Vương sư huynh, người đừng nghe hắn — hắn chửi khó nghe hơn ai hết!",
+   "to": 1.1,
+   "at": 0.2,
+   "nv": "tn3"
+  }
+ ],
+ "ma": "s03"
+}

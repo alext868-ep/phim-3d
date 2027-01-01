@@ -1,0 +1,159 @@
+{
+ "dai": 4.0,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "bc": {
+  "chum": false,
+  "nhaNam": false
+ },
+ "nv": {
+  "e": {
+   "ma": "truong-ho",
+   "mau": [
+    0.6,
+    0.56,
+    0.5
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.6,
+      1.0
+     ],
+     "huong": 160,
+     "tay": "buong"
+    },
+    {
+     "hd": "nga",
+     "t0": 2.6,
+     "vi": [
+      -6.6,
+      1.0
+     ],
+     "huong": 160,
+     "day": 99
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -5.0,
+      1.2,
+      -2.05
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0.5,
+     {
+      "surprised": 0.8
+     }
+    ],
+    [
+     2.2,
+     {
+      "blink": 1,
+      "aa": 0.6
+     }
+    ]
+   ]
+  },
+  "f": {
+   "ma": "de-tu-hnp",
+   "mau": [
+    0.45,
+    0.46,
+    0.48
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -7.3,
+      1.3
+     ],
+     "huong": 120,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -7.2,
+      1.2
+     ],
+     "huong": 120,
+     "p": {
+      "spine": [
+       0.4,
+       0,
+       0
+      ],
+      "handR": [
+       -0.2,
+       0.8,
+       0.5
+      ],
+      "handL": [
+       0.2,
+       0.8,
+       0.5
+      ]
+     },
+     "t0": 2.8
+    }
+   ],
+   "bieucam": [
+    [
+     2.8,
+     {
+      "surprised": 1
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4.6,
+    1.4,
+    3.2
+   ],
+   "nhin": [
+    -6.8,
+    1.0,
+    1.0
+   ],
+   "fov": 42
+  }
+ ],
+ "hk": {
+  "va": [
+   [
+    3.0,
+    0.3
+   ]
+  ]
+ },
+ "am": {
+  "sfx": [
+   [
+    "cop",
+    3.0,
+    0.5
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Ngươi — hái thuốc, mỗi ngày năm trăm cân. Dám lấy cỏ dại lừa ta — đánh gãy chân, đuổi khỏi phái! Nghe rõ cả chưa — không phục, đi tìm trưởng lão!",
+   "at": 0.1
+  }
+ ],
+ "ma": "s17"
+}

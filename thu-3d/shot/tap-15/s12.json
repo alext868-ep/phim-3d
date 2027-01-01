@@ -1,0 +1,103 @@
+{
+ "dai": 3.4,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "bc": {
+  "chum": false,
+  "nhaNam": false
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    -5.0,
+    0.25,
+    -2.05
+   ],
+   "huong": 0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -5.0,
+      0.7,
+      -2.05
+     ],
+     "huong": 0,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.2,
+       1.05,
+       0.5
+      ],
+      "fingR": "chi"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.6
+   },
+   "nhin": [
+    [
+     0,
+     "nv:a"
+    ]
+   ]
+  },
+  "a": {
+   "ma": "truong-ho",
+   "mau": [
+    0.52,
+    0.5,
+    0.46
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.3,
+      0.9
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -5.0,
+      1.2,
+      -2.05
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "kieu": "ots",
+   "nv": "vl",
+   "doi": "a"
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Ngươi — gánh nước, mỗi ngày hai mươi chum! Không phục — đi tìm trưởng lão!",
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s12"
+}

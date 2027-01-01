@@ -1,0 +1,96 @@
+{
+ "dai": 4.0,
+ "boicanh": "duong-nui",
+ "gio": "dem",
+ "bc": {
+  "tuyet": true
+ },
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.8
+  }
+ ],
+ "nv": {
+  "vh": {
+   "ma": "vuong-hao-ao-da",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      3.0,
+      0.2
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.05,
+       1.0,
+       0.45
+      ],
+      "fingR": "cam",
+      "spine": [
+       0.1,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "dan-xanh",
+     "rightHand",
+     {
+      "pos": [
+       -0.04,
+       0.02,
+       0.03
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      0.2
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "vh",
+   "vl"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "vh",
+   "text": "Sắp tới rồi — hôm trước em có tới một lần, rẽ mấy khúc nữa là tới. Mình uống đan trước — đừng để ai nhận ra.",
+   "to": 0.7,
+   "at": 0.3,
+   "nv": "vh"
+  }
+ ],
+ "ma": "s34"
+}

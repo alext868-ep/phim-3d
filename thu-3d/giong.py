@@ -26,7 +26,9 @@ VAI = {
     'luu': ('vi-VN-NamMinhNeural', '+12%', '+4Hz', '+0%'),   # Lưu sư huynh 'Hoàng Thử Lang': âm dương quái khí
     'ton': ('vi-VN-NamMinhNeural', '+4%', '-20Hz', '+0%'),   # Tôn trưởng lão: già, gắt
     'by': ('vi-VN-NamMinhNeural', '+10%', '+0Hz', '-5%'),    # đệ tử áo trắng: lười, kiêu
-    'kd': ('vi-VN-NamMinhNeural', '+18%', '-4Hz', '-10%'),   # ký danh quần chúng
+    'kd': ('vi-VN-NamMinhNeural', '+18%', '-4Hz', '-10%'),
+    'kd2': ('vi-VN-NamMinhNeural', '+24%', '+2Hz', '-5%'), 'kd3': ('vi-VN-NamMinhNeural', '+10%', '-12Hz', '+5%'), 'nkd': ('vi-VN-HoaiMyNeural', '+4%', '+12Hz', '+0%'),
+    'tc': ('vi-VN-NamMinhNeural', '+0%', '-16Hz', '+0%'), 'bd': ('vi-VN-NamMinhNeural', '-6%', '-38Hz', '+0%'), 'bd2': ('vi-VN-NamMinhNeural', '+4%', '-30Hz', '+0%'), 'bd3': ('vi-VN-NamMinhNeural', '-2%', '-45Hz', '+0%'), 'bdvh': ('vi-VN-NamMinhNeural', '+18%', '-16Hz', '+0%'), 'bdvl': ('vi-VN-NamMinhNeural', '+4%', '-26Hz', '+0%'),  # giọng khàn méo sau hoá hình hoá thanh đan   # ký danh quần chúng
 }
 
 

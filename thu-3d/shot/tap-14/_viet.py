@@ -26,7 +26,7 @@ BANP = dict(loai='ban', vi=[0.5, 0, -0.5], w=1.0, d=0.6, h=0.72)
 MC = lambda **bc: dict(boicanh='mong-canh', gio='dem', bc=bc)
 HV = lambda gio='trua': dict(boicanh='hnp-khu', gio=gio)  # ngoài gian Hoả viện
 VL_CUA = [16.2, -1.95]; TSH_VI = [16.0, 0.3]
-TVX = lambda gio='trua', **k: dict(boicanh='hnp-khu', gio=gio, bc=dict(chum=False), **k)  # sân Tạp Vụ Xứ
+TVX = lambda gio='trua', **k: dict(boicanh='hnp-khu', gio=gio, bc=dict(chum=False, nhaNam=False), **k)  # sân Tạp Vụ Xứ
 GHE = dict(loai='ghe', vi=[-5.0, 0.25, -2.05], huong=0)
 VL_GHE = lambda **k: dict(ma=VL, hd=[ngoi([-5.0, 0.7, -2.05], 0, **k)])
 KD_MAU = [[0.52, 0.5, 0.46], [0.6, 0.56, 0.5], [0.45, 0.46, 0.48], [0.58, 0.52, 0.44]]
@@ -150,7 +150,7 @@ shot('s47', dai=3.0, **TVX(), hu=[DAM(60, tam=[-7, 3.5])], nv=KD3, **QC, may=[di
 KD_LOAN = dict(k1=dict(ma='truong-ho', mau=KD_MAU[0], hd=[tt([-7.0, 1.6], 170, handR=[-0.15, 1.7, 0.2], fingR='fist')], bieucam_co=dict(angry=1, aa=0.6)), k2=dict(ma='de-tu-hnp', mau=KD_MAU[1], hd=[tt([-6.2, 2.2], 190, handL=[0.15, 1.6, 0.25], fingL='fist')], bieucam_co=dict(angry=0.9)),
                k3=dict(ma='truong-ho', mau=KD_MAU[3], hd=[dung([-7.8, 2.4], 160, 'khoanh')], bieucam_co=dict(angry=0.7, happy=0.3)))
 shot('s48', dai=4.0, **TVX(), hu=[DAM(60, tam=[-7, 4.0])], nv=KD_LOAN, **QC, may=[dict(t=0, vi=[-5.6, 1.4, 4.4], nhin=[-7.0, 1.4, 1.8], fov=42)], am=dict(nen=[['dam-dong', 0.35]]),
-     thoai=[noi('kd', 'k1', 0.2, 'Anh em đừng nghe nó! Đi tìm trưởng lão đòi công đạo!', to=1.1), noi('dl2', 'k2', None, 'Phải! Đổi nội môn khác quản! Không đổi — quỳ mãi không dậy!', to=1.1), noi('dl1', 'k3', None, 'Cái đồ nhờ tự sát mới vào phái — mất mặt thật!')])
+     thoai=[noi('kd', 'k1', 0.2, 'Anh em đừng nghe nó! Đi tìm trưởng lão đòi công đạo!', to=1.1), noi('kd2', 'k2', None, 'Phải! Đổi nội môn khác quản! Không đổi — quỳ mãi không dậy!', to=1.1), noi('kd3', 'k3', None, 'Cái đồ nhờ tự sát mới vào phái — mất mặt thật!')])
 DI_RA = {f'd{i}': dict(ma=['truong-ho', 'de-tu-hnp', 'nu-ky-danh'][i % 3], mau=KD_MAU[i % 4], hd=[di([-8.5 + (i % 4) * 0.9, 1.0 + (i // 4) * 0.9], [4 + (i % 4) * 0.8, 0.6 + (i // 4) * 0.5], 0.2 * (i % 3), 4.0, chuky=0.55)]) for i in range(8)}
 shot('s49', dai=4.0, **TVX(), hu=[DAM(12, tam=[-6.5, 2.4], r=1.5)], nv=DI_RA, **QC, may=[dict(t=0, vi=[-7.5, 2.4, 6.5], nhin=[-2.0, 1.0, 0.5], fov=48)], am=dict(nen=[['dam-dong', 0.4]]))
 shot('s50', dai=3.6, **TVX(), hu=[GHE], nv=dict(vl=dict(ma=VL, hd=[ngoi([-5.0, 0.7, -2.05], 0, p=dict(spine=[-0.25, 0, 0], handL=[0.12, 1.62, -0.12], handR=[-0.12, 1.62, -0.12], fingL='palm', fingR='palm')), ngoi([-5.0, 0.7, -2.05], 0, t0=2.4, p=dict(spine=[-0.25, 0, 0], handL=[0.12, 1.62, -0.12], handR=[-0.35, 1.45, 0.3], fingR='palm'), dao=dict(handR=[0.06, 0, 0, 3]))],
@@ -172,7 +172,7 @@ KD_QUY = lambda t0: {**{k: {**v, 'hd': [v['hd'][0], dict(hd='quy', t0=t0 + i * 0
 shot('s56', dai=3.0, **TVX(), hu=[DAM(60, tam=[-7, 4.0], hd='quy', t0=0.8, lech=1.2)], nv=KD_QUY(0.2), **QC, may=[dict(t=0, vi=[-4.8, 1.5, 4.2], nhin=[-7.2, 0.9, 1.6], fov=44)],
      thoai=[noi('kd', 'k1', 0.5, 'Vương sư huynh, người đại nhân đại lượng, tha cho chúng đệ!', to=1.1)], am=dict(sfx=[['cop', 0.3, 0.4], ['cop', 0.6, 0.3], ['cop', 1.0, 0.3]]))
 shot('s57', dai=3.0, **TVX(), hu=[DAM(60, tam=[-7, 4.0], hd='quy')], nv=KD_QUY(-5), **QC, may=[dict(t=0, vi=[-6.0, 0.8, 3.6], nhin=[-7.2, 0.6, 1.5], fov=40)],
-     thoai=[noi('dl2', 'k2', 0.2, 'Hồi đó chúng đệ mắt chó mù, người tha cho chúng đệ đi! Đệ… đệ dập đầu cho người!'), noi('dl1', 'k3', None, 'Vương sư huynh, bọn họ nói xấu người chứ đệ chưa từng! Đệ còn bênh người nữa!')])
+     thoai=[noi('kd2', 'k2', 0.2, 'Hồi đó chúng đệ mắt chó mù, người tha cho chúng đệ đi! Đệ… đệ dập đầu cho người!'), noi('kd3', 'k3', None, 'Vương sư huynh, bọn họ nói xấu người chứ đệ chưa từng! Đệ còn bênh người nữa!')])
 shot('s58', dai=4.6, **TVX(), hu=[GHE, DAM(90, tam=[-6.5, 3.2], r=3.6, hd='quy')], nv=dict(vl=dict(ma=VL, hd=[dung([-5.3, -1.95], 0, 'sau', cao=0.25)], bieucam_co=dict(happy=0.5, angry=0.3, surprised=0.2))), **QC,
      may=[dict(t=0, vi=[-10.0, 2.6, 6.0], nhin=[-5.5, 1.0, -0.5], fov=46, den=dict(vi=[-10.8, 3.0, 6.8]))], chu=[dict(text='Tập sau: Hắc Tâm Vương', kieu='giua', tu=3.2, den=4.6)], hk=dict(fade_ra=0.5),
      am=dict(nen=[['dam-dong', 0.3]], nhac='lang', nhac_to=0.4))

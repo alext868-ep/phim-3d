@@ -1,0 +1,95 @@
+{
+ "dai": 4.0,
+ "boicanh": "chinh-vien",
+ "gio": "sang",
+ "hu": [
+  {
+   "loai": "co-phuon",
+   "vi": [
+    -4,
+    0,
+    -3.0
+   ],
+   "mau": 11545114
+  },
+  {
+   "loai": "co-phuon",
+   "vi": [
+    4,
+    0,
+    -3.0
+   ],
+   "mau": 11545114
+  },
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    0,
+    3.0
+   ],
+   "n": 40,
+   "r": 3,
+   "dx": 1.5,
+   "dz": 0.9,
+   "huong": 180
+  }
+ ],
+ "quan_chung": 12,
+ "quan_chung_mau": [
+  [
+   0.52,
+   0.5,
+   0.46
+  ],
+  [
+   0.6,
+   0.56,
+   0.5
+  ],
+  [
+   0.45,
+   0.46,
+   0.48
+  ],
+  [
+   0.58,
+   0.52,
+   0.44
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    8,
+    3.5,
+    9
+   ],
+   "nhin": [
+    0,
+    1,
+    -2
+   ],
+   "fov": 48
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.2)"
+ },
+ "chu": [
+  {
+   "text": "Mùa đông",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 4.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vào đông, cả phái lo chuẩn bị tỉ thí nội môn cuối năm. Năm nay lại đúng dịp đại tái ký danh mười năm một lần — ba người đứng đầu được làm đồng tử nội môn.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s41"
+}

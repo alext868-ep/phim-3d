@@ -1,0 +1,124 @@
+{
+ "dai": 4.0,
+ "boicanh": "hnp-khu",
+ "gio": "chang-vang",
+ "bc": {
+  "chum": false,
+  "nhaNam": false,
+  "tuyet": true
+ },
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.4
+  },
+  {
+   "loai": "chum",
+   "vi": [
+    -4.6,
+    0.25,
+    -2.5
+   ],
+   "co": 1.6
+  },
+  {
+   "loai": "to-linh-khi",
+   "nv": "vl",
+   "tu": 1.2,
+   "den": 3.0,
+   "tu_vung": [
+    -4.4,
+    -3.6,
+    -2.2,
+    -1.6
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -4.0,
+      -1.9
+     ],
+     "huong": -60,
+     "p": {
+      "handR": [
+       -0.02,
+       1.25,
+       0.17
+      ],
+      "fingR": "cam"
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -4.0,
+      -1.9
+     ],
+     "huong": -60,
+     "p": {},
+     "t0": 1.6
+    }
+   ],
+   "cam": [
+    [
+     "bat",
+     "rightHand",
+     {
+      "den": 1.6
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     1.6,
+     {
+      "blink": 1
+     }
+    ],
+    [
+     2.8,
+     {
+      "happy": 0.7
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 45,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Hơn nước suối nhiều… nhưng vẫn kém sương. Dùng được!",
+   "at": 2.8,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s26"
+}

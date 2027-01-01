@@ -1,0 +1,130 @@
+{
+ "dai": 3.6,
+ "boicanh": "hnp-khu",
+ "gio": "chieu",
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    4,
+    2.5
+   ],
+   "n": 40,
+   "r": 3.5,
+   "dx": 1.5,
+   "dz": 0.9,
+   "huong": 0
+  }
+ ],
+ "nv": {
+  "n1": {
+   "ma": "nu-ky-danh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.0,
+      1.0
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.7
+   }
+  },
+  "a": {
+   "ma": "truong-ho",
+   "mau": [
+    0.6,
+    0.56,
+    0.5
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.6,
+      1.5
+     ],
+     "huong": -120,
+     "tay": "buong",
+     "p": {
+      "handR": [
+       -0.1,
+       1.05,
+       0.45
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hoa-vang",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:n1"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.8
+   }
+  }
+ },
+ "quan_chung": 12,
+ "quan_chung_mau": [
+  [
+   0.52,
+   0.5,
+   0.46
+  ],
+  [
+   0.6,
+   0.56,
+   0.5
+  ],
+  [
+   0.45,
+   0.46,
+   0.48
+  ],
+  [
+   0.58,
+   0.52,
+   0.44
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    7.0,
+    1.7,
+    4.2
+   ],
+   "nhin": [
+    4.2,
+    1.2,
+    1.2
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.2)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ký danh nữ chưa tới một phần mười. Ít người, nên được cưng như trứng; có người còn dựa nhan sắc mà lọt vào mắt xanh của nội môn.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s08"
+}

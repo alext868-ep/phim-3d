@@ -1,0 +1,79 @@
+{
+ "dai": 3.6,
+ "boicanh": "hnp-khu",
+ "gio": "chang-vang",
+ "bc": {
+  "chum": false,
+  "nhaNam": false,
+  "tuyet": true
+ },
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.8
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.0,
+      -1.9
+     ],
+     "huong": 0,
+     "tay": "sau",
+     "cao": 0.25
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -6,
+      4,
+      6
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Từ khi lên tầng hai… linh tuyền yếu đi. Không nhiều, uống nhiều thì bù được — nhưng nếu càng lên cao… một ngày nào đó nó mất hẳn tác dụng?",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s18"
+}

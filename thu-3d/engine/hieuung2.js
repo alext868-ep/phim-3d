@@ -228,3 +228,55 @@ export function tuyet(k, ctx, o) {
       if (p.y < 0.02) continue; k.DUST.emit(p, 0.035 + hash(i, 5) * 0.03, [0.97, 0.98, 1], 0.9); }
     if (C) for (let i = 0; i < 40; i++) { const a = i / 40 * 6.283 + t * 0.4; k.DUST.emit(V(C.x + Math.cos(a) * R, 0.06 + Math.sin(t * 3 + i) * 0.03, C.z + Math.sin(a) * R), 0.12, [0.95, 0.96, 1], 0.5); } });
 }
+// ===== chương 31–32 =====
+// rồng tuyết: tuyết bốc lên từ mặt sân (vùng o.tu_vung [x0,x1,z0,z1]) cuộn thành dải rồng uốn lượn trên không rồi chui vào miệng chum o.vao: o {tu, den, tu_vung, vao, cao}
+export function rongTuyet(k, o) {
+  const vg = o.tu_vung || [-3, 3, -3, 3], B = V3(o.vao || [0, 1, 0]), H = o.cao ?? 3.2;
+  const duong = u => { const a = u * 7.5; const c = V((vg[0] + vg[1]) / 2, 0, (vg[2] + vg[3]) / 2); const p = V(c.x + Math.cos(a) * 2.6 * (1 - u * 0.6), 0.3 + Math.sin(u * Math.PI) * H, c.z + Math.sin(a) * 1.8 * (1 - u * 0.6)); return p.lerp(B, Math.pow(Math.max(0, u - 0.7) / 0.3, 2)); };
+  k.capNhat.push(t => { if (!trong(t, o)) return; const d = t - (o.tu ?? 0), dai = (o.den ?? (o.tu ?? 0) + 5) - (o.tu ?? 0); const dau = clamp(d / (dai * 0.85), 0, 1);
+    for (let i = 0; i < 260; i++) { const u = dau - (i / 260) * 0.45; if (u < 0) continue; const p = duong(u); const r = 0.35 * Math.sin(Math.PI * clamp(i / 260 + 0.05, 0, 1)) + 0.08; const a = i * 2.4 + t * 3;
+      p.add(V(Math.cos(a) * r, Math.sin(a * 1.3) * r, Math.sin(a) * r)); k.DUST.emit(p, 0.09 + r * 0.25, [0.95, 0.97, 1], 0.85); if (i % 5 === 0) k.FX.emit(p, 0.03, [0.9, 0.95, 1], 0.7); }
+    if (dau > 0.02) { const h = duong(dau); for (let i = 0; i < 20; i++) k.DUST.emit(h.clone().add(V((hash(i, 1) - 0.5) * 0.5, (hash(i, 2) - 0.5) * 0.35, (hash(i, 3) - 0.5) * 0.5)), 0.16, [0.98, 0.99, 1], 0.9); for (const s of [-1, 1]) k.FX.emit(h.clone().add(V(s * 0.15, 0.12, 0)), 0.05, [0.7, 0.85, 1], 0.9); }
+    for (let i = 0; i < 40; i++) { const ph = (t * 0.7 + hash(i, 4)) % 1; const x = lerp(vg[0], vg[1], hash(i, 5)), z = lerp(vg[2], vg[3], hash(i, 6)); k.DUST.emit(V(x, 0.05 + ph * 0.8, z), 0.12 + ph * 0.2, [0.95, 0.96, 1], 0.5 * (1 - ph)); } });
+}
+// quả cầu lửa cỡ nắm tay trên lòng bàn tay (o.nv, o.tay) từ o.tu; o.nem [t, x,y,z]: bay tới điểm rồi tắt: o {nv, tay, tu, den, nem}
+export function hoaCau(k, ctx, o) {
+  k.capNhat.push(t => { if (!trong(t, o)) return; const nv = ctx.nv[o.nv]; if (!nv) return; let P = nv.diem(o.tay || 'tayP').add(V(0, 0.08, 0)); const a = Math.min(1, (t - (o.tu ?? 0)) / 0.3);
+    if (o.nem && t >= o.nem[0]) { const u = clamp((t - o.nem[0]) / 0.5, 0, 1); P = P.lerp(V(o.nem[1], o.nem[2], o.nem[3]), u); P.y += Math.sin(Math.PI * u) * 0.3; if (u >= 1) return; }
+    for (let i = 0; i < 30; i++) { const ph = (t * 2 + hash(i, 1)) % 1; k.FX.emit(P.clone().add(V((hash(i, 2) - 0.5) * 0.08 * (1 - ph), ph * 0.14, (hash(i, 3) - 0.5) * 0.08 * (1 - ph))), (0.05 + 0.03 * (1 - ph)) * a, [1, 0.45 + 0.4 * (1 - ph), 0.12], 0.9 * (1 - ph)); }
+    k.FX.emit(P, 0.1 * a, [1, 0.9, 0.6], 1); k.FX.emit(P, 0.6 * a, [1, 0.5, 0.15], 0.35); });
+}
+// hơi nước bốc mù mịt (chum tuyết tan): o {vi, tu, den, r}
+export function hoiNuoc(k, o) {
+  const C = V3(o.vi); k.capNhat.push(t => { if (!trong(t, o)) return; const d = t - (o.tu ?? 0); const a = Math.min(1, d / 0.4) * (o.den ? Math.min(1, (o.den - t) / 0.8) : 1);
+    for (let i = 0; i < 50; i++) { const ph = (t * 0.45 + hash(i, 1)) % 1; k.DUST.emit(C.clone().add(V((hash(i, 2) - 0.5) * (o.r ?? 0.6) + Math.sin(t + i) * ph * 0.3, ph * 2.2, (hash(i, 3) - 0.5) * (o.r ?? 0.6))), 0.25 + ph * 0.8, [0.92, 0.94, 0.96], 0.42 * (1 - ph) * a); } });
+}
+// hoá hình hoá thanh đan: sương đen đặc bùng từ người (o.tu), nuốt trọn thành khối bóng đen hình người (ẩn mesh nhân vật sau khi sương dày): o {nv, tu, an (giây ẩn người, mặc định tu+0.9), tay (tay lộ ra khỏi sương từ giây này)}
+export function suongDen(k, ctx, o) {
+  k.capNhat.push(t => { const nv = ctx.nv[o.nv]; if (!nv) return; const d = t - (o.tu ?? 0); if (d < 0) return; const day = clamp(d / 0.9, 0, 1); const an = t >= (o.an ?? (o.tu ?? 0) + 0.9);
+    nv.vrm.scene.visible = !an; if (an && !nv._anTay && o.tay != null && t >= o.tay) { nv.vrm.scene.visible = true; nv.vrm.scene.traverse(m => { if (m.isMesh) m.visible = false; }); nv._anTay = true; }
+    for (let j = 0; j < BO_THAN.length; j++) { const A = xuong(nv, BO_THAN[j]); if (!A) continue; const n = j < 5 ? 16 : 9;
+      for (let i = 0; i < n; i++) { const ph = (t * 0.35 + hash(i, j)) % 1; const r = (0.06 + hash(i, j + 1) * 0.16) * (0.4 + day * 0.8) + (d < 1 ? (1 - day) * ph * 0.6 : 0); const a = hash(i, j + 2) * 6.283 + t * 0.6;
+        k.DUST.emit(A.clone().add(V(Math.cos(a) * r, (hash(i, j + 3) - 0.5) * 0.18 + ph * 0.08, Math.sin(a) * r)), 0.14 + day * 0.14, [0.03, 0.03, 0.04], 0.65 + day * 0.3); } }
+    for (const f of ['leftFoot', 'rightFoot']) { const F = xuong(nv, f); if (F) for (let i = 0; i < 5; i++) k.DUST.emit(F.clone().add(V((hash(i, 60) - 0.5) * 0.3, 0.05, (hash(i, 61) - 0.5) * 0.3)), 0.2, [0.04, 0.04, 0.05], 0.5 * day); } });
+}
+// ma trơi: đốm lửa xanh nhạt lơ lửng trôi chậm: o {vi: [[x,y,z],...]}
+export function maTroi(k, o) {
+  const P = (o.vi || []).map(V3); k.capNhat.push(t => { P.forEach((p, i) => { const q = p.clone().add(V(Math.sin(t * 0.5 + i) * 0.3, Math.sin(t * 0.8 + i * 2) * 0.2, Math.cos(t * 0.4 + i) * 0.3)); k.FX.emit(q, 0.12, [0.5, 0.9, 1], 0.8); k.FX.emit(q, 0.5, [0.3, 0.7, 1], 0.2);
+    for (let j = 0; j < 5; j++) { const ph = (t * 1.2 + hash(i, j)) % 1; k.FX.emit(q.clone().add(V(0, ph * 0.2, 0)), 0.06 * (1 - ph), [0.6, 0.95, 1], 0.6 * (1 - ph)); } }); });
+}
+// ngọc giản áp trán: chuỗi chữ sáng tràn vào đầu: o {nv, tu, den}
+export function ngocGian(k, ctx, o) {
+  k.capNhat.push(t => { if (!trong(t, o)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const H = nv.diem('dau'); const f = V(0, 0, 1).applyQuaternion(nv.root.getWorldQuaternion(new THREE.Quaternion())); const T = H.clone().addScaledVector(f, 0.12);
+    for (let i = 0; i < 60; i++) { const ph = (t * 0.9 + hash(i, 1)) % 1; const a = hash(i, 2) * 6.283; const r = 0.5 * (1 - ph); k.FX.emit(T.clone().add(V(Math.cos(a) * r, Math.sin(a) * r * 0.7 + 0.05, Math.sin(a * 2) * r * 0.3)), 0.025, [0.75, 1, 0.85], 0.8 * Math.sin(Math.PI * ph)); }
+    k.FX.emit(T, 0.2, [0.6, 1, 0.75], 0.6); });
+}
+// đám bóng đen (người đã uống hoá hình hoá thanh đan, không cần mô hình): khối sương đen hình người đứng yên, thở nhẹ; o.rung [t0,t1]: rung lên (cười khẩy); o.chom [t0,t1]: chồm tới + giơ tay
+export function damBong(k, o) {
+  const L = (o.vi || []).map(q => ({ x: q[0], z: q[1], h: q[2] ?? 1.7 }));
+  k.capNhat.push(t => { const rung = o.rung && t >= o.rung[0] && t <= o.rung[1]; const chom = o.chom && t >= o.chom[0] && t <= o.chom[1];
+    L.forEach((b, j) => { const s = b.h / 1.7; const dx = rung ? Math.sin(t * 22 + j) * 0.02 : 0; const lean = chom ? 0.12 * Math.sin(Math.PI * clamp((t - o.chom[0]) / 0.6, 0, 1)) : 0;
+      for (let i = 0; i < 34; i++) { const y = (i / 34) * 1.4 * s; const w = (y > 1.15 * s ? 0.1 : 0.22 - y * 0.05) * s; const a = hash(i, j) * 6.283 + t * 0.5; k.DUST.emit(V(b.x + dx + Math.cos(a) * w * 0.5 + lean * y, y + 0.12 + Math.sin(t * 1.3 + j) * 0.01, b.z + Math.sin(a) * w * 0.45), 0.55 * s, [0.03, 0.03, 0.04], 0.85); }
+      k.DUST.emit(V(b.x + dx + lean * 1.5, 1.55 * s, b.z), 0.42 * s, [0.02, 0.02, 0.03], 0.95); for (let i = 0; i < 6; i++) { const ph = (t * 0.4 + hash(i, j + 9)) % 1; k.DUST.emit(V(b.x + dx + (hash(i, j + 3) - 0.5) * 0.4, 0.3 + ph * 1.6 * s, b.z + (hash(i, j + 4) - 0.5) * 0.3), 0.5 * (1 - ph), [0.05, 0.05, 0.06], 0.4 * (1 - ph)); }
+      if (chom && j % 2 === 0) k.DUST.emit(V(b.x + 0.2 + lean * 2, 1.7 * s, b.z + 0.1), 0.12, [0.05, 0.05, 0.06], 0.8); }); });
+}

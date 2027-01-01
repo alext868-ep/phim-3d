@@ -1,0 +1,111 @@
+{
+ "dai": 4.0,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "bc": {
+  "chum": false,
+  "nhaNam": false
+ },
+ "nv": {
+  "n2": {
+   "ma": "nu-ky-danh",
+   "mau": [
+    0.7,
+    0.45,
+    0.55
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.1,
+      0.5
+     ],
+     "huong": 15,
+     "tay": "buong",
+     "p": {
+      "spine": [
+       0,
+       0,
+       0.12
+      ],
+      "head": [
+       0.1,
+       0,
+       -0.15
+      ],
+      "handL": [
+       0.2,
+       0.95,
+       0.1
+      ]
+     },
+     "dao": {
+      "spine": [
+       0,
+       0,
+       0.06,
+       1.2
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -5.0,
+      1.2,
+      -2.05
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0.5,
+     {
+      "happy": 0.8,
+      "blink": 1
+     }
+    ],
+    [
+     0.9,
+     {
+      "happy": 0.8
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "n2",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "n2",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "nkd",
+   "text": "Sư huynh… trước kia Lưu sư huynh đâu có bắt bọn muội làm việc nặng, chỉ cần tối tối tới hầu hạ một chút thôi. Tối nay muội rủ các chị em cùng tới nhé?",
+   "at": 0.3,
+   "nv": "n2"
+  }
+ ],
+ "ma": "s09"
+}

@@ -1,0 +1,112 @@
+{
+ "dai": 3.0,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "bc": {
+  "chum": false,
+  "nhaNam": false
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    -5.0,
+    0.25,
+    -2.05
+   ],
+   "huong": 0
+  },
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -7.0,
+    3.6
+   ],
+   "n": 80,
+   "r": 3.2,
+   "dx": 1.5,
+   "dz": 0.9,
+   "huong": 180,
+   "hd": "quy"
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.3,
+      -1.95
+     ],
+     "huong": 0,
+     "tay": "sau",
+     "cao": 0.25
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4,
+    "angry": 0.3
+   }
+  }
+ },
+ "quan_chung": 12,
+ "quan_chung_mau": [
+  [
+   0.52,
+   0.5,
+   0.46
+  ],
+  [
+   0.6,
+   0.56,
+   0.5
+  ],
+  [
+   0.45,
+   0.46,
+   0.48
+  ],
+  [
+   0.58,
+   0.52,
+   0.44
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -10.0,
+    2.6,
+    6.0
+   ],
+   "nhin": [
+    -5.5,
+    1.0,
+    -0.5
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Bị ép quản Tạp Vụ Xứ, Vương Lâm quyết làm cho nơi này hỏng bét — để bị đổi đi, yên tâm tu luyện. Và tiện thể… báo thù.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

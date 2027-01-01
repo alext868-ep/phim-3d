@@ -1,0 +1,90 @@
+{
+ "dai": 3.6,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "bc": {
+  "chum": false,
+  "nhaNam": false
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    -5.0,
+    0.25,
+    -2.05
+   ],
+   "huong": 0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -5.0,
+      0.7,
+      -2.05
+     ],
+     "huong": 0,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.05,
+       0.92,
+       0.3
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   },
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      3,
+      4
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Việc này chúng làm không xong — ngoài đi tìm trưởng lão chẳng còn đường nào. Nhưng nếu trên kia vẫn không động tĩnh… Phải làm cho to hơn nữa — để cả phái biết, Vương Lâm ta nhận hối lộ!",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s20"
+}

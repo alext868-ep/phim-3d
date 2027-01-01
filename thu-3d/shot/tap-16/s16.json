@@ -1,0 +1,114 @@
+{
+ "dai": 3.6,
+ "boicanh": "phong-luu",
+ "gio": "chang-vang",
+ "bc": {
+  "cuaMo": false
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    0.15,
+    0.79,
+    -1.4
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    0.55,
+    0.79,
+    -1.35
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    1.6,
+    0,
+    -1.6
+   ],
+   "co": 0.5
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    0.15,
+    0.82,
+    -1.4
+   ],
+   "tu": 0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.2,
+      0.45,
+      -0.75
+     ],
+     "huong": 180,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      1.6,
+      0.3,
+      -1.6
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     2.2,
+     {
+      "happy": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -35,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Nếu thật có khẩu quyết — ta nhất định phải có. Nhưng ta không còn gì đáng giá để đổi… Linh tuyền. Thứ này chắc hấp dẫn người ta lắm. Có đan che — chẳng ai biết ta là ai.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s16"
+}

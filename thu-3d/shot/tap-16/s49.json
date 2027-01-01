@@ -1,0 +1,102 @@
+{
+ "dai": 4.0,
+ "boicanh": "bai-hoi",
+ "gio": "dem",
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.3
+  },
+  {
+   "loai": "suong-den",
+   "nv": "vl",
+   "tu": -5,
+   "an": -4.1
+  },
+  {
+   "loai": "vat",
+   "ten": "ngoc-gian",
+   "vi": [
+    -3.1,
+    1.3,
+    1.65
+   ],
+   "rot": [
+    0.3,
+    0.6,
+    0
+   ]
+  },
+  {
+   "loai": "ngoc-gian",
+   "nv": "vl",
+   "tu": 0.8,
+   "den": 3.0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.3,
+      1.5
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "cham": [
+  [
+   0.8,
+   2.6,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -2.3,
+    1.75,
+    2.4
+   ],
+   "nhin": [
+    -3.2,
+    1.45,
+    1.5
+   ],
+   "fov": 38
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "chuong-cao",
+    0.8,
+    0.15,
+    2.5
+   ],
+   [
+    "huyen-ao",
+    0.8,
+    0.2,
+    2.0
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Với người khác — vô dụng. Với ta… rất có ích.",
+   "nghi": true,
+   "at": 2.8,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s49"
+}

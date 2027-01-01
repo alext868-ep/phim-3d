@@ -1,0 +1,119 @@
+{
+ "dai": 3.6,
+ "boicanh": "phong-luu",
+ "gio": "chieu",
+ "bc": {
+  "cuaMo": false
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    0.15,
+    0.79,
+    -1.4
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    0.55,
+    0.79,
+    -1.35
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    1.6,
+    0,
+    -1.6
+   ],
+   "co": 0.5
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    0.15,
+    0.82,
+    -1.4
+   ],
+   "tu": 0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.2,
+      0.45,
+      -0.75
+     ],
+     "huong": 180,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vh"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  },
+  "vh": {
+   "ma": "vuong-hao-ao-da",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.65,
+      0.45,
+      -0.75
+     ],
+     "huong": 180,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.9
+   }
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "vl",
+   "vh"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Hội này thú vị đấy. Ta cũng muốn đi xem.",
+   "at": 0.2,
+   "nv": "vl"
+  },
+  {
+   "vai": "vh",
+   "text": "Được chứ! Có đan là vào được. Lần này em muốn đổi một viên Tạo Hoá Đan — nghe nói có người mang ra bán!",
+   "nv": "vh"
+  }
+ ],
+ "ma": "s13"
+}

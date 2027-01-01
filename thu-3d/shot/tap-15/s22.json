@@ -1,0 +1,118 @@
+{
+ "dai": 3.0,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "bc": {
+  "chum": false,
+  "nhaNam": false
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -7,
+    3.6
+   ],
+   "n": 70,
+   "r": 3.2,
+   "dx": 1.5,
+   "dz": 0.9,
+   "huong": 180
+  }
+ ],
+ "nv": {
+  "tn2": {
+   "ma": "truong-ho",
+   "mau": [
+    0.5,
+    0.42,
+    0.34
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.0,
+      1.3
+     ],
+     "huong": 10,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 1,
+    "aa": 1
+   }
+  },
+  "tn3": {
+   "ma": "truong-ho",
+   "mau": [
+    0.44,
+    0.4,
+    0.36
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.6,
+      1.5
+     ],
+     "huong": 10,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 1,
+    "aa": 0.9
+   }
+  }
+ },
+ "quan_chung": 12,
+ "quan_chung_mau": [
+  [
+   0.52,
+   0.5,
+   0.46
+  ],
+  [
+   0.6,
+   0.56,
+   0.5
+  ],
+  [
+   0.45,
+   0.46,
+   0.48
+  ],
+  [
+   0.58,
+   0.52,
+   0.44
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4.0,
+    1.6,
+    4.4
+   ],
+   "nhin": [
+    -6.8,
+    1.2,
+    1.2
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ngày trước họ Lưu còn giấu giếm chuyện này. Vương Lâm — thì công khai đòi hối lộ.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s22"
+}

@@ -1,0 +1,138 @@
+{
+ "dai": 3.6,
+ "boicanh": "phong-luu",
+ "gio": "chieu",
+ "bc": {
+  "cuaMo": false,
+  "riu": false
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    0.15,
+    0.79,
+    -1.4
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    0.55,
+    0.79,
+    -1.35
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    1.6,
+    0,
+    -1.6
+   ],
+   "co": 0.5
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    0.15,
+    0.82,
+    -1.4
+   ],
+   "tu": 0
+  },
+  {
+   "loai": "vat",
+   "ten": "tui",
+   "vi": [
+    0.4,
+    0.8,
+    -1.3
+   ],
+   "tu": 1.2
+  }
+ ],
+ "nv": {
+  "vh": {
+   "ma": "vuong-hao-ao-da",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.6,
+      0.45,
+      -0.75
+     ],
+     "huong": 180,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.1,
+       0.85,
+       0.45
+      ],
+      "fingR": "cam",
+      "spine": [
+       0.2,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.2,
+      0.45,
+      -0.75
+     ],
+     "huong": 180,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vh"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "vh",
+   "vl"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "vh",
+   "text": "Mấy tháng nay anh không lên đan phòng lĩnh đồ. Phần của anh em giữ hết — hôm nay mang tới.",
+   "at": 0.2,
+   "nv": "vh"
+  }
+ ],
+ "ma": "s57"
+}

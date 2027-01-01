@@ -1,0 +1,72 @@
+{
+ "dai": 2.6,
+ "boicanh": "duong-nui",
+ "gio": "dem",
+ "bc": {
+  "tuyet": true
+ },
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 1.0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.8,
+      0.2
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "p": {
+      "head": [
+       -0.3,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Thời tiết thế này lại tốt. Xong hội — lại gom được khối tuyết thuỷ.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s33"
+}

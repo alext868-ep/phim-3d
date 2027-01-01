@@ -1,0 +1,131 @@
+{
+ "dai": 4.0,
+ "boicanh": "hnp-khu",
+ "gio": "chang-vang",
+ "bc": {
+  "chum": false,
+  "nhaNam": false,
+  "tuyet": true
+ },
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.6
+  },
+  {
+   "loai": "dan-luc",
+   "vat": "tang-da",
+   "vi": [
+    -3.0,
+    0,
+    1.2
+   ],
+   "tu": 0.2,
+   "len": 0.5,
+   "cao": 0.5,
+   "roi": 2.0
+  },
+  {
+   "loai": "vat-bay",
+   "ten": "bat",
+   "duong": [
+    [
+     2.6,
+     -5.6,
+     0.3,
+     -1.8
+    ],
+    [
+     3.0,
+     -4.6,
+     1.15,
+     0.35
+    ]
+   ],
+   "cung": 0.2,
+   "xoay": 0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -4.8,
+      0.6
+     ],
+     "huong": 80,
+     "p": {
+      "handR": [
+       -0.1,
+       1.2,
+       0.5
+      ],
+      "fingR": "sword"
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -4.8,
+      0.6
+     ],
+     "huong": 80,
+     "p": {
+      "handL": [
+       0.2,
+       1.05,
+       0.45
+      ],
+      "fingL": "cam"
+     },
+     "t0": 2.5
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -3.0,
+      0.8,
+      1.2
+     ]
+    ],
+    [
+     2.5,
+     [
+      -5.6,
+      0.4,
+      -1.8
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -6.5,
+    1.6,
+    4.2
+   ],
+   "nhin": [
+    -3.8,
+    0.9,
+    0.9
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Trong mộng cảnh, cậu đã luyện dẫn lực thuật không dưới vạn lần. Hồ lô — mười lần thành mười. Vật nhỏ — vẫy tay là bay tới.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s17"
+}

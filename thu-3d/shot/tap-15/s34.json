@@ -1,0 +1,172 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#1a2030",
+  "den": true,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "choi",
+   "vi": [
+    -2.2,
+    0,
+    1.6
+   ],
+   "rot": [
+    0,
+    0,
+    0.2
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bao-tai",
+   "vi": [
+    -1.9,
+    0,
+    -1.9
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bao-tai",
+   "vi": [
+    -1.4,
+    0,
+    -2.1
+   ],
+   "rot": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "thung",
+   "vi": [
+    1.9,
+    0,
+    -1.9
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "thung",
+   "vi": [
+    2.1,
+    0,
+    -1.4
+   ],
+   "rot": [
+    1.5,
+    0,
+    0
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ghe-vat",
+   "vi": [
+    1.8,
+    0,
+    1.2
+   ],
+   "rot": [
+    0,
+    0.6,
+    0.3
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bao-tai",
+   "vi": [
+    2.0,
+    0,
+    0.4
+   ]
+  },
+  {
+   "loai": "soi-khi",
+   "nv": "vl",
+   "tu": 0,
+   "soi": 0.5,
+   "tat": 1.6,
+   "den": 2.4
+  },
+  {
+   "loai": "soi-khi",
+   "nv": "vl",
+   "tu": 2.4,
+   "soi": 2.6,
+   "den": 3.6
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0.2,
+      -0.3
+     ],
+     "huong": 90
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "blink": 1,
+      "angry": 0.5
+     }
+    ],
+    [
+     1.8,
+     {
+      "blink": 1,
+      "sad": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 35,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "toc": [
+   0,
+   3.6,
+   0.5,
+   0.5
+  ]
+ },
+ "ma": "s34"
+}

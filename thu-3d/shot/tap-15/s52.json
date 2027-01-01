@@ -1,0 +1,78 @@
+{
+ "dai": 3.6,
+ "boicanh": "hnp-khu",
+ "gio": "may-xam",
+ "bc": {
+  "chum": false,
+  "nhaNam": false,
+  "tuyet": true
+ },
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.7
+  }
+ ],
+ "nv": {
+  "vh": {
+   "ma": "vuong-hao-ao-da",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.0,
+      1.2
+     ],
+     "huong": -100,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.8
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.5,
+      1.6
+     ],
+     "huong": 70,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vh"
+    ]
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "vh",
+   "vl"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "vh",
+   "text": "Anh Thiết Trụ… sao em thấy anh khác mấy tháng trước thế nhỉ?",
+   "at": 0.3,
+   "nv": "vh"
+  }
+ ],
+ "ma": "s52"
+}

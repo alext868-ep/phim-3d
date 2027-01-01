@@ -1,0 +1,99 @@
+{
+ "dai": 3.6,
+ "boicanh": "hnp-khu",
+ "gio": "may-xam",
+ "bc": {
+  "chum": false,
+  "nhaNam": false,
+  "tuyet": true
+ },
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.7
+  }
+ ],
+ "nv": {
+  "vh": {
+   "ma": "vuong-hao-ao-da",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -3.0,
+      1.2
+     ],
+     "huong": -100,
+     "p": {
+      "handR": [
+       -0.35,
+       1.2,
+       0.3
+      ],
+      "fingR": "palm"
+     }
+    },
+    {
+     "hd": "di",
+     "tu": [
+      -3.0,
+      1.2
+     ],
+     "den": [
+      -6.0,
+      -1.4
+     ],
+     "t0": 1.6,
+     "t1": 3.6
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "happy": 0.5
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.5,
+      1.6
+     ],
+     "huong": 70,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vh"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "kieu": "hai-nguoi",
+   "nv": "vh",
+   "doi": "vl"
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vh",
+   "text": "Thôi đi! Tư chất hai ta ngang nhau — em có Đoạt Linh Đan đỡ còn chưa tới tầng một. Anh á? Thôi!",
+   "at": 0.2,
+   "nv": "vh"
+  }
+ ],
+ "ma": "s54"
+}

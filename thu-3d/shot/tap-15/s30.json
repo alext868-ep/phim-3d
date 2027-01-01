@@ -1,0 +1,84 @@
+{
+ "dai": 4.4,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "to-linh-khi",
+   "nv": "vl",
+   "tu": 0,
+   "den": 4.4,
+   "tu_vung": [
+    -5,
+    5,
+    -5,
+    5
+   ],
+   "mau": [
+    0.75,
+    0.85,
+    1
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 1.6,
+    "cao": 0.2
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 38
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.3
+ },
+ "chu": [
+  {
+   "text": "Hai tháng",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 4.4
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Hai tháng làm quản sự — trừ mấy ngày đầu, cậu dồn hết vào tu luyện. Ai không xong việc, chỉ cần hừ mấy tiếng — tự khắc ngoan ngoãn dâng tiên phù.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s30"
+}

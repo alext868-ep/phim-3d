@@ -1,0 +1,70 @@
+{
+ "dai": 4.0,
+ "boicanh": "suoi-nui",
+ "gio": "sang-suong",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "mu-nuoc",
+     "vi": [
+      -1.0,
+      3.2
+     ],
+     "huong": 180,
+     "chuky": 1.2
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.4
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "loe-dau",
+   "nv": "vl",
+   "tu": 1.8,
+   "dai": 0.6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.4,
+    0.6,
+    2.3
+   ],
+   "nhin": [
+    -1.0,
+    0.6,
+    3.0
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "…như người khác hẳn.",
+   "to": 0.6,
+   "at": 2.2,
+   "nv": "vl"
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "suoi",
+    0.3
+   ],
+   [
+    "chim",
+    0.15
+   ]
+  ]
+ },
+ "ma": "s37"
+}

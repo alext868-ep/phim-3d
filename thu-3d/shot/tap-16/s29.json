@@ -1,0 +1,185 @@
+{
+ "dai": 4.0,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#1a2030",
+  "den": true,
+  "tuongTruoc": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0.2,
+      -0.3
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.02,
+       0.98,
+       0.17
+      ],
+      "fingR": "cam",
+      "head": [
+       -0.35,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "hd": "toa-thien",
+     "t0": 1.6,
+     "vi": [
+      0.2,
+      -0.3
+     ],
+     "huong": 90
+    }
+   ],
+   "cam": [
+    [
+     "ho-lo",
+     "rightHand",
+     {
+      "den": 1.6
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     1.6,
+     {
+      "blink": 1
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "to-linh-khi",
+   "nv": "vl",
+   "tu": 1.6,
+   "den": 4.0,
+   "tu_vung": [
+    -0.6,
+    1.0,
+    -1.0,
+    0.4
+   ],
+   "mau": [
+    0.75,
+    0.9,
+    1
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    0.8,
+    0,
+    -0.9
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    1.0,
+    0,
+    -0.9
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    1.2000000000000002,
+    0,
+    -0.9
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    1.4000000000000001,
+    0,
+    -0.9
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    0.8,
+    0,
+    -0.7
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    1.0,
+    0,
+    -0.7
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    1.2000000000000002,
+    0,
+    -0.7
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    1.4000000000000001,
+    0,
+    -0.7
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 45,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Tầng hai cần linh khí gấp mấy lần tầng một. Chín tháng trong mộng cảnh… linh khí nhiều thêm — nhưng chưa đủ.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s29"
+}

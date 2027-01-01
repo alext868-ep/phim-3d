@@ -1,0 +1,52 @@
+{
+ "dai": 3.0,
+ "boicanh": "hnp-khu",
+ "gio": "chang-vang",
+ "bc": {
+  "chum": false,
+  "nhaNam": false,
+  "tuyet": true
+ },
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.5
+  },
+  {
+   "loai": "chum",
+   "vi": [
+    -4.6,
+    0.25,
+    -2.5
+   ],
+   "co": 1.6
+  },
+  {
+   "loai": "vat",
+   "ten": "bao-tai",
+   "vi": [
+    -4.6,
+    1.55,
+    -2.5
+   ],
+   "co": 1.6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4.0,
+    2.4,
+    -1.7
+   ],
+   "nhin": [
+    -4.6,
+    1.4,
+    -2.5
+   ],
+   "fov": 40
+  }
+ ],
+ "ma": "s21"
+}

@@ -1,0 +1,83 @@
+{
+ "dai": 3.4,
+ "boicanh": "hnp-khu",
+ "gio": "may-xam",
+ "bc": {
+  "chum": false,
+  "nhaNam": false,
+  "tuyet": true
+ },
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.7
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.5,
+      1.6
+     ],
+     "huong": 70,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vh"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  },
+  "vh": {
+   "ma": "vuong-hao-ao-da",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.0,
+      1.2
+     ],
+     "huong": -100,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "vl",
+   "vh"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Ta bấm đốt ngón tay tính ra ngươi sắp tới — nên chịu lạnh ra đón đấy.",
+   "at": 0.2,
+   "nv": "vl"
+  },
+  {
+   "vai": "dan",
+   "text": "Cậu không thấy lạnh thật. Từ khi lên tầng hai, thân thể mạnh hơn trước rất nhiều.",
+   "to": 0.7
+  }
+ ],
+ "ma": "s51"
+}

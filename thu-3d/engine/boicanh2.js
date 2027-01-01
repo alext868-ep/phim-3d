@@ -297,3 +297,14 @@ BOICANH['khe-nui'] = (k, o) => {
     for (let i = 0; i < 20; i++) { const ph = (t * 0.05 + hash(i, 15)) % 1; k.DUST.emit(V(-1 + ph * 9, 0.2 + hash(i, 16) * 0.6, -6 + hash(i, 17) * 12), 1.2, [0.7, 0.74, 0.8], 0.08 * Math.sin(Math.PI * ph)); } });
   return {};
 };
+
+// ---------- B46 bãi giao dịch: bãi trống tuyết phủ cuối đường núi, vách đá vòng cung phía sau (z âm), tùng đen, đá lởm chởm; tâm bãi (0,0), vòng cung bóng đen bán kính ~4 ----------
+BOICANH['bai-hoi'] = (k, o) => {
+  const s = k.scene; const dat = new THREE.Mesh(new THREE.CircleGeometry(40, 48), toon(0xdfe4ec)); dat.rotation.x = -Math.PI / 2; dat.receiveShadow = true; s.add(dat);
+  for (let i = 0; i < 16; i++) { const a = Math.PI * (1.05 + i / 15 * 0.9), r = 9 + hash(i, 1) * 2; const g = new THREE.Mesh(new THREE.PlaneGeometry(5 + hash(i, 2) * 3, 8 + hash(i, 3) * 6, 8, 8), daMat('#3e3c3a', 0.5, 3)); const P = g.geometry.attributes.position; for (let j = 0; j < P.count; j++) P.setZ(j, 0.6 * nhieu(P.getX(j) * 0.4 + i, P.getY(j) * 0.4, 3)); g.geometry.computeVertexNormals();
+    g.position.set(Math.cos(a) * r, 3.5, Math.sin(a) * r); g.lookAt(0, 3.5, 0); s.add(g); mesh(new THREE.PlaneGeometry(5, 1.0), toon(0xe8ecf2, null, { side: THREE.DoubleSide }), s, [Math.cos(a) * (r - 0.3), 7.8 + hash(i, 3) * 3, Math.sin(a) * (r - 0.3)], { rot: [-1.2, -a - Math.PI / 2, 0], cast: false, outline: false }); }
+  const tung = toon(0x1e2a22); for (let i = 0; i < 26; i++) { const a = hash(i, 4) * 6.283, r = 7 + hash(i, 5) * 8; const x = Math.cos(a) * r, z = Math.sin(a) * r; if (z > 2 && Math.abs(x) < 5) continue; const h = 2.5 + hash(i, 6) * 2.5;
+    mesh(new THREE.CylinderGeometry(0.08, 0.14, h * 0.4, 6), toon(0x2a1e16), s, [x, h * 0.2, z], { outline: 0.006 }); for (let q = 0; q < 3; q++) { mesh(new THREE.ConeGeometry(0.9 - q * 0.22, h * 0.45, 8), tung, s, [x, h * (0.35 + q * 0.2), z], { outline: 0.012 }); mesh(new THREE.ConeGeometry(0.75 - q * 0.2, h * 0.12, 8), toon(0xe8ecf2), s, [x, h * (0.52 + q * 0.2), z], { outline: false, cast: false }); } }
+  for (let i = 0; i < 12; i++) daKhoi(s, [(hash(i, 7) - 0.5) * 16, 0, -4 - hash(i, 8) * 4], 0.3 + hash(i, 9) * 0.5, i + 200, { reu: 0 });
+  return { tam: [0, 0, 0] };
+};

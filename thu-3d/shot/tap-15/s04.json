@@ -1,0 +1,93 @@
+{
+ "dai": 3.4,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "bc": {
+  "chum": false,
+  "nhaNam": false
+ },
+ "nv": {
+  "tn2": {
+   "ma": "truong-ho",
+   "mau": [
+    0.5,
+    0.42,
+    0.34
+   ],
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -5.9,
+      1.3
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.05,
+       1.3,
+       0.35
+      ],
+      "handL": [
+       0.05,
+       1.3,
+       0.35
+      ],
+      "fingR": "fist",
+      "fingL": "fist"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tn3"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 1,
+    "aa": 0.4
+   }
+  },
+  "tn3": {
+   "ma": "truong-ho",
+   "mau": [
+    0.44,
+    0.4,
+    0.36
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.5,
+      1.25
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.6
+   }
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "tn2",
+   "tn3"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "kd",
+   "text": "Triệu Tiểu Tam! Tao là anh mày đấy! Đồ ăn cây táo rào cây sung — về phòng rồi xem tao đánh mày thế nào!",
+   "to": 1.1,
+   "at": 0.2,
+   "nv": "tn2"
+  }
+ ],
+ "ma": "s04"
+}

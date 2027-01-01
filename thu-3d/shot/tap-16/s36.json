@@ -1,0 +1,131 @@
+{
+ "dai": 3.0,
+ "boicanh": "duong-nui",
+ "gio": "dem",
+ "bc": {
+  "tuyet": true
+ },
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.8
+  },
+  {
+   "loai": "suong-den",
+   "nv": "vh",
+   "tu": -5,
+   "an": -4.1
+  },
+  {
+   "loai": "than-thuc",
+   "nv": "vl",
+   "tu": 0.2
+  },
+  {
+   "loai": "suong-den",
+   "nv": "vl",
+   "tu": 2.3
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      0.2
+     ],
+     "huong": 90,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      2.0,
+      0.2
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.02,
+       1.25,
+       0.17
+      ],
+      "fingR": "cam",
+      "head": [
+       -0.3,
+       0,
+       0
+      ]
+     },
+     "t0": 1.8
+    }
+   ],
+   "cam": [
+    [
+     "dan-xanh",
+     "rightHand",
+     {
+      "tu": 1.6,
+      "den": 2.2
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     1.0,
+     {
+      "happy": 0.7
+     }
+    ]
+   ]
+  },
+  "vh": {
+   "ma": "vuong-hao-ao-da",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      0.2
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Thứ đan này thần thật!",
+   "at": 0.9,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s36"
+}

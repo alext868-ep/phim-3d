@@ -1,0 +1,90 @@
+{
+ "dai": 2.4,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "bc": {
+  "chum": false,
+  "nhaNam": false
+ },
+ "nv": {
+  "c": {
+   "ma": "truong-ho",
+   "mau": [
+    0.45,
+    0.46,
+    0.48
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -7.2,
+      0.8
+     ],
+     "huong": 170,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -7.2,
+      0.8
+     ],
+     "huong": 10,
+     "tay": "buong",
+     "t0": 1.0,
+     "tu_huong": 170,
+     "xoay": 0.5
+    }
+   ],
+   "nhin": [
+    [
+     1.0,
+     [
+      20,
+      5,
+      30
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0.2,
+     {
+      "surprised": 0.8
+     }
+    ],
+    [
+     1.2,
+     {
+      "sad": 1
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -8.6,
+    1.6,
+    -1.0
+   ],
+   "nhin": [
+    -6.5,
+    1.4,
+    3.0
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Ngươi — quét dọn. Cả Hằng Nhạc giao cho ngươi!",
+   "at": 0.1
+  }
+ ],
+ "ma": "s15"
+}

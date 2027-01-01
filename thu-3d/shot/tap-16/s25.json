@@ -1,0 +1,114 @@
+{
+ "dai": 4.0,
+ "boicanh": "hnp-khu",
+ "gio": "chang-vang",
+ "bc": {
+  "chum": false,
+  "nhaNam": false,
+  "tuyet": true
+ },
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.4
+  },
+  {
+   "loai": "chum",
+   "vi": [
+    -4.6,
+    0.25,
+    -2.5
+   ],
+   "co": 1.6
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -4.6,
+    1.7,
+    -2.5
+   ],
+   "tu": 0.6,
+   "mau": "lam",
+   "co": 0.6
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    -4.0,
+    0.25,
+    -2.2
+   ],
+   "tu": 0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -4.0,
+      -1.9
+     ],
+     "huong": -60,
+     "p": {
+      "handR": [
+       -0.3,
+       1.45,
+       0.45
+      ],
+      "fingR": "cam",
+      "spine": [
+       0.2,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-so",
+     "rightHand",
+     {
+      "den": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3.6,
+    2.3,
+    -1.2
+   ],
+   "nhin": [
+    -4.5,
+    1.4,
+    -2.5
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "toc": [
+   1.2,
+   3.6,
+   0.5,
+   0.5
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ngâm nước suối — nửa nén nhang là cực hạn. Cậu đã thử: ngâm lâu hơn bao nhiêu, hiệu quả cũng vậy.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s25"
+}

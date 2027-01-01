@@ -1,0 +1,106 @@
+{
+ "dai": 4.0,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "bc": {
+  "chum": false,
+  "nhaNam": false
+ },
+ "nv": {
+  "n1": {
+   "ma": "nu-ky-danh",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -7.0,
+      1.4
+     ],
+     "den": [
+      -6.0,
+      0.4
+     ],
+     "t0": 0,
+     "t1": 1.0,
+     "chuky": 0.7
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -6.0,
+      0.4
+     ],
+     "huong": 20,
+     "tay": "buong",
+     "p": {
+      "handR": [
+       -0.02,
+       1.02,
+       0.28
+      ],
+      "fingR": "palm",
+      "head": [
+       0.1,
+       0,
+       0.15
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -5.0,
+      1.2,
+      -2.05
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.5,
+    "happy": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "n1",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "n1",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "chu": [
+  {
+   "text": "ký danh nữ",
+   "kieu": "goc",
+   "tu": 0.4,
+   "den": 3.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "nkd",
+   "text": "Vương sư huynh… muội từ nhỏ thân thể yếu ớt, không làm nổi việc nặng. Hay là… tối nào muội cũng tới đấm lưng bóp vai cho sư huynh, được không ạ?",
+   "to": 0.8,
+   "at": 1.0,
+   "nv": "n1"
+  }
+ ],
+ "ma": "s07"
+}

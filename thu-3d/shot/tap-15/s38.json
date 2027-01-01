@@ -1,0 +1,70 @@
+{
+ "dai": 4.6,
+ "boicanh": "suoi-nui",
+ "gio": "sang-suong",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.6,
+      2.6
+     ],
+     "huong": 120,
+     "tay": "buong",
+     "p": {
+      "handR": [
+       -0.05,
+       1.2,
+       0.2
+      ],
+      "fingR": "cam",
+      "head": [
+       0.1,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.4,
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Trong sách chỉ còn khẩu quyết tầng ba. Muốn xin phần sau, phải tới Tôn Đại Trụ. Lão mà biết ta đã lên tầng hai — thế nào cũng hỏi vì sao. Giải thích không xong — rước hoạ vào thân.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s38"
+}

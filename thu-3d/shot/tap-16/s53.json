@@ -1,0 +1,77 @@
+{
+ "dai": 5.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "hu": [
+  {
+   "loai": "to-linh-khi",
+   "nv": "at",
+   "tu": 0,
+   "den": 5,
+   "tu_vung": [
+    -6,
+    6,
+    -6,
+    6
+   ],
+   "mau": [
+    1,
+    0.9,
+    0.5
+   ]
+  }
+ ],
+ "nv": {
+  "at": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "at",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 2.0,
+    "cao": 0.2
+   },
+   "nhin": {
+    "nv": "at",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 38
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.3)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Tạo Hoá Đan lưu trong người hai tháng — suốt hai tháng ấy, tốc độ hấp thu linh khí tăng gấp mấy lần. Cả đời, một đệ tử thường chỉ có hai dịp nhận nó: lên áo đen — một viên; lên áo tím — hai viên.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s53"
+}

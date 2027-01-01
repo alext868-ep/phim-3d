@@ -3,7 +3,8 @@
  "boicanh": "hnp-khu",
  "gio": "trua",
  "bc": {
-  "chum": false
+  "chum": false,
+  "nhaNam": false
  },
  "hu": [
   {

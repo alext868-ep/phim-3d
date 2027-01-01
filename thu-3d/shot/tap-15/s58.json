@@ -1,0 +1,222 @@
+{
+ "dai": 5.6,
+ "boicanh": "phong-luu",
+ "gio": "chieu",
+ "bc": {
+  "cuaMo": false,
+  "riu": false
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    0.15,
+    0.79,
+    -1.4
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    0.55,
+    0.79,
+    -1.35
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    1.6,
+    0,
+    -1.6
+   ],
+   "co": 0.5
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    0.15,
+    0.82,
+    -1.4
+   ],
+   "tu": 0
+  },
+  {
+   "loai": "vat",
+   "ten": "tui",
+   "vi": [
+    0.4,
+    0.8,
+    -1.3
+   ]
+  }
+ ],
+ "nv": {
+  "vh": {
+   "ma": "vuong-hao-ao-da",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.6,
+      0.45,
+      -0.75
+     ],
+     "huong": 180,
+     "tay": "dui"
+    },
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.5,
+      0.45,
+      -0.75
+     ],
+     "huong": 200,
+     "tay": "dui",
+     "t0": 1.5,
+     "p": {
+      "spine": [
+       0.15,
+       0,
+       0.15
+      ],
+      "handR": [
+       -0.05,
+       0.98,
+       0.3
+      ],
+      "fingR": "palm"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.6
+     }
+    ],
+    [
+     1.5,
+     {
+      "happy": 0.4,
+      "sad": 0.3
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.2,
+      0.45,
+      -0.75
+     ],
+     "huong": 180,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.05,
+       0.98,
+       0.17
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "bat",
+     "rightHand"
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vh"
+    ]
+   ],
+   "bieucam": [
+    [
+     4.6,
+     {
+      "surprised": 0.5,
+      "happy": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.4,
+    1.35,
+    0.6
+   ],
+   "nhin": [
+    0.4,
+    1.15,
+    -0.75
+   ],
+   "fov": 36,
+   "den": {
+    "fov": 33.8
+   }
+  }
+ ],
+ "chu": [
+  {
+   "text": "Tập sau: Tuyết thuỷ",
+   "kieu": "giua",
+   "tu": 4.6,
+   "den": 5.6
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.4
+ },
+ "thoai": [
+  {
+   "vai": "vh",
+   "text": "Anh Thiết Trụ… nghe nói mấy tháng nay anh ở Tạp Vụ Xứ sung sướng lắm?",
+   "at": 0.2,
+   "nv": "vh"
+  },
+  {
+   "vai": "vl",
+   "text": "Vương Hạo, có gì cứ nói thẳng. Giúp được — ta nhất định giúp.",
+   "nv": "vl"
+  },
+  {
+   "vai": "vh",
+   "text": "Em biết chỗ anh có nhiều tiên phù thăm nhà lắm — anh… cho em mượn ít được không?",
+   "to": 0.8,
+   "nv": "vh"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "trong",
+    5.0,
+    0.5
+   ]
+  ]
+ },
+ "ma": "s58"
+}

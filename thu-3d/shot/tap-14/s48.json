@@ -3,7 +3,8 @@
  "boicanh": "hnp-khu",
  "gio": "trua",
  "bc": {
-  "chum": false
+  "chum": false,
+  "nhaNam": false
  },
  "hu": [
   {
@@ -159,13 +160,13 @@
    "nv": "k1"
   },
   {
-   "vai": "dl2",
+   "vai": "kd2",
    "text": "Phải! Đổi nội môn khác quản! Không đổi — quỳ mãi không dậy!",
    "to": 1.1,
    "nv": "k2"
   },
   {
-   "vai": "dl1",
+   "vai": "kd3",
    "text": "Cái đồ nhờ tự sát mới vào phái — mất mặt thật!",
    "nv": "k3"
   }

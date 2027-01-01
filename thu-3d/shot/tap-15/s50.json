@@ -1,0 +1,101 @@
+{
+ "dai": 3.6,
+ "boicanh": "hnp-khu",
+ "gio": "may-xam",
+ "bc": {
+  "chum": false,
+  "nhaNam": false,
+  "tuyet": true
+ },
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.8
+  }
+ ],
+ "nv": {
+  "vh": {
+   "ma": "vuong-hao-ao-da",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      0.5,
+      0.6
+     ],
+     "den": [
+      -3.0,
+      1.2
+     ],
+     "t0": 0,
+     "t1": 1.6,
+     "chuky": 0.55
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -3.0,
+      1.2
+     ],
+     "huong": -100,
+     "p": {
+      "handR": [
+       -0.05,
+       1.02,
+       0.3
+      ],
+      "handL": [
+       0.05,
+       1.02,
+       0.3
+      ],
+      "fingR": "palm",
+      "fingL": "palm"
+     },
+     "t0": 1.6
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.6,
+    "happy": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.5,
+      1.6
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "kieu": "can",
+   "nv": "vh",
+   "doi": "vl"
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vh",
+   "text": "Anh Thiết Trụ, anh không lạnh à? Mặc phong phanh thế còn đứng giữa trời tuyết!",
+   "at": 1.4,
+   "nv": "vh"
+  }
+ ],
+ "ma": "s50"
+}

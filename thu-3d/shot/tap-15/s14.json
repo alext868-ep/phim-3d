@@ -1,0 +1,112 @@
+{
+ "dai": 3.6,
+ "boicanh": "hnp-khu",
+ "gio": "trua",
+ "bc": {
+  "chum": false,
+  "nhaNam": false
+ },
+ "nv": {
+  "b": {
+   "ma": "de-tu-hnp",
+   "mau": [
+    0.6,
+    0.56,
+    0.5
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.9,
+      1.1
+     ],
+     "huong": 170,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -6.9,
+      1.1
+     ],
+     "huong": 170,
+     "p": {
+      "spine": [
+       -0.2,
+       0,
+       0.1
+      ],
+      "head": [
+       -0.2,
+       0,
+       0
+      ]
+     },
+     "t0": 2.0
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -5.0,
+      1.2,
+      -2.05
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0.6,
+     {
+      "surprised": 1
+     }
+    ],
+    [
+     2.0,
+     {
+      "sad": 1,
+      "blink": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "b",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "b",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Ngươi — giặt áo, mỗi ngày năm trăm cân. Nhớ: không phục — đi tìm trưởng lão!",
+   "at": 0.1
+  },
+  {
+   "vai": "kd3",
+   "text": "Năm trăm cân… là áo cả phái cộng lại…",
+   "to": 0.6,
+   "nv": "b"
+  }
+ ],
+ "ma": "s14"
+}

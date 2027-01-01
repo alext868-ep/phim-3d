@@ -1,0 +1,87 @@
+{
+ "dai": 3.4,
+ "boicanh": "hnp-khu",
+ "gio": "dem",
+ "bc": {
+  "chum": false,
+  "nhaNam": false,
+  "tuyet": true
+ },
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 1.0
+  },
+  {
+   "loai": "than-thuc",
+   "nv": "vl",
+   "tu": 1.6
+  },
+  {
+   "loai": "den-long",
+   "vi": [
+    -5.2,
+    2.2,
+    -2.15
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      -5.6,
+      -1.6
+     ],
+     "huong": 10,
+     "cao": 0.25
+    },
+    {
+     "hd": "ngoi-bet",
+     "t0": 1.6,
+     "vi": [
+      -5.6,
+      -1.6
+     ],
+     "huong": 10,
+     "cao": 0.25,
+     "p": {
+      "head": [
+       -0.2,
+       0.3,
+       0
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3.0,
+    1.5,
+    2.6
+   ],
+   "nhin": [
+    -5.6,
+    0.8,
+    -1.5
+   ],
+   "fov": 44
+  }
+ ],
+ "chu": [
+  {
+   "text": "Ngày hẹn — nửa đêm",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.4
+  }
+ ],
+ "ma": "s30"
+}

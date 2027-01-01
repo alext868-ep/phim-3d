@@ -687,7 +687,7 @@ export const BOICANH = {
     if (o.chum !== false) for (let i = 0; i < 10; i++) { const x = -8.2 + i * 0.75; mesh(new THREE.CylinderGeometry(0.32, 0.26, 0.75, 14), toon(0x6a4a34), s, [x, 0.375, -1.7], { outline: true }); } // o.chum=false: dọn dãy chum trước hiên Tạp Vụ Xứ (cảnh VL ngồi ghế trên hiên)
     if (o.don_ganh) { box(s, 1.6, 0.05, 0.05, m.goSang, [-0.2, 0.75, -1.6], { rot: [0, 0, -0.45] }); for (const x of [-0.7, 0.3]) mesh(new THREE.CylinderGeometry(0.16, 0.14, 0.3, 12), m.go, s, [x, 0.15, -1.5], { outline: 0.008 }); }
     for (let i = 0; i < 5; i++) nha(s, { vi: [6 + i * 3.4, 0, -4.0], w: 3.2, d: 3, h: 2.1, cuaSo: [0.8], lift: 0.15, mai: 0.9 });
-    for (const [x, z, r] of [[-14, 5, 180], [-4, 6, 180], [8, 6, 180], [18, 5, 180]]) nha(s, { vi: [x, 0, z], huong: r, w: 6, d: 3.5 });
+    for (const [x, z, r] of [[-14, 5, 180], [-4, 6, 180], [8, 6, 180], [18, 5, 180]]) { if (o.nhaNam === false && x === -4) continue; nha(s, { vi: [x, 0, z], huong: r, w: 6, d: 3.5 }); } // o.nhaNam=false: bỏ dãy nhà phía nam sân Tạp Vụ Xứ để đặt máy trong sân
     for (const [x, z] of [[2, -6], [-10, -7], [22, -7]]) cay(s, [x, 0, z], 1.3, x);
     for (const [x, z, c] of [[-2.5, -3, 0x2a5aa0], [5, 2.2, 0x2a5aa0], [14, 2.2, 0xd0a030]]) coPhuon(k, s, [x, 0, z], c, 4.2); denCot(k, s, [1.5, 0, 1.6]); denCot(k, s, [11, 0, -2.2]); for (const x of [-3.4, -2.8]) gio(s, [x, 0, -2.2]); dongCui(s, [-9.6, 0, -2.4], 0); chauCay(s, [4.6, 0, -2.6]); matDat(k, s, 'dat', 14, 6); mayTroi(k); nuiXa(k, { lop: [[120, 40, '#7a8aa0', 3], [170, 60, '#98a8bc', 5]] }); return {};
   },

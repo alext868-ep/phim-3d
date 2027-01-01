@@ -1,0 +1,158 @@
+{
+ "dai": 4.4,
+ "boicanh": "hnp-khu",
+ "gio": "chang-vang",
+ "bc": {
+  "chum": false,
+  "nhaNam": false,
+  "tuyet": true
+ },
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.5
+  },
+  {
+   "loai": "chum",
+   "vi": [
+    -4.6,
+    0.25,
+    -2.5
+   ],
+   "co": 1.6
+  },
+  {
+   "loai": "hoa-cau",
+   "nv": "vl",
+   "tay": "tayP",
+   "tu": 3.0,
+   "den": 4.4
+  },
+  {
+   "loai": "lua-ngon",
+   "nv": "vl",
+   "tu": 1.2,
+   "den": 1.4
+  },
+  {
+   "loai": "lua-ngon",
+   "nv": "vl",
+   "tu": 2.0,
+   "den": 2.15
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -4.0,
+      -1.6
+     ],
+     "huong": -60,
+     "p": {
+      "handR": [
+       -0.15,
+       1.05,
+       0.4
+      ],
+      "fingR": "palm",
+      "handL": [
+       0.1,
+       1.1,
+       0.3
+      ],
+      "fingL": "sword"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl:tayP"
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.4
+     }
+    ],
+    [
+     2.4,
+     {
+      "sad": 0.4,
+      "angry": 0.5
+     }
+    ],
+    [
+     3.2,
+     {
+      "surprised": 0.6,
+      "happy": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "cham": [
+  [
+   3.0,
+   3.4,
+   0.4
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "tayP",
+    "goc": -40,
+    "xa": 0.75,
+    "cao": 0.15
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "tayP",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "toc": [
+   0,
+   2.8,
+   0.5,
+   0.5
+  ]
+ },
+ "am": {
+  "sfx": [
+   [
+    "tach",
+    1.2,
+    0.2
+   ],
+   [
+    "tach",
+    2.0,
+    0.2
+   ],
+   [
+    "no",
+    3.0,
+    0.2
+   ]
+  ]
+ },
+ "ma": "s22"
+}

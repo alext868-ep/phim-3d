@@ -1,0 +1,99 @@
+{
+ "dai": 2.6,
+ "boicanh": "hnp-khu",
+ "gio": "chang-vang",
+ "bc": {
+  "chum": false,
+  "nhaNam": false,
+  "tuyet": true
+ },
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.5
+  },
+  {
+   "loai": "chum",
+   "vi": [
+    -4.6,
+    0.25,
+    -2.5
+   ],
+   "co": 1.6
+  },
+  {
+   "loai": "hoi-nuoc",
+   "vi": [
+    -4.6,
+    1.7,
+    -2.5
+   ],
+   "tu": -2,
+   "r": 0.8
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -4.0,
+      -1.6
+     ],
+     "huong": -60,
+     "p": {
+      "handR": [
+       -0.05,
+       1.55,
+       0.15
+      ],
+      "fingR": "palm",
+      "spine": [
+       0.2,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.5,
+    "aa": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Dùng liền hai phép… mệt thật.",
+   "nghi": true,
+   "at": 0.5,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s24"
+}

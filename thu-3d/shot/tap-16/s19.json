@@ -1,0 +1,91 @@
+{
+ "dai": 3.6,
+ "boicanh": "hnp-khu",
+ "gio": "chang-vang",
+ "bc": {
+  "chum": false,
+  "nhaNam": false,
+  "tuyet": true
+ },
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.8
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.0,
+      -1.9
+     ],
+     "huong": 0,
+     "tay": "sau",
+     "cao": 0.25
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -6,
+      2,
+      4
+     ]
+    ],
+    [
+     2.4,
+     [
+      -5.5,
+      0,
+      1.0
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     2.4,
+     {
+      "surprised": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Sương tốt nhất — nhưng gom quá chậm, mùa đông lại không có. Chỉ nước suối là dễ… Phải chuẩn bị thứ thay thế từ sớm.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s19"
+}
