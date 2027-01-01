@@ -200,3 +200,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 26: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-26.md, chương 51 "Ngưng Khí mười bốn tầng") · bắt đầu lô chương 51–70 (tóm tắt: truyen/tom-tat-chuong-51-70.md)
 - Tập 27: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-27.md, chương 52–61 rút gọn "Chén trà")
 - Tập 28: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-28.md, chương 62 "Kiếp tới")
+- Tập 29: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-29.md, chương 63 "Cường thế")

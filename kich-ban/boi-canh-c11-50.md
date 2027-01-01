@@ -70,3 +70,4 @@ Nối tiếp `kich-ban/boi-canh-c1-10.md` (B01–B29 giữ mã). Mã mới từ 
 | B34 (thêm) | vườn thuốc Tôn — **bàn đá tròn + hai ghế đá** giữa vườn; chén trà sứ trắng trên bàn | chiều muộn → hoàng hôn đỏ → tối | 27 |
 | B44 (thêm) | khe núi sâu ngoài Hằng Nhạc (ném xác Tôn) | như B44, mép vực bên phải | chạng vạng tím, sương | 27 |
 | B54 | bầu trời Hằng Nhạc rộng (kiếp nạn) | toàn cảnh **Hằng Nhạc phong + Thương Tùng phong + cầu đá vòm** từ trên cao; núi đen khổng lồ treo trên; **màn sáng bát úp** trùm hai đỉnh | sáng trong → mây xám chì → tối như nhật thực | 28, 29 |
+| B52 (thêm 2) | Thương Tùng phong **sau khi trận vỡ** | đỉnh lún mấy chục trượng, tùng cổ thụ nghiêng đổ, **cầu đá gãy giữa** (hai mố cầu trơ trọi), mảnh bạch ngọc vỡ rải đài | trời xám | 29, 30 |
