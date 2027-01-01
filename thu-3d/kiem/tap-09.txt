@@ -156,3 +156,7 @@ s67: người đang nói (ton) mất đầu khỏi khung t=7.5
 s67: người đang nói (ton) mất đầu khỏi khung t=8.0
 s67: người đang nói (ton) mất đầu khỏi khung t=8.5
 s68: ton chìm 0.16m → bù
+s57b: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
+s57b: đèn quá mạnh ở mặt → đã hạ đèn còn 29%
+s57b: đèn quá mạnh ở mặt → đã hạ đèn còn 37%
+s57b: đèn quá mạnh ở mặt → đã hạ đèn còn 38%

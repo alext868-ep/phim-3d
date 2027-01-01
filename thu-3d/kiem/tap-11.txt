@@ -1,0 +1,30 @@
+s17: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s17: đèn quá mạnh ở mặt → đã hạ đèn còn 16%
+s17: đèn quá mạnh ở mặt → đã hạ đèn còn 30%
+s17: đèn quá mạnh ở mặt → đã hạ đèn còn 31%
+s18: đèn quá mạnh ở mặt → đã hạ đèn còn 29%
+s18: đèn quá mạnh ở mặt → đã hạ đèn còn 30%
+s18: đèn quá mạnh ở mặt → đã hạ đèn còn 31%
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 30%
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 32%
+s26: khung trống (không thấy nhân vật nào) t=0.0
+s26: khung trống (không thấy nhân vật nào) t=0.5 — đang có thoại
+s26: người đang nói (vh) mất đầu khỏi khung t=1.0
+s26: khung trống (không thấy nhân vật nào) t=1.0 — đang có thoại
+s26: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s30: đèn quá mạnh ở mặt → đã hạ đèn còn 56%
+s30: đèn quá mạnh ở mặt → đã hạ đèn còn 55%
+s33: khung trống (không thấy nhân vật nào) t=0.0
+s33: khung trống (không thấy nhân vật nào) t=0.5
+s33: khung trống (không thấy nhân vật nào) t=1.0
+s33: khung trống (không thấy nhân vật nào) t=1.5
+s33: khung trống (không thấy nhân vật nào) t=2.0
+s33: khung trống (không thấy nhân vật nào) t=2.5
+s33: khung trống (không thấy nhân vật nào) t=3.0
+s33: khung trống (không thấy nhân vật nào) t=3.5
+s33: khung trống (không thấy nhân vật nào) t=4.0
+s33: khung trống (không thấy nhân vật nào) t=4.5
+s41: khung trống (không thấy nhân vật nào) t=0.0
+s52: đèn quá mạnh ở mặt → đã hạ đèn còn 50%
+s52: đèn quá mạnh ở mặt → đã hạ đèn còn 48%
+s52: đèn quá mạnh ở mặt → đã hạ đèn còn 49%

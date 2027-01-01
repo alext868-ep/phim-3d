@@ -77,7 +77,7 @@ void main(){ vec2 d = (vUv - tam) * (1./48.) * .9; vec2 uv = vUv; float a = 0., 
   gl_FragColor = vec4(vec3(a/48.*manh), 1.); }`;
 const FS_VET = `// vệt loé ngang kiểu ống anamorphic: gom điểm rất sáng (đèn, phép, mặt trời) rồi kéo dài theo chiều ngang
 uniform sampler2D tMau; uniform vec2 res; uniform float nguong; varying vec2 vUv;
-void main(){ vec3 s = vec3(0.); float ws = 0.; for (int i=-24;i<=24;i++){ float x = float(i); float w = exp(-abs(x)/9.); vec3 c = texture2D(tMau, vUv + vec2(x*6./res.x, 0.)).rgb; float L = dot(c, vec3(.2126,.7152,.0722)); s += c*max(L - nguong, 0.)/max(L, 1e-3)*w; ws += w; }
+void main(){ vec3 s = vec3(0.); float ws = 0.; for (int i=-24;i<=24;i++){ float x = float(i); float w = exp(-abs(x)/9.); vec3 c = texture2D(tMau, vUv + vec2(x*6./res.x, 0.)).rgb; if (!(dot(c, vec3(1.)) < 1e4) || !(dot(c, vec3(1.)) >= 0.)) continue; /* điểm hỏng số (NaN/vô cực) kéo thành vệt đen ngang */ float L = dot(c, vec3(.2126,.7152,.0722)); s += c*max(L - nguong, 0.)/max(L, 1e-3)*w; ws += w; }
   gl_FragColor = vec4(s/ws*16., 1.); }`;
 const FS_CHAM = `// chấm màu cuối
 uniform sampler2D tMau, tSau, tTia, tVet; uniform float vetManh; uniform vec3 vetMau; uniform vec2 res; uniform float near, far, phoi, tp, bh, tmKieu, gian, khung, tiaManh;
@@ -99,7 +99,7 @@ void main(){
   for (int i=0;i<4;i++){ if (float(i) >= songN) break; vec4 s = song[i]; vec2 q = (uv - s.xy)*vec2(res.x/res.y, 1.); float r = length(q);
     float band = exp(-pow((r - s.z)/ (0.045 + s.z*.12), 2.)); uv -= normalize(q + 1e-5)*vec2(res.y/res.x, 1.)*band*s.w*.035; }
   float z = texture2D(tSau, uv).r; float d = sauTuyen(z); bool troi = z > .9999;
-  vec3 c = texture2D(tMau, uv).rgb;
+  vec3 c = texture2D(tMau, uv).rgb; if (!(dot(c, vec3(1.)) < 1e4)) c = texture2D(tMau, uv + 2./res).rgb;
   // bokeh theo độ sâu (gom mẫu đĩa vàng, trọng số theo CoC từng mẫu để chủ thể không lem ra nền)
   if (dofBat > .5) {
     float coc = clamp(abs(d - dofTieu)/max(d, .1) * dofMo * 18., 0., 14.); if (troi) coc = 14.*min(dofMo, 1.2);

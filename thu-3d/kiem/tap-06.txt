@@ -312,3 +312,8 @@ s54: đèn quá mạnh ở mặt → đã hạ đèn còn 32%
 s56: đèn quá mạnh ở mặt → đã hạ đèn còn 33%
 s55: đèn quá mạnh ở mặt → đã hạ đèn còn 31%
 s55: người đang nói (vl) mất đầu khỏi khung t=5.5
+s22: tsh lọt vào đồ vật → đẩy ra 0.11m; cha lọt vào đồ vật → đẩy ra 0.17m
+s30: đèn quá mạnh ở mặt → đã hạ đèn còn 21%
+s30: đèn quá mạnh ở mặt → đã hạ đèn còn 20%
+s30: đèn quá mạnh ở mặt → đã hạ đèn còn 19%
+s30: đèn quá mạnh ở mặt → đã hạ đèn còn 29%
