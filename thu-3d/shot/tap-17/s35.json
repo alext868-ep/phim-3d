@@ -1,0 +1,48 @@
+{
+ "dai": 3.6,
+ "boicanh": "bai-hoi",
+ "gio": "dem",
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.5
+  },
+  {
+   "loai": "dam-bong",
+   "vi": [
+    [
+     2.5,
+     -3.5,
+     2.0
+    ]
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.5,
+    0.9,
+    1.5
+   ],
+   "nhin": [
+    2.5,
+    1.9,
+    -3.5
+   ],
+   "fov": 42
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.25)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Kẻ tu vi cao cũng không tiện công khai đuổi theo. Đây là giao dịch hội của nội môn — giết người cướp đồ, sư phụ bên kia mà biết, quyết không dễ bỏ qua.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s35"
+}

@@ -1,0 +1,54 @@
+{
+ "dai": 3.4,
+ "boicanh": "vuon-thuoc",
+ "gio": "sang",
+ "bc": {
+  "tuyet": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.2,
+      3.8
+     ],
+     "huong": 90,
+     "tay": "om-quyen"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -7.4,
+    1.5,
+    6.0
+   ],
+   "nhin": [
+    -5.0,
+    1.4,
+    3.6
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Đệ tử Vương Lâm xin cầu kiến sư phụ.",
+   "at": 0.2,
+   "nv": "vl"
+  },
+  {
+   "vai": "ton",
+   "text": "Ngươi tới làm gì?",
+   "to": 1.1
+  }
+ ],
+ "ma": "s42"
+}

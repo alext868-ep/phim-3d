@@ -1,0 +1,102 @@
+{
+ "dai": 5.6,
+ "boicanh": "dai-dien",
+ "gio": "sang",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      0,
+      4.5
+     ],
+     "den": [
+      0,
+      2.2
+     ],
+     "t0": 0,
+     "t1": 3.0
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.3
+   }
+  },
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      0.6,
+      4.8
+     ],
+     "den": [
+      0.7,
+      2.6
+     ],
+     "t0": 0,
+     "t1": 3.0
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    0,
+    1.2
+   ],
+   "n": 30,
+   "r": 2.8,
+   "dx": 1.6,
+   "huong": 0
+  }
+ ],
+ "quan_chung": 10,
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.5,
+    1.7,
+    6.0
+   ],
+   "nhin": [
+    0,
+    1.3,
+    1.5
+   ],
+   "fov": 46,
+   "den": {
+    "fov": 42.3
+   }
+  }
+ ],
+ "chu": [
+  {
+   "text": "Tập sau: Hậu sơn",
+   "kieu": "giua",
+   "tu": 4.4,
+   "den": 5.6
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.5
+ },
+ "am": {
+  "sfx": [
+   [
+    "trong",
+    4.2,
+    0.6
+   ]
+  ],
+  "nhac": "cang",
+  "nhac_to": 0.35
+ },
+ "ma": "s58"
+}

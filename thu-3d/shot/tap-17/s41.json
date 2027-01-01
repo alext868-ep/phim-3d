@@ -1,0 +1,128 @@
+{
+ "dai": 5.0,
+ "boicanh": "chinh-vien",
+ "gio": "sang",
+ "hu": [
+  {
+   "loai": "co-phuon",
+   "vi": [
+    -4,
+    0,
+    -3.0
+   ],
+   "mau": 11545114
+  },
+  {
+   "loai": "co-phuon",
+   "vi": [
+    4,
+    0,
+    -3.0
+   ],
+   "mau": 11545114
+  },
+  {
+   "loai": "vat",
+   "ten": "song-nguyet",
+   "vi": [
+    0,
+    1.6,
+    -2.5
+   ],
+   "co": 3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    1.6,
+    -2.5
+   ],
+   "tu": 0,
+   "mau": "vang",
+   "co": 0.6
+  },
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    0,
+    3.2
+   ],
+   "n": 30,
+   "r": 3,
+   "huong": 180
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -2.5,
+      1.5
+     ],
+     "huong": 60,
+     "p": {
+      "handR": [
+       -0.2,
+       1.3,
+       0.5
+      ],
+      "fingR": "sword"
+     }
+    }
+   ]
+  },
+  "b": {
+   "ma": "nu-de-tu",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      2.4,
+      1.2
+     ],
+     "huong": -60,
+     "p": {
+      "handL": [
+       0.2,
+       1.2,
+       0.5
+      ],
+      "fingL": "palm"
+     }
+    }
+   ]
+  }
+ },
+ "quan_chung": 8,
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    5,
+    2.4,
+    7.5
+   ],
+   "nhin": [
+    0,
+    1.4,
+    -2.0
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.15)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Cả phái căng như dây đàn. Lọt vào mười người mạnh nhất — pháp bảo, đan dược, linh thạch, ngọc phù, thứ gì cũng có. Lần này chưởng môn còn mang ra trọng bảo Song Nguyệt Hoàn — di vật một tiền bối ba trăm năm trước, vừa công vừa thủ.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s41"
+}

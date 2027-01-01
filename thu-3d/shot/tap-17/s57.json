@@ -1,0 +1,157 @@
+{
+ "dai": 3.6,
+ "boicanh": "chinh-vien",
+ "gio": "sang",
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.4,
+      -1.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.4,
+      -1.4
+     ],
+     "huong": 160,
+     "p": {
+      "spine": [
+       0.35,
+       0,
+       0
+      ],
+      "handR": [
+       -0.2,
+       1.1,
+       0.4
+      ],
+      "fingR": "chi"
+     },
+     "t0": 1.2
+    }
+   ],
+   "bieucam_co": {
+    "angry": 1
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "nga",
+     "vi": [
+      0.2,
+      0.2
+     ],
+     "huong": 0,
+     "day": 1.4
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.2,
+      0.2
+     ],
+     "huong": 0,
+     "p": {
+      "p": {
+       "handL": [
+        0.1,
+        1.0,
+        0.3
+       ],
+       "handR": [
+        0.05,
+        1.0,
+        0.25
+       ],
+       "fingL": "cam"
+      }
+     },
+     "t0": 2.4
+    }
+   ],
+   "bieucam": [
+    [
+     0.4,
+     {
+      "angry": 0.6,
+      "sad": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "may-bay",
+   "nv": "ton",
+   "tu": 0,
+   "den": 0.5,
+   "co": 1.2
+  },
+  {
+   "loai": "bui-no",
+   "vi": [
+    0.2,
+    0,
+    0.2
+   ],
+   "tu": 0.3,
+   "co": 0.5
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2.8,
+    1.2,
+    2.6
+   ],
+   "nhin": [
+    0.3,
+    0.8,
+    -0.4
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "va": [
+   [
+    0.3,
+    0.4
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "text": "Theo ta vào. Còn dám làm ta mất mặt nữa — ta chịu chưởng môn phạt cũng phải một chưởng đập chết ngươi!",
+   "at": 1.2,
+   "nv": "ton"
+  },
+  {
+   "vai": "vl",
+   "text": "Nếu không phải tầng hai… cú này đã gãy tay.",
+   "nghi": true,
+   "nv": "vl"
+  },
+  {
+   "vai": "vl",
+   "text": "Đệ tử tuân lệnh.",
+   "to": 0.7,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s57"
+}

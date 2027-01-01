@@ -1,0 +1,71 @@
+{
+ "dai": 4.0,
+ "boicanh": "bai-hoi",
+ "gio": "dem",
+ "hu": [
+  {
+   "loai": "tuyet",
+   "dat": "tc",
+   "r": 1.0,
+   "manh": 0.5
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "tc",
+   "mau": "tim",
+   "manh": 0.35
+  },
+  {
+   "loai": "suong-den",
+   "nv": "vl",
+   "tu": -5,
+   "an": -4.1
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.0,
+      0.6
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ]
+  },
+  "tc": {
+   "ma": "truong-cuong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.2,
+      1.2
+     ],
+     "huong": -100,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "kieu": "ots",
+   "nv": "tc",
+   "doi": "vl"
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "bdvl",
+   "text": "Chất lỏng này tại hạ tình cờ có được. Ngoài một trăm giọt này, còn mấy chục giọt định giữ tự dùng — không có nhiều thế.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s22"
+}

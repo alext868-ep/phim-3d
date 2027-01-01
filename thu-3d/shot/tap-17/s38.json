@@ -1,0 +1,80 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "sang-suong",
+ "bc": {
+  "cuaSang": "#a8b0c0",
+  "den": false,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "khoi",
+   "vi": [
+    -1.8,
+    0.3,
+    -1.6
+   ],
+   "tu": 0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      -1.8,
+      -1.6
+     ],
+     "huong": 45
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      -1.2
+     ],
+     "huong": 60,
+     "tay": "buong",
+     "t0": 2.0
+    }
+   ],
+   "nhin": [
+    [
+     2.4,
+     [
+      2.0,
+      1.4,
+      1.0
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.0,
+    1.4,
+    1.2
+   ],
+   "nhin": [
+    -1.5,
+    0.8,
+    -1.2
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Tới khi trời sáng, đan hết hiệu lực, lộ mặt thật — cậu mới dám về.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s38"
+}

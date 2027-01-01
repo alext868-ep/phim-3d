@@ -1,0 +1,105 @@
+{
+ "dai": 4.6,
+ "boicanh": "hnp-khu",
+ "gio": "sang",
+ "bc": {
+  "chum": false,
+  "nhaNam": false,
+  "tuyet": true
+ },
+ "nv": {
+  "k1": {
+   "ma": "truong-ho",
+   "mau": [
+    0.52,
+    0.5,
+    0.46
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.0,
+      1.0
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "don-ganh",
+     "rightShoulder",
+     {
+      "pos": [
+       0,
+       0.05,
+       0
+      ],
+      "rot": [
+       0,
+       1.5708,
+       0
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:k2"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  },
+  "k2": {
+   "ma": "de-tu-hnp",
+   "mau": [
+    0.6,
+    0.56,
+    0.5
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.0,
+      1.5
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:k1"
+    ]
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "k1",
+   "k2"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "thoai": [
+  {
+   "vai": "kd",
+   "text": "Trương sư huynh đoạt giải nhất! Nhưng nghe nói là vì không có sư huynh áo tím nào dự.",
+   "at": 0.2,
+   "nv": "k1"
+  },
+  {
+   "vai": "kd2",
+   "text": "Còn Vương Trác — tân nhân vương, không ai ngờ khác! Giờ hắn vênh váo lắm, chẳng coi ai ra gì.",
+   "nv": "k2"
+  }
+ ],
+ "ma": "s51"
+}

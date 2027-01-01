@@ -1,0 +1,59 @@
+{
+ "dai": 3.0,
+ "boicanh": "bai-hoi",
+ "gio": "dem",
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.4
+  },
+  {
+   "loai": "suong-den",
+   "nv": "vl",
+   "tu": -5,
+   "an": -4.1
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.0,
+      1.8
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3.0,
+    1.6,
+    3.0
+   ],
+   "nhin": [
+    -4.0,
+    1.3,
+    1.8
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Giọng điệu này… quen quá. Mười phần tám chín là Vương Trác. Nhưng dáng người, giọng nói, mặt mũi — đều giấu trong sương cả. Không chắc được.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s06"
+}

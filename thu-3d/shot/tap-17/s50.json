@@ -1,0 +1,120 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "cuaSang": "#1a2030",
+  "den": true,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "choi",
+   "vi": [
+    -2.2,
+    0,
+    1.6
+   ],
+   "rot": [
+    0,
+    0,
+    0.2
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bao-tai",
+   "vi": [
+    -1.9,
+    0,
+    -1.9
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "thung",
+   "vi": [
+    1.9,
+    0,
+    -1.9
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bao-tai",
+   "vi": [
+    2.0,
+    0,
+    0.4
+   ]
+  },
+  {
+   "loai": "kiem-quang",
+   "a": [
+    20,
+    14,
+    -30
+   ],
+   "b": [
+    -10,
+    16,
+    -40
+   ],
+   "tu": 0.6,
+   "den": 1.6
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0.2,
+      -0.3
+     ],
+     "huong": 90
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    1.4,
+    1.6
+   ],
+   "nhin": [
+    0.0,
+    0.6,
+    -0.4
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Hôm sau, tỉ thí bắt đầu. Cậu không đi xem — tranh từng khắc củng cố tầng hai.",
+   "at": 0.3
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "cuoi-xa",
+    0.2,
+    0.15,
+    3.0
+   ]
+  ]
+ },
+ "ma": "s50"
+}

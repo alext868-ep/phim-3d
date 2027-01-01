@@ -1,0 +1,87 @@
+{
+ "dai": 3.6,
+ "boicanh": "bai-hoi",
+ "gio": "dem",
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.3
+  },
+  {
+   "loai": "suong-den",
+   "nv": "vl",
+   "tu": -5,
+   "an": -4.1
+  },
+  {
+   "loai": "vat",
+   "ten": "ngoc-gian",
+   "vi": [
+    0.35,
+    1.3,
+    0.75
+   ],
+   "rot": [
+    0.3,
+    0.6,
+    0
+   ]
+  },
+  {
+   "loai": "ngoc-gian",
+   "nv": "vl",
+   "tu": 0.6,
+   "den": 2.8
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.0,
+      0.6
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.0,
+    1.75,
+    1.4
+   ],
+   "nhin": [
+    0.1,
+    1.45,
+    0.6
+   ],
+   "fov": 38
+  }
+ ],
+ "chu": [
+  {
+   "text": "四 … 九",
+   "kieu": "giua",
+   "tu": 1.2,
+   "den": 2.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Đúng rồi — không sai.",
+   "nghi": true,
+   "at": 2.6,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s24"
+}

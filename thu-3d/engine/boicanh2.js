@@ -308,3 +308,36 @@ BOICANH['bai-hoi'] = (k, o) => {
   for (let i = 0; i < 12; i++) daKhoi(s, [(hash(i, 7) - 0.5) * 16, 0, -4 - hash(i, 8) * 4], 0.3 + hash(i, 9) * 0.5, i + 200, { reu: 0 });
   return { tam: [0, 0, 0] };
 };
+
+// ---------- B48 hậu sơn: thung lũng trọc không cỏ, ánh sáng trắng dịu khắp nơi; vách đá khổng lồ bên PHẢI (mặt vách x = 8, nhìn về -x) chi chít hang tổ ong (o.hang: danh sách [y, z] các hang), bãi đất trái-dưới quanh (0,0) ----------
+BOICANH['hau-son'] = (k, o) => {
+  const s = k.scene; const dat = new THREE.Mesh(new THREE.PlaneGeometry(120, 120, 60, 60), daMat('#8a8276', 0.2, 20)); dat.rotation.x = -Math.PI / 2; const P = dat.geometry.attributes.position;
+  for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i); const r = Math.hypot(x, y); P.setZ(i, (r > 14 ? (r - 14) * 0.35 : 0) + 0.15 * nhieu(x * 0.3, y * 0.3, 5)); } dat.geometry.computeVertexNormals(); dat.receiveShadow = true; s.add(dat);
+  const vach = new THREE.Mesh(new THREE.PlaneGeometry(60, 40, 90, 60), daMat('#6e665c', 0.5, 6)); vach.rotation.y = -Math.PI / 2; vach.position.set(8, 20, 0); const Q = vach.geometry.attributes.position;
+  for (let i = 0; i < Q.count; i++) Q.setZ(i, 0.8 * nhieu(Q.getX(i) * 0.15, Q.getY(i) * 0.15, 7) + 0.25 * nhieu(Q.getX(i), Q.getY(i), 8)); vach.geometry.computeVertexNormals(); vach.receiveShadow = true; s.add(vach);
+  const toi = new THREE.MeshBasicMaterial({ color: 0x0c0a08 }), daBit = daMat('#5a544c', 0.4, 2); const HANG = [];
+  for (let r = 0; r < 9; r++) for (let c = 0; c < 16; c++) { const y = 1.8 + r * 2.6 + (c % 2) * 1.2, z = -18 + c * 2.4 + (hash(r, c) - 0.5) * 0.8; if (y > 26) continue; HANG.push([y, z]);
+    const m = new THREE.Mesh(new THREE.CircleGeometry(0.55 + hash(c, r) * 0.2, 10), toi); m.scale.set(1, 1.4, 1); m.rotation.y = -Math.PI / 2; m.position.set(7.92, y, z); s.add(m);
+    box(s, 0.5, 0.15, 1.3, daBit, [7.7, y - 0.85, z], { outline: 0.006 }); if (hash(r + 3, c + 7) < 0.35) { const b = new THREE.Mesh(new THREE.BoxGeometry(0.3, 1.7, 1.2), daBit); b.position.set(7.82, y, z); s.add(b); } }
+  k.hang = HANG; for (let i = 0; i < 8; i++) daKhoi(s, [(hash(i, 1) - 0.5) * 10 - 2, 0, (hash(i, 2) - 0.5) * 14], 0.3 + hash(i, 3) * 0.5, i + 300, { reu: 0 });
+  for (const z of [-30, 30]) { const v2 = new THREE.Mesh(new THREE.PlaneGeometry(60, 30), daMat('#7a7268', 0.5, 4)); v2.position.set(-8, 12, z); v2.rotation.y = z > 0 ? Math.PI : 0; s.add(v2); }
+  const am = new THREE.HemisphereLight(0xf2f0ea, 0x8a8276, 1.1); s.add(am); s.fog = new THREE.Fog(0xe6e4de, 20, 90);
+  k.capNhat.push(t => { for (let i = 0; i < 60; i++) { const p = V((hash(i, 11) - 0.5) * 20, 1 + hash(i, 12) * 12, (hash(i, 13) - 0.5) * 30); p.y += Math.sin(t * 0.3 + i) * 0.3; k.FX.emit(p, 0.04, [0.8, 1, 0.9], 0.35 * (0.5 + 0.5 * Math.sin(t + i))); } }); // linh khí lơ lửng
+  return {};
+};
+// ---------- B49 hang đá tu luyện: hang nhỏ ~3x3, giường đá giữa-sau, tay nắm đá vách TRÁI (-1.4, 1.2, 0), cửa hang phía +z (z = 1.6); o.cua: 0 mở → 1 đóng, hoặc o.ha [t0,t1] phiến đá hạ xuống / o.nang [t0,t1] nâng lên ----------
+BOICANH['hang-da'] = (k, o) => {
+  const s = k.scene; const da = daMat('#5e5850', 0.5, 3);
+  const geo = new THREE.SphereGeometry(2.2, 40, 24, 0, Math.PI * 2, 0, Math.PI * 0.62); const P = geo.attributes.position; for (let i = 0; i < P.count; i++) { const v = V(P.getX(i), P.getY(i), P.getZ(i)); v.multiplyScalar(1 + 0.08 * nhieu(v.x * 2, v.y * 2, v.z * 2)); P.setXYZ(i, v.x * 1.1, v.y * 0.95, v.z); } geo.computeVertexNormals();
+  const vom = new THREE.Mesh(geo, da); vom.material.side = THREE.BackSide; s.add(vom); mesh(new THREE.CircleGeometry(2.5, 24), daMat('#4e4840', 0.2, 2), s, [0, 0.01, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
+  box(s, 1.8, 0.45, 0.8, daMat('#6a645a', 0.3, 1), [0, 0.225, -1.2], { outline: 0.01 }); // giường đá
+  box(s, 0.12, 0.3, 0.12, daMat('#7a7468', 0.3, 1), [-1.95, 1.2, 0], { outline: 0.006 }); mesh(new THREE.TorusGeometry(0.1, 0.03, 6, 12), toon(0x6a645a), s, [-1.88, 1.05, 0], { rot: [0, Math.PI / 2, 0], outline: 0.004 }); // tay nắm đá
+  const ngoai = mesh(new THREE.PlaneGeometry(4, 3), new THREE.MeshBasicMaterial({ color: 0xf4f2ec }), s, [0, 1.3, 2.4], { rot: [0, Math.PI, 0], cast: false, outline: false });
+  const phien = box(s, 2.4, 2.6, 0.3, daMat('#6a6258', 0.4, 2), [0, 3.6, 1.75], { outline: 0.01 });
+  const sang = new THREE.PointLight(0xf8f4ea, 3, 7, 1.2); sang.position.set(0, 1.4, 1.9); s.add(sang);
+  k.capNhat.push(t => { let c = o.cua ?? 0; if (o.ha && t >= o.ha[0]) c = clamp((t - o.ha[0]) / (o.ha[1] - o.ha[0]), 0, 1); if (o.nang && t >= o.nang[0]) c = 1 - clamp((t - o.nang[0]) / (o.nang[1] - o.nang[0]), 0, 1);
+    phien.position.y = 3.6 - 2.3 * c; sang.intensity = 3 * (1 - c) + 0.05; ngoai.visible = c < 0.99;
+    if ((o.ha && t > o.ha[0] && t < o.ha[1] + 0.6) || (o.nang && t > o.nang[0] && t < o.nang[1])) for (let i = 0; i < 12; i++) k.DUST.emit(V((hash(i, 1) - 0.5) * 2.2, phien.position.y - 1.3 + hash(i, 2) * 0.4 - ((t * 2 + hash(i, 3)) % 1) * 1.2, 1.6), 0.05 + hash(i, 4) * 0.06, [0.55, 0.52, 0.48], 0.7); });
+  if (o.lanQuang !== false) { const l = new THREE.PointLight(0x7af0d0, 1.2, 4, 1.5); l.position.set(0.6, 0.6, -1.0); s.add(l); k.capNhat.push(t => k.FX.emit(V(0.6, 0.55, -1.0), 0.18, [0.5, 1, 0.85], 0.8)); } // viên đá lân quang
+  return { tayNam: [-1.9, 1.05, 0] };
+};

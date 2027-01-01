@@ -1,0 +1,68 @@
+{
+ "dai": 3.4,
+ "boicanh": "vuon-thuoc",
+ "gio": "sang",
+ "bc": {
+  "tuyet": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.2,
+      3.8
+     ],
+     "huong": 90,
+     "tay": "om-quyen",
+     "p": {
+      "spine": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Sư phụ, trên núi buồn quá — đệ tử muốn xuống núi một chuyến, qua Tết mới về, có được không ạ?",
+   "at": 0.2,
+   "nv": "vl"
+  },
+  {
+   "vai": "vl",
+   "text": "Tạp Vụ Xứ đông người nhiều mắt — phải tìm chỗ khác tu.",
+   "nghi": true,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s46"
+}

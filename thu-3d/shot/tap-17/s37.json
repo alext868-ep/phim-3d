@@ -1,0 +1,101 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#0e1220",
+  "den": false,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "suong-den",
+   "nv": "vl",
+   "tu": -5,
+   "an": -4.1
+  },
+  {
+   "loai": "vat",
+   "ten": "thung",
+   "vi": [
+    1.8,
+    0,
+    -1.8
+   ],
+   "rot": [
+    1.5,
+    0,
+    0
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ghe-vat",
+   "vi": [
+    -1.5,
+    0,
+    1.5
+   ],
+   "rot": [
+    0,
+    0.5,
+    1.6
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      0.5,
+      2.3
+     ],
+     "den": [
+      -1.8,
+      -1.6
+     ],
+     "t0": 0,
+     "t1": 1.6
+    },
+    {
+     "hd": "ngoi-bet",
+     "t0": 1.6,
+     "vi": [
+      -1.8,
+      -1.6
+     ],
+     "huong": 45
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    1.5,
+    1.4
+   ],
+   "nhin": [
+    -1.0,
+    0.6,
+    -0.8
+   ],
+   "fov": 48
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Kẻ ta ngại nhất — là gã áo tím. Chưa được về Tạp Vụ Xứ.",
+   "nghi": true,
+   "at": 1.8,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s37"
+}

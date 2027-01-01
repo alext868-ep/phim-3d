@@ -1,0 +1,56 @@
+{
+ "dai": 4.6,
+ "boicanh": "vuon-thuoc",
+ "gio": "sang",
+ "bc": {
+  "tuyet": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.2,
+      3.8
+     ],
+     "huong": 90,
+     "tay": "om-quyen"
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3.6,
+    1.5,
+    5.4
+   ],
+   "nhin": [
+    -5.4,
+    1.4,
+    3.8
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "text": "Hừ, ngươi còn biết điều. Lần này đệ tử của Đạo Hư sư thúc ngươi là Vương Trác — tuổi nhỏ đã Ngưng Khí tầng một đỉnh. Ngươi có đi cũng vô ích — người ta một ngón tay là bóp chết ngươi.",
+   "at": 0.2
+  },
+  {
+   "vai": "vl",
+   "text": "Vương Trác từ nhỏ thông minh, linh căn đầy đủ — đệ tử sao sánh được.",
+   "nv": "vl"
+  }
+ ],
+ "ma": "s44"
+}

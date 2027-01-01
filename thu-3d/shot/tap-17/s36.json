@@ -1,0 +1,90 @@
+{
+ "dai": 3.4,
+ "boicanh": "rung",
+ "gio": "dem",
+ "bc": {
+  "tuyet": true
+ },
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.8
+  },
+  {
+   "loai": "suong-den",
+   "nv": "vl",
+   "tu": -5,
+   "an": -4.1
+  },
+  {
+   "loai": "phu-chan",
+   "nv": "vl",
+   "tu": 0,
+   "den": 3.4
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      8,
+      0
+     ],
+     "den": [
+      -8,
+      0.4
+     ],
+     "t0": 0,
+     "t1": 3.4,
+     "chuky": 0.28
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": -70,
+    "xa": 2.4,
+    "cao": 0.2
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc"
+   },
+   "fov": 50
+  }
+ ],
+ "hk": {
+  "toc": [
+   0,
+   3.4,
+   0.7,
+   0.7
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Tốc độ của tiên phù — cộng dồn được.",
+   "at": 0.3
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "vut-nhanh",
+    0,
+    0.4,
+    3.4
+   ]
+  ]
+ },
+ "ma": "s36"
+}

@@ -1,0 +1,168 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "cuaSang": "#1a2030",
+  "den": true,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "choi",
+   "vi": [
+    -2.2,
+    0,
+    1.6
+   ],
+   "rot": [
+    0,
+    0,
+    0.2
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bao-tai",
+   "vi": [
+    -1.9,
+    0,
+    -1.9
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "thung",
+   "vi": [
+    1.9,
+    0,
+    -1.9
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bao-tai",
+   "vi": [
+    2.0,
+    0,
+    0.4
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0.2,
+      -0.3
+     ],
+     "huong": 90
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      0.4
+     ],
+     "huong": 0,
+     "tay": "buong",
+     "t0": 1.2
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "blink": 1
+     }
+    ],
+    [
+     0.3,
+     {
+      "surprised": 0.8
+     }
+    ],
+    [
+     1.6,
+     {
+      "relaxed": 0.3
+     }
+    ]
+   ]
+  },
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.8,
+      1.8
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.2,
+       1.3,
+       0.5
+      ],
+      "fingR": "chi"
+     },
+     "t0": 1.0
+    }
+   ],
+   "an": [
+    [
+     0,
+     true
+    ],
+    [
+     1.0,
+     false
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 1,
+    "aa": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.2,
+    1.5,
+    1.4
+   ],
+   "nhin": [
+    0.6,
+    1.2,
+    0.6
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "loe": [
+   [
+    0.3,
+    0.3
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "text": "Vương Lâm! Ngươi điếc à?! Không nghe thấy chuông à?! Cả phái tập huấn đủ mặt rồi — thiếu mỗi mình ngươi! Ngươi… ngươi muốn tức chết ta!!",
+   "to": 1.3,
+   "at": 1.2,
+   "nv": "ton"
+  }
+ ],
+ "ma": "s55"
+}

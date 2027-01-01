@@ -1,0 +1,60 @@
+{
+ "dai": 5.6,
+ "boicanh": "vuon-thuoc",
+ "gio": "sang",
+ "bc": {
+  "tuyet": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.2,
+      3.8
+     ],
+     "huong": 90,
+     "tay": "om-quyen"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -7.6,
+    1.6,
+    5.2
+   ],
+   "nhin": [
+    -4.6,
+    1.4,
+    3.6
+   ],
+   "fov": 44
+  }
+ ],
+ "chu": [
+  {
+   "text": "Huyền Đạo Tông — tông môn láng giềng",
+   "kieu": "goc",
+   "tu": 2.4,
+   "den": 5.4
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "text": "Xuống núi? Không được! Bốn năm nữa là đại hội giao lưu với Huyền Đạo Tông. Chưởng môn sư bá ngươi đã ra lệnh — qua Tết, phần lớn nội môn đệ tử tập huấn bốn năm. Ngươi cũng đi!",
+   "to": 1.1,
+   "at": 0.2
+  }
+ ],
+ "ma": "s47"
+}

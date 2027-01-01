@@ -1,0 +1,67 @@
+{
+ "dai": 3.4,
+ "boicanh": "vuon-thuoc",
+ "gio": "sang",
+ "bc": {
+  "tuyet": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.2,
+      3.8
+     ],
+     "huong": 90,
+     "tay": "om-quyen"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "text": "Nửa năm nay — tìm được hồ lô nào không?",
+   "at": 0.2
+  },
+  {
+   "vai": "vl",
+   "text": "Chuyện này lạ lắm ạ — đệ tử ra suối bao nhiêu lần, chẳng thấy cái nào trôi xuống nữa.",
+   "nv": "vl"
+  },
+  {
+   "vai": "ton",
+   "text": "Còn việc gì không? Không thì cút! Thấy ngươi là ta tức!",
+   "to": 1.1
+  }
+ ],
+ "ma": "s45"
+}

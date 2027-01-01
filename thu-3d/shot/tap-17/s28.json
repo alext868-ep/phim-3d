@@ -1,0 +1,68 @@
+{
+ "dai": 4.4,
+ "boicanh": "bai-hoi",
+ "gio": "dem",
+ "hu": [
+  {
+   "loai": "suong-den",
+   "nv": "vl",
+   "tu": -5,
+   "an": 99
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.0,
+      0.6
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.65,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7) contrast(1.2)"
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Câu đó… độc thật. Nghe thì như mời ta — nhưng thực ra là nói cho cả bãi: ai có thứ nước này, tới chỗ ta đổi bất cứ thứ gì. Một câu — đẩy ta tới ngay mép vực.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s28"
+}

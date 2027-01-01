@@ -1,0 +1,113 @@
+{
+ "dai": 5.6,
+ "boicanh": "bai-hoi",
+ "gio": "dem",
+ "hu": [
+  {
+   "loai": "tuyet",
+   "dat": "tc",
+   "r": 1.0,
+   "manh": 0.5
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "tc",
+   "mau": "tim",
+   "manh": 0.35
+  }
+ ],
+ "nv": {
+  "tc": {
+   "ma": "truong-cuong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.2,
+      1.2
+     ],
+     "huong": 60,
+     "tay": "sau"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      3.2,
+      1.2
+     ],
+     "huong": -60,
+     "tay": "sau",
+     "t0": 0.6,
+     "tu_huong": 60,
+     "xoay": 0.6
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      3.2,
+      1.2
+     ],
+     "huong": 80,
+     "p": {
+      "handR": [
+       -0.55,
+       1.2,
+       0.2
+      ],
+      "fingR": "palm"
+     },
+     "t0": 4.2
+    },
+    {
+     "hd": "di",
+     "tu": [
+      3.2,
+      1.2
+     ],
+     "den": [
+      9,
+      1.0
+     ],
+     "t0": 4.8,
+     "t1": 5.6
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.4,
+    "happy": 0.15
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tc",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tc",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tc",
+   "text": "Nếu còn kiếm được thứ nước này — cứ tới hậu sơn tìm ta. Tạo Hoá Đan, phi kiếm, ngọc phù — cả khẩu quyết từ tầng mười trở lên — ta đều có cách.",
+   "to": 1.1,
+   "at": 0.8,
+   "nv": "tc"
+  }
+ ],
+ "ma": "s27"
+}

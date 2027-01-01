@@ -1,0 +1,107 @@
+{
+ "dai": 4.6,
+ "boicanh": "bai-hoi",
+ "gio": "dem",
+ "hu": [
+  {
+   "loai": "tuyet",
+   "manh": 0.3
+  },
+  {
+   "loai": "suong-den",
+   "nv": "vl",
+   "tu": -5,
+   "an": -4.1
+  },
+  {
+   "loai": "vat",
+   "ten": "binh-su",
+   "vi": [
+    0.25,
+    1.2,
+    0.95
+   ]
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    0.25,
+    1.3,
+    0.95
+   ],
+   "tu": 1.0
+  },
+  {
+   "loai": "ma-troi",
+   "vi": [
+    [
+     -1.2,
+     2.0,
+     0.5
+    ],
+    [
+     1.6,
+     2.2,
+     0.3
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.0,
+      0.6
+     ],
+     "huong": 20,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "cham": [
+  [
+   1.0,
+   3.0,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.9,
+    1.35,
+    2.2
+   ],
+   "nhin": [
+    0.2,
+    1.25,
+    0.9
+   ],
+   "fov": 38
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "chuong-cao",
+    1.0,
+    0.15,
+    2.5
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "bdvl",
+   "text": "Một giọt bằng một viên Đoạt Linh Đan — chất lỏng thần bí. Trong này khoảng một trăm giọt. Chỉ đổi khẩu quyết Ngưng Khí từ tầng ba trở đi.",
+   "at": 0.4
+  }
+ ],
+ "ma": "s10"
+}
