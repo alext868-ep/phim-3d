@@ -1,0 +1,64 @@
+# Quy ước kịch bản 3D — Tiên Nghịch chương 1–10
+
+Đọc kèm: `.claude/skills/phim-3d/SKILL.md` (hướng duy nhất: 3D toon three.js + VRM), `SO-TAY-DAO-DIEN.md` (luật máy/dàn cảnh/diễn — áp cho 3D, bỏ phần "con rối 2D/phóng ảnh"), `truyen/tom-tat-chuong-01-10.md`, `kich-ban/nhan-vat-c1-10.md`, `kich-ban/boi-canh-c1-10.md`.
+
+## Chia tập (chốt 01/01/2027)
+| Tập | Tên | Chương | Thời lượng | Móc câu | Cao trào | Kết / nhá tập sau |
+|---|---|---|---|---|---|---|
+| 1 | Ly hương | 1 | ~2'10" | bóng tiên nhân bay ngang trăng | Vương Trác sỉ nhục → VL thề với cha | xe đi, nhá "Ngày tuyển chọn" |
+| 2 | Tiên nhân | 2–3 | ~2'50" | "Không hợp lệ" ×3 (cảnh thử linh căn nhảy trước) | tay áo đen đặt lên đầu VL: "Không hợp lệ!" | VL bước lên bậc đá; nhá "Bậc thang vô tình" |
+| 3 | Vô tình | 4 | ~2'30" | thí sinh trượt chân rơi, ô quang chộp giữa không | VL bò máu tới cách đỉnh 10 trượng — "Hết giờ!"; Kiếm Linh Các hất văng | "Không hợp lệ. Kế tiếp."; nhá tiệc mừng ở nhà |
+| 4 | Thế lợi | 5–6–7 (đầu) | ~3'00" | trường hồng rơi giữa tiệc, cả sân im phắc | họ hàng trở mặt → Cha vớ ghế, Chú Tư doạ → **lời thề của VL** | cả nhà rời đại trạch; nhá "đêm để thư" |
+| 5 | Hạt châu đá | 7 (cuối) – 8 | ~2'40" | bạch hổ vồ — VL nhảy vực (nhảy trước), rồi quay lại đêm để thư | phong nhãn hút vào hang; ăn chim sống; hạt châu | sương chữa tay: "Hạt châu này nhất định là bảo bối!" |
+| 6 | Nhập môn | 9–10 | ~3'00" | dây áo đứt, VL rơi xuống đá (nhảy trước) | "Thiết Trụ, con ở đâu?" — cha tìm thấy; trưởng lão phá lệ (khối tinh thiết) | Trương Hổ: "Hoàng Thử Lang… mai huynh sẽ biết"; nhá gánh nước |
+
+Tổng ~16 phút. Xuất `xuat/tap-NN.mp4`, ghép `xuat/tien-nghich-chuong-1-10.mp4` (phim-3d lo).
+
+## Trục hành trình (giữ cả 6 tập)
+- **PHẢI = thế giới tiên / Hằng Nhạc Phái / tương lai.** **TRÁI = nhà, làng, gia tộc, quá khứ.**
+- Người từ ngoài đến (tiên nhân, khách) vào từ **PHẢI**. Đi về Hằng Nhạc: **trái → phải**. Về nhà: **phải → trái**. Ngoái nhìn quá khứ = nhìn trái.
+- Khảo hạch: **"đứng sang trái" = trượt** (đúng truyện, trùng trục: trái = bị đẩy về quê), **phải = được chọn**.
+- Bậc đá Hằng Nhạc leo **từ trái-dưới lên phải-trên**. Đỉnh núi / đại điện luôn ở phải-trên.
+- Đối đầu trong sân đại trạch: nhà VL bên **TRÁI**, Bác Cả – Vương Trác – họ hàng trở mặt bên **PHẢI**; máy luôn ở một phía trục đó (trục 180°).
+
+## Mẫu một shot
+```
+#### Sxx-NN · 3.0s · CỠ · MÁY: YÊN | <một chuyển động + lý do>
+- Bối cảnh/giờ: mã bối cảnh (boi-canh-c1-10.md), giờ, nguồn sáng chính + hướng
+- Dàn cảnh: MÃ-NV (x%, y% trong khung; đứng/ngồi; nhìn →/←), vào/ra từ đâu
+- Diễn: 0.0s … 1.2s … (theo giây, có chuẩn bị → thực hiện → dư âm; người nghe phản ứng)
+- Thoại: MÃ: "…"  (NGHĨ = lời trong đầu, không nhép miệng; DẪN = dẫn truyện)
+- HU: hiệu ứng (≤3, có nguồn)   · ÂT: tiếng động / nhạc
+- Nhấn: shot nói điều gì
+```
+Toạ độ `(x%, y%)` từ góc trên-trái khung; người toàn thân neo ở chân, bán thân neo ở cổ áo. Cỡ: **TOÀN** (cả người + bối cảnh) · **TRUNG** (gối/hông trở lên) · **TCN** (trung cận, ngực) · **CẬN** (mặt) · **ĐT** (đặc tả: mắt, tay, đồ vật).
+
+## Bộ hành động (HanhDong) cần có trong engine 3D
+Nhịp sống mặc định mọi nhân vật: **thở, chớp mắt 3–5s, đổi trọng tâm, nhìn người đang nói**.
+| Nhóm | Hành động | Dùng ở tập |
+|---|---|---|
+| Thường | đứng · đi (chân chạm đất, không trượt) · chạy lon ton · ngồi ghế/đất · ngồi xe ngựa (nảy theo xe) · nằm · ngủ gật · đứng dậy · quay người · quay đầu · cúi đầu · ngẩng | 1–6 |
+| Lễ | chắp tay vái · cúi chào · quỳ · dập đầu · khúm núm (lưng gập, hai tay xoa) · chắp tay sau lưng (kẻ cả) | 1–6 |
+| Nói/nghe | nhép miệng theo tiếng · gật · lắc · nhíu mày · nhếch mép · bĩu môi · hừ mũi (hất cằm) · ngáp · cười lớn (ngửa người) · khóc (vai run, lau nước mắt) · nghiến răng · cắn môi | 1–6 |
+| Tay/đồ | cầm–trao–nhận (sách, tay nải, hộp ngọc, chén rượu, khoai lang, áo, thẻ bài, hạt châu) · xoa đầu · đặt tay lên vai · vỗ vai · ôm · kéo tay áo · chỉ tay · nắm chặt tay · vớ ghế giơ lên · cản người (ôm ngang) · kéo ra sau lưng | 1–6 |
+| Thể lực | leo bậc (mệt dần: 3 mức) · bò bằng tay · trượt chân rơi · ngã nghiêng · ngất · bị hất lùi (trượt gót, tay che mặt) · nhảy xuống vực · rơi (xoay người, tay quơ) · bị hút dính vách · lăn tránh · tụt dây · đu cành · tiếp đất cuộn lăn · gượng ngồi · đi khập khiễng · gánh nước (đòn gánh) | 3, 5, 6 |
+| Tiên pháp | **kiếm quang giáng** (vệt sáng xé mây → tan → người đứng, áo tóc còn bay) · **ngự kiếm / trường hồng** (cả người thành vệt cầu vồng) · **phất tay áo cuốn người** · **kẹp nách bay** · **đặt tay đỉnh đầu thử linh căn** (lòng bàn tay loé sáng: trắng xám = trượt, vàng kim = đạt) · **ô quang chộp người rơi** · **bay thả người xuống bậc đá / lướt bậc** · **lực vô hình đẩy lùi** (sóng khí gợn + bụi tròn) · **truyền âm từ xa** (chữ vang, không thấy người) | 2, 3, 4, 6 |
+| Thú/vật | bạch hổ: rình – thở – gầm – vồ · chim bay bị hút đập vách · xương trôi theo lực hút · sương rỉ từ hạt châu | 5 |
+
+Nếu hành động chưa có: phim-3d dựng; tạm thời khung hông trở lên / cắt cận để giấu (SO-TAY 3.3).
+
+## Ánh sáng theo cảm xúc (chuỗi màu từng tập)
+- Tập 2: xe đêm lam → rạng sáng hồng xám (đại trạch) → nắng trưa xanh trong (sơn môn) → chiều nghiêng lạnh dần khi trượt.
+- Tập 3: nắng gắt → hoàng hôn đỏ → đêm lam (vệt máu) → rạng sáng trắng lạnh → Kiếm Linh Các xám mây.
+- Tập 4: chiều vàng đỏ tiệc tùng (ấm giả) → sau khi lộ tin: đèn lồng đỏ + bóng đổ gắt, khử màu dần → xe đêm.
+- Tập 5: đêm trăng (để thư) → rừng xanh sẫm → sáng trên núi lẻ → vực xám → hang tối + 1 vệt nắng → sáng sớm vàng (sương châu lấp lánh).
+- Tập 6: đáy vực chiều → trường hồng lam → đỉnh Hằng Nhạc chiều vàng → đại điện nến đỏ trầm → sân Tạp Vụ Xứ trưa xám → dãy nhà ký danh chiều tối.
+
+## Giọng (edge-tts, chỉnh pitch/rate)
+DẪN nam trầm (NamMinh −8%) · VL thiếu niên (NamMinh +10% pitch) · CHA nam trung niên quê (NamMinh −4%) · MẸ (HoaiMy −2%) · CT sang sảng (NamMinh rate +8%) · BC kẻ cả chậm · VT kiêu, chậm lười · VH (Vương Hạo) nhanh, lanh lảnh · TSH (Trương sư huynh) lạnh, ngắn · TAM (áo đen) vô cảm, đều · nữ đệ tử (HoaiMy, lạnh) · trưởng lão: già, khàn, mỗi người khác pitch.
+
+## Xưng hô
+- Tiên nhân ↔ phàm nhân: phàm nhân gọi **"thượng tiên"**, tự xưng **"tiểu tử / tiểu nhân"**; tiên nhân gọi **"ngươi / bọn ngươi"**, tự xưng **"ta"**.
+- Trong môn: **sư huynh / sư đệ / sư thúc**; trưởng lão gọi nhau "**Mã trưởng lão**, **Lý trưởng lão**".
+- Vương Trác với VL: **"mày – tao"** (khinh), tự xưng **"bổn thiếu gia"** trước người ngoài. Vương Hạo: **"tiểu gia"**, gọi VL **"anh Thiết Trụ"**.
+- Trong họ: Cha gọi Chú Tư **"chú Tư / lão Tứ"**, Chú Tư gọi Cha **"nhị ca"**; Bác Cả gọi Cha **"nhị đệ / lão nhị"**; họ hàng gọi Cha **"nhị ca / lão nhị"**, gọi Mẹ **"nhị tẩu"**.
