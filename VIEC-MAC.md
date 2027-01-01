@@ -162,10 +162,10 @@ Mô tả: `truyen/tom-tat-chuong-51-70.md`. (Bản Khởi Điểm hiện hành g
 - [ ] phac-nam-tu — **Phác Nam Tử** — thuỷ tổ Nguyên Anh Huyền Đạo Tông: thân hình **cao lớn**, **mặt rộng tai to**, uy nghiêm, mày rậm xếch, râu đen dài, **đạo bào đen tím** thêu mây lửa, hồ lô đỏ tía bên hông — từ mẫu `mau-nam-trung-nien` (to cao hơn, 1,95 m)
 - [ ] luu-van-cu — **Lưu Văn Cử** — Kết Đan sư tổ Hằng Nhạc: **tóc hạc mặt trẻ** (tóc bạc trắng, da hồng hào không nếp nhăn), **mắt sáng quắc**, râu bạc ngắn, **đạo bào trắng viền lam** như đệ tử Hằng Nhạc nhưng sang — từ mẫu `mau-nam-gia` (mặt trẻ lại)
 - [ ] lao-phu-nhan-ket-dan — **lão phụ nhân Kết Đan** của Hằng Nhạc: ~80 trông, **mặt đầy nếp nhăn, âm trầm, cương trực**, tóc bạc búi chặt trâm đen, **áo bào xám đen** tay rộng, chống gậy trúc — từ mẫu `mau-nu-trung-nien` (già đi)
-- [ ] tieu-luc — **Tiểu Lục** — học trò của cha VL (bạn chơi hồi nhỏ của VL), ~20, mặt tròn hiền, tay chai, **áo vải nâu + tạp dề thợ mộc**, khăn buộc đầu — biến thể từ `dan-lang-1`
-- [ ] cha-gia — Cha sau 5 năm: **tóc bạc nhiều hơn, nếp nhăn dày**, lưng hơi còng, áo nâu sạch (nhà khá giả hơn) — biến thể từ `cha`
-- [ ] me-gia — Mẹ sau 5 năm: **dung nhan già đi**, tóc điểm bạc, áo xanh nhạt mới — biến thể từ `me`
-- [ ] vuong-hao-mat-tu-vi — Vương Hạo sau khi mất tu vi: **mặt trắng bệch, tiều tuỵ, mắt trũng**, người như có **vẻ chiều tà u ám**, áo vải thường dân nâu — biến thể từ `vuong-hao-20t`
+- [x] tieu-luc — **Tiểu Lục** — học trò của cha VL (bạn chơi hồi nhỏ của VL), ~20, mặt tròn hiền, tay chai, **áo vải nâu + tạp dề thợ mộc**, khăn buộc đầu — biến thể từ `dan-lang-1`
+- [x] cha-gia — Cha sau 5 năm: **tóc bạc nhiều hơn, nếp nhăn dày**, lưng hơi còng, áo nâu sạch (nhà khá giả hơn) — biến thể từ `cha`
+- [x] me-gia — Mẹ sau 5 năm: **dung nhan già đi**, tóc điểm bạc, áo xanh nhạt mới — biến thể từ `me`
+- [x] vuong-hao-mat-tu-vi — Vương Hạo sau khi mất tu vi: **mặt trắng bệch, tiều tuỵ, mắt trũng**, người như có **vẻ chiều tà u ám**, áo vải thường dân nâu — biến thể từ `vuong-hao-20t`
 - Không làm bằng VRoid (phim-3d lo): **mãng xà đen** của Chu Bằng (gặp gió lớn thành mãng xà ngút trời), **núi đen** của Phác Nam Tử (hoá núi khổng lồ, bọc lửa đỏ sẫm từ hồ lô), màn sáng **Vô Hình Hoá Hư Đại Trận**, rồng tím bị thu phục.
 
 ## Ghi chú từ phim-3d (01/01/2027)
