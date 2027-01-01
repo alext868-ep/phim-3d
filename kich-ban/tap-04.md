@@ -284,3 +284,9 @@ Nhà VL bên **TRÁI** (bàn trái), phe BC bên **PHẢI**. Sau khi lộ tin, *
 **Tổng ≈ 185 s (~3'05")** — dài nhất, đúng vì gộp 2,5 chương cao trào; nếu cần rút về 3'00": bỏ S04-22/23 (VH–VT cãi) trước.
 Máy chuyển động: S04-02 (bay), S04-10 (hạ lộ cảnh), S04-50 (điểm nhấn) + rung S04-16 → **51/55 shot máy yên**.
 **Nhân vật cần:** VL, CHA, ME, CT, BC, VT, VH, TSH, tam-thuc, chu-sau, ngu-thuc, nu-quyen ×3, tam-to, dan-lang (~30 bản khách). **Bối cảnh:** B13, B14, B12 (tiệc), B11, B04. **Đạo cụ:** chén rượu, tẩu tre, ghế băng dài, quạt tròn, gà/vò rượu (quà), lá thư. **Hành động mới:** vớ ghế giơ lên, cản người, kéo ra sau lưng, lùi dạt đám đông, quỳ ôm, ngồi sụp.
+
+## RÀ SOÁT (dễ hiểu + hành động) — 01/01/2027
+Mac đang render bản cũ nên chỉ sửa 7 shot, không thêm/bớt shot:
+- Chú thích: S01 "Chú Sáu — họ hàng nhà Vương", S11 "Ngũ thúc · Chú Ba (cha Vương Hạo) · Bác Cả", S46 "Tam tổ phụ".
+- S16 trường hồng đáp sân: vệt tốc độ + khung va chạm; S17 bụi cuộn, lá bay quanh kiếm quang.
+- S43 cha vác ghế "Tao liều với mày!": khung va chạm + rung; S44 Chú Tư lao tới chộp ghế: quay chậm + va chạm.

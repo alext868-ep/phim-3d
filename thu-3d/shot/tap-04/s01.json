@@ -168,5 +168,13 @@
   "nhac": "le-hoi",
   "nhac_to": 0.45
  },
- "ma": "s01"
+ "ma": "s01",
+ "chu": [
+  {
+   "text": "Chú Sáu — họ hàng nhà Vương",
+   "kieu": "goc",
+   "tu": 0.4,
+   "den": 3.6
+  }
+ ]
 }

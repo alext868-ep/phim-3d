@@ -168,6 +168,7 @@ shot('s55', dai=4.0, boicanh='trong-nha', gio='dem', hu=[dict(loai='ban', vi=[0.
      may=[dict(t=0, vi=[1.8, 1.3, 0.6], nhin=[0.3, 0.6, -1.6], fov=40)], hk=dict(fade_vao=0.4, fade_ra=0.4), chu=[dict(text='Tập sau: Hạt châu đá', kieu='nho', y=0.82, tu=1.6, den=4.0)],
      thoai=[dict(vai='dan', at=0.3, text='Đêm đó… Thiết Trụ để lại một lá thư.')], am=dict(nen=[['de', 0.12]], nhac='huyen', nhac_to=0.4))
 
+import sys; sys.path.insert(0, D); from _sua import sua_tap; sua_tap(S)  # rà soát: dễ hiểu + hành động
 for s in S:
     s.pop('hu_them', None)
     json.dump(s, open(os.path.join(D, s['ma'] + '.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)

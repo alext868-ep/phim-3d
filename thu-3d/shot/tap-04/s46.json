@@ -162,5 +162,13 @@
    "text": "Phải đấy… Tứ ca nhường suất cho lão nhị, bọn em còn tiếc thay…"
   }
  ],
- "ma": "s46"
+ "ma": "s46",
+ "chu": [
+  {
+   "text": "Tam tổ phụ — bậc trưởng lão cao nhất họ Vương",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.5
+  }
+ ]
 }

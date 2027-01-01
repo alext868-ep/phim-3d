@@ -150,7 +150,13 @@
   }
  ],
  "hk": {
-  "loc": "saturate(0.7)"
+  "loc": "saturate(0.7)",
+  "va": [
+   [
+    0.6,
+    0.7
+   ]
+  ]
  },
  "thoai": [
   {
@@ -161,5 +167,12 @@
    "text": "Nhị ca, đừng! Nhà lão đại đông gia nhân, huynh sẽ chịu thiệt. Có em đây — để em."
   }
  ],
- "ma": "s44"
+ "ma": "s44",
+ "cham": [
+  [
+   0.4,
+   0.9,
+   0.35
+  ]
+ ]
 }
