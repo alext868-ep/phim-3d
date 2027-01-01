@@ -41,21 +41,21 @@
    "t": 0,
    "vi": {
     "nv": "vl",
-    "bo": "nguc",
+    "bo": "dau",
     "goc": 35,
-    "xa": 1.4,
-    "cao": 0
+    "xa": 1.5,
+    "cao": 0.05
    },
    "nhin": {
     "nv": "vl",
-    "bo": "nguc",
+    "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.28,
      0
     ]
    },
-   "fov": 34
+   "fov": 38
   }
  ],
  "thoai": [
