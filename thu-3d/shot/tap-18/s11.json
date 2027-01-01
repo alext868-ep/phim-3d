@@ -169,5 +169,8 @@
    "nv": "cm"
   }
  ],
- "ma": "s11"
+ "ma": "s11",
+ "bc": {
+  "tuongTruoc": true
+ }
 }

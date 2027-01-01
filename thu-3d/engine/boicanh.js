@@ -669,6 +669,10 @@ export const BOICANH = {
     box(s, 20, 7, 0.3, toon(0x5a3a2a), [0, 3.5, -6], { outline: false }); for (const x of [-9, 9]) box(s, 0.3, 7, 14, toon(0x5a3a2a), [x, 3.5, 0], { outline: false });
     mesh(new THREE.PlaneGeometry(20, 14), toon(0x3a2418), s, [0, 7, 0], { rot: [Math.PI / 2, 0, 0], cast: false });
     for (const x of [-6, -3, 3, 6]) for (const z of [-4, 2]) box(s, 0.45, 7, 0.45, son, [x, 3.5, z]);
+    if (o.tuongTruoc) { // vách trước có cửa son, cho góc máy nhìn từ ghế trưởng lão ra (không có thì hở trời trắng)
+      box(s, 20, 7, 0.3, toon(0x5a3a2a), [0, 3.5, 7], { outline: false }); for (const x of [-7.5, -4.5, -1.6, 1.6, 4.5, 7.5]) box(s, 0.4, 7, 0.4, son, [x, 3.5, 6.75]); box(s, 20, 0.4, 0.35, son, [0, 3.9, 6.75]);
+      const giay = new THREE.MeshBasicMaterial({ color: 0xc9a878 }), nep = toon(0x4a2014); for (const x of [-6, -3.05, -0.72, 0.72, 3.05, 6]) { const w = Math.abs(x) < 1 ? 1.3 : 2.3; box(s, w, 1.1, 0.08, nep, [x, 0.55, 6.8], { outline: false }); box(s, w, 2.4, 0.04, giay, [x, 2.4, 6.82], { outline: false }); const n = Math.round(w / 0.33); for (let i = 0; i <= n; i++) box(s, 0.045, 2.4, 0.06, nep, [x - w / 2 + i * w / n, 2.4, 6.78], { outline: false }); for (const y of [1.2, 1.8, 2.4, 3.0, 3.6]) box(s, w, 0.045, 0.06, nep, [x, y, 6.78], { outline: false }); }
+    }
     box(s, 6, 0.4, 2.4, m.da, [0, 0.2, -3.6]); // bậc ghế Lý trưởng lão
     const ghe = (x, y, z, r) => { const g = new THREE.Group(); g.position.set(x, y, z); g.rotation.y = r; s.add(g); box(g, 0.7, 0.08, 0.6, toon(0x6a2a1a), [0, 0.5, 0]); box(g, 0.7, 0.8, 0.08, toon(0x6a2a1a), [0, 0.9, -0.28]); for (const [a, b] of [[-0.3, -0.25], [0.3, -0.25], [-0.3, 0.25], [0.3, 0.25]]) box(g, 0.06, 0.5, 0.06, toon(0x4a1a10), [a, 0.25, b], { outline: false }); };
     ghe(-3.2, 0, -1.2, 0.6); ghe(-1.2, 0, -2.2, 0.25); ghe(1.4, 0, -2.2, -0.25); ghe(0.1, 0.4, -3.8, 0);

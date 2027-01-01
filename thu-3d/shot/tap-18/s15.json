@@ -62,8 +62,11 @@
   }
  ],
  "hk": {
-  "loc": "brightness(1.35)",
+  "loc": "brightness(1.1)",
   "fade_ra": 0.4
  },
- "ma": "s15"
+ "ma": "s15",
+ "bc": {
+  "tuongTruoc": true
+ }
 }

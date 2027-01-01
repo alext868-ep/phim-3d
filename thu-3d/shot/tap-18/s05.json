@@ -105,5 +105,8 @@
    "nv": "ton"
   }
  ],
- "ma": "s05"
+ "ma": "s05",
+ "bc": {
+  "tuongTruoc": true
+ }
 }
