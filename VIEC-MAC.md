@@ -118,5 +118,22 @@ Mô tả chi tiết: `kich-ban/nhan-vat-c11-50.md`. Sắp theo thứ tự xuất
 - [x] nu-ky-danh — (Tập 15) nữ ký danh đệ tử ~18 tuổi có nhan sắc, mắt lúng liếng, tóc búi lệch cài hoa giấy, **áo ký danh xám** bó eo — 1 mẫu nữ quần chúng áo xám (máy chủ nhuộm/đổi tóc ra nhiều người) — biến thể từ `thieu-nu-linh-can` (đổi áo xám + tóc)
 - [x] vuong-hao-ao-da — (Tập 15) Vương Hạo mùa đông: **mũ da lông** úp tai, **áo da** lót lông nâu, má đỏ vì lạnh — biến thể từ `vuong-hao-dong-tu`
 
+### Lô chương 31–40 (Tập 16–20)
+- [ ] truong-cuong — (Tập 17) **Trương Cuồng — nhị sư huynh áo tím** ~29 tuổi, Ngưng Khí tầng 6, mạnh nhất lứa nội môn; mặt **lạnh, gầy dài, mắt hẹp sắc như dao**, môi mỏng, cười mà không cười; tóc đen dài buộc cao **quan tím**, **áo tím sẫm viền vàng kim** tay rộng — từ mẫu `mau-nam-thieu-nien` (lớn tuổi) hoặc biến thể `truong-su-huynh` (đổi mặt + áo tím)
+- [ ] chuong-mon — (Tập 18) **Chưởng môn Hoàng Long chân nhân** trông ~40 tuổi, "tiên phong đạo cốt", **mắt như điện**, râu ba chòm đen dài, tóc búi cao quan ngọc, **trường sam lam** giản dị mà sang, thắt lưng ngọc — từ mẫu `mau-nam-trung-nien` (gần `tam-su-huynh`, đổi áo lam)
+- [ ] ton-hao — (Tập 18) **Tôn Hạo** ~25 tuổi, **áo trắng** nội môn, Ngưng Khí tầng 4 đỉnh, bạn hùa của Vương Trác; mặt vuông bóng, mắt ti hí kiêu, tóc búi dây trắng — biến thể từ `bach-y-de-tu` (đổi mặt)
+- [ ] vuong-lam-20t-ao-do — (Tập 19) **Vương Lâm ~20 tuổi** sau 4 năm tập huấn: cao hơn (~1,72 m), vai rộng hơn, mặt **góc cạnh, trầm tĩnh**, mắt đen sâu **có điểm sáng**, tóc dài hơn buộc túm thấp dây đỏ sẫm, áo đỏ nội môn (cũ hơn) + túi trữ vật — biến thể từ `vuong-lam-15t-ao-do` (tăng tuổi)
+- [ ] vuong-trac-21t — (Tập 19) **Vương Trác ~21 tuổi** (tầng 5 đỉnh): cao, tuấn tú sắc nét hơn, ngạo mạn hơn, giữ mũ bạc + ngọc bội, áo đỏ nội môn vải bóng — biến thể từ `vuong-trac-ao-do` (tăng tuổi). (Chu sư tỷ, Từ sư muội, Trương sư huynh, Vương Hạo: máy chủ tăng nhẹ tỉ lệ — không cần tệp mới)
+- [ ] dao-hu — (Tập 20) **Đạo Hư chân nhân** (sư phụ Vương Trác) ~60 tuổi trông, gầy cao, **mặt xương, lông mày dài bạc rủ**, râu dê đen điểm bạc, **đạo bào xám bạc** + phất trần — từ mẫu `mau-nam-gia`
+- [ ] tong-su-thuc — (Tập 20) **Tống sư thúc** ~70 trông, **mặt nhiều nếp nhăn, lờ đờ uể oải**, bụng hơi phệ, mũi đỏ (mê ủ rượu), **áo bào nâu rượu** rộng, hồ lô rượu đeo hông — từ mẫu `mau-nam-gia`
+- [ ] beo-kiem-linh-cac — (Tập 20) đệ tử **áo trắng mập mạp ~30** coi Kiếm Linh Các, mặt tròn cười hề hề, má phính, tóc búi nhỏ — biến thể từ `bach-y-de-tu` (béo ra)
+- [ ] au-duong — (Tập 20) **Âu Dương lão giả** — trưởng đoàn Huyền Đạo Tông ~70 trông, **hồng hào cười sảng khoái**, râu bạc dài chải mượt, mê rượu, **đạo bào tím than** hoa văn rết vàng — từ mẫu `mau-nam-gia`
+- [ ] tan-co-loi — (Tập 20) **Tần Cổ Lôi** (Huyền Đạo Tông) ~65 trông, mặt gầy lạnh, mày chổi xể, râu ngắn bạc, giọng sấm, **đạo bào tím than** — biến thể từ `au-duong` (đổi mặt)
+- [ ] lieu-mi — (Tập 20) **Liễu Mi** (Huyền Đạo Tông) ~18 tuổi, **đơn thuỷ linh căn**, mị thuật trời sinh: **tuyệt sắc, tóc dài đen như thác, mắt phượng, môi anh đào**, ánh mắt mê người; **áo tím** ôm dáng thêu sóng nước bạc, dải lụa tím — từ mẫu `mau-nu-thieu-nu`
+- [ ] nam-thuy-linh-can — (Tập 20) nam đệ tử đơn thuỷ linh căn (Huyền Đạo Tông, đứng đầu) ~20 tuổi, **anh tuấn phi phàm, dương cương**, tóc dài thả bay, **lưng đeo bảo kiếm tua dài**, áo tím tay rộng — từ mẫu `mau-nam-thieu-nien`
+- [ ] trung-nien-huyen-dao — (Tập 20) **người trung niên bí ẩn** đứng cuối đoàn Huyền Đạo Tông (ai cũng kính sợ) ~45, mặt **bình thường dễ quên**, mắt trầm, râu ngắn, **áo xám** giản dị giữa đám áo tím — từ mẫu `mau-nam-trung-nien`
+- [ ] de-tu-huyen-dao — (Tập 20) đệ tử Huyền Đạo Tông quần chúng (1 nam + 1 nữ), **áo tím**, mặt ưa nhìn — máy chủ nhuộm/nhân bản — biến thể từ `nam-thuy-linh-can` / `lieu-mi` (đổi mặt)
+- Không làm bằng VRoid (phim-3d lo): **thiên túc ngô công** (rết nghìn chân dài ~100 trượng, đen tuyền, đạp mây đen), **rồng tím** hoá từ Tử Nhạc tiên kiếm, phi kiếm **Cự Phú** (tấm ván mạ vàng khảm kim cương), phi kiếm bảy màu của Tôn, tiểu kiếm bạc (giao dịch hội).
+
 ## Ghi chú từ phim-3d (01/01/2027)
 - [x] (Mac đã xuất lại, giấy phép mới: thương mại doanh nghiệp + cho sửa/phân phối lại + ai cũng dùng được) vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.
