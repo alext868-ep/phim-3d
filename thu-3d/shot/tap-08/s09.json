@@ -73,5 +73,9 @@
    "text": "Chỗ ngươi có đăng ký đứa tên Vương Lâm không?"
   }
  ],
- "ma": "s09"
+ "ma": "s09",
+ "dienanh": {
+  "phoi": 1.25,
+  "den": 0.02
+ }
 }

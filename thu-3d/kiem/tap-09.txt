@@ -104,3 +104,11 @@ s18: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
 s30: ton lọt vào đồ vật → đẩy ra 0.16m
 s31: ton lọt vào đồ vật → đẩy ra 0.16m
 s33: ton lọt vào đồ vật → đẩy ra 0.16m
+s32: ton lọt vào đồ vật → đẩy ra 0.16m
+s34: ton lọt vào đồ vật → đẩy ra 0.16m
+s37: ton lọt vào đồ vật → đẩy ra 0.16m
+s36: ton lọt vào đồ vật → đẩy ra 0.16m
+s50: đèn quá mạnh ở mặt → đã hạ đèn còn 29%
+s50: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
+s64: ton lọt vào đồ vật → đẩy ra 0.36m
+s66: ton lọt vào đồ vật → đẩy ra 0.36m

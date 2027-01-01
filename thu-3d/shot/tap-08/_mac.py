@@ -64,3 +64,5 @@ def mac(S):
     may('s57', (0, *theo('vl', 30, 1.35, 0.1, -0.13), 34)); s['s57']['may'][0]['den'] = dict(fov=30)
     s['s39']['dienanh'] = dict(tia_sang=0.25); may('s33', (0, [4.2, 1.5, 4.2], [7.7, 1.15, 1.4], 48))
     s['s58']['bc'] = dict(s['s58']['bc'], tuongTruoc=True); may('s58', (0, [2.0, 1.45, -2.0], [0.4, 1.05, -1.3], 50), (3.4, *theo('vl', 12, 1.0, 0, -0.08), 34))
+    # cảnh rộng ban đêm: áo đen của Tôn trưởng lão lẫn vào nhà -> nâng phơi sáng riêng
+    for m in ('s06', 's07', 's08', 's09', 's12'): s[m]['dienanh'] = dict(s[m].get('dienanh') or {}, phoi=1.25, den=0.02)
