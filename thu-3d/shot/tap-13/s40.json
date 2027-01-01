@@ -3,7 +3,8 @@
  "boicanh": "phong-luu",
  "gio": "dem",
  "bc": {
-  "cuaMo": true
+  "cuaMo": true,
+  "tuongTruoc": true
  },
  "hu": [
   {
@@ -42,9 +43,9 @@
      "huong": 90,
      "p": {
       "handR": [
-       -0.12,
-       1.42,
-       0.55
+       -0.24,
+       1.05,
+       0.5
       ],
       "fingR": "sword",
       "handL": [

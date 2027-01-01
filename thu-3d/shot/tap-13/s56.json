@@ -4,7 +4,8 @@
  "gio": "dem",
  "bc": {
   "cuaMo": true,
-  "ngan": 1.2
+  "ngan": 1.2,
+  "tuongTruoc": true
  },
  "hu": [
   {

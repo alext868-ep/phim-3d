@@ -3,7 +3,8 @@
  "boicanh": "phong-luu",
  "gio": "dem",
  "bc": {
-  "cuaMo": true
+  "cuaMo": true,
+  "tuongTruoc": true
  },
  "hu": [
   {
@@ -33,9 +34,9 @@
        0.05
       ],
       "handR": [
-       -0.05,
-       1.15,
-       0.6
+       -0.3,
+       1.0,
+       0.5
       ],
       "fingR": "fist",
       "handL": [
@@ -88,8 +89,8 @@
    "vi": {
     "nv": "luu",
     "bo": "dau",
-    "goc": 40,
-    "xa": 0.7,
+    "goc": -45,
+    "xa": 0.95,
     "cao": 0
    },
    "nhin": {
@@ -97,11 +98,11 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 30
+   "fov": 32
   }
  ],
  "hk": {

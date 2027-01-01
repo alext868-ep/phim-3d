@@ -3,7 +3,8 @@
  "boicanh": "phong-luu",
  "gio": "dem",
  "bc": {
-  "dap": 0.35
+  "dap": 0.35,
+  "tuongTruoc": true
  },
  "nv": {
   "vl": {

@@ -96,5 +96,11 @@
   "nhac": "huyen",
   "nhac_to": 0.45
  },
- "ma": "s12"
+ "ma": "s12",
+ "dienanh": {
+  "vet": 0,
+  "bloom": {
+   "manh": 0.15
+  }
+ }
 }

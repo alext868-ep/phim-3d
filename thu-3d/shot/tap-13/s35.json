@@ -2,7 +2,9 @@
  "dai": 3.6,
  "boicanh": "phong-luu",
  "gio": "dem",
- "bc": {},
+ "bc": {
+  "tuongTruoc": true
+ },
  "hu": [
   {
    "loai": "vat",
