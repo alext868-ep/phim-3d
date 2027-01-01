@@ -61,5 +61,8 @@
    "text": "Đệ tử chưa học một chút tiên pháp nào… sao tính là người tu tiên?"
   }
  ],
- "ma": "s50"
+ "ma": "s50",
+ "dienanh": {
+  "tia_sang": 0.1
+ }
 }

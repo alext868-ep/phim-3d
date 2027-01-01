@@ -64,3 +64,8 @@ def mac(S):
     # s51: lá bùa bay quá nhỏ, không thấy người -> qua vai Vương Lâm, bùa bay về phía máy
     may('s51', (0, [-2.3, 1.75, 5.0], [1.6, 1.0, -1.6], 48), (4.4, *theo('vl', -20, 1.9, 0.1, -0.35), 40))
     s['s51']['hu'] = [dict(loai='phu-bay', tu=1.0, den=3.6, a=[4.6, 1.5, -4.9], b=[-0.55, 1.15, 2.5])]
+    # 02/01/2027, engine mới: s42 hai người quay lưng vào nhau; ngược nắng trắng mặt; đêm quá tối
+    s['s42']['nv']['by']['hd'][1]['huong'] = 0; s['s42']['nv']['vl']['hd'][0]['huong'] = 180; may('s42', (0, [1.15, 1.35, 12.5], [0.0, 1.4, 9.8], 42))
+    for m in ('s48', 's50'): s[m]['dienanh'] = dict(s[m].get('dienanh') or {}, tia_sang=0.1)
+    s['s54']['dienanh'] = dict(s['s54'].get('dienanh') or {}, phoi=1.45, den=0.01)
+    may('s54', (0, [-8.2, 1.5, 4.6], [-1.6, 1.75, -0.2], 48)); s['s54']['nv']['vl']['hd'][0]['den'] = [-5.5, 0.6]
