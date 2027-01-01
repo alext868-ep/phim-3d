@@ -75,5 +75,13 @@
   "nhac": "tram",
   "nhac_to": 0.3
  },
- "ma": "s01"
+ "ma": "s01",
+ "chu": [
+  {
+   "text": "Đỉnh núi sau Hằng Nhạc Phái",
+   "kieu": "goc",
+   "tu": 0.4,
+   "den": 3.6
+  }
+ ]
 }

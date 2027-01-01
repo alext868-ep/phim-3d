@@ -135,5 +135,13 @@
   "nhac": "buon",
   "nhac_to": 0.3
  },
- "ma": "s09"
+ "ma": "s09",
+ "chu": [
+  {
+   "text": "Mười ngày trước — trên xe ngựa về làng",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.5
+  }
+ ]
 }

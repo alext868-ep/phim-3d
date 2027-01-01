@@ -122,5 +122,13 @@
   "nhac": "dang",
   "nhac_to": 0.35
  },
- "ma": "s23"
+ "ma": "s23",
+ "chu": [
+  {
+   "text": "Hiện tại — trở lại đỉnh núi",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.5
+  }
+ ]
 }

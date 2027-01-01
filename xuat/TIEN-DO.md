@@ -16,7 +16,7 @@ node ghep_tong.mjs                     # khi đủ 6 tập → xuat/tien-nghich-
 | 02 Tiên nhân | 68 | xong (bản dài + rà soát hành động) | 328 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-02 --song 3` |
 | 03 Vô tình | 67 | xong (bản dài + rà soát hành động) | 316 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-03 --song 3` |
 | 04 Thế lợi | 55 | xong | 361 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-04 --song 3` |
-| 05 Hạt châu đá | 64 | xong (bản dài) | 306 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-05 --song 3` |
+| 05 Hạt châu đá | 66 | xong (bản dài + rà soát hành động) | 309 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-05 --song 3` |
 | 06 Nhập môn | 57 | xong | 326 s | **SẴN ĐỂ MAC RENDER** → `node dung_tap.mjs tap-06 --song 3` |
 
 Ghi chú:

@@ -279,3 +279,8 @@ Tập gần như **một mình VL** → diễn bằng cơ thể + lời nghĩ; d
 | S27b (S27) | 6 | toàn cảnh vách vực, DẪN về khe hang có sức hút |
 | S43b (S43) | 6 | nắng đầu tiên chạm hạt châu (DẪN) |
 | S45b (S45) | 6 | VL cử động ngón tay: "Không đau nữa!" |
+
+## RÀ SOÁT (dễ hiểu + hành động) — 01/01/2027
+- Mốc thời gian cho người chưa đọc truyện: S01 "Đỉnh núi sau Hằng Nhạc Phái", S09 "Mười ngày trước — trên xe ngựa về làng", S23 "Hiện tại — trở lại đỉnh núi".
+- Khối bạch hổ: S04 rình → S04b mới cận hổ há mồm gầm (quay chậm, rung, tiếng gầm) → S05 vồ quay chậm + vệt tốc độ → S05b mới vuốt bổ xuống tảng đá chỗ VL vừa đứng (vệt vuốt, tia lửa, bụi nổ, khung va chạm), VL bị hất lùi → S06 hụt chân rơi, quay chậm + tàn ảnh.
+- Khối rơi vực: S24 quay chậm lúc buông mình; S25 ba nhịp cành gãy có khung va chạm; S26 lực hút quay chậm, va vào miệng hang + bụi.
