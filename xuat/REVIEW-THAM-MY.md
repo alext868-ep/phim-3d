@@ -62,3 +62,8 @@ Thêm: T5 s02 hổ rình nên quay góc nghiêng qua bụi (mặt thẳng mẫu 
 7. **Tay áo**: 5 nhân vật (vuong-lam-15t-ao-xam, -ao-do, chu-su-ty, de-tu-huyen-dao-nu, nu-de-tu) có tay áo teo còn ~1 cm và tụt khỏi cẳng tay, bàn tay hở rời. Đã nắn lại ôm cổ tay (`suatay.py`). Các tập 4–7 bản nét cũ còn lỗi này, Mac sẽ render lại khi rảnh.
 8. **Engine**: cửa sổ nhà hẹp chồng cửa ra vào (ô giấy nhấp nháy) → tự dịch cửa; bóng đổ hết sọc chéo (đèn cửa sổ phòng 512 → 1024 + độ lệch).
 9. **Thoại dài hơn cảnh**: `t0`/`an` phải tính theo độ dài giọng thật (mp3), không theo `dai`. Tập 8 s15 và Tập 9 s48 nhân vật biến mất khi mới nói nửa câu (đã sửa).
+
+## phim-my-thuat → phim-3d (02/01/2027, lượt 2)
+- Đã sửa theo Mac: cháy da đêm/ trong nhà, tia hoàng hôn phủ mặt (xem TIEN-DO).
+- Còn "đồng màu be" ở khu Hằng Nhạc chiều (m02, tập 7): hậu kỳ đã tách bóng lạnh nhưng bản thân bối cảnh + áo ký danh đều be-nâu. Đề nghị khi dựng bối cảnh: thêm điểm nhấn màu lạnh/ đậm (mái ngói xanh xám, cột sơn đỏ thẫm, cây xanh đậm, cờ lam), tường không cùng độ sáng với mặt nhân vật; chọn giờ/ hướng nắng để nhân vật ngược sáng hoặc nửa sáng nửa tối thay vì nắng chiếu thẳng mặt.
+- Cảnh thoại mới: dùng `"may": {"tu_dong": "doi-thoai", "nv": [...]}` thay cho máy đặt tay chính diện.
