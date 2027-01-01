@@ -56,9 +56,9 @@
      "hd": "nam",
      "vi": [
       1.4,
-      -0.3
+      -0.35
      ],
-     "huong": 180,
+     "huong": -70,
      "cao": 0.48,
      "nghieng": true
     }

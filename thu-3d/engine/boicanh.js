@@ -583,7 +583,12 @@ export const BOICANH = {
     mesh(new THREE.PlaneGeometry(200, 200), m.co, s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
     for (let i = 0; i < 60; i++) { const x = (hash(i, 1) - 0.5) * 40, z = -4 - hash(i, 2) * 30; cay(s, [x, 0, z], 1.2 + hash(i, 3) * 0.9, i); }
     for (let i = 0; i < 18; i++) { const x = (hash(i, 7) - 0.5) * 30, z = 3 + hash(i, 8) * 6; cay(s, [x, 0, z], 1.0 + hash(i, 9) * 0.6, i + 90); }
-    const co = toon(0x6a8a3a, null, { side: THREE.DoubleSide }); for (let i = 0; i < 900; i++) { const x = (hash(i, 11) - 0.5) * 24, z = (hash(i, 12) - 0.5) * 12; const b = new THREE.Mesh(new THREE.PlaneGeometry(0.06, 0.9 + hash(i, 13) * 0.6), co); b.position.set(x, 0.5, z); b.rotation.set((hash(i, 14) - 0.5) * 0.5, hash(i, 15) * 6, (hash(i, 16) - 0.5) * 0.4); s.add(b); }
+    { // cỏ dại: lá thon nhọn, cong theo bụi (trước là tấm ván dẹt). o.quang: [[x0,x1,z0,z1],…] khoảng trống cho máy quay/ nhân vật
+      const la = new THREE.PlaneGeometry(0.05, 1, 1, 5); la.translate(0, 0.5, 0); const P = la.attributes.position; for (let i = 0; i < P.count; i++) { const y = P.getY(i); P.setX(i, P.getX(i) * (1 - y * y * 0.96)); P.setZ(i, 0.38 * y * y); } la.computeVertexNormals();
+      const N = 3200, kin = (x, z) => (o.quang || []).some(q => x > q[0] && x < q[1] && z > q[2] && z < q[3]); const t = new THREE.Object3D(), mau = new THREE.Color(); const im = new THREE.InstancedMesh(la, toon(0xffffff, null, { side: THREE.DoubleSide }), N); let n = 0;
+      for (let b = 0; b < 400; b++) { const bx = (hash(b, 11) - 0.5) * 26, bz = (hash(b, 12) - 0.5) * 13, cao = (0.45 + hash(b, 13) * 0.75); for (let j = 0; j < 8; j++) { const q = b * 8 + j, x = bx + (hash(q, 21) - 0.5) * 0.5, z = bz + (hash(q, 22) - 0.5) * 0.5; if (kin(x, z)) continue;
+        t.position.set(x, 0, z); t.rotation.set(0, hash(q, 23) * 6.283, 0); const h = cao * (0.6 + hash(q, 24) * 0.5); t.scale.set(0.8 + hash(q, 25) * 0.6, h, h); t.updateMatrix(); im.setMatrixAt(n, t.matrix); im.setColorAt(n, mau.setHSL(0.23 + hash(b, 26) * 0.05, 0.38, 0.27 + hash(q, 27) * 0.12)); n++; } }
+      im.count = n; im.castShadow = false; im.receiveShadow = true; im.frustumCulled = false; s.add(im); }
     if (o.suoi) mesh(new THREE.PlaneGeometry(50, 3), new THREE.MeshBasicMaterial({ color: 0x8ab8d0 }), s, [0, 0.03, 0], { rot: [-Math.PI / 2, 0, 0.1], cast: false });
     nuiXa(k); return {};
   },

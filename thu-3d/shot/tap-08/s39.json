@@ -36,39 +36,22 @@
       0.6
      ],
      "huong": 90,
-     "tay": "tau"
+     "tay": "dui"
     }
-   ],
-   "cam": [
-    [
-     "tau",
-     "rightHand"
-    ]
    ],
    "nhin": [
     [
      0,
-     "nv:vl"
+     [
+      -0.2,
+      1.15,
+      -0.3
+     ]
     ]
    ],
    "bieucam_co": {
     "happy": 0.5
    }
-  },
-  "vl": {
-   "ma": "vuong-lam-15t-ao-xam",
-   "hd": [
-    {
-     "hd": "ngoi",
-     "ghe": [
-      -0.5,
-      0.45,
-      -0.3
-     ],
-     "huong": 30,
-     "tay": "dui"
-    }
-   ]
   }
  },
  "may": [
@@ -77,8 +60,8 @@
    "vi": {
     "nv": "cha",
     "bo": "dau",
-    "goc": -30,
-    "xa": 0.9,
+    "goc": 25,
+    "xa": 0.95,
     "cao": 0
    },
    "nhin": {
@@ -86,11 +69,11 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.12,
      0
     ]
    },
-   "fov": 30
+   "fov": 32
   }
  ],
  "thoai": [

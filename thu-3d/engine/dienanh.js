@@ -165,6 +165,8 @@ export class DienAnh {
     try { const { N8AOPass } = await import('n8ao'); const k = this.k;
       this.ao = new N8AOPass(k.scene, k.camera, k.W, k.H); this.ao.autosetGamma = false;
       Object.assign(this.ao.configuration, { aoRadius: 0.9, distanceFalloff: 1.0, intensity: this.aoManh, aoSamples: 16, denoiseSamples: 8, denoiseRadius: 12, halfRes: true, gammaCorrection: false, color: new THREE.Color(0x140c24) });
+      // dùng thẳng ảnh đã khử răng cưa (MSAA) trong this.rt; để gói tự vẽ lại cảnh thì mất khử răng cưa (viền tóc/ áo thành chấm vụn) và tốn thêm một lượt vẽ
+      this.ao.configuration.autoRenderBeauty = false; this.ao.beautyRenderTarget.dispose(); this.ao.beautyRenderTarget = this.rt; if (this.ao.depthCopyPass) this.ao.depthCopyPass.material.uniforms.depthTexture.value = this.rt.depthTexture;
       this.rtAO = new THREE.WebGLRenderTarget(k.W, k.H, { type: THREE.HalfFloatType }); this.rtAO.texture.colorSpace = THREE.LinearSRGBColorSpace;
     } catch (e) { console.warn('KIEM: không nạp được n8ao (chạy npm i trong thu-3d) → bỏ AO: ' + e.message); this.ao = null; }
   }
