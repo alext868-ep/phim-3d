@@ -1,0 +1,107 @@
+{
+ "dai": 3.4,
+ "boicanh": "chinh-vien",
+ "gio": "sang",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "dh": {
+   "ma": "dao-hu",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.8,
+      -2.6
+     ],
+     "huong": 60,
+     "p": {
+      "handR": [
+       -0.5,
+       1.2,
+       0.3
+      ],
+      "fingR": "palm"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.9
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "song-khi",
+   "vi": [
+    -1.8,
+    0,
+    -2.6
+   ],
+   "huong": [
+    1,
+    0,
+    1
+   ],
+   "tu": 0.5,
+   "co": 0.6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dh",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    0.5,
+    0.15
+   ]
+  ]
+ },
+ "chu": [
+  {
+   "text": "Đạo Hư chân nhân — sư phụ Vương Trác",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.2
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "gia",
+   "text": "Huyền Đạo Tông từ bao giờ lại luyện thứ mị thuật hạ cửu lưu này — hạ tiện quá!",
+   "to": 1.2,
+   "at": 0.5,
+   "nv": "dh"
+  }
+ ],
+ "ma": "s47"
+}

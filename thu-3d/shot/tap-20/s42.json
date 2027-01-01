@@ -1,0 +1,148 @@
+{
+ "dai": 5.0,
+ "boicanh": "chinh-vien",
+ "gio": "sang",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "ret",
+   "duong": [
+    [
+     0,
+     8,
+     0.6,
+     -1
+    ],
+    [
+     1,
+     6,
+     0.6,
+     -1
+    ]
+   ],
+   "co": 1.6,
+   "dot": 48,
+   "nam": 0
+  },
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    3.8,
+    1.0
+   ],
+   "n": 30,
+   "r": 2.4,
+   "dx": 1.0,
+   "dz": 1.2,
+   "huong": -70
+  }
+ ],
+ "quan_chung": 10,
+ "quan_chung_mau": [
+  [
+   0.5,
+   0.2,
+   0.62
+  ],
+  [
+   0.45,
+   0.18,
+   0.55
+  ]
+ ],
+ "nv": {
+  "ad": {
+   "ma": "au-duong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.6,
+      -2.8
+     ],
+     "huong": -100,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  },
+  "tcl": {
+   "ma": "tan-co-loi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.2,
+      -2.0
+     ],
+     "huong": -100,
+     "tay": "sau"
+    }
+   ]
+  },
+  "lm": {
+   "ma": "lieu-mi",
+   "hd": [
+    {
+     "hd": "nhay-xuong",
+     "vi": [
+      3.0,
+      0.2
+     ],
+     "huong": -100,
+     "tu_cao": 2.0
+    }
+   ]
+  },
+  "ntl": {
+   "ma": "nam-thuy-linh-can",
+   "hd": [
+    {
+     "hd": "nhay-xuong",
+     "vi": [
+      3.4,
+      -0.6
+     ],
+     "huong": -100,
+     "tu_cao": 2.0
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -2.0,
+    1.6,
+    4.5
+   ],
+   "nhin": [
+    3.6,
+    1.6,
+    -0.5
+   ],
+   "fov": 48
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Đệ tử Huyền Đạo Tông — toàn bộ mặc áo tím. Như cố ý chọc tức Hằng Nhạc vốn hiếm đệ tử áo tím.",
+   "at": 0.6
+  }
+ ],
+ "ma": "s42"
+}

@@ -1,0 +1,109 @@
+{
+ "dai": 3.0,
+ "boicanh": "chinh-vien",
+ "gio": "sang",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.0,
+      -1.6
+     ],
+     "huong": 100,
+     "tay": "buong",
+     "p": {
+      "head": [
+       0.15,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -2.0,
+      -1.6
+     ],
+     "huong": 80,
+     "tay": "buong",
+     "t0": 1.2
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     1.2,
+     {
+      "relaxed": 0.2,
+      "angry": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Ta đâu có sức hút lớn tới mức khiến người ta chú ý giữa bao nhiêu đệ tử thế này.",
+   "nghi": true,
+   "at": 1.0,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s56"
+}

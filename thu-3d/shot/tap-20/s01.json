@@ -1,0 +1,43 @@
+{
+ "dai": 3.0,
+ "boicanh": "hau-son",
+ "gio": "trua",
+ "bc": {
+  "sap": -5
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4.0,
+    4.0,
+    14.0
+   ],
+   "nhin": [
+    7.5,
+    9,
+    -2
+   ],
+   "fov": 58
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Bốn năm tập huấn — Vương Lâm hai mươi tuổi, tầng ba, nhưng tu khác hẳn mọi người. Tôn Đại Trụ bắt cậu tới Kiếm Linh Các chọn một thanh phi kiếm… để đeo cho oai.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

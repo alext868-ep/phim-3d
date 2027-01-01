@@ -1,0 +1,92 @@
+{
+ "dai": 4.0,
+ "boicanh": "kiem-linh-cac",
+ "gio": "may-xam",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -9,
+      0
+     ],
+     "den": [
+      -5,
+      0
+     ],
+     "t0": 0,
+     "t1": 2.2
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -5,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "t0": 2.2
+    }
+   ],
+   "nhin": [
+    [
+     2.2,
+     [
+      5.9,
+      1.2,
+      0
+     ]
+    ]
+   ]
+  },
+  "beo": {
+   "ma": "beo-kiem-linh-cac",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      1.6,
+      -2.0
+     ],
+     "huong": -60
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1,
+    2.2,
+    10
+   ],
+   "nhin": [
+    1.5,
+    1.2,
+    0
+   ],
+   "fov": 44
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio",
+    0.15
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Chốn cũ…",
+   "nghi": true,
+   "at": 2.4,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s03"
+}

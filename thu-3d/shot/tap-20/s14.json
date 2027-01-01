@@ -1,0 +1,62 @@
+{
+ "dai": 3.0,
+ "boicanh": "kiem-linh-cac",
+ "gio": "may-xam",
+ "nv": {
+  "beo": {
+   "ma": "beo-kiem-linh-cac",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.6,
+      -2.0
+     ],
+     "huong": -30,
+     "p": {
+      "handR": [
+       -0.1,
+       1.45,
+       0.2
+      ],
+      "fingR": "palm",
+      "handL": [
+       0.3,
+       1.1,
+       0.5
+      ],
+      "fingL": "palm"
+     }
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 1,
+    "aa": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "beo",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "beo",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "ma": "s14"
+}

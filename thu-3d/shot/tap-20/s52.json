@@ -1,0 +1,82 @@
+{
+ "dai": 4.6,
+ "boicanh": "chinh-vien",
+ "gio": "sang",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "ad": {
+   "ma": "au-duong",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      2.3,
+      -2.9
+     ],
+     "huong": -100,
+     "p": {
+      "handR": [
+       -0.3,
+       1.45,
+       0.45
+      ],
+      "fingR": "palm"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 1,
+    "aa": 0.4
+   }
+  },
+  "tong": {
+   "ma": "tong-su-thuc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.4,
+      -3.0
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "ad",
+   "tong"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "thoai": [
+  {
+   "vai": "bc",
+   "text": "Thấy lão già nhà ngươi từ nãy! Tống đạo hữu — lần này nói gì cũng phải uống lại rượu ngon ngươi ủ! Lần trước ta uống chưa đã — ngươi keo quá, mang ra có một vò!",
+   "at": 0.2,
+   "nv": "ad"
+  },
+  {
+   "vai": "gia",
+   "text": "Không phải ta keo — rượu đó hai mươi năm mới ủ được một vò!",
+   "nv": "tong"
+  }
+ ],
+ "ma": "s52"
+}

@@ -1,0 +1,82 @@
+{
+ "dai": 3.6,
+ "boicanh": "kiem-linh-cac",
+ "gio": "may-xam",
+ "nv": {
+  "beo": {
+   "ma": "beo-kiem-linh-cac",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.6,
+      -1.6
+     ],
+     "huong": 60,
+     "tay": "om-quyen",
+     "p": {
+      "spine": [
+       0.4,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.7,
+    "surprised": 0.4
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      5.6,
+      0
+     ],
+     "den": [
+      3.0,
+      0.4
+     ],
+     "t0": 0.4,
+     "t1": 2.6
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    1.5,
+    2.8
+   ],
+   "nhin": [
+    4.6,
+    1.1,
+    -0.8
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "kd",
+   "text": "Sư… sư huynh đi thong thả…",
+   "to": 0.6,
+   "at": 0.3,
+   "nv": "beo"
+  },
+  {
+   "vai": "vl",
+   "text": "Lúc nãy thì cười, giờ lại thế này?",
+   "nghi": true,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s25"
+}

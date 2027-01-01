@@ -1,0 +1,111 @@
+{
+ "dai": 4.6,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.2,
+      3.7
+     ],
+     "huong": -80,
+     "tay": "vuot-rau"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -3.0,
+      3.8
+     ],
+     "huong": -80,
+     "p": {
+      "handR": [
+       -0.1,
+       1.45,
+       0.2
+      ],
+      "fingR": "palm"
+     },
+     "t0": 2.2
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.7
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.6,
+      4.0
+     ],
+     "huong": 100,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "happy": 0.3
+   }
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "ton",
+   "vl"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "text": "Năm xưa ta thấy thanh Cự Phú này — thật chẳng đủ gan vác nó ra ngoài. Thằng nhóc ngươi có gan! Tốt! Ba ngày nữa — ngươi vác nó ra cho Huyền Đạo Tông và đám sư bá ngươi xem!",
+   "at": 0.3,
+   "nv": "ton"
+  }
+ ],
+ "ma": "s27"
+}

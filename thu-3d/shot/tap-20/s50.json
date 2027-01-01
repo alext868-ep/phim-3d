@@ -1,0 +1,71 @@
+{
+ "dai": 4.0,
+ "boicanh": "chinh-vien",
+ "gio": "sang",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "cm": {
+   "ma": "chuong-mon",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.4,
+      -3.6
+     ],
+     "huong": 60,
+     "tay": "sau"
+    }
+   ]
+  },
+  "ad": {
+   "ma": "au-duong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.6,
+      -2.8
+     ],
+     "huong": -100,
+     "tay": "om-quyen"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.8
+   }
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "cm",
+   "ad"
+  ],
+  "mo": "hai-nguoi"
+ },
+ "thoai": [
+  {
+   "vai": "gia",
+   "text": "Chư vị đạo hữu Huyền Đạo Tông — cứ nghỉ ngơi ở tệ phái. Ba ngày sau chính thức giao lưu, được chăng?",
+   "at": 0.2,
+   "nv": "cm"
+  },
+  {
+   "vai": "bc",
+   "text": "Rất tốt! Hai phái giao hảo bao năm — giao lưu tuy có đặt cược, nhưng đừng vì thế mà mất hoà khí!",
+   "nv": "ad"
+  }
+ ],
+ "ma": "s50"
+}

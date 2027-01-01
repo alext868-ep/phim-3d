@@ -1,0 +1,56 @@
+{
+ "dai": 2.6,
+ "boicanh": "kiem-linh-cac",
+ "gio": "may-xam",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "gai-dau",
+     "vi": [
+      -0.2,
+      -0.6
+     ],
+     "huong": 40
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4,
+    "sad": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Nghĩ tới bộ mặt nghiêm túc của sư phụ lúc nãy…",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s07"
+}

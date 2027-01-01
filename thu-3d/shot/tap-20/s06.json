@@ -1,0 +1,112 @@
+{
+ "dai": 4.0,
+ "boicanh": "kiem-linh-cac",
+ "gio": "may-xam",
+ "nv": {
+  "beo": {
+   "ma": "beo-kiem-linh-cac",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      1.6,
+      -2.0
+     ],
+     "huong": -60
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.6,
+      -2.0
+     ],
+     "huong": -60,
+     "p": {
+      "spine": [
+       0.45,
+       0,
+       0
+      ],
+      "handL": [
+       0.15,
+       0.7,
+       0.3
+      ],
+      "handR": [
+       -0.15,
+       0.7,
+       0.3
+      ]
+     },
+     "t0": 2.0
+    }
+   ],
+   "cam": [
+    [
+     "lenh-bai",
+     "rightHand",
+     {
+      "den": 1.9
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     0.6,
+     {
+      "happy": 0.4,
+      "angry": 0.3
+     }
+    ],
+    [
+     1.6,
+     {
+      "happy": 1,
+      "aa": 0.8
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "beo",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "beo",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "cuoi-xa",
+    1.6,
+    0.5,
+    2.4
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "kd",
+   "text": "À — hoá ra là truyền thống của mạch Tôn sư thúc! Mạch Tôn sư thúc có cái lệ: mỗi lần giao lưu với phái khác, đều phải đeo phi kiếm cho có bề thế! Ha ha ha!",
+   "at": 1.8,
+   "nv": "beo"
+  }
+ ],
+ "ma": "s06"
+}

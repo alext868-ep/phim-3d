@@ -1,0 +1,65 @@
+{
+ "dai": 3.4,
+ "boicanh": "kiem-linh-cac",
+ "gio": "may-xam",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.9,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     1.2,
+     {
+      "angry": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "contrast(1.1)"
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Năm xưa — chính chỗ này, ta bị hất văng hơn mười trượng.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s12"
+}

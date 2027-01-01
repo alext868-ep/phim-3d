@@ -1,0 +1,95 @@
+{
+ "dai": 4.6,
+ "boicanh": "chinh-vien",
+ "gio": "sang",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "ret",
+   "duong": [
+    [
+     0,
+     8,
+     0.6,
+     -1
+    ],
+    [
+     1,
+     6,
+     0.6,
+     -1
+    ]
+   ],
+   "co": 1.6,
+   "dot": 48,
+   "nam": 0
+  }
+ ],
+ "nv": {
+  "ntl": {
+   "ma": "nam-thuy-linh-can",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      4.0,
+      -0.6
+     ],
+     "den": [
+      3.2,
+      -0.6
+     ],
+     "t0": 0,
+     "t1": 3.0
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.4
+   }
+  }
+ },
+ "cham": [
+  [
+   1.0,
+   3.0,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ntl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.5,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ntl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.1)"
+ },
+ "ma": "s43",
+ "gio_manh": 1.6
+}

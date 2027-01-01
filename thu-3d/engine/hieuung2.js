@@ -326,14 +326,14 @@ export function retKhong(k, o) {
       if (nam) { const P0 = viTri(o.nam); const dir = viTri(o.nam - 0.3).sub(P0); if (dir.lengthSq() < 1e-6) dir.set(1, 0, 0); dir.y = 0; dir.normalize(); p = P0.clone().addScaledVector(dir, i * 1.5 * co).add(V(0, 0.6 * co, Math.sin(i * 0.3) * 1.5 * co)); h.copy(dir).multiplyScalar(-1); }
       else p.add(V(0, Math.sin(t * 1.5 + i * 0.25) * 0.4 * co, Math.sin(t * 2 + i * 0.35) * 0.6 * co));
       d.position.copy(p); d.lookAt(p.clone().add(h)); for (const [c, sd] of L) { c.rotation.z = sd * (0.9 + 0.5 * Math.sin(t * 14 + i * 0.6)); c.rotation.x = 0.4 * Math.cos(t * 14 + i * 0.6); } }
-    if (!nam) { const c0 = viTri(t - N * 0.02); for (let i = 0; i < 60; i++) k.DUST.emit(c0.clone().add(V((hash(i, 1) - 0.5) * N * 1.2 * co, -2 * co - hash(i, 2) * 2 * co, (hash(i, 3) - 0.5) * 12 * co)), 6 * co, [0.12, 0.12, 0.15], 0.5); } });
+    if (!nam) { const c0 = viTri(t - N * 0.02); for (let i = 0; i < 60; i++) k.DUST.emit(c0.clone().add(V((hash(i, 1) - 0.5) * N * 1.2 * co, -3.5 * co - hash(i, 2) * 2 * co, (hash(i, 3) - 0.5) * 10 * co)), 3.2 * co, [0.16, 0.16, 0.2], 0.28); } });
 }
 // rồng tím hoá từ kiếm quang: dải hạt tím cuộn quanh bầu trời, đầu có sừng, gầm (sóng tím): o {tam:[x,y,z], r, tu, den, gam, thu (giây thu về thành kiếm tới o.ve)}
 export function rongTim(k, o) {
   const C = V3(o.tam || [0, 30, -20]), R = o.r ?? 25;
   k.capNhat.push(t => { if (!trong(t, o)) return; const d = t - (o.tu ?? 0); const lon = clamp(d / 1.5, 0, 1); const thu = o.thu != null ? clamp((t - o.thu) / 1.2, 0, 1) : 0; const dau = t * 0.5;
     for (let i = 0; i < 360; i++) { const u = i / 360; const a = dau - u * 4.5 * lon; const r = R * (0.3 + 0.7 * lon) * (1 - thu); const p = C.clone().add(V(Math.cos(a) * r, Math.sin(a * 2 + u * 3) * R * 0.12, Math.sin(a) * r * 0.5)); if (thu) p.lerp(V3(o.ve || [0, 2, 0]), thu);
-      const w = (1 - u) * 1.8 + 0.4; for (let q = 0; q < 2; q++) k.FX.emit(p.clone().add(V((hash(i, q) - 0.5) * w, (hash(i, q + 5) - 0.5) * w, (hash(i, q + 9) - 0.5) * w)), 0.5 + w * 0.6, i % 7 ? [0.6, 0.3, 1] : [0.9, 0.7, 1], 0.55 * (1 - thu * 0.7)); }
+      const w = (1 - u) * 1.8 + 0.4; for (let q = 0; q < 2; q++) k.FX.emit(p.clone().add(V((hash(i, q) - 0.5) * w * 2, (hash(i, q + 5) - 0.5) * w * 2, (hash(i, q + 9) - 0.5) * w * 2)), (1.2 + w * 1.5) * (1 - thu * 0.8), i % 7 ? [0.6, 0.3, 1] : [0.9, 0.7, 1], 0.6 * (1 - thu * 0.7)); }
     if (!thu) { const H = C.clone().add(V(Math.cos(dau) * R * (0.3 + 0.7 * lon), Math.sin(dau * 2) * R * 0.12, Math.sin(dau) * R * (0.3 + 0.7 * lon) * 0.5)); k.FX.emit(H, 4, [0.8, 0.6, 1], 0.6);
       for (const s of [-1, 1]) { for (let j = 0; j < 8; j++) k.FX.emit(H.clone().add(V(s * (1 + j * 0.4), 1.5 + j * 0.5, 0)), 0.5, [1, 0.9, 1], 0.8); k.FX.emit(H.clone().add(V(s * 0.8, 0.5, 1)), 0.6, [1, 1, 0.6], 1); }
       if (o.gam != null && t >= o.gam && t < o.gam + 1.5) { const g = (t - o.gam) / 1.5; for (let i = 0; i < 120; i++) { const a = i / 120 * 6.283; k.FX.emit(H.clone().add(V(Math.cos(a) * g * 40, Math.sin(a) * g * 20, -g * 20)), 1.5, [0.7, 0.4, 1], 0.5 * (1 - g)); } } } });

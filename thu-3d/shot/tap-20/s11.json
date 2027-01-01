@@ -1,0 +1,84 @@
+{
+ "dai": 2.6,
+ "boicanh": "kiem-linh-cac",
+ "gio": "may-xam",
+ "nv": {
+  "beo": {
+   "ma": "beo-kiem-linh-cac",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      1.6,
+      -2.0
+     ],
+     "huong": -60
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.6,
+      -2.0
+     ],
+     "huong": -30,
+     "p": {
+      "handR": [
+       -0.1,
+       1.45,
+       0.2
+      ],
+      "fingR": "palm",
+      "handL": [
+       0.3,
+       1.1,
+       0.5
+      ],
+      "fingL": "palm"
+     },
+     "t0": 0.6
+    }
+   ],
+   "bieucam": [
+    [
+     0.6,
+     {
+      "surprised": 1,
+      "aa": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "beo",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "beo",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "kd",
+   "text": "Sư đệ, chờ đã…",
+   "to": 0.9,
+   "at": 1.2,
+   "nv": "beo"
+  }
+ ],
+ "ma": "s11"
+}

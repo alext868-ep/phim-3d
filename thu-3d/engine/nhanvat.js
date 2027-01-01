@@ -49,6 +49,7 @@ export const TAM = {
   'dao-hu': { goc: 'seed', cloth: [0.3, 0.32, 0.4], hair: [0.85, 0.85, 0.85], scale: 1.1 },
   'tong-su-thuc': { goc: 'seed', cloth: [0.45, 0.38, 0.3], hair: [0.7, 0.7, 0.68], scale: 1.05 },
   'au-duong-su-muoi': { goc: 'seed', cloth: [0.55, 0.24, 0.66], hair: [0.06, 0.06, 0.08], scale: 0.98 },
+  'ly-son': { goc: 'seed', cloth: [0.5, 0.22, 0.6], hair: [0.05, 0.05, 0.06], scale: 1.04 }, // Lý Sơn (tạm)
   'lieu-mi': { goc: 'seed', cloth: [0.52, 0.2, 0.62], hair: [0.05, 0.05, 0.07], scale: 1.0 },
   'nam-thuy-linh-can': { goc: 'seed', cloth: [0.48, 0.2, 0.6], hair: [0.05, 0.05, 0.07], scale: 1.08 },
   'truong-cuong': { goc: 'seed', cloth: [0.36, 0.14, 0.48], hair: [0.06, 0.06, 0.08], scale: 1.12, trim: [0.75, 0.65, 0.3] }, // nhị sư huynh áo tím (tạm, chờ .vrm của Mac)
@@ -61,7 +62,7 @@ export const TAM = {
   'dan-lang-4': { goc: 'twist', cloth: [0.62, 0.42, 0.38], bottom: [0.28, 0.24, 0.24], hair: [0.1, 0.09, 0.09], scale: 0.98 },
 };
 // vai quần chúng chưa có .vrm riêng: mượn mẫu VRoid cùng loại của Mac (theo thứ tự ưu tiên)
-const MUON = { 'au-duong-su-muoi': ['de-tu-huyen-dao-nu', 'nu-de-tu'], 'beo-kiem-linh-cac': ['truong-ho'], 'dao-hu': ['ly-truong-lao'], 'tong-su-thuc': ['tam-to'], 'lieu-mi': ['de-tu-huyen-dao-nu'], 'nam-thuy-linh-can': ['de-tu-huyen-dao-nam'], 'vuong-lam-20t-ao-do': ['vuong-lam-15t-ao-do'], 'vuong-trac-21t': ['vuong-trac-ao-do', 'vuong-trac'], 'truong-cuong': ['thanh-nien-kiem-linh-cac', 'de-tu-hnp'], 'ton-dai-tru': ['ly-truong-lao', 'tam-to'], 'bach-y-de-tu': ['thanh-nien-kiem-linh-cac', 'de-tu-hnp'], 'tu-su-muoi': ['thieu-nu-linh-can', 'nu-de-tu'], 'chu-su-ty': ['nu-de-tu', 'thieu-nu-linh-can'], 'mat-ngua': ['de-tu-hnp'], 'thay-do': ['ngu-thuc'], 'dan-lang-3': ['dan-lang-1'], 'dan-lang-4': ['dan-lang-2'], 'thi-sinh-1': ['dan-lang-1'], 'thi-sinh-2': ['dan-lang-2'], 'thi-sinh-3': ['dan-lang-2'], 'thi-sinh-4': ['dan-lang-1'],
+const MUON = { 'ly-son': ['de-tu-huyen-dao-nam', 'de-tu-hnp'], 'au-duong-su-muoi': ['de-tu-huyen-dao-nu', 'nu-de-tu'], 'beo-kiem-linh-cac': ['truong-ho'], 'dao-hu': ['ly-truong-lao'], 'tong-su-thuc': ['tam-to'], 'lieu-mi': ['de-tu-huyen-dao-nu'], 'nam-thuy-linh-can': ['de-tu-huyen-dao-nam'], 'vuong-lam-20t-ao-do': ['vuong-lam-15t-ao-do'], 'vuong-trac-21t': ['vuong-trac-ao-do', 'vuong-trac'], 'truong-cuong': ['thanh-nien-kiem-linh-cac', 'de-tu-hnp'], 'ton-dai-tru': ['ly-truong-lao', 'tam-to'], 'bach-y-de-tu': ['thanh-nien-kiem-linh-cac', 'de-tu-hnp'], 'tu-su-muoi': ['thieu-nu-linh-can', 'nu-de-tu'], 'chu-su-ty': ['nu-de-tu', 'thieu-nu-linh-can'], 'mat-ngua': ['de-tu-hnp'], 'thay-do': ['ngu-thuc'], 'dan-lang-3': ['dan-lang-1'], 'dan-lang-4': ['dan-lang-2'], 'thi-sinh-1': ['dan-lang-1'], 'thi-sinh-2': ['dan-lang-2'], 'thi-sinh-3': ['dan-lang-2'], 'thi-sinh-4': ['dan-lang-1'],
   'ky-danh-de-tu': ['truong-ho', 'dan-lang-1'], 'nu-quyen-1': ['nu-quyen', 'dan-lang-2'], 'nu-quyen-2': ['nu-quyen', 'dan-lang-2'], 'nu-quyen-3': ['nu-quyen', 'dan-lang-2'], 'tam-thuc': ['dan-lang-1'], 'chu-sau': ['dan-lang-1'], 'nu-de-tu': ['de-tu-hnp'], 'thanh-nien-kiem-linh-cac': ['de-tu-hnp'], 'hoang-y-de-tu': ['hoang-thu-lang', 'dan-lang-1'] };
 const GOC = { seed: '/tai-ve/Seed-san.vrm', twist: '/tai-ve/VRM1_Constraint_Twist_Sample.vrm' };
 const HIDE = /arm_mat|arm_plastic|armgear|backpack|robo_face|green_emit|anim_logo|glass/;

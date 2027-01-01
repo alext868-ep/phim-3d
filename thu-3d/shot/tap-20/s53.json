@@ -1,0 +1,158 @@
+{
+ "dai": 5.6,
+ "boicanh": "chinh-vien",
+ "gio": "sang",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -3.5,
+    0.5
+   ],
+   "n": 40,
+   "r": 2.6,
+   "dx": 1.0,
+   "dz": 1.3,
+   "huong": 60
+  },
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    3.8,
+    1.0
+   ],
+   "n": 30,
+   "r": 2.4,
+   "dx": 1.0,
+   "dz": 1.2,
+   "huong": -70
+  }
+ ],
+ "quan_chung": 10,
+ "quan_chung_mau": [
+  [
+   0.1,
+   0.1,
+   0.12
+  ],
+  [
+   0.95,
+   0.95,
+   0.97
+  ],
+  [
+   0.75,
+   0.18,
+   0.14
+  ]
+ ],
+ "nv": {
+  "cm": {
+   "ma": "chuong-mon",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.4,
+      -3.6
+     ],
+     "huong": 80,
+     "tay": "sau"
+    }
+   ]
+  },
+  "ma": {
+   "ma": "ma-truong-lao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.2,
+      -3.4
+     ],
+     "huong": 70,
+     "tay": "sau"
+    }
+   ]
+  },
+  "ad": {
+   "ma": "au-duong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.6,
+      -2.8
+     ],
+     "huong": -100,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  },
+  "tcl": {
+   "ma": "tan-co-loi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.2,
+      -2.0
+     ],
+     "huong": -100,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.4,
+    6.5
+   ],
+   "nhin": [
+    0,
+    1.2,
+    -2.5
+   ],
+   "fov": 50
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.45) saturate(1.2)",
+  "vignette": 0.35
+ },
+ "chu": [
+  {
+   "text": "Vô Phong Cốc · Phiêu Miểu Tông · Thiên Đạo Môn · Hợp Hoan Tông · thọ yến Vô Vi chân nhân",
+   "kieu": "nho",
+   "y": 0.2,
+   "tu": 0.4,
+   "den": 5.4
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Các lão nhân trò chuyện như quên chuyện vừa rồi — kể đủ chuyện lạ giới tu chân Triệu quốc. Nghe một hồi, Vương Lâm dần có hình dung mơ hồ về thế giới tu chân bên ngoài.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s53"
+}

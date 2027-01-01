@@ -1,0 +1,81 @@
+{
+ "dai": 5.0,
+ "boicanh": "chinh-vien",
+ "gio": "sang",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "ret",
+   "duong": [
+    [
+     0,
+     20.5,
+     28,
+     -40.5
+    ],
+    [
+     5,
+     20,
+     28,
+     -40
+    ]
+   ],
+   "co": 1.6,
+   "dot": 48
+  },
+  {
+   "loai": "rong-tim",
+   "tam": [
+    0,
+    30,
+    -25
+   ],
+   "r": 28,
+   "tu": -6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -2,
+    1.6,
+    4
+   ],
+   "nhin": [
+    18,
+    26,
+    -38
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "gia",
+   "text": "Thanh Tử Nhạc tiên kiếm của Hoàng Long đạo hữu — đồn rằng trong có long hồn, giờ xem quả không sai! Đạo hữu — hạn hai mươi năm lại tới. Lần này Huyền Đạo Tông ta mà thắng — lời hứa xưa, đạo hữu đừng quên!",
+   "at": 0.3
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "cuoi-xa",
+    0.2,
+    0.4,
+    2.0
+   ]
+  ]
+ },
+ "ma": "s38"
+}

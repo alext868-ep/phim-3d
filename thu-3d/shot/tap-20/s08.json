@@ -1,0 +1,68 @@
+{
+ "dai": 4.0,
+ "boicanh": "kiem-linh-cac",
+ "gio": "may-xam",
+ "nv": {
+  "beo": {
+   "ma": "beo-kiem-linh-cac",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      1.6,
+      -2.0
+     ],
+     "huong": -60,
+     "p": {
+      "handR": [
+       -0.4,
+       1.05,
+       0.4
+      ],
+      "fingR": "chi"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.7
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.2,
+      -0.6
+     ],
+     "huong": 40,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "beo",
+   "vl"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "kd",
+   "text": "Sư đệ vào đi. Ta khuyên — chọn thanh thứ ba bên phải. Thanh đó — ghê gớm lắm! Lần đầu ta tới, còn tưởng gặp phải phi kiếm mạnh nhất giới tu chân Triệu quốc!",
+   "at": 0.2,
+   "nv": "beo"
+  }
+ ],
+ "ma": "s08"
+}

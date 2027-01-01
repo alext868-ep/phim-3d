@@ -1,0 +1,75 @@
+{
+ "dai": 3.6,
+ "boicanh": "chinh-vien",
+ "gio": "sang",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "ma": {
+   "ma": "ma-truong-lao",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.2,
+      -3.4
+     ],
+     "huong": 60,
+     "p": {
+      "handR": [
+       -0.3,
+       1.5,
+       0.3
+      ],
+      "fingR": "chi"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.9,
+    "aa": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ma",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ma",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "bc",
+   "text": "Làm gì mà nhớn nhác! Con rết nghìn chân này trông thì doạ người — mỗi đứa các ngươi lên đâm một kiếm, nó chết chắc!",
+   "to": 1.2,
+   "at": 0.2,
+   "nv": "ma"
+  }
+ ],
+ "ma": "s32"
+}

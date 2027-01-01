@@ -1,0 +1,80 @@
+{
+ "dai": 3.6,
+ "boicanh": "kiem-linh-cac",
+ "gio": "may-xam",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.9,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "bieucam": [
+    [
+     0.8,
+     {
+      "surprised": 0.4,
+      "angry": 0.2
+     }
+    ]
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "than-thuc",
+   "nv": "vl",
+   "tu": 0.3,
+   "r": 4
+  },
+  {
+   "loai": "cam-che",
+   "vi": [
+    5.9,
+    1.2,
+    0
+   ],
+   "r": 4.5,
+   "tu": 1.0
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Cấm chế…",
+   "nghi": true,
+   "at": 1.6,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s10"
+}

@@ -1,0 +1,77 @@
+{
+ "dai": 3.4,
+ "boicanh": "chinh-vien",
+ "gio": "sang",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "st": {
+   "ma": "cam-bao-lao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      -3.4
+     ],
+     "huong": 60,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      30,
+      25,
+      -40
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "st",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "st",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "gia",
+   "text": "Hừ — Huyền Đạo Tông lần nào cũng ra oai, bắt nạt Hằng Nhạc ta không có hộ sơn linh thú! Mẹ nó — có dịp phải giết con linh thú này, xem chúng còn khoe được nữa không!",
+   "to": 0.8,
+   "at": 0.2,
+   "nv": "st"
+  }
+ ],
+ "ma": "s33"
+}

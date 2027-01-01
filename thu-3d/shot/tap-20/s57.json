@@ -1,0 +1,100 @@
+{
+ "dai": 5.0,
+ "boicanh": "chinh-vien",
+ "gio": "sang",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "hao-quang",
+   "nv": "lm",
+   "tu": 0,
+   "den": 5,
+   "mau": "tim",
+   "manh": 0.25
+  }
+ ],
+ "nv": {
+  "lm": {
+   "ma": "lieu-mi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      0.2
+     ],
+     "huong": -100,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.5,
+      0.5
+     ]
+    ],
+    [
+     2.2,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.4,
+    "angry": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "lm",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "lm",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "chu": [
+  {
+   "text": "Liễu Mi — Huyền Đạo Tông, đơn thuỷ linh căn",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 3.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "nkd",
+   "text": "Mị thuật trời sinh của ta — đồng môn hiếm người chống nổi. Vậy mà gã trông tầm thường kia lại là người đầu tiên tỉnh lại… Nhìn thế nào — cũng chỉ là Ngưng Khí tầng ba.",
+   "nghi": true,
+   "at": 0.4,
+   "nv": "lm"
+  }
+ ],
+ "ma": "s57"
+}

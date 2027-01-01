@@ -1,0 +1,84 @@
+{
+ "dai": 4.0,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.2,
+      3.7
+     ],
+     "huong": -80,
+     "tay": "vuot-rau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.6,
+      4.0
+     ],
+     "huong": 100,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "lenh-bai",
+     "rightHand"
+    ]
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "ton",
+   "vl"
+  ],
+  "mo": "can"
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "text": "Tấm lệnh bài này ngươi giữ luôn — ra vào vườn thuốc tuỳ ý. Nhưng nhớ: không có lệnh ta, thảo dược trong vườn không được đụng vào một cọng, nghe chưa!",
+   "at": 0.2,
+   "nv": "ton"
+  },
+  {
+   "vai": "vl",
+   "text": "Lão vẫn không ưa ta… chỉ vì thấy ta lên tầng ba, nên mới ít nhiều nhận ta là đồ đệ.",
+   "nghi": true,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s02b"
+}
