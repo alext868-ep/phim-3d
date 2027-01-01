@@ -159,9 +159,9 @@ Mô tả chi tiết: `kich-ban/nhan-vat-c11-50.md`. Sắp theo thứ tự xuất
 
 ## Chương 51–70 (đọc sẵn — kịch bản tập sẽ viết khi khâu shot bắt kịp)
 Mô tả: `truyen/tom-tat-chuong-51-70.md`. (Bản Khởi Điểm hiện hành gộp chương 52–61 và 64–70 thành chương rút gọn.)
-- [ ] phac-nam-tu — **Phác Nam Tử** — thuỷ tổ Nguyên Anh Huyền Đạo Tông: thân hình **cao lớn**, **mặt rộng tai to**, uy nghiêm, mày rậm xếch, râu đen dài, **đạo bào đen tím** thêu mây lửa, hồ lô đỏ tía bên hông — từ mẫu `mau-nam-trung-nien` (to cao hơn, 1,95 m)
-- [ ] luu-van-cu — **Lưu Văn Cử** — Kết Đan sư tổ Hằng Nhạc: **tóc hạc mặt trẻ** (tóc bạc trắng, da hồng hào không nếp nhăn), **mắt sáng quắc**, râu bạc ngắn, **đạo bào trắng viền lam** như đệ tử Hằng Nhạc nhưng sang — từ mẫu `mau-nam-gia` (mặt trẻ lại)
-- [ ] lao-phu-nhan-ket-dan — **lão phụ nhân Kết Đan** của Hằng Nhạc: ~80 trông, **mặt đầy nếp nhăn, âm trầm, cương trực**, tóc bạc búi chặt trâm đen, **áo bào xám đen** tay rộng, chống gậy trúc — từ mẫu `mau-nu-trung-nien` (già đi)
+- [x] phac-nam-tu — **Phác Nam Tử** — thuỷ tổ Nguyên Anh Huyền Đạo Tông: thân hình **cao lớn**, **mặt rộng tai to**, uy nghiêm, mày rậm xếch, râu đen dài, **đạo bào đen tím** thêu mây lửa, hồ lô đỏ tía bên hông — từ mẫu `mau-nam-trung-nien` (to cao hơn, 1,95 m) → **XONG 02/01/2027** (biến thể từ au-duong, râu tóc đen; cao lớn: đặt `co` 1.12 trong shot)
+- [x] luu-van-cu — **Lưu Văn Cử** — Kết Đan sư tổ Hằng Nhạc: **tóc hạc mặt trẻ** (tóc bạc trắng, da hồng hào không nếp nhăn), **mắt sáng quắc**, râu bạc ngắn, **đạo bào trắng viền lam** như đệ tử Hằng Nhạc nhưng sang — từ mẫu `mau-nam-gia` (mặt trẻ lại) → **XONG 02/01/2027** (biến thể từ chuong-mon)
+- [x] lao-phu-nhan-ket-dan — **lão phụ nhân Kết Đan** của Hằng Nhạc: ~80 trông, **mặt đầy nếp nhăn, âm trầm, cương trực**, tóc bạc búi chặt trâm đen, **áo bào xám đen** tay rộng, chống gậy trúc — từ mẫu `mau-nu-trung-nien` (già đi) → **XONG 02/01/2027** (biến thể từ nu-quyen; gậy trúc là đạo cụ)
 - [x] tieu-luc — **Tiểu Lục** — học trò của cha VL (bạn chơi hồi nhỏ của VL), ~20, mặt tròn hiền, tay chai, **áo vải nâu + tạp dề thợ mộc**, khăn buộc đầu — biến thể từ `dan-lang-1`
 - [x] cha-gia — Cha sau 5 năm: **tóc bạc nhiều hơn, nếp nhăn dày**, lưng hơi còng, áo nâu sạch (nhà khá giả hơn) — biến thể từ `cha`
 - [x] me-gia — Mẹ sau 5 năm: **dung nhan già đi**, tóc điểm bạc, áo xanh nhạt mới — biến thể từ `me`
