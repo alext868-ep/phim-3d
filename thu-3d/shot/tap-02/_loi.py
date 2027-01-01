@@ -1,7 +1,7 @@
 # Sửa lỗi Mac báo sau khi render (01/01/2027)
 import os, sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from _chung import lay, doi_sau
-SUA = ['s16', 's53']
+SUA = ['s16', 's53', 's06', 's07', 's07b', 's08', 's09']  # + ngựa kéo xe có xương
 def sua_loi(S):
     # s16: Vương Hạo chạy tới chỗ Vương Lâm rồi mới nói → cắt sang cảnh hai người (trước máy đứng yên, Hạo ra khỏi khung)
     lay(S, 's16')['may'].append(dict(t=1.8, vi=[-1.9, 1.45, 3.8], nhin=[-1.95, 1.3, 1.45], fov=40))

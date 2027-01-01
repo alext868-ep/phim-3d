@@ -236,11 +236,12 @@ export function xeNgua(k, parent, o = {}) { // xe ngựa: thùng + mui + bánh +
   for (const sx of [-1, 1]) mesh(new THREE.ConeGeometry(0.04, 0.12, 6), mauNgua, co, [sx * 0.07, 0.78, 0.22]);
   const chan = []; for (const [x, z] of [[-0.15, 0.42], [0.15, 0.42], [-0.15, -0.42], [0.15, -0.42]]) { const c = new THREE.Group(); c.position.set(x, 1.0, z); ng.add(c); chan.push(c); mesh(new THREE.CylinderGeometry(0.06, 0.045, 0.95, 8), mauNgua, c, [0, -0.48, 0], { outline: 0.008 }); mesh(new THREE.CylinderGeometry(0.06, 0.07, 0.08, 8), bom, c, [0, -0.95, 0]); }
   mesh(new THREE.ConeGeometry(0.08, 0.6, 6), bom, ng, [0, 1.15, -0.75], { rot: [-2.5, 0, 0] });
+  g.userData.ng = ng; // ngựa khối (ẩn khi đã nạp ngựa có xương — thucanh.nguaXe)
   let last = null;
   k.capNhat.push(t => {
     const st = o.duong ? o.duong(t) : { pos: V3(o.vi || [0, 0, 0]), huong: deg(o.huong || 0) };
     g.position.copy(st.pos); g.rotation.y = st.huong;
-    const sp = last ? st.pos.distanceTo(last) * (k.fps || 24) : 0; last = st.pos.clone(); g.userData.chay = sp > 0.1;
+    const sp = last ? st.pos.distanceTo(last) * (k.fps || 24) : 0; last = st.pos.clone(); g.userData.chay = sp > 0.1; g.userData.sp = sp;
     const ph = t * (sp > 0.05 ? 2.2 + sp * 0.6 : 0);
     banh.forEach(w => w.rotation.x = -t * sp / 0.38);
     chan.forEach((c, i) => c.rotation.x = sp > 0.05 ? 0.45 * Math.sin(ph * 2 * Math.PI + (i % 2 ? Math.PI : 0) + (i > 1 ? 0.6 : 0)) : 0);

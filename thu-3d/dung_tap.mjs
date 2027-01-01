@@ -37,6 +37,9 @@ spawnSync(process.platform === 'win32' ? 'python' : 'python3', [path.join(ROOT, 
 const tam = new Set(T.shots.flatMap(m => (fs.existsSync(path.join(KD, m + '.tam')) ? fs.readFileSync(path.join(KD, m + '.tam'), 'utf8') : '').split(',').map(s => s.replace(/"/g, '')).filter(Boolean)));
 const credit = [T.tieu_de || tap, 'Dựng 3D: three.js + @pixiv/three-vrm · Giọng: Microsoft Edge TTS · Nhạc, tiếng động tự tạo'];
 credit.push('Nhân vật Vương Lâm: VRoid Studio (phim-3d)');
+{ const hu = T.shots.flatMap(m => { try { return JSON.parse(fs.readFileSync(path.join(SD, m + '.json'), 'utf8')).hu || []; } catch { return []; } });
+  if (hu.some(h => ['bach-ho', 'xe-ngua'].includes(h.loai) || (h.loai === 'thu' && h.ten !== 'chim'))) credit.push('Thú: Quaternius (CC0)');
+  if (hu.some(h => h.loai === 'thu' && h.ten === 'chim')) credit.push('Hawk Lp Rigged by Sherkiz (CC BY 3.0, poly.pizza/m/RkN6MEbP6g) — đã chỉnh sửa'); }
 if (tam.size) credit.push('Nhân vật tạm: Seed-san model by VirtualCast, Inc. (VRM Public License 1.0)', 'VRM1_Constraint_Twist_Sample (c) pixiv Inc. (VRM Public License 1.0)');
 fs.writeFileSync(path.join(KD, 'credit.txt'), credit.join('\n'));
 // phông chữ: Windows / Mac / Docker Linux

@@ -24,6 +24,15 @@ Engine mới: quay chậm theo đoạn (`cham`), khung va chạm (`hk.va` → ch
 - Tay áo: mẫu không có xương lắc → Mac thu gọn tay áo (VIEC-MAC.md mục Vải áo).
 - Kiểm tra tự động khi nạp shot (`engine/kiemtra.js`): tấm phẳng sát đất có polygonOffset (hết nhấp nháy); dò mặt đất dưới chân → bù nhân vật chìm/ lơ lửng (thềm, bậc); nhân vật đứng yên lọt vào bàn/ ghế/ chum/ cột → đẩy ra; quần chúng không đặt vào đồ vật. Mỗi lần bù in `KIEM …` — `dung_tap.mjs` gom vào `thu-3d/kiem/tap-NN.txt` → **Mac commit kèm thư mục kiem/** để máy chủ sửa tận gốc trong shot.
 
+## Thú có xương (01/01/2027) — Mac render NHÁP 480p các shot có thú trước, duyệt xong mới render nét
+Bạch hổ (GLB, lông trắng sọc đen, rình/ gầm có sóng âm/ vồ có bụi đáp/ vuốt bổ/ đuổi, mắt đỏ, khí trắng), ngựa kéo xe (đi/ chạy/ đứng/ giật mình theo tốc độ xe, phì hơi khi đứng), chim bay bị hút xoáy vào vách (Tập 5 s32b), gà mổ thóc sân nhà (Tập 1 s13a, s21a). Nguồn + giấy phép: `thu-3d/GIAY-PHEP.md` (Quaternius CC0; diều hâu Sherkiz CC BY 3.0 — thẻ ghi công tự thêm).
+```bash
+node dung_tap.mjs tap-01 --chi s06,s13a,s15a,s15b,s16a,s16b,s17,s21a,s21b,s23a,s24a,s24b,s24c,s24d,s24e --lai --w 854 --h 480
+node dung_tap.mjs tap-02 --chi s07,s07b,s08,s09 --lai --w 854 --h 480
+node dung_tap.mjs tap-05 --chi s02,s04,s04b,s05,s05b,s06,s32b --lai --w 854 --h 480
+```
+Duyệt nháp xong → chạy lại cùng lệnh bỏ `--w 854 --h 480`, thêm `--ghep` (gộp với danh sách sửa lỗi ở mục dưới nếu chưa render). Tập 3, 4, 6 không có thú.
+
 ## Render lại sau sửa lỗi Mac (01/01/2027) — chỉ render shot đã sửa
 Engine: hạ nắng/ trời trong nhà & hang + tự hạ đèn khi mặt quá sáng (hết cháy trắng); tóc có collider cổ/ lưng (hết xuyên cổ); nằm thì tay xuôi (hết hở tay áo/ cổ tay); bỏ cây mọc trong vách bậc đá (hết tán lơ lửng); kiểm tra tự động mỗi 0.5 s: khung trống, người đang nói mất đầu, máy quay nằm trong tường/ nhà, phụ đề dài, đèn quá mạnh → `KIEM` vào `thu-3d/kiem/tap-NN.txt`.
 Nếu lượt render đang chạy CHƯA có engine từ commit này thì cứ render lại cả tập như cũ; nếu đã render xong thì chạy:

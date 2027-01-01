@@ -55,3 +55,24 @@
 - Bối cảnh, nhà, mái ngói, xe ngựa, ngựa, đạo cụ, hiệu ứng: tự dựng bằng code (không tải tư liệu ngoài). Chữ Hán pháp trận/phông tiêu đề dùng phông có sẵn của Windows (Microsoft YaHei, Arial).
 - Âm thanh: tự tạo bằng numpy (`am_thanh.py`); giọng: edge-tts (xem lưu ý ở trên).
 - Video có dùng nhân vật tạm thì thẻ cuối tự ghi công Seed-san + pixiv (`dung_tap.mjs`).
+
+## Thú có xương + animation (tải 01/01/2027 từ Poly Pizza, không cần đăng nhập) — `tai-ve/thu/`
+Đã tối ưu: bỏ clip không dùng (đổi tên clip gọn), prune/dedup/resize ≤1024 bằng gltf-transform (MIT). Chỉnh sửa khi dùng: tô toon + viền, đổi màu/ sọc, đổi tỉ lệ xương.
+
+| Tệp | Gốc | Tác giả | Trang | Giấy phép (ghi trên trang, nguyên văn) |
+|---|---|---|---|---|
+| `ho.glb` (bạch hổ) | "Wolf" (Ultimate Animated Animals) — đổi lông trắng sọc đen, tỉ lệ mèo lớn | Quaternius | https://poly.pizza/m/P1gU3Qkr9r | `CC0 1.0` |
+| `ngua.glb` | "Horse" | Quaternius | https://poly.pizza/m/qvTrSG9pZF | `CC0 1.0` |
+| `ga.glb` | "Chicken" | Quaternius | https://poly.pizza/m/Z3RCoCYss4 | `CC0 1.0` |
+| `chim.glb` | "Hawk Lp Rigged" — thu nhỏ làm chim núi | Sherkiz | https://poly.pizza/m/RkN6MEbP6g | `CC-BY 3.0` — **bắt buộc ghi công** (đã thêm vào thẻ ghi công cuối tập có chim) |
+
+CC0 1.0 (trích nguyên văn trang https://creativecommons.org/publicdomain/zero/1.0/):
+> No Copyright
+> The person who associated a work with this deed has dedicated the work to the public domain by waiving all of his or her rights to the work worldwide under copyright law, including all related and neighboring rights, to the extent allowed by law.
+> You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.
+
+CC BY 3.0 (trích nguyên văn trang https://creativecommons.org/licenses/by/3.0/):
+> You are free to: Share — copy and redistribute the material in any medium or format for any purpose, even commercially. Adapt — remix, transform, and build upon the material for any purpose, even commercially. The licensor cannot revoke these freedoms as long as you follow the license terms.
+> Under the following terms: Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+
+Dòng ghi công dùng trong phim: `Hawk Lp Rigged by Sherkiz (CC BY 3.0, poly.pizza/m/RkN6MEbP6g) — đã chỉnh sửa` · `Thú: Quaternius (CC0)`.
