@@ -76,3 +76,8 @@ Tóm tắt: `truyen/tom-tat-chuong-11-20.md` (…21-30, 31-40, 41-50). Nhân v�
 | 13 | Ngưng khí | 25–26 | một năm trong hai tháng · **đột phá tầng một**; ba pháp thuật · **án mạng: dẫn lực giữ Lưu, Trương Hổ bổ rìu**, trao phù lạ, bỏ trốn |
 | 14 | Tạp Vụ Xứ | 27–28 | xoá dấu, khẩu quyết tầng hai thất bại · Trương sư huynh áo đen giao quản Tạp Vụ Xứ · **báo thù hài**, ký danh quỳ rạp |
 | 15 | Hắc Tâm Vương | 29–30 | đấu tố, chia việc, công khai đòi hối lộ · **tầng hai**, nhấc tảng đá · **tuyết dạt quanh người**; Vương Hạo hỏi mượn tiên phù |
+| 16 | Tuyết thuỷ | 31–32 | Vương Hạo mượn phù · **rồng tuyết chui vào chum**, tuyết thuỷ · đêm tuyết: hoá hình đan (sương đen), giao dịch hội, mua ẩn nặc thuật · Tạo Hoá Đan đấu giá |
+| 17 | Khẩu quyết | 33–34 | "dưới 2000 không đổi" · **Trương Cuồng áo tím** đổi khẩu quyết 4–9, câu nói độc · **tẩu thoát bằng mấy chục tờ phù** · tập huấn 4 năm; Tôn ném VL vào đại điện |
+| 18 | Hậu sơn | 35–36 | trưởng lão mỉa Tôn · **màn sáng "Khai — Khứ"**, vách đá tổ ong · 2 năm = 13 năm, tầng ba, **bình cảnh tầng bốn** · bay xuống bằng dẫn lực; Vương Trác, Tôn Hạo gây sự |
+| 19 | Bốn năm | 37–38 | **"đại đạo vô tình"** · Trương Cuồng như bóng ma bên sông · VL lớn lên 15 → 20 · "hay ta đã vượt tầng ba?" · **hàng trăm cửa đá đồng loạt sập** · Tôn nhận đệ tử thật, bắt chọn phi kiếm cho oai |
+| 20 | Cự Phú | 39–40 | **bước qua cấm chế Kiếm Linh Các** (phục hận), phi kiếm "ván cửa mạ vàng" · **rết nghìn chân trăm trượng vs rồng tím** · đơn thuỷ linh căn, Liễu Mi · người trung niên áo xám |

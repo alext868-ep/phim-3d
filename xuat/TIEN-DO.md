@@ -106,3 +106,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 17: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-17.md, chương 33–34 "Khẩu quyết")
 - Tập 18: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-18.md, chương 35–36 "Hậu sơn")
 - Tập 19: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-19.md, chương 37–38 "Bốn năm")
+- Tập 20: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-20.md, chương 39–40 "Cự Phú") · **hết lô chương 31–40**
