@@ -42,7 +42,7 @@ Mô tả chi tiết từng nhân vật: `kich-ban/nhan-vat-c1-10.md` (truyện t
 - [x] nu-de-tu — (Tập 3) nữ đệ tử Hằng Nhạc ~25 tuổi (ký danh lâu năm, gốc võ), mặt lạnh rắn rỏi, tóc buộc cao gọn, áo trắng viền lam bó tay kiểu võ, xà cạp — biến thể từ de-tu-hnp → `nu-de-tu.vrm`/`.vroid`/`-xem.jpg`
 - [x] thanh-nien-kiem-linh-cac — (Tập 3) thanh niên áo trắng coi Kiếm Linh Các ~24 tuổi, mặt trắng nhợt, mắt khinh người, tóc xoã buộc nửa, áo trắng tinh không viền, quạt/phất trần không cần — biến thể từ truong-su-huynh, đổi mặt + tóc → `thanh-nien-kiem-linh-cac.vrm`/`.vroid`/`-xem.jpg`
 - [x] chu-sau — (Tập 4) Chú Sáu (em thứ sáu của Cha) ~35 tuổi, béo bụng phệ, mặt tròn đỏ, ria mép, mũ vải tròn, áo lụa nâu đỏ căng bụng — tự thiết kế → `chu-sau.vrm`/`.vroid`/`-xem.jpg`
-- [ ] ngu-thuc — (Tập 4) Ngũ thúc (chú thứ năm của Cha, bậc trên) ~60 tuổi, gầy, mắt híp nhỏ ti hí, râu dê bạc, mũ đen, áo dài xanh rêu — tự thiết kế
+- [x] ngu-thuc — (Tập 4) Ngũ thúc (chú thứ năm của Cha, bậc trên) ~60 tuổi, gầy, mắt híp nhỏ ti hí, râu dê bạc, mũ đen, áo dài xanh rêu — tự thiết kế → `ngu-thuc.vrm`/`.vroid`/`-xem.jpg`
 - [x] tam-thuc — (Tập 4) Chú Ba (em thứ ba của Cha, cha Vương Hạo) ~38 tuổi, da ngăm, mặt tròn giống Vương Hạo, râu quai nón ngắn, khăn đầu nâu, áo vải vàng đất sang hơn — tự thiết kế → `tam-thuc.vrm`/`.vroid`/`-xem.jpg`
 - [x] nu-quyen — (Tập 4) 1 phụ nữ họ hàng ~40 tuổi, búi cao cài trâm, áo lụa đỏ mận — chỉ 1 mẫu, máy chủ đổi màu áo ra nhiều người — tự thiết kế → `nu-quyen.vrm`/`.vroid`/`-xem.jpg`
 - [x] vuong-lam-15t-rach — (Tập 3, 5, 6) biến thể Vương Lâm 15t: cùng mặt/tóc, áo xám nâu rách toạc thành dải, vết máu khô ở tay/gối/ống chân, tóc rối xoã bớt — biến thể từ vuong-lam-15t (chỉ đổi áo/texture) → `vuong-lam-15t-rach.vrm`/`.vroid`/`-xem.jpg`
