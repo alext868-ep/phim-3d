@@ -1,0 +1,110 @@
+{
+ "dai": 5.0,
+ "boicanh": "rung",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -6,
+    1.0,
+    3
+   ],
+   "tu": 0.4,
+   "mau": "lam2",
+   "co": 0.28
+  },
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    0,
+    -4
+   ],
+   "r": 5.5,
+   "tu": -1,
+   "mau": 15660287
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    -5.4,
+    0.2,
+    3
+   ],
+   "tu": 1.6
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      200,
+      200
+     ],
+     "huong": 60,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -6,
+      3
+     ],
+     "huong": 60,
+     "tay": "buong",
+     "t0": 0.5
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -9,
+    2.2,
+    7
+   ],
+   "nhin": [
+    -2,
+    0.8,
+    -1
+   ],
+   "fov": 58
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Nghìn trượng bên ngoài — Vương Lâm hiện ra. Dù đã ở ngoài vòng, vẫn thấy lạnh từ chân chui vào.",
+   "at": 0.9
+  }
+ ],
+ "ma": "s46"
+}

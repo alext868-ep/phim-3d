@@ -1,0 +1,76 @@
+{
+ "dai": 3.2,
+ "boicanh": "vach-reu",
+ "gio": "chang-vang",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      0,
+      1.2
+     ],
+     "huong": 180
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    1.0,
+    3.6
+   ],
+   "nhin": [
+    0,
+    0.8,
+    1.2
+   ],
+   "fov": 48
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "hue-rotate(-20deg) sepia(0.5) brightness(0.85)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Tư Đồ Nam tỉnh lại một lúc, nói: hồn cha mẹ còn phục sinh được — và chỉ còn ba lần thuấn di.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

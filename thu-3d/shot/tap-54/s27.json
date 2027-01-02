@@ -1,0 +1,102 @@
+{
+ "dai": 5.0,
+ "boicanh": "rung",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "man-sang",
+   "vi": [
+    -5.5,
+    0,
+    0.5
+   ],
+   "r": 0.6,
+   "tu": 0.3,
+   "mau": 8433904
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    -5.5,
+    0.3,
+    0.5
+   ],
+   "tu": 0.3
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.5,
+      0.5
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   },
+   "khong_chop": true,
+   "bieucam": [
+    [
+     0.4,
+     {
+      "surprised": 0.9,
+      "sad": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3.9,
+    1.2,
+    2.7
+   ],
+   "nhin": [
+    -5.5,
+    0.9,
+    0.5
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "loc": "grayscale(0.6) sepia(0.5) hue-rotate(170deg) saturate(1.8) brightness(1.2)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ngay Vương Lâm cũng bị vòng lam quét qua — người cứng đờ, một luồng lạnh từ chân dâng lên.",
+   "at": 0.6
+  }
+ ],
+ "ma": "s27"
+}

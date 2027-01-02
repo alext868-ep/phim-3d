@@ -1,0 +1,86 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "hao-quang",
+   "nv": "vl",
+   "tu": 0,
+   "mau": "lam"
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {}
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 1,
+    "relaxed": 0.5
+   },
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 15,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30,
+   "den": {
+    "fov": 28
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Như linh lực… có thêm thứ gì. Một thứ vật chất thần kỳ — vì nó mà uy lực tăng vọt. Trước đây không thấy — vì nó rất ít. Giờ thì… nhiều hẳn.",
+   "nghi": true,
+   "at": 0.4,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s10"
+}

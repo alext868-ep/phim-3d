@@ -1,0 +1,68 @@
+{
+ "dai": 5.0,
+ "boicanh": "cho-huyen",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 20,
+     "tay": "om"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.2,
+      1.2
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.8,
+    1.5,
+    3.4
+   ],
+   "nhin": [
+    0.5,
+    1.2,
+    0.5
+   ],
+   "fov": 48
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.45) saturate(1.2) brightness(1.05)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Lý Sơn — từng có dính dáng với Vương Lâm ở Hằng Nhạc. Lần này y đại diện Huyền Đạo Tông; trong đội — chỉ y là Ngưng Khí.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s61"
+}

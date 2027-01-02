@@ -1,0 +1,103 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "khoi",
+   "vi": [
+    0.15,
+    0.5,
+    0.4
+   ],
+   "tu": 1.0,
+   "mau": "trang"
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {}
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {
+      "handR": [
+       0.15,
+       1.0,
+       0.45
+      ],
+      "fingR": "palm"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "kiem-bac",
+     "rightHand",
+     {
+      "scale": 0.7
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.4,
+    0.7,
+    1.0
+   ],
+   "nhin": [
+    0.15,
+    0.5,
+    0.35
+   ],
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Kiếm là vật huyết luyện — linh lực biến dị cũng khiến nó mang thuộc tính \"cực\".",
+   "at": 0.3
+  }
+ ],
+ "ma": "s53"
+}

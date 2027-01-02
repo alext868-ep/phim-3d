@@ -1,0 +1,74 @@
+{
+ "dai": 4.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {}
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 1,
+    "relaxed": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.0,
+    1.1,
+    2.0
+   ],
+   "nhin": [
+    0,
+    0.75,
+    0.3
+   ],
+   "fov": 46
+  }
+ ],
+ "chu": [
+  {
+   "text": "hơn một tháng",
+   "kieu": "goc",
+   "tu": 0.4,
+   "den": 3.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Làm xong — đã hơn một tháng. Thời hạn mở phong ấn Quyết Minh cốc — sắp tới.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s51"
+}

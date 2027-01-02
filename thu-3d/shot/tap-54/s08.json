@@ -1,0 +1,71 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {}
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 10,
+    "xa": 0.42
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     0.02,
+     0.08
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Chuyện này Vương Lâm rất khó hiểu. Tư Đồ Nam cũng không có đáp án — có thể thấy: cực, đạo, thuỷ — ngay ở tu chân quốc cấp sáu cũng đã mất tích từ lâu.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s08"
+}

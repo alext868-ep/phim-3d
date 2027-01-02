@@ -1,0 +1,106 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "hao-quang",
+   "nv": "vl",
+   "tu": 0,
+   "mau": "lam"
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {}
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {
+      "handR": [
+       -0.1,
+       1.0,
+       0.35
+      ],
+      "handL": [
+       0.1,
+       1.0,
+       0.35
+      ],
+      "fingR": "palm",
+      "fingL": "palm",
+      "head": [
+       0.35,
+       0,
+       0
+      ]
+     },
+     "t0": 0.3
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "relaxed": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.9,
+    1.0,
+    1.9
+   ],
+   "nhin": [
+    0,
+    0.7,
+    0.3
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Trước đây linh lực của ta cũng đóng băng được — nhưng so với mấy ngày nay… kém xa.",
+   "nghi": true,
+   "at": 0.5,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s07"
+}

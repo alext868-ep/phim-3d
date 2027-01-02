@@ -1,0 +1,101 @@
+{
+ "dai": 4.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.6,
+    "sad": 0.9
+   },
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "mau": [
+    0.92,
+    0.9,
+    0.9
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.6,
+      0.6
+     ],
+     "huong": 135,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ls",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.65,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ls",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Giờ y mới ngẩn ra nhận thấy: khoảng cách giữa y và Vương Lâm — trời với đất. Mới mấy năm — đối phương đã nhẹ nhàng chém liền Trúc Cơ — tiến bộ quá kinh người.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s81a"
+}

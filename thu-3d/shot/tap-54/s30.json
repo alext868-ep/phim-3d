@@ -1,0 +1,111 @@
+{
+ "dai": 5.0,
+ "boicanh": "rung",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.5,
+      0.5
+     ],
+     "huong": 90,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -5.5,
+      0.5
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.05,
+       1.15,
+       0.35
+      ],
+      "fingR": "nam"
+     },
+     "t0": 3.0
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   },
+   "bieucam": [
+    [
+     3.0,
+     {
+      "relaxed": 0.2,
+      "angry": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32,
+   "den": {
+    "fov": 30
+   }
+  }
+ ],
+ "hk": {
+  "loc": "grayscale(0.6) sepia(0.5) hue-rotate(170deg) saturate(1.8) brightness(1.2)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Hạt gạo là linh lực nén lại, tinh luyện lấy tơ — so với linh lực thường, về chất không cùng một hạng.",
+   "at": 0.3
+  },
+  {
+   "vai": "vl4",
+   "text": "Hạt gạo xanh này — là pháp bảo tốt nhất.",
+   "to": 0.8,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s30"
+}

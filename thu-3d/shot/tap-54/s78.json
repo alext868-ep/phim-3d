@@ -1,0 +1,173 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "vat-bay",
+   "ten": "bat",
+   "duong": [
+    [
+     0.4,
+     -1.0,
+     2.2,
+     0.6
+    ],
+    [
+     1.2,
+     -1.8,
+     2.0,
+     0
+    ],
+    [
+     1.6,
+     -1.7000000000000002,
+     0.1,
+     0
+    ]
+   ],
+   "co": 2.0
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    -1.7000000000000002,
+    1.4,
+    0
+   ],
+   "tu": 1.0
+  },
+  {
+   "loai": "suong-gia",
+   "nv": "c",
+   "tu": 1.2
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.6,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   }
+  },
+  "c": {
+   "ma": "thanh-nien-ao-hoa",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.0,
+      0.6
+     ],
+     "huong": -90,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.0,
+      0.6
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.1,
+       1.8,
+       0.4
+      ],
+      "fingR": "cam"
+     },
+     "t0": 0.2
+    },
+    {
+     "hd": "nga",
+     "vi": [
+      -1.0,
+      0.6
+     ],
+     "huong": -90,
+     "t0": 3.0
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.8,
+    1.2,
+    3.6
+   ],
+   "nhin": [
+    -1.6,
+    1.4,
+    0.2
+   ],
+   "fov": 52
+  }
+ ],
+ "hk": {
+  "va": [
+   [
+    1.0,
+    0.1
+   ]
+  ]
+ },
+ "am": {
+  "sfx": [
+   [
+    "tach",
+    1.0,
+    0.5
+   ],
+   [
+    "keng",
+    1.6,
+    0.5
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Dưới linh lực cực cảnh — không Trúc Cơ nào cản nổi. Kẻ cầm pháp bảo trưởng bối tặng — pháp bảo cũng thành cục băng. Với tu sĩ cực cảnh — pháp bảo tốt nhất trên người, chính là linh lực.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s78"
+}

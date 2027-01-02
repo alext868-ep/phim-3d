@@ -1,0 +1,136 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "khoi",
+   "vi": [
+    0.1,
+    0.82,
+    0.3
+   ],
+   "tu": 1.2,
+   "mau": "trang"
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {}
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {
+      "handR": [
+       0.05,
+       1.45,
+       0.25
+      ],
+      "fingR": "cam"
+     },
+     "t0": 0.6
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "binh-su",
+     "rightHand",
+     {
+      "scale": 1.0
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   },
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.3,
+      "sad": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "hue-rotate(-25deg) brightness(0.8)",
+  "loe": [
+   [
+    3.0,
+    0.5
+   ]
+  ]
+ },
+ "chu": [
+  {
+   "text": "tối",
+   "kieu": "goc",
+   "tu": 3.0,
+   "den": 4.8
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Tới tối — linh lực hồi bảy tám phần, cậu lại luyện.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s32"
+}

@@ -1,0 +1,130 @@
+{
+ "dai": 6.0,
+ "boicanh": "dai-dien",
+ "gio": "sang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "ngoc-boi",
+   "vi": [
+    0.0,
+    1.1,
+    0.35
+   ],
+   "co": 1.2,
+   "tu": 0.6,
+   "den": 2.4
+  }
+ ],
+ "nv": {
+  "p": {
+   "ma": "phac-nam-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0.9
+     ],
+     "huong": 180,
+     "tay": "sau"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      0.9
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       0.0,
+       1.1,
+       0.5
+      ],
+      "fingR": "palm"
+     },
+     "t0": 0.4
+    }
+   ]
+  },
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -0.2
+     ],
+     "huong": 0,
+     "tay": "om"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      -0.2
+     ],
+     "huong": 0,
+     "p": {
+      "spine": [
+       0.35,
+       0,
+       0
+      ],
+      "handR": [
+       0,
+       1.1,
+       0.4
+      ],
+      "fingR": "cam"
+     },
+     "t0": 2.2
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.8
+   },
+   "cam": [
+    [
+     "ngoc-boi",
+     "rightHand",
+     {
+      "scale": 1.2
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    1.4,
+    2.2
+   ],
+   "nhin": [
+    0,
+    1.2,
+    0.3
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.45) saturate(1.2) brightness(1.05)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Y được theo — vì ngoài làm pháp bảo, đan dược giả, còn có ngón trộm tuyệt diệu. Phác Nam Tử phá lệ cho y vào, còn cho một pháp bảo giúp y không bị phát hiện — chỉ là, dùng nhiều sẽ mất hiệu lực.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s63"
+}

@@ -1,0 +1,172 @@
+{
+ "dai": 6.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0.04999999999999999,
+    0.62,
+    0.55
+   ],
+   "r": 0.012,
+   "mau": [
+    0.35,
+    1.0,
+    0.55
+   ],
+   "tu": 0
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.04999999999999999,
+    0.62,
+    0.55
+   ],
+   "tu": 0,
+   "mau": "luc",
+   "co": 0.06
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0.25,
+    0.62,
+    0.55
+   ],
+   "r": 0.012,
+   "mau": [
+    0.35,
+    1.0,
+    0.55
+   ],
+   "tu": 0
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.25,
+    0.62,
+    0.55
+   ],
+   "tu": 0,
+   "mau": "luc",
+   "co": 0.06
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0.45,
+    0.62,
+    0.55
+   ],
+   "r": 0.012,
+   "mau": [
+    0.35,
+    1.0,
+    0.55
+   ],
+   "tu": 0
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.45,
+    0.62,
+    0.55
+   ],
+   "tu": 0,
+   "mau": "luc",
+   "co": 0.06
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {}
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {
+      "handR": [
+       0.0,
+       1.38,
+       0.1
+      ],
+      "fingR": "cam",
+      "head": [
+       0.15,
+       0,
+       0
+      ]
+     },
+     "t0": 0.3
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.9,
+    1.0,
+    1.8
+   ],
+   "nhin": [
+    0.1,
+    0.9,
+    0.5
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Uy lực lớn thật — nhưng với Nguyên Anh… vẫn chưa đủ. Nếu ném mấy chục hạt cùng lúc — chắc thắng. Tiếc là… không làm nổi hạt thứ tư.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s35"
+}

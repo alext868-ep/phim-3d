@@ -1,0 +1,113 @@
+{
+ "dai": 4.0,
+ "boicanh": "rung",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "man-sang",
+   "vi": [
+    -5.5,
+    0,
+    0.5
+   ],
+   "r": 0.5,
+   "tu": -1,
+   "den": 2.6,
+   "mau": 8433904
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    -5.5,
+    0.3,
+    0.5
+   ],
+   "r": 0.3,
+   "cao": 0.6,
+   "n": 30,
+   "mau": "lam2",
+   "tu": 1.0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.5,
+      0.5
+     ],
+     "huong": 90,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -5.5,
+      0.5
+     ],
+     "huong": 90,
+     "p": {
+      "spine": [
+       0.05,
+       0.1,
+       0
+      ]
+     },
+     "t0": 2.8
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4.5,
+    0.5,
+    1.7
+   ],
+   "nhin": [
+    -5.5,
+    0.35,
+    0.5
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "loc": "grayscale(0.6) sepia(0.5) hue-rotate(170deg) saturate(1.8) brightness(1.2)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "May thay — linh lực cùng một nguồn, hoà dần vào người; một lúc sau mới cử động được.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s28"
+}

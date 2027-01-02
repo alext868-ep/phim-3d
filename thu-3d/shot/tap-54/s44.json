@@ -1,0 +1,127 @@
+{
+ "dai": 3.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.15,
+    0.62,
+    0.55
+   ],
+   "tu": -1,
+   "mau": "luc",
+   "co": 0.21
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "vl",
+   "tu": 0.6,
+   "mau": "lam2"
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    0.6,
+    0.3
+   ],
+   "tu": 1.0,
+   "mau": "lam2",
+   "co": 0.28
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {}
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      200,
+      200
+     ],
+     "huong": 0,
+     "t0": 1.1
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   },
+   "bieucam": [
+    [
+     0,
+     {
+      "surprised": 1
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "va": [
+   [
+    1.0,
+    0.2
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Lâm biến sắc — dùng một lần thuấn di.",
+   "at": 1.2
+  }
+ ],
+ "ma": "s44"
+}

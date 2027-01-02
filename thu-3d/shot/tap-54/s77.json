@@ -1,0 +1,111 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "vat-bay",
+   "ten": "kiem-bac",
+   "duong": [
+    [
+     0,
+     -2.1,
+     1.5,
+     0.3
+    ],
+    [
+     5,
+     -2.1,
+     1.52,
+     0.3
+    ]
+   ],
+   "co": 0.7,
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.6,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.5,
+    "sad": 0.2
+   },
+   "nhin": [
+    [
+     0,
+     [
+      -2.1,
+      1.5,
+      0.3
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Mấy hôm trước đã thấy — kiếm có vấn đề. Từ khi linh lực biến dị, điều khiển không còn thuận tay như trước… May — cảm giác không nặng; tăng sức khống chế là bỏ qua được.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s77"
+}

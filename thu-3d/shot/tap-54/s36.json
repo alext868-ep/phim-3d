@@ -1,0 +1,172 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0.04999999999999999,
+    0.62,
+    0.55
+   ],
+   "r": 0.012,
+   "mau": [
+    0.35,
+    1.0,
+    0.55
+   ],
+   "tu": 0
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.04999999999999999,
+    0.62,
+    0.55
+   ],
+   "tu": 0,
+   "mau": "luc",
+   "co": 0.06
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0.25,
+    0.62,
+    0.55
+   ],
+   "r": 0.012,
+   "mau": [
+    0.35,
+    1.0,
+    0.55
+   ],
+   "tu": 0
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.25,
+    0.62,
+    0.55
+   ],
+   "tu": 0,
+   "mau": "luc",
+   "co": 0.06
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0.45,
+    0.62,
+    0.55
+   ],
+   "r": 0.012,
+   "mau": [
+    0.35,
+    1.0,
+    0.55
+   ],
+   "tu": 0
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.45,
+    0.62,
+    0.55
+   ],
+   "tu": 0,
+   "mau": "luc",
+   "co": 0.06
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {}
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   },
+   "bieucam": [
+    [
+     0,
+     {
+      "relaxed": 0.3
+     }
+    ],
+    [
+     2.2,
+     {
+      "surprised": 0.4,
+      "happy": 0.2
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28,
+   "den": {
+    "fov": 26
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Nếu gộp mấy hạt làm một — uy lực ắt nhân lên. Quan trọng hơn: gộp ba thành một… thì lại làm thêm được.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s36"
+}

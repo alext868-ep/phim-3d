@@ -1,0 +1,170 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0.25,
+    0.62,
+    0.55
+   ],
+   "r": 0.012,
+   "mau": [
+    0.35,
+    1.0,
+    0.55
+   ],
+   "tu": 0,
+   "den": 2.4
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.25,
+    0.62,
+    0.55
+   ],
+   "tu": 0,
+   "mau": "luc",
+   "co": 0.08,
+   "den": 2.4
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0.25,
+    0.62,
+    0.55
+   ],
+   "r": 0.05,
+   "cao": 0.1,
+   "n": 12,
+   "mau": "luc",
+   "tu": 2.4
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {}
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {
+      "handR": [
+       0.2,
+       1.0,
+       0.55
+      ],
+      "fingR": "chop"
+     },
+     "t0": 0
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {
+      "spine": [
+       0.3,
+       0,
+       0
+      ],
+      "head": [
+       0.2,
+       0,
+       0
+      ],
+      "handR": [
+       0.15,
+       0.6,
+       0.3
+      ],
+      "handL": [
+       -0.15,
+       0.6,
+       0.3
+      ]
+     },
+     "t0": 2.6
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   },
+   "bieucam": [
+    [
+     2.6,
+     {
+      "sad": 0.7,
+      "aa": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.0,
+    1.1,
+    2.0
+   ],
+   "nhin": [
+    0,
+    0.75,
+    0.3
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Luyện một hạt đã khó — hai hạt, linh lực rõ ràng không đủ. Uy lực lớn, nhưng quá tốn linh lực.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s31"
+}
