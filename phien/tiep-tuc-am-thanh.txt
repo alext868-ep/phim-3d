@@ -1,0 +1,3 @@
+Đọc và làm theo .claude/skills/phim-3d/SKILL.md (luật 0 KHÔNG render/ không chạy mô hình nặng). TIẾP TỤC việc đạo diễn âm thanh (phiên phim-am-thanh) theo phien/am-thanh-2027-01-02.txt, làm liên tục, không hỏi.
+- ĐẦU LƯỢT: git pull; đọc xuat/BACKLOG-CAI-TIEN.md + review mới nhất mục âm thanh; nâng giọng/ tiếng động/ nhạc/ trộn ở tầng chung; ghi việc nặng cho Mac; ghi RENDER LẠI vào TIEN-DO.
+Báo cáo ngắn khi hết lượt.

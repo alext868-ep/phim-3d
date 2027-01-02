@@ -8,6 +8,8 @@ $ds = @(
   @{ ten = 'phim-3d';        mau = 'thu-3d-|tiep-tuc-3d';       de = 'phien\tiep-tuc-3d.txt';        tieude = 'Tiep tuc shot + giong' },
   @{ ten = 'phim-my-thuat';  mau = 'my-thuat';                  de = 'phien\tiep-tuc-my-thuat.txt';  tieude = 'Tiep tuc nang tam hinh anh' },
   @{ ten = 'phim-kien-truc'; mau = 'kien-truc';                 de = 'phien\tiep-tuc-kien-truc.txt'; tieude = 'Tiep tuc kien truc boi canh' },
+  @{ ten = 'phim-canh-danh'; mau = 'canh-danh';                 de = 'phien\tiep-tuc-canh-danh.txt'; tieude = 'Tiep tuc canh danh' },
+  @{ ten = 'phim-am-thanh';  mau = 'am-thanh';                  de = 'phien\tiep-tuc-am-thanh.txt';  tieude = 'Tiep tuc am thanh' },
   @{ ten = 'phim-review';    mau = 'review-toan-dien';          de = 'phien\review-toan-dien.txt';   tieude = 'Review toan dien 14 mat' }
 )
 $han = (Get-Date).AddHours($Gio)

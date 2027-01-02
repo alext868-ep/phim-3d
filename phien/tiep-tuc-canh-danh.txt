@@ -1,0 +1,3 @@
+Đọc và làm theo .claude/skills/phim-3d/SKILL.md (luật 0 KHÔNG render). TIẾP TỤC việc đạo diễn võ thuật + FX cảnh đánh (phiên phim-canh-danh) theo phien/canh-danh-2027-01-02.txt, làm liên tục, không hỏi.
+- ĐẦU LƯỢT: git pull; đọc xuat/BACKLOG-CAI-TIEN.md + review mới nhất mục cảnh đánh; nâng công thức trận đấu ở tầng chung; áp cho mọi trận các tập; ghi RENDER LẠI vào TIEN-DO.
+Báo cáo ngắn khi hết lượt.
