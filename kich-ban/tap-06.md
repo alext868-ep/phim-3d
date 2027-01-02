@@ -1,6 +1,6 @@
 # Tập 6 — "Nhập môn" (Chương 9–10)
 
-~3'20" · 57 shot (rút được về ~3'00", xem cuối tệp) · 16:9. Quy ước: `kich-ban/QUY-UOC.md` · luật: `SO-TAY-DAO-DIEN.md`.
+~3'23" · 58 shot (rút được về ~3'00", xem cuối tệp) · 16:9. Quy ước: `kich-ban/QUY-UOC.md` · luật: `SO-TAY-DAO-DIEN.md`.
 Mã: VL (**vuong-lam-15t-rach** mức 2 tới S06-30 → thường → **vuong-lam-15t-ao-xam** từ S06-45) · CHA · ME · TSH · MA (ma-truong-lao) · ML (trung-nien-mat-lanh) · CB (cam-bao-lao) · LY (ly-truong-lao) · HTL (hoang-thu-lang) · HYD (hoang-y-de-tu) · TH (truong-ho) · KD (ky-danh-de-tu) · DT.
 
 ## Mạch
@@ -212,6 +212,12 @@ vách vực chiều sáng xám → hang (hồi tưởng) vệt nắng vàng → 
 - Thoại: DẪN: "**Một khối tinh thiết — đã đổi vận mệnh của Vương Lâm.**"
 - ÂT: nhạc chủ đề một nốt trầm.
 
+#### S06-43a · 3.4s · TCN VL ở khách phòng · MÁY: YÊN
+- Bối cảnh: B24, tối, đèn dầu; CHA và ME mừng rỡ ôm nhau ở hậu cảnh mờ (vừa nghe báo tin).
+- Diễn: VL ngồi trên giường, sững người, nhìn hai bàn tay mình; khẽ lắc đầu không tin.
+- Thoại: DẪN: "Khi tin ấy tới tai, chính Vương Lâm cũng không dám tin — chẳng hiểu vì sao mình lại được nhận làm ký danh đệ tử."
+- Nhấn: VL không biết gì về khối tinh thiết (truyện chương 10).
+
 ## ĐOẠN G — NHẬP MÔN
 
 #### S06-44 · 4.4s · TOÀN chân bậc đá · MÁY: YÊN
@@ -285,8 +291,8 @@ vách vực chiều sáng xám → hang (hồi tưởng) vệt nắng vàng → 
 - ÂT: gà gáy, nhạc chủ đề trọn → tắt.
 
 ---
-**Tổng ≈ 200 s (~3'20")** — nếu cần về 3'00": gộp S06-05…09 còn 3 shot (bỏ S06-06, S06-09), rút S06-32 (dẫn truyện lý do) vào S06-31.
-Máy chuyển động: S06-41 (đẩy bí mật) + rung va chạm S06-02, -14, -22 → **53/57 shot máy yên**.
+**Tổng ≈ 203 s (~3'23")** — nếu cần về 3'00": gộp S06-05…09 còn 3 shot (bỏ S06-06, S06-09), rút S06-32 (dẫn truyện lý do) vào S06-31.
+Máy chuyển động: S06-41 (đẩy bí mật) + rung va chạm S06-02, -14, -22 → **54/58 shot máy yên**.
 **Nhân vật cần:** VL (rách mức 2, thường, áo xám), CHA, ME, CT (hồi tưởng), TSH, de-tu-hnp, ma-truong-lao, trung-nien-mat-lanh, cam-bao-lao, ly-truong-lao, hoang-thu-lang, hoang-y-de-tu, truong-ho, ky-danh-de-tu ×4, (thợ rèn = dan-lang). **Bối cảnh:** B21, B22, B23, B15, B16, B24, B25, lò rèn (phụ, dựng từ B10), B26, B27, B28, B29. **Đạo cụ:** dây áo bện, túi vải hạt châu, sọ chim, bát thuốc, khối tinh thiết, áo xám, thẻ bài, khoai lang, đèn dầu, chum nước, đòn gánh. **Hiệu ứng mới:** tàn ảnh đạp vách, hơi lạnh sương trên vết thương, khói hương đại điện, màu sepia hồi tưởng. **Hành động mới:** tụt dây, đu cành, buộc dây bằng một tay, tiếp đất cuộn lăn, ngậm mút vải, vắt vải, đập bàn, nhấp trà, ném đồ lên bàn, ngả ghế gác chân, ăn ngấu nghiến.
 
 ## RÀ SOÁT (dễ hiểu + hành động) — 01/01/2027
@@ -294,3 +300,6 @@ Máy chuyển động: S06-41 (đẩy bí mật) + rung va chạm S06-02, -14, -
 - Khối dây đứt: S01 quay chậm + khung va chạm + tiếng đứt; S02 chộp mỏm đá va chạm + bụi.
 - Khối rơi đáy vực: S12 buông mình quay chậm + vệt tốc độ; S13 ba nhịp cành gãy; S14 đập đất quay chậm, va chạm mạnh, bụi lá.
 - Khối trường hồng: S21 vệt tốc độ; S21b mới kiếm quang cắm xuống đáy vực, bụi nổ + lá cuộn, Trương sư huynh và cha bước ra từ bụi (quay chậm). S25 bay lên hang có vệt tốc độ; S27 phất tay áo quay chậm + va chạm.
+
+## Rà soát trung thành nguyên tác
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-009, chuong-010): thêm **S06-43a** (tin được nhận tới tai, VL không dám tin, không biết vì sao). Giữ "gánh nước" (S06-46) theo bản Trung — bản Việt "nấu nước" dịch lệch (chương 11 bản Việt cũng là gánh nước); giữ "giao cho chúng ta" (S06-39).

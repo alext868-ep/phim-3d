@@ -285,3 +285,4 @@ Trong phòng Lưu: **cửa ở TRÁI** (VL đạp vào từ trái), TH dán lưn
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự. Bổ sung S13-08: linh khí quý ở Triệu quốc, nước linh khí dùng luyện đan tăng tỉ lệ thành.
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-025…026): ba nguồn khớp tình tiết; 9 chỗ lệch chỉ là đơn vị/ cách dịch hoặc chi tiết Khởi Điểm điền không mâu thuẫn — không sửa shot.

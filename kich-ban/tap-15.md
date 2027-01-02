@@ -1,17 +1,17 @@
 # Tập 15 — "Hắc Tâm Vương" (Chương 29–30)
 
 ~4'40" · 58 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` · tóm tắt `truyen/tom-tat-chuong-21-30.md`.
-Mã: VL = vuong-lam-15t-ao-do · KD = ký danh quần chúng (truong-ho nhuộm) · TN2 = Triệu Tiểu Nhị · TN3 = Triệu Tiểu Tam (hai anh em — truong-ho đổi mặt, giống nhau, mũi to) · NKD1/NKD2 = nu-ky-danh (đổi tóc/màu) · TL = ký danh "mặt lạ" (giữ sổ lễ — dan-lang-1 áo xám) · VH = vuong-hao-ao-da · CHA, ME (hồi ức) · CHAU.
+Mã: VL = vuong-lam-15t-ao-do · KD = ký danh quần chúng (truong-ho nhuộm) · TN2 = Triệu Tiểu Nhị · TN3 = Triệu Tiểu Tam (hai anh em — truong-ho đổi mặt, giống nhau, mũi to) · NKD1/NKD2 = nu-ky-danh (đổi tóc/màu) · TL = ký danh "mặt thư sinh" (giữ sổ lễ — dan-lang-1 áo xám) · VH = vuong-hao-ao-da · CHA, ME (hồi ức) · CHAU.
 Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
 ## Mạch
 - **Mở (0–15s):** nhắc: VL bị giao quản phòng tạp vụ, quyết làm hỏng bét để bị đổi; đám ký danh quỳ xin tha. → tiêu đề.
 - **Đấu tố nhau (15–55s) — hài:** anh em Triệu Tiểu Nhị/Tiểu Tam tố nhau; kẻ "chưa từng nói xấu"; hai nữ ký danh õng ẹo đòi "tối tới hầu"; VL quát "câm hết!"
 - **Chia việc trả thù (55–110s):** gánh nước 20 chum, giặt 500 cân áo, quét cả phái, **dọn nhà xí — thấy một con ruồi thì ở luôn trong đó**, hái 500 cân thuốc (ngất xỉu); chỉ đúng từng khuôn mặt từng mỉa mình.
-- **Công khai đòi hối lộ (110–150s):** giao "mặt lạ" giữ sổ lễ; một đứa dâng 3 tiên phù → 20 chum còn 5; "ghi giấy, mười ngày một lượt"; đóng sầm cửa; ai nấy chửi thầm.
+- **Công khai đòi hối lộ (110–150s):** giao ký danh mặt thư sinh giữ sổ lễ; một đứa dâng 1 tiên phù → 20 chum còn 5; "ghi giấy, mười ngày một lượt"; đóng sầm cửa; ai nấy chửi thầm.
 - **Tu luyện trong kho tạp vật (150–190s):** gian kho hẻo lánh; hai tháng; ký danh không xong việc → dâng phù; không ai đổi người; biệt danh "**Hắc Tâm Vương**".
-- **Ngưng Khí tầng hai (190–230s) — khối đột phá:** tầng một cực hạn; mở khẩu quyết — **thành công**; tạp chất đen lần hai; soi nước: **mắt sáng như chớp**; dẫn lực 8–9/10 → nhấc **tảng đá lớn** (khối tiên pháp).
-- **Tuyết (230–270s):** đông, tỉ thí nội môn + đại tái ký danh mười năm một lần — chuyện phòng tạp vụ bị gác; **tuyết lớn phong núi**; VL đứng giữa sân, **dẫn lực tuỳ tâm — tuyết tản ra quanh người không bông nào chạm áo** (hình đẹp nhất tập); nhớ nhà: lò sưởi, cha khắc gỗ, mẹ muối dưa, con quay gỗ; giấu vào lòng.
+- **Ngưng Khí tầng hai (190–230s) — khối đột phá:** tầng một cực hạn; mở khẩu quyết — **thành công**; tạp chất đen lần hai; soi nước: **mắt sáng như chớp**; dẫn lực 9/10 → nhấc **tảng đá lớn** (khối tiên pháp).
+- **Tuyết (230–270s):** đông, tỉ thí nội môn + đại tái ký danh mười năm một lần — chuyện phòng tạp vụ bị gác; **tuyết lớn phong núi**; VL đứng giữa sân, **dẫn lực tuỳ tâm — tuyết tản ra quanh người không bông nào chạm áo** (hình đẹp nhất tập); nhớ nhà: lò sưởi, cha khắc gỗ, mẹ nấu nướng, con quay gỗ; giấu vào lòng.
 - **Kết (270–285s):** thần thức quét thấy Vương Hạo; "anh không lạnh à?"; "ta tầng hai rồi" — "thôi đi!"; VH mang phần đan dược; đỏ mặt: "**cho em mượn ít tiên phù được không?**" "Tập sau: Tuyết thuỷ".
 
 ## Ánh sáng
@@ -110,7 +110,7 @@ Giữ bố cục đảo ngược của Tập 14: VL **trên hiên (phải, cao)*
 - NGHĨ VL: "Việc này chúng làm không xong — ngoài đi tìm trưởng lão chẳng còn đường nào. Nhưng nếu trên kia vẫn không động tĩnh… thì phiền. **Phải làm cho to hơn nữa** — để cả phái biết, Vương Lâm ta ngồi ở phòng tạp vụ là một **sai lầm lớn**!"
 
 #### S15-21 · 4.4s · TRUNG TL · MÁY: YÊN
-- Diễn: VL chỉ một **khuôn mặt lạ** (TL — người mới, chưa từng dính líu).
+- Diễn: VL chỉ một ký danh **mặt mũi thư sinh** (TL — chưa từng dính líu).
 - VL: "**Ngươi** số may. Việc đơn giản: **thu lễ cho ta**. Ghi sổ cho rõ — ai, ngày nào tháng nào, tặng ta thứ gì, cứ để chỗ ngươi, mỗi tháng mang tới cho ta một lần. **Tham một đồng — đuổi khỏi phái!**"
 - Diễn: TL **quỳ phịch dập đầu**, mừng rỡ: "Đệ nhất định ghi không sai một chữ!"
 
@@ -119,7 +119,7 @@ Giữ bố cục đảo ngược của Tập 14: VL **trên hiên (phải, cao)*
 - DẪN: "Ngày trước họ Lưu còn giấu giếm chuyện này. Vương Lâm — thì **công khai đòi hối lộ**."
 
 #### S15-23 · 3.6s · TRUNG KD dâng phù · MÁY: YÊN
-- Diễn: một KD (kẻ bị 20 chum) **nhanh trí** bước lên, rút từ ngực **ba tờ tiên phù**, hai tay dâng cao.
+- Diễn: một KD (kẻ bị 20 chum) **nhanh trí** bước lên, rút từ ngực **một tờ tiên phù thăm nhà**, hai tay dâng cao.
 - KD: "Vương sư huynh — đây là chút **lòng hiếu kính** của tiểu nhân với lão nhân gia!"
 
 #### S15-24 · 3.0s · TCN VL · MÁY: YÊN
@@ -188,7 +188,7 @@ Giữ bố cục đảo ngược của Tập 14: VL **trên hiên (phải, cao)*
 
 #### S15-39 · 3.6s · ghép dẫn lực · MÁY: YÊN
 - Mộng cảnh: VL chỉ tay — hồ lô nhấc lên, hạ xuống **liên tục đều đặn**; chữ đếm "**9/10**".
-- DẪN: "Một năm rưỡi trong mộng — dẫn lực thuật giờ mười lần đã thành tám chín."
+- DẪN: "Một năm trong mộng — dẫn lực thuật giờ mười lần đã thành chín."
 
 #### S15-40 · 5.6s · TOÀN sân phòng tạp vụ · MÁY: YÊN — KHỐI tiên pháp (CHẬM 1.6–4.6s)
 - Bối cảnh: B26 sân trưa, một **tảng đá lớn** cao ngang ngực.
@@ -199,7 +199,7 @@ Giữ bố cục đảo ngược của Tập 14: VL **trên hiên (phải, cao)*
 
 #### S15-41 · 4.0s · hình minh hoạ đông · MÁY: YÊN
 - Hình: sân đá lớn Chính Viện treo cờ đỏ chuẩn bị tỉ thí; cắt: ký danh tụ tập thì thầm, **mắt hừng hực**. Chữ góc "**Mùa đông**".
-- DẪN: "Vào đông, cả phái lo chuẩn bị **tỉ thí nội môn cuối năm**. Năm nay lại đúng dịp **đại tái ký danh mười năm một lần** — ba người đứng đầu được làm đồng tử nội môn. Ký danh nào cũng mài dao chờ, ngấm ngầm tính toán. Chuyện phòng tạp vụ… bị gác lại, không ai ngó ngàng."
+- DẪN: "Vào đông, cả phái lo chuẩn bị **tỉ thí nội môn cuối năm**. Năm nay lại đúng dịp **đại tái ký danh mười năm một lần** — ba người đứng đầu được trở thành **nội môn đệ tử**. Ký danh nào cũng mài dao chờ, ngấm ngầm tính toán. Chuyện phòng tạp vụ… bị gác lại, không ai ngó ngàng."
 
 #### S15-42 · 3.0s · CẬN VL · MÁY: YÊN
 - Diễn: VL thất vọng lắc đầu, rồi nhún vai.
@@ -223,7 +223,7 @@ Giữ bố cục đảo ngược của Tập 14: VL **trên hiên (phải, cao)*
 
 #### S15-46 · 5.6s · hồi ức nhà (màu ấm) · MÁY: YÊN
 - Bối cảnh: gian trong nhà VL mùa đông (B03 trong), **lò sưởi lửa đỏ** giữa nhà, ngoài cửa sổ tuyết.
-- Dàn cảnh: VL bé (vuong-lam-15t thu nhỏ ~12 tuổi) ngồi đọc sách bên lò; CHA ngồi ghế thấp **khắc tượng gỗ**, vụn gỗ rơi; ME ở góc **xếp dưa muối vào vại**.
+- Dàn cảnh: VL bé (vuong-lam-15t thu nhỏ ~12 tuổi) ngồi đọc sách bên lò; CHA ngồi ghế thấp **khắc tượng gỗ**, vụn gỗ rơi; ME ở góc bếp **lúi húi nấu nướng**, hơi nồi bốc lên.
 - Diễn: VL bé gấp sách, **sang ngồi cạnh cha**, ngắm cha khắc; cha cười, đưa cho con **con dao nhỏ** — hai cha con cùng khắc; ME quay lại nhìn, mỉm cười.
 - ÂT: lửa lách tách, tiếng dao khắc gỗ, nhạc ấm (sáo).
 
@@ -284,7 +284,8 @@ Giữ bố cục đảo ngược của Tập 14: VL **trên hiên (phải, cao)*
 ---
 **Tổng ≈ 222 s hình + khoảng thở giọng → ~4'40"** (58 shot). Máy chuyển động: S15-43 (hạ lộ cảnh tuyết), S15-58 (đẩy kết) → **56/58 shot máy yên**.
 **Khối đặc sắc:** S15-03…11 (**đấu tố hài**), S15-12…19 (chia việc — ngất xỉu, nhà xí, chỉ từng mặt), S15-21…26 (công khai đòi hối lộ), S15-35 (**đột phá tầng hai**: màng sáng vỡ, linh khí đổi màu), S15-40 (**dẫn lực nhấc tảng đá lớn**), S15-44 (**tuyết dạt vòng tròn quanh VL** — hình đẹp nhất tập), S15-46/47 (hồi ức lò sưởi – con quay, màu ấm), S15-49 (thần thức).
-**Nhân vật cần:** VL áo đỏ, VL bé ~12 tuổi (hồi ức — vuong-lam-15t thu nhỏ 0.85), CHA, ME (hồi ức), TN2/TN3, NKD ×2 (mới: nu-ky-danh), TL, KD ×~25, VH áo da (mới). **Bối cảnh:** B26 (sân, gian kho tạp vật, phòng VL có lò nhỏ), B43, B30 hạ lưu, B27, B33 sân tỉ thí (minh hoạ), Hằng Nhạc tuyết (các bối cảnh cũ + tuyết phủ), nhà VL mùa đông (B03 trong + lò sưởi). **Đạo cụ:** tiên phù ×3, sổ ghi lễ, tảng đá lớn, dây then–cổ tay, hồ lô, quay gỗ sơn đỏ, dao khắc + tượng gỗ, vại dưa, ấm nước + chén, gói đan dược nhỏ, mũ da. **Hiệu ứng mới:** linh áp quát (bụi tung), màng sáng vỡ khi đột phá, **tuyết dạt vòng tròn** (hệ hạt né một quả cầu vô hình), đá nhấc lên đất vụn rơi.
+**Nhân vật cần:** VL áo đỏ, VL bé ~12 tuổi (hồi ức — vuong-lam-15t thu nhỏ 0.85), CHA, ME (hồi ức), TN2/TN3, NKD ×2 (mới: nu-ky-danh), TL, KD ×~25, VH áo da (mới). **Bối cảnh:** B26 (sân, gian kho tạp vật, phòng VL có lò nhỏ), B43, B30 hạ lưu, B27, B33 sân tỉ thí (minh hoạ), Hằng Nhạc tuyết (các bối cảnh cũ + tuyết phủ), nhà VL mùa đông (B03 trong + lò sưởi). **Đạo cụ:** tiên phù ×1, sổ ghi lễ, tảng đá lớn, dây then–cổ tay, hồ lô, quay gỗ sơn đỏ, dao khắc + tượng gỗ, nồi bếp, ấm nước + chén, gói đan dược nhỏ, mũ da. **Hiệu ứng mới:** linh áp quát (bụi tung), màng sáng vỡ khi đột phá, **tuyết dạt vòng tròn** (hệ hạt né một quả cầu vô hình), đá nhấc lên đất vụn rơi.
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự.
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-029…030): theo bản Việt — S15-21 người giữ sổ lễ "mặt thư sinh" (Khởi Điểm: mặt lạ); S15-23 dâng **một** tờ tiên phù (Khởi Điểm: ba); S15-39 "một năm, mười lần thành chín"; S15-41 ba người đứng đầu đại tái ký danh **thành nội môn đệ tử** (Khởi Điểm: đồng tử nội môn); S15-46 mẹ nấu nướng (Khởi Điểm: muối dưa).

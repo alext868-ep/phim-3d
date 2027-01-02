@@ -1,6 +1,6 @@
 # Tập 9 — "Sư phụ" (Chương 15–17)
 
-~5'05" · 70 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` · tóm tắt `truyen/tom-tat-chuong-11-20.md`.
+~5'10" · 71 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` · tóm tắt `truyen/tom-tat-chuong-11-20.md`.
 Mã: VL = vuong-lam-15t-ao-xam → **vuong-lam-15t-ao-do** từ S09-49 · TON = ton-dai-tru · LUU = hoang-thu-lang · TH = truong-ho · BY = bach-y-de-tu · CHAU (7 mây) · HL = hồ lô nước suối.
 Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
@@ -91,12 +91,13 @@ Tôn (quyền lực) luôn **phải / cao hơn**; VL **trái / thấp hơn**. Tr
 
 #### S09-16 · 3.6s · CẬN LUU · MÁY: YÊN
 - Diễn: tim LUU "thịch" — mặt tái.
-- NGHĨ LUU: "Nó kiêu thật rồi! Đúng là có chống lưng! Mười ba năm làm ký danh, sáu năm ở phòng tạp vụ, chưa từng thấy trưởng lão nào đích thân đi tìm một ký danh… Không sợ vạn lần, chỉ sợ một lần!"
+- NGHĨ LUU: "Nó kiêu thật rồi! Đúng là có chống lưng! Thằng này nhìn là biết loại thù dai — trước kia ta làm khó nó, sau này thế nào nó cũng chỉnh ta. Mười ba năm làm ký danh, sáu năm ở phòng tạp vụ, chưa từng thấy trưởng lão nào đích thân đi tìm một ký danh… Có khi nó đắc tội trưởng lão cũng nên — nhưng không chắc. Không sợ vạn lần, chỉ sợ một lần!"
 
 #### S09-17 · 4.2s · TRUNG LUU dúi phù · MÁY: YÊN
 - Diễn: LUU **cắn răng**, rút từ ngực áo một **tờ phù vàng**, dúi vào tay VL; VL liếc một cái, **chộp luôn**.
 - LUU: "Sư đệ, tháng trước vừa gặp đệ là ta thấy như quen từ lâu — chút quà mọn, đệ nhất định phải nhận, nếu đệ không nhận…" — VL (cắt lời): "Sư huynh có lòng, đệ xin nhận. Trưởng lão đang đợi — mai đệ lại tới hàn huyên."
-- Diễn: LUU gật lia lịa, nhìn theo đầy ghen tị.
+- Diễn: VL liếc qua đã nhận ra: đây là **tiên phù ký danh dùng khi về thăm nhà**. LUU gật lia lịa, nhìn theo đầy ghen tị.
+- LUU (hâm mộ): "Chỗ trưởng lão quan trọng hơn — sư đệ mau đi đi."
 
 #### S09-18 · 3.6s · TOÀN lối lên Chính Viện · MÁY: YÊN
 - Bối cảnh: B27 sau mưa, đá lát ướt bóng.
@@ -213,7 +214,7 @@ Tôn (quyền lực) luôn **phải / cao hơn**; VL **trái / thấp hơn**. Tr
 
 #### S09-47 · 3.0s · CẬN TON · MÁY: YÊN + rung 0.1s (linh áp)
 - Diễn: TON **run lên vì giận**, bàn tay **nhấc lên nửa chừng**, **ánh linh lực trắng lập loè trong lòng bàn tay** (suýt một chưởng đập chết) — áo tóc lão phồng lên một nhịp → lão **nén lại**, tay hạ xuống, ánh tắt.
-- DẪN (nhỏ): "Ký danh nào mà chẳng tranh nhau làm đồng tử của trưởng lão…"
+- DẪN (nhỏ): "Dù lão chỉ là hạng chót trong đệ tử đời thứ hai — nhưng chỉ cần lão nói muốn thu đồng tử, ký danh nào mà chẳng chen nhau xông tới…"
 - HU: linh áp nhẹ làm bụi trong phòng bay tròn.
 
 #### S09-48 · 3.4s · TRUNG TON · MÁY: YÊN
@@ -309,8 +310,14 @@ Tôn (quyền lực) luôn **phải / cao hơn**; VL **trái / thấp hơn**. Tr
 - Diễn: TON dịu mặt, **mắt đảo một vòng**, vuốt râu.
 - TON: "Nhưng mà… nếu ngươi kiếm thêm được cho ta **một cái hồ lô** nữa — ta tuy không cho ngươi tu trong vườn, nhưng sẽ cho ngươi **một khối hạ phẩm linh thạch**. Có thứ đó, ngưng khí dễ hơn nhiều."
 
+#### S09-66b · 4.6s · TCN VL cúi đầu ↔ TON · MÁY: YÊN
+- Diễn: VL cúi đầu — trong mắt **loé tia giễu cợt** (người xem thấy, TON không thấy); giọng vẫn cung kính.
+- VL: "Đệ tử có thể ra chỗ suối núi xem thử. Vận may tốt… biết đâu lại nhặt được một cái."
+- Diễn người nghe: TON trầm ngâm, mắt chớp động, gật đầu.
+- TON: "Đi xem cũng tốt. Nhớ kỹ — chỉ cần mang về cho ta một cái hồ lô, ta cho ngươi một khối hạ phẩm linh thạch!"
+
 #### S09-67 · 3.4s · CẬN VL · MÁY: YÊN
-- Diễn: VL cúi đầu — trong mắt **loé tia giễu cợt** (người xem thấy, TON không thấy) → ngẩng lên, mặt thật thà.
+- Diễn: VL ngẩng lên nhìn thẳng TON, mặt thật thà (ánh giễu cợt đã giấu sạch).
 - VL: "Sư phụ nói thật chứ? Con mang hồ lô về — sư phụ cho con một khối linh thạch?" — TON (mừng): "Đúng! Chỉ cần ta thấy hồ lô — nhất định cho ngươi!"
 
 #### S09-68 · 4.6s · TOÀN cổng vườn · MÁY: YÊN — kết
@@ -320,9 +327,10 @@ Tôn (quyền lực) luôn **phải / cao hơn**; VL **trái / thấp hơn**. Tr
 - Chữ: "Tập sau: **Hồ lô**".
 
 ---
-**Tổng ≈ 235 s hình + khoảng thở giọng → ~4'50"** (68 mã shot). Máy chuyển động: S09-27 (bay cùng), S09-41 (đẩy điểm nhấn) → **66/68 shot máy yên**.
+**Tổng ≈ 240 s hình + khoảng thở giọng → ~4'55"** (71 mã shot, gồm S09-57b, S09-61b, S09-66b). Máy chuyển động: S09-27 (bay cùng), S09-41 (đẩy điểm nhấn) → **69/71 shot máy yên**.
 **Khối đặc sắc:** S09-06 (mưa bị châu hút), S09-23 (ánh nhìn xuyên thấu), S09-26…28 (bị xách bay mây bảy màu), S09-31…48 (**đấu trí tra hỏi** — cắt dồn theo phản ứng), S09-47 (linh áp suýt ra tay), S09-55 (**cấm chế tím nghiền đá**, CHẬM), S09-62 (linh khí "kiến bò" lần đầu).
 **Nhân vật cần:** VL áo xám → VL áo đỏ (mới), TH, LUU, BY, TON. **Bối cảnh:** B29, B32, B26, B27, B33, B34, B35. **Đạo cụ:** HL (cuống mới bẻ), tiên phù của Lưu, khoai, túi trữ vật, áo đỏ gấp, sách Ngưng Khí tam thiên, hòn đá, CHAU (giấu — không xuất hiện ngoài S09-06/08). **Hiệu ứng mới:** giọt mưa bị hút, ánh nhìn thần thức, linh áp tay trắng, màn cấm chế tím + đá tan bụi, pháp ấn mở cấm chế, tơ linh khí + đốm sáng bò trên da.
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đối chiếu lại chữ gốc chương 15–17: thêm S09-57b (sách giảng ngưng khí cải biến thể chất, thiên tư — có người cả đời không qua tầng ba/không tới tầng một; VL học thuộc tâm pháp), S09-58 thêm lời dặn "thả lỏng, tưởng mình hoá hư không", S09-61b (VL nhớ hồ lô nước suối, tự tin chỗ giấu tìm khắp nửa ngọn núi).
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-015…017): S09-16 thêm nội tâm Lưu (VL thù dai, có khi đắc tội trưởng lão — không chắc); S09-17 nhận ra tiên phù thăm thân + câu Lưu "chỗ trưởng lão quan trọng hơn"; S09-47 DẪN Tôn là hạng chót đệ tử đời thứ hai; thêm S09-66b (VL "ra suối xem thử" — Tôn "đi xem cũng tốt", nhắc lời hứa) — cả hai bản Việt + Trung đều có.

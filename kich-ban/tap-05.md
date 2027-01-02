@@ -1,6 +1,6 @@
 # Tập 5 — "Hạt châu đá" (cuối Chương 7 – Chương 8)
 
-~2'40" · 48 shot · 16:9. Quy ước: `kich-ban/QUY-UOC.md` · luật: `SO-TAY-DAO-DIEN.md` · hang: mặt bằng B22 trong `kich-ban/boi-canh-c1-10.md`.
+~2'45" · 49 shot · 16:9. Quy ước: `kich-ban/QUY-UOC.md` · luật: `SO-TAY-DAO-DIEN.md` · hang: mặt bằng B22 trong `kich-ban/boi-canh-c1-10.md`.
 Mã: VL (thường → **vuong-lam-15t-rach** từ S05-24) · CHA · ME · CT · HO (bạch hổ) · CHIM.
 Tập gần như **một mình VL** → diễn bằng cơ thể + lời nghĩ; dẫn truyện ít. Nhịp chậm hơn các tập khác, giữ khoảng lặng.
 
@@ -215,6 +215,11 @@ Tập gần như **một mình VL** → diễn bằng cơ thể + lời nghĩ; d
 - Thoại: NGHĨ VL: "Trong bụng chim… sao lại có hạt châu? Sơn Hải Kinh ở chỗ thầy đồ có chép: thú sống lâu năm trong người sẽ kết **nội đan** — người ăn vào sức mạnh vô cùng, sống lâu, cụt tay cụt chân cũng mọc lại…"
 - Hình mờ chồng (1.2s): trang sách cổ vẽ thú + viên đan (phong cách tranh mộc bản).
 
+#### S05-39a · 4.4s · CẬN VL (mắt sáng dần) · MÁY: YÊN
+- Diễn: VL nắm chặt hạt châu trong lòng bàn tay, liếc xuống tay phải sưng rồi ngẩng nhìn miệng hang; hơi thở gấp, mắt loé hy vọng.
+- Thoại: NGHĨ VL: "Hồi đọc còn cười thầm… nhưng giờ đến tiên nhân mình cũng gặp rồi. Nếu đây thật là nội đan — ăn vào, thương thế lành ngay, ra khỏi đây dễ như trở bàn tay… bái nhập môn phái tiên nhân cũng chẳng khó — ít nhất lần thử nghị lực, nhất định qua."
+- Nhấn: tia hy vọng trước cú hụt hẫng ở S05-40/41 (truyện chương 8).
+
 #### S05-40 · 3.6s · ĐT tay lau hạt châu · MÁY: YÊN
 - Diễn: VL lau hạt châu bằng dải vải áo → lớp máu đi hết → lộ **hạt châu đá xám, khắc năm đám mây trắng**, cũ kỹ; xoay chậm dưới nắng cho thấy đủ năm đám mây.
 - ÂT: tiếng vải miết đá.
@@ -238,7 +243,7 @@ Tập gần như **một mình VL** → diễn bằng cơ thể + lời nghĩ; d
 - Nhấn: bảo vật tự lên tiếng — VL đang ngủ, chỉ người xem thấy.
 
 #### S05-44 · 4.2s · TRUNG VL tỉnh, liếm sương · MÁY: YÊN
-- Diễn: VL tỉnh, nhìn tay (**sưng tệ hơn**), mặt chán nản → khát, thấy khúc xương **đọng sương** → cầm lên **liếm sạch** → 2.4s khựng lại: ngạc nhiên, **người ấm lên** (vai thả lỏng, thở ra hơi dài) → nhìn xuống tay phải.
+- Diễn: VL tỉnh, nhìn tay (**sưng tệ hơn**), mặt chán nản, thì thào (VL: "Chẳng lẽ… cả đời này mình bị nhốt ở đây sao?") → khát, thấy khúc xương **đọng sương** → cầm lên **liếm sạch** → 2.4s khựng lại: ngạc nhiên, **người ấm lên** (vai thả lỏng, thở ra hơi dài) → nhìn xuống tay phải.
 - Thoại: NGHĨ VL: "Ngọt thế… sao người ấm thế này?"
 
 #### S05-45 · 3.2s · ĐT tay phải · MÁY: YÊN
@@ -259,7 +264,7 @@ Tập gần như **một mình VL** → diễn bằng cơ thể + lời nghĩ; d
 - Chữ: "Tập sau: **Nhập môn**". DẪN (trên đen): "Còn phải xuống được vực sâu này đã…"
 
 ---
-**Tổng ≈ 162 s (~2'42").** Máy chuyển động: S05-14 (mơ bay), S05-24 (rơi cùng), S05-48 (đẩy kết) + nảy theo xe S05-09…13 (máy đặt trên xe) + rung S05-05, -26, -32 → **35/48 shot máy yên**.
+**Tổng ≈ 166 s (~2'46").** Máy chuyển động: S05-14 (mơ bay), S05-24 (rơi cùng), S05-48 (đẩy kết) + nảy theo xe S05-09…13 (máy đặt trên xe) + rung S05-05, -26, -32 → **36/49 shot máy yên**.
 **Nhân vật cần:** VL (+ bản rách + bản "tiên nhân trong mơ" tô trắng), CHA, ME, CT (lưng), **bạch hổ**, chim. **Bối cảnh:** B20, B18, B04, B03 (hiên đêm), B05 (nửa đêm), B02 (trăng), B19, B21, B22. **Đạo cụ:** hạt châu (máu đỏ → đá xám 5 mây), tay nải, lương khô, lá thư, bút lông, xác chim, xương. **Hiệu ứng mới:** lực hút phong nhãn (xương trôi, bụi xoáy vào lỗ, người dính vách), máu bắn nhỏ, sương rỉ từ hạt châu, tay xẹp sưng, hình mờ ký ức, khung đóng băng. **Hành động mới:** thú rình–gầm–vồ, nhảy vực, rơi đập cành, dính vách, lăn tránh, ăn sống (che lưng), liếm, lăn hạt châu lên tay.
 
 ## BẢN DÀI 5–6 PHÚT — shot bổ sung (bộ sinh `thu-3d/shot/tap-05/_them.py`)
@@ -284,3 +289,6 @@ Tập gần như **một mình VL** → diễn bằng cơ thể + lời nghĩ; d
 - Mốc thời gian cho người chưa đọc truyện: S01 "Đỉnh núi sau Hằng Nhạc Phái", S09 "Mười ngày trước — trên xe ngựa về làng", S23 "Hiện tại — trở lại đỉnh núi".
 - Khối bạch hổ: S04 rình → S04b mới cận hổ há mồm gầm (quay chậm, rung, tiếng gầm) → S05 vồ quay chậm + vệt tốc độ → S05b mới vuốt bổ xuống tảng đá chỗ VL vừa đứng (vệt vuốt, tia lửa, bụi nổ, khung va chạm), VL bị hất lùi → S06 hụt chân rơi, quay chậm + tàn ảnh.
 - Khối rơi vực: S24 quay chậm lúc buông mình; S25 ba nhịp cành gãy có khung va chạm; S26 lực hút quay chậm, va vào miệng hang + bụi.
+
+## Rà soát trung thành nguyên tác
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-007, chuong-008): thêm **S05-39a** (VL nghĩ: đã gặp tiên nhân nên tin vài phần; nếu là nội đan thì lành thương, thoát hang, bái nhập tiên môn, qua thử nghị lực); **S05-44** thêm câu thì thào "Chẳng lẽ cả đời này mình bị nhốt ở đây sao?". Giữ "mấy chục trượng" (S05-34) theo bản Trung — bản Việt "hơn chục trượng" dịch lệch.

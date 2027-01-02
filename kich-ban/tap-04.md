@@ -1,7 +1,7 @@
 # Tập 4 — "Thế lợi" (Chương 5, 6, đầu Chương 7)
 
-~3'05" · 55 shot · 16:9. Quy ước: `kich-ban/QUY-UOC.md` · luật: `SO-TAY-DAO-DIEN.md` · sân đại trạch: mặt bằng B12 trong `kich-ban/boi-canh-c1-10.md`.
-Mã: VL · CHA · ME · CT · BC (Vương Thiên Sơn) · VT · VH · TSH · C3 (tam-thuc, cha VH) · C6 (chu-sau) · NT (ngu-thuc) · NQ1/NQ2/NQ3 (nu-quyen; NQ1 = bà mai) · TT (tam-to) · KH (khách nền = dan-lang đổi màu).
+~3'30" · 61 shot (55 + 6 shot thêm 02/01/2027: S04-34a, S04-35a, S04-46a–d) · 16:9. Quy ước: `kich-ban/QUY-UOC.md` · luật: `SO-TAY-DAO-DIEN.md` · sân đại trạch: mặt bằng B12 trong `kich-ban/boi-canh-c1-10.md`.
+Mã: VL · CHA · ME · CT · BC (Vương Thiên Sơn) · VT · VH · TSH · C3 (tam-thuc, cha VH) · C6 (chu-sau) · NT (ngu-thuc) · NQ1/NQ2/NQ3 (nu-quyen; NQ1 = bà mai) · TT (tam-to) · KH (khách nền = dan-lang đổi màu; có thoại: S04-37 khách đòi quà, S04-34a tam thúc của cha, S04-46a ngũ đệ của cha — mỗi người một bản đổi màu/ tóc, giọng nam khác pitch).
 
 ## Mạch
 - **Móc câu (0–12s):** tiệc ồn ào — Chú Sáu nâng chén "Nhị ca… ai gặp chẳng gọi một tiếng Nhị gia!", cả sân cười — **cắt** sang VL trên mây, mặt trống rỗng, gió quất. DẪN: "Đi thì mang hy vọng. Về — chỉ còn tuyệt vọng." → tiêu đề.
@@ -183,8 +183,18 @@ Nhà VL bên **TRÁI** (bàn trái), phe BC bên **PHẢI**. Sau khi lộ tin, *
 #### S04-34 · 2.6s · TCN C6 · MÁY: YÊN
 - Thoại: C6 (bĩu môi, xoa bụng): "Thằng Thiết Trụ sao bì được Vương Trác nhà đại ca. Lần này mất mặt cả nhà."
 
+#### S04-34a · 3.0s · TCN KH (tam thúc của cha — dan-lang tóc bạc, chống gậy ngắn) · MÁY: YÊN *(thêm 02/01/2027)*
+- Diễn: ông già nhăn mặt chán ghét, phẩy tay về phía CHA.
+- Thoại: KH: "Lão nhị, bằng này tuổi đầu còn làm chuyện ngu! Thảo nào năm xưa cha chú chẳng chia gia sản cho chú."
+- Nhấn: câu mồi cho cơn nổ của CHA ở S04-40 (chuyện gia sản).
+
 #### S04-35 · 3.0s · TCN NT · MÁY: YÊN
 - Thoại: NT (vừa tâng bốc xong, giờ mắt híp càng híp): "Ta nói chứ — cái chuyện 'thần đồng' mười phần tám chín là lão nhị thổi phồng. Cả đời chẳng làm nên trò trống gì, đem con ra mà khoe."
+
+#### S04-35a · 3.6s · TRUNG NQ2 + NQ3 (NQ3 = vợ Ngũ thúc) · MÁY: YÊN *(thêm 02/01/2027)*
+- Diễn: NQ2 liếc ME, bĩu môi; NQ3 ghé sang hùa, quạt che nửa mặt.
+- Thoại: NQ2: "Ba đứa đi, chỉ mình nó trượt — đứa kém nhất Vương gia! Nhị tẩu à, vừa nãy còn bảo tẩu được hưởng phúc… tẩu không có cái phúc ấy đâu." — NQ3: "Mấy hôm trước tôi qua làng, nhìn nó đã thấy ngờ nghệch — sao bì được Vương Trác với Vương Hạo."
+- Diễn người nghe: ME cúi mặt, tay siết vạt áo.
 
 #### S04-36 · 3.0s · TRUNG NQ1 · MÁY: YÊN
 - Thoại: NQ1 (rút tay khỏi ME, phẩy quạt): "Vừa nãy tôi mù mắt, suýt đẩy con gái vào hố lửa! Chuyện thông gia thôi bỏ đi — cóc ghẻ đòi ăn thịt thiên nga à?"
@@ -231,13 +241,27 @@ Nhà VL bên **TRÁI** (bàn trái), phe BC bên **PHẢI**. Sau khi lộ tin, *
 #### S04-46 · 3.6s · TRUNG TT · MÁY: YÊN
 - Diễn: TT chống gậy gõ xuống đá "cộc", giọng già khàn bất mãn.
 - Thoại: TT: "Lão Tứ, nói thế là sai rồi. Thằng bé vốn không phải cái số — bậc trưởng bối nói vài câu cũng không được sao? Thế thì còn ra đạo lý gì!"
-- Diễn: họ hàng phải gật gù hùa theo: "Phải đấy… Tứ ca nhường suất cho lão nhị, bọn em còn tiếc thay…"
+- Diễn: họ hàng phải gật gù hùa theo (không lời — lời hùa chuyển sang S04-46a).
+
+#### S04-46a · 3.4s · TCN KH (ngũ đệ của cha — em thứ năm, **không phải** Ngũ thúc NT) · MÁY: YÊN *(thêm 02/01/2027)*
+- Thoại: KH: "Phải đấy, Tứ ca! Huynh nhường suất cho lão nhị, bọn em còn tiếc thay. Vương Trác nói đúng — Hổ Tử chắc chắn hơn Thiết Trụ, có khi được tiên nhân nhận thật."
+
+#### S04-46b · 3.2s · TRUNG VT · MÁY: YÊN *(thêm 02/01/2027)*
+- Diễn: VT cười đắc ý, khoanh tay, hất cằm về nhà VL.
+- Thoại: VT: "Tất cả là cả nhà nó tự chuốc lấy. Cha con tôi đã khuyên rồi — vô ích. Cả nhà tính con lừa, giờ vấp ngã rồi thì trông vào ai?"
+
+#### S04-46c · 2.4s · TRUNG VH + C3 · MÁY: YÊN *(chuyển từ S04-47 lên, 02/01/2027 — đúng thứ tự truyện)*
+- Diễn: VH (mặt không đành lòng) bước nửa bước: "Anh Thiết Trụ…" → C3 **trừng mắt**, VH khựng, thở dài, lùi lại.
+
+#### S04-46d · 5.0s · TCN CT · MÁY: YÊN *(thêm 02/01/2027)*
+- Diễn: CT thầm thở dài, nói trầm, đanh; cuối câu quay sang VL, giọng dịu xuống, cười gượng "hắc hắc".
+- Thoại: CT: "Ai còn nhắc chuyện này nữa, là không nể mặt lão Tứ tôi. Chuyện đến đây là hết. Thiết Trụ không được chọn — chỉ là không có phúc phần. Thiết Trụ, cháu đừng để bụng. Không được thì theo tứ thúc ra ngoài: môn phái tiên nhân thì tứ thúc không dám nói, chứ môn phái giang hồ của phàm nhân, tứ thúc xin được. Cháu đi cùng em Hổ Tử."
 
 ## ĐOẠN F — LỜI THỀ
 
 #### S04-47 · 3.6s · TRUNG VT · MÁY: YÊN
 - Thoại: VT (cười to, khinh): "Thiết Trụ, tao thấy tứ thúc nói phải đấy — mày cứ theo chú ra giang hồ đi! Tới đó bảo người ta mày là **phế vật bị tiên nhân loại ra** — biết đâu người ta nhận ngay!"
-- Diễn: VH (sau lưng VT, 80%) định mở miệng "Anh Thiết Trụ…" → C3 **trừng mắt**, VH im, thở dài.
+- Diễn: VH (sau lưng VT, 80%) im lặng, cúi mặt (nhịp VH bị cha trừng đã chuyển lên S04-46c).
 
 #### S04-48 · 3.0s · TOÀN sau lưng VL · MÁY: YÊN
 - Dàn cảnh: VL (40%, quỳ, lưng về máy) giữa khoảng trống; phe phải đông nghịt trong đèn lồng đỏ; VT đứng đầu.
@@ -281,7 +305,7 @@ Nhà VL bên **TRÁI** (bàn trái), phe BC bên **PHẢI**. Sau khi lộ tin, *
 - ÂT: dế, gió lùa cửa.
 
 ---
-**Tổng ≈ 185 s (~3'05")** — dài nhất, đúng vì gộp 2,5 chương cao trào; nếu cần rút về 3'00": bỏ S04-22/23 (VH–VT cãi) trước.
+**Tổng ≈ 185 s (~3'05") bản gốc; + ~21 s shot thêm 02/01/2027 → ≈ 206 s (~3'30"), 61 shot** — dài nhất, đúng vì gộp 2,5 chương cao trào; nếu cần rút về 3'00": bỏ S04-22/23 (VH–VT cãi) trước.
 Máy chuyển động: S04-02 (bay), S04-10 (hạ lộ cảnh), S04-50 (điểm nhấn) + rung S04-16 → **51/55 shot máy yên**.
 **Nhân vật cần:** VL, CHA, ME, CT, BC, VT, VH, TSH, tam-thuc, chu-sau, ngu-thuc, nu-quyen ×3, tam-to, dan-lang (~30 bản khách). **Bối cảnh:** B13, B14, B12 (tiệc), B11, B04. **Đạo cụ:** chén rượu, tẩu tre, ghế băng dài, quạt tròn, gà/vò rượu (quà), lá thư. **Hành động mới:** vớ ghế giơ lên, cản người, kéo ra sau lưng, lùi dạt đám đông, quỳ ôm, ngồi sụp.
 
@@ -290,3 +314,6 @@ Mac đang render bản cũ nên chỉ sửa 7 shot, không thêm/bớt shot:
 - Chú thích: S01 "Chú Sáu — họ hàng nhà Vương", S11 "Ngũ thúc · Chú Ba (cha Vương Hạo) · Bác Cả", S46 "Tam tổ phụ".
 - S16 trường hồng đáp sân: vệt tốc độ + khung va chạm; S17 bụi cuộn, lá bay quanh kiếm quang.
 - S43 cha vác ghế "Tao liều với mày!": khung va chạm + rung; S44 Tứ thúc lao tới chộp ghế: quay chậm + va chạm.
+
+## Rà soát trung thành nguyên tác
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-005.md, chuong-006.md, chuong-007.md): thêm 6 shot thoại bị thiếu — tam thúc của cha đá chuyện gia sản (S04-34a, mồi cho S04-40), nữ quyến + vợ Ngũ thúc chế giễu (S04-35a), ngũ đệ của cha hùa "Hổ Tử hơn" (S04-46a), Vương Trác "cả nhà tính con lừa" (S04-46b), Vương Hạo bị cha trừng — **dời lên trước** lời tứ thúc (S04-46c), tứ thúc chốt chuyện + rủ theo ra giang hồ cùng Hổ Tử (S04-46d — chỗ dựa cho câu "tứ thúc nói phải" của Vương Trác ở S04-47). S04-46 bỏ lời hùa chung; S04-47 bỏ nhịp Vương Hạo. Giữ "mười mấy năm không gặp" (S04-12) theo bản Trung — bản Việt "hai mươi mấy năm" nghi dịch lệch.

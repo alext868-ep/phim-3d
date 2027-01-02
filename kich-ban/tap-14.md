@@ -256,7 +256,7 @@ phòng tạp vụ: **VL ngồi ghế trên hiên (cao, phải)**, ký danh đứ
 
 #### S14-55 · 5.6s · TRUNG thấp VL đứng dậy · MÁY: YÊN — điểm nhấn
 - Diễn: VL **đứng dậy** trên hiên, chắp tay sau lưng, **bĩu môi**, quét mắt cả đám.
-- VL: "Những đứa **từng lén mỉa ta** — nghe cho rõ đây. **Tiểu gia hôm nay tới đây là để báo thù.** Ai không phục — đi tìm trưởng lão! Ai mà đuổi được ta khỏi phòng tạp vụ — ta còn **cảm ơn** nó!"
+- VL: "Những đứa **từng lén mỉa ta** — nghe cho rõ đây. **Hôm nay — ta đúng là tới đây để báo thù.** Ai không phục — đi tìm trưởng lão! Ai mà đuổi được ta khỏi phòng tạp vụ — ta còn **cảm ơn** nó!"
 
 #### S14-56 · 3.0s · TRUNG KD xin tha 1 · MÁY: YÊN
 - Diễn: một KD **quỳ xuống trước**, rồi cả đám **rạp xuống** lệch pha như sóng.
@@ -276,3 +276,4 @@ phòng tạp vụ: **VL ngồi ghế trên hiên (cao, phải)**, ký danh đứ
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự.
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-027…028): S14-11 giữ hồ lô làm vật tập dẫn lực (bản Việt chương 27 viết "hình nhân" nhưng chương 31 cùng bản lại nói "khống chế hồ lô mười lần thành mười" → lỗi dịch); S14-55 VL xưng "ta" (bản Việt) thay "tiểu gia" (Khởi Điểm). Giữ S14-12 "lúc sinh tử không dùng ra được thì vô ích" (bản Việt dịch ngược nghĩa).

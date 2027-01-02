@@ -130,7 +130,7 @@ Sân đan phòng: VL **trái** (vừa vào từ cổng), nhóm áo đỏ **phả
 - HU: viên đan loé sáng nhẹ qua kẽ tay.
 
 #### S11-26 · 2.6s · TOÀN · MÁY: YÊN
-- TAM (giọng lạnh từ trong đan phòng): "Vương Hạo!" — VH: "Dạ! Tới ngay!" — VH chạy vọt vào trong.
+- TAM (giọng lạnh từ trong đan phòng): "**Dược đồng** — ngươi đâu rồi?" — VH: "Dạ! Tới ngay!" — VH chạy vọt vào trong.
 
 #### S11-27 · 3.4s · CẬN VL nhìn lòng bàn tay · MÁY: YÊN
 - Diễn: VL khẽ hé tay liếc: **ba viên Đoạt Linh Đan** → lặng lẽ cất vào **túi trữ vật** (viên thuốc thu nhỏ hút vào túi).
@@ -267,3 +267,4 @@ Sân đan phòng: VL **trái** (vừa vào từ cổng), nhóm áo đỏ **phả
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự.
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-021…022): S11-26 Tam sư huynh gọi "Dược đồng" (cả ba nguồn, không gọi tên); giữ "Vương Trác ba tháng" (bản Việt "một tháng" mâu thuẫn "bế quan ba tháng" ở chương 20) và lời Vương Trác "cả đời đừng mong tầng một" (bản Việt dịch ngược nghĩa).

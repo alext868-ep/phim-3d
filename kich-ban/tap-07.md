@@ -1,6 +1,6 @@
 # Tập 7 — "Tiên phù" (Chương 11–12)
 
-~4'30" · 56 shot · 16:9. Quy ước: `kich-ban/QUY-UOC.md` (trục, mẫu shot, bộ hành động, xưng hô) · luật `SO-TAY-DAO-DIEN.md` · nhân vật `kich-ban/nhan-vat-c1-10.md` + `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c1-10.md` + `kich-ban/boi-canh-c11-50.md` · tóm tắt `truyen/tom-tat-chuong-11-20.md`.
+~4'35" · 57 shot · 16:9. Quy ước: `kich-ban/QUY-UOC.md` (trục, mẫu shot, bộ hành động, xưng hô) · luật `SO-TAY-DAO-DIEN.md` · nhân vật `kich-ban/nhan-vat-c1-10.md` + `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c1-10.md` + `kich-ban/boi-canh-c11-50.md` · tóm tắt `truyen/tom-tat-chuong-11-20.md`.
 Mã: VL = vuong-lam-15t-ao-xam · TH = truong-ho · LUU = hoang-thu-lang (Lưu sư huynh) · TON = ton-dai-tru (chỉ nghe giọng + bóng trong cửa sổ) · BY = bach-y-de-tu · KD = ký danh quần chúng (truong-ho nhuộm) · CHAU = hạt châu (đạo cụ).
 Ký hiệu engine: `CHẬM` = quay chậm đoạn · `VA` = khung va chạm (chớp + rung + tiếng) · `CHÚ THÍCH` = tên nhân vật hiện góc màn hình lần đầu.
 
@@ -44,7 +44,7 @@ phòng tạp vụ → Đông Môn → suối: đi **trái → phải** (ra ngoà
 - Bối cảnh/giờ: B29 phòng ký danh, đêm, đèn dầu trên bàn (nguồn duy nhất, giữa khung).
 - Dàn cảnh: VL ngồi mép giường TRÁI (30%) cầm củ khoai; TH ngồi giường PHẢI (70%) nhai dở.
 - Diễn: VL nhíu mày hỏi; TH **nghiến răng**, gõ nắm đấm xuống đầu gối.
-- VL: "con chồn?" — TH: "Cái gã coi việc ký danh đấy! Hắn cũng là ký danh thôi, nhưng được học tiên pháp rồi — **mặc áo vàng**, mặt như chó sói con. Bọn tôi sau lưng đều gọi thế."
+- VL: "con chồn?" — TH: "Cái gã coi việc ký danh đấy! Hắn cũng là ký danh thôi, nhưng được học tiên pháp rồi — **mặc áo vàng**, nhìn là biết chẳng phải người tốt, trông như **con chồn nhắt**. Bọn tôi sau lưng đều gọi thế."
 
 #### S07-06 · 3.0s · CẬN VL · MÁY: YÊN
 - VL: "Hôm nay gặp rồi. Hắn bảo từ mai mỗi ngày gánh đầy mười chum, không thì khỏi ăn."
@@ -215,7 +215,7 @@ phòng tạp vụ → Đông Môn → suối: đi **trái → phải** (ra ngoà
 
 #### S07-40 · 4.4s · TRUNG phòng tạp vụ hoàng hôn · MÁY: YÊN
 - Dàn cảnh: LUU ngồi xếp bằng tu (62%); VL đứng (30%) vừa đổ xong chum cuối (hậu cảnh chum tràn).
-- VL: "Lưu sư huynh, đệ phải về nhà một chuyến, mai không tới." — LUU (mắt trợn ngược, không mở hẳn): "Ừm."
+- VL: "Lưu sư huynh, đệ phải về nhà một chuyến, mai không tới." — LUU (mắt trợn ngược, liếc một cái, hừ qua lỗ mũi): "Hừ."
 - DẪN: "Ký danh mỗi năm được về thăm nhà ba lần. Sắp tới ngày mừng thọ cha cậu."
 
 #### S07-41 · 4.4s · TOÀN Chính Viện · MÁY: ngẩng 6% (lộ cảnh: lần đầu thấy nơi ở của nội môn)
@@ -272,6 +272,12 @@ phòng tạp vụ → Đông Môn → suối: đi **trái → phải** (ra ngoà
 - Diễn: VL nhặt phù, lật xem — **chữ phù đỏ** uốn lượn trên giấy vàng — cất cẩn thận vào ngực áo.
 - DẪN: "Hằng Nhạc phát phù này cho ký danh về quê, để phô tiên thuật, dụ thêm trẻ con tới thi. Phù kém cỏi — nhưng với phàm nhân, đó là phép tiên."
 
+#### S07-52a · 4.0s · TRUNG dãy ký danh đêm · MÁY: YÊN
+- Bối cảnh: B28 dãy nhà ký danh, tối; một KD lén mở hòm gỗ dưới gầm giường — **một xấp phù vàng** buộc dây.
+- Diễn: KD đếm phù, cười tủm, cất lại, ngó ra cửa.
+- DẪN: "Vậy mà trong nội môn cũng lắm người chăm chỉ gom phù này — nghe nói đem ra ngoài đổi được đồ. Với ký danh, nó càng quý: có kẻ chẳng nỡ dùng, mượn cớ về thăm nhà mà gom được cả xấp."
+- Nhấn: gài giá trị của tiên phù cho các tập sau.
+
 #### S07-53 · 3.6s · TRUNG phòng ký danh · MÁY: YÊN
 - Diễn: VL buộc tay nải; TH ngồi dậy dụi mắt.
 - VL: "Tôi về nhà mấy hôm." — TH: "Đi đêm à? Cẩn thận thú rừng đấy."
@@ -294,6 +300,9 @@ phòng tạp vụ → Đông Môn → suối: đi **trái → phải** (ra ngoà
 - ÂT: nhạc bí ẩn một nốt → cắt đen. Chữ: "Tập sau: **Dị biến**".
 
 ---
-**Tổng ≈ 218 s hình + khoảng thở giọng → ~4'30".** Máy chuyển động: S07-41 (lộ cảnh), S07-56 (kết) → **54/56 shot máy yên**.
+**Tổng ≈ 218 s hình + khoảng thở giọng → ~4'30".** Máy chuyển động: S07-41 (lộ cảnh), S07-56 (kết) → **55/57 shot máy yên**.
 **Khối đặc sắc:** S07-13 (thổ nạp rồng khí trắng, CHẬM), S07-23 (châu trong thùng nước), S07-38 (sương thấm ngược vào châu), S07-46 (hương linh khí vườn thuốc), S07-51 (phù bay CHẬM).
 **Nhân vật cần:** VL áo xám, TH, LUU, BY, TON (mới), KD ×3. **Bối cảnh:** B29, B26 (+ gian mười chum khổng lồ), B30, B31, B32, B33, B34, B27. **Đạo cụ:** đòn gánh + 2 thùng, chum khổng lồ, CHAU (5 mây), hồ lô dại ×4, thiên lý phù (giấy vàng chữ đỏ), giỏ tre. **Hiệu ứng mới:** khí trắng thổ nạp, vòng sáng lam trong nước, sương thấm ngược, làn hương linh khí, cỏ héo khô.
+
+## Rà soát trung thành nguyên tác
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-011, chuong-012): **S07-05** sửa "mặt như chó sói con" → "trông như con chồn nhắt" (bản Việt, khớp biệt danh); **S07-40** Lưu đáp "Hừ." (cả ba nguồn: hừ qua lỗ mũi); thêm **S07-52a** (nội môn và ký danh tích góp tiên phù để đổi đồ).

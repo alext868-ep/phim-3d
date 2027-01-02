@@ -126,7 +126,7 @@ Không gian vô biên không trời không đất: nền chàm thẫm, **hàng n
 - Diễn: VL hiện trong B43 (chớp nhẹ chuyển cảnh); lần này **không đi lung tung** — đứng yên, xoa cằm, **mắt loé một ý**.
 
 #### S12-25 · 5.0s · TRUNG VL nhảy · MÁY: YÊN — khối thể lực (CHẬM ở nhịp cuối)
-- Diễn: VL **nhảy tại chỗ** (nhún – bật – đáp, chân nén khi đáp) → lặp lại; tua nhanh: mỗi lần **cao hơn một chút** (vạch tưởng tượng bên cạnh); nhịp cuối bật lên **gần nửa trượng** (CHẬM 3.6–4.6s: áo bay, tóc tung, giữa các vật phát sáng).
+- Diễn: VL **nhảy tại chỗ** (nhún – bật – đáp, chân nén khi đáp) → lặp lại; tua nhanh: mỗi lần **cao hơn một chút** (vạch tưởng tượng bên cạnh); từ **chừng nửa mét** lúc đầu, nhịp cuối bật lên **hơn một mét** (CHẬM 3.6–4.6s: áo bay, tóc tung, giữa các vật phát sáng).
 - ÂT: tiếng đáp đất "bịch" trầm, nhịp nhanh dần.
 
 #### S12-26 · 2.4s · TOÀN · MÁY: YÊN + rung 0.2s
@@ -216,7 +216,8 @@ Không gian vô biên không trời không đất: nền chàm thẫm, **hàng n
 - NGHĨ VL: "Áo vào được. Túi trữ vật thì không…"
 
 #### S12-46 · 3.0s · TRUNG phòng · MÁY: YÊN
-- Diễn: VL tỉnh (chớp trắng), lập tức **nhìn châu** thử vào lại — **không buồn ngủ**; nhìn mãi, dụi mắt — vẫn tỉnh; mặt **lo lắng**.
+- Diễn: VL tỉnh (chớp trắng) — **rót linh tuyền vào hồ lô, giắt bên người**, rồi **nhìn châu** thử vào lại — **không buồn ngủ**; nhìn mãi, dụi mắt — vẫn tỉnh; mặt **lo lắng**.
+- NGHĨ VL: "Sao mỗi lần chỉ trụ được chừng hai mươi lăm canh giờ?… Giờ lại không vào được nữa."
 
 #### S12-47 · 4.0s · ghép nhanh · MÁY: YÊN
 - 1.4s: VL thổ nạp, uống linh tuyền từ hồ lô (cả ngày, nắng đổi). 1.4s: VL thử nhìn châu lần nữa — không được. 1.2s: tối lại, nhìn châu — **mí mắt nặng** → VL vội **quay mặt đi**, mừng.
@@ -250,7 +251,7 @@ Không gian vô biên không trời không đất: nền chàm thẫm, **hàng n
 
 #### S12-55 · 4.6s · TRUNG VL tu luyện · MÁY: YÊN
 - Diễn: VL ngồi xếp bằng, **uống một ngụm lớn** rồi thổ nạp; mỗi khi hơi xanh trong người mờ đi — lại uống; quanh đó đốm sáng **vẫn lặng lẽ chui vào người** VL.
-- DẪN: "Với linh căn của cậu, không có châu, không có linh dịch — phải mấy năm mới tới Ngưng Khí tầng một; thêm hoá linh thảo thì ba năm mươi năm. Nhưng giờ — linh khí không thiếu, lại có một mộng cảnh kéo dài thời gian gấp mười lần…"
+- DẪN: "Với linh căn của cậu, không có châu, không có linh dịch — phải mấy năm mới tới Ngưng Khí tầng một; thêm hoá linh thảo thì ba năm mươi năm. Một tháng thuốc của Tôn Đại Trụ rút ngắn được phần nào, lần tán công vô tình lại đẩy được hoá linh thảo ra — dù vậy vẫn phải **chừng mười năm**. Nhưng giờ — linh khí không thiếu, lại có một mộng cảnh kéo dài thời gian gấp mười lần…"
 
 #### S12-56 · 5.0s · TOÀN mộng cảnh từ xa · MÁY: kéo lùi 12% — kết tập
 - Dàn cảnh: VL nhỏ dần giữa biển vật phát sáng vô tận, ngồi thiền, quanh hông năm hồ lô.
@@ -264,3 +265,4 @@ Không gian vô biên không trời không đất: nền chàm thẫm, **hàng n
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự.
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-023…024): S12-25 độ cao nhảy theo bản Việt (nửa mét → hơn một mét); S12-46 thêm việc mang hồ lô linh tuyền + thắc mắc "sao mỗi lần chỉ trụ ~25 canh giờ"; S12-55 DẪN thêm "thuốc Tôn rút ngắn, tán công bỏ được hoá linh thảo — vẫn cần chừng mười năm". Giữ đơn vị canh giờ (bản Việt đổi sang "giờ": 5 giờ/50 giờ = 2,5/25 canh giờ, cùng lượng) và "bát khô cạn" (bản Việt dịch ngược "chưa biến mất").

@@ -125,7 +125,7 @@ Tôn rình luôn ở **phải-trên** (trên cây, sau lưng VL); VL ngồi **tr
 
 #### S10-23 · 4.0s · CẬN TON · MÁY: YÊN
 - Diễn: TON **choáng váng** (lảo đảo nửa nhịp), nhìn VL thật lâu.
-- NGHĨ TON: "Chưa tới Ngưng Khí tầng một — quả thật không cảm nhận được linh khí… Lẽ nào chỉ có đúng một cái hồ lô, thằng ngốc tình cờ nhặt được?" (nhăn mặt) "Thế mà ta lại bỏ thuốc cản tu luyện vào cơm nó… Giờ không có ba năm mươi năm, nó đừng mong qua tầng một!"
+- NGHĨ TON: "Chưa tới Ngưng Khí tầng một — quả thật không cảm nhận được linh khí… Lẽ nào chỉ có đúng một cái hồ lô, thằng ngốc tình cờ nhặt được?" (nhăn mặt) "Thế mà ta lại bỏ thuốc cản tu luyện vào cơm nó… Giờ không có **ba mươi năm**, nó đừng mong qua tầng một!"
 
 #### S10-24 · 3.6s · TRUNG · MÁY: YÊN
 - Diễn: TON thở dài, **lấy từ túi trữ vật một khối đá trắng ngà** (hạ phẩm linh thạch, toả khí mờ), ném cho VL.
@@ -160,11 +160,11 @@ Tôn rình luôn ở **phải-trên** (trên cây, sau lưng VL); VL ngồi **tr
 - HU: hơi nóng đỏ bốc từ người (chính) · ÂT: bát vỡ "cạch", tim đập.
 
 #### S10-32 · 3.6s · TRUNG TON ra tay · MÁY: YÊN
-- Diễn: TON (miễn cưỡng) **đặt bàn tay lên ngực VL** → ánh **lam mát** từ lòng bàn tay → VL tỉnh lại một nhịp; TON xót ruột móc thêm **bốn khối linh thạch**, đặt **quanh VL** thành hình vuông (trước, sau, trái, phải).
+- Diễn: TON (miễn cưỡng) **đặt bàn tay lên ngực VL** → ánh **lam mát** từ lòng bàn tay → VL tỉnh lại một nhịp; TON liếc bát đá dưới đất, lẩm bẩm xót ruột, cắn răng móc thêm **mấy khối linh thạch** (bốn khối), chia đặt **hai bên trái – phải** VL.
 - TON: "Thổ nạp mau! Ta giúp ngươi hấp thu." — NGHĨ TON: "Lần này lão phu bỏ vốn lớn rồi đấy — sau này ngươi phải trả lại hết!"
 
 #### S10-33 · 5.6s · TOÀN phòng nhỏ (máy thấp, cắt ngang) · MÁY: YÊN — KHỐI NỘI CÔNG (CHẬM 1.6–4.6s)
-- Diễn: VL ngồi xếp bằng giữa bốn khối linh thạch, thở "nhất trường đoản tam" → **bốn khối linh thạch toả tơ sáng trắng** chảy vào người VL → trong bụng VL (nhìn xuyên mờ qua áo — hiệu ứng "nhìn vào trong") **những đốm sáng xanh lục xoáy lại, tụ dần thành một quả cầu nhỏ** → sắp thành hình —
+- Diễn: VL ngồi xếp bằng giữa hai hàng linh thạch (trái – phải), thở "nhất trường đoản tam" → **bốn khối linh thạch toả tơ sáng trắng** chảy vào người VL → trong bụng VL (nhìn xuyên mờ qua áo — hiệu ứng "nhìn vào trong") **những đốm sáng xanh lục xoáy lại, tụ dần thành một quả cầu nhỏ** → sắp thành hình — chèn 0.5s mặt TON **hé vui** (lão cảm được linh khí đang ngưng tụ) —
 - HU: tơ linh thạch (chính), đốm xanh xoáy tụ (chính 2) · ÂT: tiếng ngân dâng cao dần.
 
 #### S10-34 · 2.6s · ĐT bụng VL (nhìn xuyên) · MÁY: YÊN + VA
@@ -315,3 +315,4 @@ Tôn rình luôn ở **phải-trên** (trên cây, sau lưng VL); VL ngồi **tr
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đối chiếu chữ gốc chương 18–20: S10-25 thêm luật sưu hồn (kẻ chưa Kết Đan dùng lên phàm nhân bị phản phệ; với tu sĩ đời dùng tối đa ba lần, mỗi lần tụt tu vi); thêm S10-40b (Tôn nghĩ: không mười năm tám năm nó đừng mong tầng một, trừ phi ta chịu tiếc thuốc — rồi quên hẳn); thêm S10-42b (tu tiên cần linh khí, cơ duyên, ngộ tính; VL tính lấy lại châu + ba hồ lô sương, mừng vì khỏi bị rình).
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-018…020): S10-23 "ba năm mươi năm" → "ba mươi năm" (bản Việt); S10-32/33 linh thạch đặt hai bên trái – phải (cả ba nguồn), chèn mặt Tôn hé vui khi linh khí sắp tụ; giữ "Chu sư tỷ" (bản Việt gõ nhầm "Trương sư tỷ") và giờ chập tối (bản Việt dịch ngược "trời chưa sáng").

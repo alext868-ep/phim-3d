@@ -231,7 +231,7 @@ Bậc leo **từ trái-dưới lên phải-trên**. Máy đặt bên **vách** n
 | S25b (S25) | 6 | đệ tử đổ thuốc cho người ngất (truyện) — DẪN |
 | S27b/c/d (S27) | 7+9+7 | **VL tỉnh trên đỉnh; nữ đệ tử** giải thích Kiếm Linh Các, kiếm linh chọn người; DẪN về quá khứ của cô (truyện) |
 | S29b (S29) | 7 | thanh niên Kiếm Linh Các giải thích luật "có duyên mới bước vào" |
-| S31b (S31) | 7 | **một thiếu nữ vào được 2 trượng** rồi bị đẩy lùi (truyện) |
+| S31b (S40 — trước S40b) | 7 | **một thiếu nữ vào được 2 trượng** rồi bị đẩy lùi (truyện). *Dời chỗ 02/01/2027: nguyên tác sáu người trước VL đều dừng ở 5 trượng, thiếu nữ thử **sau** VL* |
 | S40b (S40) | 7 | VL lủi thủi rời sân — DẪN: ba lần thử đều trượt |
 | S41b (S41) | 7 | chiều, VL ngồi một mình mép núi: "Về nhà… biết nhìn mặt cha mẹ thế nào?" |
 | S33b (S33) | 6 | VL ngỡ ngàng: "Năm trượng… mình qua được rồi!" |
@@ -247,3 +247,6 @@ Bậc leo **từ trái-dưới lên phải-trên**. Máy đặt bên **vách** n
 ## SỬA SAU RENDER (01/01/2027)
 - Thứ tự thời gian: S09b (đêm ngày 1) → S09c (sáng ngày 2) → S09 (chiều ngày 2). Lời dẫn S09: "Chiều ngày thứ hai. Những người đi trước đã khuất bóng. Không biết bao nhiêu người đã bỏ cuộc."
 - S23 nằm ngất ngang trên một bậc; S27 lời Tam sư huynh đổi 4 góc máy; S02 máy bám người rơi.
+
+## Rà soát trung thành nguyên tác
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-004.md; đầu chương 5): kịch bản khớp cả ba nguồn (con số 39/25/11, "chưa tới mười trượng", 5/3 trượng, hơn mười trượng). Sửa 1 chỗ: **dời S31b** (thiếu nữ vào được 2 trượng) ra sau lượt VL (sau S40, trước S40b) — cắt dựng lại, không đổi nội dung shot. Shot bản dài S06b (thí sinh chế giễu), S27b–d (nữ đệ tử giải thích kiếm linh) là phần thêm không mâu thuẫn — giữ.

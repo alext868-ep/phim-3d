@@ -306,8 +306,8 @@ Mã: VL · CT (tứ thúc) · BC (bác Cả) · VT (Vương Trác) · VH (Vươn
 - Diễn: TAM chỉ tay về bậc đá (phải-sau); hàng trái xôn xao.
 
 #### S02-54 · 3.0s · TOÀN · MÁY: YÊN
-- Diễn: TAM dẫn VT, TN **bay lên núi** (trái→phải-trên); VH chạy theo một DT về phía khác (đan phòng) — ngoái lại vẫy VL một cái.
-- Thoại: TAM: "Ba đứa theo ta gặp chưởng môn. Vương Hạo — ngươi tới đan phòng."
+- Diễn: TAM dẫn **cả ba** VT, TN, VH **bay lên núi** (trái→phải-trên); VH bị kéo theo, ngoái lại vẫy VL một cái. *(sửa 02/01/2027: nguyên tác Tam sư huynh tự đưa Vương Hạo đi đan phòng, không giao đệ tử khác)*
+- Thoại: TAM: "Các ngươi theo ta gặp chưởng môn, rồi nghe sư phụ sắp xếp. Vương Hạo — ngươi không đi, theo ta tới đan phòng làm quen việc."
 
 #### S02-55 · 3.2s · CẬN VL · MÁY: YÊN
 - Bối cảnh/giờ: mây trôi qua, **nắng chiều rọi lại đúng mặt VL**.
@@ -341,8 +341,11 @@ Mã: VL · CT (tứ thúc) · BC (bác Cả) · VT (Vương Trác) · VH (Vươn
 | S55b (S55) | 6 | hai thí sinh ngập ngừng trước bậc đá |
 
 ## RÀ SOÁT (dễ hiểu + hành động) — 01/01/2027
-- Chú thích: bãi khảo hạch Hằng Nhạc, "Mười ngày sau buổi tiệc", đại trạch họ Vương, Bác Cả · Vương Trác · Vương Hạo, Trương sư huynh, Tam sư huynh.
+- Chú thích: bãi khảo hạch Hằng Nhạc, "Nửa tháng sau buổi tiệc" *(sửa 02/01/2027 — nguyên tác: nửa tháng; chữ trong `tap-02/s07.json`)*, đại trạch họ Vương, Bác Cả · Vương Trác · Vương Hạo, Trương sư huynh, Tam sư huynh.
 - Khối 1 kiếm quang giáng sân: S18 quay chậm + va chạm + bụi nổ → S18b mới: bụi lá cuộn, Bác Cả bị hất lùi, VL/VH che mặt.
 - Khối 2 tay áo cuốn người: S25 quay chậm + vệt chém tay áo → S26b mới: cận VL giữa lốc gió.
 - Khối 3 trường hồng: S28b mới vệt sáng xuyên mây; S31 đáp đất va chạm + bụi.
 - Khối 4 thử linh căn: S40 Vương Trác hào quang vàng quay chậm; S51 "Không hợp lệ" khựng.
+
+## Rà soát trung thành nguyên tác
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-002.md, chuong-003.md): kịch bản khớp sát cả ba nguồn. Sửa 2 chỗ: chữ mốc thời gian S07 "Mười ngày" → **"Nửa tháng sau buổi tiệc"**; S02-54 Tam sư huynh tự đưa Vương Hạo tới đan phòng (thoại + dàn cảnh). Không thêm shot. Các shot bản dài S07b (tứ thúc kể gia tộc), S12b (giải thích linh căn), S27b (Bác Cả nói với tứ thúc) là phần thêm không có trong truyện nhưng không mâu thuẫn — giữ.
