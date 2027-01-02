@@ -282,7 +282,7 @@ ctx.cauNoi = (id, t0) => { const t = ctx.tt ?? t0; for (let i = 0; i < LINES.len
 ctx.cauNguoiKhac = (id, t0) => { const t = ctx.tt ?? t0; for (let i = 0; i < LINES.length; i++) { const l = LINES[i]; if (l.nv && l.nv !== id && l.nv !== 'dan' && !l.nghi && t >= l.at && t < l.at + (l.dur || 0)) return { i, at: l.at, dur: l.dur || 0, nv: l.nv }; } return null; };
 for (const l of LINES) if (!l.cam) { const q = (S.thoai || []).find(x => x.cam && x.text === l.text); if (q) l.cam = q.cam; } // cảm xúc ghi trong shot (giong.json cũ chưa có)
 ctx.nghi = (id, t0) => { const t = ctx.tt ?? t0; return LINES.some(l => l.nv === id && l.nghi && t >= l.at && t < l.at + (l.dur || 0)); }; // độc thoại nội tâm: miệng khép, người khác không nghe thấy
-ctx.thoai = LINES; ctx.fps = FPS; ctx.tieng = S.tieng; ctx.dienXuat = S.dien_xuat; // dienxuat.js: câu thoại (at/dur/env/text/cam), tiếng động để quay đầu về nguồn, tắt cả shot "dien_xuat": false
+ctx.thoai = LINES; ctx.fps = FPS; ctx.hu = S.hu; // dienxuat: hiệu ứng lớn thu hút ánh mắt ctx.tieng = S.tieng; ctx.dienXuat = S.dien_xuat; // dienxuat.js: câu thoại (at/dur/env/text/cam), tiếng động để quay đầu về nguồn, tắt cả shot "dien_xuat": false
 ctx.dangNoi = (id, t0) => { const t = ctx.tt ?? t0; return LINES.some(l => l.nv === id && t >= l.at && t < l.at + (l.dur || 0)); };
 ctx.mieng = (id, t0) => { const t = ctx.tt ?? t0;
   for (const l of LINES) if (l.nv === id && t >= l.at && t < l.at + (l.dur || 0)) { const e = l.env || []; return e[Math.floor((t - l.at) * FPS)] ?? 0.3; }

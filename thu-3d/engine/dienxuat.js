@@ -85,6 +85,7 @@ export function hoSo(nv, d) { const key = (nv.ma || '') + '|' + (d.dien ? JSON.s
   const g = HOSO.find(([r]) => r.test(nv.ma || '')); const o = { ...MAC_DINH, ...(g ? g[1] : {}), ...(d.dien || {}) }; _hs.set(key, o); return o; }
 
 // ---------- phân tích câu thoại (tính một lần, lưu l._dx) ----------
+const TU_VAT = /^(này|đây|vật|đan|kiếm|châu|hạt|bình|sách|ngọc|phù|túi|hồ|lô|thư|giản|lệnh|bài|hộp|chén|bát)$/u;
 const TU_CHI = /^(ngươi|mày|nhà ngươi|các ngươi|bọn ngươi|ngươi\.)$/u, TU_TA = /^(ta|tôi|tại|vãn|bổn|lão|đệ)$/u, TU_KHONG = /^(không|chẳng|đừng|chớ|chưa|không\.)$/u, TU_VANG = /^(vâng|dạ|được|phải|đúng|ừ|ừm)$/u;
 function phanTich(l, fps) {
   if (l._dx) return l._dx; const dur = l.dur || 0, env = l.env || [], cam = doanCam(l);
@@ -95,7 +96,7 @@ function phanTich(l, fps) {
   const txt = String(l.text || '').toLowerCase(), am = txt.split(/\s+/).filter(Boolean), N = Math.max(1, am.length), hoi = /\?\s*["”»]?$/.test(txt.trim()) || txt.includes('?');
   const tu = []; am.forEach((w, i) => { const w2 = w.replace(/[^\p{L}]/gu, ''); const tt = (i + 0.5) / N * dur;
     if (TU_CHI.test(w2)) tu.push({ t: tt, k: 'chi' }); else if (TU_TA.test(w2) && (i === 0 || /[,.!?…:]$/.test(am[i - 1]))) tu.push({ t: tt, k: 'nguc' });
-    else if (TU_KHONG.test(w2) && !(hoi && i >= N - 2)) tu.push({ t: tt, k: 'lac' }); else if (TU_VANG.test(w2) && i < 2) tu.push({ t: tt, k: 'gat' }); });
+    else if (TU_KHONG.test(w2) && !(hoi && i >= N - 2)) tu.push({ t: tt, k: 'lac' }); else if (TU_VANG.test(w2) && i < 2) tu.push({ t: tt, k: 'gat' }); if (TU_VAT.test(w2)) tu.push({ t: tt, k: 'vat' }); });
   const seed = Math.round((l.at || 0) * 97) + (l.text || '').length;
   const bang = CHI[cam] || CHI.thuong; const cu = cum.map((c, j) => { const q = tu.find(x => x.t >= c[0] && x.t < c[1] && (x.k === 'chi' || x.k === 'nguc'));
     let g = q ? q.k : bang[Math.floor(hash(seed + j * 7, 5) * bang.length)]; if (g === 'chi' && !['gian', 'het', 'kieu', 'uy'].includes(cam)) g = 'mo'; return [c[0], c[1], g]; });
@@ -125,7 +126,10 @@ export function nhinDX(nv, d, t, ctx) {
   let P = null, M = null, giu = false;
   // 1) tiếng động: quay về nguồn trễ 0,15–0,5 s, giữ 1,8 s
   for (const [ts, src] of ctx.tieng || []) { const tre = 0.15 + 0.35 * hash(id.length * 5 + ts, 3) * hs.tre; const u = T - ts - tre; if (u > -0.12 && u < 1.8) { const Q = typeof src === 'string' ? dau(ctx, src.replace(/^nv:/, '')) : V3(src); if (Q) { P = Q; M = Q; giu = true; } } }
+  for (const [ts, src, lon] of suKien(ctx)) { if (src.ai === id) continue; const tre = 0.12 + 0.3 * hash(id.length * 9 + ts, 5) * hs.tre; const u = T - ts - tre; if (u > -0.1 && u < (lon ? 2.2 : 1.6)) { const Q = src.nv ? dau(ctx, src.nv) : src.vi; if (Q && Q.distanceTo(me) < 25) { P = Q; M = Q; giu = true; } } }
   const L0 = cauCua(ctx, id, T, 0.15, 0.3);
+  if (!giu) { const Lv = L0 || cauKhac(ctx, id, T, 0); const Av = Lv && phanTich(Lv, FPS(ctx)); const ai = Lv && (L0 ? id : Lv.nv); const dv = ai && doCam(ctx.nv[ai]);
+    if (Av && dv) for (const q of Av.tu) { if (q.k !== 'vat') continue; const x = T - Lv.at - q.t; if (x > -0.15 && x < 1.0) { const k = seg(x, -0.15, 0.1) * (1 - seg(x, 0.7, 1.0)); const base = L0 ? (dau(ctx, gan(ctx, nv, ds) || id) || dv) : dau(ctx, ai); P = base.clone().lerp(dv, L0 ? 0.75 * k : 0.45 * k); M = base.clone().lerp(dv, k); return { dau: P, mat: M }; } } } // nhắc tới đồ đang cầm: người nói liếc xuống đồ, người nghe nhìn theo
   if (!giu && L0) { // người nói: nhìn người mình đáp lời
     const ai = nguoiTruoc(ctx, L0, id); const dich = ai && ds.includes(ai) ? ai : gan(ctx, nv, ds); P = dich ? dau(ctx, dich) : null;
     const A = phanTich(L0, FPS(ctx)); const u = T - L0.at;
@@ -159,6 +163,13 @@ export function nhinDX(nv, d, t, ctx) {
 }
 // độc thoại dài chia nhịp 3–4,5 s (theo hạt giống câu): trả { i: nhịp thứ mấy, x: giây trong nhịp, d: dài nhịp }
 function nhipNghi(A, u) { let a = 0, i = 0; while (i < 40) { const d = 3 + 1.5 * hash(A.seed + i, 53); if (u < a + d || a + d > A.dur + 2) return { i, x: u - a, d }; a += d; i++; } return { i, x: 0, d: 3 }; }
+// sự kiện thu hút ánh mắt: hiệu ứng lớn trong shot (hu có `tu`) → [giờ, {vi|nv, ai (người gây ra)}, lớn?]; tính một lần
+const SK_LON = new Set(['va-cham', 'no', 'bui-no', 'chay-tan', 'may-den', 'set', 'sam-set', 'hoa-cau']), SK = new Set([...SK_LON, 'phap-tran', 'cot-sang', 'kiem-khi', 'vong-chem', 'phi-kiem-la', 'cu-kiem', 'ban-tay-khi', 'khien-sang', 'hao-quang', 'loe-dau']);
+function suKien(ctx) { if (ctx._sk) return ctx._sk; const o = [];
+  for (const h of ctx.hu || []) { if (!SK.has(h.loai) || h.tu == null || h.nhin === false) continue; const vi = Array.isArray(h.vi) ? V3(h.vi) : Array.isArray(h.b) ? V3(h.b) : Array.isArray(h.tam) ? V3(h.tam) : null; const nvId = typeof h.nv === 'string' ? h.nv : null; if (!vi && !nvId) continue;
+    o.push([h.tu, { vi, nv: vi ? null : nvId, ai: h.nv || h.a || null }, SK_LON.has(h.loai)]); }
+  return (ctx._sk = o.sort((a, b) => a[0] - b[0]).filter((x, i, A) => !i || x[0] - A[i - 1][0] > 0.8)); }
+function doCam(o) { if (!o?.camTay) return null; for (const c of Object.values(o.camTay)) if (c.obj?.visible) { c.obj.updateMatrixWorld(true); return c.obj.getWorldPosition(V()); } return null; }
 function gan(ctx, nv, ds) { const me = nv.root.position; let b = null, bd = 1e9; for (const k of ds) { const dd = ctx.nv[k].root.position.distanceTo(me); if (dd < bd) { bd = dd; b = k; } } return b; }
 function lastNoi(ctx, T, tru) { let b = null; for (const l of ctx.thoai || []) if (l.nv && l.nv !== tru && ctx.nv[l.nv] && l.at + (l.dur || 0) <= T && l.at + (l.dur || 0) > T - 6 && (!b || l.at > b.at)) b = l; return b?.nv || null; }
 
@@ -247,6 +258,8 @@ export function thanDX(nv, d, t, ctx, p, ex, o) {
   } else { // ======== NGƯỜI NGHE / IM LẶNG ========
     const L = cauKhac(ctx, id, T, 2.2);
     let chuKy = 1;
+    for (const [ts, src, lon] of suKien(ctx)) { if (!lon || src.ai === id || d.phan_ung === false) continue; const Q = src.vi || (src.nv && dau(ctx, src.nv)); if (!Q || Q.distanceTo(nv.diem('dau')) > 8) continue; const k = nay(T - ts - 0.1, 0.07, 0.5) * hs.phan; if (k < 0.01) continue;
+      p.head[0] -= 0.12 * k; p.spine[0] -= 0.06 * k; addM({ surprised: 0.6, 'tro-mat': 0.5 }, k); blinkAt(T - ts - 0.55); } // sự kiện lớn gần: giật mình
     if (L && d.phan_ung !== false) {
       const A = phanTich(L, fps), u = T - L.at, tre = clamp((0.3 + 0.5 * hash(id.length * 13 + Math.round(L.at * 10), 4)) * hs.tre, 0.25, 0.95);
       const thu = (d.phan_ung || []).filter(([tp]) => T >= tp - 0.05 && T < tp + 3).pop(); // phản ứng viết tay
