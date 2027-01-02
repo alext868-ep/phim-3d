@@ -100,3 +100,4 @@ s54: khung trống (không thấy nhân vật nào) t=2.0 — đang có thoại
 s54: khung trống (không thấy nhân vật nào) t=2.5
 s54: khung trống (không thấy nhân vật nào) t=3.0
 s54: khung trống (không thấy nhân vật nào) t=3.5
+s32: tay lp che mặt t=0.8 → engine hạ tay (sửa shot cho gọn)

@@ -84,3 +84,30 @@ s43: đèn quá mạnh ở mặt → đã hạ đèn còn 33%
 s43: đèn quá mạnh ở mặt → đã hạ đèn còn 34%
 s44: đèn quá mạnh ở mặt → đã hạ đèn còn 32%
 s44: đèn quá mạnh ở mặt → đã hạ đèn còn 33%
+s01: vl chìm 0.04m → bù
+cầm nắm: đạo cụ "the-go" chưa có điểm cầm chuẩn (engine/camnam.js GRIP) → đặt theo pos/rot cũ
+s04: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s05: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s08: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s08: người đang nói (vl) mất đầu khỏi khung t=0.5
+s08: người đang nói (vl) mất đầu khỏi khung t=1.0
+s09: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s10: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s11: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s12: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s13: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s14: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s15: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s16: tay cha che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s16: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s17: khung trống (không thấy nhân vật nào) t=0.0
+s17: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s18: me chìm 0.24m → bù
+s18: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s19: me chìm 0.24m → bù
+s19: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s20: me chìm 0.24m → bù
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s21: máy mốc 0 bị vật chắn → tiến qua  (cha, t=0.0)
+s21: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s22: đèn quá mạnh ở mặt → đã hạ đèn còn 15%

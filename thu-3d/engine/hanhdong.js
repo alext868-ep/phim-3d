@@ -376,6 +376,8 @@ export function tuThe(nv, d, t, ctx) {
   for (const [tg, q] of (d.gat || [])) { const x = (t - tg) / 0.4; if (x > 0 && x < 1) p.head[0] += q * Math.sin(Math.PI * x); }
   // chớp mắt tự nhiên
   if (!ex.blink && !d.khong_chop) { const per = 3.1 + hash(nv.ma.length, 7) * 1.8; const ph = (t + hash(nv.ma.length, 9) * per) % per; if (ph < 0.15) ex.blink = Math.sin(Math.PI * ph / 0.15); }
+  // mí khép quá 0,8 (hoặc cộng dồn với relaxed/happy/sad cũng khép mi) làm hàng mi mỏng dần rồi mất → chặn lại
+  if (ex.blink > 0) ex.blink = Math.min(ex.blink, Math.max(0, 0.84 - 0.55 * (ex.relaxed || 0) - 0.7 * (ex.happy || 0) - 0.2 * (ex.sad || 0)));
   p.expr = ex;
   if (d.gio_toc) { const g = giaTri(d.gio_toc, t); if (g) p.wind = V3(g); }
   return p;

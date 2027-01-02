@@ -78,7 +78,9 @@ def main(tap):
         j = json.loads(r[r.rindex('{'):r.rindex('}') + 1])
         af = LN + f":measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
     except Exception: af = LN
-    subprocess.run([FF, '-v', 'error', '-i', tho, '-af', af + ',aresample=192000,alimiter=limit=0.74:attack=3:release=60:level=false', '-ar', str(SR), '-ac', '2', '-y', ra], check=True); os.remove(tho)
+    # hai bước tách riêng: nối loudnorm với alimiter trong một chuỗi lọc làm ffmpeg lỗi 'Error reinitializing filters' ở vài tập
+    giua_ = os.path.join(od, 'am_giua.wav'); subprocess.run([FF, '-v', 'error', '-i', tho, '-af', af, '-ar', str(SR), '-ac', '2', '-y', giua_], check=True)
+    subprocess.run([FF, '-v', 'error', '-i', giua_, '-af', 'aresample=192000,alimiter=limit=0.74:attack=3:release=60:level=false', '-ar', str(SR), '-ac', '2', '-y', ra], check=True); os.remove(tho); os.remove(giua_)
     print('ok am.wav', round(tong, 1), 's')
 
 
