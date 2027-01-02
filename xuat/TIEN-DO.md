@@ -347,3 +347,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 45: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-45.md, chương 92 "Kình")
 - Tập 44: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-44.md, chương 91 "Cực âm linh lực") · bắt đầu lô chương 91–100 (tóm tắt: truyen/tom-tat-chuong-91-100.md)
 - Tập 54: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-54.md, chương 107–108 "Hạt gạo xanh") · bối cảnh mới B83; hiệu ứng hạt gạo xanh + sóng băng tròn
+- Tập 55: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-55.md, chương 109–110 "Liễu Mi") · bối cảnh mới B84; đạo cụ phất trần + Thiên Lôi Phong Hoả Tán

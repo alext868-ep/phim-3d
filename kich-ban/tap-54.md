@@ -1,7 +1,7 @@
 # Tập 54 — "Hạt gạo xanh" (Chương 107–108)
 
 ~8'20" · 82 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật mục "Chương 101–110" trong `VIEC-MAC.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (B81; **B83 mới** — hang/ thạch phủ vách cốc) · tóm tắt `truyen/tom-tat-chuong-101-110.md` (chương 107, 108).
-Mã: VL27A = vuong-lam-27t-ao-den · CHAU (Thiên Nghịch châu — 3 lá) · TDN (đang ngủ — chỉ nhắc) · LS = **ly-son** (Ngưng Khí, áo tím Huyền Đạo Tông, đeo túi) · TNVP = trung niên dẫn đầu (ôm quyền) · TVP = thanh niên Vô Phong Cốc (hừ lạnh) · TAT = thanh niên áo trắng (hỏi tu vi) · PNT = phac-nam-tu (hồi tưởng, bóng) · NGU = tu sĩ Trúc Cơ quần chúng ×~20 (hơn trăm người = nhân bản, năm nhóm năm màu áo) · ĐTHĐ = đệ tử Huyền Đạo Tông quần chúng ×4 (hồi tưởng).
+Mã: VL27A = vuong-lam-27t-ao-den · CHAU (Thiên Nghịch châu — 3 lá) · TDN (đang ngủ — chỉ nhắc) · LS = **ly-son** (Ngưng Khí, áo tím Huyền Đạo Tông, đeo túi) · TNVP = trung niên dẫn đầu (ôm quyền) · TVP = thanh niên Vô Phong Cốc (hừ lạnh) · TAT = dao-nhan-phieu-mieu-truc-co (thanh niên áo trắng Phiêu Miểu Tông — hỏi tu vi) · PNT = phac-nam-tu (hồi tưởng, bóng) · NGU = tu sĩ Trúc Cơ quần chúng ×~20 (hơn trăm người = nhân bản, năm nhóm năm màu áo) · ĐTHĐ = đệ tử Huyền Đạo Tông quần chúng ×4 (hồi tưởng).
 **Lưu ý dàn dựng:** người bị giết = **hoá tượng băng**, không máu (như Tập 53). "Hạt gạo xanh" = **một hạt sáng xanh cỡ hạt gạo**, lõi chứa tơ — trên hình phải **thấy được** → cận rất sát kèm **quầng sáng xanh** to gấp mấy lần hạt. Sóng băng: **vòng sóng lam thẫm** lan ra mặt đất, qua đâu phủ băng tới đó.
 
 ## Mạch (giữ đủ, đúng thứ tự)
