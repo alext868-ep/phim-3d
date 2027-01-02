@@ -1,0 +1,105 @@
+{
+ "dai": 4.0,
+ "boicanh": "man-hoang",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.2,
+      2.2
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tn"
+    ]
+   ]
+  },
+  "tn": {
+   "ma": "thanh-nien-ao-hoa",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      1.4
+     ],
+     "huong": -100,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5,
+    "angry": 0.3
+   },
+   "bieucam": [
+    [
+     0.2,
+     {
+      "surprised": 0.4
+     }
+    ],
+    [
+     0.8,
+     {
+      "happy": 0.7
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tn",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tn",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tnah",
+   "text": "Thi Âm Tông? Nghe đồn đệ tử Thi Âm Tông lúc nào cũng mang theo một cỗ quan tài — quan tài của ngươi đâu?",
+   "at": 0.6,
+   "nv": "tn"
+  }
+ ],
+ "ma": "s67"
+}

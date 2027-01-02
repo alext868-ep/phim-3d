@@ -1,0 +1,120 @@
+{
+ "dai": 4.0,
+ "boicanh": "man-hoang",
+ "gio": "sang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    1.25,
+    1.45,
+    1.45
+   ],
+   "tu": 0.8,
+   "mau": "tim",
+   "co": 0.06
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.2,
+      2.2
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tn"
+    ]
+   ]
+  },
+  "tn": {
+   "ma": "thanh-nien-ao-hoa",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      1.4
+     ],
+     "huong": -100,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.6,
+      1.4
+     ],
+     "huong": -100,
+     "p": {
+      "handR": [
+       -0.1,
+       1.45,
+       0.5
+      ],
+      "fingR": "chi"
+     },
+     "t0": 0.6
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tn",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tn",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tnah",
+   "text": "Bất kể ngươi có phải Thi Âm Tông hay không — để lại túi trữ vật.",
+   "at": 0.8,
+   "nv": "tn"
+  }
+ ],
+ "ma": "s68"
+}

@@ -1,0 +1,562 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {
+  "trong": true
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "n0": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.5,
+      2.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.2,
+    "relaxed": 1
+   }
+  },
+  "n1": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.75,
+      2.9
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.2,
+    "relaxed": 1
+   }
+  },
+  "n2": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.0,
+      2.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.2,
+    "relaxed": 1
+   }
+  },
+  "n3": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.25,
+      2.9
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.2,
+    "relaxed": 1
+   }
+  },
+  "n4": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.5,
+      2.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.2,
+    "relaxed": 1
+   }
+  },
+  "n5": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.75,
+      2.9
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.2,
+    "relaxed": 1
+   }
+  },
+  "n6": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.0,
+      2.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.2,
+    "relaxed": 1
+   }
+  },
+  "n7": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.75,
+      2.9
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.2,
+    "relaxed": 1
+   }
+  },
+  "n8": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.5,
+      2.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.2,
+    "relaxed": 1
+   }
+  },
+  "n9": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.25,
+      2.9
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.2,
+    "relaxed": 1
+   }
+  },
+  "n10": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      2.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.2,
+    "relaxed": 1
+   }
+  },
+  "n11": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.75,
+      2.9
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.2,
+    "relaxed": 1
+   }
+  },
+  "h1": {
+   "ma": "ma-truong-lao",
+   "hd": [
+    {
+     "hd": "nga",
+     "vi": [
+      0.3999999999999999,
+      -0.2
+     ],
+     "huong": 60,
+     "day": 99
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7,
+      3.5
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  },
+  "k0": {
+   "ma": "thi-khoi-long-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.2,
+      0.3999999999999999
+     ],
+     "huong": 0,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -3.2,
+      0.3999999999999999
+     ],
+     "huong": 0,
+     "p": {
+      "head": [
+       0,
+       0.5,
+       0
+      ]
+     },
+     "t0": 1.0
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -3.2,
+      0.3999999999999999
+     ],
+     "huong": 0,
+     "p": {
+      "head": [
+       0,
+       -0.3,
+       0
+      ]
+     },
+     "t0": 2.2
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -3.2,
+      0.3999999999999999
+     ],
+     "huong": 20,
+     "tay": "buong",
+     "t0": 3.0
+    }
+   ],
+   "nhin": [
+    [
+     3.0,
+     "nv:n0"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.8
+   },
+   "mau": [
+    0.5,
+    0.55,
+    0.5
+   ]
+  }
+ },
+ "cham": [
+  [
+   0.6,
+   3.6,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "k0",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "k0",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "gam",
+    0.4,
+    0.3
+   ]
+  ]
+ },
+ "ma": "s55",
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -3.1500000000000004,
+    1.65,
+    0.4999999999999999
+   ],
+   "tu": 0.6,
+   "mau": "luc",
+   "co": 0.05
+  }
+ ]
+}

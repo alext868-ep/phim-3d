@@ -1,0 +1,134 @@
+{
+ "dai": 3.2,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "bang",
+  "dong": -3
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "vo-kiem",
+   "vi": [
+    0.75,
+    1.2,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    1.5708
+   ],
+   "co": 1.1
+  },
+  {
+   "loai": "phap-tran",
+   "vi": [
+    0.75,
+    1.2,
+    0
+   ],
+   "co": 0.32,
+   "mau": "lam",
+   "tu": -3,
+   "dung": [
+    1,
+    0
+   ],
+   "xoay": 0.3,
+   "sang": 0.35
+  },
+  {
+   "loai": "phun-khi",
+   "tu_vi": [
+    0.35,
+    1.5,
+    0
+   ],
+   "den_vi": [
+    0.75,
+    1.2,
+    0
+   ],
+   "tu": 0,
+   "mau": [
+    0.3,
+    0.7,
+    1.0
+   ],
+   "day": 0.01
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "mau": [
+    0.82,
+    0.84,
+    0.88
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.65,
+    1.5,
+    1.1
+   ],
+   "nhin": [
+    0.75,
+    1.2,
+    0
+   ],
+   "fov": 36
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.6) brightness(0.9)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Bị giam trong Thi Âm Tông, Vương Lâm nhả hàn đan để tế luyện lại chiếc vỏ kiếm.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

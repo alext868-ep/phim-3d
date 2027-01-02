@@ -1,0 +1,96 @@
+{
+ "dai": 1.6,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "bang",
+  "dong": -3
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "vo-kiem",
+   "vi": [
+    0.75,
+    1.2,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    1.5708
+   ],
+   "co": 1.1
+  },
+  {
+   "loai": "phap-tran",
+   "vi": [
+    0.75,
+    1.2,
+    0
+   ],
+   "co": 0.32,
+   "mau": "lam",
+   "tu": -3,
+   "dung": [
+    1,
+    0
+   ],
+   "xoay": 0.3,
+   "sang": 0.35
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.55,
+    1.2,
+    0
+   ],
+   "tu": 0.3,
+   "mau": "lam2",
+   "co": 0.08
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.8,
+    1.2,
+    0
+   ],
+   "tu": 0.9,
+   "mau": "lam2",
+   "co": 0.1
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.65,
+    1.5,
+    1.1
+   ],
+   "nhin": [
+    0.75,
+    1.2,
+    0
+   ],
+   "fov": 36
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.55) brightness(0.9) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "chu": [
+  {
+   "text": "3/5 → 4/5",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 1.5
+  }
+ ],
+ "ma": "s19b"
+}

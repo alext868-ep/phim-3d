@@ -1,0 +1,60 @@
+{
+ "dai": 9.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "dong36",
+  "toi": -3
+ },
+ "nv": {
+  "dt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -2
+     ],
+     "huong": 0,
+     "tay": "sau",
+     "cao": 3.6
+    }
+   ],
+   "bieucam_co": {
+    "blink": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dt",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dtt2",
+   "text": "Âm hàn chi khí trong người Vương Lâm cực tinh thuần — trên người nó ắt có bí mật. Nếu gặp nó sớm vài năm, có khi ta còn hứng điều tra. Nhưng giờ — ta sống không quá ba tháng; ngày vực ngoại mở là ngày ta bị nuốt trọn — những thứ ấy không còn quan trọng. Đã quyết không chọn nó làm lô đỉnh — thì dứt khoát lấy nó làm dẫn cho nhân khôi, tăng thêm mấy phần tu vi cho nhân khôi.",
+   "at": 0.3,
+   "nv": "dt"
+  }
+ ],
+ "ma": "s39"
+}

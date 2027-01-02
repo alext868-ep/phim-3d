@@ -1,0 +1,130 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "duong"
+ },
+ "nv": {
+  "mn": {
+   "ma": "moc-nhung",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.4,
+      0
+     ],
+     "huong": -90,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      2.4,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "t0": 0.6,
+     "tu_huong": -90,
+     "xoay": 0.4
+    },
+    {
+     "hd": "di",
+     "tu": [
+      2.4,
+      0
+     ],
+     "den": [
+      8,
+      0
+     ],
+     "t0": 1.2,
+     "t1": 5.0
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      0.2
+     ],
+     "huong": 90,
+     "tay": "buong"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      0.6,
+      0.2
+     ],
+     "den": [
+      5,
+      0.2
+     ],
+     "t0": 2.4,
+     "t1": 5.0
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     0.8,
+     {
+      "angry": 0.6,
+      "happy": 0.2
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -35,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Mấy ngày tế luyện — vỏ kiếm tuy chưa luyện hoá hẳn, nhưng đã từ ba phần năm sâu thêm tới bốn phần năm; uy lực phi kiếm tăng lên không ít.",
+   "at": 1.4
+  }
+ ],
+ "ma": "s19"
+}

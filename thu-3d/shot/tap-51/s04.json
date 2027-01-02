@@ -1,0 +1,160 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "bang",
+  "dong": -3
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "vo-kiem",
+   "vi": [
+    0.75,
+    1.2,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    1.5708
+   ],
+   "co": 1.1
+  },
+  {
+   "loai": "phap-tran",
+   "vi": [
+    0.75,
+    1.2,
+    0
+   ],
+   "co": 0.32,
+   "mau": "lam",
+   "tu": -3,
+   "dung": [
+    1,
+    0
+   ],
+   "xoay": 0.3,
+   "sang": 0.35
+  },
+  {
+   "loai": "quang-do",
+   "vi": [
+    0.75,
+    1.2,
+    0
+   ],
+   "r": 0.35,
+   "tu": -3,
+   "mau": [
+    0.3,
+    0.55,
+    1.0
+   ]
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0.75,
+    1.2,
+    0
+   ],
+   "r": 0.3,
+   "cao": 0.5,
+   "n": 50,
+   "mau": "lam",
+   "tu": -3
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    0.75,
+    0.2,
+    0
+   ],
+   "cao": 0.6,
+   "n": 10,
+   "co": 0.4,
+   "a": 0.35,
+   "mau": [
+    0.9,
+    0.95,
+    1.0
+   ],
+   "tu": -3
+  },
+  {
+   "loai": "suong-gia",
+   "nv": "vl",
+   "tu": 0.6
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.1,
+       1.25,
+       0.45
+      ],
+      "fingR": "chi"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "mau": [
+    0.78,
+    0.86,
+    1.0
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.8,
+    1.4,
+    1.5
+   ],
+   "nhin": [
+    0.4,
+    1.1,
+    0
+   ],
+   "fov": 50
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Gọi là lửa thì không hẳn đúng: ngoài hình dáng ngọn lửa, nó không có chút nhiệt nào; trái lại, lửa lam vừa hiện, xung quanh lạnh hẳn đi, từng đợt hàn lưu tràn tới.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s04"
+}

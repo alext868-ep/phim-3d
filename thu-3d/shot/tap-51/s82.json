@@ -1,0 +1,110 @@
+{
+ "dai": 5.0,
+ "boicanh": "cho-huyen",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "km": {
+   "ma": "khai-minh",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.6,
+      1.6
+     ],
+     "huong": 180,
+     "p": {
+      "handL": [
+       0.1,
+       1.25,
+       0.4
+      ],
+      "fingL": "cam",
+      "handR": [
+       -0.15,
+       1.2,
+       0.3
+      ],
+      "fingR": "chi"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "ngoc-phu",
+     "leftHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.04
+      ],
+      "scale": 2.2
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "angry": 0.2
+   },
+   "nhin": [
+    [
+     0.6,
+     "nv:dh"
+    ]
+   ]
+  },
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.7,
+      1.6
+     ],
+     "huong": 90,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "km",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "km",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35) saturate(0.8) brightness(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "km",
+   "text": "Đằng Hoá Nguyên — ngươi không biết tên kẻ ấy, không biết mặt, chỉ dựa vào một tia lực nguyền rủa — bảo ta tìm thế nào?",
+   "at": 0.4,
+   "nv": "km"
+  }
+ ],
+ "ma": "s82"
+}

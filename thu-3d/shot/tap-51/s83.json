@@ -1,0 +1,115 @@
+{
+ "dai": 8.0,
+ "boicanh": "cho-huyen",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "km": {
+   "ma": "khai-minh",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.6,
+      1.6
+     ],
+     "huong": 180,
+     "p": {
+      "handL": [
+       0.1,
+       1.25,
+       0.4
+      ],
+      "fingL": "cam",
+      "handR": [
+       -0.15,
+       1.2,
+       0.3
+      ],
+      "fingR": "chi"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "ngoc-phu",
+     "leftHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.04
+      ],
+      "scale": 2.2
+     }
+    ]
+   ]
+  },
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.7,
+      1.6
+     ],
+     "huong": 90,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.9
+   },
+   "nhin": [
+    [
+     0,
+     "nv:km"
+    ]
+   ],
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dh",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35) saturate(0.8) brightness(1.05)"
+ },
+ "chu": [
+  {
+   "text": "Thiên toán chi thuật",
+   "kieu": "goc",
+   "tu": 3.0,
+   "den": 6.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dhn",
+   "text": "Khải Minh đạo hữu — lão phu không tiếc đắc tội Vô Phong Cốc, lấy được lệnh bài tư cách vực ngoại chiến trường — chính là vì thiên toán chi thuật của ngươi. Ngươi mà giúp ta tìm ra chí thân của kẻ ấy — mọi yêu cầu, chỉ cần Đằng Hoá Nguyên ta làm được — tuyệt không nhíu mày một cái.",
+   "at": 0.3,
+   "nv": "dh"
+  }
+ ],
+ "ma": "s83"
+}

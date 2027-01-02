@@ -1,0 +1,127 @@
+{
+ "dai": 6.0,
+ "boicanh": "cho-huyen",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "km": {
+   "ma": "khai-minh",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.6,
+      1.6
+     ],
+     "huong": 180,
+     "p": {
+      "handL": [
+       0.1,
+       1.25,
+       0.4
+      ],
+      "fingL": "cam",
+      "handR": [
+       -0.15,
+       1.2,
+       0.3
+      ],
+      "fingR": "chi"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "ngoc-phu",
+     "leftHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.04
+      ],
+      "scale": 2.2
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     0.4,
+     {
+      "sad": 0.5,
+      "blink": 0.5
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0.6,
+     "nv:dh"
+    ]
+   ]
+  },
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.7,
+      1.6
+     ],
+     "huong": 90,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "km",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "km",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30,
+   "den": {
+    "fov": 27
+   }
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35) saturate(0.8) brightness(1.05)",
+  "fade_ra": 0.5
+ },
+ "chu": [
+  {
+   "text": "Tập sau: Điệu kiếp",
+   "kieu": "giua",
+   "tu": 4.6,
+   "den": 6.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "km",
+   "text": "Thôi được — ta cố hết sức. Có điều, Đằng đạo hữu — oan có đầu, nợ có chủ; mong ngươi bớt sát nghiệt……",
+   "at": 0.6,
+   "nv": "km"
+  }
+ ],
+ "ma": "s84"
+}

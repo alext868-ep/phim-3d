@@ -1,0 +1,77 @@
+{
+ "dai": 8.0,
+ "boicanh": "man-hoang",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2,
+      2
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     0.3,
+     {
+      "happy": 0.3,
+      "angry": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 25,
+    "xa": 1.3,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Quyết Minh cốc này nguy cơ tứ phía — chính ma hai đạo Triệu quốc gần như tụ cả ở đây. Chuyện vực ngoại — ta không định tham dự. Tìm lối ra, rời khỏi đây — giờ việc ta muốn làm là tìm đất âm hàn, bế quan, nâng tu vi. Càng tiếp xúc giới tu chân — càng thấy quanh mình đâu cũng nguy hiểm. Muốn đi tiếp an toàn, chỉ có cách khiến mình mạnh lên. Còn vật liệu thuộc tính mộc cho hạt châu — cũng là trọng điểm ta phải nhớ.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s64"
+}

@@ -1,0 +1,53 @@
+{
+ "dai": 2.6,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "dong36"
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    3,
+    12
+   ],
+   "nhin": [
+    0,
+    3,
+    0
+   ],
+   "fov": 50
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0)"
+ },
+ "chu": [
+  {
+   "text": "TIÊN NGHỊCH",
+   "phu": "Tập 51: Ngọc giản hồn phách",
+   "kieu": "tieu-de",
+   "tu": 0.2,
+   "den": 2.4
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "trong",
+    0.2,
+    0.6
+   ],
+   [
+    "chuong",
+    0.3,
+    0.3,
+    2.5
+   ]
+  ],
+  "nhac": "im"
+ },
+ "ma": "s02"
+}

@@ -1,0 +1,67 @@
+{
+ "dai": 8.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "dong36",
+  "toi": -3
+ },
+ "nv": {
+  "dt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -2
+     ],
+     "huong": 0,
+     "tay": "sau",
+     "cao": 3.6
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dt",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dtt2",
+   "text": "La Sát — ta yêu cầu ngươi đẩy A Ngốc lên Kết Đan. Nó sẽ là lô đỉnh của ta. Còn thi khôi — ta mong sau khi vực ngoại mở, ngươi vào đó chọn giúp ta một cỗ. Đổi lại — ta sẽ đi Khô Mang tùng lâm một chuyến, giúp Tử đại nhân nuốt sư đệ Ngô Vũ.",
+   "at": 0.3,
+   "nv": "dt"
+  },
+  {
+   "vai": "ls",
+   "text": "Kiệt kiệt kiệt kiệt!",
+   "vong": true,
+   "to": 1.1,
+   "nv": "dt"
+  }
+ ],
+ "ma": "s40"
+}

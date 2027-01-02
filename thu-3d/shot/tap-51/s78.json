@@ -1,0 +1,147 @@
+{
+ "dai": 4.0,
+ "boicanh": "man-hoang",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "tn": {
+   "ma": "thanh-nien-ao-hoa",
+   "hd": [
+    {
+     "hd": "nga",
+     "vi": [
+      1.6,
+      1.4
+     ],
+     "huong": -100,
+     "day": 99
+    }
+   ]
+  },
+  "t0": {
+   "ma": "su-huynh-thien-dao",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      9,
+      0.6
+     ],
+     "den": [
+      5,
+      0.6
+     ],
+     "t0": 0,
+     "t1": 1.2
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      5,
+      0.6
+     ],
+     "huong": -100,
+     "tay": "buong",
+     "t0": 1.2
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  },
+  "t1": {
+   "ma": "su-ty-thien-dao",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      9.6,
+      1.6
+     ],
+     "den": [
+      5.6,
+      1.6
+     ],
+     "t0": 0,
+     "t1": 1.2
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      5.6,
+      1.6
+     ],
+     "huong": -100,
+     "tay": "buong",
+     "t0": 1.2
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  },
+  "t2": {
+   "ma": "trung-nien-mat-vang",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      8.6,
+      2.4
+     ],
+     "den": [
+      4.6,
+      2.4
+     ],
+     "t0": 0,
+     "t1": 1.2
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      4.6,
+      2.4
+     ],
+     "huong": -100,
+     "tay": "buong",
+     "t0": 1.2
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "t0",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "t0",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdm1",
+   "text": "Đuổi!",
+   "to": 1.1,
+   "at": 2.0,
+   "nv": "t0"
+  }
+ ],
+ "ma": "s78"
+}

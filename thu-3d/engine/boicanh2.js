@@ -813,12 +813,12 @@ BOICANH['hang-thi-am'] = (k, o) => {
     const lam = new THREE.PointLight(0x5080ff, 1.5, 9, 1.4); lam.position.set(0, 2.4, 0.5); s.add(lam);
     k.capNhat.push(t => { for (let i = 0; i < 40; i++) { const ph = (t * 0.15 + hash(i, 71)) % 1; const a = hash(i, 72) * 6.283, r = 1 + hash(i, 73) * 4.5; k.DUST.emit(V(Math.cos(a) * r, ph * 2.5, Math.sin(a) * r - 0.5), 0.6 + ph, [0.3, 0.38, 0.6], 0.15 * Math.sin(Math.PI * ph)); } });
   } else {
-    mesh(new THREE.CircleGeometry(12, 48), toon(0xffffff, datTex), s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
-    vomDa(13, 0.66, 6); nhuDa(12, 0.66, 34, 1.9); { const xa = new THREE.PointLight(0xffd8c0, 13, 24, 1.2); xa.position.set(-3, 6, 5); s.add(xa); }
-    const COT = [[2, -1, 3.2]].concat([0, 1, 2, 3].map(i => { const a = i / 4 * 6.283 + 0.5; return [2 + Math.cos(a) * 4.5, -1 + Math.sin(a) * 4.5, 2.6]; }));
+    const RV = kieu === 'dong36' ? 15 : 12; mesh(new THREE.CircleGeometry(RV, 48), toon(0xffffff, datTex), s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
+    vomDa(RV + 1, 0.66, 6); nhuDa(RV, 0.66, 34, 1.9); { const xa = new THREE.PointLight(0xffd8c0, 13, 24, 1.2); xa.position.set(-3, 6, 5); s.add(xa); }
+    const COT = kieu === 'dong36' ? [[0, 0, 0.01]].concat(Array.from({ length: 16 }, (_, i) => { const a = i / 16 * 6.283; return [Math.cos(a) * 10, Math.sin(a) * 10, 4.2]; })) : [[2, -1, 3.2]].concat([0, 1, 2, 3].map(i => { const a = i / 4 * 6.283 + 0.5; return [2 + Math.cos(a) * 4.5, -1 + Math.sin(a) * 4.5, 2.6]; })); // kieu 'dong36' (B80): 16 cột vòng r=10, bóng Dạ Tự Tại giữa không (0, 5, 0)
     const lua = []; COT.forEach(([x, z, h], i) => { const c = new THREE.Mesh(new THREE.CylinderGeometry(0.7, 0.85, h, 14), i ? da : da2); c.position.set(x, h / 2, z); c.castShadow = c.receiveShadow = true; s.add(c); for (const [y, r] of [[0.12, 1.0], [h - 0.1, 0.84], [h * 0.5, 0.82]]) { const v = new THREE.Mesh(new THREE.CylinderGeometry(r, r + 0.04, 0.16, 18), da2); v.position.set(x, y, z); s.add(v); } if (i === 0) return; const P = V(x, h + 1.1, z); ra.cau.push([+x.toFixed(2), +(h + 1.1).toFixed(2), +z.toFixed(2)]);
       const m = cauLam(P, 0.95, i * 2.7); const l = new THREE.PointLight(0x8aacff, 10, 13, 1.25); l.position.copy(P); s.add(l); lua.push([m, l, P]); });
-    const BONG = o.bong ? V(...o.bong) : V(2, 4.6, -1);
+    const BONG = o.bong ? V(...o.bong) : kieu === 'dong36' ? V(0, 5, 0) : V(2, 4.6, -1);
     k.capNhat.push(t => { const toi = o.toi != null ? clamp((t - o.toi) / 0.8, 0, 1) : 0; lua.forEach(([m, l, P], i) => { const nh = 1 + 0.08 * Math.sin(t * 7 + i); m.m.scale.setScalar(m.r * nh * (1 - 0.5 * toi)); m.m.quaternion.copy(k.camera.quaternion); m.uni.t.value = t; m.uni.m.value = 1 - 0.5 * toi; l.intensity = 10 * (1 - 0.7 * toi);
         for (let j = 0; j < 14; j++) { const ph = (t * 0.8 + j / 14 + i * 0.3) % 1; k.FX.emit(P.clone().add(V(Math.sin(j * 2.3 + t) * 0.4 * ph, 0.3 + ph * 0.9, Math.cos(j * 1.7 + t) * 0.4 * ph)), 0.12 * (1 - ph), [0.45, 0.7, 1], 0.6 * (1 - ph)); }
         if (toi > 0) for (let j = 0; j < 20; j++) { const u = ((j / 20) + t * 0.4) % 1; k.DUST.emit(P.clone().lerp(BONG, u), 0.35, [0.15, 0.4, 0.3], 0.35 * toi); } });

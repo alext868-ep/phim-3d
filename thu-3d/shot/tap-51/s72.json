@@ -1,0 +1,55 @@
+{
+ "dai": 7.0,
+ "boicanh": "man-hoang",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "tn": {
+   "ma": "thanh-nien-ao-hoa",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      1.4
+     ],
+     "huong": -100,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.8
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tn",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tn",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Đối phương cũng Trúc Cơ sơ kỳ như y — nhưng sau lưng y có ba sư huynh, một người Trúc Cơ trung kỳ. Bốn người không đi cùng những người khác của Thiên Đạo Môn, mà riêng hành động — định nhân dịp này giết người đoạt bảo. Lần tranh này, các môn phái phát rất nhiều pháp bảo cho đệ tử Trúc Cơ để tăng thực lực. Thấy đối phương một mình — y nổi lòng giết.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s72"
+}

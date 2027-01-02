@@ -1,0 +1,69 @@
+{
+ "dai": 6.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "duong"
+ },
+ "nv": {
+  "mn": {
+   "ma": "moc-nhung",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.8,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "bieucam": [
+    [
+     0.4,
+     {
+      "angry": 0.3
+     }
+    ],
+    [
+     3.0,
+     {
+      "happy": 0.3,
+      "angry": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "mn",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "mn",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Qua truyền âm lão tổ vừa gửi, Mộc Nhũng biết Vương Lâm không được ưa. Lại thêm trước đó lão tổ rời đi còn dặn riêng mấy đệ tử Trúc Cơ — cả lão — canh giữ các lối quanh đây; đủ thấy Vương Lâm thật ra chẳng khác gì tù nhân. Nhưng Mộc Nhũng tâm cơ thâm trầm — tất nhiên không để lộ ra lời.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s16"
+}

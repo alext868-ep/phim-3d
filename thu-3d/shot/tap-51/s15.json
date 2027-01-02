@@ -1,0 +1,98 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "duong"
+ },
+ "nv": {
+  "mn": {
+   "ma": "moc-nhung",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.8,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.8,
+      0
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.05,
+       1.2,
+       0.5
+      ],
+      "fingR": "palm"
+     },
+     "t0": 0.4
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      1.8,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "t0": 1.6
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "mn",
+    "bo": "dau",
+    "goc": -40,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "mn",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "va": [
+   [
+    0.6,
+    0.05
+   ],
+   [
+    0.9,
+    0.05
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "mn",
+   "text": "Sư tổ — lão tổ triệu tập đệ tử Trúc Cơ tới động ba mươi sáu. Tôi tới dẫn đường cho ngài.",
+   "to": 1.05,
+   "at": 1.8,
+   "nv": "mn"
+  }
+ ],
+ "ma": "s15"
+}

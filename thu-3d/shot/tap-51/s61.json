@@ -1,0 +1,89 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {
+  "trong": true
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7,
+      3.5
+     ],
+     "huong": -120,
+     "tay": "buong"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      7,
+      3.5
+     ],
+     "den": [
+      8.2,
+      4.4
+     ],
+     "t0": 2.6,
+     "t1": 5.0
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.6,
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Thi khôi nào đã nuốt xong chủ — đều có tu vi gần Trúc Cơ hậu kỳ. Nhìn hơn mười con quái trước mặt — Vương Lâm tê dại da đầu, cẩn thận lùi dần.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s61"
+}

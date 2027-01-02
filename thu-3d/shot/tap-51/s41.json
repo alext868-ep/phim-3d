@@ -1,0 +1,51 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {
+  "trong": true
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    8,
+    16
+   ],
+   "nhin": [
+    0,
+    1,
+    -6
+   ],
+   "fov": 62,
+   "den": {
+    "vi": [
+     0,
+     12,
+     24
+    ]
+   }
+  }
+ ],
+ "chu": [
+  {
+   "text": "Quyết Minh cốc",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 5.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Quyết Minh cốc — nằm ở phía nam Triệu quốc; trong cốc rất rộng, có cả mấy khu rừng, suối chảy. Là nơi diễn ra trận tranh tư cách vực ngoại trăm năm một lần — quanh năm sương mù bao phủ.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s41"
+}

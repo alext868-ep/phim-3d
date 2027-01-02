@@ -1,0 +1,173 @@
+{
+ "dai": 6.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "bang",
+  "dong": -3
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "vo-kiem",
+   "vi": [
+    0.75,
+    1.2,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    1.5708
+   ],
+   "co": 1.1
+  },
+  {
+   "loai": "phap-tran",
+   "vi": [
+    0.75,
+    1.2,
+    0
+   ],
+   "co": 0.32,
+   "mau": "lam",
+   "tu": -3,
+   "dung": [
+    1,
+    0
+   ],
+   "xoay": 0.3,
+   "sang": 0.35
+  },
+  {
+   "loai": "quang-do",
+   "vi": [
+    0.75,
+    1.2,
+    0
+   ],
+   "r": 0.35,
+   "tu": -3,
+   "mau": [
+    0.3,
+    0.55,
+    1.0
+   ]
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0.75,
+    1.2,
+    0
+   ],
+   "r": 0.3,
+   "cao": 0.5,
+   "n": 50,
+   "mau": "lam",
+   "tu": -3
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    0.75,
+    0.2,
+    0
+   ],
+   "cao": 0.6,
+   "n": 10,
+   "co": 0.4,
+   "a": 0.35,
+   "mau": [
+    0.9,
+    0.95,
+    1.0
+   ],
+   "tu": -3
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.1,
+       1.25,
+       0.45
+      ],
+      "fingR": "chi"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "mau": [
+    0.78,
+    0.86,
+    1.0
+   ],
+   "bieucam_co": {
+    "angry": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "chu": [
+  {
+   "text": "Hàn hoả",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 4.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Hàn hoả — là Vương Lâm mô phỏng đan hoả của tu sĩ Kết Đan mà tự thử. Không có ai để bàn bạc, nên cậu cực kỳ cẩn thận. Cậu đã suy tính rất lâu — cho rằng về lý, hàn hoả của mình hẳn tế luyện được vũ khí.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s05"
+}
