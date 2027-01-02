@@ -43,7 +43,7 @@ import { bangThoiGian, mauKhung, nangTran, chenMayDanh, laDanhThat } from './eng
 import { apAn, chongCuongThi, theoDoiGiu, kiemCuongThi, anQuyetFx, tuAnQuyet } from './engine/anquyet.js';
 import { tuNhanBang, hoaBang, thoiGianBang, dangBang, ganSongBang, songBang } from './engine/hoabang.js'; // hoá tượng băng + vỡ vụn (phim-canh-danh)
 import { linhLong, damHon, napLinhThu } from './engine/linhthu.js'; // thú triệu hồi năng lượng (phim-canh-danh)
-import { kiemDienXuat, giuMatMay } from './engine/dienxuat.js'; // diễn xuất tự động + kiểm đứng đơ/ trượt chân/ mắt (phim-dien-xuat)
+import { kiemDienXuat, giuMatMay, kiemMayXoay } from './engine/dienxuat.js'; // diễn xuất tự động + kiểm đứng đơ/ trượt chân/ mắt (phim-dien-xuat)
 
 const P = new URLSearchParams(location.search);
 const W = +(P.get('w') || 1920), H = +(P.get('h') || 1080), FPS = +(P.get('fps') || 24);
@@ -443,7 +443,8 @@ window.renderFrame = (frame) => {
   if (S.chi_gan !== false) { const C = k.camera.position, f = new THREE.Vector3(0, 0, -1).applyQuaternion(k.camera.quaternion), tg = Math.tan(k.camera.fov * Math.PI / 360) * Math.max(1, k.camera.aspect) * 1.2; let lui = 0;
     for (const nv of Object.values(NV)) { if (!nv.vrm.scene.visible) continue; nv.root.updateMatrixWorld(true); for (const b of ['leftHand', 'rightHand', 'leftLowerArm', 'rightLowerArm']) { const P = nv.B(b)?.getWorldPosition(new THREE.Vector3()); if (!P) continue; const v = P.sub(C), dz = v.dot(f); if (dz <= 0.02) continue; if (v.clone().addScaledVector(f, -dz).length() > dz * tg) continue; lui = Math.max(lui, 0.45 - v.length()); } }
     if (lui > 0) { k.camera.position.addScaledVector(f, -lui); k.camera.updateMatrixWorld(); if (!window._chiGan) { window._chiGan = 1; console.warn('KIEM ' + S.ma + ': tay/ cẳng tay sát máy → lùi máy ' + lui.toFixed(2) + ' m'); } } }
-  try { giuMatMay(NV, defs, k.camera, window._tuThe, datTuThe, S); } catch (e) { } // cận/ trung: người nhìn ra sau lưng máy → xoay mặt về máy, hết khung chỉ thấy gáy (phim-dien-xuat)
+  try { giuMatMay(NV, defs, k.camera, window._tuThe, datTuThe, S); } catch (e) { }
+  try { kiemMayXoay(k.camera, cam, S, tt); } catch (e) { } // máy quay > 90°/1 s trong một cú mà shot không ghi quay → lỗi nặng (đề xoay vòng) // cận/ trung: người nhìn ra sau lưng máy → xoay mặt về máy, hết khung chỉ thấy gáy (phim-dien-xuat)
   // chống tay che mặt (lỗi lặp nhiều nhất khi viết shot): bàn tay nằm trước mặt trên màn hình, gần máy hơn mặt → hạ tay xuống trước ngực/ sang bên
   if (S.chong_che !== false) { const TAYCO = new Set(['lau-mat', 'tay-cam', 'vuot-rau', 'gai-dau', 'tay-nai']);
     for (const [id, d] of Object.entries(defs)) { if (d.nen || d.che_mat) continue; const nv = NV[id], p = window._tuThe?.[id]; if (!nv || !p || !nv.vrm.scene.visible) continue;

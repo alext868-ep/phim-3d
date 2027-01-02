@@ -287,7 +287,7 @@ export function thanDX(nv, d, t, ctx, p, ex, o) {
       else { p.head[0] += R.dau[0] * giu * phan; p.head[1] += R.dau[1] * giu * phan * (hash(id.length, 2) < 0.5 ? 1 : -1); p.head[2] += R.dau[2] * giu * phan; addM(R.mat, giu * phan); if (loai === 'khinh' && A.dur > 2.5) { const k = seg(u, A.dur - 0.1, A.dur + 0.5) * (1 - seg(u, A.dur + 1.6, A.dur + 2.1)); p.head[1] += 0.35 * k; nv._dxCoY = k > 0.2; } }
       blinkAt(u - tre + 0.06); // chớp khi đảo mắt sang người nói
       // người nói ở sau lưng/ bên hông (> 60°): xoay người về phía họ (nhích hai chân), không chỉ vặn cổ — T52: quần chúng quay lưng người nói
-      if (dung && tuDo && d.xoay_nghe !== false && ctx.nv[L.nv] && p.pos && !d.theo_nv && !ctx.defs?.[L.nv]?.theo_nv && Math.hypot(ctx.nv[L.nv].root.position.x - p.pos.x, ctx.nv[L.nv].root.position.z - p.pos.z) > 0.6 * (nv.root.scale.x || 1)) { /* người nói ngồi trên vai/ bám người nghe (theo_nv): xoay theo nhau thành vòng lặp quay tít (T46 Ngô Vũ trên vai A Mộc). 03/01 phim-my-thuat: khôi phục chặn của a4069a4 (e40a3e9 ghi đè mất) — giới hạn tốc độ chỉ biến vòng lặp thành quay đều 240°/s, phải cắt vòng lặp */ const sp = ctx.nv[L.nv].root.position; let lech = Math.atan2(sp.x - p.pos.x, sp.z - p.pos.z) - p.heading; lech = Math.atan2(Math.sin(lech), Math.cos(lech));
+      if (dung && tuDo && d.xoay_nghe !== false && ctx.nv[L.nv] && p.pos) { const sp = ctx.nv[L.nv].root.position; let lech = Math.atan2(sp.x - p.pos.x, sp.z - p.pos.z) - p.heading; lech = Math.atan2(Math.sin(lech), Math.cos(lech));
         if (Math.abs(lech) > 1.05) { const kx = seg(u, tre + 0.1, tre + 0.1 + Math.max(0.7 / hs.toc, (Math.abs(lech) - 0.7) / Math.PI * 1.5)) * (1 - seg(u, A.dur + 1.4, A.dur + 2.2)); p.heading += (Math.abs(lech) - 0.7) * Math.sign(lech) * kx;
           const b1 = xung(u - tre - 0.1, 0.35), b2 = xung(u - tre - 0.42, 0.35); if (p.footR?.isVector3) p.footR = p.footR.clone().add(V(0, 0.04 * b1, 0)); if (p.footL?.isVector3) p.footL = p.footL.clone().add(V(0, 0.04 * b2, 0)); } }
       // gật đệm theo nhịp nhấn người nói (trễ 0,35 s)
@@ -406,3 +406,14 @@ export function matLiec(nv, d, t, ctx, tgt) {
   return k > 0 ? tgt.clone().lerp(S, k) : tgt;
 }
 function giaTriNhin(l, t) { if (!Array.isArray(l) || !Array.isArray(l[0])) return l; let v = null; for (const [tt, x] of l) if (tt <= t) v = x; return v; }
+
+// ---------- KIỂM MÁY XOAY (đề xoay vòng 03/01/2027): trong cùng một cú (không cắt), hướng máy đổi > 90° trong 1 s mà mốc không phải quay vòng/ đường bay/ có `den.goc` ⇒ LỖI NẶNG ----------
+const KM = { q: [], dir: null, cam: -1, bao: new Set() };
+export function kiemMayXoay(camera, cam, S, tt) {
+  if (S.kiem_may === false) return; const m = Array.isArray(S.may) ? S.may[cam] : null; const coY = m && (m.kieu === 'quay-vong' || m.kieu === 'duong' || m.duong || m.den?.goc != null || m.xoay_may);
+  const f = new THREE.Vector3(0, 0, -1).applyQuaternion(camera.quaternion);
+  if (cam !== KM.cam || !KM.dir) { KM.q.length = 0; KM.cam = cam; KM.dir = f; return; }
+  const a = KM.dir.angleTo(f); KM.dir = f; KM.q.push([tt, a]); while (KM.q.length && tt - KM.q[0][0] > 1) KM.q.shift();
+  const tong = KM.q.reduce((s, x) => s + x[1], 0); const lim = coY ? Math.PI : Math.PI / 2;
+  if (tong > lim && !KM.bao.has(cam)) { KM.bao.add(cam); const msg = 'KIEM ' + (S.ma || '') + ': MÁY XOAY mốc ' + cam + ' quay ' + (tong * 57.3).toFixed(0) + '° trong 1 s (t≈' + tt.toFixed(1) + (coY ? ', kể cả quay vòng' : ', mốc không ghi quay') + ') — LỖI NẶNG, không upload'; console.warn(msg); (window._kiemDX ||= []).push(msg); (window._loiNang ||= []).push('may ' + cam); }
+}
