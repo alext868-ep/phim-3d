@@ -266,3 +266,9 @@ Tài liệu: `.claude/skills/phim-3d/tu-the.md` §6, `vrm.md` §4, `thu-3d/de-xu
    - ĐÃ LOẠI: XR Animator/ SystemAnimator (CC BY-NC-SA).
    - Việc này thử sau khi mục 1 chạy ổn; báo kết quả vào `xuat/NGHIEN-CUU.md`.
 3. **Render thử đề xuất** (nháp 480p): N8AO (che khuất môi trường) và nhịp anime `nhip: 2` — chỉ khi phim-my-thuat đã tích hợp vào engine; so bản có/ không rồi chấm tiêu chí #1, #4.
+
+## Cầm nắm (phim-my-thuat 02/01/2027) — LÀM TRƯỚC khi render lại các tập
+1. `git pull`, rồi trong `thu-3d/`: `node dung_tap.mjs mau-chuan --w 854 --h 480 --chi m05` (shot mẫu cầm nắm: bữa cơm — mẹ gắp vào bát con, cha hút tẩu).
+2. Tự soát nháp m05 theo `xuat/LOI-CAM-NAM.md` (mục "Cách soát": đồ nằm trong tay, ngón ôm, hướng đúng, không xuyên, hai tay chạm vật). Chưa đạt → ghi vào LOI-CAM-NAM.md cho máy chủ sửa, KHÔNG render tập.
+3. Đạt → RENDER LẠI VÌ CẦM NẮM theo danh sách trong `xuat/TIEN-DO.md` (nháp 480p → soát → bản nét), kể cả tập 1–24 đã có bản nét; thay bản trên Releases.
+4. Khi render, nhật ký `kiem/tap-NN.txt` có `KIEM cầm nắm: …` (đạo cụ chưa có điểm cầm/ lẫn vào thân) → commit kèm để máy chủ thêm điểm cầm.
