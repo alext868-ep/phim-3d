@@ -138,8 +138,8 @@ Bên sông: VL quay mặt về sông (**phải**), Trương Cuồng hiện **sau
 - DẪN: "Một năm. Hai năm. Thoắt cái — hai năm nữa trôi qua. Cậu đã bế quan ở hậu sơn **bốn năm** — chỉ ra ngoài một lần để lấy nước sông."
 
 #### S19-28 · 4.6s · TOÀN mộng cảnh · MÁY: YÊN
-- Diễn: VL 20t ngồi thiền giữa biển vật phát sáng; chữ nổi: "**4 năm ngoài · 25 năm trong mộng · tổng cộng ~28 năm tu luyện**".
-- DẪN: "Bốn năm bên ngoài — hai mươi lăm năm trong mộng cảnh. Cộng cả trước đó, cậu thực ra đã tu luyện **hai mươi bảy, hai mươi tám năm**. Vẫn dừng ở tầng ba — nhưng linh khí trong người **chưa từng ngừng tăng**."
+- Diễn: VL 20t ngồi thiền giữa biển vật phát sáng; chữ nổi: "**4 năm ngoài · 25 năm trong mộng · tổng cộng ~27 năm tu luyện**".
+- DẪN: "Bốn năm bên ngoài — hai mươi lăm năm trong mộng cảnh. Cộng cả trước đó, cậu thực ra đã tu luyện **hai mươi bảy năm**. Vẫn dừng ở tầng ba — nhưng linh khí trong người **chưa từng ngừng tăng**."
 
 ## ĐOẠN F — XUẤT QUAN
 
@@ -270,3 +270,4 @@ Bên sông: VL quay mặt về sông (**phải**), Trương Cuồng hiện **sau
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự.
 - Đối chiếu bản dịch Việt (02/01/2027): khớp, không thêm; sửa xưng hô S19-49, S19-53 (Tôn tự xưng "vi sư", "danh dự của vi sư"). Bản Việt chương 38 KHÔNG có cảnh VL dùng dẫn lực làm sập hàng trăm cửa đá lúc rời hậu sơn (S19-37…40) — giữ theo bản Khởi Điểm, không cắt.
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-037…038.md): lật theo bản Việt "hai mươi bảy năm" tu luyện (S19-28, trước: 27–28). Giữ (chỉ Khởi Điểm, không mâu thuẫn): "đại đạo vô tình" (S19-08 — bản Việt chương 41 cũng dùng), ý "hay ta đã vượt tầng ba?" (S19-32), cửa đá sập (S19-37…40), Tôn dặn chọn kiếm "cho oai" (S19-54/56 — bản Việt chương 39 xác nhận lệ "phi kiếm làm mặt tiền" của mạch Tôn).

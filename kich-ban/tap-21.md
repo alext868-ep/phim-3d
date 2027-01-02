@@ -254,3 +254,4 @@ Quảng trường: Hằng Nhạc **trái**, khách **phải**; con rết nằm *
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự.
 - Đối chiếu bản dịch Việt (02/01/2027): tình tiết khớp, không thêm shot; sửa xưng hô Chu sư tỷ tự xưng "ta" (không "muội") ở S21-12/14/16/18/20/22/35 và Mạch, VL tự xưng "đệ" với sư tỷ ở S21-13/19.
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-041…042.md): khớp, không sửa. Giữ "toạ tử quan" (S21-06; bản Việt "ngồi lên lưng cọp" dịch nhầm), "mười trượng" (bản Việt "hơn mười mét").

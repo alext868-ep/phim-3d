@@ -11,7 +11,7 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 - **Người áo tím (110–170s) — khối căng thẳng:** **Trương Cuồng** bước tới không dùng đan, cả hội khúm núm; khí tức **nguy hiểm** nhất VL từng thấy; "có 200 giọt?"; ném ngọc giản khẩu quyết **4–9**; VL đặt hai bình xuống đất không lại gần; Trương Cuồng **dẫn lực cách không** thu bình; câu nói độc: "**ai có thứ nước này thì tới hậu sơn tìm ta**"; VL cảm **ánh mắt như kim đâm sau lưng**.
 - **Tẩu thoát (170–205s) — khối hành động:** tan hội — VL **dán mấy chục tờ phù vào chân**, **vút đi như mũi tên** (ánh trắng chồng chất); VH làm theo; mấy bóng đen định đuổi không kịp; VL trốn phòng trống chờ đan hết.
 - **Tập huấn (205–275s):** luyện xong **ẩn nặc thuật**; cả phái chuẩn bị tỉ thí (song nguyệt hoàn); xin Tôn không dự — bị mỉa; xin xuống núi — bị từ chối: **tập huấn 4 năm**, giao lưu Huyền Đạo Tông; kết quả tỉ thí: Trương sư huynh nhất, Vương Trác tân nhân vương; **chuông năm tiếng**.
-- **Kết (275–285s):** Tôn đạp tung cửa, xách VL bay tới đại điện, ném xuống đất; mấy chục ánh mắt dồn vào VL. "Tập sau: Hậu sơn".
+- **Kết (275–285s):** Tôn đạp tung cửa, xách VL bay tới đại điện, ném xuống đất; hơn mười ánh mắt dồn vào VL. "Tập sau: Hậu sơn".
 
 ## Ánh sáng
 bãi giao dịch đêm tuyết, ma trơi xanh (tiếp Tập 16) → khi TC xuất hiện: **ma trơi rung, chao lệch về phía TC** (linh áp — nguồn sáng kể chuyện) → tẩu thoát: **ánh trắng từ chân VL** chiếu loang loáng lên tuyết, rừng → phòng trống tối, rạng sáng xám, sương đen tan dần → ngày: vườn Tôn, sân tỉ thí cờ đỏ, phòng tạp vụ → đại điện: ánh sáng trời qua cửa cao, tượng tiên hiền đổ bóng dài.
@@ -269,11 +269,12 @@ Bãi giao dịch: vòng bóng đen **giữa**, VL mép **trái**; TC tới từ 
 - Bối cảnh: B47 ngoài — bậc đá cao, cửa điện lớn mở.
 - Diễn: mây đáp — TON **ném VL xuống đất** (VL lăn một vòng, tay đập đá — VA); TON cúi xuống, **mắt loé sát khí**, rít qua kẽ răng.
 - TON: "Theo ta vào. Còn dám làm ta mất mặt nữa — ta **chịu chưởng môn phạt** cũng phải **một chưởng đập chết ngươi**!"
+- DẪN: "Tôn Đại Trụ đã chán ghét tên đệ tử này tới cực điểm — quyết tìm dịp đuổi cậu khỏi sư môn."
 - NGHĨ VL (xoa tay): "Nếu không phải tầng hai… cú này đã gãy tay." (nén giận) "Đệ tử tuân lệnh."
 
 #### S17-58 · 5.6s · TOÀN đại điện · MÁY: đẩy vào 8% theo VL — kết tập
-- Bối cảnh: B47 trong — điện mênh mông, **mấy chục pho tượng tiên hiền khổng lồ** hai bên đổ bóng dài; cuối điện mười mấy lão giả ngồi hai dãy, giữa là một người áo lam.
-- Diễn: TON chỉnh áo bước vào; VL hít sâu theo sau → **mấy chục ánh mắt** (hàng đệ tử đứng hai bên) **đồng loạt dồn vào VL** (các đầu quay lệch pha) → VL **cúi đầu**.
+- Bối cảnh: B47 trong — điện mênh mông, **hơn mười pho tượng tiên hiền khổng lồ** hai bên đổ bóng dài; cuối điện mười mấy lão giả ngồi hai dãy, giữa là một người áo lam.
+- Diễn: TON chỉnh áo bước vào; VL hít sâu theo sau → **hơn mười ánh mắt** (hàng đệ tử đứng hai bên) **đồng loạt dồn vào VL** (các đầu quay lệch pha) → VL **cúi đầu**.
 - NGHĨ VL: "…ngạt thở."
 - ÂT: tiếng bước chân vang trong điện rộng → trống một tiếng. Chữ: "Tập sau: **Hậu sơn**".
 
@@ -285,3 +286,4 @@ Bãi giao dịch: vòng bóng đen **giữa**, VL mép **trái**; TC tới từ 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự. Bổ sung S17-41b: đại tái ký danh mười năm một lần — bước ngoặt đời của ký danh; không liên quan VL.
 - Đối chiếu bản dịch Việt (02/01/2027): khớp, không thêm shot; sửa thoại S17-12 (tách câu "Chỉ tầng bốn?" ra dòng thoại riêng), S17-30 (tách "Tan hội." khỏi Diễn), S17-43 ("mấy hôm tới" → "ngày mai"), S17-46 ("qua Tết mới về" → "đợi vài năm rồi mới về"); khai mã BD2, BD3. Giữ khác biệt nhỏ: bản Việt ghi VL về lúc trời tối (kịch bản: rạng sáng), "hơn mười tờ phù" rồi "mấy chục tờ", "hơn mười pho tượng/ánh mắt" (kịch bản: mấy chục).
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-033…034.md — truyenhoan = metruyenchu, Khởi Điểm tham khảo): lật theo bản Việt "hơn mười pho tượng/ ánh mắt" (S17-58, Mạch; trước: mấy chục); thêm DẪN S17-57 (Tôn chán ghét VL tột cùng, quyết tìm dịp đuổi khỏi sư môn). Giữ: rạng sáng mới về (bản Việt "trời dần tối" trái logic — hội họp ban đêm), chuông năm tiếng và các đệ tử khác cũng dán phù bỏ chạy (chỉ Khởi Điểm, không mâu thuẫn).

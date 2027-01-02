@@ -8,7 +8,7 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 ## Mạch
 - **Mở (0–12s):** nhắc: Tôn xách VL tới đại điện. → tiêu đề.
 - **Đại điện (12–80s):** hơn 40 nội môn (đen, trắng, đỏ — không tím); chưởng môn áo lam; Tôn khúm núm; **lão mặt đỏ mỉa** "thầy nào trò nấy"; Tôn mặt đỏ trắng; chưởng môn: tập huấn, **một vạn Đoạt Linh Đan**, mong có **áo tím**; **màn sáng trắng: "Khai! — Khứ!"** (khối tiên pháp lớn).
-- **Hậu sơn (80–150s):** thung lũng trọc, **vách đá tổ ong**; Vương Trác cười khinh; **Trương Cuồng bay ra từ vách** — giới thiệu hậu sơn (các lão tổ Nguyên Anh bày), 50 bình đan; VL bước lên — Trương Cuồng dò hỏi "chưa tới tầng một?"; "ta đưa ngươi một đoạn" — lực đẩy đưa VL lên cửa hang; VL mặt sầm.
+- **Hậu sơn (80–150s):** thung lũng trọc, **vách đá tổ ong**; Vương Trác cười khinh; **Trương Cuồng bay ra từ vách** — giới thiệu hậu sơn (các lão tổ Nguyên Anh bày), 50 bình đan (mỗi bình 100 viên); VL bước lên — Trương Cuồng dò hỏi "chưa tới tầng một?"; "ta đưa ngươi một đoạn" — lực đẩy đưa VL lên cửa hang; VL mặt sầm.
 - **Hang đá (150–185s):** giường đá, **kéo tay nắm — phiến đá ầm ầm hạ xuống bịt cửa**; hài lòng; thiếu nước — có tuyết thuỷ + tiếng sông.
 - **Hai năm = 13 năm (185–235s) — montage tu luyện:** tầng ba; **bình cảnh tầng bốn — một sức mạnh kỳ lạ chặn lại**; tầng ba **không có giới hạn**; hồ lô sương cuối — không dám đụng.
 - **Ra ngoài (235–285s):** kéo cửa, nắng chói; ẩn tu vi xuống tầng một; **bay xuống bằng dẫn lực** (đã lô hoả thuần thanh); Vương Trác + Tôn Hạo mỉa, ném bình bắt lấy nước; VL thần thức nhìn thấu — **linh lực Tôn Hạo tầng bốn còn yếu hơn mình**; Trương sư huynh quát "đủ rồi!"; VL hỏi (lệch một tầng): "tầng một tới đỉnh sao không đột phá được?"
@@ -25,7 +25,7 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 ## ĐOẠN A — MỞ
 
 #### S18-01 · 3.0s · TOÀN · MÁY: YÊN
-- Hình Tập 17 S17-57/58 (Tôn ném VL, đại điện mấy chục ánh mắt). Chữ "**Tập trước**".
+- Hình Tập 17 S17-57/58 (Tôn ném VL, đại điện hơn mười ánh mắt). Chữ "**Tập trước**".
 - DẪN: "Vương Lâm đổi được khẩu quyết tới tầng chín. Tôn Đại Trụ không cho cậu xuống núi — mà bắt đi tập huấn bốn năm, chuẩn bị giao lưu với Huyền Đạo Tông."
 
 #### S18-02 · 2.6s · đen → chữ
@@ -67,7 +67,7 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 - Đệ tử (đồng thanh): "Đệ tử xin nhớ!"
 
 #### S18-11 · 4.6s · TCN CM · MÁY: YÊN
-- CM: "Ta mong bốn năm sau, trong các ngươi sẽ có người **khoác áo tím**. Áo tím — là **hạch tâm đệ tử** của Hằng Nhạc, xa hơn nội môn nhiều. Lợi hại thế nào — các ngươi tự ngẫm."
+- CM: "Ta mong bốn năm sau, trong các ngươi sẽ có người **khoác áo tím**. Áo tím — là **đệ tử nòng cốt (hạch tâm)** của Hằng Nhạc, xa hơn nội môn nhiều. Lợi hại thế nào — các ngươi tự ngẫm."
 - Diễn người nghe: hàng đệ tử **ưỡn thẳng lưng**, mắt sáng lên (VT sáng nhất).
 
 #### S18-12 · 4.4s · TOÀN đại điện · MÁY: YÊN — KHỐI TIÊN PHÁP (CHẬM 1.0–3.6s)
@@ -102,7 +102,7 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
 #### S18-19 · 6.0s · TCN TC · MÁY: YÊN
 - Diễn: TC quét mắt lạnh qua mọi người.
-- TC: "Các sư đệ — đây là **hậu sơn** của Hằng Nhạc. Gọi là hậu sơn nhưng không thật nằm sau núi Hằng Nhạc — mà là nơi **mấy vị lão tổ Nguyên Anh năm trăm năm trước hợp sức bày ra**, dành riêng cho nội môn tu luyện. Linh khí hơn bên ngoài xa. Đã tới thì tranh thủ từng khắc — kẻ nào lơ là, **đừng trách sư huynh ném ra khỏi hậu sơn**!"
+- TC: "Các sư đệ — đây là **hậu sơn** của Hằng Nhạc. Gọi là hậu sơn nhưng không thật nằm sau núi Hằng Nhạc — mà là nơi **các vị thuỷ tổ từ ngàn năm trước tập hợp các tiền bối Nguyên Anh mở ra**, dành riêng cho nội môn tu luyện. Linh khí hơn bên ngoài xa. Đã tới thì tranh thủ từng khắc — kẻ nào lơ là, **đừng trách sư huynh ném ra khỏi hậu sơn**!"
 
 #### S18-20 · 3.6s · CẬN VL · MÁY: YÊN
 - Diễn: VL **hơi cúi đầu**, mắt lạnh.
@@ -113,7 +113,7 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
 #### S18-22 · 3.4s · ĐT bình đan · MÁY: YÊN
 - Diễn: TC **vung tay phải** → trên đất **hiện ra năm mươi bình sứ trắng sữa** xếp hàng (pop ra lần lượt như nở).
-- TC: "Đây là Đoạt Linh Đan — **mỗi bình năm mươi viên, mỗi năm phát một lần**."
+- TC: "Đây là Đoạt Linh Đan — **mỗi bình một trăm viên, mỗi năm phát một lần**."
 
 #### S18-23 · 3.4s · TOÀN · MÁY: YÊN
 - Diễn: đệ tử lần lượt bước lên, **lặng lẽ cầm một bình**, rồi **bay lên** các cửa hang (mỗi người một vệt sáng nhỏ).
@@ -259,3 +259,4 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự.
 - Đối chiếu bản dịch Việt (02/01/2027): khớp, không thêm. Giữ khác biệt nhỏ: bản Việt ghi mỗi bình 100 viên Đoạt Linh Đan (kịch bản 50), hậu sơn do các lão tổ mở từ "ngàn năm trước" (kịch bản năm trăm năm); ý "linh lực Tôn Hạo yếu hơn VL" (S18-47) và câu VT ở S18-56 không có ở bản Việt chương 36 — giữ theo bản Khởi Điểm.
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-035…036.md): lật theo bản Việt — hậu sơn do các thuỷ tổ **ngàn năm trước** tập hợp tiền bối Nguyên Anh mở ra (S18-19), **mỗi bình 100 viên** Đoạt Linh Đan (S18-22, Mạch), "đệ tử nòng cốt (hạch tâm)" (S18-11), S18-01 "hơn mười ánh mắt". Giữ các ý chỉ Khởi Điểm có, không mâu thuẫn: Tôn mặt đỏ trắng ngồi xuống (S18-08), VL ngờ mình nhìn thấu người cao hơn + Tôn Hạo linh lực yếu hơn (S18-47), ra sông lấy nước (S18-49), câu VT cuối tập (S18-56).
