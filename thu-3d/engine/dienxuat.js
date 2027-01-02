@@ -190,7 +190,18 @@ export function thanDX(nv, d, t, ctx, p, ex, o) {
   if ((dung || di) && tuDo) { if (hs.cam) { p.head[0] += hs.cam; p.chest[0] -= 0.02; } if (hs.khom) { p.spine[0] += hs.khom; p.head[0] -= hs.khom * 0.6; } }
   if (hs.nen) addM(hs.nen, 1);
   // tay nghe theo tính cách (chỉ khi tay đang buông, đứng yên, không cầm đồ)
-  const rR = tayRanh(nv, d, p, 'R', cur), rL = tayRanh(nv, d, p, 'L', cur);
+  // ĐỔI THẾ TAY THEO NHỊP HỘI THOẠI (K5 KINH-NGHIEM-TAP-52: > 3 câu liền phải đổi tư thế): tay buông (người viết không chọn) → cứ mỗi 2 câu trong shot chọn lại thế nghỉ theo tính cách, chuyển 0,7 s + nhích chân
+  let curT = cur; if (dung && tuDo && (!cur.tay || cur.tay === 'buong') && d.doi_the !== false && o.TAY && tayRanh(nv, d, p, 'R', cur) && tayRanh(nv, d, p, 'L', cur)) {
+    const ds2 = THE[hs.loai] || THE.thuong; const lines = (ctx.thoai || []).filter(l => !l.nghi).map(l => l.at).sort((x, y) => x - y); const tre = 0.5 * hash(id.length * 11 + (nv.ma || '').length, 71);
+    const moc = []; for (let i = 1; i < lines.length; i += 2) moc.push(lines[i] + tre - 0.2); for (let x = 7 + 2 * tre; x < T + 0.1; x += 7) if (!moc.some(m => Math.abs(m - x) < 2.5)) moc.push(x); moc.sort((x, y) => x - y); // mốc đổi thế: mỗi 2 câu, hoặc mỗi ~7 s nếu lâu không có câu mới
+    const kh = moc.filter(m => m <= T).length; const chon = k => k <= 0 ? (hs.tay_nghe || ds2[0]) : ds2[Math.floor(hash(id.length * 7 + k, 73 + (nv.ma || '').length) * ds2.length)];
+    const moi = chon(kh), cu = chon(kh - 1); const tS = kh > 0 ? moc[kh - 1] : -9; const k = kh > 0 && moi !== cu ? seg(T, tS, tS + 0.7) : 1;
+    const ap = (ten, w) => { if (!ten || ten === 'buong' || !o.TAY[ten] || w <= 0) return; const q = o.TAY[ten](t); for (const key of Object.keys(q)) { const x = p[key], y = q[key]; p[key] = y?.isVector3 && x?.isVector3 ? x.clone().lerp(y, w) : (w > 0.5 ? y : x); } };
+    if (k < 1) { const h0 = { ...p }; ap(cu, 1); const pa = { handL: p.handL, handR: p.handR }; Object.assign(p, { handL: h0.handL, handR: h0.handR, elbowL: h0.elbowL, elbowR: h0.elbowR }); ap(moi, 1); p.handL = pa.handL.clone().lerp(p.handL, k); p.handR = pa.handR.clone().lerp(p.handR, k);
+      const bk = xung(T - tS - 0.1, 0.45); if (p.footL?.isVector3) p.footL = p.footL.clone().add(V(0, 0.035 * bk, 0.02 * bk)); }
+    else ap(moi, 1);
+    if (k >= 1 ? moi && moi !== 'buong' : true) { p.dangNoi = 1; curT = { ...cur, tay: k < 0.5 ? cu : moi }; } }
+  const rR = tayRanh(nv, d, p, 'R', curT), rL = tayRanh(nv, d, p, 'L', curT);
   const L0 = cauCua(ctx, id, T); let noiK = 0;
   if (L0) { // ======== NGƯỜI NÓI ========
     const A = phanTich(L0, fps), u = T - L0.at, th = THAN[A.cam] || THAN.thuong, nang = hs.nang * th[2];
@@ -218,7 +229,7 @@ export function thanDX(nv, d, t, ctx, p, ex, o) {
     // cử chỉ tay theo cụm câu (không cử chỉ khi độc thoại nội tâm)
     if (!L0.nghi && (dung || ngoi) && (rR || rL)) cuChi(p, A, u, nang, hs, rR, rL, ngoi, o.TAY);
     // TAY KHOÁ (chắp/ bão quyền/ khoanh/ hai tay trước bụng): cả cụm tay nhấn theo âm nhấn + nhấc nhẹ theo cụm câu → không đứng im suốt câu dài
-    if (!L0.nghi && !rR && !rL && (dung || ngoi) && KHOA.has(cur.tay || '') && p.handR && p.handL && !p.handR.isWorld && !p.handL.isWorld) {
+    if (!L0.nghi && !rR && !rL && (dung || ngoi) && KHOA.has(curT.tay || '') && p.handR && p.handL && !p.handR.isWorld && !p.handL.isWorld) {
       let b2 = 0; for (const [tb, e] of A.nhan) b2 = Math.max(b2, nay((u - tb + 0.06) * hs.toc, 0.07, 0.25) * e);
       let c2 = 0; A.cum.forEach(([a0, b0], j) => { if (hash(A.seed + j, 61) < 0.5) c2 = Math.max(c2, seg(u, a0 - 0.2, a0 + 0.2) * (1 - seg(u, b0, b0 + 0.4))); });
       const dyk = (-0.03 * b2 + 0.035 * c2) * Math.min(1, hs.nang + 0.3) * noiK; const dzk = (0.012 * b2 + 0.03 * c2) * noiK;
@@ -245,6 +256,10 @@ export function thanDX(nv, d, t, ctx, p, ex, o) {
       else if (R.kieu === 'quay') { const k = seg(u, A.dur - 0.2, A.dur + 0.4) * (1 - seg(u, A.dur + 1.8, A.dur + 2.2)); p.head[1] += 0.45 * k * (hash(id.length, 2) < 0.5 ? 1 : -1); p.neck[1] += 0.15 * k; addM(R.mat, Math.max(k, giu)); nv._dxCoY = k > 0.2; }
       else { p.head[0] += R.dau[0] * giu * phan; p.head[1] += R.dau[1] * giu * phan * (hash(id.length, 2) < 0.5 ? 1 : -1); p.head[2] += R.dau[2] * giu * phan; addM(R.mat, giu * phan); if (loai === 'khinh' && A.dur > 2.5) { const k = seg(u, A.dur - 0.1, A.dur + 0.5) * (1 - seg(u, A.dur + 1.6, A.dur + 2.1)); p.head[1] += 0.35 * k; nv._dxCoY = k > 0.2; } }
       blinkAt(u - tre + 0.06); // chớp khi đảo mắt sang người nói
+      // người nói ở sau lưng/ bên hông (> 60°): xoay người về phía họ (nhích hai chân), không chỉ vặn cổ — T52: quần chúng quay lưng người nói
+      if (dung && tuDo && d.xoay_nghe !== false && ctx.nv[L.nv] && p.pos) { const sp = ctx.nv[L.nv].root.position; let lech = Math.atan2(sp.x - p.pos.x, sp.z - p.pos.z) - p.heading; lech = Math.atan2(Math.sin(lech), Math.cos(lech));
+        if (Math.abs(lech) > 1.05) { const kx = seg(u, tre + 0.1, tre + 0.8 / hs.toc) * (1 - seg(u, A.dur + 1.4, A.dur + 2.2)); p.heading += (Math.abs(lech) - 0.7) * Math.sign(lech) * kx;
+          const b1 = xung(u - tre - 0.1, 0.35), b2 = xung(u - tre - 0.42, 0.35); if (p.footR?.isVector3) p.footR = p.footR.clone().add(V(0, 0.04 * b1, 0)); if (p.footL?.isVector3) p.footL = p.footL.clone().add(V(0, 0.04 * b2, 0)); } }
       // gật đệm theo nhịp nhấn người nói (trễ 0,35 s)
       if (!['giat', 'quay', 'khinh'].includes(loai)) for (let i = 0; i < A.nhan.length; i++) { if (hash(i * 7 + A.seed + id.length, 17) > hs.gat) continue; p.head[0] += 0.045 * phan * xung((u - A.nhan[i][0] - 0.35) * hs.toc, 0.4); }
       // đổi trọng tâm một lần mỗi câu nghe (nhích hông) — hết "tượng"
@@ -253,11 +268,11 @@ export function thanDX(nv, d, t, ctx, p, ex, o) {
       const toi = (ctx.thoai || []).find(x => x.nv === id && x.at > T && x.at - T < 0.5); if (toi) { const k = xung(T - toi.at + 0.5, 0.5); p.chest[0] -= 0.02 * k; mat.aa = Math.max(mat.aa || 0, 0.06 * k); }
     }
     // nhịp sống khi nghe/ im lặng: đầu trôi chậm, thân lắc rất nhẹ (chu kỳ riêng mỗi người) — hết "tượng" giữa hai phản ứng
-    { const f = 1 / Math.max(0.85, hs.toc), ph = 7 * hash(id.length * 3 + (nv.ma || '').length, 29); p.head[0] += 0.022 * Math.sin(T * 0.83 / f + ph); p.head[1] += 0.045 * Math.sin(T * 0.51 / f + ph * 1.7); p.head[2] += 0.018 * Math.sin(T * 0.37 / f + ph * 0.6); p.spine[2] = (p.spine[2] || 0) + 0.012 * Math.sin(T * 0.29 + ph); }
+    { const f = 1 / Math.max(0.85, hs.toc), ph = 7 * hash(id.length * 3 + (nv.ma || '').length, 29); p.head[0] += 0.022 * Math.sin(T * 0.83 / f + ph) + 0.016 * Math.sin(T * 1.9 + ph * 2.3); p.head[1] += 0.05 * Math.sin(T * 0.68 / f + ph * 1.7); p.head[2] += 0.018 * Math.sin(T * 0.37 / f + ph * 0.6); p.spine[2] = (p.spine[2] || 0) + 0.012 * Math.sin(T * 0.29 + ph); }
     // lóng ngóng (đệ tử nhỏ): nhích chân, tay táy máy
     if (hs.loay && dung && tuDo) { const x = T + 2 * hash(id.length, 31); p.hipX = (p.hipX || 0) + 0.012 * Math.sin(x * 1.3); if (rR && p.handR && !p.handR.isWorld) p.handR = p.handR.clone().add(V(0.02 * Math.sin(x * 2.1), 0.015 * Math.sin(x * 1.7), 0.02 * Math.sin(x * 2.9))); if (rL && p.handL && !p.handL.isWorld) p.handL = p.handL.clone().add(V(0.015 * Math.sin(x * 1.9 + 1), 0, 0.015 * Math.sin(x * 2.3))); }
     // tay khi nghe theo tính cách (kiêu: chắp sau lưng; lão: một tay sau lưng) — chỉ thay tay buông
-    if (hs.tay_nghe && dung && tuDo && (!cur.tay || cur.tay === 'buong') && o.TAY?.[hs.tay_nghe] && rR && rL) { const q = o.TAY[hs.tay_nghe](t); const k = sm(clamp((T - (cur.t0 ?? 0)) / 0.6)); for (const key of Object.keys(q)) { const a = p[key], b = q[key]; p[key] = b?.isVector3 && a?.isVector3 ? a.clone().lerp(b, k) : (k > 0.5 ? b : a); } }
+    if (false && hs.tay_nghe && dung && tuDo && (!cur.tay || cur.tay === 'buong') && o.TAY?.[hs.tay_nghe] && rR && rL) { /* đã gộp vào ĐỔI THẾ TAY */ const q = o.TAY[hs.tay_nghe](t); const k = sm(clamp((T - (cur.t0 ?? 0)) / 0.6)); for (const key of Object.keys(q)) { const a = p[key], b = q[key]; p[key] = b?.isVector3 && a?.isVector3 ? a.clone().lerp(b, k) : (k > 0.5 ? b : a); } }
     chop = Math.max(chop, chopNen(T, id, hs, chuKy));
   }
   // trộn mặt: biểu cảm shot viết tay (bieucam/ bieucam_co) là chính — hệ tự động chỉ phụ hoạ
@@ -270,6 +285,8 @@ export function thanDX(nv, d, t, ctx, p, ex, o) {
 // chớp nền: chu kỳ theo hồ sơ × cảm xúc, lệch ngẫu nhiên mỗi lần, đôi khi chớp đôi
 function chopNen(T, id, hs, mul) { const per = hs.chop * mul; const n = Math.floor(T / per); let c = 0;
   for (const m of [n - 1, n]) { const s = m * per + hash(m * 3 + id.length, 41) * per * 0.6; c = Math.max(c, xung(T - s, 0.15)); if (hash(m + id.length, 43) < 0.15) c = Math.max(c, xung(T - s - 0.3, 0.13)); } return c; }
+// thế tay nghỉ luân phiên theo tính cách (null = buông); không dùng chống nạnh (B6)
+const THE = { thuong: [null, 'sau', null, null], tram: [null, 'sau', null, 'sau'], lanh: ['sau', null, 'sau'], kieu: ['sau', 'sau', null, 'sau'], lao: ['mot-tay-sau', 'sau', 'mot-tay-sau', null], nu: [null], nhat: [null] }; // khoanh: IK bẻ một tay chìa ra; một-tay-sau nhìn nghiêng như chống nạnh → chỉ lão giả dùng
 const KHOA = new Set(['chap', 'om-quyen', 'khoanh', 'om-sach', 'trao', 'om-nguc', 'ket-an']); // tư thế tay hai tay liền nhau: cả cụm nhấn theo nhịp
 function tayRanh(nv, d, p, s, cur) { const key = 'hand' + s; if (!p[key] || p[key].isWorld) return false; if (nv.camTay?.[s === 'R' ? 'right' : 'left']?.obj?.visible) return false;
   if ((d.cam || []).some(c => c[1] === (s === 'R' ? 'rightHand' : 'leftHand'))) return false; const tay = cur.tay; const hd = cur.hd || 'dung';
