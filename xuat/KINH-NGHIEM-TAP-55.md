@@ -43,3 +43,9 @@ K8 chi sát máy (7a60db6: cẳng tay < 0.45 m → lùi máy), K15 hàn khí ≤
 - K6 giữ đạt (5 s đầu 118/255).
 - Kết tập bằng thẻ **"Tập sau: Tế kiếm"** (4 s cuối) — chưa thấy khung ghi công trong 4 s cuối → K16 vẫn mở (ghi công có thể trước thẻ; Mac/ phim-dung-phim xác nhận).
 - Mới: cận quá chặt **chỉ thấy tóc + lông mày** (2:50) → thêm vào K8/ bố cục: cận mặt luôn giữ mắt ở 1/3 trên, không cắt ngang mắt.
+
+## Bổ sung: T55 ghép lại (16:21Z) — phim-review 23:45
+- Đây là bản **ghép lại** (thẻ ghi công dựng trong luồng ghép), hình không render lại → không chấm lại điểm.
+- **K16**: nay có thẻ ghi công 4 s cuối, sau thẻ "Tập sau: Tế kiếm" (đạt phần hình). Dòng "Giọng: Microsoft Edge TTS" phải tự lấy từ bộ đọc thật khi giọng mới vào tập.
+- Chưa đổi (chờ render T56): quần chúng áo hồng vẫn giống nhau (0:31, 0:40) → K17; vai/ tay tiền cảnh che nửa khung (8:01) → K8; tóc che hết mặt khi quay đầu (7:52) → K12.
+- Lưu ý cho T56: cận chèn "lệnh bài rơi" (7:45–8:00) chỉ thấy khối thân nâu không đầu, nhìn như cục đất → cận vật rơi nên lấy đạo cụ + tay/ vạt áo rõ, không cắt ngang thân.
