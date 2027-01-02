@@ -54,10 +54,11 @@ function troi(k, g) {
 
 // ---------- núi xa nhiều lớp (vòng trụ dán hình) ----------
 export function nuiXa(k, o = {}) {
-  const lop = o.lop || [[70, 14, '#6a6f8a', 3], [110, 24, '#8a8aa8', 5], [170, 40, '#a9a6bd', 7]];
+  let lop = o.lop || [[70, 14, '#6a6f8a', 3], [110, 24, '#8a8aa8', 5], [170, 40, '#a9a6bd', 7]];
+  if (lop.length < 3 && o.them_gan !== false) { const [R0, H0, c0] = lop[0]; lop = [[R0 * 0.62, H0 * 0.75, '#' + new THREE.Color(c0).multiplyScalar(0.62).offsetHSL(0.02, 0.05, 0).getHexString(), 11], ...lop]; } // B3: luôn đủ 3 tầng núi — tầng gần sẫm, xa nhạt dần (phối cảnh khí quyển)
   const g = GIO[k.gio] || GIO.chieu; const fogC = new THREE.Color(g.fog[0]);
   lop.forEach(([R, Hh, col, seed], i) => {
-    const c0 = new THREE.Color(col).lerp(fogC, 0.25 + i * 0.2);
+    const c0 = new THREE.Color(col).lerp(fogC, Math.min(0.75, 0.1 + i * 0.22)); // tầng gần rõ khối, xa hoà sương
     const tex = canvasTex(2048, 256, (c, w, h) => {
       const r = rnd(seed * 13); c.clearRect(0, 0, w, h); const pts = []; let y = h * 0.5;
       for (let x = 0; x <= w; x += 8) { y += (r() - 0.5) * 22; y = Math.max(h * 0.08, Math.min(h * 0.85, y)); pts.push([x, y + Math.sin(x / w * Math.PI * (6 + seed)) * h * 0.18]); }
