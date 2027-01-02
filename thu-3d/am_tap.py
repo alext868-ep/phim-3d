@@ -78,7 +78,7 @@ def main(tap):
         j = json.loads(r[r.rindex('{'):r.rindex('}') + 1])
         af = LN + f":measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
     except Exception: af = LN
-    subprocess.run([FF, '-v', 'error', '-i', tho, '-af', af + ',alimiter=limit=0.84:level=false', '-ar', str(SR), '-ac', '2', '-y', ra], check=True); os.remove(tho)
+    subprocess.run([FF, '-v', 'error', '-i', tho, '-af', af + ',aresample=192000,alimiter=limit=0.74:attack=3:release=60:level=false', '-ar', str(SR), '-ac', '2', '-y', ra], check=True); os.remove(tho)
     print('ok am.wav', round(tong, 1), 's')
 
 
