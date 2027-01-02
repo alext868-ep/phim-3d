@@ -114,7 +114,7 @@
   }
  ],
  "hk": {
-  "loc": "brightness(1.14) saturate(0.88) contrast(1.03)",
+  "loc": "brightness(1.9) saturate(0.7) contrast(1.02)",
   "fade_vao": 0.25,
   "fade_ra": 0.25
  },

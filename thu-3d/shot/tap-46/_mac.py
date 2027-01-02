@@ -209,3 +209,4 @@ def mac(S):
         if bat and x['bc'].get('vo') is None: x['bc'].setdefault('man', [-3, 99]); x['bc']['song'] = 1; x['nv'].setdefault('tk', TKM()); x['nv'].setdefault('tm', TMM())
     for ma in ('s08', 's14', 's68', 's72', 's29', 's27'): s[ma]['hk']['loc'] = 'brightness(2.0) saturate(0.5) contrast(0.98)'  # Thi Khôi áo đen trên trời đêm
     s['s01']['hk']['loc'] = 'brightness(1.7) saturate(0.6)'; s['s05']['hk']['loc'] = s['s03']['hk']['loc'] = 'brightness(1.2) saturate(0.85)'
+    s['s38b'].setdefault('hk', {})['loc'] = 'brightness(1.9) saturate(0.7) contrast(1.02)'

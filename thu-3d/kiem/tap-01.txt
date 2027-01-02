@@ -312,3 +312,13 @@ s16a: khung trống (không thấy nhân vật nào) t=0.0
 s16a: khung trống (không thấy nhân vật nào) t=0.5
 s19a: khung trống (không thấy nhân vật nào) t=0.0
 s19a: khung trống (không thấy nhân vật nào) t=0.5
+s01b2: khung trống (không thấy nhân vật nào) t=0.0
+s01b2: khung trống (không thấy nhân vật nào) t=0.5
+s01b2: khung trống (không thấy nhân vật nào) t=1.0
+s01b2: khung trống (không thấy nhân vật nào) t=1.5
+s02b: máy mốc 0 bị vật chắn → tiến qua  (vl, t=3.6)
+s02d: tay nd che mặt t=2.6 → engine hạ tay (sửa shot cho gọn)
+s04a: máy mốc 0 bị vật chắn → tiến qua  (cha, t=0.0)
+s04d: me chìm 0.24m → bù
+s04d: tay cha che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s06: máy mốc 0 bị vật chắn → tiến qua  (ct, t=1.2)
