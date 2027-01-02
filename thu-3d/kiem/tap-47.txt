@@ -51,3 +51,7 @@ s08: tay m0 che mặt t=8.6 → engine hạ tay (sửa shot cho gọn)
 s08: tay m1 che mặt t=8.7 → engine hạ tay (sửa shot cho gọn)
 s08: tay m2 che mặt t=8.8 → engine hạ tay (sửa shot cho gọn)
 s10: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s12: khung trống (không thấy nhân vật nào) t=0.0
+s12: khung trống (không thấy nhân vật nào) t=0.5
+s12: khung trống (không thấy nhân vật nào) t=1.0
+s12: khung trống (không thấy nhân vật nào) t=1.5

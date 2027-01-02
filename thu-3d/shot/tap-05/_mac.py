@@ -43,3 +43,16 @@ def mac(S):
     ho('s05')['vo'] = [0.9, 1.4, [-1.2, 0, -2.2], [-0.7, 0, -1.5]]
     ho('s05b')['vi'] = [-0.75, 0, -1.55]
     ho('s06')['chay'] = [[0.15, -2.0, -1.7], [1.0, -1.3, -1.15], [1.5, -0.2, -0.6], [2.2, 0.6, -0.3]]
+    # v3 (soát nháp 02/01/2027): góc tự chèn để gáy Vương Lâm che cha, cột xe che mẹ; thân cây đen che 1/3 khung; hết phim đen trơn
+    import copy
+    def C(n, goc, xa=1.15, fov=34, cao=0.03, lech=-0.1): return dict(vi=dict(nv=n, bo='dau', goc=goc, xa=xa, cao=cao), nhin=dict(nv=n, bo='dau', lech=[0, lech, 0]), fov=fov)
+    def cat(m, *L): s[m]['may'] = [dict(d, t=t) for t, d in L]; s[m]['cuu_khung'] = False; s[m]['phu_thoai'] = False
+    HAI = lambda x: dict(vi=[x, 1.55, 0.7], nhin=[x * 0.9, 1.42, -0.8], fov=29, lac=0.2)
+    cat('s10', (0, C('cha', 15, 1.0, 34, 0.02, -0.08)), (3.4, HAI(-0.22)), (7.0, C('cha', -14, 0.95, 34, 0.02, -0.08)))
+    cat('s11', (0, C('me', 10, 0.95, 33)), (3.2, HAI(0.24)), (6.6, C('me', 32, 0.9, 32)))
+    cat('s22', (0, dict(vi=[1.9, 1.5, 5.6], nhin=[0.2, 0.9, 1.6], fov=42)))
+    cat('s45b', (0, dict(vi=[-0.55, 1.25, 2.2], nhin=[-1.4, 0.88, 0.75], fov=36)), (3.0, C('vl', 4, 1.05, 36, -0.16, -0.12)))
+    c = s['s43']; e = s['s49']
+    for k in ('boicanh', 'bc', 'gio', 'hu'):
+        if k in c: e[k] = copy.deepcopy(c[k])
+    e['may'] = copy.deepcopy(c['may'])[:1]; e['hk'] = dict(loc='brightness(0.5) saturate(0.7)')
