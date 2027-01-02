@@ -173,9 +173,22 @@ import { CHO_NGUOI } from './boicanh.js';
 function nguoiDonCho(s, x, z, h) { CHO_NGUOI.push({ vi: [x, 0, z], mau: 0x6a5a48, co: 1, huong: h * Math.PI / 180 }); }
 
 // ---------- nhà Vương Lâm ngày mừng thọ (bc.tho): băng đỏ chữ 壽 trên cổng, đèn lồng đỏ, mâm cỗ, quà chất đống ----------
+// ch.70: nhà họ Vương năm năm sau thành TAM HỢP VIỆN (o.tam_hop): thêm dãy nhà đông (đối xứng bếp tây), tường sân thấp, cổng mái ngói có chữ Phúc lớn đỏ, đèn lồng; chữ Phúc dán cửa nhà chính
+function tamHop(k, o) {
+  const s = k.scene; const toi = k.gio === 'dem' || k.gio === 'chang-vang' || k.gio === 'sang-suong';
+  nha(s, { vi: [6.0, 0, -1.4], huong: -90, w: 4.0, d: 3, h: 2.3, cuaSo: [1.0], sangDen: toi });
+  const tuong = toon(0xd8d0c0), ngoi = toon(0x4a4a52);
+  for (const [a, b] of [[[-8, -3], [-8, 3.2]], [[-8, 3.2], [7.6, 3.2]], [[8.4, 3.2], [8.4, 2.6]], [[8.4, 0.4], [8.4, -3]]]) { const dx = b[0] - a[0], dz = b[1] - a[1], L = Math.hypot(dx, dz); const w = box(s, L, 1.4, 0.25, tuong, [(a[0] + b[0]) / 2, 0.7, (a[1] + b[1]) / 2], { rot: [0, -Math.atan2(dz, dx), 0], outline: 0.004 }); box(s, L + 0.2, 0.12, 0.5, ngoi, [(a[0] + b[0]) / 2, 1.46, (a[1] + b[1]) / 2], { rot: [0, -Math.atan2(dz, dx), 0], outline: 0.004 }); }
+  const phuc = canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#c0181a'; g.save(); g.translate(w / 2, h / 2); g.rotate(Math.PI / 4); g.fillRect(-88, -88, 176, 176); g.restore(); g.fillStyle = '#f2d050'; g.font = 'bold 150px serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('福', w / 2, h / 2 + 8); });
+  const mp = toon(0xffffff, phuc, { side: THREE.DoubleSide, transparent: true }); mp.alphaTest = 0.5;
+  const p1 = new THREE.Mesh(new THREE.PlaneGeometry(1.3, 1.3), mp); p1.position.set(8.1, 2.15, 1.5); p1.rotation.y = Math.PI / 2; s.add(p1);
+  const p2 = new THREE.Mesh(new THREE.PlaneGeometry(0.8, 0.8), mp); p2.position.set(0, 1.9, -2.55); s.add(p2);
+  const go = toon(0x7a2a1a); for (const z of [0.3, 2.7]) box(s, 0.28, 2.9, 0.28, go, [8.2, 1.45, z], { outline: 0.004 }); box(s, 0.6, 0.35, 3.2, go, [8.2, 2.95, 1.5], { outline: 0.004 }); box(s, 1.3, 0.14, 3.9, ngoi, [8.2, 3.2, 1.5], { outline: 0.005 });
+  for (const z of [0.0, 3.0]) denLong(k, s, [8.5, 2.5, z], 1.0, 1.0);
+}
 const _nhaVuong = BOICANH['nha-vuong'];
 BOICANH['nha-vuong'] = (k, o) => {
-  const r = _nhaVuong(k, o); if (!o.tho) return r; const s = k.scene;
+  const r = _nhaVuong(k, o); if (o.tam_hop) tamHop(k, o); if (!o.tho) return r; const s = k.scene;
   const bang = canvasTex(512, 160, (g, w, h) => { g.fillStyle = '#b01a12'; g.fillRect(0, 0, w, h); g.strokeStyle = '#e8c040'; g.lineWidth = 10; g.strokeRect(8, 8, w - 16, h - 16); g.fillStyle = '#f0d060'; g.font = 'bold 120px serif'; g.textAlign = 'center'; g.fillText('壽', w / 2, 122); });
   const bg = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 1.0, 12, 1), toon(0xffffff, bang, { side: THREE.DoubleSide })); const BP = bg.geometry.attributes.position; for (let i = 0; i < BP.count; i++) BP.setY(i, BP.getY(i) - 0.12 * Math.cos(BP.getX(i) / 1.6 * Math.PI / 2)); bg.position.set(8.15, 2.5, 1.5); bg.rotation.y = Math.PI / 2; s.add(bg);
   for (const z of [-0.2, 3.2]) denLong(k, s, [8.2, 2.3, z], 1.1, 1.2);
@@ -349,7 +362,7 @@ BOICANH['hang-da'] = (k, o) => {
 };
 
 // ---------- B52 Thương Tùng phong: đỉnh núi có tùng cổ thụ, thạch đài vuông giữa (0,0) cao 0.6 rộng 8x8, tám khối bạch ngọc khổng lồ đứng vòng quanh (bán kính 9); biển mây dưới chân.
-//     o.cau: thêm cây cầu đá vòm cong như trăng khuyết vắt qua biển mây (từ (-40, ·, 0) tới (-8, ·, 0)); o.ngoc_sang t: bạch ngọc bừng sáng; o.may_re t: mây quanh đỉnh rẽ ra ----------
+//     o.cau: thêm cây cầu đá vòm cong như trăng khuyết vắt qua biển mây (từ (-40, ·, 0) tới (-8, ·, 0)); o.ngoc_sang t: bạch ngọc bừng sáng; o.ngoc_vo [t, i]: khối bạch ngọc thứ i vỡ nát; o.may_re t: mây quanh đỉnh rẽ ra ----------
 BOICANH['thuong-tung'] = (k, o) => {
   const s = k.scene; const da = daMat('#8b8f8c', 0.2, 8);
   const dinh = new THREE.Mesh(new THREE.CylinderGeometry(16, 22, 6, 40, 1), da); dinh.position.y = -3; dinh.receiveShadow = true; s.add(dinh);
@@ -370,7 +383,9 @@ BOICANH['thuong-tung'] = (k, o) => {
     for (let q = 0; q < 5; q++) tungDep(s, x + (hash(q, x0) - 0.5) * 3.2, z + (hash(q, x0 + 9) - 0.5) * 3.2, 1.5 + hash(q, x0 + 3), q + x0 * 7).position.y = h - 18.6; }
   const MAY = []; for (let i = 0; i < 60; i++) { const a = hash(i, 5) * 6.283, r = 20 + hash(i, 6) * 40; MAY.push([Math.cos(a) * r, -5.5 - hash(i, 7) * 5, Math.sin(a) * r, 6 + hash(i, 8) * 8]); }
   k.capNhat.push(t => { const re = o.may_re != null ? clamp((t - o.may_re) / 2, 0, 1) : 0; for (const [x, y, z, c] of MAY) { const f = 1 + re * 0.6; k.DUST.emit(V(x * f + Math.sin(t * 0.1 + c) * 2, y, z * f), c * 1.5, mauM, 0.4); }
+    if (o.ngoc_vo) for (const [tv, iv] of (Array.isArray(o.ngoc_vo[0]) ? o.ngoc_vo : [o.ngoc_vo])) { const m = NG[iv]; if (m) { m.visible = t < tv; if (t >= tv && t < tv + 1.5) { const dv = t - tv; for (let q = 0; q < 60; q++) { const a = hash(q, 31) * 6.283, v = 2 + hash(q, 32) * 5; k.FX.emit(m.position.clone().add(V(Math.cos(a) * v * dv, (hash(q, 33) - 0.3) * 6 + 3 * dv - 4.9 * dv * dv, Math.sin(a) * v * dv)), 0.18 * (1 - dv / 1.5) + 0.05, [0.95, 0.95, 0.92], 0.9); } } } }
     if (o.ngoc_sang != null && t >= o.ngoc_sang) { const u = clamp((t - o.ngoc_sang) / 0.8, 0, 1); ngoc.emissive.setRGB(0.5 * u, 0.5 * u, 0.55 * u); for (const m of NG) for (let q = 0; q < 14; q++) { const ph = (t * 0.8 + hash(q, m.id)) % 1; k.FX.emit(m.position.clone().lerp(V(0, 1.5, 0), ph).add(V(0, (hash(q, 3) - 0.5) * 4, 0)), 0.25, [0.95, 0.97, 1], 0.5 * u * (1 - ph)); } } });
-  if (o.cau) { const cauM = daMat('#9a948a', 0.2, 6); for (let i = 0; i <= 40; i++) { const u = i / 40; const x = -44 + u * 36, y = -1.5 + Math.sin(u * Math.PI) * 5; box(s, 0.95, 0.5, 3.0, cauM, [x, y, 0], { rot: [0, 0, Math.cos(u * Math.PI) * 0.45], outline: 0.008 }); if (i % 2 === 0) for (const z of [-1.55, 1.55]) box(s, 0.12, 0.6, 0.12, cauM, [x, y + 0.5, z], { outline: 0.004 }); } k.cau = u => V(-44 + u * 36, -1.25 + Math.sin(u * Math.PI) * 5, 0); }
+  if (o.cau) { const cauM = daMat('#9a948a', 0.2, 6); const NUA = [new THREE.Group(), new THREE.Group()]; NUA[0].position.set(-44, -1.5, 0); NUA[1].position.set(-8, -1.5, 0); s.add(NUA[0], NUA[1]); for (let i = 0; i <= 40; i++) { const u = i / 40; const x = -44 + u * 36, y = -1.5 + Math.sin(u * Math.PI) * 5; const G = NUA[u < 0.5 ? 0 : 1]; const O = G.position; box(G, 0.95, 0.5, 3.0, cauM, [x - O.x, y - O.y, 0], { rot: [0, 0, Math.cos(u * Math.PI) * 0.45], outline: 0.008 }); if (i % 2 === 0) for (const z of [-1.55, 1.55]) box(G, 0.12, 0.6, 0.12, cauM, [x - O.x, y + 0.5 - O.y, z], { outline: 0.004 }); }
+    if (o.cau_gay != null) k.capNhat.push(t => { const d = Math.max(0, t - o.cau_gay); const r = Math.min(1.2, d * d * 0.5); NUA[0].rotation.z = -r; NUA[1].rotation.z = r; if (d > 0 && d < 3) for (let q = 0; q < 30; q++) { const x = -26 + (hash(q, 41) - 0.5) * 3, ph = (d * 0.6 + hash(q, 42)) % 1; k.DUST.emit(V(x, 3.5 - ph * 14, (hash(q, 43) - 0.5) * 3), 0.3 + ph * 0.6, [0.6, 0.58, 0.54], 0.6 * (1 - ph)); } }); k.cau = u => V(-44 + u * 36, -1.25 + Math.sin(u * Math.PI) * 5, 0); } // o.cau_gay t: cầu gãy giữa, hai nửa sập xuống vực
   nuiXa(k, { lop: [[120, 30, '#8a9ab0', 3], [170, 50, '#a8b6c8', 5]] }); return { dai: [0, 0.6, 0] };
 };
