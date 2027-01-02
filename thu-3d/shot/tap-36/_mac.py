@@ -95,3 +95,14 @@ def mac(S):
                 if h.get('vi') and h['vi'][1] < 6: h['vi'] = list(c)
                 if 'duong' in h:
                     for q in h['duong'][1:]: q[1], q[3] = c
+    # v3 (rà vòng 09): thoại dài trên đỉnh núi -> cắt ở chỗ ngừng lời, xen toàn cảnh hai người và phản ứng người nghe
+    import json, os; G = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'giong.json')))
+    def M(n, goc, xa=1.15, fov=32, cao=0, lech=-0.08): return dict(vi=dict(nv=n, bo='dau', goc=goc, xa=xa, cao=cao), nhin=dict(nv=n, bo='dau', lech=[0, lech, 0]), fov=fov)
+    def ngat(m, t):
+        l = G[m]['thoai'][0]; e = l['env']; b = l['dur'] / len(e); i = min(range(len(e)), key=lambda i: sum(e[max(0, i - 1):i + 2]) * 1.2 + abs(l['at'] + i * b - t) * 0.5); return round(l['at'] + i * b, 2)
+    def ke(m, *L): d = G[m]['dai']; n = len(L); s[m]['may'] = [dict(x, t=0 if i == 0 else ngat(m, d * i / n)) for i, x in enumerate(L)]; s[m]['cuu_khung'] = False; s[m]['phu_thoai'] = False
+    HAI = dict(vi=[3.2, 1.35, 1.5], nhin=[0.1, 0.9, 0.65], fov=40, den=dict(vi=[2.8, 1.3, 0.7], nhin=[0.1, 0.9, 0.65], fov=40))
+    RONG = dict(vi=[5.4, 2.1, -1.6], nhin=[0, 0.95, 0.7], fov=40, den=dict(vi=[4.9, 2.0, -0.7], nhin=[0, 0.95, 0.7], fov=40))
+    ke('s37', M('hz', -28, 1.3), HAI, M('hz', 24, 1.15)); ke('s39', M('hz', 20, 1.2), RONG, M('hz', -24, 1.15))
+    ke('s42', M('hz', -28, 1.25), RONG, M('hz', 22, 1.15), M('vl', -22, 1.2), HAI); ke('s44', M('hz', 22, 1.1), M('vl', -22, 1.2), HAI)
+    ke('s47', M('hz', 22, 1.2), HAI, M('hz', -26, 1.15), RONG)

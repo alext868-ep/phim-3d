@@ -16,3 +16,7 @@ s32: khung trống (không thấy nhân vật nào) t=13.0 — đang có thoại
 s32: khung trống (không thấy nhân vật nào) t=13.5 — đang có thoại
 s37: tay dt che mặt t=2.0 → engine hạ tay (sửa shot cho gọn)
 s40: tay ls che mặt t=1.8 → engine hạ tay (sửa shot cho gọn)
+s48: tay q che mặt t=7.1 → engine hạ tay (sửa shot cho gọn)
+s48: tay p che mặt t=9.8 → engine hạ tay (sửa shot cho gọn)
+s51: tay k0 che mặt t=17.1 → engine hạ tay (sửa shot cho gọn)
+s51: tay k1 che mặt t=17.1 → engine hạ tay (sửa shot cho gọn)
