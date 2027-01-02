@@ -1,0 +1,239 @@
+{
+ "dai": 6.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "kiem-bac",
+   "vi": [
+    -2,
+    0.6,
+    -1
+   ],
+   "rot": [
+    0.0,
+    0,
+    0
+   ],
+   "co": 1.6,
+   "mau": [
+    0.6,
+    0.6,
+    0.65
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ngoc-phu",
+   "vi": [
+    -0.6,
+    1.1,
+    -2
+   ],
+   "rot": [
+    0.6,
+    1,
+    0
+   ],
+   "co": 1.6,
+   "mau": [
+    0.6,
+    0.6,
+    0.65
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    0.8,
+    1.6,
+    -1
+   ],
+   "rot": [
+    1.2,
+    2,
+    0
+   ],
+   "co": 1.6,
+   "mau": [
+    0.6,
+    0.6,
+    0.65
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    2,
+    0.6,
+    -2
+   ],
+   "rot": [
+    1.7999999999999998,
+    3,
+    0
+   ],
+   "co": 1.6,
+   "mau": [
+    0.6,
+    0.6,
+    0.65
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    3,
+    1.1,
+    -1
+   ],
+   "rot": [
+    2.4,
+    4,
+    0
+   ],
+   "co": 1.6,
+   "mau": [
+    0.6,
+    0.6,
+    0.65
+   ]
+  }
+ ],
+ "nv": {
+  "d0": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -4,
+       0.6,
+       1.5
+      ],
+      [
+       6,
+       -3,
+       0.8,
+       0
+      ]
+     ],
+     "lech": 0
+    }
+   ]
+  },
+  "d1": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -2,
+       0.6,
+       1.5
+      ],
+      [
+       6,
+       -1,
+       0.8,
+       0
+      ]
+     ],
+     "lech": 0
+    }
+   ]
+  },
+  "d2": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       0,
+       0.6,
+       1.5
+      ],
+      [
+       6,
+       1,
+       0.8,
+       0
+      ]
+     ],
+     "lech": 0
+    }
+   ]
+  },
+  "d3": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       2,
+       0.6,
+       1.5
+      ],
+      [
+       6,
+       3,
+       0.8,
+       0
+      ]
+     ],
+     "lech": 0
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.0,
+    5
+   ],
+   "nhin": [
+    0,
+    1,
+    -1
+   ],
+   "fov": 58
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.1) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "chu": [
+  {
+   "text": "≤ cấp 3 · tu vi ≤ Kết Đan",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 5.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vực ngoại đánh nhau nhiều — để lại rất nhiều xác và vật liệu bỏ đi — cần có người dọn định kỳ. Nước cấp sáu quy định nghiêm: chỉ nước cấp ba trở xuống được làm. Trong đó có những vật liệu — với nước cấp thấp, không kém thiên tài địa bảo. Theo phe cấp năm đứng sau các nước cấp bốn, chiến trường lại chia thành nhiều khu — cứ thế mà xuống.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s61"
+}

@@ -1,0 +1,59 @@
+{
+ "dai": 6.0,
+ "boicanh": "ban-do",
+ "gio": "sang",
+ "bc": {
+  "diem": [
+   [
+    "cấp 5",
+    0.5,
+    0.5,
+    1.6
+   ],
+   [
+    "linh mạch cạn",
+    0.3,
+    0.7,
+    0.9
+   ],
+   [
+    "→ cấp 6",
+    0.5,
+    0.15,
+    1.2
+   ]
+  ],
+  "tu": 0.6,
+  "lau": 4
+ },
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.4,
+    3.4
+   ],
+   "nhin": [
+    0,
+    1.2,
+    0
+   ],
+   "fov": 52
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.55) brightness(0.9) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Một tu chân quốc tới cấp năm — vấn đề nghiêm trọng nhất phải đối mặt là tài nguyên và vật liệu: quốc lực khổng lồ, tu sĩ vô số — không giải quyết kịp, chờ họ là nước mất người tan. Dù cướp nước cấp thấp cũng không bù nổi. Cách giải quyết duy nhất — lên cấp sáu.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s56"
+}

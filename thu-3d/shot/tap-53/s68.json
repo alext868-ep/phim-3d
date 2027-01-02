@@ -1,0 +1,135 @@
+{
+ "dai": 6.0,
+ "boicanh": "vach-reu",
+ "gio": "chang-vang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "ngoc-gian",
+   "vi": [
+    -0.035,
+    1.5,
+    1.08
+   ],
+   "rot": [
+    0,
+    0,
+    1.5708
+   ],
+   "co": 0.25,
+   "mau": [
+    0.6,
+    0.05,
+    0.05
+   ],
+   "tu": 2.6
+  },
+  {
+   "loai": "vat",
+   "ten": "ngoc-gian",
+   "vi": [
+    0.035,
+    1.5,
+    1.08
+   ],
+   "rot": [
+    0,
+    0,
+    1.5708
+   ],
+   "co": 0.25,
+   "mau": [
+    0.6,
+    0.05,
+    0.05
+   ],
+   "tu": 2.6
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      1.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      0,
+      1.2
+     ],
+     "huong": 180,
+     "t0": 0.6,
+     "lay": 1.0
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      0,
+      1.2
+     ],
+     "huong": 180,
+     "t0": 4.0
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "aa": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    1.0,
+    3.6
+   ],
+   "nhin": [
+    0,
+    0.8,
+    1.2
+   ],
+   "fov": 48
+  }
+ ],
+ "hk": {
+  "loc": "hue-rotate(-20deg) saturate(0.85) brightness(0.9)"
+ },
+ "am": {
+  "nhac": "tram"
+ },
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Cha… mẹ… Thiết Trụ bất hiếu……",
+   "nghi": true,
+   "at": 2.6,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s68"
+}

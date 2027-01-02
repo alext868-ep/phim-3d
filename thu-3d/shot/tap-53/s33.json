@@ -1,0 +1,89 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "tn": {
+   "ma": "thanh-nien-kiem-linh-cac",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4,
+      0.3
+     ],
+     "huong": -90,
+     "tay": "buong"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      4,
+      0.3
+     ],
+     "den": [
+      5,
+      0.3
+     ],
+     "t0": 0.4,
+     "t1": 1.2
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      5,
+      0.3
+     ],
+     "huong": -90,
+     "tay": "buong",
+     "t0": 1.2
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 1,
+    "sad": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tn",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tn",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Y vốn từ xa thấy Vương Lâm đi một mình, tu vi chỉ Trúc Cơ sơ kỳ — định tới giết người đoạt bảo. Không ngờ đối phương không nhấc tay — phi kiếm của y đã bị huỷ.",
+   "at": 0.3
+  },
+  {
+   "vai": "tnk",
+   "text": "Chạy!",
+   "nghi": true,
+   "nv": "tn"
+  }
+ ],
+ "ma": "s33"
+}

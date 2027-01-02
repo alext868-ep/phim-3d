@@ -1,0 +1,91 @@
+{
+ "dai": 5.0,
+ "boicanh": "vach-reu",
+ "gio": "chang-vang",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -3,
+      2
+     ],
+     "den": [
+      0,
+      1.2
+     ],
+     "t0": 0,
+     "t1": 3.0
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      1.2
+     ],
+     "huong": 180,
+     "tay": "buong",
+     "t0": 3.0
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   },
+   "nhin": [
+    [
+     3.0,
+     [
+      0,
+      20,
+      -4
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2,
+    0.6,
+    5
+   ],
+   "nhin": [
+    0,
+    6,
+    -2
+   ],
+   "fov": 60
+  }
+ ],
+ "hk": {
+  "loc": "hue-rotate(-20deg) saturate(0.85) brightness(0.9)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Trèo lên là ra khỏi Quyết Minh cốc. Nhưng dưới đại trận phong ấn — ai định rời đi, vừa chạm trận là bị truyền ngược vào trong cốc.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s66"
+}

@@ -1,0 +1,104 @@
+{
+ "dai": 6.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "qua-cau",
+   "vi": [
+    -2.2,
+    3.2,
+    -4
+   ],
+   "r": 0.5,
+   "mau": [
+    0.4,
+    0.75,
+    1.0
+   ],
+   "tu": 0.6
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0,
+    3.6,
+    -4
+   ],
+   "r": 0.55,
+   "mau": [
+    1.0,
+    0.82,
+    0.35
+   ],
+   "tu": 0.8999999999999999
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    2.2,
+    3.2,
+    -4
+   ],
+   "r": 0.5,
+   "mau": [
+    0.4,
+    1.0,
+    0.5
+   ],
+   "tu": 1.2
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -2.2,
+    3.2,
+    -4
+   ],
+   "tu": 2.4,
+   "mau": "lam2",
+   "co": 1.2
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.2,
+    5.5
+   ],
+   "nhin": [
+    0,
+    2.8,
+    -3
+   ],
+   "fov": 54,
+   "den": {
+    "vi": [
+     0,
+     2.4,
+     6.6
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.55) brightness(0.9) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "am": {
+  "nhac": "tram"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Thời thượng cổ, ba cảnh giới linh lực cực, đạo, thuỷ đều cực khó nắm bắt. Cực cảnh — về thần bí không bằng đạo, về quỷ dị không bằng thuỷ. Nhưng thời thượng cổ — hễ xuất hiện một tu sĩ cực cảnh, thì đó là một trường hạo kiếp.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s03"
+}

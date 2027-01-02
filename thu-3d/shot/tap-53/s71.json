@@ -1,0 +1,111 @@
+{
+ "dai": 8.0,
+ "boicanh": "vach-reu",
+ "gio": "chang-vang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    1.35,
+    1.05
+   ],
+   "tu": 0.2,
+   "mau": "do2",
+   "co": 0.05
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      1.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      1.2
+     ],
+     "huong": 180,
+     "p": {
+      "head": [
+       0.3,
+       0,
+       0
+      ]
+     },
+     "t0": 6.6
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      1.2
+     ],
+     "huong": 180,
+     "tay": "buong",
+     "t0": 7.2
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 15,
+    "xa": 0.5
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     0.02,
+     0.08
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "hk": {
+  "loc": "hue-rotate(-20deg) saturate(0.85) brightness(0.9)"
+ },
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Năm ngày trước. Vương Lâm — lời nhắn của Đằng Hoá Nguyên, ta nghe rồi. Hồn kỳ là pháp bảo mà chỉ Nguyên Anh mới luyện được — nó phong được hồn phách. Chỉ cần hồn phách không tan — đợi ta khôi phục tu vi, ta tự có cách phục sinh họ.",
+   "vong": true,
+   "at": 0.3
+  }
+ ],
+ "ma": "s71"
+}

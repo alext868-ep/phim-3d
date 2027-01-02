@@ -1,0 +1,169 @@
+{
+ "dai": 6.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0,
+    1.0,
+    -1
+   ],
+   "r": 1.2,
+   "cao": 1.8,
+   "n": 80,
+   "mau": "lam2"
+  },
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    0,
+    -1
+   ],
+   "r": 1.6,
+   "tu": 0,
+   "mau": 8433904
+  }
+ ],
+ "nv": {
+  "c": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": 0,
+     "tay": "sau"
+    }
+   ],
+   "hon": [
+    0.5,
+    0.75,
+    1.0
+   ],
+   "hon_mo": 0.85,
+   "bieucam_co": {
+    "angry": 0.4
+   }
+  },
+  "q0": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      1.98,
+      0.36
+     ],
+     "huong": -124,
+     "lay": 0.8
+    }
+   ],
+   "mau": [
+    0.45,
+    0.42,
+    0.4
+   ]
+  },
+  "q1": {
+   "ma": "ly-truong-lao",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      0.64,
+      1.31
+     ],
+     "huong": -164,
+     "lay": 1.0
+    }
+   ],
+   "mau": [
+    0.45,
+    0.42,
+    0.4
+   ]
+  },
+  "q2": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -1.0,
+      1.18
+     ],
+     "huong": 155,
+     "lay": 1.2000000000000002
+    }
+   ],
+   "mau": [
+    0.45,
+    0.42,
+    0.4
+   ]
+  },
+  "q3": {
+   "ma": "tam-to",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -2.17,
+      0.03
+     ],
+     "huong": 115,
+     "lay": 1.4000000000000001
+    }
+   ],
+   "mau": [
+    0.45,
+    0.42,
+    0.4
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.0,
+    5
+   ],
+   "nhin": [
+    0,
+    1.4,
+    -1
+   ],
+   "fov": 52
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.55) brightness(0.9) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "chu": [
+  {
+   "text": "Vô sở bất dụng kỳ cực",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 5.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Nếu bàn về đáng sợ — đạo và thuỷ kém xa cực. Cực cảnh — vô sở bất dụng kỳ cực. Người có cảnh giới ấy — lạnh lùng, vô tình hơn người mấy lần; thuộc tính linh lực từ đó hoàn toàn nghiêng về cực đoan. Sát thương ấy — ngoài hai chữ đáng sợ, không từ nào tả được: cùng cảnh giới — cực cảnh vô địch.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s04"
+}

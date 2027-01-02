@@ -1,0 +1,194 @@
+{
+ "dai": 6.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0,
+    1.6,
+    -2
+   ],
+   "r": 0.3,
+   "cao": 1.2,
+   "n": 60,
+   "mau": "vang2"
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "phac-nam-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -2
+     ],
+     "huong": 0,
+     "tay": "sau",
+     "cao": 1.0
+    }
+   ],
+   "hon": [
+    1,
+    0.9,
+    0.6
+   ],
+   "hon_mo": 0.9
+  },
+  "q0": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      1.62,
+      1.52
+     ],
+     "huong": -147,
+     "lay": 0.8
+    }
+   ],
+   "mau": [
+    0.45,
+    0.42,
+    0.4
+   ]
+  },
+  "q1": {
+   "ma": "ly-truong-lao",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      0.66,
+      1.93
+     ],
+     "huong": -167,
+     "lay": 1.0
+    }
+   ],
+   "mau": [
+    0.45,
+    0.42,
+    0.4
+   ]
+  },
+  "q2": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -0.39,
+      1.97
+     ],
+     "huong": 173,
+     "lay": 1.2000000000000002
+    }
+   ],
+   "mau": [
+    0.45,
+    0.42,
+    0.4
+   ]
+  },
+  "q3": {
+   "ma": "tam-to",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -1.38,
+      1.66
+     ],
+     "huong": 153,
+     "lay": 1.4000000000000001
+    }
+   ],
+   "mau": [
+    0.45,
+    0.42,
+    0.4
+   ]
+  },
+  "q4": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -2.21,
+      1.03
+     ],
+     "huong": 132,
+     "lay": 1.6
+    }
+   ],
+   "mau": [
+    0.45,
+    0.42,
+    0.4
+   ]
+  },
+  "q5": {
+   "ma": "ly-truong-lao",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -2.77,
+      0.14
+     ],
+     "huong": 112,
+     "lay": 1.8
+    }
+   ],
+   "mau": [
+    0.45,
+    0.42,
+    0.4
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.2,
+    5
+   ],
+   "nhin": [
+    0,
+    1.6,
+    -2
+   ],
+   "fov": 56
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.1) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "chu": [
+  {
+   "text": "nghìn năm · vạn năm",
+   "kieu": "goc",
+   "tu": 0.6,
+   "den": 5.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Lên cấp như thế — ngoài thời gian còn cần cơ duyên lớn; càng lên càng khó — thường nghìn năm không có một lần; ba lên bốn, bốn lên năm — vạn năm chưa chắc thành. Nhưng đó là cách duy nhất. Theo thời gian — rồi cũng có người, hoặc cơ duyên, hoặc thiên tư, hoặc có người giúp — đủ điều kiện giúp nước mình lên cấp. Những người ấy — không ngoại lệ, trở thành lãnh tụ nước mình.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s53"
+}

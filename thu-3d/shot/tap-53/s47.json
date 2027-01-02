@@ -1,0 +1,80 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      14,
+      0.2
+     ],
+     "huong": -100,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.5,
+    "relaxed": 0.5
+   },
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.4,
+    "cao": -0.03
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     0.02,
+     0
+    ]
+   },
+   "fov": 26,
+   "den": {
+    "fov": 21
+   }
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.5) contrast(1.2)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Tu sĩ nào nhìn thấy đôi mắt ấy — đều hít một hơi lạnh: trong mắt đầy tử tịch, chứa sát cơ khó tưởng; từng đợt hàn ý cuộn trào trong lòng người.",
+   "at": 0.4
+  }
+ ],
+ "ma": "s47"
+}

@@ -1,0 +1,138 @@
+{
+ "dai": 8.0,
+ "boicanh": "mong-canh",
+ "gio": "chang-vang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "mat-nuoc",
+   "vi": [
+    0,
+    0.05,
+    -4
+   ],
+   "co": 20,
+   "mau": [
+    0.55,
+    0.08,
+    0.06
+   ]
+  },
+  {
+   "loai": "trieu-han",
+   "tam": [
+    0,
+    0.5,
+    -4
+   ],
+   "r": 10,
+   "toc": 1.4,
+   "n": 500,
+   "cao": 3,
+   "co": 0.5,
+   "mau": [
+    0.8,
+    0.15,
+    0.12
+   ]
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0,
+    1.0,
+    -1
+   ],
+   "r": 1.2,
+   "cao": 1.8,
+   "n": 80,
+   "mau": "lam2"
+  },
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    0,
+    -1
+   ],
+   "r": 1.6,
+   "tu": 0,
+   "mau": 8433904
+  }
+ ],
+ "nv": {
+  "c": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": 0,
+     "tay": "sau",
+     "cao": 1.2
+    },
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       6.0,
+       0,
+       1.2,
+       -1
+      ],
+      [
+       7.6,
+       0,
+       20,
+       -20
+      ]
+     ],
+     "lech": 0,
+     "t0": 6.0
+    }
+   ],
+   "hon": [
+    0.5,
+    0.75,
+    1.0
+   ],
+   "hon_mo": 0.85,
+   "bieucam_co": {
+    "angry": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    3,
+    9
+   ],
+   "nhin": [
+    0,
+    1.6,
+    -2
+   ],
+   "fov": 62
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.5) hue-rotate(-25deg) saturate(1.4) brightness(0.8) contrast(1.15)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Lại một năm — nước Thanh Thuỷ bị diệt; trữ quân bái vào một môn phái tu chân. Ba mươi năm sau xuất thế — giết mọi tu sĩ, nam nữ già trẻ, kẻ nào trêu vào đều diệt; chỉ bảy ngày, cả Thanh Thuỷ không còn một tu sĩ — ngay môn phái của hắn cũng không thoát. Khi nước cấp trên phái cao thủ tới bắt, biển máu khắp Thanh Thuỷ sôi trào, lấy máu giết địch, để lại danh lớn — rồi mất tích bí ẩn. Có người đoán — hắn đã độ kiếp……",
+   "at": 0.3
+  }
+ ],
+ "ma": "s14"
+}

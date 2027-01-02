@@ -1,0 +1,40 @@
+{
+ "ma": "s24b",
+ "dai": 1.6,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": true,
+  "hinh_chau": [
+   -9,
+   99
+  ],
+  "ho": -9,
+  "dau": [
+   -9,
+   -8
+  ]
+ },
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    60,
+    60
+   ],
+   "nhin": [
+    0,
+    105,
+    0
+   ],
+   "fov": 56
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.6) brightness(0.9)"
+ }
+}

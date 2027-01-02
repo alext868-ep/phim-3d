@@ -1,0 +1,38 @@
+{
+ "dai": 6.0,
+ "boicanh": "thong-thien",
+ "gio": "chang-vang",
+ "bc": {
+  "ho": 0.4
+ },
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    10,
+    40
+   ],
+   "nhin": [
+    0,
+    40,
+    -20
+   ],
+   "fov": 62
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.5) hue-rotate(-25deg) saturate(1.4) brightness(0.8) contrast(1.15)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Đời sau thậm chí suy đoán: sự diệt vong của tu chân giới thượng cổ có liên quan rất lớn tới người ấy. Nếu không có ba nghìn năm vô số môn phái bị tàn sát — tu chân giới thượng cổ đã không tan rã mà không chút kháng cự trước trường hạo kiếp bất ngờ.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s08"
+}

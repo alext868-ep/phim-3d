@@ -1,0 +1,152 @@
+{
+ "dai": 6.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0,
+    2.4,
+    -3
+   ],
+   "r": 0.7,
+   "mau": [
+    0.9,
+    0.85,
+    0.5
+   ]
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    2.2,
+    2.4,
+    -3
+   ],
+   "r": 0.25,
+   "mau": [
+    0.5,
+    0.7,
+    1.0
+   ],
+   "tu": 0.6
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0.68,
+    3.54,
+    -3
+   ],
+   "r": 0.25,
+   "mau": [
+    0.5,
+    0.7,
+    1.0
+   ],
+   "tu": 1.1
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    -1.78,
+    3.11,
+    -3
+   ],
+   "r": 0.25,
+   "mau": [
+    0.5,
+    0.7,
+    1.0
+   ],
+   "tu": 1.6
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    -1.78,
+    1.69,
+    -3
+   ],
+   "r": 0.25,
+   "mau": [
+    0.5,
+    0.7,
+    1.0
+   ],
+   "tu": 2.1
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0.68,
+    1.26,
+    -3
+   ],
+   "r": 0.25,
+   "mau": [
+    0.5,
+    0.7,
+    1.0
+   ],
+   "tu": 2.6
+  },
+  {
+   "loai": "ban-tay-khi",
+   "dich": "x",
+   "troi": 4,
+   "tu": 3.0,
+   "chop": 4.0,
+   "lon": 2
+  }
+ ],
+ "nv": {
+  "x": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.2,
+      -3
+     ],
+     "huong": 0,
+     "tay": "buong",
+     "cao": 1.8
+    }
+   ],
+   "co": 0.6
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.4,
+    4.5
+   ],
+   "nhin": [
+    0,
+    2.4,
+    -3
+   ],
+   "fov": 58
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.1) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vực ngoại chiến là cách duy nhất để cấp năm lên sáu — gần như tinh cầu tu chân nào cũng diễn ra. Thường thì nước cấp sáu trên tinh cầu không can thiệp; nhưng cũng có ngoại lệ: nếu cấp sáu chèn ép, tinh cầu ấy không thể có nước cấp sáu thứ hai — chỉ là rất hiếm. Đa số nước cấp năm đoán: sáu lên bảy — e liên quan tới việc tinh cầu ấy từng có mấy nước cấp sáu.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s60"
+}

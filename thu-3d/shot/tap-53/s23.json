@@ -1,0 +1,257 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    0,
+    0
+   ],
+   "r": 7,
+   "tu": -3,
+   "mau": 7383272
+  },
+  {
+   "loai": "suong-gia",
+   "nv": "vl",
+   "tu": -3
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    2.0,
+    0.3,
+    0.0
+   ],
+   "tu": -3
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    1.3507557646703494,
+    0.3,
+    2.1036774620197414
+   ],
+   "tu": -3
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    -1.2484405096414273,
+    0.3,
+    2.727892280477045
+   ],
+   "tu": -3
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    -3.464973738101559,
+    0.3,
+    0.49392002820953523
+   ],
+   "tu": -3
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    -2.6145744834544478,
+    0.3,
+    -3.027209981231713
+   ],
+   "tu": -3
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    1.276479834584518,
+    0.3,
+    -4.315159235984123
+   ],
+   "tu": -3
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    4.80085143325183,
+    0.3,
+    -1.3970774909946293
+   ],
+   "tu": -3
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    4.1464623988881755,
+    0.3,
+    3.61342629295334
+   ],
+   "tu": -3
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0.05,
+    2.2,
+    0.05
+   ],
+   "r": 0.04,
+   "mau": [
+    0.1,
+    0.08,
+    0.12
+   ]
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.05,
+    2.2,
+    0.05
+   ],
+   "tu": -3,
+   "mau": "tim",
+   "co": 0.08
+  }
+ ],
+ "nv": {
+  "t0": {
+   "ma": "trung-nien-mat-vang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7,
+      -0.6
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "surprised": 0.3
+   }
+  },
+  "t1": {
+   "ma": "su-huynh-thien-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7.4,
+      0.6
+     ],
+     "huong": -100,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0.05,
+      2.2,
+      0.05
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t2": {
+   "ma": "su-ty-thien-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.6,
+      1.4
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "surprised": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   },
+   "mau": [
+    0.85,
+    0.9,
+    1.0
+   ],
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "t1",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "t1",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdna",
+   "text": "Đây… đây… đây là hạt châu lão tổ nói! Không đúng — ngọc giản lão tổ đưa rõ ràng khắc mây, mà cái này lại là lá cây.",
+   "at": 0.3,
+   "nv": "t1"
+  }
+ ],
+ "ma": "s23"
+}

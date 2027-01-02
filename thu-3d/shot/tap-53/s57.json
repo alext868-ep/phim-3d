@@ -1,0 +1,218 @@
+{
+ "dai": 7.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "vet-nut",
+   "vi": [
+    -4,
+    2,
+    -4
+   ],
+   "huong": 0,
+   "dai": 6,
+   "tu": -3,
+   "rong": 0.4
+  },
+  {
+   "loai": "vet-nut",
+   "vi": [
+    -1,
+    3,
+    -4
+   ],
+   "huong": 40,
+   "dai": 6,
+   "tu": -3,
+   "rong": 0.4
+  },
+  {
+   "loai": "vet-nut",
+   "vi": [
+    2,
+    4,
+    -4
+   ],
+   "huong": 80,
+   "dai": 6,
+   "tu": -3,
+   "rong": 0.4
+  },
+  {
+   "loai": "vet-nut",
+   "vi": [
+    5,
+    2,
+    -4
+   ],
+   "huong": 120,
+   "dai": 6,
+   "tu": -3,
+   "rong": 0.4
+  },
+  {
+   "loai": "cuon-gio",
+   "tam": [
+    -1,
+    1.2,
+    -1
+   ],
+   "r": 2.5,
+   "cao": 3,
+   "tu": 0.6,
+   "den": 7
+  },
+  {
+   "loai": "suong-den",
+   "nv": "a",
+   "tu": 2.0,
+   "an": 2.6
+  },
+  {
+   "loai": "trieu-han",
+   "tam": [
+    3,
+    2,
+    -2
+   ],
+   "r": 1.6,
+   "toc": 3,
+   "n": 200,
+   "cao": 1,
+   "co": 0.1,
+   "mau": [
+    0.3,
+    0.1,
+    0.4
+   ],
+   "tu": 3.6
+  },
+  {
+   "loai": "man-sang",
+   "vi": [
+    3,
+    0,
+    -2
+   ],
+   "r": 1.2,
+   "tu": 3.6,
+   "khu": 5,
+   "mau": 6303872
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1,
+      -1
+     ],
+     "huong": 30,
+     "tay": "buong"
+    }
+   ],
+   "hon": [
+    0.9,
+    0.8,
+    0.7
+   ],
+   "hon_mo": 0.9
+  },
+  "b": {
+   "ma": "ao-anh-lao-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3,
+      -2
+     ],
+     "huong": -30,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      200,
+      200
+     ],
+     "huong": 0,
+     "t0": 4.6
+    }
+   ]
+  },
+  "c": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -4,
+      2
+     ],
+     "den": [
+      4,
+      2
+     ],
+     "t0": 0,
+     "t1": 7
+    }
+   ],
+   "hon": [
+    0.7,
+    0.85,
+    1
+   ],
+   "hon_mo": 0.9
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.4,
+    7
+   ],
+   "nhin": [
+    0,
+    1.6,
+    -2
+   ],
+   "fov": 60,
+   "den": {
+    "vi": [
+     0,
+     2.6,
+     8.4
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "loc": "hue-rotate(30deg) saturate(1.2) contrast(1.15)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "chu": [
+  {
+   "text": "Vực ngoại chiến trường",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 6.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Năm lên sáu — liên minh tu chân cao cấp chỉ quy định một cách: vực ngoại chiến trường — một không gian đầy khe nứt, vô biên vô tận, đầy cương phong dễ dàng diệt cao thủ Hoá Thần. Bị cương phong thổi trúng — trừ khi đã Anh biến, lập tức bị nung thành tro. Quỷ dị nhất là khe không gian không biết lúc nào xuất hiện — bị cuốn vào, ngay Anh biến lão quái cũng khó thoát. Chỉ cường giả nước cấp sáu mới đi lại tự do trong đó.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s57"
+}

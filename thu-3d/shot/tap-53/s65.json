@@ -1,0 +1,78 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -3,
+      0.2
+     ],
+     "den": [
+      3,
+      0.2
+     ],
+     "t0": 0,
+     "t1": 5
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.4,
+    "relaxed": 0.5
+   },
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": -50,
+    "xa": 1.6,
+    "cao": -0.55
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.05,
+     0
+    ]
+   },
+   "fov": 36
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Đầu óc cậu trống rỗng — căn bản không biết những ngày qua đã giết bao nhiêu người; càng không biết người còn sống trong cốc đã nghe tên biến sắc.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s65"
+}

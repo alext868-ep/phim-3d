@@ -1,0 +1,84 @@
+{
+ "dai": 4.0,
+ "boicanh": "vach-reu",
+ "gio": "chang-vang",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      0,
+      1.2
+     ],
+     "huong": 180
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      1.2
+     ],
+     "huong": 180,
+     "tay": "buong",
+     "t0": 1.6
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.4,
+    "sad": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "hue-rotate(-20deg) saturate(0.85) brightness(0.9)"
+ },
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Ngươi tỉnh từ bao giờ?",
+   "to": 0.8,
+   "at": 2.2,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s70"
+}

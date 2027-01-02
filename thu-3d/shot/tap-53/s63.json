@@ -1,0 +1,137 @@
+{
+ "dai": 7.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "vet-sang",
+   "a": [
+    0,
+    0,
+    0
+   ],
+   "b": [
+    0,
+    60,
+    0
+   ],
+   "tu": 0.8,
+   "mau": "trang"
+  },
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    0,
+    0
+   ],
+   "r": 1.2,
+   "tu": 0.8,
+   "mau": 16777215
+  },
+  {
+   "loai": "co-phuon",
+   "vi": [
+    6,
+    0,
+    -8
+   ],
+   "mau": 1315350,
+   "cao": 2.4,
+   "huong": 90
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       1.2,
+       0,
+       0,
+       0
+      ],
+      [
+       3.0,
+       0,
+       30,
+       0
+      ]
+     ],
+     "lech": 0,
+     "t0": 1.2
+    }
+   ]
+  },
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.4,
+      -8
+     ],
+     "huong": 120,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2.4,
+    2,
+    6
+   ],
+   "nhin": [
+    2,
+    3,
+    -3
+   ],
+   "fov": 62
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.55) brightness(0.9) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "chu": [
+  {
+   "text": "50 năm",
+   "kieu": "goc",
+   "tu": 3.0,
+   "den": 6.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Quyết Minh cốc không chỉ là chỗ tranh việc dọn — còn là lối vào vực ngoại duy nhất đặt ở Triệu quốc. Ngoài giới hạn cấp ba, liên minh còn quy định: người vào dọn tu vi không quá Kết Đan. Thường khi tư cách đã định, Trúc Cơ ở lại trong cốc được truyền thẳng vào vực ngoại, không cần ra cốc — tới khi mãn hạn năm mươi năm mới được truyền về. Đằng Hoá Nguyên biết rõ điều ấy — nên mới giết cả tộc, thu hồn phách, ép Vương Lâm ra khỏi cốc. Không thì — muốn giết Vương Lâm, phải chờ năm mươi năm.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s63"
+}

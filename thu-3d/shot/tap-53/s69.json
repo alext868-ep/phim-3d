@@ -1,0 +1,86 @@
+{
+ "dai": 3.6,
+ "boicanh": "vach-reu",
+ "gio": "chang-vang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    1.35,
+    1.05
+   ],
+   "tu": 0.6,
+   "mau": "do2",
+   "co": 0.05
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      0,
+      1.2
+     ],
+     "huong": 180
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.8
+   },
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 10,
+    "xa": 0.4
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     0.02,
+     0.08
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "hue-rotate(-20deg) saturate(0.85) brightness(0.9)"
+ },
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Haizz……",
+   "vong": true,
+   "to": 0.7,
+   "at": 1.2
+  }
+ ],
+ "ma": "s69"
+}

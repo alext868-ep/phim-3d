@@ -1,0 +1,86 @@
+{
+ "dai": 7.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    2.4,
+    2.4,
+    -3
+   ],
+   "tu": 4.0,
+   "mau": "tim",
+   "co": 1.0
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.2,
+      -2
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ],
+   "co": 0.8
+  },
+  "b": {
+   "ma": "ao-anh-lao-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      -2.4
+     ],
+     "huong": -60,
+     "tay": "sau"
+    }
+   ],
+   "co": 1.8,
+   "hon": [
+    0.8,
+    0.7,
+    1.0
+   ],
+   "hon_mo": 0.9
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2,
+    5
+   ],
+   "nhin": [
+    0,
+    1.8,
+    -2
+   ],
+   "fov": 58
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.1) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Tu chân quốc tới cấp bốn mới có tư cách dự vực ngoại chiến trường. Nhưng luận thực lực — cấp bốn không thể sánh cấp năm. Chênh cảnh giới không bù được bằng số lượng: cao thủ tột đỉnh cấp bốn — Hoá Thần hậu kỳ — đặt ở cấp năm lập tức chỉ là hạng hai; trước Anh biến, yếu như trẻ con. Không quá lời mà nói — nếu không có gì bất ngờ, một Anh biến có thể diệt một nước cấp bốn; chuyện ấy trong lịch sử đã xảy ra không chỉ một lần.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s54"
+}

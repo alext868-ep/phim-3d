@@ -1,0 +1,180 @@
+{
+ "dai": 6.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "bang",
+  "dong": -3
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "sach",
+   "vi": [
+    0.4,
+    0.05,
+    0.2
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "vat",
+   "ten": "sach",
+   "vi": [
+    0.6000000000000001,
+    0.05,
+    0.2
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "vat",
+   "ten": "sach",
+   "vi": [
+    0.8,
+    0.05,
+    0.2
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "vat",
+   "ten": "sach",
+   "vi": [
+    0.4,
+    0.11,
+    0.2
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "vat",
+   "ten": "sach",
+   "vi": [
+    0.6000000000000001,
+    0.11,
+    0.2
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "vat",
+   "ten": "sach",
+   "vi": [
+    0.8,
+    0.11,
+    0.2
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "vat",
+   "ten": "sach",
+   "vi": [
+    0.4,
+    0.16999999999999998,
+    0.2
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "vat",
+   "ten": "sach",
+   "vi": [
+    0.6000000000000001,
+    0.16999999999999998,
+    0.2
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "vat",
+   "ten": "sach",
+   "vi": [
+    0.8,
+    0.16999999999999998,
+    0.2
+   ],
+   "co": 1.2
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "ly-truong-lao",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "p": {
+      "head": [
+       0,
+       0.4,
+       0
+      ]
+     },
+     "t0": 2.0
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "p": {
+      "head": [
+       0,
+       -0.4,
+       0
+      ]
+     },
+     "t0": 2.6
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.8,
+    1.3,
+    1.4
+   ],
+   "nhin": [
+    0.2,
+    0.7,
+    0
+   ],
+   "fov": 50
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.55) brightness(0.9) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Thời thượng cổ vẫn không ngừng nghiên cứu cực cảnh — nhưng về nguồn gốc, cuối cùng vẫn chỉ mò mẫm. May thay — giới hạn Hoá Thần dường như chỉ phá lệ một lần ở người trong truyền thuyết; mấy đời truyền nhân cực cảnh sau đó — đều kẹt ở Nguyên Anh hậu kỳ.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s11"
+}

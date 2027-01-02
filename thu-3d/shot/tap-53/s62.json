@@ -1,0 +1,100 @@
+{
+ "dai": 7.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    0,
+    0
+   ],
+   "r": 60,
+   "tu": -3,
+   "mau": 11575504
+  },
+  {
+   "loai": "va-cham",
+   "vi": [
+    40,
+    8,
+    0
+   ],
+   "tu": 3.6,
+   "co": 2,
+   "mau": "tim"
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       2.6,
+       60,
+       10,
+       0
+      ],
+      [
+       3.6,
+       41,
+       8,
+       0
+      ],
+      [
+       4.6,
+       55,
+       12,
+       0
+      ]
+     ],
+     "lech": 0
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    90,
+    90
+   ],
+   "nhin": [
+    0,
+    0,
+    0
+   ],
+   "fov": 62,
+   "den": {
+    "vi": [
+     0,
+     110,
+     110
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.55) brightness(0.9) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Tranh giành không kể cấp bậc — Triệu quốc cấp ba cũng vậy: để giành việc dọn dẹp vực ngoại — mới có Quyết Minh cốc. Ngoài cốc có một đại trận phong ấn — do một Hoá Thần của nước cấp bốn phụng mệnh bày từ mấy nghìn năm trước: tu sĩ từ Kết Đan trở lên, dưới Hoá Thần — đều không vào được. Cũng vì thế — Đằng Hoá Nguyên dù nhờ thuật thiên toán của một tu sĩ tiên phong đạo cốt mà biết Vương Lâm ở trong cốc, cũng không vào giết được.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s62"
+}

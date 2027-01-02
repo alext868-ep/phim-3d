@@ -1,0 +1,213 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "suong-gia",
+   "nv": "a",
+   "tu": 0.9
+  },
+  {
+   "loai": "suong-gia",
+   "nv": "c",
+   "tu": 4.0
+  },
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    5.2,
+    1.6,
+    0.2
+   ],
+   "co": 3,
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ],
+   "tu": 4.0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -6,
+      0.2
+     ],
+     "den": [
+      8,
+      0.2
+     ],
+     "t0": 0,
+     "t1": 6
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   }
+  },
+  "a": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2,
+      0.2
+     ],
+     "huong": -90,
+     "tay": "buong"
+    },
+    {
+     "hd": "nga",
+     "vi": [
+      -2,
+      0.2
+     ],
+     "huong": -90,
+     "t0": 1.6
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.6
+   }
+  },
+  "b": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       1.8,
+       8,
+       3,
+       -4
+      ],
+      [
+       2.6,
+       6,
+       3,
+       -4
+      ],
+      [
+       3.6,
+       14,
+       4,
+       -8
+      ]
+     ],
+     "lech": 0
+    }
+   ]
+  },
+  "c": {
+   "ma": "ma-truong-lao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.6,
+      0.4
+     ],
+     "huong": -90,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      5.6,
+      0.4
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.3,
+       1.5,
+       0.6
+      ],
+      "fingR": "palm"
+     },
+     "t0": 3.2
+    },
+    {
+     "hd": "nga",
+     "vi": [
+      5.6,
+      0.4
+     ],
+     "huong": -90,
+     "t0": 5.0
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.4,
+    8
+   ],
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc"
+   },
+   "fov": 60
+  }
+ ],
+ "chu": [
+  {
+   "text": "ba ngày",
+   "kieu": "goc",
+   "tu": 0.3,
+   "den": 5.6
+  }
+ ],
+ "hk": {
+  "va": [
+   [
+    0.9,
+    0.1
+   ],
+   [
+    4.0,
+    0.12
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Cứ thế — dọc đường, kẻ nào mạo phạm — đều trong một lần phất tay của Vương Lâm, thành tinh thể băng. Ngay Trúc Cơ hậu kỳ cũng không chống nổi. Chết mấy người — ai nấy đều tránh xa, không dám trêu vào. Ba ngày — tu sĩ chết dưới tay Vương Lâm không đếm xuể.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s51"
+}

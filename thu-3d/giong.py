@@ -50,6 +50,21 @@ VAI = {
     'vhtt': ('vi-VN-NamMinhNeural', '+0%', '-16Hz', '+5%'),  # Vương Hạo trưởng thành: dày, u hoài
     'ttu': ('vi-VN-NamMinhNeural', '+4%', '-20Hz', '+5%'),  # Tứ thúc: giang hồ, gan góc
     'cvt': ('vi-VN-NamMinhNeural', '+2%', '-12Hz', '+0%'),  # cha Vương Trác: run rẩy
+    'tdtk': ('vi-VN-NamMinhNeural', '-2%', '-24Hz', '+0%'),  # tập 53: trung niên Thiên Đạo Môn, tham, lạnh
+    'tdna': ('vi-VN-NamMinhNeural', '+8%', '-8Hz', '+5%'),  # sư huynh Thiên Đạo Môn, hoảng
+    'tdnu': ('vi-VN-HoaiMyNeural', '+4%', '-4Hz', '+0%'),  # sư tỷ Thiên Đạo Môn
+    'tnk': ('vi-VN-NamMinhNeural', '+12%', '+0Hz', '+5%'),  # thanh niên kiếm quang, sợ
+    'cq': ('vi-VN-NamMinhNeural', '+0%', '-4Hz', '+0%'),  # Chu Quyền, khách khí
+    'dtmt': ('vi-VN-NamMinhNeural', '+6%', '+4Hz', '+0%'),  # đệ tử ma đạo trẻ, hằn học
+    'lson': ('vi-VN-NamMinhNeural', '+14%', '+6Hz', '+5%'),  # tập 54: Lý Sơn, lanh chanh, hoảng
+    'tnvp': ('vi-VN-NamMinhNeural', '-2%', '-14Hz', '+0%'),  # trung niên dẫn đầu, ôm quyền khách khí
+    'tvp': ('vi-VN-NamMinhNeural', '+4%', '-2Hz', '+5%'),  # thanh niên Vô Phong Cốc, hừ lạnh
+    'tat': ('vi-VN-NamMinhNeural', '-4%', '-6Hz', '+0%'),  # thanh niên áo trắng Phiêu Miểu Tông, thở dài
+    'ngu': ('vi-VN-NamMinhNeural', '+10%', '-10Hz', '+5%'),  # quần chúng kêu khổ
+    'hh': ('vi-VN-HoaiMyNeural', '+8%', '+6Hz', '+0%'),  # tập 55: nữ dẫn đầu Hợp Hoan Tông, run sợ
+    'lgd': ('vi-VN-NamMinhNeural', '-6%', '-32Hz', '+0%'),  # lão giả đan Vô Phong Cốc, ngạo
+    'lp': ('vi-VN-NamMinhNeural', '+0%', '-8Hz', '+0%'),  # Liễu Phong ~30
+    'msh': ('vi-VN-NamMinhNeural', '-4%', '-26Hz', '+5%'),  # Mã sư huynh, âm trầm
     'dhn': ('vi-VN-NamMinhNeural', '-10%', '-38Hz', '+5%'),  # Đằng Hoá Nguyên: lão tổ, trầm, uy, sát khí
     'na': ('vi-VN-NamMinhNeural', '-6%', '-30Hz', '+5%'),  # nguyên anh Đằng Hoá Nguyên: nhỏ, gắt
     'dl': ('vi-VN-NamMinhNeural', '+6%', '-2Hz', '+0%'), 'dga': ('vi-VN-NamMinhNeural', '-8%', '-28Hz', '+0%'), 'css': ('vi-VN-NamMinhNeural', '-10%', '-14Hz', '-5%'), 'ddg': ('vi-VN-NamMinhNeural', '+8%', '-6Hz', '+0%'),  # Đằng Lệ, Đằng Giáp/Ất, chủ sạp sách, đệ tử Đằng gia

@@ -1,0 +1,166 @@
+{
+ "dai": 7.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -3.0,
+    0.6,
+    -3
+   ],
+   "tu": 0.4,
+   "mau": "trang",
+   "co": 0.12
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -1.5,
+    1.5,
+    -3
+   ],
+   "tu": 1.0,
+   "mau": "vang2",
+   "co": 0.12
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.0,
+    2.4,
+    -3
+   ],
+   "tu": 1.6,
+   "mau": "vang",
+   "co": 0.12
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    1.5,
+    3.3000000000000003,
+    -3
+   ],
+   "tu": 2.1999999999999997,
+   "mau": "lam2",
+   "co": 0.12
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    3.0,
+    4.2,
+    -3
+   ],
+   "tu": 2.8,
+   "mau": "tim",
+   "co": 0.12
+  }
+ ],
+ "nv": {
+  "n1": {
+   "ma": "ly-truong-lao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.5,
+      -3
+     ],
+     "huong": 0,
+     "tay": "sau",
+     "cao": 1.5
+    }
+   ],
+   "co": 0.7
+  },
+  "n2": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.0,
+      -3
+     ],
+     "huong": 0,
+     "tay": "sau",
+     "cao": 2.4
+    }
+   ],
+   "co": 0.7
+  },
+  "n3": {
+   "ma": "phac-nam-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.5,
+      -3
+     ],
+     "huong": 0,
+     "tay": "sau",
+     "cao": 3.3000000000000003
+    }
+   ],
+   "co": 0.7
+  },
+  "n4": {
+   "ma": "ao-anh-lao-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      -3
+     ],
+     "huong": 0,
+     "tay": "sau",
+     "cao": 4.2
+    }
+   ],
+   "co": 0.7
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.6,
+    5.4
+   ],
+   "nhin": [
+    0,
+    2.2,
+    -3
+   ],
+   "fov": 58
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.1) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "chu": [
+  {
+   "text": "Kết Đan → 2 · Nguyên Anh → 3 · Hoá Thần → 4 · Anh biến → 5",
+   "kieu": "goc",
+   "tu": 0.6,
+   "den": 6.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Nâng cấp tu chân quốc — trừ vài sự kiện đặc biệt — dưới cấp năm chỉ có một cách: tu sĩ bản địa tự tu tới Kết Đan, Nguyên Anh, Hoá Thần, Anh biến. Tu chân quốc cấp một có người Kết Đan thì tự động lên cấp hai; có Nguyên Anh lên cấp ba; có Hoá Thần lên cấp bốn; có Anh biến lên cấp năm.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s52"
+}
