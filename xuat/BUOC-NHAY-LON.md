@@ -16,7 +16,7 @@ So sánh dựa trên ảnh quảng bá công khai của phim gốc (chỉ xem đ
 ## Thứ tự làm (tác động ÷ công sức)
 1. **Vải** theo loại — XONG 02/01 (hết "giấy bóng").
 2. **Đổ bóng da + tóc mềm hơn** (1a, 1b) — XONG 02/01 (ảnh `xuat/anh-thu/da-toc-truoc-sau.jpg`).
-3. **Công thức ánh sáng chính + viền + AO** (2a, 2d) — làm ngay sau.
+3. **Công thức ánh sáng chính + viền + AO** (2a, 2d) — ĐANG LÀM. Đã thử 02/01: giảm fill 0,62, rim 2,6, AO 4 → gần như không đổi (phơi sáng tự động san lại); đèn chính nhân vật đã chếch 60°. **Nút thắt thật: mặt VRoid có pháp tuyến bị làm đều + ngưỡng bóng cao → mặt không bao giờ có khối**; đã thử hạ màu bóng da + shadingShift −0,3 → không đổi. Bước kế: tính lại pháp tuyến mặt (hoặc trộn 50% pháp tuyến hình học) + mặt nạ bóng mũi/ hốc mắt, thử trên 3 mẫu.
 4. **Texture CC0 cho đá/ đất/ gỗ** (3a) — lượt kế, phối hợp phim-kien-truc.
 5. Bóng mềm + khí quyển (2b, 2c), cỏ instancing (3b), HDRI (3c).
 6. FX nhiều lớp (4) — phim-canh-danh.
@@ -25,3 +25,4 @@ So sánh dựa trên ảnh quảng bá công khai của phim gốc (chỉ xem đ
 ## Nhật ký
 - 02/01/2027: vải theo loại (ảnh `xuat/anh-thu/vai-truoc-sau.jpg`).
 - 02/01/2027: da mềm + bóng ấm, tóc có dải ánh sợi (ảnh `xuat/anh-thu/da-toc-truoc-sau.jpg`).
+- 02/01/2027: thử ánh sáng tương phản + bóng da — chưa ăn (xem mục 3), đã trả lại; nút thắt là pháp tuyến mặt VRoid.
