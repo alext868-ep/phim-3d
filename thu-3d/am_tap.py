@@ -20,6 +20,39 @@ def vang(x, tre=0.18, k=0.35, n=4):  # tiếng vọng (lời nghĩ / vọng lạ
     return y
 
 
+def _that(cham, t):  # thời gian cảnh → giây thật theo cham (như engine/trandau.js thatTuCanh)
+    tt = p0 = 0.0
+    for a, b, r in sorted(cham or []):
+        gap = a - p0
+        if t <= tt + gap: return p0 + (t - tt)
+        tt += gap; sc = (b - a) * r
+        if t <= tt + sc: return a + (t - tt) / max(r, 1e-3)
+        tt += sc; p0 = b
+    return p0 + (t - tt)
+FX_VA = {'va-cham': lambda h: (h.get('tu', 0), 0.5 + 0.4 * h.get('co', 1)), 'kiem-khi': lambda h: (h.get('den', h.get('tu', 0) + 0.5), 0.45 + 0.2 * h.get('rong', 0.35)), 'vet-chem': lambda h: (h.get('den', h.get('tu', 0) + 0.2), 0.4),
+         'vong-chem': lambda h: (h.get('den', h.get('tu', 0) + 0.3), 0.45), 'song-khi': lambda h: (h.get('tu', 0) + 0.3, 0.5 + 0.2 * h.get('co', 1)), 'cu-kiem': lambda h: (h.get('den', h.get('tu', 0) + 0.6), 0.9), 'tan-cong': lambda h: (h.get('tu', 0) + 0.4, 0.6), 'phi-kiem-la': lambda h: _pkl(h),
+         'khien-sang': lambda h: ((h['va'] if isinstance(h['va'], (int, float)) else h.get('tu', 0) + 0.2), 0.6) if h.get('va') is not None else ((h.get('tu', 0) + 0.15, 0.5 + 0.3 * h['nut']) if h.get('nut') else None)}
+def _pkl(h):  # phi kiếm lao tới đích nhanh (> 4 m/s đoạn cuối) = trúng
+    D = h.get('duong')
+    if not isinstance(D, list) or len(D) < 2: return None
+    p, q = D[-1], D[-2]; v = ((p[1] - q[1]) ** 2 + (p[2] - q[2]) ** 2 + (p[3] - q[3]) ** 2) ** 0.5 / max(1e-3, p[0] - q[0])
+    return (p[0], 0.55) if v > 4 else None
+def va_shot(S, dai):  # hk.va của shot; shot có hiệu ứng chiêu mà không ghi va → sinh như engine vaTuFx
+    va = (S.get('hk') or {}).get('va', [])
+    if va or S.get('tran_tu_dong') is False or S.get('toc_do') or S.get('_cat_that'): return va
+    L = []
+    for h in S.get('hu', []):
+        f = FX_VA.get(h.get('loai'))
+        if not f or h.get('tu', 0) < -0.5: continue
+        r0 = f(h)
+        if not r0: continue
+        tc, m = r0; tt = _that(S.get('cham'), tc)
+        if 0.15 < tt < dai - 0.15: L.append([round(tt, 3), round(min(1.3, m), 2)])
+    out = []
+    for v in sorted(L):
+        if out and v[0] - out[-1][0] < 0.35: out[-1][1] = max(out[-1][1], v[1]); continue
+        out.append(v)
+    return out[:4]
 KIEM_FX = {'kiem-khi', 'vet-chem', 'vong-chem', 'cu-kiem', 'phi-kiem', 'phi-kiem-la', 'kiem-quang', 'tia-lua'}
 SFX = {
     'go': lambda d: A.go(600, 1), 'go-duc': lambda d: A.go(900, 1), 'go-tau': lambda d: A.go(420, 1), 'cop': lambda d: A.cop(1), 'tach': lambda d: A.tach(1),
@@ -89,7 +122,7 @@ def main(tap):
             if ten in NEN:
                 sig = NEN[ten](d + 0.4); n = len(sig); tt = np.arange(n) / SR
                 mix_into(N, to * sig * np.clip(np.minimum(tt / 0.2, (n / SR - tt) / 0.3), 0, 1), off - 0.2)
-        for ti, *m in (S.get('hk') or {}).get('va', []):  # khung va chạm → tiếng tự động; [t, mạnh, khung_khựng, kiểu nhe|nang|kiem|no] (cảnh đánh: tran_dau.py)
+        for ti, *m in va_shot(S, d):  # khung va chạm → tiếng tự động; [t, mạnh, khung_khựng, kiểu nhe|nang|kiem|no] (cảnh đánh: tran_dau.py)
             mm = m[0] if m else 1
             if S.get('tran_tu_dong') is not False and not S.get('toc_do'): mm = max(0.3, mm)  # sàn lực như engine nangTran
             kieu = m[2] if len(m) > 2 and m[2] else (None if S.get('tran_tu_dong') is False else ('no' if mm >= 1.1 else 'nang' if mm >= 0.5 else 'kiem' if any(h.get('loai') in KIEM_FX for h in S.get('hu', [])) else 'nhe'))  # shot cũ: suy kiểu tiếng theo lực (như engine/trandau.js nangTran)

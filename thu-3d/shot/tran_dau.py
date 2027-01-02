@@ -59,14 +59,14 @@ def that(T, t):  # nghịch: thời gian cảnh → giây thật (gần đúng)
 # ---------- tư thế dự phòng (khi máy không có clip OpenGame) — hệ nhân vật: x = trái nhân vật, z = trước mặt ----------
 P = {
     'cho': dict(handR=[-0.24, 1.18, 0.34], handL=[0.2, 1.02, 0.22], fingR='sword', fingL='palm', spine=[0.12, 0.15, 0], drop=0.1),
-    'chuan_bi': dict(handR=[-0.46, 1.38, -0.22], handL=[0.24, 1.2, 0.42], fingR='sword', fingL='sword', spine=[0.05, 0.42, 0.06], head=[0, -0.25, 0], drop=0.16),
-    'ra': dict(handR=[-0.04, 1.36, 0.72], handL=[0.32, 0.98, -0.12], fingR='sword', fingL='palm', spine=[0.2, -0.38, 0], head=[0, 0.2, 0], drop=0.13),
+    'chuan_bi': dict(handR=[-0.46, 1.22, -0.22], handL=[0.24, 1.1, 0.42], fingR='sword', fingL='sword', spine=[0.05, 0.42, 0.06], head=[0, -0.25, 0], drop=0.16),
+    'ra': dict(handR=[-0.1, 1.24, 0.72], handL=[0.32, 0.98, -0.12], fingR='sword', fingL='palm', spine=[0.2, -0.38, 0], head=[0, 0.2, 0], drop=0.13),
     'quan_tinh': dict(handR=[0.22, 1.16, 0.56], handL=[0.34, 0.95, -0.2], fingR='sword', fingL='palm', spine=[0.24, -0.5, -0.04], head=[0, 0.3, 0], drop=0.18),
     'chuong_bi': dict(handR=[-0.3, 1.0, -0.15], handL=[0.3, 1.0, -0.15], fingR='palm', fingL='palm', spine=[-0.05, 0.3, 0], drop=0.2),
-    'chuong_ra': dict(handR=[-0.12, 1.25, 0.75], handL=[0.12, 1.25, 0.75], fingR='palm', fingL='palm', spine=[0.22, 0, 0], drop=0.15),
-    'do': dict(handR=[-0.12, 1.4, 0.42], handL=[0.12, 1.32, 0.42], fingR='palm', fingL='palm', spine=[-0.12, 0, 0], head=[0.15, 0, 0], drop=0.14),
+    'chuong_ra': dict(handR=[-0.14, 1.18, 0.75], handL=[0.14, 1.18, 0.75], fingR='palm', fingL='palm', spine=[0.22, 0, 0], drop=0.15),
+    'do': dict(handR=[-0.16, 1.24, 0.42], handL=[0.16, 1.18, 0.42], fingR='palm', fingL='palm', spine=[-0.12, 0, 0], head=[0.15, 0, 0], drop=0.14),
     'trung': dict(handR=[-0.35, 1.05, 0.2], handL=[0.35, 1.0, 0.15], fingR='palm', fingL='palm', spine=[-0.42, 0.1, 0.08], head=[-0.32, 0, 0], drop=0.1),
-    'ket_an': dict(handR=[-0.03, 1.3, 0.3], handL=[0.03, 1.3, 0.3], fingR='sword', fingL='sword', spine=[0.02, 0, 0], drop=0.05),
+    'ket_an': dict(handR=[-0.03, 1.18, 0.3], handL=[0.03, 1.18, 0.3], fingR='sword', fingL='sword', spine=[0.02, 0, 0], drop=0.05),
     'tho': dict(handR=[-0.22, 0.95, 0.18], handL=[0.25, 1.0, 0.12], fingR='palm', fingL='palm', spine=[0.3, 0, 0], head=[0.15, 0, 0], drop=0.14),
     'ne': dict(handR=[-0.3, 1.2, 0.2], handL=[0.32, 1.15, 0.1], fingR='palm', fingL='palm', spine=[0.1, 0.5, 0.25], drop=0.25),
 }

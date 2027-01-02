@@ -69,9 +69,20 @@ export function nhipTim(t, bpm = 72) { const ph = ((t * bpm / 60) % 1 + 1) % 1; 
 // Lực va tối thiểu 0,3 (va cũ 0,1 gần như không rung/ loé). Tắt cả shot: "tran_tu_dong": false (hoặc chỉ phần máy: "may_danh": false).
 const MANH_KIEU = (m, kiem) => m >= 1.1 ? 'no' : m >= 0.5 ? 'nang' : kiem ? 'kiem' : 'nhe';
 export const KIEM_FX = new Set(['kiem-khi', 'vet-chem', 'vong-chem', 'cu-kiem', 'phi-kiem', 'phi-kiem-la', 'kiem-quang', 'tia-lua']);
+// shot có hiệu ứng chiêu mà không ghi hk.va (T42 "thiếu va chạm/ dư âm") → sinh va từ lúc chiêu tới đích. Thời gian hiệu ứng là thời gian cảnh → đổi ra giây thật theo cham cũ.
+const FX_VA = { 'va-cham': h => [h.tu, 0.5 + 0.4 * (h.co ?? 1)], 'kiem-khi': h => [h.den ?? (h.tu ?? 0) + 0.5, 0.45 + 0.2 * (h.rong ?? 0.35)], 'vet-chem': h => [h.den ?? (h.tu ?? 0) + 0.2, 0.4], 'vong-chem': h => [h.den ?? (h.tu ?? 0) + 0.3, 0.45], 'song-khi': h => [(h.tu ?? 0) + 0.3, 0.5 + 0.2 * (h.co ?? 1)], 'cu-kiem': h => [h.den ?? (h.tu ?? 0) + 0.6, 0.9], 'tan-cong': h => [(h.tu ?? 0) + 0.4, 0.6],
+  'phi-kiem-la': h => { const D = h.duong; if (!Array.isArray(D) || D.length < 2) return null; const p = D[D.length - 1], q = D[D.length - 2]; const v = Math.hypot(p[1] - q[1], p[2] - q[2], p[3] - q[3]) / Math.max(1e-3, p[0] - q[0]); return v > 4 ? [p[0], 0.55] : null; }, // phi kiếm lao tới đích nhanh = trúng
+  'khien-sang': h => h.va != null ? [typeof h.va === 'number' ? h.va : (h.tu ?? 0) + 0.2, 0.6] : h.nut ? [(h.tu ?? 0) + 0.15, 0.5 + 0.3 * h.nut] : null };
+export function thatTuCanh(cham, t) { let tt = 0, p0 = 0; for (const [a, b, r] of [...(cham || [])].sort((x, y) => x[0] - y[0])) { const gap = a - p0; if (t <= tt + gap) return p0 + (t - tt); tt += gap; const sc = (b - a) * r; if (t <= tt + sc) return a + (t - tt) / Math.max(r, 1e-3); tt += sc; p0 = b; } return p0 + (t - tt); } // thời gian cảnh → giây thật theo cham
+export function vaTuFx(S, DAI) {
+  if (S.hk?.va?.length || S.tran_tu_dong === false || S.toc_do || S._cat_that) return;
+  const L = []; for (const h of S.hu || []) { const f = FX_VA[h.loai]; if (!f || (h.tu ?? 0) < -0.5) continue; const r0 = f(h); if (!r0) continue; const [tc, m] = r0; const tt = thatTuCanh(S.cham, tc); if (tt > 0.15 && tt < DAI - 0.15) L.push([+tt.toFixed(3), +Math.min(1.3, m).toFixed(2)]); }
+  L.sort((a, b) => a[0] - b[0]); const out = []; for (const v of L) { const p = out[out.length - 1]; if (p && v[0] - p[0] < 0.35) { p[1] = Math.max(p[1], v[1]); continue; } out.push(v); }
+  if (out.length) { S.hk = S.hk || {}; S.hk.va = out.slice(0, 4); S._va_tu_fx = 1; }
+}
 export function laShotDanhCu(S) { return !!(S.hk?.va?.length) && S.tran_tu_dong !== false && !S.toc_do && !S._cat_that; }
 export function nangTran(S, DAI, FPS = FPS0) {
-  if (!laShotDanhCu(S)) return null;
+  vaTuFx(S, DAI); if (!laShotDanhCu(S)) return null;
   const kiem = (S.hu || []).some(h => KIEM_FX.has(h.loai));
   S.hk.va = S.hk.va.map(v => { const m = Math.max(0.3, v[1] ?? 1); return [v[0], m, v[2] ?? (m >= 1 ? 4 : m >= 0.5 ? 3 : 2), v[3] ?? MANH_KIEU(m, kiem)]; });
   const vaMax = S.hk.va.reduce((a, v) => (v[1] > a[1] ? v : a), S.hk.va[0]);
