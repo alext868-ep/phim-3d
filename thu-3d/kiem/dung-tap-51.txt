@@ -1,23 +1,23 @@
 ## tap-51 — Tiên Nghịch — Tập 51: Ngọc giản hồn phách
-Dài 10'30" · 85 shot · **216 cú cắt** · TB **2.9 s**/cú · trung vị 2.7 · p10 1.7 · p90 4.1 · dài nhất 11.1 s
-Phân bố: <1 s 0 · 1–2 46 · 2–3 81 · 3–5 74 · 5–8 14 · **>8 s 1** · đổi cỡ cảnh 85% số cắt · 5 cảnh (đổi bối cảnh/ giờ) · 10 shot có chuyển cảnh (mờ/ đen)
-Theo loại: thoai-cang 105 cú TB 2.4 s (chuẩn 1.5–3.5) · lang 17 cú TB 3.9 s (chuẩn 4–8) · danh 7 cú TB 3.5 s (chuẩn 0.3–2.5) · hanh-dong 28 cú TB 2.6 s (chuẩn 1.5–4) · canh 7 cú TB 2.5 s (chuẩn 2.5–6) · thoai 13 cú TB 2.7 s (chuẩn 2–5) · cang 2 cú TB 2.0 s (chuẩn 1–2.5) · thoai-lang 37 cú TB 4.3 s (chuẩn 3–6.5)
-Đường cong (s/cú theo phút): 2.5 → 2.5 → 2.6 → 2.4 → 2.7 → 3.8 → 4.3 → 3.3 → 3.5 → 2.7 → 5.5
-Lỗi nhịp: 17 — deu ×17
+Dài 10'01" · 85 shot · **199 cú cắt** · TB **3.0 s**/cú · trung vị 2.9 · p10 1.6 · p90 4.6 · dài nhất 11.5 s
+Phân bố: <1 s 0 · 1–2 44 · 2–3 64 · 3–5 74 · 5–8 16 · **>8 s 1** · đổi cỡ cảnh 85% số cắt · 5 cảnh (đổi bối cảnh/ giờ) · 10 shot có chuyển cảnh (mờ/ đen)
+Theo loại: thoai-cang 78 cú TB 2.3 s (chuẩn 1.5–3.5) · lang 18 cú TB 3.9 s (chuẩn 4–8) · hanh-dong 28 cú TB 2.6 s (chuẩn 1.5–4) · thoai-lang 47 cú TB 4.3 s (chuẩn 3–6.5) · canh 10 cú TB 2.4 s (chuẩn 2.5–6) · thoai 12 cú TB 2.9 s (chuẩn 2–5) · cang 2 cú TB 2.0 s (chuẩn 1–2.5) · danh 4 cú TB 3.2 s (chuẩn 0.3–2.5)
+Đường cong (s/cú theo phút): 2.5 → 2.7 → 3.3 → 2.4 → 3.2 → 4.3 → 3.5 → 3.5 → 2.9 → 2.7 → -
+Mốc mặt 10 (theo số đo tệp shot): **3** — ✗ đều 15 ≤ 8 · ✓ cắt nhảy 1 ≤ 1 · ✓ CV 0.43 ≥ 0,4 · ✓ đường cong cao/thấp 1.79 ≥ 1,5 · ✓ thiết lập/ chuyển/ kết/ móc: 0 lỗi · ✓ cú > 8 s không lý do: 0 · J/L-cut qua biên: 6 (cần xem video: phản ứng, J/L, chuyển cảnh, móc câu, thẻ)
+Lỗi nhịp: 16 — deu ×15 · lap-co ×1
 - [deu] s02 4.8 s: 3 cú liền cùng độ dài (2.6/2.15/2.63 s)
-- [deu] s10 77.8 s: 3 cú liền cùng độ dài (2.15/1.96/2.05 s)
-- [deu] s10 79.9 s: 3 cú liền cùng độ dài (1.96/2.05/2.54 s)
-- [deu] s13 97.9 s: 3 cú liền cùng độ dài (4/4.1/3.5 s)
-- [deu] s38 297.6 s: 3 cú liền cùng độ dài (4/4.33/4.1 s)
-- [deu] s38 305.2 s: 3 cú liền cùng độ dài (4.1/3.5/3.5 s)
-- [deu] s38 308.7 s: 3 cú liền cùng độ dài (3.5/3.5/3.69 s)
-- [deu] s39 312.4 s: 3 cú liền cùng độ dài (3.5/3.69/4.1 s)
-- [deu] s39 316.5 s: 3 cú liền cùng độ dài (3.69/4.1/3.5 s)
-- [deu] s39 320.0 s: 3 cú liền cùng độ dài (4.1/3.5/3.5 s)
-- [deu] s39 323.5 s: 3 cú liền cùng độ dài (3.5/3.5/3.5 s)
-- [deu] s39 327.0 s: 3 cú liền cùng độ dài (3.5/3.5/3.5 s)
-- [deu] s39 330.5 s: 3 cú liền cùng độ dài (3.5/3.5/3.5 s)
-- [deu] s39 334.0 s: 3 cú liền cùng độ dài (3.5/3.5/3.4 s)
-- [deu] s40 345.0 s: 3 cú liền cùng độ dài (4.1/3.5/3.5 s)
-- [deu] s40 348.5 s: 3 cú liền cùng độ dài (3.5/3.5/3.5 s)
-- [deu] s80 589.8 s: 3 cú liền cùng độ dài (2.15/2/2 s)
+- [deu] s10 77.8 s: 3 cú liền cùng độ dài (1.98/2.05/2.54 s)
+- [deu] s13 95.8 s: 3 cú liền cùng độ dài (4/4.1/3.5 s)
+- [lap-co] s15 105.2 s: 2 cú liền cùng cỡ + cùng người (tay→tay can mn, qua biên shot) = cắt nhảy
+- [deu] s28 215.3 s: 3 cú liền cùng độ dài (1.96/1.75/1.75 s)
+- [deu] s38 282.0 s: 3 cú liền cùng độ dài (4/4.33/4.1 s)
+- [deu] s38 289.6 s: 3 cú liền cùng độ dài (4.1/3.5/3.5 s)
+- [deu] s38 293.1 s: 3 cú liền cùng độ dài (3.5/3.5/3.4 s)
+- [deu] s39 304.1 s: 3 cú liền cùng độ dài (4.1/3.5/3.5 s)
+- [deu] s39 307.6 s: 3 cú liền cùng độ dài (3.5/3.5/3.5 s)
+- [deu] s39 311.1 s: 3 cú liền cùng độ dài (3.5/3.5/3.5 s)
+- [deu] s39 314.6 s: 3 cú liền cùng độ dài (3.5/3.5/3.5 s)
+- [deu] s39 318.1 s: 3 cú liền cùng độ dài (3.5/3.5/3.19 s)
+- [deu] s40 328.9 s: 3 cú liền cùng độ dài (4.1/3.5/3.5 s)
+- [deu] s40 332.4 s: 3 cú liền cùng độ dài (3.5/3.5/3.5 s)
+- [deu] s80 560.3 s: 3 cú liền cùng độ dài (2.15/2/2 s)

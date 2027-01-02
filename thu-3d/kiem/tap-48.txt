@@ -89,3 +89,6 @@ s51: tay k1 che mặt t=17.1 → engine hạ tay (sửa shot cho gọn)
 s37: diễn xuất — dt quay đầu khỏi máy cận (148°) → engine xoay mặt về máy 52°
 s37: diễn xuất — qn quay đầu khỏi máy cận (85°) → engine xoay mặt về máy 0°
 s37: xoay vòng — dt quay 393° trong 2 s (t=2.3) — hướng muốn đổi liên tục (vòng phản hồi?)
+s37: diễn xuất — dt quay đầu khỏi máy cận (148°) → engine xoay mặt về máy 52°
+s37: diễn xuất — qn quay đầu khỏi máy cận (85°) → engine xoay mặt về máy 0°
+s37: xoay vòng — dt quay 393° trong 2 s (t=2.3) — hướng muốn đổi liên tục (vòng phản hồi?)

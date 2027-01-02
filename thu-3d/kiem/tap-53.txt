@@ -534,3 +534,21 @@ s50: diễn xuất — c3 (de-tu-hnp) trượt chân (4.61 m/s, t≈3.3) — s�
 s50: diễn xuất — m0 (hac-y-nhan) trượt chân (4.47 m/s, t≈3.3) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
 s50: diễn xuất — m2 (de-tu-vo-phong) trượt chân (4.47 m/s, t≈3.3) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
 s50: diễn xuất — m3 (thanh-nien-ao-hoa) trượt chân (4.47 m/s, t≈3.3) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s05: diễn xuất — c quay đầu khỏi máy cận (90°) → engine xoay mặt về máy 6°
+s14: xoay vòng — c quay 403° trong 2 s (t=6.3) — hướng muốn đổi liên tục (vòng phản hồi?)
+s14: diễn xuất — c (hac-y-nhan) đứng đơ > 3 s lúc có thoại (t≈16.8) — thêm hành động/ bỏ "khong_dien"
+s20: vl lọt sâu vào đồ vật (cần sửa shot)
+s20: máy mốc 0 bị vật chắn → tiến qua  (t0, t=0.0)
+s13: c lọt sâu vào đồ vật (cần sửa shot)
+s13: diễn xuất — c (hac-y-nhan) đứng đơ > 3 s lúc có thoại (t≈9.0) — thêm hành động/ bỏ "khong_dien"
+s13: diễn xuất — c quay đầu khỏi máy cận (93°) → engine xoay mặt về máy 8°
+s13: diễn xuất — x0 quay đầu khỏi máy cận (94°) → engine xoay mặt về máy 9°
+s46: xoay vòng — vl quay 446° trong 2 s (t=2.0) — hướng muốn đổi liên tục (vòng phản hồi?)
+s50: máy mốc 0 bị vật chắn → tiến qua  (c3, t=3.1)
+s50: diễn xuất — c0 (de-tu-huyen-dao-nam) trượt chân (4.47 m/s, t≈3.3) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s50: diễn xuất — c1 (hoang-y-de-tu) trượt chân (4.64 m/s, t≈3.3) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s50: diễn xuất — c2 (chu-quyen) trượt chân (4.33 m/s, t≈3.3) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s50: diễn xuất — c3 (de-tu-hnp) trượt chân (4.61 m/s, t≈3.3) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s50: diễn xuất — m0 (hac-y-nhan) trượt chân (4.47 m/s, t≈3.3) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s50: diễn xuất — m2 (de-tu-vo-phong) trượt chân (4.47 m/s, t≈3.3) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s50: diễn xuất — m3 (thanh-nien-ao-hoa) trượt chân (4.47 m/s, t≈3.3) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)

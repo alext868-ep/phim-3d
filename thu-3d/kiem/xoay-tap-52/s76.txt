@@ -1,2 +1,2 @@
-s76: xoay vòng — km quay 362° trong 2 s (t=10.3) — hướng muốn đổi liên tục (vòng phản hồi?)
-s76: xoay vòng — x6 quay 362° trong 2 s (t=10.3) — hướng muốn đổi liên tục (vòng phản hồi?)
+s76: xoay vòng — km quay 448° trong 2 s (t=5.0) — hướng muốn đổi liên tục (vòng phản hồi?)
+s76: xoay vòng — x6 quay 448° trong 2 s (t=5.0) — hướng muốn đổi liên tục (vòng phản hồi?)

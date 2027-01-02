@@ -1,15 +1,17 @@
 ## tap-53 — Tiên Nghịch — Tập 53: Cực cảnh giáng thế
-Dài 13'07" · 75 shot · **244 cú cắt** · TB **3.2 s**/cú · trung vị 3.0 · p10 1.2 · p90 5.4 · dài nhất 14.4 s
-Phân bố: <1 s 16 · 1–2 53 · 2–3 46 · 3–5 95 · 5–8 31 · **>8 s 3** · đổi cỡ cảnh 93% số cắt · 19 cảnh (đổi bối cảnh/ giờ) · 32 shot có chuyển cảnh (mờ/ đen)
-Theo loại: thoai-cang 103 cú TB 2.4 s (chuẩn 1.5–3.5) · lang 10 cú TB 4.1 s (chuẩn 4–8) · thoai-lang 71 cú TB 4.4 s (chuẩn 3–6.5) · thoai 19 cú TB 4.3 s (chuẩn 2–5) · danh 29 cú TB 1.8 s (chuẩn 0.3–2.5) · canh 3 cú TB 3.5 s (chuẩn 2.5–6) · hanh-dong 9 cú TB 4.1 s (chuẩn 1.5–4)
-Đường cong (s/cú theo phút): 3.2 → 4.0 → 2.9 → 3.3 → 4.3 → 3.0 → 2.9 → 2.5 → 3.2 → 4.3 → 3.2 → 2.5 → 4.0 → 60.0
-Lỗi nhịp: 9 — deu ×5 · tinh-dai ×1 · lap-co ×1 · dan-dai ×2
+Dài 13'03" · 75 shot · **234 cú cắt** · TB **3.3 s**/cú · trung vị 3.4 · p10 1.4 · p90 5.4 · dài nhất 14.4 s
+Phân bố: <1 s 16 · 1–2 44 · 2–3 43 · 3–5 94 · 5–8 35 · **>8 s 2** · đổi cỡ cảnh 94% số cắt · 19 cảnh (đổi bối cảnh/ giờ) · 32 shot có chuyển cảnh (mờ/ đen)
+Theo loại: thoai-cang 90 cú TB 2.5 s (chuẩn 1.5–3.5) · lang 11 cú TB 3.9 s (chuẩn 4–8) · thoai-lang 78 cú TB 4.5 s (chuẩn 3–6.5) · thoai 16 cú TB 4.6 s (chuẩn 2–5) · danh 29 cú TB 1.8 s (chuẩn 0.3–2.5) · canh 2 cú TB 3.3 s (chuẩn 2.5–6) · hanh-dong 8 cú TB 4.1 s (chuẩn 1.5–4)
+Đường cong (s/cú theo phút): 3.2 → 4.0 → 2.9 → 3.3 → 4.3 → 3.0 → 2.9 → 3.2 → 4.6 → 4.6 → 3.0 → 2.4 → 3.8 → -
+Mốc mặt 10 (theo số đo tệp shot): **5** — ✓ đều 8 ≤ 8 · ✓ cắt nhảy 0 ≤ 1 · ✓ CV 0.53 ≥ 0,4 · ✓ đường cong cao/thấp 1.92 ≥ 1,5 · ✓ thiết lập/ chuyển/ kết/ móc: 0 lỗi · ✓ cú > 8 s không lý do: 0 · J/L-cut qua biên: 2 (cần xem video: phản ứng, J/L, chuyển cảnh, móc câu, thẻ)
+Lỗi nhịp: 10 — deu ×8 · dan-dai ×2
 - [deu] s07 76.6 s: 3 cú liền cùng độ dài (4.1/3.5/3.5 s)
-- [deu] s60 601.1 s: 3 cú liền cùng độ dài (4.07/4.36/4.1 s)
-- [deu] s60 608.7 s: 3 cú liền cùng độ dài (4.1/3.5/3.5 s)
-- [deu] s60 612.2 s: 3 cú liền cùng độ dài (3.5/3.5/3.5 s)
-- [deu] s60 615.7 s: 3 cú liền cùng độ dài (3.5/3.5/3.5 s)
-- [tinh-dai] s71 751.1 s: một góc 8.1 s (can, có thoại) không lý do — ghi "ly_do" nếu cố ý
-- [lap-co] s72 759.3 s: 2 cú liền cùng cỡ + cùng người (can→tay can vl, qua biên shot) = cắt nhảy
+- [deu] s60 597.7 s: 3 cú liền cùng độ dài (4.07/4.36/4.1 s)
+- [deu] s60 605.3 s: 3 cú liền cùng độ dài (4.1/3.5/3.5 s)
+- [deu] s60 608.8 s: 3 cú liền cùng độ dài (3.5/3.5/3.5 s)
+- [deu] s60 612.3 s: 3 cú liền cùng độ dài (3.5/3.5/3.5 s)
+- [deu] s65 699.4 s: 3 cú liền cùng độ dài (2.04/2.6/2.59 s)
+- [deu] s71 751.9 s: 3 cú liền cùng độ dài (4.4/4.23/3.89 s)
+- [deu] s72 755.8 s: 3 cú liền cùng độ dài (4.23/3.89/4.1 s)
 - [dan-dai] s03 11.1 s: đoạn dẫn 223 s (s03–s16): 6 kiểu hình, 65% là mong-canh/dem, 76% tối, 1 shot có VL nghe/ nghĩ → K13: ≤ 20 s cùng kiểu, xen tranh cuộn/ bản đồ/ cảnh sáng/ chữ số liệu + cận VL nghe
-- [dan-dai] s51 433.5 s: đoạn dẫn 296 s (s51–s67): 5 kiểu hình, 56% là mong-canh/dem, 59% tối, 4 shot có VL nghe/ nghĩ → K13: ≤ 20 s cùng kiểu, xen tranh cuộn/ bản đồ/ cảnh sáng/ chữ số liệu + cận VL nghe
+- [dan-dai] s51 430.0 s: đoạn dẫn 296 s (s51–s67): 5 kiểu hình, 56% là mong-canh/dem, 59% tối, 4 shot có VL nghe/ nghĩ → K13: ≤ 20 s cùng kiểu, xen tranh cuộn/ bản đồ/ cảnh sáng/ chữ số liệu + cận VL nghe

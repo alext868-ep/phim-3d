@@ -1,7 +1,9 @@
 ## tap-52 — Tiên Nghịch — Tập 52: Điệu kiếp
-Dài 9'51" · 92 shot · **176 cú cắt** · TB **3.4 s**/cú · trung vị 3.1 · p10 1.7 · p90 5.0 · dài nhất 12.0 s
-Phân bố: <1 s 0 · 1–2 31 · 2–3 47 · 3–5 68 · 5–8 28 · **>8 s 2** · đổi cỡ cảnh 86% số cắt · 13 cảnh (đổi bối cảnh/ giờ) · 14 shot có chuyển cảnh (mờ/ đen)
-Theo loại: thoai-cang 67 cú TB 2.4 s (chuẩn 1.5–3.5) · lang 28 cú TB 3.8 s (chuẩn 4–8) · thoai 17 cú TB 4.5 s (chuẩn 2–5) · canh 2 cú TB 4.3 s (chuẩn 2.5–6) · hanh-dong 6 cú TB 3.3 s (chuẩn 1.5–4) · thoai-lang 43 cú TB 4.3 s (chuẩn 3–6.5) · cang 11 cú TB 1.7 s (chuẩn 1–2.5) · danh 2 cú TB 6.1 s (chuẩn 0.3–2.5)
-Đường cong (s/cú theo phút): 2.9 → 4.6 → 3.2 → 4.6 → 3.2 → 3.5 → 3.5 → 2.3 → 3.8 → 4.0
-Lỗi nhịp: 1 — deu ×1
-- [deu] s55 362.0 s: 3 cú liền cùng độ dài (2.15/1.99/1.64 s)
+Dài 9'38" · 92 shot · **171 cú cắt** · TB **3.4 s**/cú · trung vị 3.1 · p10 1.7 · p90 5.2 · dài nhất 12.0 s
+Phân bố: <1 s 0 · 1–2 29 · 2–3 46 · 3–5 64 · 5–8 31 · **>8 s 1** · đổi cỡ cảnh 85% số cắt · 13 cảnh (đổi bối cảnh/ giờ) · 14 shot có chuyển cảnh (mờ/ đen)
+Theo loại: thoai-cang 63 cú TB 2.4 s (chuẩn 1.5–3.5) · lang 26 cú TB 3.7 s (chuẩn 4–8) · thoai 16 cú TB 4.7 s (chuẩn 2–5) · canh 2 cú TB 4.3 s (chuẩn 2.5–6) · hanh-dong 8 cú TB 3.6 s (chuẩn 1.5–4) · thoai-lang 43 cú TB 4.3 s (chuẩn 3–6.5) · cang 11 cú TB 1.7 s (chuẩn 1–2.5) · danh 2 cú TB 5.6 s (chuẩn 0.3–2.5)
+Đường cong (s/cú theo phút): 2.9 → 5.0 → 3.2 → 4.3 → 3.5 → 3.3 → 2.7 → 2.9 → 3.5 → 6.0
+Mốc mặt 10 (theo số đo tệp shot): **4** — ✓ đều 2 ≤ 8 · ✓ cắt nhảy 0 ≤ 1 · ✓ CV 0.45 ≥ 0,4 · ✓ đường cong cao/thấp 2.20 ≥ 1,5 · ✓ thiết lập/ chuyển/ kết/ móc: 0 lỗi · ✓ cú > 8 s không lý do: 0 · J/L-cut qua biên: 12 (cần xem video: phản ứng, J/L, chuyển cảnh, móc câu, thẻ)
+Lỗi nhịp: 2 — deu ×2
+- [deu] s55 364.7 s: 3 cú liền cùng độ dài (2.15/1.99/1.64 s)
+- [deu] s60 404.9 s: 3 cú liền cùng độ dài (2.2/2.06/1.71 s)

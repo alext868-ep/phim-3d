@@ -1,0 +1,20 @@
+## tap-46 — Tiên Nghịch — Tập 46: Ngô Vũ
+Dài 9'40" · 79 shot · **208 cú cắt** · TB **2.8 s**/cú · trung vị 2.5 · p10 1.5 · p90 4.5 · dài nhất 7.4 s
+Phân bố: <1 s 2 · 1–2 57 · 2–3 78 · 3–5 60 · 5–8 11 · **>8 s 0** · đổi cỡ cảnh 84% số cắt · 20 cảnh (đổi bối cảnh/ giờ) · 17 shot có chuyển cảnh (mờ/ đen)
+Theo loại: thoai-cang 98 cú TB 2.8 s (chuẩn 1.5–3.5) · lang 3 cú TB 2.5 s (chuẩn 4–8) · cang 31 cú TB 2.0 s (chuẩn 1–2.5) · hanh-dong 24 cú TB 1.9 s (chuẩn 1.5–4) · canh 9 cú TB 2.9 s (chuẩn 2.5–6) · thoai-lang 34 cú TB 4.1 s (chuẩn 3–6.5) · thoai 9 cú TB 3.3 s (chuẩn 2–5)
+Đường cong (s/cú theo phút): 2.0 → 2.1 → 3.8 → 2.9 → 3.0 → 3.2 → 2.9 → 3.2 → 3.5 → 3.8
+Mốc mặt 10 (theo số đo tệp shot): **3** — ✗ đều 13 ≤ 8 · ✓ cắt nhảy 0 ≤ 1 · ✓ CV 0.43 ≥ 0,4 · ✓ đường cong cao/thấp 1.88 ≥ 1,5 · ✓ thiết lập/ chuyển/ kết/ móc: 0 lỗi · ✓ cú > 8 s không lý do: 0 · J/L-cut qua biên: 8 (cần xem video: phản ứng, J/L, chuyển cảnh, móc câu, thẻ)
+Lỗi nhịp: 13 — deu ×13
+- [deu] s06 23.6 s: 3 cú liền cùng độ dài (1.9/1.73/1.5 s)
+- [deu] s09 35.9 s: 3 cú liền cùng độ dài (2.4/2.23/1.8 s)
+- [deu] s09 37.7 s: 3 cú liền cùng độ dài (2.23/1.8/2.2 s)
+- [deu] s10 42.4 s: 3 cú liền cùng độ dài (2.2/2.5/2.5 s)
+- [deu] s12 52.1 s: 3 cú liền cùng độ dài (2.4/2.2/1.8 s)
+- [deu] s13 53.9 s: 3 cú liền cùng độ dài (2.2/1.8/2.16 s)
+- [deu] s21 91.0 s: 3 cú liền cùng độ dài (2/2.57/2.45 s)
+- [deu] s21 93.4 s: 3 cú liền cùng độ dài (2.57/2.45/2.55 s)
+- [deu] s24 102.6 s: 3 cú liền cùng độ dài (1.9/1.73/2.1 s)
+- [deu] s24 104.7 s: 3 cú liền cùng độ dài (1.73/2.1/1.9 s)
+- [deu] s25 106.6 s: 3 cú liền cùng độ dài (2.1/1.9/1.7 s)
+- [deu] s63 520.2 s: 3 cú liền cùng độ dài (4.8/4.38/4.2 s)
+- [deu] s69 550.9 s: 3 cú liền cùng độ dài (2.27/2.4/2.3 s)
