@@ -1,3 +1,7 @@
 a2: tay vl che mặt t=1.0 → engine hạ tay (sửa shot cho gọn)
 a2: máy mốc 2 cắt đầu → ngóc máy (vl, t=2.7)
 a3: vl lọt vào đồ vật → đẩy ra 0.68m
+a2: tay vl che mặt t=1.4 → engine hạ tay (sửa shot cho gọn)
+a2: máy mốc 2 cắt đầu → ngóc máy (vl, t=2.7)
+a3: vl lọt vào đồ vật → đẩy ra 0.68m
+a3: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.9 — dùng ấn/ tay tự nhiên, khuỷu gập
