@@ -699,3 +699,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - 03/01/2027 (phim-my-thuat): **ĐÃ SỬA (xoá phông) — Mac dùng cho nháp tập kế** (cuốn chiếu, không render lại T52): DOF giảm mạnh, chỉ cận có chủ đích, trung/ toàn không xoá phông, nhoè tối đa 8 px, tiền cảnh không mờ che mặt (xuat/KINH-NGHIEM-TAP-52.md).
 - Tập 63: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-63.md, Việt 104 ≈ Trung 121 "Không biết sống chết"; đối chiếu kich-ban/DOI-CHIEU/chuong-121.md)
 - 03/01/2027 (phim-my-thuat): màn sáng (`man-sang`) nhìn xuyên rõ người phía sau (T53 nháp: nhân vật thành bóng trắng xanh). **Mac dùng cho nháp tập kế** (cuốn chiếu).
+- 03/01/2027 (phim-my-thuat): thêm luật "chi sát máy" (tay/ cẳng tay < 0,45 m trước ống kính → lùi máy). **Mac dùng cho nháp tập kế**; gặp cảnh báo `KIEM … tay/ cẳng tay sát máy` trong kiem/ thì báo lại.
