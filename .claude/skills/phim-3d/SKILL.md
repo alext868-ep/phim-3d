@@ -23,6 +23,7 @@ description: Quy trình DUY NHẤT làm phim Tiên Nghịch 3D toon (three.js + 
 - `tu-the.md` — tư thế đẹp, 12 nguyên lý hoạt hình, nhịp anime "đánh trên hai", tay kết ấn, nguồn mocap cho thương mại.
 - `anh-sang.md` — ánh sáng toon kể chuyện, bóng đổ three.js (bias, hộp bóng), AO N8AO, thứ tự hậu kỳ.
 - `vrm.md` — tham số MToon tường minh, lò xo tóc, biểu cảm, nhép miệng theo âm tiết tiếng Việt, VRMA.
+- `kien-truc.md` — kiến trúc tông môn/ cung điện (02/01/2027): tỉ lệ cột/ mái/ bậc, màu ngói theo cấp bậc, bố cục trục + nhiều tầng sân; thư viện `engine/kientruc.js`. Tông môn KHÔNG dùng nhà vách đất `nha()`.
 - `hau-ky.md` — ghép ffmpeg an toàn, CRF, chuẩn âm -14 LUFS, kiểm khung lạc (Mac).
 - Đề xuất engine chờ tích hợp: `thu-3d/de-xuat/README.md`. Tóm tắt nghiên cứu nguồn: `xuat/NGHIEN-CUU.md`.
 

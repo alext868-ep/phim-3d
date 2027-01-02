@@ -9,6 +9,14 @@ node dung_tap.mjs tap-NN --song 3     # render mọi shot + am_tap.py + ghép �
 node ghep_tong.mjs                     # khi đủ 6 tập → xuat/tien-nghich-chuong-1-10.mp4 (+ bản nén 720p)
 ```
 
+
+## RENDER LẠI VÌ KIẾN TRÚC TÔNG MÔN (phim-kien-truc 02/01/2027) — gộp vào đợt render toàn bộ tiếp theo
+Chủ dự án: "tông môn mà nhà như nhà tranh vách đất". Thư viện `engine/kientruc.js` (điện mái kép đuôi yến, đấu củng, lan can bạch ngọc, sơn môn, lầu, tháp, quần thể núi trong mây) thay nhà vách đất ở các bối cảnh tông môn. Vị trí người/ cửa giữ nguyên → không sửa shot, chỉ render lại:
+- `hnp-khu`: tập 6, 7, 8, 9, 10, 13, 14, 15, 16, 17, 21, 22, 23, 26, 28, 34, 36 (+ mẫu chuẩn m02, m03)
+- `chinh-vien`: tập 7, 9, 10, 11, 14, 15, 17, 20, 21, 22, 27 · `vuon-thuoc`: 7, 8, 9, 10, 17, 19, 20, 23, 27
+- `thuong-tung`: tập 23, 24, 25, 26, 28, 29, 30, 49 · `bai-khao-hach`: 2, 4, 10, 11, 34 · `bac-da`: 3, 6 · `kiem-linh-cac`: 3, 20 · `cong-nui`: 1
+Tổng: tập 1–4, 6–11, 13–17, 19–30, 34, 36, 49. Nháp 480p trước; cảnh nào thấy nhà/ núi che mặt người thì báo phim-kien-truc.
+
 ## Backlog B10, B14 XONG phần engine (phim-my-thuat 02/01/2027): đoàn ngự kiếm tự dàn đội hình, người ngã không chồng nhau — gộp render v2 (T26, T28, T30 ảnh hưởng).
 
 ## Backlog B3, B7, B8 XONG phần engine (phim-my-thuat 02/01/2027): núi xa 3 tầng (mọi bối cảnh có núi), quần chúng đa dạng — gộp render v2. **Mac xác nhận**: tập 1 trên Releases (04:40Z) trích khung vẫn thấy tẩu cầm ngang/ sách nghiêng như bản cũ → có render bằng engine sau commit cầm nắm 3baa7a1 không? Nếu chưa: `git pull` rồi render lại (engine đổi → dung_tap tự render hết).

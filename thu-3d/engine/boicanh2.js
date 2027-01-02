@@ -3,6 +3,7 @@
 import { THREE, V, V3, clamp, lerp, rnd, hash, toon, mesh, box, canvasTex, deg, NHIEU_GLSL } from './core.js';
 import { BOICANH, manSuong, tungDep, nuiXa, cay, nha, maiCong, hangRao, denLong, chum, coPhuon, chauCay, denDau, banGhe, ghe } from './boicanh.js';
 import { nhieu, daMat, daKhoi } from './chatlieu.js';
+import * as KT from './kientruc.js';
 import { rongDa, quanTai, chumSang } from './tuongda.js';
 import { leuVai, xeTieu } from './trai.js';
 
@@ -62,7 +63,7 @@ BOICANH['vuon-thuoc'] = (k, o) => {
   hangRao(s, [-5, -5], [6, -5]); hangRao(s, [6, -5], [6, 5]); hangRao(s, [-5, 5], [6, 5]); hangRao(s, [-5, -5], [-5, 2.6]);
   const cg = new THREE.Group(); cg.position.set(-5, 0, 3.8); s.add(cg); const go = toon(0x6a3a22); for (const z of [-1.1, 1.1]) box(cg, 0.25, 2.6, 0.25, go, [0, 1.3, z]); box(cg, 0.35, 0.3, 2.7, go, [0, 2.6, 0]); maiCong(cg, 0.9, 3.0, 0.6, [0, 2.75, 0], { rot: Math.PI / 2, lift: 0.25, over: 0.3 });
   k.congVuon = V(-5, 1.2, 3.8);
-  nha(s, { vi: [4.5, 0, -6.6], w: 3.6, d: 3, h: 2.4, cuaSo: [0.9] }); // gian nhà góc vườn (Tôn trưởng lão)
+  KT.phong(s, { vi: [4.5, 0, -6.6], w: 3.6, d: 3, h: 2.4, cuaSo: [0.9], ngoi: 'luc', cu: 0.2, nen: 0.25 }); // gian nhà góc vườn (Tôn trưởng lão)
   for (const [x, z] of [[7.5, -3], [7.8, 3], [-7, -4]]) cay(s, [x, 0, z], 1.5, x * 3 | 0);
   chum(s, [5.4, 0, -4.2], 0.8); chauCay(s, [3.4, 0, -4.6], 1.2);
   k.capNhat.push(t => { for (let i = 0; i < 30; i++) { const x = -3 + hash(i, 51) * 7, z = -4 + hash(i, 52) * 7; k.FX.emit(V(x, 0.5 + ((t * 0.15 + hash(i, 53)) % 1) * 1.5, z), 0.03, [0.7, 1, 0.75], 0.3); } }); // linh khí lãng đãng trên vườn
@@ -73,13 +74,14 @@ BOICANH['vuon-thuoc'] = (k, o) => {
 BOICANH['chinh-vien'] = (k, o) => {
   const s = k.scene; mesh(new THREE.PlaneGeometry(120, 120), daMat('#8a857a', 0.1, 24), s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
   const trang = toon(0xe8e2d4), ngoiDo = toon(0x3a3438);
-  for (const [x, z, w, r] of [[0, -10, 26, 0], [-13, 0, 20, Math.PI / 2], [13, 0, 20, Math.PI / 2]]) { const g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = r; s.add(g); box(g, w, 3.0, 0.5, trang, [0, 1.5, 0]); box(g, w + 0.6, 0.25, 1.0, ngoiDo, [0, 3.1, 0]); }
+  for (const [x, z, w, r] of [[0, -12, 26, 0], [-13, -1, 22, Math.PI / 2], [13, -1, 22, Math.PI / 2]]) { const g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = r; s.add(g); box(g, w, 3.0, 0.5, trang, [0, 1.5, 0]); box(g, w + 0.1, 0.5, 0.56, toon(0x8a8478), [0, 0.25, 0], { outline: false }); KT.maiCong(g, { w: w, d: 0.6, h: 0.35, kieu: 'hiet', ngoi: 'luc', over: 0.3, lift: 0.04, sweep: 0, nocThu: false, khongXiVan: true, vi: [0, 3.0, 0] }); } // tường trắng chân gạch, mũ tường ngói lưu ly xanh
   const cg = new THREE.Group(); cg.position.set(0, 0, 9); s.add(cg); const son = toon(0x9a2a1e);
-  box(cg, 7, 3.4, 0.6, trang, [-5, 1.7, 0]); box(cg, 7, 3.4, 0.6, trang, [5, 1.7, 0]); for (const x of [-1.6, 1.6]) box(cg, 0.5, 4.2, 0.5, son, [x, 2.1, 0]); maiCong(cg, 4.6, 2.2, 1.0, [0, 4.3, 0], { lift: 0.45, over: 0.5 });
+  for (const sx of [-1, 1]) { box(cg, 7, 3.4, 0.6, trang, [sx * 5, 1.7, 0]); KT.maiCong(cg, { w: 7, d: 0.7, h: 0.4, kieu: 'hiet', ngoi: 'luc', over: 0.3, lift: 0.05, sweep: 0, nocThu: false, khongXiVan: true, vi: [sx * 5, 3.4, 0] }); } for (const x of [-1.6, 1.6]) mesh(new THREE.CylinderGeometry(0.26, 0.28, 4.2, 12), son, cg, [x, 2.1, 0], { outline: 0.01 }); box(cg, 3.8, 0.35, 0.45, son, [0, 4.0, 0]); KT.maiCong(cg, { w: 4.2, d: 2.4, h: 1.2, kieu: 'hiet', ngoi: 'luc', over: 0.7, lift: 0.5, vi: [0, 4.25, 0] }); for (const sx of [-1, 1]) KT.luHuong(cg, [sx * 3.0, 0, 1.6], 0.9); // môn lâu Chính Viện: cột son, mái lưu ly xanh, lư đồng hai bên
   const bien = canvasTex(512, 160, (g, w, h) => { g.fillStyle = '#1a1a2a'; g.fillRect(0, 0, w, h); g.strokeStyle = '#c8a040'; g.lineWidth = 10; g.strokeRect(8, 8, w - 16, h - 16); g.fillStyle = '#e8c860'; g.font = 'bold 96px serif'; g.textAlign = 'center'; g.fillText('正 院', w / 2, 116); });
   mesh(new THREE.PlaneGeometry(1.8, 0.56), toon(0xffffff, bien), cg, [0, 3.6, 0.32], { cast: false, outline: false });
   // chính điện phía bắc + đan phòng phía đông (khói thuốc)
-  nha(s, { vi: [0, 0, -6.5], w: 9, d: 4.5, h: 3.2, cuaSo: [-2.5, 2.5] }); nha(s, { vi: [8.5, 0, -1], huong: -90, w: 5, d: 3.5, h: 2.6, cuaSo: [1.2] });
+  KT.dien(s, { vi: [0, 0, -6.65], gian: 5, rg: 2.4, sau: 2, cot: 3.4, nen: 0, bac: false, kep: true, kieu: 'hiet', ngoi: 'luc', bien: '正殿', den: true, sang: /dem|chang/.test(k.gio || ''), cu: 0.1 }); KT.phong(s, { vi: [8.5, 0, -1], huong: -90, w: 5, d: 3.5, h: 2.6, cuaSo: [1.2], ngoi: 'luc', nen: 0.25 });
+  KT.quanTheNui(k, { vi: [0, 0, -190], cao: 110, tang: 5, ten: '恒岳', suong: 0.45 }); // núi chính phía sau chính điện
   const dp = canvasTex(256, 96, (g, w, h) => { g.fillStyle = '#2a1a12'; g.fillRect(0, 0, w, h); g.fillStyle = '#e8d0a0'; g.font = 'bold 56px serif'; g.textAlign = 'center'; g.fillText('丹 房', w / 2, 68); });
   mesh(new THREE.PlaneGeometry(0.9, 0.34), toon(0xffffff, dp), s, [6.68, 2.1, -1], { rot: [0, -Math.PI / 2, 0], cast: false, outline: false }); k.danPhong = V(6.6, 0, -1);
   k.capNhat.push(t => { for (let i = 0; i < 18; i++) { const ph = (t * 0.2 + hash(i, 61)) % 1; k.DUST.emit(V(9.2 + Math.sin(t * 0.5 + i) * 0.3 * ph, 3.2 + ph * 3, -1.6 + Math.cos(t * 0.4 + i) * 0.3 * ph), 0.4 + ph, [0.85, 0.82, 0.78], 0.3 * (1 - ph)); } });
@@ -408,6 +410,7 @@ BOICANH['thuong-tung'] = (k, o) => {
     if (o.ngoc_sang != null && t >= o.ngoc_sang) { const u = clamp((t - o.ngoc_sang) / 0.8, 0, 1); ngoc.emissive.setRGB(0.5 * u, 0.5 * u, 0.55 * u); for (const m of NG) for (let q = 0; q < 14; q++) { const ph = (t * 0.8 + hash(q, m.id)) % 1; k.FX.emit(m.position.clone().lerp(V(0, 1.5, 0), ph).add(V(0, (hash(q, 3) - 0.5) * 4, 0)), 0.25, [0.95, 0.97, 1], 0.5 * u * (1 - ph)); } } });
   if (o.cau) { const cauM = daMat('#9a948a', 0.2, 6); const NUA = [new THREE.Group(), new THREE.Group()]; NUA[0].position.set(-44, -1.5, 0); NUA[1].position.set(-8, -1.5, 0); s.add(NUA[0], NUA[1]); for (let i = 0; i <= 40; i++) { const u = i / 40; const x = -44 + u * 36, y = -1.5 + Math.sin(u * Math.PI) * 5; const G = NUA[u < 0.5 ? 0 : 1]; const O = G.position; box(G, 0.95, 0.5, 3.0, cauM, [x - O.x, y - O.y, 0], { rot: [0, 0, Math.cos(u * Math.PI) * 0.45], outline: 0.008 }); if (i % 2 === 0) for (const z of [-1.55, 1.55]) box(G, 0.12, 0.6, 0.12, cauM, [x - O.x, y + 0.5 - O.y, z], { outline: 0.004 }); }
     if (o.cau_gay != null) k.capNhat.push(t => { const d = Math.max(0, t - o.cau_gay); const r = Math.min(1.2, d * d * 0.5); NUA[0].rotation.z = -r; NUA[1].rotation.z = r; if (d > 0 && d < 3) for (let q = 0; q < 30; q++) { const x = -26 + (hash(q, 41) - 0.5) * 3, ph = (d * 0.6 + hash(q, 42)) % 1; k.DUST.emit(V(x, 3.5 - ph * 14, (hash(q, 43) - 0.5) * 3), 0.3 + ph * 0.6, [0.6, 0.58, 0.54], 0.6 * (1 - ph)); } }); k.cau = u => V(-44 + u * 36, -1.25 + Math.sin(u * Math.PI) * 5, 0); } // o.cau_gay t: cầu gãy giữa, hai nửa sập xuống vực
+  KT.quanTheNui(k, { vi: [-165, -36, 0], huong: 90, cao: 125, tang: 5, ten: '恒岳', suong: 0.5 }); // Hằng Nhạc phong: cầu đá vòm đáp vào tầng đài thứ hai
   nuiXa(k, { lop: [[92, 24, '#5f7a6e', 11], [125, 34, '#7d93b0', 3], [170, 52, '#a3b6d2', 5]] }); return { dai: [0, 0.6, 0] };
 };
 
