@@ -76,63 +76,102 @@
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "vl",
-    "bo": "nguc",
-    "goc": 14,
-    "xa": 0.75,
-    "cao": 0.05
+    "bo": "dau",
+    "goc": 12,
+    "xa": 1.0,
+    "cao": -0.1
    },
    "nhin": {
     "nv": "vl",
-    "bo": "nguc",
+    "bo": "dau",
     "lech": [
      0,
-     0.02,
+     -0.28,
      0
     ]
    },
-   "fov": 30,
+   "fov": 40,
+   "t": 0,
    "den": {
     "vi": {
      "nv": "vl",
-     "bo": "nguc",
-     "goc": 8,
-     "xa": 0.6,
-     "cao": 0.05
+     "bo": "dau",
+     "goc": -26,
+     "xa": 1.1,
+     "cao": 0.03
     },
     "nhin": {
      "nv": "vl",
-     "bo": "nguc",
+     "bo": "dau",
      "lech": [
       0,
-      0.02,
+      -0.1,
       0
      ]
     },
-    "fov": 30
+    "fov": 34
    }
   },
   {
-   "t": 7,
    "vi": {
     "nv": "vl",
-    "bo": "nguc",
-    "goc": 8,
-    "xa": 0.6,
-    "cao": 0.05
+    "bo": "dau",
+    "goc": -26,
+    "xa": 1.1,
+    "cao": 0.03
    },
    "nhin": {
     "nv": "vl",
-    "bo": "nguc",
+    "bo": "dau",
     "lech": [
      0,
-     0.02,
+     -0.1,
      0
     ]
    },
-   "fov": 30
+   "fov": 34,
+   "t": 3.3,
+   "den": {
+    "vi": {
+     "nv": "vl",
+     "bo": "dau",
+     "goc": 28,
+     "xa": 1.2,
+     "cao": 0.03
+    },
+    "nhin": {
+     "nv": "vl",
+     "bo": "dau",
+     "lech": [
+      0,
+      -0.1,
+      0
+     ]
+    },
+    "fov": 34
+   }
+  },
+  {
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 28,
+    "xa": 1.2,
+    "cao": 0.03
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 34,
+   "t": 6.0
   }
  ],
  "thoai": [
@@ -146,5 +185,6 @@
  "cuu_khung": false,
  "hk": {
   "loc": "brightness(1.0)"
- }
+ },
+ "phu_thoai": false
 }
