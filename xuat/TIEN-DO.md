@@ -838,3 +838,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - 03/01/2027 (phim-my-thuat): rừng Man Hoang — thân cây có vân vỏ, gồ ghề, bạnh rễ (T55 s25 ngửa máy thấy thân trơn như nêm). **Mac dùng cho nháp tập kế** (mọi cảnh man-hoang).
 - 03/01 phim-my-thuat: sen-kiem đổi thành hoa sen cánh thật (hết chấm trắng mờ như bụi ống kính) — Mac dùng cho nháp tập/ trận kế (tran-t24 render lại khi tiện).
 - 03/01 phim-my-thuat: K12 tóc không quất qua mặt khi có gió/ quay đầu (engine, tự áp) — Mac không cần render lại riêng; T56 trở đi tự có.
+- 03/01 phim-my-thuat: K3 trời dị tượng (troi-7/ may7) chỉ nửa trên, chân trời thấy trời thật — engine tự áp; Mac dùng cho nháp tập kế (T49 nếu có lượt dựng lại thì tự có).
