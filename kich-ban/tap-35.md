@@ -66,10 +66,10 @@ VL4 **trái**, BT **phải** (BT giáng từ trên-phải ở Tập 34). TH28 b�
 - NGHĨ VL4: "**Lần đầu tiên** — dẫn lực thuật **mất tác dụng**."
 - Diễn: mắt VL4 **loé hàn quang**.
 
-## ĐOẠN C — ROI RẮN
+## ĐOẠN C — TIÊN XÀ
 
 #### S35-12 · 3.6s · TRUNG VL4 · MÁY: YÊN — KHỐI (CHẬM 0.6–2.8s)
-- Diễn: VL4 **vỗ túi trữ vật** — bay ra **mấy que gỗ đen**; các que **nối vào nhau** — thành **một con roi rắn**, đầu rắn ngẩng lên.
+- Diễn: VL4 **vỗ túi trữ vật** — bay ra **mấy que gỗ đen**; các que **nối vào nhau** — thành **một con roi rắn** (roi rắn), đầu rắn ngẩng lên.
 - HU: que gỗ ghép nối (chính) · ÂT: "cạch cạch cạch".
 
 #### S35-13 · 2.6s · TOÀN · MÁY: YÊN
@@ -252,4 +252,3 @@ VL4 **trái**, BT **phải** (BT giáng từ trên-phải ở Tập 34). TH28 b�
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Viết theo tóm tắt nửa sau chương 76 và chương 77 (`truyen/tom-tat-chuong-71-80.md`, tóm từ chữ gốc): đủ theo thứ tự — VL nhướng mày, dẫn lực chụp; lục quang thành tiểu kiếm chém; dẫn lực tách đôi (chộp Trương Hổ, tóm kiếm); kiếm run; vỏ kiếm đen + hồng quang; kiếm thuấn di thoát vào vỏ; dẫn lực lần đầu thất bại; roi rắn; TDN cảnh báo; kiếm vào vỏ 1/5 lục→lam, chém roi; nguồn gốc roi rắn (Tôn, tế luyện theo TDN); roi vòng qua kiếm; BT chỉ kiếm thuấn di; huyết châu → tơ vàng; hư ảnh đỏ chém đứt roi; BT sát cơ, kiếm lao; ném Trương Hổ ra sau, lùi; hư ảnh phun từ mũi kiếm; ngọc giản → màn sáng lam, nứt, phun linh khí lam→xanh, liền, ngọc giản nứt; "ngươi không phải tầng 8…"; kiếm vào vỏ 2/5 lam→đen; trận đầu tiên, thế dưới, ngọc giản của Chu Bằng không chống nổi; ngọc phù cổ — đan bảo một đòn Kết Đan (của Tôn, tế luyện theo TDN); ký hiệu vàng; BT phun hai kim châu, kiếm đen điểm vàng xoáy đen; chín ký hiệu; ba cái thành chữ phẩm lồng điện; "đan bảo?"; chộp vỏ lùi; sáu ký hiệu; ngọc phù của BT nổ; "đệ tử Tức Mặc lão nhân…"; ba ấn (sụp/ thất khiếu thủng/ tan tro cùng túi), vỏ kiếm nguyên vẹn; ba ký hiệu về; kiếm dừng; hai tan một về; chia một thành chín; trận gian nan nhất; dẫn lực nhặt kiếm + vỏ; lời TDN (nguyên anh tinh hoa có hạn, tự lớn lên, sinh tử có lợi); VL gật, mân mê; kiếm kỳ lạ, vỏ mới là bảo vật.
-- Đối chiếu bản dịch Việt (02/01/2027): khớp, không thêm (giữa Vn 67 – 68); sửa tên đoạn C "Tiên xà" → "Roi rắn" (sót khi đổi tên). Giữ khác biệt nhỏ: bản Việt nói ngọc phù do Lưu Văn Cử tặng (kịch bản: của Tôn Đại Trụ), không nhắc Tôn/ Chu Bằng cho roi rắn/ ngọc giản; bản Việt để phi kiếm (không phải vỏ) nguyên vẹn rơi xuống.

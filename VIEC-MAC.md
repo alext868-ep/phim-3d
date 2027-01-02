@@ -4,6 +4,11 @@
 
 Cách làm mỗi nhân vật: VRoid Studio, theo tờ mẫu trong `nhan-vat/*.jpg` và mô tả trong `01-nhan-vat.md` (hoặc mô tả ở dòng dưới). Giữ cùng phong cách với `thu-3d/nhan-vat/vuong-lam-15t.vrm`. Xuất VRM, cho phép thương mại. Lưu `thu-3d/nhan-vat/<mã>.vrm` + `<mã>.vroid` + ảnh xem thử `<mã>-xem.jpg` (thẳng + nghiêng + cận mặt). Làm xong đánh `[x]`, commit + push, rồi làm mục tiếp theo. Hết mục thì `git pull` chờ mục mới (phiên kịch bản sẽ thêm nhân vật chương 2–10).
 
+## ⚔️ CẢNH ĐÁNH MỚI — RENDER NHÁP ĐOẠN MẪU TRƯỚC (phim-canh-danh 02/01/2027) — ƯU TIÊN
+Chủ dự án: "đánh nhau tệ, nhịp đều chối tỉ". Hệ mới: `shot/tran_dau.py` + `engine/trandau.js` (luật `.claude/skills/phim-3d/canh-danh.md`).
+1. `node opengame_tai.mjs` (nếu chưa có clip) → `node dung_tap.mjs mau-canh-danh --w 854 --h 480` → Releases `mau-canh-danh-nhap.mp4`; soát theo `xuat/TIEN-DO.md` mục CẢNH ĐÁNH MỚI (máy không chui vào người, khoảnh khắc nổ không trắng xoá, clip có chuẩn bị rồi bật, người bị hất đáp trên đài, có khoảng lặng trước đòn khựng).
+2. Từ nay mọi tập render lại tự có khựng/ tiếng va theo lực/ cắt theo va chạm ở shot đánh cũ (engine tự nâng) — soát mặt 11 trên nháp, lỗi ghi `kiem/`.
+
 ## 🦴 NÂNG KHUNG XƯƠNG & BIỂU CẢM (chủ dự án 02/01/2027) — làm bằng script trên .vrm (gon_vrm.py hoặc script mới), Vương Lâm trước rồi nhân vật chính
 Hiện Vương Lâm: 54 khớp người (24 thân + 30 ngón), 95 xương lắc (tóc/vạt), 127 xương tổng, 14 biểu cảm, KHÔNG có hàm.
 1. Thêm chuỗi xương lắc cho TAY ÁO + tà áo rộng (spring bone 2–4 đốt, trọng lực, collider cánh tay/cẳng tay/đùi) → tay áo đung đưa, không xuyên.
@@ -19,6 +24,25 @@ Mỗi lô tập mới, nhân vật phải đẹp hơn lô trước. Ưu tiên V�
 - Da & chất liệu: đổ bóng toon 2 tầng + viền (MToon: shade color, rim, outline) hợp ánh sáng điện ảnh mới của phim-my-thuat; vải có texture (vải thô/lụa), nếp áo, thắt lưng chi tiết.
 - Đúng giai đoạn truyện: Vương Lâm lớn dần, gầy/rắn hơn sau tu luyện, áo đổi theo thân phận (ký danh xám → đệ tử …), vết thương/ bẩn khi truyện tả. Tạo biến thể theo giai đoạn (vd vuong-lam-16t, vuong-lam-ao-de-tu…) khi kịch bản cần.
 - Sau mỗi lần nâng cấp: xuất .vrm (chạy gon_vrm.py), ảnh so sánh trước/sau <mã>-xem.jpg, ghi mục "## Mac" TIEN-DO, và đánh dấu shot cần render lại (nháp) ở các tập CHƯA render bản nét; tập đã có bản nét thì để đợt nâng cấp lại sau.
+
+## 🔊 ÂM THANH v2 (phim-am-thanh 02/01/2027): LÀM TRƯỚC đợt RENDER LẠI TOÀN BỘ
+Luật: `.claude/skills/phim-3d/am-thanh.md`. Chẩn đoán: `xuat/CHAN-DOAN-AM-THANH.md`. Mac chỉ cần numpy (không thêm thư viện).
+1. **Đoạn mẫu 65 s** `shot/mau-am/` (trích tập 25 s47–s60: trưởng lão đối thoại → hoảng loạn → giao đấu bùa nổ, linh bảo). Giọng v2 đã tạo sẵn trên máy chủ.
+   `git pull && cd thu-3d && node dung_tap.mjs mau-am --w 854 --h 480` (engine tự gọi `am_tap.py` → `am_tap2.py` vì `tap.json` có `am_v2`).
+   Nghe bằng tai nghe, so với đoạn cùng chỗ trong `tap-25.mp4`. Soát theo mặt 12 (mốc 4). Đo: `ffmpeg -i ../xuat/mau-am.mp4 -af ebur128=peak=true -f null - 2>&1 | tail -12` (I ≈ −14, Peak ≤ −1,5).
+   Upload Releases `mau-am-nhap.mp4` (--clobber). Ghi nhận xét (to/nhỏ, tiếng nào lạ, nhạc có hợp không) vào `xuat/TIEN-DO.md` mục ÂM THANH v2. Máy chủ sẽ sửa thư viện rồi báo lại.
+2. **Đạt** (chủ dự án hoặc Mac chấm mặt 12 ≥ 4) → mọi tập trong đợt RENDER LẠI TOÀN BỘ đều bật `am_v2`. Máy chủ (phim-am-thanh) bật cờ và tạo giọng v2 cho từng tập. Mac pull rồi render như thường. Chỉ cần trộn lại âm cho tập đã có hình: `python3 am_tap.py tap-NN`, rồi ghép lại (`dung_tap.mjs` tự bỏ qua shot không đổi).
+3. (Tuỳ chọn) Thư viện tiếng động CC0 thật: `python3 am/tai_am.py` tải vào `thu-3d/am/kho/` (đã .gitignore). Có tệp `kho/<tên>.wav` thì bộ trộn dùng thay tiếng tổng hợp. Chỉ nhận CC0/CC-BY, ghi công vào GIAY-PHEP.md.
+
+## 🎙️ Giọng mới (phim-am-thanh 02/01/2027): thử trên Mac, không gấp, KHÔNG commit mô hình
+edge-tts chỉ có 2 giọng Việt. Đã kiểm giấy phép code + trọng số (loại hết bản NC: F5-TTS Việt, viXTTS, VIVOS, MMS, VieNeu v1/v2, Viterbox…). Còn lại:
+- **Chính: VieNeu-TTS v3 Turbo**. https://github.com/pnnbao97/VieNeu-TTS · https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo. Code và trọng số Apache-2.0. Thẻ HF ghi giọng có sẵn "may be used in commercial and monetized content". 0,1B, chạy CPU/ONNX (Mac: fp32, không bật int8). Khoảng 20 giọng Bắc/Trung/Nam có sẵn, nhân bản từ mẫu 3–8 s, thẻ [cười] [thở dài].
+- **Dự phòng: VoxCPM2** (OpenBMB, Apache-2.0, 2B, khoảng 8 GB, `--device mps`). Tạo giọng bằng mô tả ("ông già giọng khàn, giận dữ"), nhưng chưa có đánh giá tiếng Việt.
+- Chuyển âm sắc: OpenVoice V2 (MIT).
+Việc:
+1. Tạo venv ngoài repo: `python3 -m venv ~/tts-venv && ~/tts-venv/bin/pip install vieneu`. Chụp lại thẻ HF (bằng chứng giấy phép) lưu `~/tts-venv/GIAY-PHEP-vieneu.png`.
+2. `~/tts-venv/bin/python thu-3d/am/thu_vieneu.py`: in danh sách giọng có sẵn, rồi đọc 6 câu mẫu (Vương Lâm, cha, mẹ, trưởng lão, dẫn truyện, câu hét) bằng từng giọng → `~/tts-thu/*.wav` + một tệp ghép `~/tts-thu/thu-giong-vieneu.mp3`. Gửi tệp ghép lên Releases `thu-giong-vieneu.mp3` để chủ dự án nghe.
+3. Ghi vào `xuat/TIEN-DO.md`: tốc độ (giây/câu), chất lượng tiếng Việt, giọng nào hợp vai nào. phim-am-thanh sẽ thêm cột VieNeu vào `kich-ban/GIONG-VAI.md` và nhánh `giong.py --tts vieneu` (Mac tạo giọng, máy chủ không chạy mô hình).
 
 ## 🐢➡️🐇 RENDER 2 BƯỚC: NHÁP THẤP → DUYỆT → BẢN NÉT (chủ dự án yêu cầu 01/01/2027)
 1. Lần đầu mỗi tập/ mỗi lần sửa: render NHÁP 480p (`--w 854 --h 480`, hoặc 640x360 nếu cần nhanh hơn) → `xuat/tap-NN-nhap.mp4`, KHÔNG phóng lên 1080 khi ghép bản nháp. Review + tự sửa trên bản nháp (theo mục TỰ REVIEW).

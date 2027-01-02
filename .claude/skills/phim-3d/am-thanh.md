@@ -1,0 +1,37 @@
+# Âm thanh — luật của đạo diễn âm thanh (phim-am-thanh, 02/01/2027)
+
+Tài liệu phụ của skill `phim-3d`. Chẩn đoán gốc: `xuat/CHAN-DOAN-AM-THANH.md`. Bảng vai: `kich-ban/GIONG-VAI.md`.
+
+## Hệ thống (v2) — bật từng tập bằng `"am_v2": true` trong `shot/tap-NN/tap.json`
+| Tệp | Việc |
+|---|---|
+| `thu-3d/giong.py` | edge-tts (máy chủ). v2: bảng vai `am/giong_vai.py`, cảm xúc `am/cam_xuc.py`, ngắt nghỉ theo mệnh, dời formant (âm sắc) → `giong/tap-NN/*-v2-*.mp3` |
+| `thu-3d/am_tap.py` | Mac gọi như cũ. Tập có `am_v2` thì tự chuyển sang `am_tap2.py` |
+| `thu-3d/am_tap2.py` | trộn: thoại + foley/FX tự động + nền liên tục + nhạc theo cảm xúc → `khung-tap-NN/am.wav` (48 kHz stereo, −14 LUFS, ≤ −1,5 dBTP) |
+| `thu-3d/am/xu_ly.py` | DSP chỉ dùng numpy: EQ, nén, cổng nhiễu, vang theo không gian, pan, thì thầm LPC, dời formant, hơi thở |
+| `thu-3d/am/tieng.py` | tiếng động tự tổng hợp: bước chân 8 nền, vải, ngồi/quỳ/ngã, đồ vật (sứ, gỗ, kim loại, giấy, rót nước), kiếm (ra vỏ, chạm, chém), tiên hiệp (phi kiếm rít, linh khí, pháp trận, bùa cháy, loé, tụ khí, nổ, va đập, sấm), môi trường (gió, chim, côn trùng, lửa, suối, mưa, đám đông, room tone, hang) |
+| `thu-3d/am/nhac.py` | nhạc cổ phong tự tổng hợp: tranh (gảy/vê), cổ cầm (phiếm âm), nhị (vuốt nốt), sáo, tiêu, tỳ bà, đại cổ, chiêng, chuông, dây nền. Chủ đề + cảm xúc |
+| `thu-3d/am/tu_dong.py` | tự gắn âm theo bối cảnh/ hành động/ hiệu ứng, tính pan từ máy quay |
+| `thu-3d/am/tai_am.py` | (tuỳ chọn, Mac) tải thư viện CC0 vào `am/kho/` (bị .gitignore). Có `am/kho/<tên>.wav` thì bộ trộn dùng tệp đó thay tiếng tổng hợp |
+
+## Luật
+1. **Thoại là vua.** RMS thoại ≈ −20 dBFS trước master. Nhạc thấp hơn 7 dB và nhường thêm 9 dB khi có lời. Nền thấp hơn khoảng 12–18 dB và nhường 4 dB. Không thứ gì được đè chữ.
+2. **Mỗi vai một chất giọng** (GIONG-VAI). Hai vai hay nói với nhau phải khác nhau ít nhất hai trong bốn thứ: formant, cao độ, nhịp, màu. Dẫn truyện khô, ấm, đứng giữa. Nội tâm (`nghi`) nghe "trong đầu", không pan.
+3. **Cảm xúc:** câu có cảm xúc rõ thì ghi `cam` (`gian` `het` `buon` `nghen` `thi-tham` `so` `tho-doc` `lanh` `kieu` `vui` `ngac` `tram-tu` `uy`). Buồn thì chậm, nhỏ, ngắt dài. Giận thì nhanh, gắt. Hét thì có hơi trước câu.
+4. **Không có khoảng chết:** mọi shot có nền theo bối cảnh + giờ (bảng `BC` trong `tu_dong.py`). Bối cảnh mới phải thêm một dòng vào `BC`: không gian vang, nền chân, lớp nền.
+5. **Hành động nào cũng có tiếng:** `di` → bước chân theo nền, nhịp theo tốc độ đi. Đổi tư thế → vải. `ngoi`/`quy`/`nga` → tiếng riêng. Hiệu ứng `hu` → tiếng tiên hiệp (bảng trong `su_kien`). Hành động hay hiệu ứng mới thì thêm một dòng vào `su_kien`, không ghi tay trong từng shot.
+6. **Nhạc kể chuyện:** `am.nhac` đặt cảm xúc (`vuong-lam` `buon` `em` `lang` `le-hoi` `tu-luyen` `huyen` `cang` `tram` `dang` `hung-trang` `chien` `ket` `im`). Cảnh đánh (`hk.va`, máy `giao-dau`, ≥ 2 đòn) tự sang `chien` rồi trả về nhạc cũ. Dùng `im` trước khoảnh khắc lớn: im lặng cũng là nhạc.
+7. **Không gian:** `hang` 3,2 s, `dai` (đại điện) 2,6 s, `nui` 1,6 s có vọng xa, `rung` 0,7 s, `phong` 0,45 s, `ngoai` khô. Thoại và foley cùng đi qua kênh vang của shot, nên nghe cùng một chỗ.
+8. **Stereo:** thoại pan tối đa ±0,35 theo chỗ đứng trên khung. Bước chân và FX tối đa ±0,6. Nhạc và nền rộng (L/R khác hạt). Không có gì nằm hẳn một bên tai.
+9. **Chuẩn ra:** −14 LUFS tích hợp, đỉnh thật ≤ −1,5 dBTP (loudnorm 2 lượt + limiter), 48 kHz stereo. Tập nào cũng đo lại: `ffmpeg -i tap.mp4 -af ebur128=peak=true -f null -`.
+10. **Giấy phép:** mặc định mọi âm đều tự tổng hợp (không vướng quyền). Tệp tải về chỉ nhận CC0 hoặc CC-BY (ghi công vào `thu-3d/GIAY-PHEP.md` và thẻ cuối tập), để trong `am/kho/`, không commit. Không dùng Pixabay, Mixkit, Sonniss, BBC vào repo. Nhạc Kevin MacLeod (CC-BY) có thể bị Content ID claim, nên chỉ dùng khi đã ghi công và sẵn sàng khiếu nại.
+
+## Mặt 12 khi review (phim-review): giọng, tiếng động, nhạc, độ lớn
+| Điểm | Mốc |
+|---|---|
+| 1–2 | một giọng cho nhiều vai, đọc đều đều, shot câm/ khoảng chết, nhạc lặp không theo cảnh, đè thoại, mono, lệch −14 LUFS quá 2 LU |
+| 3 | nghe rõ thoại, vai chính phân biệt được, có nền ở mọi shot, nhạc đổi theo đoạn, −14 ± 1 LUFS |
+| **4** | **giọng phân vai rõ và có cảm xúc (giận/ buồn/ thì thầm khác nhau), tiếng động đủ theo hành động (bước chân theo nền, vải, tiên hiệp), nhạc theo cảm xúc có chủ đề, trộn sạch (stereo, vang đúng không gian, nhạc nhường thoại)** |
+| 5 | như 4 + nhịp âm thanh dẫn cảm xúc: khoảng lặng có chủ đích, J/L-cut, hit-stop có im lặng trước đòn, chủ đề Vương Lâm biến tấu theo giai đoạn |
+
+Cách chấm nhanh: nghe 3 đoạn 20 s (đối thoại, di chuyển, đánh) bằng tai nghe. Đo `ebur128` và `astats` (kênh L−R phải khác −∞).

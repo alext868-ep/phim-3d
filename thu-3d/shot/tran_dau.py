@@ -16,7 +16,7 @@
 # Thời gian: mọi mốc lên kế hoạch theo GIÂY THẬT; hành động/ hiệu ứng/ máy quay được đổi sang thời gian cảnh bằng bang_tg (giống hệt trandau.js).
 # Chiêu (chieu_thuc.a/.b): 'chi' kiếm chỉ phóng kiếm khí · 'chuong' chưởng khí · 'can' cận chiến chưởng/ chỉ · 'phi-kiem' phi kiếm bay cong.
 # Đại chiêu (chieu_thuc.dai): loai 'kiem-khi' | 'chuong' | 'sen-kiem' | 'phi-kiem'; dap 'trung' (trúng người nhận) | 'do' (người nhận đỡ khiên, lùi) | 'phan' (thuỷ mạc/ khiên phản xạ, người ra chiêu trúng).
-import math, random
+import math, random, sys
 
 FPS = 24
 CO = {'toan-canh': 'W', 'goc-cao': 'W', 'toan-than': 'F', 'hai-nguoi': 'F', 'goc-thap': 'F', 'quay-vong': 'F', 'theo-lung': 'M', 'trung': 'M', 'ots': 'M', 'can': 'C', 'dac-ta': 'E'}
@@ -527,6 +527,31 @@ def kiem_nhip(shots, giong=None):
     return loi, so
 
 
+FX_DANH = {'kiem-khi', 'va-cham', 'vong-chem', 'song-khi', 'sen-kiem', 'cu-kiem', 'phi-kiem-la', 'tan-cong', 'vet-chem'}
+
+
+def soat(tap, goc=None):
+    """Soát nhịp mọi khối đánh của một tập (review mặt 11): python shot/tran_dau.py soat tap-24"""
+    import json, os
+    d = os.path.join(goc or os.path.dirname(os.path.abspath(__file__)), tap); T = json.load(open(os.path.join(d, 'tap.json'), encoding='utf8'))
+    G = json.load(open(os.path.join(d, 'giong.json'), encoding='utf8')) if os.path.exists(os.path.join(d, 'giong.json')) else {}
+    khoi, cur = [], []
+    for ma in T['shots']:
+        S = json.load(open(os.path.join(d, ma + '.json'), encoding='utf8')); S['dai'] = G.get(ma, {}).get('dai', S.get('dai', 4))
+        danh = bool((S.get('hk') or {}).get('va')) or bool(S.get('dau')) or bool({h.get('loai') for h in S.get('hu', [])} & FX_DANH)
+        if danh: cur.append(S)
+        elif cur: khoi.append(cur); cur = []
+    if cur: khoi.append(cur)
+    for k in khoi:
+        loi, so = kiem_nhip(k, G); tc = any(s.get('_cat_that') for s in k)
+        print(f"{tap} {k[0]['ma']}–{k[-1]['ma']} ({len(k)} shot{', tran_dau' if tc else ''}): {so}")
+        for l in loi[:8]: print('   -', l)
+    return khoi
+
+
+if __name__ == '__main__' and len(sys.argv) > 2 and sys.argv[1] == 'soat':
+    for t in sys.argv[2:]: soat(t)
+    sys.exit()
 if __name__ == '__main__':  # thử nhanh: python shot/tran_dau.py
     S = tran_dau('t', dict(id='a', ma='x', vi=[-1.6, 0], mau='luc'), dict(id='b', ma='y', vi=[1.6, 0], mau='lam'), thoi_luong=25)
     for s in S: print(s['ma'], s['dai'], len(s['may']), [m.get('kieu') for m in s['may']])

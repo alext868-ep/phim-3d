@@ -1,6 +1,6 @@
 # Tập 38 — "Đoạt cơ" (Chương 81–82)
 
-~6'25" · 74 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật mục "Chương 81–90" (+ "71–80") trong `VIEC-MAC.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (B61, B62, B63, B64) · tóm tắt `truyen/tom-tat-chuong-81-90.md` (chương 81, 82).
+~6'20" · 73 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật mục "Chương 81–90" (+ "71–80") trong `VIEC-MAC.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (B61, B62, B63, B64) · tóm tắt `truyen/tom-tat-chuong-81-90.md` (chương 81, 82).
 Mã: VL4 = vuong-lam-24t-toc-dai · TDN (giọng) · TH28 = truong-ho-28t (chỉ đầu tập) · DL = **dang-le** · DGA = **dang-giap-at** ×2 · CSS = **chu-sap-sach** · DDG = de-tu-dang-gia ×~100 (bay đuổi — nhân bản xa) · PK (tiểu kiếm lục, mùi máu) · HL (hồ lô linh dịch) · CK = **cự kiếm + lôi cầu tím** (phim-3d) · LTD = **dây mây xanh** (phim-3d).
 Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
@@ -209,10 +209,6 @@ VL4 chạy **trái → phải** suốt tập (ra khỏi thành về **nam** = **
 - Hình minh hoạ: trong người Trương Hổ (trong suốt) — ngoài vệt độc đen còn **một sợi tơ ánh xám** nối lên trời; bóng Tức Mặc mở mắt, **bấm đốt tay** — hiện chữ "Đằng gia thành".
 - DẪN: "Trương Hổ không biết: trong người y ngoài độc dược, còn có **bí thuật khống chế đệ tử** của Tức Mặc lão nhân. Ngũ đệ tử vừa chết, Tức Mặc lập tức biết — qua bí thuật, nắm rõ **mọi chuyện hôm ấy**; giận dữ dùng bí thuật tính ra hai người đang ở Đằng gia thành — sai Trần Trung xuất sơn bắt. Trần Trung ở quá xa — nên mới nhờ Đằng Lệ."
 
-#### S38-46a · 4.0s · TOÀN minh hoạ · MÁY: YÊN
-- Hình minh hoạ: khách điếm Đằng gia thành lúc chiều (bóng Đằng Lệ đứng trong sân), bóng Trương Hổ và Vương Lâm bước qua cổng thành; màn sương xám bạc từ từ phủ lên mái khách điếm.
-- DẪN: "Đằng Lệ cho người tra — Trương Hổ quả đang ở trong thành; kẻ đi cùng hẳn là đồng bọn. Thế là y bày sẵn chỗ chờ ở khách điếm."
-
 #### S38-47 · 4.0s · CẬN DL · MÁY: YÊN
 - DẪN: "Vốn chỉ là tiện tay giúp bạn. Nhưng giờ — Đằng Lệ đã quyết: bằng mọi giá **giết Vương Lâm**, đoạt **bảo vật thuấn di**."
 - Diễn: DL tăng tốc.
@@ -286,7 +282,7 @@ VL4 chạy **trái → phải** suốt tập (ra khỏi thành về **nam** = **
 - Diễn: DL **cắn răng** — bảo vật trong tay đối phương khiến y quyết — **xông vào rừng**.
 - CHÚ THÍCH: "**Man Hoang tùng lâm**".
 
-## ĐOẠN I — DÂY MÂY XANH
+## ĐOẠN I — LAM TUYẾN ĐẰNG
 
 #### S38-64 · 6.0s · TOÀN trong rừng · MÁY: lia chậm 10%
 - Bối cảnh: B64 trong rừng.
@@ -329,10 +325,9 @@ VL4 chạy **trái → phải** suốt tập (ra khỏi thành về **nam** = **
 - ÂT: nhạc dồn một nốt → cắt đen. Chữ: "Tập sau: **Thi mị**".
 
 ---
-**Tổng ≈ 304 s hình + khoảng thở giọng → ~6'25"** (74 shot). Máy chuyển động: S38-04, S38-11, S38-22, S38-23, S38-31, S38-42, S38-64, S38-65, S38-67, S38-72 → **64/74 shot máy yên**.
+**Tổng ≈ 300 s hình + khoảng thở giọng → ~6'20"** (73 shot). Máy chuyển động: S38-04, S38-11, S38-22, S38-23, S38-31, S38-42, S38-64, S38-65, S38-67, S38-72 → **63/73 shot máy yên**.
 **Khối đặc sắc:** S38-03 (**vỏ kiếm — cổ kiếm yêu dị — có sở ngộ**), S38-07…11 (**sách trận mười trung phẩm — toàn bộ gia tài**; thiết mộc giá trời), S38-13…15 (**khách điếm im — sương chặn thần thức — bạo lui**), S38-17…22 (Đằng Lệ áo trắng cành dây leo đen; Đằng Giáp Đằng Ất hiện từ hư ảnh), S38-24…27 (**uống linh dịch phá cổng — ném đệ tử — trăm người đuổi**), S38-31…35 (**cự kiếm Nguyên Anh + lôi cầu tím — tinh thể lam thuấn di 300 trượng**), S38-44…47 (lai lịch: Trần Trung, bí thuật của Tức Mặc), S38-51 (**thuấn di đâm lén — áo hoá tro lộ nội giáp vàng**), S38-56…63 (hoang mạc — rừng sương tím đen — Đằng Lệ do dự rồi vào), S38-66…73 (**dây mây xanh: kéo ba trượng không dùng linh lực — búng máu — bẫy; Đằng Lệ bước qua**).
 **Nhân vật cần:** VL4, TDN, TH28, **DL (mới)**, **DGA ×2 (mới, 1 mẫu)**, **CSS (mới)**, DDG ×~100 (nhân bản xa), tu sĩ chợ ×~30; minh hoạ: Trần Trung (bóng), Tức Mặc (bóng). **Bối cảnh:** B61 ngày hội + tường thành, B62 (đầu), **B63 hoang mạc (mới)**, **B64 Man Hoang tùng lâm — ngoài + trong (mới)**. **Đạo cụ:** sách trận, linh thạch, thiết mộc, HL, PK (xước), **nội giáp vàng**, pháp bảo bay của đệ tử. **Hiệu ứng mới:** sương chặn thần thức quanh nhà, hư ảnh ngưng thành người, **cự kiếm + lôi cầu tím + biển điện**, **tinh thể lam lan khắp người → thuấn di**, áo hoá tro, **dây mây xanh** (chỉ lam phát sáng, quất như rắn, mọc thêm), chướng khí vàng.
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Viết theo tóm tắt chương 81–82 (`truyen/tom-tat-chuong-81-90.md`, tóm từ chữ gốc): đủ theo thứ tự — cổ kiếm yêu dị, có sở ngộ; ba ngày sau, Trương Hổ bán sâm tách đi; sạp đắt; sách trận mười trung phẩm (toàn bộ gia tài, chủ sạp "không mua đừng động", VL lật thêm thấy y sốt ruột mới mua); vật liệu mộc, thiết mộc giá trời; chập tối khách điếm im, sương chặn thần thức, bạo lui; Đằng Lệ (áo trắng, dây leo đen), Đằng Giáp Đằng Ất, lệnh phế tu vi Trương Hổ, lời can "quy củ lão thái gia", lý do "giết ân sư"; đuổi; "cấm bay"; uống linh dịch không màng lộ, nhanh gấp đôi; dẫn lực ném đệ tử; trăm đệ tử đuổi; VL không hiểu, mong Trương Hổ tự cầu phúc; về nam; cự kiếm + lôi cầu; TDN "pháp bảo Nguyên Anh, thuấn di, liều"; tinh thể lam; 300 trượng; TDN chửi (Trúc Cơ hậu kỳ, chỉ giết được trung kỳ); Đằng Lệ "người đầu tiên… bảo vật là của ta"; uống linh dịch; "xem thuấn di mấy lần"; lần hai — nghìn trượng; đệ tử bỏ cuộc; Đằng Lệ kinh, thuấn di là của Nguyên Anh → có pháp bảo, liếm môi; lai lịch (Trần Trung, truyền âm, Trương Hổ đệ tử ngũ sư đệ, bí thuật khống chế, Tức Mặc biết hết, tính ra Đằng gia thành, Trần Trung xa nhờ Đằng Lệ, tra ra); quyết giết đoạt bảo; lục quang + mùi máu, lôi cầu nổ, thuấn di ba trượng đâm trúng, áo tro nội giáp vàng, kiếm về hai ngón; Đằng Lệ mồ hôi, nội giáp thái gia gia, "tất cả là của ta"; ba ngày hoang mạc, linh dịch sắp hết, TDN sắp không xong, "hắn lại tới", kiếm tối xước, nội giáp cản; rừng tây sương tím đen, lý do bỏ bay, thần thức như lội bùn; Đằng Lệ tới (mệt, đan dược; ý định mài chết bị bỏ ngày thứ hai vì thấy hồ lô); do dự "Man Hoang tùng lâm, thái gia gia dặn" — vào; cảnh rừng (cây, rắn rết, chướng khí, hung thú ngang Nguyên Anh); TDN "dừng", dây mây xanh diệt quốc cấp hai, chồi non, nhạy máu/ pháp thuật; VL không nghe, kẹp kéo ba trượng không linh lực, lùi, búng máu, dây quất, mọc thêm, nằm rạp; nhếch mép đi; Đằng Lệ dùng pháp thuật đi, không để ý, cảm thấy gần — bước qua — dị biến.
-- Đối chiếu bản dịch Việt (02/01/2027): thêm S38-46a (Đằng Lệ tra ra Trương Hổ ở trong thành, coi người đi cùng là đồng bọn — bày sẵn chờ ở khách điếm); sửa tiêu đề đoạn I "Lam tuyến đằng" → "Dây mây xanh" (theo từ điển tên). Lệch nhỏ giữ kịch bản: câu Đằng Lệ sau nhát kiếm đầu bản Việt là "nếu không đã hứa với Mặc sư huynh thì ta cũng không muốn giết ngươi" (ta: "bảo vật thuấn di — là của ta"); bản Việt nói Trương Hổ là đệ tử Trần Trung (ta: đệ tử ngũ sư đệ — khớp mạch truyện); cự ly bản Việt "thước" (ta: trượng).

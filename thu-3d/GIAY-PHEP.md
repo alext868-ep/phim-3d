@@ -83,3 +83,11 @@ Dòng ghi công dùng trong phim: `Hawk Lp Rigged by Sherkiz (CC BY 3.0, poly.pi
 - Đã có sẵn: `@pixiv/three-vrm-animation` (MIT) — nạp `.vrma`.
 - Dự kiến (Mac, chưa cài): `vrm-c/bvh2vrma` (MIT, công cụ chuyển đổi, không kèm sản phẩm); dữ liệu CMU mocap (cho thương mại trong sản phẩm, cấm bán lại dữ liệu, ghi "motion data from mocap.cs.cmu.edu"); `@mediapipe/tasks-vision` (Apache-2.0); `kalidokit` (MIT).
 - Nhép miệng `de-xuat/viseme_vi.py`: tự viết (ý tưởng từ met4citizen/TalkingHead, MIT — không chép mã).
+
+## Âm thanh v2 (phim-am-thanh 02/01/2027)
+- Tiếng động, nền môi trường, nhạc cổ phong (`thu-3d/am/tieng.py`, `nhac.py`): **tự tổng hợp bằng numpy**, không dùng mẫu ngoài. Tác phẩm của dự án, không phải ghi công, không vướng Content ID.
+- Giọng: Microsoft Edge TTS (edge-tts, vi-VN-NamMinhNeural / HoaiMyNeural), hậu kỳ đổi âm sắc (formant LPC) do dự án viết.
+- Thư viện tuỳ chọn `am/kho/` (không commit): VCSL, **CC0 1.0** (https://github.com/sgossner/VCSL). Không cần ghi công.
+- Nguồn đã kiểm, chỉ được dùng theo điều kiện: OpenGameArt (chỉ lấy tệp CC0, kiểm từng trang); Kevin MacLeod incompetech (CC-BY 4.0: ghi `"<tên bài>" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License`; có thể bị Content ID claim → dispute); Wikimedia Commons (chỉ CC0/PD/CC-BY, tránh CC-BY-SA).
+- ĐÃ LOẠI khỏi repo: BBC Sound Effects (RemArc, chỉ phi thương mại); Pixabay, Mixkit, Sonniss (cấm phân phối lại tệp gốc, Pixabay có bài dính Content ID); Freesound bản gốc (cần tài khoản).
+- TTS dự kiến (Mac): VieNeu-TTS v3 Turbo (Apache-2.0 code + trọng số; thẻ HF cho phép dùng giọng có sẵn trong nội dung kiếm tiền), VoxCPM2 (Apache-2.0), OpenVoice V2 (MIT). ĐÃ LOẠI vì NC: F5-TTS (trọng số CC-BY-NC), các bản finetune F5 tiếng Việt, XTTS-v2/viXTTS (Coqui CPML), MMS-TTS (CC-BY-NC), Piper vivos (CC BY-NC-SA), VieNeu v1/v2 (dữ liệu CC-BY-NC), fish-speech, Spark-TTS.

@@ -150,7 +150,7 @@ Trong phòng Lưu: **cửa ở TRÁI** (VL đạp vào từ trái), TH dán lưn
 - NGHĨ VL: "Dẫn lực thuật — thành công nhiều nhất. Nói trắng ra: **khống chế vật cách không**. Luyện thuần rồi, tới tầng hai thì luyện được **khu vật thuật**; qua tầng ba, vào tầng bốn — là tới **Kiếm Linh Các chọn phi kiếm**." (ngưng) "Dồn hết vào nó."
 - Hình mờ chồng 0.8s: cửa Kiếm Linh Các nơi VL bị hất văng (Tập 3).
 
-## ĐOẠN E — ÁN MẠNG Ở PHÒNG TẠP VỤ (khối hành động chính)
+## ĐOẠN E — ÁN MẠNG Ở TẠP VỤ XỨ (khối hành động chính)
 
 #### S13-31 · 3.6s · TOÀN phòng tạp vụ đêm · MÁY: YÊN
 - Bối cảnh/giờ: B26 đêm, trăng; cửa phòng Lưu sáng đèn.

@@ -9,7 +9,7 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 - **Lạc đường (12–45s):** mười ngày sau VL đứng trên quan đạo, nhíu mày; TDN chế: "tưởng ngươi biết đường"; VL: "ông cứ thấy rừng là bắt rẽ trái rẽ phải"; TDN: "tìm thực vật mộc, vì ngươi thôi"; đoàn xe ngựa dài hiện.
 - **Liễu Tam (45–95s):** giới thiệu LT — đại tiêu đầu Uy Vũ tiêu cục, **Khai Sơn chưởng**, chủ nhà kính nể; hàng đỏ gai góc đường xa; hào sảng, lục lâm nể; gặp **Lục Lâm Thập Minh** bày trận thế mà phải rút — tự hào; sắp về, thở phào; DS hỏi chia mấy phần, LLN "một phần mười"; LT trừng "chủ nhà bao giờ bạc đãi"; LLN: "kia có người đứng?"; LT: "hỏi xem, thiếu lộ phí thì cho"; DS thúc ngựa nhanh hơn ra oai; LT nhíu mày — nóng nảy; LLN: cưỡi ngựa giỏi.
 - **Giữa quan đạo (95–140s):** ngựa lao tới — VL bình thản; DS thầm khen, giật cương, **ngựa nhảy sang lướt sát**; xưng tên, hỏi cần giúp; VL hỏi đường; DS để ý tay + thái dương; "không biết võ"; LT tới, hỏi tên — "tiểu khả **Vương Lâm**, lần đầu ra khỏi nhà".
-- **Lên xe (140–190s):** LT "ngươi là thư sinh đi thi?" — "có chút tay nghề, lên thành kiếm sống" (thâm ý rương sách); mời đi cùng; LLN "ngựa của ngươi đâu?" (VL cười khổ lắc đầu); LT chỉ xe: bốn ngày; hơn mười xe **rỗng** (thần thức); DS hỏi hành lý — "gặp cướp"; VL thấy **hai người nấp trong rừng** theo dõi; qua rừng không động tĩnh.
+- **Lên xe (140–190s):** LT "ngươi là thư sinh đi thi?" — "có chút tay nghề, lên thành kiếm sống" (thâm ý rương sách); mời đi cùng; LLN "biết cưỡi ngựa không?"; LT chỉ xe: bốn ngày; hơn mười xe **rỗng** (thần thức); DS hỏi hành lý — "gặp cướp"; VL thấy **hai người nấp trong rừng** theo dõi; qua rừng không động tĩnh.
 - **Cắm trại (190–225s):** LT hô nghỉ, mai vào địa phận thành, hứa đi Tân Hồng lâu; xe vòng, lều, lửa, rượu, tuần tra; DS kéo VL tới lửa (cả ngày khoe chuyện áp tiêu).
 - **Tướng số (225–300s):** VTS áo lam; LT giới thiệu "hoạt thần tiên", "bản gia"; VL khen "thần đình đầy đặn, mắt mang tuệ"; VTS: "thư sinh khí mà ẩn thế rồng"; VL: thầy đồ quê; LLN xin xem nhân duyên, LT mắng; VTS đồng ý xem LLN + DS; mắt loé — VL thấy **linh lực trong ngực dồn lên mắt**; LLN: "mây đen che thiên đình, huyết quang, qua thì ba tháng có nhân duyên" — LLN cười; DS cũng huyết quang; LT cũng; **tất cả mọi người**; LT: "ý tiên sinh là…?"; nhìn VL — dụi mắt — **phun máu**: "Ngươi…" "Tập sau: Gặp lại cố nhân".
 
@@ -170,8 +170,7 @@ Quan đạo chạy **trái ↔ phải**; đoàn xe tới từ **phải** (hướ
 - Diễn người nghe: VL4 mặt **đầy cảm kích**, ôm quyền: "Đa tạ đại tiêu đầu."
 
 #### S33-36 · 2.6s · CẬN LLN · MÁY: YÊN
-- LLN (liếc, cười): "Nhóc — **ngựa của ngươi đâu**?"
-- Diễn người nghe: VL4 **cười khổ, lắc đầu**.
+- LLN (liếc, cười): "Nhóc — **biết cưỡi ngựa** không?"
 
 #### S33-37 · 4.0s · TRUNG LT chỉ xe · MÁY: YÊN
 - LT: "Cảm ơn cái gì — ra đường ai chẳng có lúc khó. Tiểu tử, **lên xe** đi. Còn **bốn ngày đường** nữa là tới Thiên Thuỷ thành."
@@ -283,4 +282,3 @@ Quan đạo chạy **trái ↔ phải**; đoàn xe tới từ **phải** (hướ
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Viết thẳng từ chữ gốc cuối chương 73 và chương 74 (bản Khởi Điểm hiện hành): đủ theo thứ tự — mười ngày sau lạc đường, TDN chế giễu, "rẽ trái rẽ phải", "tìm mộc vì ngươi"; đoàn xe; Liễu Tam (Khai Sơn chưởng, chủ nhà kính nể, hàng đỏ gai góc, hào sảng, Lục Lâm Thập Minh rút, tự hào, thở phào); Dương Sâm hỏi chia phần, hán tử mặt đen "một phần mười", Liễu Tam trừng; "kia có người"; "thiếu lộ phí thì cho"; Dương Sâm phóng nhanh ra oai, Liễu Tam nhận xét nóng nảy, hán tử khen cưỡi ngựa; VL bình thản, Dương Sâm khen thầm, ngựa nhảy lướt sát; xưng tên; hỏi đường; để ý tay + thái dương; "không biết võ"; Liễu Tam hỏi tên, "lần đầu ra khỏi nhà"; "thư sinh đi thi?" + thâm ý rương sách; mời đi cùng; "biết cưỡi ngựa?"; lên xe bốn ngày; xe rỗng; hành lý — gặp cướp; an ủi; hai người nấp trong rừng; cắm trại, Tân Hồng lâu, vòng xe, tuần tra; Dương Sâm kéo VL tới lửa; Vương tiên sinh, "bản gia", "hoạt thần tiên"; VL khen tướng, tiên sinh "ẩn thế rồng", thầy đồ quê; Lưu Lão Ngũ xin xem nhân duyên, Liễu Tam mắng tốn tinh lực, tiên sinh xem cả Dương Sâm; linh lực dồn lên mắt; lời phán Lưu Lão Ngũ; Dương Sâm, Liễu Tam, tất cả đều huyết quang; nhìn VL, phun máu, "Ngươi…".
-- Đối chiếu bản dịch Việt (02/01/2027): khớp, không thêm (Vn 64–65); sửa thoại S33-36 (hán tử mặt đen hỏi "ngựa của ngươi đâu?" thay "biết cưỡi ngựa không?", thêm VL cười khổ lắc đầu). Giữ khác biệt nhỏ: "một phần mười" (bản Việt "ít nhất một phần"), "bốn ngày" (bản Việt "ba bốn ngày").

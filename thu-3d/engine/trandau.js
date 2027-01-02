@@ -60,3 +60,52 @@ export function mauKhung(S, tt) {
 
 // ---------- nhịp tim (lub-dub) cho linh lực toả ----------
 export function nhipTim(t, bpm = 72) { const ph = ((t * bpm / 60) % 1 + 1) % 1; const a = (ph - 0.05) / 0.05, b = (ph - 0.27) / 0.05; return Math.exp(-a * a) + 0.6 * Math.exp(-b * b); }
+
+// ---------- TỰ NÂNG SHOT ĐÁNH CŨ (phim-canh-danh, lượt 2) — áp cho MỌI tập không cần viết lại shot ----------
+// Shot có hk.va mà không do tran_dau sinh (không có toc_do/ _cat_that): 1) mỗi va thêm khựng 2–4 khung + kiểu tiếng theo lực;
+// 2) quay chậm tràn lan (cham > 35% shot) → speed ramp: thường trước đòn mạnh nhất, chậm 0,25 trong 0,45 s lúc trúng, sau đó tốc vừa sao cho
+//    tổng thời gian cảnh giữ như cũ (hành động viết theo cham vẫn diễn hết); 3) shot một góc máy tĩnh → chèn cú cắt theo va chạm
+//    (góc thấp người ra đòn trước đòn, toàn thân người nhận đúng lúc trúng, cận phản ứng, rồi trả về góc cũ); 4) người nhận: tóc áo giật + bụi chân.
+// Lực va tối thiểu 0,3 (va cũ 0,1 gần như không rung/ loé). Tắt cả shot: "tran_tu_dong": false (hoặc chỉ phần máy: "may_danh": false).
+const MANH_KIEU = (m, kiem) => m >= 1.1 ? 'no' : m >= 0.5 ? 'nang' : kiem ? 'kiem' : 'nhe';
+export const KIEM_FX = new Set(['kiem-khi', 'vet-chem', 'vong-chem', 'cu-kiem', 'phi-kiem', 'phi-kiem-la', 'kiem-quang', 'tia-lua']);
+export function laShotDanhCu(S) { return !!(S.hk?.va?.length) && S.tran_tu_dong !== false && !S.toc_do && !S._cat_that; }
+export function nangTran(S, DAI, FPS = FPS0) {
+  if (!laShotDanhCu(S)) return null;
+  const kiem = (S.hu || []).some(h => KIEM_FX.has(h.loai));
+  S.hk.va = S.hk.va.map(v => { const m = Math.max(0.3, v[1] ?? 1); return [v[0], m, v[2] ?? (m >= 1 ? 4 : m >= 0.5 ? 3 : 2), v[3] ?? MANH_KIEU(m, kiem)]; });
+  const vaMax = S.hk.va.reduce((a, v) => (v[1] > a[1] ? v : a), S.hk.va[0]);
+  const phu = (S.cham || []).reduce((s, [a, b, r]) => s + (r < 0.9 ? Math.max(0, Math.min(b, DAI) - a) : 0), 0);
+  if (S.cham?.length && phu / DAI > 0.35) {
+    const cu = { ...S, toc_do: null, hk: { va: [] } }; let tong = 0; for (let f = 0; f < DAI * FPS; f++) tong += tocTai(cu, f / FPS, FPS) / FPS; // thời gian cảnh theo cham cũ
+    const t0 = Math.max(0, vaMax[0] - 0.05), t1 = Math.min(DAI, t0 + 0.45), truoc = t0, sau = DAI - t1;
+    const r = Math.max(0.35, Math.min(1, (tong - truoc - 0.25 * (t1 - t0)) / Math.max(0.3, sau)));
+    S.toc_do = [[0, 1], [Math.max(0, t0 - 0.08), 1], [t0, 0.25], [t1, 0.25], [Math.min(DAI, t1 + 0.25), r]]; S._cham_cu = S.cham; delete S.cham;
+  }
+  return vaMax;
+}
+const viNV = d => { const h = (d?.hd || [])[0] || {}; const v = h.vi || h.tu || h.den; return v ? [v[0], v.length > 2 ? v[2] : v[1]] : null; };
+export function chenMayDanh(S, TG, DAI, vaMax) {
+  if (!vaMax || S.may_danh === false) return;
+  const chinh = Object.entries(S.nv || {}).filter(([, d]) => !d.nen && viNV(d)); if (chinh.length < 1) return;
+  // người nhận: có hd bị hất/ ngã; không thì gần điểm va chạm nhất; người ra đòn: người chính còn lại gần nhất
+  const tc = x => (TG ? TG(x)[0] : x); const tva = tc(vaMax[0]);
+  const diemVa = (S.hu || []).filter(h => ['va-cham', 'bui-no', 'tia-lua', 'kiem-khi'].includes(h.loai) && Math.abs((h.tu ?? 0) - tva) < 0.8).map(h => h.loai === 'kiem-khi' ? h.b : h.vi).find(Boolean);
+  let B = chinh.find(([, d]) => (d.hd || []).some(h => ['bi-day', 'nga'].includes(h.hd)));
+  if (!B && diemVa) B = chinh.reduce((a, c) => { const p = viNV(c[1]), q = viNV(a[1]); return Math.hypot(p[0] - diemVa[0], p[1] - diemVa[2]) < Math.hypot(q[0] - diemVa[0], q[1] - diemVa[2]) ? c : a; });
+  if (!B) B = chinh[chinh.length - 1];
+  const pb = viNV(B[1]); const A = chinh.filter(c => c !== B).sort((x, y) => { const p = viNV(x[1]), q = viNV(y[1]); return Math.hypot(p[0] - pb[0], p[1] - pb[1]) - Math.hypot(q[0] - pb[0], q[1] - pb[1]); })[0];
+  const b = B[0], a = A ? A[0] : null, d = B[1];
+  // 4) người nhận: tóc áo giật + bụi chân (nếu shot chưa có)
+  if (!d.gio_toc && pb) { const pa = a ? viNV(A[1]) : [pb[0] - 1, pb[1]]; const dx = pb[0] - pa[0], dz = pb[1] - pa[1], L = Math.hypot(dx, dz) || 1; d.gio_toc = [[tva, [dx / L * 2.4, 0.6, dz / L * 2.4]], [tva + 0.9, [0, 0.2, 0]]]; }
+  if (pb && !(S.hu || []).some(h => h.loai === 'bui-no' && Math.abs((h.tu ?? 0) - tva) < 0.6)) (S.hu ||= []).push({ loai: 'bui-no', vi: [pb[0], (((d.hd || [])[0] || {}).cao || 0) + 0.03, pb[1]], tu: tva + 0.03, co: 0.5 });
+  // 3) máy: chỉ shot một góc tĩnh, không đẩy/ lia, đủ dài
+  const M = S.may; if (!Array.isArray(M) || M.length !== 1 || M[0].den || M[0].duong || M[0].kieu === 'quay-vong') return;
+  const tEnd = tc(DAI); if (tEnd < 2.2) return;
+  const out = [{ ...M[0], t: 0 }], ben = 1, s = (b.length + (a || '').length) % 2 ? 1 : -1;
+  if (a && tva > 1.3) out.push({ t: +(tva - 0.55).toFixed(3), kieu: 'goc-thap', nv: a, doi: b, ong: 26, tay: 0.6, ben });
+  out.push({ t: +tva.toFixed(3), kieu: 'toan-than', nv: b, goc: 60 * s, ong: 30, tay: 1.3, ben });
+  if (tva + 0.8 < tEnd - 0.6) out.push({ t: +(tva + 0.8).toFixed(3), kieu: 'can', nv: a && tEnd - tva > 2.6 ? b : (a || b), doi: a || undefined, goc: -65 * s, ong: 75, tay: 0.5, ben });
+  if (tva + 1.7 < tEnd - 0.9) out.push({ ...M[0], t: +(tva + 1.7).toFixed(3) });
+  S.may = out; S._may_danh = 1;
+}

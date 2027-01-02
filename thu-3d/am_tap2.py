@@ -1,0 +1,170 @@
+# TRỘN ÂM v2 (đạo diễn âm thanh 02/01/2027) — bật bằng "am_v2": true trong tap.json (am_tap.py tự chuyển sang đây).
+#   python am_tap2.py tap-01 [--ra tep.wav]
+# Lớp: THOẠI (EQ theo vai, nén, vang theo không gian, pan theo vị trí, hậu kỳ cảm xúc) · FOLEY/ FX (tự gắn theo hành động + hiệu ứng)
+#      · NỀN môi trường liên tục (theo bối cảnh + giờ, nối mượt qua các cắt cảnh) · NHẠC cổ phong theo cảm xúc (vào/ ra mượt, nhường thoại).
+# Chuẩn ra: stereo 48 kHz, −14 LUFS, đỉnh thật ≤ −1,5 dBTP.
+import sys, os, json, subprocess
+import numpy as np
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+from am import xu_ly as XL, tieng as TG, nhac as NH, tu_dong as TD, giong_vai as GVm
+from am.xu_ly import SR
+from am.tieng import mix
+
+FF = os.environ.get('FFMPEG') or (r'C:\ProgramData\chocolatey\bin\ffmpeg.exe' if os.name == 'nt' else 'ffmpeg')
+KHO = os.path.join(HERE, 'am', 'kho')  # tệp tải về (không commit) — có <tên>.wav thì dùng thay tiếng tự tổng hợp
+
+
+def doc(f):
+    raw = subprocess.run([FF, '-v', 'error', '-i', f, '-ac', '1', '-ar', str(SR), '-f', 's16le', '-'], capture_output=True).stdout
+    return np.frombuffer(raw, np.int16).astype(np.float64) / 32768
+
+
+def rms_db(x): return 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-12)
+
+
+def chuan(x, db):  # đưa RMS phần có tiếng về db
+    m = np.abs(x) > 0.02 * (np.abs(x).max() + 1e-9); r = np.sqrt(np.mean(x[m] ** 2)) if m.any() else 1e-9
+    return x * 10 ** (db / 20) / (r + 1e-12)
+
+
+_KHO = {}
+
+
+def tieng(ten, to, seed, d=None):
+    f = os.path.join(KHO, ten + '.wav')
+    if os.path.exists(f):
+        if f not in _KHO: _KHO[f] = doc(f)
+        x = _KHO[f]; return to * x / (np.abs(x).max() + 1e-9)
+    x = TG.tieu_vat(ten, to, seed, d)
+    if x is None:
+        import am_tap as V1  # tên cũ (v1) vẫn chạy
+        if ten in V1.SFX: x = to * V1.SFX[ten](d)
+    return x
+
+
+# ---------- lớp nền: mỗi loại một vòng lặp 24 s (L/R khác hạt → rộng), nối xuyên suốt tập ----------
+NEN_HAM = {
+    'gio': lambda d, s: TG.gio(d, 1, s), 'gio-cao': lambda d, s: TG.gio(d, 1, s, 1.8), 'chim': lambda d, s: TG.chim(d, 1, s), 'trung': lambda d, s: TG.con_trung(d, 1, s),
+    'suoi': lambda d, s: TG.suoi(d, 1, s), 'nuoc-xa': lambda d, s: TG.suoi(d, 1, s, 2.0), 'lua': lambda d, s: TG.lua(d, 1, s), 'mua': lambda d, s: TG.mua(d, 1, s),
+    'dong': lambda d, s: TG.dam_dong(d, 1, s), 'phong': lambda d, s: TG.phong_nen(d, 1, s), 'phong-lon': lambda d, s: TG.phong_nen(d, 1, s, 1.6),
+    'hang': lambda d, s: TG.hang_nen(d, 1, s), 'rung': lambda d, s: TG.chim(d, 0.6, s, (1, 2)) + 0.5 * TG.gio(d, 1, s + 7, 1.4), 'huyen': lambda d, s: XL.lp(TG.linh_khi(d, 1, s, -12), 3000) * 0.6,
+    'banh-xe': lambda d, s: TG.dinh(XL.lp(np.random.default_rng(s).standard_normal(int(d * SR)), 400)) * (0.7 + 0.3 * np.sin(2 * np.pi * 3 * XL.t_(d))),
+}
+NEN_CU = {'de': 'trung', 'dam-dong': 'dong', 'gio': 'gio', 'chim': 'chim', 'suoi': 'suoi', 'lua': 'lua'}
+VONG = 24.0
+
+
+def vong_lap(loai, seed, n):
+    d = VONG; x = NEN_HAM[loai](d + 2, seed); f = int(2 * SR); body = x[:int(d * SR)].copy()
+    body[:f] = body[:f] * np.linspace(0, 1, f) + x[int(d * SR):int(d * SR) + f] * np.linspace(1, 0, f)  # nối vòng không vết
+    body = body / (np.sqrt(np.mean(body ** 2)) + 1e-9) * 0.25
+    reps = int(np.ceil(n / len(body))) + 1; return np.tile(body, reps)[:n]
+
+
+def main(tap, ra=None):
+    sd = os.path.join(HERE, 'shot', tap)
+    T = json.load(open(os.path.join(sd, 'tap.json'), encoding='utf8')); G = json.load(open(os.path.join(sd, 'giong.json'), encoding='utf8'))
+    dais = [G[m]['dai'] for m in T['shots']]; tong = sum(dais) + T.get('them_cuoi', 0); n = int(tong * SR) + 2 * SR
+    VL, VR, XLb, XR, WL, WR = (np.zeros(n) for _ in range(6)); ML, MR = np.zeros(n), np.zeros(n)
+    nen_g = {}  # loại nền → đường gain theo thời gian
+    cues = []; tung = []; off = 0.0; cue_cu = T.get('nhac_dau', 'im'); seed = 0
+    for si, (ma, d) in enumerate(zip(T['shots'], dais)):
+        S = json.load(open(os.path.join(sd, ma + '.json'), encoding='utf8')); am = S.get('am', {}) or {}
+        kg, chan, nen = TD.boi_canh(S); gui = np.zeros(int((d + 4) * SR))  # kênh gửi vang của shot
+        uot = {'ngoai': 0.10, 'nui': 0.16, 'rung': 0.12, 'phong': 0.12, 'dai': 0.24, 'hang': 0.32, 'huyen': 0.3}.get(kg, 0.1)
+        # --- thoại ---
+        for l in G[ma]['thoai']:
+            x = doc(os.path.join(HERE, l['file'])); x = x[int(max(0, l.get('cat', 0) - 0.04) * SR):]
+            sl = next((q for q in S.get('thoai', []) if q.get('text') == l['text']), {}); cam = l.get('cam') or sl.get('cam') or 'thuong'
+            g, *_, mau = GVm.lay(l['vai'])
+            x = XL.eq(x, [('hp', 75), (320, -2.0, 1.2), (3500, 2.0, 1.0), ('hs', 10000, 1.5)] + GVm.MAU.get(mau, []))
+            if cam == 'thi-tham': x = XL.thi_tham(x) * 1.2
+            elif cam == 'het': x = XL.bao_hoa(x / (np.abs(x).max() + 1e-9) * 1.0, 2.2); x = XL.eq(x, [(2500, 3, 1.0)])
+            elif cam in ('so', 'nghen'): x = x * (1 + 0.12 * np.sin(2 * np.pi * 6.5 * XL.t_(len(x) / SR)))[:len(x)]
+            x = XL.cong_nhieu(XL.nen(x, -24, 3.0)); x = chuan(x, -20 + 3 * (sl.get('to', 1.0) - 1))
+            at = off + l['at'] - 0.04
+            if cam in ('tho-doc', 'het', 'so'): b = XL.hoi_tho(0.42, 1, True); mix(VL, chuan(b, -34) , at - 0.5); mix(VR, chuan(b, -34), at - 0.5)
+            if cam == 'tho-doc': b = XL.hoi_tho(0.5, 1, False); mix(VL, chuan(b, -33), at + len(x) / SR + 0.05); mix(VR, chuan(b, -33), at + len(x) / SR + 0.05)
+            if l.get('nghi') or sl.get('vong'):  # độc thoại nội tâm / tiếng vọng: giữa, đài nội tâm
+                y = XL.dai_noi_tam(x) if l.get('nghi') else XL.vang(x, 'huyen', 0.4)
+                mix(VL, y, at); mix(VR, y, at); continue
+            if l['vai'] == 'dan':  # dẫn truyện: khô, ấm, giữa
+                y = XL.eq(x, [(160, 1.5, 1.0)]); mix(VL, y * 0.97, at); mix(VR, y * 0.97, at); continue
+            p = TD.pan_nv(S, l.get('nv'), l['at'], 0.35); a, b = XL.pan(x, p); mix(VL, a * 1.2, at); mix(VR, b * 1.2, at)
+            mix(gui, x * uot, at - off)
+        # --- foley / fx tự động + khai báo tay ---
+        ev = TD.su_kien(S, chan)
+        for s in am.get('sfx', []):
+            ev.append((s[1], s[0], s[2] if len(s) > 2 else 0.5, {'d': s[3]} if len(s) > 3 else {}, None))
+        for k, (t, ten, to, ts, nv) in enumerate(ev):
+            if t > d + 0.5: continue
+            if ten == 'buoc-chuoi':
+                for j, (tb, sig) in enumerate(TG.chuoi_buoc(t, ts['t1'], ts['nhip'], ts['nen'], 1.0, seed + k)):
+                    p = TD.pan_nv(S, nv, tb, 0.55); sg = chuan(sig, -30) * to / 0.35; a, b = XL.pan(sg, p)
+                    mix(XLb, a, off + tb); mix(XR, b, off + tb); mix(gui, sg * uot * 0.8, tb)
+                continue
+            x = tieng(ten, 1.0, seed + k, ts.get('d'))
+            if x is None: continue
+            x = chuan(x, -22) * to / 0.45; p = TD.pan_nv(S, nv, t, 0.6) if nv else 0.0; a, b = XL.pan(x, p)
+            mix(XLb, a, off + t); mix(XR, b, off + t); mix(gui, x * uot * 1.2, t)
+        wl, wr = XL.vang_uot(gui, kg); mix(WL, wl, off); mix(WR, wr, off)
+        # --- nền ---
+        cac = {}
+        for loai, to in nen: cac[loai] = max(cac.get(loai, 0), to)
+        for ten, to in am.get('nen', []):
+            if ten in NEN_CU: cac[NEN_CU[ten]] = max(cac.get(NEN_CU[ten], 0), to)
+        for e in S.get('hu') or []:
+            if isinstance(e, dict) and e.get('loai') in ('xe-ngua',): cac['banh-xe'] = max(cac.get('banh-xe', 0), 0.1)
+            if isinstance(e, dict) and e.get('loai') in ('dam-nguoi',): cac['dong'] = max(cac.get('dong', 0), 0.1)
+        for loai, to in cac.items():
+            if loai not in NEN_HAM: continue
+            gg = nen_g.setdefault(loai, np.zeros(n)); a, b = int(off * SR), min(n, int((off + d) * SR)); gg[a:b] = np.maximum(gg[a:b], to)
+        # --- nhạc theo cảm xúc ---
+        if 'nhac' in am: cue_cu = TD.NHAC_CU.get(am['nhac'], am['nhac']); cue = cue_cu
+        else: cue = cue_cu
+        tung.append([off, off + d, cue, am.get('nhac_to'), TD.la_danh(S) and 'nhac' not in am])
+        off += d; seed += 101
+    # cảnh đánh: từ đòn đầu tới đòn cuối (hở ≤ 12 s) giữ liền nhạc chiến đấu, rồi trả về nhạc cũ
+    idx = [i for i, x in enumerate(tung) if x[4]]
+    for a, b in zip(idx, idx[1:]):
+        if tung[b][0] - tung[a][1] <= 12:
+            for i in range(a + 1, b): tung[i][4] = True
+    for a0, b0, cue, to, danh in tung:
+        cue = 'chien' if danh else cue; to = to if to is not None else (0.55 if cue == 'chien' else 0.45)
+        if cues and cues[-1][2] == cue and abs(cues[-1][3] - to) < 0.08: cues[-1][1] = b0
+        else: cues.append([a0, b0, cue, to])
+    # nền: gain mượt (0,6 s) nhân vòng lặp
+    NL, NR = np.zeros(n), np.zeros(n); ker = np.hanning(61) / np.hanning(61).sum(); buoc = SR // 100  # làm mượt ở 100 Hz rồi nội suy
+    for i, (loai, gg) in enumerate(nen_g.items()):
+        th = np.convolve(gg[::buoc], ker, 'same'); gs = np.interp(np.arange(n), np.arange(len(th)) * buoc, th)
+        NL += gs * vong_lap(loai, 50 + i, n); NR += gs * vong_lap(loai, 90 + i, n)
+    # nhạc: mỗi đoạn một cảm xúc, chồng 1,5 s khi chuyển; 'im' = khoảng lặng
+    for i, (a, b, k, to) in enumerate(cues):
+        if k == 'im' or b - a < 1.0: continue
+        L, R = NH.nhac(k, b - a + 1.5, seed=i, to=1.0); g = 10 ** ((-31 + 14 * np.log10(max(to, 0.05) / 0.45)) / 20)
+        rl = np.sqrt(np.mean(L ** 2) + 1e-12); L, R = L / rl * g, R / rl * g
+        wl, wr = XL.vang_uot(L * 0.5 + R * 0.5, 'dai')  # vang chung cho nhạc → rộng, liền
+        mix(ML, L, a - 0.5); mix(MR, R, a - 0.5); mix(ML, wl * 0.18, a - 0.5); mix(MR, wr * 0.18, a - 0.5)
+    # nhường thoại (ducking): nhạc −9 dB, nền −4 dB dưới lời
+    ve = XL.bao(VL + VR, 0.05); c = np.clip((20 * np.log10(ve + 1e-9) + 45) / 15, 0, 1); c = XL.muot(c, 0.06, 0.5)
+    dm = 10 ** (-9 * c / 20); dn = 10 ** (-4 * c / 20)
+    K_FX, K_NEN = 10 ** (-2 / 20), 10 ** (-2 / 20)
+    L = VL + XLb * K_FX + WL + NL * dn * K_NEN + ML * dm; R = VR + XR * K_FX + WR + NR * dn * K_NEN + MR * dm
+    if os.environ.get('AM_DO'):  # đo từng lớp (RMS dBFS trước chuẩn hoá) để cân mix
+        for ten, a in (('thoai', VL), ('foley', XLb), ('vang', WL), ('nen', NL * dn), ('nhac', ML * dm)): print(f'  {ten:6s} {rms_db(a[:int(tong * SR)]):6.1f} dB')
+    st = np.stack([L, R], 1)[:int(tong * SR)]; st = st / max(1e-9, np.abs(st).max()) * 0.9
+    od = os.path.join(HERE, 'khung-' + tap); os.makedirs(od, exist_ok=True); tho = os.path.join(od, 'am_tho.wav'); ra = ra or os.path.join(od, 'am.wav')
+    subprocess.run([FF, '-v', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '2', '-i', '-', '-y', tho], input=(st * 32767).astype(np.int16).tobytes(), check=True)
+    LN = 'loudnorm=I=-14:TP=-1.5:LRA=11'
+    r = subprocess.run([FF, '-hide_banner', '-i', tho, '-af', LN + ':print_format=json', '-f', 'null', '-'], capture_output=True, text=True, encoding='utf8', errors='ignore').stderr
+    try:
+        j = json.loads(r[r.rindex('{'):r.rindex('}') + 1])
+        af = LN + f":measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
+    except Exception: af = LN
+    subprocess.run([FF, '-v', 'error', '-i', tho, '-af', af + ',aresample=192000,alimiter=limit=0.74:attack=3:release=60:level=false', '-ar', '48000', '-ac', '2', '-y', ra], check=True); os.remove(tho)
+    print('ok am v2', ra, round(tong, 1), 's', 'nhạc:', ' → '.join(f'{k}' for _, _, k, _ in cues))
+
+
+if __name__ == '__main__':
+    a = sys.argv[1:]; ra = a[a.index('--ra') + 1] if '--ra' in a else None
+    main(a[0], ra)

@@ -66,5 +66,10 @@ Shot đánh viết tay cũ: chạy `kiem_nhip([shot…], giong)` để soát (re
 - `toc_do: [[giây thật, tốc], …]` nội suy tuyến tính (speed ramp); `hk.va[2]` khựng N khung (tốc 0,03); `cham` cũ vẫn nhân vào.
 - Máy quay, hành động, hiệu ứng dùng **thời gian cảnh**; phụ đề, hk, âm dùng **giây thật**. tran_dau.py lên kế hoạch bằng giây thật rồi đổi bằng `bang_tg` (giống hệt JS) — viết tay thì nhớ điều này.
 
+## 6b. Shot đánh cũ tự nâng (engine `nangTran` + `chenMayDanh`, lượt 2) — mọi tập, không cần viết lại
+Shot có `hk.va` mà không do `tran_dau` sinh: mỗi va tự có khựng 2–4 khung theo lực + kiểu tiếng (`no` ≥ 1,1 · `nang` ≥ 0,5 · `kiem` nếu có kiếm khí/ tia lửa · `nhe`), lực tối thiểu 0,3; quay chậm phủ > 35% shot → speed ramp (thường → 0,25 đúng đòn mạnh nhất 0,45 s → tốc vừa, giữ tổng thời gian cảnh); shot một góc tĩnh → chèn góc thấp người ra đòn (0,55 s trước) → toàn thân người nhận đúng lúc trúng → cận phản ứng → trả góc cũ; người nhận tóc áo giật + bụi chân. Tắt: `"tran_tu_dong": false` / chỉ máy `"may_danh": false`.
+Đây là vá tầng chung cho tập cũ (có khựng/ cắt theo đòn/ tiếng khác nhau) — **chưa** thay được cấu trúc 6 pha: khối đánh lớn vẫn phải viết lại bằng `tran_dau`.
+Soát nhịp một tập (review mặt 11, số đo trước khi engine tự nâng): `python shot/tran_dau.py soat tap-24 tap-39`.
+
 ## 7. Đoạn mẫu
 `thu-3d/shot/mau-canh-danh/` (Triệu Long vs Liễu Phong, Tập 24, 26 s, 28 cú cắt, TB 0,93 s/cú, ngắn nhất 0,5 s, dài nhất 2,15 s). Sinh: `python shot/mau-canh-danh/_viet.py`. Mac: `node opengame_tai.mjs` (nếu chưa) → `node dung_tap.mjs mau-canh-danh --w 854 --h 480`.

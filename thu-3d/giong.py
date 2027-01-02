@@ -68,6 +68,33 @@ def tts(text, vai, out):
     return False
 
 
+
+# ---------- v2 (đạo diễn âm thanh 02/01/2027): bảng vai am/giong_vai.py + cảm xúc am/cam_xuc.py + đổi âm sắc formant ----------
+# bật cho một tập: "am_v2": true trong tap.json (hoặc biến môi trường GIONG_V2=1). Tắt thì chạy như cũ.
+sys.path.insert(0, HERE)
+
+
+def tts_v2(text, vai, cam, out):
+    from am import giong_vai as GVm, cam_xuc as CX, xu_ly as XL
+    g, r, p, v, k, _ = GVm.lay(vai, VAI); dr, dp, dv, _, _ = CX.tham_so(cam)
+    rs, ps, vs = GVm.fmt(r + dr, p + dp, v + dv); sr = 24000; parts = []
+    for i, (menh, nghi) in enumerate(CX.chia_menh(text, cam)):
+        tmp = out + f'.{i}.mp3'
+        for j in range(6):
+            subprocess.run([sys.executable, '-m', 'edge_tts', '--voice', g, f'--rate={rs}', f'--pitch={ps}', f'--volume={vs}', '--text', menh, '--write-media', tmp], capture_output=True)
+            if os.path.exists(tmp) and os.path.getsize(tmp) > 1000: break
+            time.sleep(8 + 6 * j)
+        else: return False
+        a = pcm(tmp, sr); os.remove(tmp); nz = np.nonzero(np.abs(a) > 0.008)[0]
+        if len(nz): a = a[max(0, nz[0] - int(0.03 * sr)): nz[-1] + int(0.08 * sr)]
+        parts += [a, np.zeros(int(nghi * sr))]
+    x = np.concatenate([np.zeros(int(0.05 * sr))] + parts + [np.zeros(int(0.1 * sr))])
+    if abs(k - 1) > 1e-3: x = XL.doi_formant(x, k, sr)
+    x = x / max(1e-9, np.abs(x).max()) * 0.89
+    subprocess.run([FF, '-v', 'error', '-f', 's16le', '-ar', str(sr), '-ac', '1', '-i', '-', '-c:a', 'libmp3lame', '-q:a', '3', '-y', out], input=(x * 32767).astype(np.int16).tobytes(), check=True)
+    return os.path.exists(out)
+
+
 def pcm(f, sr=24000):
     raw = subprocess.run([FF, '-v', 'error', '-i', f, '-ac', '1', '-ar', str(sr), '-f', 's16le', '-'], capture_output=True).stdout
     return np.frombuffer(raw, np.int16).astype(np.float64) / 32768
@@ -76,6 +103,9 @@ def pcm(f, sr=24000):
 def main(tap):
     sd = os.path.join(HERE, 'shot', tap); gd = os.path.join(HERE, 'giong', tap); os.makedirs(gd, exist_ok=True)
     T = json.load(open(os.path.join(sd, 'tap.json'), encoding='utf8'))
+    v2 = bool(T.get('am_v2') or os.environ.get('GIONG_V2'))
+    if v2:
+        from am import giong_vai as GVm, cam_xuc as CX
     old = {}
     gp = os.path.join(sd, 'giong.json')
     out = {}
@@ -85,10 +115,12 @@ def main(tap):
         for i, l in enumerate(S.get('thoai', [])):
             if not l.get('text'): continue
             vai = l.get('vai', 'dan'); say = l.get('doc', l['text'])
-            h = hashlib.md5((vai + '|' + say + '|' + repr(VAI.get(vai))).encode()).hexdigest()[:10]
-            f = os.path.join(gd, f'{ma}-{i}-{h}.mp3')
+            cam = CX.doan(l) if v2 else None
+            if v2: h = hashlib.md5(('v2|' + vai + '|' + say + '|' + cam + '|' + repr(GVm.lay(vai, VAI))).encode()).hexdigest()[:10]
+            else: h = hashlib.md5((vai + '|' + say + '|' + repr(VAI.get(vai))).encode()).hexdigest()[:10]
+            f = os.path.join(gd, f'{ma}-{i}-{"v2-" if v2 else ""}{h}.mp3')
             if not os.path.exists(f) or os.path.getsize(f) < 1000:
-                print('tts', ma, vai, say); ok = tts(say, vai, f)
+                print('tts', ma, vai, cam or '', say); ok = tts_v2(say, vai, cam, f) if v2 else tts(say, vai, f)
                 if not ok: print('LOI tts', ma, i); continue
             a = pcm(f); sr = 24000
             nz = np.nonzero(np.abs(a) > 0.01)[0]; s0 = nz[0] / sr if len(nz) else 0; s1 = nz[-1] / sr if len(nz) else len(a) / sr
@@ -101,7 +133,7 @@ def main(tap):
             env = [round(min(1, max(0, (e / mx - 0.06) * 1.4)), 3) for e in env]
             env = [round(0.25 * (env[j - 1] if j else e) + 0.5 * e + 0.25 * (env[j + 1] if j + 1 < len(env) else e), 3) for j, e in enumerate(env)]
             at = max(l.get('at', 0), end + 0.15 if lines else 0)
-            lines.append({'at': round(at, 3), 'dur': round(dur, 3), 'cat': round(s0, 3), 'env': env, 'file': os.path.relpath(f, HERE).replace('\\', '/'), 'vai': vai, 'nv': l.get('nv'), 'text': l['text'], 'nghi': l.get('nghi', False)})
+            lines.append({'at': round(at, 3), 'dur': round(dur, 3), 'cat': round(s0, 3), 'env': env, 'file': os.path.relpath(f, HERE).replace('\\', '/'), 'vai': vai, 'nv': l.get('nv'), 'text': l['text'], 'nghi': l.get('nghi', False), **({'cam': cam} if v2 else {})})
             end = at + dur
         dai = max(S.get('dai', 4), end + S.get('du', 0.6)); dai = int(-(-dai * FPS // 1)) / FPS
         out[ma] = {'dai': round(dai, 3), 'thoai': lines}
