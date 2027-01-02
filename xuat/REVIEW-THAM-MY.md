@@ -106,6 +106,6 @@ Engine đã sửa và đẩy:
 Lỗi lặp lại khi viết shot, xin tránh:
 - `huong` quay ngược người đang nói chuyện cùng. Tính `huong` = atan2(dx, dz) tới người nghe (0 = +z, 90 = +x).
 - `hnp-khu`: nhà ở x −9…−3, z −6.2…−2.2 và dãy đối diện x −7…−1, z 4.2…7.8. Đặt máy tay ngoài hai khối này (thường z < 3.9).
-- Ban ngày ở `hnp-khu`, `chinh-vien`, `vuon-thuoc` mặt hay cháy, nền đen: dùng `dienanh: {tm:'agx', tp:1.17, bh:1.35, fill:1.25, mat_max:0.72, den:0.018, bloom:{manh:0.25}}`.
+- Ban ngày ở `hnp-khu`, `chinh-vien`, `vuon-thuoc` mặt hay cháy, nền đen: dùng `dienanh: {tm:'agx', tp:1.17, bh:1.35, fill:1.25, mat_max:0.72, den:0.018, bloom:{manh:0.25}}`. **(Cũ — từ engine lượt 11/22 KHÔNG dán nữa: preset `ban-ngay` tự chọn và đẹp hơn; bộ cũ dán sẵn tự nhường preset. Hai người ngồi sát: bỏ trống `ong`, engine tự chọn — lượt 17.)**
 - Độ dài thật = max(`dai`, `giong.json`). Lời dài hơn `dai` thì `di`/`t0` viết theo `dai` làm người đi mất khi còn đang nói (tập 15 s26, s54; tập 17 s33).
 - Hai người ngồi sát nhau: `tu_dong` nên để `ong: 42`, ống 60 cắt đầu.

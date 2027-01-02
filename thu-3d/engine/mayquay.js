@@ -139,6 +139,9 @@ export function datMay(cam, list, t, ctx, dai) {
     if (c.kieu === 'duong' || c.duong) p = catmull(c.duong, u); else p = viTri(c.vi, ctx);
     if (c.den) { if (!c.duong) p = p.lerp(viTri(c.den.vi ?? c.vi, ctx), u); n = n.lerp(nhinVao(c.den.nhin ?? c.nhin, ctx), u); f = lerp(f, c.den.fov ?? (c.den.ong ? ongSangFov(c.den.ong) : f), u); }
     if (c.lac) { const a = c.lac * 0.01; p.add(V(Math.sin(t * 1.3) * a, Math.sin(t * 1.7 + 1) * a, Math.sin(t * 1.1 + 2) * a)); }
+    // cận mặt viết tay bằng ống rộng đặt sát mặt → méo phình (mũi, trán to): lùi máy + thu góc, giữ nguyên cỡ khung (như ống 50–85 mm từ xa)
+    if (c.ong_tu_dong !== false && ctx.ongTuDong !== false && !c.den && !c.duong) { const D = p.clone().sub(n); const dd = D.length(); const fMuc = dd < 0.8 ? 16 : 20;
+      if (dd < 1.35 && f > fMuc + 3) { const k2 = Math.tan(deg(f) / 2) / Math.tan(deg(fMuc) / 2); p = n.clone().addScaledVector(D.normalize(), dd * k2); f = fMuc; } }
     cam.fov = f; cam.position.copy(p); cam.lookAt(n);
     if (c.dof) { const nvF = ctx.nv[c.dof.nv]; const tieu = nvF ? nvF.diem('dau').distanceTo(p) : (c.dof.tieu ?? n.distanceTo(p)); cam.userData.dof = { tieu, mo: c.dof.mo ?? 1 }; }
     if (c.khung !== 'giua' && c.khung !== false && ctx.khungTuDong !== false) khungTuDong(cam, c, ctx);
