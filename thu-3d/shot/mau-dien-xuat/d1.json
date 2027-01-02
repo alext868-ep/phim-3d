@@ -1,0 +1,150 @@
+{
+ "boicanh": "nha-vuong",
+ "gio": "trua",
+ "bc": {
+  "tho": true
+ },
+ "dai": 6.2,
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      9.6,
+      1.5
+     ],
+     "huong": "nv:c6",
+     "lech_huong": -10
+    }
+   ]
+  },
+  "c6": {
+   "ma": "chu-sau",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.5,
+      0.8
+     ],
+     "huong": "nv:vl"
+    }
+   ],
+   "cam": [
+    [
+     "chen",
+     "rightHand"
+    ]
+   ]
+  },
+  "nt": {
+   "ma": "ngu-thuc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      11.0,
+      1.95
+     ],
+     "huong": "nv:vl",
+     "tay": "chap"
+    }
+   ]
+  },
+  "tt": {
+   "ma": "tam-to",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.6,
+      2.85
+     ],
+     "huong": "nv:vl",
+     "tay": "cam",
+     "lech_huong": 15
+    }
+   ],
+   "cam": [
+    [
+     "gay",
+     "rightHand"
+    ]
+   ]
+  },
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      6.4,
+      1.0
+     ],
+     "den": [
+      8.9,
+      1.45
+     ],
+     "t0": 3.4,
+     "t1": 5.3
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      8.9,
+      1.45
+     ],
+     "huong": "nv:vl",
+     "t0": 5.3
+    }
+   ]
+  }
+ },
+ "tieng": [
+  [
+   3.6,
+   "nv:cha"
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "kieu": "hai-nguoi",
+   "nv": "vl",
+   "doi": "c6"
+  },
+  {
+   "t": 2.5,
+   "kieu": "can",
+   "nv": "vl",
+   "doi": "c6"
+  },
+  {
+   "t": 4.0,
+   "kieu": "ots",
+   "nv": "cha",
+   "doi": "vl"
+  }
+ ],
+ "thoai": [
+  {
+   "at": 0.5,
+   "vai": "bc",
+   "nv": "c6",
+   "text": "Tiên nhân còn nhìn nhầm nữa là phàm nhân!",
+   "nghi": false,
+   "cam": "vui"
+  },
+  {
+   "at": 2.9,
+   "vai": "vl",
+   "nv": "vl",
+   "text": "Hừ.",
+   "nghi": true,
+   "cam": "lanh"
+  }
+ ],
+ "ma": "d1"
+}

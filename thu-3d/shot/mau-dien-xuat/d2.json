@@ -1,0 +1,118 @@
+{
+ "boicanh": "nha-vuong",
+ "gio": "trua",
+ "bc": {
+  "tho": true
+ },
+ "dai": 13.6,
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      9.6,
+      1.5
+     ],
+     "huong": "nv:cha"
+    }
+   ]
+  },
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      8.9,
+      1.45
+     ],
+     "huong": "nv:vl"
+    }
+   ]
+  },
+  "c6": {
+   "ma": "chu-sau",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.5,
+      0.8
+     ],
+     "huong": "nv:vl"
+    }
+   ],
+   "cam": [
+    [
+     "chen",
+     "rightHand"
+    ]
+   ]
+  },
+  "nt": {
+   "ma": "ngu-thuc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      11.0,
+      1.95
+     ],
+     "huong": "nv:vl",
+     "tay": "chap"
+    }
+   ]
+  },
+  "tt": {
+   "ma": "tam-to",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.6,
+      2.85
+     ],
+     "huong": "nv:vl",
+     "tay": "cam",
+     "lech_huong": 15
+    }
+   ],
+   "cam": [
+    [
+     "gay",
+     "rightHand"
+    ]
+   ]
+  }
+ },
+ "may": {
+  "tu_dong": "doi-thoai",
+  "nv": [
+   "cha",
+   "vl"
+  ],
+  "mo": "hai-nguoi",
+  "ben": -1
+ },
+ "thoai": [
+  {
+   "at": 0.3,
+   "vai": "cha",
+   "nv": "cha",
+   "text": "Thiết Trụ! Sao con lại về? Cha dặn rồi — cứ yên tâm ở trong phái, đừng nhớ nhà!",
+   "nghi": false,
+   "cam": "ngac"
+  },
+  {
+   "at": 6.9,
+   "vai": "vl",
+   "nv": "vl",
+   "text": "Cha yên tâm. Mỗi năm đệ tử được về thăm nhà ba lần. Mừng thọ cha xong, con về ngay.",
+   "nghi": false,
+   "cam": "thuong"
+  }
+ ],
+ "ma": "d2"
+}

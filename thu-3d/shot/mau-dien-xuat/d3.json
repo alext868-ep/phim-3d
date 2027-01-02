@@ -1,0 +1,204 @@
+{
+ "boicanh": "nha-vuong",
+ "gio": "trua",
+ "bc": {
+  "tho": true
+ },
+ "dai": 5.4,
+ "nv": {
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      8.9,
+      1.45
+     ],
+     "huong": [
+      0.5,
+      1.4
+     ],
+     "tu_huong": "nv:vl",
+     "xoay": 0.6
+    },
+    {
+     "hd": "di",
+     "tu": [
+      8.9,
+      1.45
+     ],
+     "den": [
+      7.3,
+      0.65
+     ],
+     "t0": 2.4,
+     "t1": 4.2
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      7.3,
+      0.65
+     ],
+     "huong": "nv:me",
+     "t0": 4.2
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      9.6,
+      1.5
+     ],
+     "huong": "nv:cha"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      9.6,
+      1.5
+     ],
+     "den": [
+      6.95,
+      1.5
+     ],
+     "t0": 2.6,
+     "t1": 4.8
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      6.95,
+      1.5
+     ],
+     "huong": "nv:me",
+     "t0": 4.8
+    }
+   ]
+  },
+  "me": {
+   "ma": "me",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      0.6,
+      1.35
+     ],
+     "den": [
+      6.38,
+      1.29
+     ],
+     "t0": 1.5,
+     "t1": 4.6
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      6.38,
+      1.29
+     ],
+     "huong": "nv:vl",
+     "t0": 4.6
+    }
+   ]
+  },
+  "c6": {
+   "ma": "chu-sau",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.5,
+      0.8
+     ],
+     "huong": "nv:vl"
+    }
+   ],
+   "cam": [
+    [
+     "chen",
+     "rightHand"
+    ]
+   ]
+  },
+  "nt": {
+   "ma": "ngu-thuc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      11.0,
+      1.95
+     ],
+     "huong": "nv:vl",
+     "tay": "chap"
+    }
+   ]
+  },
+  "tt": {
+   "ma": "tam-to",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.6,
+      2.85
+     ],
+     "huong": "nv:vl",
+     "tay": "cam",
+     "lech_huong": 15
+    }
+   ],
+   "cam": [
+    [
+     "gay",
+     "rightHand"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "kieu": "trung",
+   "nv": "cha"
+  },
+  {
+   "t": 2.0,
+   "vi": [
+    3.6,
+    1.6,
+    5.2
+   ],
+   "nhin": [
+    4.8,
+    1.1,
+    1.2
+   ],
+   "fov": 50
+  },
+  {
+   "t": 4.4,
+   "kieu": "hai-nguoi",
+   "nv": "vl",
+   "doi": "me"
+  }
+ ],
+ "thoai": [
+  {
+   "at": 0.4,
+   "vai": "cha",
+   "nv": "cha",
+   "text": "Mẹ nó ơi! Xem ai về này!",
+   "nghi": false,
+   "cam": "vui"
+  }
+ ],
+ "ma": "d3"
+}

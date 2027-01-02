@@ -1,0 +1,151 @@
+{
+ "boicanh": "nha-vuong",
+ "gio": "trua",
+ "bc": {
+  "tho": true
+ },
+ "dai": 10.2,
+ "nv": {
+  "me": {
+   "ma": "me",
+   "hd": [
+    {
+     "hd": "om",
+     "vi": [
+      6.38,
+      1.29
+     ],
+     "nv": "vl",
+     "huong": "nv:vl"
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-15t-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.95,
+      1.5
+     ],
+     "huong": "nv:me"
+    }
+   ]
+  },
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7.3,
+      0.65
+     ],
+     "huong": "nv:vl",
+     "lech_huong": 20
+    }
+   ]
+  },
+  "c6": {
+   "ma": "chu-sau",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.5,
+      0.8
+     ],
+     "huong": "nv:vl"
+    }
+   ],
+   "cam": [
+    [
+     "chen",
+     "rightHand"
+    ]
+   ]
+  },
+  "nt": {
+   "ma": "ngu-thuc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      11.0,
+      1.95
+     ],
+     "huong": "nv:vl",
+     "tay": "chap"
+    }
+   ]
+  },
+  "tt": {
+   "ma": "tam-to",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      10.6,
+      2.85
+     ],
+     "huong": "nv:vl",
+     "tay": "cam",
+     "lech_huong": 15
+    }
+   ],
+   "cam": [
+    [
+     "gay",
+     "rightHand"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "kieu": "hai-nguoi",
+   "nv": "vl",
+   "doi": "me"
+  },
+  {
+   "t": 3.0,
+   "kieu": "ots",
+   "nv": "vl",
+   "doi": "me",
+   "xa": 1.6
+  },
+  {
+   "t": 6.1,
+   "kieu": "trung",
+   "nv": "vl",
+   "doi": "me"
+  },
+  {
+   "t": 8.7,
+   "kieu": "hai-nguoi",
+   "nv": "me",
+   "doi": "vl"
+  }
+ ],
+ "thoai": [
+  {
+   "at": 0.5,
+   "vai": "me",
+   "nv": "me",
+   "text": "Thiết Trụ! Con gầy đi rồi… ăn có no không? Ở đó có ai bắt nạt con không?",
+   "nghi": false,
+   "cam": "buon"
+  },
+  {
+   "at": 6.4,
+   "vai": "vl",
+   "nv": "vl",
+   "text": "Một tháng nay toàn lời khinh rẻ… về tới nhà mới thấy ấm.",
+   "nghi": true,
+   "cam": "nghen"
+  }
+ ],
+ "ma": "d4"
+}

@@ -2,3 +2,4 @@
 tran-t24 nhap  # phim-canh-danh: khối đánh T24 viết lại (chưa render lần nào)
 mau-canh-danh nhap  # phim-canh-danh lượt 9: hết quần chúng che khung, tay ra đòn gập
 mau-an-quyet nhap  # phim-canh-danh lượt 9: đứng dậy qua ngồi xổm
+mau-dien-xuat nhap  # phim-dien-xuat: 35 s Vương Lâm về nhà (3 người, cảm xúc đổi chiều) — diễn xuất tự động, so với nháp tập 8 168–204 s
