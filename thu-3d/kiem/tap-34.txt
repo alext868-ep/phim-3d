@@ -194,3 +194,13 @@ s48: lln lọt vào đồ vật → đẩy ra 0.16m
 s58: tay bt che mặt t=0.3 → engine hạ tay (sửa shot cho gọn)
 s33: lln lọt vào đồ vật → đẩy ra 0.16m
 s31: lln lọt vào đồ vật → đẩy ra 0.16m
+s12: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
+s12: đèn quá mạnh ở mặt → đã hạ đèn còn 31%
+s12: đèn quá mạnh ở mặt → đã hạ đèn còn 32%
+s13: tay s0 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s13: tay s1 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s13: tay s2 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s13: tay s3 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s13: tay s4 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s15: h7 lọt vào đồ vật → đẩy ra 0.22m
+s16: h7 lọt vào đồ vật → đẩy ra 0.22m
