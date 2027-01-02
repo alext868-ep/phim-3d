@@ -1,0 +1,123 @@
+{
+ "dai": 3.6,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "duong"
+ },
+ "nv": {
+  "a": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      3,
+      0
+     ],
+     "huong": -90
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.2,
+      0.3
+     ],
+     "huong": 90,
+     "tay": "buong"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      1.2,
+      0.3
+     ],
+     "den": [
+      -3,
+      0.3
+     ],
+     "t0": 1.2,
+     "t1": 3.6
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.3,
+    "surprised": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Lại là Trúc Cơ trung kỳ……",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s24"
+}

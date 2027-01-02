@@ -1,0 +1,85 @@
+{
+ "dai": 6.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "bang",
+  "dong": -3
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.3
+     }
+    ],
+    [
+     2.0,
+     {
+      "angry": 0.3,
+      "happy": 0.2
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Nhưng Thi Âm Tông không phải chỗ ở lâu… Hay là — dò lần nữa, tìm đường cho thân thể vào được, tự xuống bắt mấy cây tím xanh — ắt khiến hạt châu tiến hoá điên cuồng……",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s55"
+}

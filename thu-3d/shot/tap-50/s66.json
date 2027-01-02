@@ -1,0 +1,120 @@
+{
+ "dai": 7.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "bang",
+  "dong": -3
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "vo-kiem",
+   "vi": [
+    0.75,
+    1.2,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    1.5708
+   ],
+   "co": 1.1
+  },
+  {
+   "loai": "phap-tran",
+   "vi": [
+    0.75,
+    1.2,
+    0
+   ],
+   "co": 0.32,
+   "mau": "lam",
+   "tu": -3,
+   "dung": [
+    1,
+    0
+   ],
+   "xoay": 0.3,
+   "sang": 0.35
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "relaxed": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "chu": [
+  {
+   "text": "5000 đạo → 1000 đạo",
+   "kieu": "goc",
+   "tu": 2.0,
+   "den": 6.4
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Tu vi mạnh hơn trước gần năm lần. Lần trước dùng cách Tư Đồ Nam dạy — dùng linh khí bức trận pháp trong vỏ ra — đánh hơn năm nghìn đạo, cuối cùng kiệt sức. Giờ mới đánh một nghìn đạo — trận pháp đã hiện. Tu vi tuy tăng nhiều — so với Kết Đan vẫn kém quá xa. Tư Đồ từng nói — Kết Đan chỉ cần vài đạo là bức được trận ra.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s66"
+}

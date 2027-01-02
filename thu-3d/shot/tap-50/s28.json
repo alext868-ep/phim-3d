@@ -1,0 +1,98 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "bang",
+  "dong": -3
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       0.02,
+       1.2,
+       0.15
+      ],
+      "fingR": "palm"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.2,
+      "sad": 0.5
+     }
+    ],
+    [
+     3.0,
+     {
+      "sad": 0.4,
+      "blink": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": -20,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Có thuấn di của Tư Đồ — rời khỏi đây dễ hơn nhiều.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  },
+  {
+   "vai": "dan",
+   "text": "Vương Lâm cũng biết — muốn rời khỏi đây, không thể một sớm một chiều. Chuyến đi vừa rồi — chẳng qua là thử dò mà thôi."
+  }
+ ],
+ "ma": "s28"
+}

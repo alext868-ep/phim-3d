@@ -1,0 +1,82 @@
+{
+ "dai": 7.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "bang",
+  "dong": -3
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "vo-kiem",
+   "vi": [
+    0.75,
+    1.2,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    1.5708
+   ],
+   "co": 1.1
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.65,
+    1.5,
+    1.1
+   ],
+   "nhin": [
+    0.75,
+    1.2,
+    0
+   ],
+   "fov": 36,
+   "den": {
+    "fov": 30
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Từ khi có được vỏ kiếm, Vương Lâm chỉ tế luyện nó một lần — trong lần bế quan sau khi đoạt cơ Đằng Lệ. Tuy chưa thành, cậu đã nắm được chút cách dùng; hiệu quả chưa tốt nhất — tới giờ, tối đa chỉ cho kiếm chìm ba phần năm. Cậu nghiên cứu nó rất lâu — ngay Tư Đồ Nam cũng nói: vỏ kiếm này rất lạ, giá trị vượt xa thanh tiểu kiếm đã huyết luyện.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s58"
+}

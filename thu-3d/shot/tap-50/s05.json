@@ -1,0 +1,99 @@
+{
+ "dai": 4.6,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "bang",
+  "dong": -3
+ },
+ "hu": [
+  {
+   "loai": "than-thuc",
+   "vi": [
+    0,
+    1.2,
+    0
+   ],
+   "r": 2.9,
+   "tu": 0.6
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -2.6,
+    1.3,
+    0.6
+   ],
+   "tu": 1.6,
+   "mau": "trang",
+   "co": 0.05
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -2.5,
+    0.8,
+    -0.8
+   ],
+   "tu": 1.9,
+   "mau": "trang",
+   "co": 0.05
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "cham": [
+  [
+   0.6,
+   3.6,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.8,
+    1.5,
+    1.6
+   ],
+   "nhin": [
+    -1.6,
+    1.1,
+    0
+   ],
+   "fov": 58
+  }
+ ],
+ "ma": "s05"
+}

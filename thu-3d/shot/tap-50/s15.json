@@ -1,0 +1,105 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "bang",
+  "dong": -3
+ },
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.36,
+    1.06,
+    0.05
+   ],
+   "tu": 0.2,
+   "mau": "lam",
+   "co": 0.15
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    0.36,
+    1.06,
+    0.05
+   ],
+   "tu": 0.6
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.05,
+       1.05,
+       0.35
+      ],
+      "fingR": "cam",
+      "head": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "ho-lo",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.04
+      ]
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     1.0,
+     {
+      "surprised": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "tayP",
+    "goc": -35,
+    "xa": 0.75,
+    "cao": 0.1
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "tayP"
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Nếu là người khác — e chạm một cái thôi, hàn khí thấu xương, máu thịt đông cứng.",
+   "at": 1.4
+  }
+ ],
+ "ma": "s15"
+}

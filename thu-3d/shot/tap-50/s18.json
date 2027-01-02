@@ -1,0 +1,122 @@
+{
+ "dai": 4.6,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "bang",
+  "dong": -3
+ },
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.38,
+    1.074,
+    0.05
+   ],
+   "tu": -3.0,
+   "mau": "luc",
+   "co": 0.012
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.38,
+    1.086,
+    0.060000000000000005
+   ],
+   "tu": -2.7,
+   "mau": "luc",
+   "co": 0.012
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.05,
+       1.05,
+       0.35
+      ],
+      "fingR": "cam",
+      "head": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.03
+      ],
+      "scale": 1.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     0,
+     {
+      "surprised": 0.3
+     }
+    ],
+    [
+     2.6,
+     {
+      "angry": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Giờ châu lại tự thêm một lá… chuyện này đáng ngẫm. Không vội đi nữa. Ít nhất — phải đợi châu tiến hoá xong, hoặc hiểu được bí ẩn trong đó, rồi hãy đi.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s18"
+}

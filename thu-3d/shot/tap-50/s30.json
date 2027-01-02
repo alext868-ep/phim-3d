@@ -1,0 +1,71 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "bang",
+  "dong": -3
+ },
+ "hu": [
+  {
+   "loai": "phun-khi",
+   "tu_vi": [
+    -2.4,
+    1.2,
+    0.4
+   ],
+   "den_vi": [
+    -2.95,
+    1.2,
+    0.45
+   ],
+   "tu": 0.4,
+   "den": 5,
+   "mau": [
+    1,
+    1,
+    1
+   ],
+   "day": 0.004
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -2.9,
+    1.2,
+    0.45
+   ],
+   "tu": 0.4,
+   "mau": "trang",
+   "co": 0.03
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -2.0,
+    1.3,
+    0.75
+   ],
+   "nhin": [
+    -2.95,
+    1.2,
+    0.45
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7) saturate(0.6) contrast(1.2) hue-rotate(-10deg)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vốn với thần thức hiện giờ, nghìn trượng quanh không thành vấn đề — nhưng vách đá cản quá mạnh, bị nhốt hẳn trong hang.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s30"
+}

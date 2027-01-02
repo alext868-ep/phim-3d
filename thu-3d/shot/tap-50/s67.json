@@ -1,0 +1,173 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "bang",
+  "dong": -3
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "vo-kiem",
+   "vi": [
+    0.75,
+    1.2,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    1.5708
+   ],
+   "co": 1.1
+  },
+  {
+   "loai": "phap-tran",
+   "vi": [
+    0.75,
+    1.2,
+    0
+   ],
+   "co": 0.32,
+   "mau": "lam",
+   "tu": -3,
+   "dung": [
+    1,
+    0
+   ],
+   "xoay": 0.3,
+   "sang": 0.35
+  },
+  {
+   "loai": "than-trong",
+   "nv": "vl",
+   "vi": "hong",
+   "pha": [
+    [
+     0,
+     "tinh-the",
+     {
+      "r": 0.15
+     }
+    ]
+   ]
+  },
+  {
+   "loai": "than-trong",
+   "nv": "vl",
+   "vi": "nguc",
+   "pha": [
+    [
+     2.0,
+     "xuc-tu",
+     {
+      "r": 0.12
+     }
+    ]
+   ],
+   "tu": 2.0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       0.02,
+       0.9,
+       0.2
+      ],
+      "fingR": "chi"
+     }
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "t0": 1.6,
+     "p": {
+      "handR": [
+       0.02,
+       1.25,
+       0.2
+      ],
+      "fingR": "chi"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "mau": [
+    0.75,
+    0.85,
+    1.0
+   ],
+   "bieucam": [
+    [
+     0.6,
+     {
+      "sad": 0.9,
+      "angry": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "cham": [
+  [
+   0.6,
+   4.0,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 15,
+    "xa": 1.2,
+    "cao": -0.1
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.75) saturate(0.7) contrast(1.15)"
+ },
+ "ma": "s67"
+}

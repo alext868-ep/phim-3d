@@ -785,7 +785,7 @@ BOICANH['hang-thi-am'] = (k, o) => {
     const kin = new THREE.Mesh(new THREE.CircleGeometry(0.95, 20), toon(0x3a4048)); kin.position.set(2.9, 0.9, 0); kin.rotation.y = -Math.PI / 2; s.add(kin);
     const lam = new THREE.PointLight(0x7ab8ff, 3, 7, 1.5); lam.position.set(0, 1.6, 0); s.add(lam);
     const LO = []; for (let i = 0; i < 60; i++) { const a = hash(i, 88) * 6.283, e = 0.15 + hash(i, 89) * 1.2; LO.push(V(Math.cos(a) * Math.cos(e) * 2.9, Math.sin(e) * 2.5, Math.sin(a) * Math.cos(e) * 2.9)); }
-    k.capNhat.push(t => { const d = o.dong != null ? clamp((t - o.dong) / 1.6, 0, 1) : 0; kin.scale.setScalar(Math.max(0.01, d)); kin.visible = d > 0;
+    k.capNhat.push(t => { let d = o.dong != null ? clamp((t - o.dong) / 1.6, 0, 1) : 0; if (o.mo != null) d *= 1 - clamp((t - o.mo) / 1.0, 0, 1); kin.scale.setScalar(Math.max(0.01, d)); kin.visible = d > 0.01; // o.mo t: vách cửa tan chảy mở lại
       const kh = o.khi != null ? clamp((t - o.khi) / 0.8, 0, 1) : 0; const hut = o.hut && t >= o.hut[0] && t <= o.hut[1];
       LO.forEach((P, i) => { const ph = (t * 0.5 + hash(i, 90)) % 1; const Q = P.clone().multiplyScalar(1 - ph * (0.3 + kh * 0.6)); if (hut) Q.lerp(V(0, 1.1, 0.15), ph * 0.8); k.DUST.emit(Q, 0.15 + ph * (0.3 + kh * 0.8), [0.85, 0.9, 0.95], (0.12 + kh * 0.4) * Math.sin(Math.PI * ph)); }); });
   } else if (kieu === 'sau') { // B75 hang sâu nhất: tối tuyệt đối, giường đá đen ở (0,·,−1) (mặt giường y = 0.55), hàn khí dâng từ đáy; ánh lam mờ

@@ -1,0 +1,113 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "nam-cot"
+ },
+ "nv": {
+  "mn": {
+   "ma": "moc-nhung",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -1.2,
+      0.2
+     ],
+     "huong": -90
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.2
+   },
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -6,
+      0.4
+     ],
+     "den": [
+      -3.4,
+      0.4
+     ],
+     "t0": 0,
+     "t1": 1.0
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -3.4,
+      0.4
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "t0": 1.0
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     1.0,
+     {
+      "surprised": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "mn",
+    "bo": "dau",
+    "goc": -35,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "mn",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "mn",
+   "text": "Sư tổ xin trở về. Thuỷ tổ trước khi đi dặn kỹ: bất kỳ ai cũng không được tự ý rời hang của mình. Sư tổ đừng làm khó tôi.",
+   "at": 0.8,
+   "nv": "mn"
+  }
+ ],
+ "ma": "s21"
+}

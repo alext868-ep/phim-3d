@@ -1,0 +1,156 @@
+{
+ "dai": 6.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "duong"
+ },
+ "nv": {
+  "a": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      3,
+      0
+     ],
+     "huong": -90
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  },
+  "b": {
+   "ma": "ma-truong-lao",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      3,
+      0.9
+     ],
+     "huong": -90
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0.3
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1,
+    1.5,
+    1.4
+   ],
+   "nhin": [
+    3.0,
+    0.9,
+    0
+   ],
+   "fov": 48
+  }
+ ],
+ "hk": {
+  "va": [
+   [
+    1.5,
+    0.08
+   ],
+   [
+    3.0,
+    0.08
+   ],
+   [
+    4.5,
+    0.08
+   ]
+  ]
+ },
+ "chu": [
+  {
+   "text": "11 lối",
+   "kieu": "goc",
+   "tu": 0.4,
+   "den": 5.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Cứ thế — Vương Lâm đi mười một lối: năm lối bị đối phương phong kín, không cho vào; sáu lối còn lại — đều có Trúc Cơ canh giữ; thậm chí một hang — ngồi cả một cao thủ Trúc Cơ hậu kỳ.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s25"
+}

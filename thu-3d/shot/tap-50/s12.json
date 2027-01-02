@@ -1,0 +1,94 @@
+{
+ "dai": 8.0,
+ "boicanh": "mong-canh",
+ "gio": "sang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0.8,
+    0.6,
+    0
+   ],
+   "r": 0.1,
+   "cao": 0.3,
+   "n": 10,
+   "mau": "trang",
+   "tu": 2.0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.05,
+       1.3,
+       0.3
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "ho-lo",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.04
+      ]
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     3.0,
+     {
+      "sad": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.4,
+    1.2,
+    2.4
+   ],
+   "nhin": [
+    0.2,
+    0.9,
+    0
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.55) brightness(0.9) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Lâm mừng rỡ. Nhược điểm duy nhất của Thiên Nghịch châu: không gian bên trong không có chút linh lực — chỉ có thể dùng linh dịch mà tu. Nhưng linh dịch uống lâu thì hiệu quả càng kém; chỉ có sương mới giữ được hiệu quả. Mà sương thu quá chậm — nên từ khi tu Hoàng Tuyền Thăng Khiếu Quyết, Vương Lâm ít vào mộng cảnh; sương thì vẫn thu, để dành sau này.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s12"
+}

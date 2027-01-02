@@ -1,0 +1,56 @@
+{
+ "dai": 3.2,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": true,
+  "dau": [
+   -9,
+   99
+  ],
+  "ho": -9,
+  "cot": -9,
+  "hinh_chau": [
+   -9,
+   99
+  ]
+ },
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    60,
+    60
+   ],
+   "nhin": [
+    0,
+    105,
+    0
+   ],
+   "fov": 56
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.6) brightness(0.9)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Trời Triệu quốc phủ mây bảy sắc. Sứ giả liên minh phát lệnh bài cho các phái — và truy tìm một hạt châu đá khắc mây: chính là hạt châu trên ngực Vương Lâm.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

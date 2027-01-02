@@ -1,0 +1,145 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "nam-cot"
+ },
+ "nv": {
+  "mn": {
+   "ma": "moc-nhung",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -1.2,
+      0.2
+     ],
+     "huong": -90
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.2
+   },
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.4,
+      0.4
+     ],
+     "huong": 90,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -3.4,
+      0.4
+     ],
+     "huong": 90,
+     "p": {
+      "head": [
+       0.2,
+       0,
+       0
+      ]
+     },
+     "t0": 0.4
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -3.4,
+      0.4
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "t0": 0.8
+    },
+    {
+     "hd": "di",
+     "tu": [
+      -3.4,
+      0.4
+     ],
+     "den": [
+      -5.6,
+      0.4
+     ],
+     "t0": 1.4,
+     "t1": 2.6
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -5.6,
+      0.4
+     ],
+     "huong": -90,
+     "tay": "buong",
+     "t0": 2.6
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Chuyện có biến! Canh gác nghiêm — là trong dự liệu. Nhưng nghiêm đến mấy, cũng đâu cần đặt một cao thủ Trúc Cơ trung kỳ ngay ngoài hang ta? Lúc tới — ta nhớ rõ chỗ ấy chỉ có một đệ tử tầng mười ba.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s22"
+}
