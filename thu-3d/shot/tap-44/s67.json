@@ -1,0 +1,139 @@
+{
+ "dai": 7.0,
+ "boicanh": "mong-canh",
+ "gio": "sang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "qua-cau",
+   "vi": [
+    -2.2,
+    3.2,
+    -4
+   ],
+   "r": 0.5,
+   "mau": [
+    0.4,
+    0.75,
+    1.0
+   ],
+   "tu": 0.6
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0,
+    3.6,
+    -4
+   ],
+   "r": 0.55,
+   "mau": [
+    1.0,
+    0.82,
+    0.35
+   ],
+   "tu": 1.1
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    2.2,
+    3.2,
+    -4
+   ],
+   "r": 0.5,
+   "mau": [
+    0.4,
+    1.0,
+    0.5
+   ],
+   "tu": 1.6
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "ao-anh-lao-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.5,
+      -1
+     ],
+     "huong": 20,
+     "tay": "sau",
+     "cao": 0.6
+    }
+   ],
+   "mau": [
+    0.55,
+    0.5,
+    0.42
+   ]
+  },
+  "b": {
+   "ma": "ao-anh-lao-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      -1.5
+     ],
+     "huong": -20,
+     "tay": "sau",
+     "cao": 1.0
+    }
+   ],
+   "mau": [
+    0.55,
+    0.5,
+    0.42
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.2,
+    6
+   ],
+   "nhin": [
+    0,
+    2.6,
+    -3
+   ],
+   "fov": 56,
+   "den": {
+    "vi": [
+     0,
+     2.4,
+     7.4
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.55) brightness(0.95) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "chu": [
+  {
+   "text": "Cực · Đạo · Thuỷ",
+   "kieu": "goc",
+   "tu": 2.0,
+   "den": 6.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Thời thượng cổ thần thoại, ngoài cảnh giới tu vi, còn có cảnh giới của linh lực — chia ba cảnh thần bí: cực, đạo, thuỷ. Ba cảnh không nối tiếp nhau — một khi hình thành, cả đời không đổi, trừ khi tán công tu lại. Vào được — nói khó không khó, nói dễ không dễ — phần lớn là cơ duyên vô tình.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s67"
+}

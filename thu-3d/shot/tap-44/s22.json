@@ -1,0 +1,82 @@
+{
+ "dai": 2.6,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {
+  "trong": true
+ },
+ "hu": [
+  {
+   "loai": "vet-nut",
+   "vi": [
+    0.5,
+    0.02,
+    0.0
+   ],
+   "huong": 0,
+   "dai": 8,
+   "tu": -5,
+   "toc": 3,
+   "rong": 0.5
+  },
+  {
+   "loai": "man-sang",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "r": 6,
+   "tu": -3,
+   "mau": 8409280
+  }
+ ],
+ "nv": {
+  "tm": {
+   "ma": "thi-mi",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      3.1,
+      2.9
+     ],
+     "huong": -145
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.8,
+    "sad": 0.6
+   },
+   "nhin": [
+    [
+     0,
+     "nv:tk"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tm",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tm",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "ma": "s22"
+}

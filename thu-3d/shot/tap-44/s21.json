@@ -1,0 +1,101 @@
+{
+ "dai": 7.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {
+  "trong": true
+ },
+ "hu": [
+  {
+   "loai": "vet-nut",
+   "vi": [
+    0.5,
+    0.02,
+    0.0
+   ],
+   "huong": 0,
+   "dai": 8,
+   "tu": -5,
+   "toc": 3,
+   "rong": 0.5
+  },
+  {
+   "loai": "man-sang",
+   "vi": [
+    0.5,
+    0,
+    -0.5
+   ],
+   "r": 6,
+   "tu": -3,
+   "mau": 8409280
+  }
+ ],
+ "nv": {
+  "tk": {
+   "ma": "thi-khoi-a-moc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.5,
+      -0.5
+     ],
+     "huong": 35,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tm"
+    ]
+   ]
+  },
+  "tm": {
+   "ma": "thi-mi",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      3.1,
+      2.9
+     ],
+     "huong": -145,
+     "lay": 0.4
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tk",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tk",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tk",
+   "text": "Trăm năm không gặp — không ngờ nhục thân của chủ nhân lại tu thành thi mị. Ngươi đã sinh thần trí — cũng coi như đồng loại với ta. Ta có thể không giết ngươi — nhưng ngươi phải dựa vào cảm ứng vi diệu giữa ngươi và chủ nhân, giúp ta tìm ra nguyên anh của hắn.",
+   "at": 0.3,
+   "nv": "tk"
+  }
+ ],
+ "ma": "s21"
+}

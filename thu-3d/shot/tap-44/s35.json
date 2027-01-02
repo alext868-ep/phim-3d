@@ -1,0 +1,186 @@
+{
+ "dai": 4.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.3
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "mat-nuoc",
+   "vi": [
+    1.2,
+    0.025,
+    0
+   ],
+   "co": 2.6,
+   "mau": [
+    0.2,
+    0.17,
+    0.12
+   ]
+  },
+  {
+   "loai": "ran-nuoc",
+   "vi": [
+    1.6,
+    0,
+    0.3
+   ],
+   "den": [
+    0.4,
+    0.9,
+    0
+   ],
+   "tu": 0.5,
+   "bay": 0.6,
+   "dai": 1.2,
+   "mau": [
+    0.12,
+    0.1,
+    0.08
+   ],
+   "chan": true
+  },
+  {
+   "loai": "bui-no",
+   "vi": [
+    1.6,
+    0.1,
+    0.3
+   ],
+   "tu": 0.5,
+   "co": 0.8,
+   "mau": [
+    0.35,
+    0.3,
+    0.22
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -0.5,
+      0
+     ],
+     "den": [
+      0.4,
+      0
+     ],
+     "t0": 0,
+     "t1": 0.5
+    },
+    {
+     "hd": "bi-day",
+     "vi": [
+      0.4,
+      0
+     ],
+     "huong": 90,
+     "den": [
+      -0.6,
+      0
+     ],
+     "bay": 0.5,
+     "t0": 0.6
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -0.6,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "t0": 1.2
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     1.2,
+     {
+      "angry": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "cham": [
+  [
+   0.4,
+   2.6,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1,
+    1.0,
+    3
+   ],
+   "nhin": [
+    0.6,
+    0.6,
+    0
+   ],
+   "fov": 50
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.6) sepia(0.3) hue-rotate(40deg)",
+  "va": [
+   [
+    0.6,
+    0.12
+   ]
+  ]
+ },
+ "am": {
+  "sfx": [
+   [
+    "nuoc",
+    0.5,
+    0.5,
+    0.8
+   ],
+   [
+    "vut",
+    0.6,
+    0.5
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Trong bùn cũng có sinh vật lạ — Vương Lâm từng bị đánh lén một lần. Từ đó, cậu càng dè chừng nơi này.",
+   "at": 1.6
+  }
+ ],
+ "ma": "s35"
+}

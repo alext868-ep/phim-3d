@@ -1,0 +1,66 @@
+{
+ "dai": 3.2,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 1.0
+ },
+ "hu": [
+  {
+   "loai": "trieu-han",
+   "tam": [
+    0,
+    0.8,
+    0
+   ],
+   "r": 40,
+   "rong": [
+    [
+     0,
+     10
+    ]
+   ],
+   "toc": 1.2,
+   "n": 900,
+   "cao": 5
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    50,
+    40
+   ],
+   "nhin": [
+    0,
+    0,
+    0
+   ],
+   "fov": 56
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.6) brightness(0.9)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Lâm ngưng được viên hàn đan đầu tiên. Lão tổ Đằng gia xông vào rừng tìm thù. Và ở nơi sâu nhất phế tích — một cỗ quan tài đã mở.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

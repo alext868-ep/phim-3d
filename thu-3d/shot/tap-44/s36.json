@@ -1,0 +1,97 @@
+{
+ "dai": 4.0,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 1.0
+ },
+ "hu": [
+  {
+   "loai": "qua-cau",
+   "r": 0.07,
+   "mau": [
+    1,
+    0.25,
+    0.2
+   ],
+   "vi": [
+    0.49,
+    1.9,
+    0
+   ],
+   "tu": 0
+  },
+  {
+   "loai": "qua-cau",
+   "r": 0.07,
+   "mau": [
+    1,
+    0.25,
+    0.2
+   ],
+   "vi": [
+    0.71,
+    1.9272789228047704,
+    0
+   ],
+   "tu": 0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.4,
+    1.9,
+    1.0
+   ],
+   "nhin": [
+    0.6,
+    1.9,
+    0
+   ],
+   "fov": 36
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.2) saturate(0.8) hue-rotate(-12deg)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Dù đã đi rất xa — phẩm hàn khí tăng chẳng bao nhiêu; tới giờ vẫn chưa vượt thượng giai, chưa tới trầm âm.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s36"
+}

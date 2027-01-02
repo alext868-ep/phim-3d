@@ -1,0 +1,215 @@
+{
+ "dai": 9.0,
+ "boicanh": "mong-canh",
+ "gio": "sang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "hao-quang",
+   "nv": "a",
+   "tu": 0.2,
+   "mau": "lam"
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0,
+    1.2,
+    -1
+   ],
+   "r": 1.2,
+   "cao": 2,
+   "n": 60,
+   "mau": "lam2"
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0,
+    4.6,
+    -3
+   ],
+   "r": 0.9,
+   "mau": [
+    0.9,
+    0.85,
+    0.6
+   ],
+   "tu": 1.0
+  },
+  {
+   "loai": "va-cham",
+   "vi": [
+    1.1,
+    1.2,
+    -1.0
+   ],
+   "tu": 1.6,
+   "co": 0.4,
+   "mau": "do"
+  },
+  {
+   "loai": "va-cham",
+   "vi": [
+    0.5943325364549538,
+    1.2,
+    -0.07438191671131378
+   ],
+   "tu": 2.2,
+   "co": 0.4,
+   "mau": "luc"
+  },
+  {
+   "loai": "va-cham",
+   "vi": [
+    -0.4577615202018567,
+    1.2,
+    0.00022716950824985815
+   ],
+   "tu": 2.8,
+   "co": 0.4,
+   "mau": "vang"
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "ao-anh-lao-gia",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.2,
+       1.4,
+       0.4
+      ],
+      "fingR": "chi"
+     }
+    }
+   ],
+   "mau": [
+    0.55,
+    0.5,
+    0.42
+   ]
+  },
+  "q0": {
+   "ma": "ao-anh-lao-gia",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      2.0263341868063476,
+      -0.14327964692096873
+     ],
+     "huong": -113.0,
+     "lay": 0.6
+    }
+   ],
+   "mau": [
+    0.4,
+    0.38,
+    0.34
+   ]
+  },
+  "q1": {
+   "ma": "ao-anh-lao-gia",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      0.797187059848682,
+      1.050485989127898
+     ],
+     "huong": -159.0,
+     "lay": 0.6
+    }
+   ],
+   "mau": [
+    0.4,
+    0.38,
+    0.34
+   ]
+  },
+  "q2": {
+   "ma": "ao-anh-lao-gia",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -0.7112370470997075,
+      1.0818601929123122
+     ],
+     "huong": 161.0,
+     "lay": 0.6
+    }
+   ],
+   "mau": [
+    0.4,
+    0.38,
+    0.34
+   ]
+  },
+  "q3": {
+   "ma": "ao-anh-lao-gia",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -1.9889587124375347,
+      -0.0597642634855744
+     ],
+     "huong": 115.0,
+     "lay": 0.6
+    }
+   ],
+   "mau": [
+    0.4,
+    0.38,
+    0.34
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.4,
+    5.5
+   ],
+   "nhin": [
+    0,
+    2.0,
+    -1.5
+   ],
+   "fov": 56
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.55) brightness(0.95) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "chu": [
+  {
+   "text": "Cực cảnh",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 8.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Thời ấy, ai có chút kinh nghiệm đều không chọn cực cảnh: công kích cao, nhưng nhược điểm nhiều — chết người nhất là \"vạn vật chi chung cực\": thuộc tính linh lực từ đó chỉ đi đường cực đoan, không dung hợp với bất kỳ thuộc tính nào — mà đó lại là mấu chốt để từ Nguyên Anh bước vào Hoá Thần: Hoá Thần cần hoà với trời đất, thành tuần hoàn, chứ không đi cực đoan. Nhưng cùng cấp — không ai chống nổi; Nguyên Anh hậu kỳ cực cảnh là chí tôn dưới Hoá Thần, không cần pháp bảo.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s68"
+}

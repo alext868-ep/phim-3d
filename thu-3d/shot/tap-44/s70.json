@@ -1,0 +1,119 @@
+{
+ "dai": 6.0,
+ "boicanh": "mong-canh",
+ "gio": "sang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "qua-cau",
+   "vi": [
+    -2.2,
+    3.2,
+    -4
+   ],
+   "r": 0.5,
+   "mau": [
+    0.4,
+    0.75,
+    1.0
+   ],
+   "tu": -3,
+   "den": 2.0
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0,
+    3.6,
+    -4
+   ],
+   "r": 0.55,
+   "mau": [
+    1.0,
+    0.82,
+    0.35
+   ],
+   "tu": -2.5,
+   "den": 2.0
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    2.2,
+    3.2,
+    -4
+   ],
+   "r": 0.5,
+   "mau": [
+    0.4,
+    1.0,
+    0.5
+   ],
+   "tu": -2.0,
+   "den": 2.0
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0,
+    3.4,
+    -4
+   ],
+   "r": 2.6,
+   "cao": 1.5,
+   "n": 80,
+   "mau": "vang2",
+   "tu": 1.8
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "ao-anh-lao-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": 0,
+     "tay": "sau"
+    }
+   ],
+   "mau": [
+    0.55,
+    0.5,
+    0.42
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.2,
+    6
+   ],
+   "nhin": [
+    0,
+    2.6,
+    -3
+   ],
+   "fov": 56
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.8) brightness(0.85) saturate(0.5)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ba cảnh giới ấy đều hư vô mờ mịt; nhất là sau khi thời thượng cổ thần thoại tan vỡ — lời đồn về chúng cũng theo thời gian dần tan biến. Tu tiên giả ngày nay — không ai để ý tới linh lực của mình; họ chỉ để ý cảnh giới tu vi.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s70"
+}

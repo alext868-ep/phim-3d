@@ -1,0 +1,106 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {
+  "ngoai": true
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "khoi",
+   "vi": [
+    0,
+    13,
+    -12
+   ],
+   "cao": 2.4,
+   "n": 18,
+   "co": 0.5,
+   "a": 0.8,
+   "mau": [
+    0.05,
+    0.04,
+    0.07
+   ],
+   "den": 2.0
+  },
+  {
+   "loai": "suong-den",
+   "nv": "tk",
+   "tu": -3,
+   "an": -3,
+   "tan": 1.4
+  }
+ ],
+ "nv": {
+  "tk": {
+   "ma": "thi-khoi-a-moc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -12
+     ],
+     "huong": 60,
+     "tay": "buong",
+     "cao": 13
+    }
+   ],
+   "nhin": [
+    [
+     1.2,
+     [
+      -20,
+      14,
+      -14
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.2
+   }
+  }
+ },
+ "cham": [
+  [
+   0.6,
+   3.6,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tk",
+    "bo": "nguc",
+    "goc": -20,
+    "xa": 1.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tk",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 36
+  }
+ ],
+ "chu": [
+  {
+   "text": "Thi khôi",
+   "kieu": "goc",
+   "tu": 2.0,
+   "den": 4.6
+  }
+ ],
+ "ma": "s15"
+}

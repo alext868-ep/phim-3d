@@ -1,0 +1,147 @@
+{
+ "dai": 4.0,
+ "boicanh": "ho-to-ong",
+ "gio": "dem",
+ "bc": {
+  "r": 22,
+  "sau": 6,
+  "han": 1.0,
+  "khi": [
+   [
+    0,
+    9,
+    1.2
+   ]
+  ]
+ },
+ "hu": [
+  {
+   "loai": "than-trong",
+   "nv": "vl",
+   "vi": "nguc",
+   "pha": [
+    [
+     0,
+     "nut",
+     {
+      "r": 0.14
+     }
+    ],
+    [
+     1.4,
+     "diem",
+     {
+      "r": 0.2
+     }
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -14,
+      0
+     ],
+     "huong": 90,
+     "cao": -6
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "mau": [
+    0.6,
+    0.75,
+    1.0
+   ],
+   "bieucam": [
+    [
+     1.4,
+     {
+      "angry": 0.9,
+      "sad": 0.6,
+      "blink": 0.7
+     }
+    ]
+   ]
+  }
+ },
+ "cham": [
+  [
+   0.4,
+   2.8,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": -10,
+    "xa": 0.95,
+    "cao": -0.05
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.05,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.75) saturate(0.7) contrast(1.15)",
+  "va": [
+   [
+    1.4,
+    0.3
+   ]
+  ],
+  "rung": [
+   [
+    1.4,
+    0.8
+   ]
+  ]
+ },
+ "am": {
+  "sfx": [
+   [
+    "no",
+    1.4,
+    0.9
+   ]
+  ]
+ },
+ "chu": [
+  {
+   "text": "một canh giờ",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 1.6
+  }
+ ],
+ "ma": "s59"
+}

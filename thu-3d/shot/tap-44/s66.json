@@ -1,0 +1,77 @@
+{
+ "dai": 5.0,
+ "boicanh": "ho-to-ong",
+ "gio": "sang-suong",
+ "bc": {
+  "r": 22,
+  "sau": 6,
+  "han": 0.1
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -14,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "cao": -6
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Lâm không biết: qua chuỗi nuốt và hoà ấy, linh lực của cậu đã có một biến hoá quỷ dị — biến hoá mà dù Tư Đồ Nam tỉnh dậy, cũng sẽ mù mờ không rõ đầu đuôi.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s66"
+}

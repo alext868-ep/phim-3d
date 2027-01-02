@@ -1,0 +1,76 @@
+{
+ "dai": 4.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "nv": {
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.6,
+      1.0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -2.6,
+      1.0
+     ],
+     "huong": -90,
+     "tay": "buong",
+     "t0": 1.8,
+     "tu_huong": 90,
+     "xoay": 0.4
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.4
+   },
+   "bieucam": [
+    [
+     0.4,
+     {
+      "happy": 0.3,
+      "sad": 0.7
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dh",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Nguyên Anh trung kỳ — không phải lão chống nổi. Tuy đã biết rừng này có cường giả, không ngờ đối phương lại là Nguyên Anh trung kỳ.",
+   "at": 0.5
+  }
+ ],
+ "ma": "s10"
+}

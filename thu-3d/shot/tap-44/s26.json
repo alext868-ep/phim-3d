@@ -1,0 +1,96 @@
+{
+ "dai": 6.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.3
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     2.6,
+     {
+      "angry": 0.4
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      20,
+      1.2,
+      0
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -40,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Còn Vương Lâm — đêm qua nuốt hàn khí tuy nhiều, nhưng về phẩm chỉ phổ thông sáu bảy phẩm. Phẩm như thế — lượng nhiều mấy, hoà với linh lực biến dị xong cũng chẳng tăng bao nhiêu, lại không còn hợp để xung khiếu.",
+   "at": 0.3
+  },
+  {
+   "vai": "vl4",
+   "text": "Đi sâu vào — xem giới hạn phẩm hàn khí của phế tích này rốt cuộc ở đâu! Phẩm càng cao — tỉ lệ xung khiếu càng lớn!",
+   "nghi": true,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s26"
+}

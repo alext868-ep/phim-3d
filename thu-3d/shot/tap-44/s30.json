@@ -1,0 +1,161 @@
+{
+ "dai": 3.6,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.3
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    3,
+    0.3,
+    3
+   ],
+   "co": 1.0
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    7,
+    0.3,
+    -3.2
+   ],
+   "co": 1.4
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    11,
+    0.3,
+    3.4
+   ],
+   "co": 1.8
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    15,
+    0.3,
+    -3
+   ],
+   "co": 1.0
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    19,
+    0.3,
+    3.2
+   ],
+   "co": 1.4
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    5,
+    0.3,
+    -3.6
+   ],
+   "co": 1.8
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    13,
+    0.3,
+    3.8
+   ],
+   "co": 1.0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      0,
+      0
+     ],
+     "den": [
+      1.5,
+      0
+     ],
+     "t0": 2.2,
+     "t1": 3.6
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Chưa tới một phần nghìn diện tích thành…",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s30"
+}

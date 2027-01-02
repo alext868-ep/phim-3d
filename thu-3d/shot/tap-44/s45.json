@@ -1,0 +1,108 @@
+{
+ "dai": 5.0,
+ "boicanh": "ho-to-ong",
+ "gio": "sang-suong",
+ "bc": {
+  "r": 22,
+  "sau": 6,
+  "han": 0.1
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -14,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "cao": -6
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -14,
+      0
+     ],
+     "huong": 90,
+     "p": {
+      "head": [
+       -0.5,
+       0,
+       0
+      ],
+      "cao": -6
+     },
+     "t0": 0.1
+    },
+    {
+     "hd": "ngoi-xom",
+     "vi": [
+      -14,
+      0
+     ],
+     "huong": 90,
+     "cao": -6,
+     "t0": 2.0
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": -30,
+    "xa": 1.6,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Nước mưa — chảy hết vào mấy cái hang này.",
+   "nghi": true,
+   "at": 2.4,
+   "nv": "vl"
+  },
+  {
+   "vai": "dan",
+   "text": "Không biết hang sâu bao nhiêu — nhưng rõ ràng nước mưa đã chảy hết vào đó. Cậu càng chắc phán đoán của mình."
+  }
+ ],
+ "ma": "s45"
+}

@@ -1,0 +1,133 @@
+{
+ "dai": 7.0,
+ "boicanh": "mong-canh",
+ "gio": "sang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "hao-quang",
+   "nv": "a",
+   "tu": 0.3,
+   "mau": "vang"
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    -1.6,
+    1.4,
+    -1
+   ],
+   "r": 1.2,
+   "cao": 2.2,
+   "n": 60,
+   "mau": "vang"
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "b",
+   "tu": 3.2,
+   "mau": "luc"
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    1.8,
+    3.2,
+    -3
+   ],
+   "r": 1.0,
+   "cao": 1.6,
+   "n": 50,
+   "mau": "luc"
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "ao-anh-lao-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      -1
+     ],
+     "huong": 20,
+     "tay": "sau"
+    },
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       1.2,
+       -1.6,
+       0,
+       -1
+      ],
+      [
+       3.0,
+       -1.6,
+       2.2,
+       -2
+      ]
+     ],
+     "lech": 0,
+     "t0": 1.2
+    }
+   ],
+   "mau": [
+    0.55,
+    0.5,
+    0.42
+   ]
+  },
+  "b": {
+   "ma": "ao-anh-lao-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.8,
+      -3
+     ],
+     "huong": -10,
+     "tay": "sau",
+     "cao": 2.4
+    }
+   ],
+   "mau": [
+    0.55,
+    0.5,
+    0.42
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.0,
+    6
+   ],
+   "nhin": [
+    0,
+    1.8,
+    -2
+   ],
+   "fov": 56
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.55) brightness(0.95) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Đạo cảnh — cảnh giới mọi người tu đều mơ: truyền rằng linh lực bước vào đạo cảnh thì Hoá Thần chỉ là chuyện sớm muộn. Còn thuỷ cảnh — nếu ví cực cảnh là chết, thì thuỷ cảnh là sống! Không phải kẻ dưới Hoá Thần tham ngộ được — ngay với Hoá Thần, cũng là có thể trông mà không thể tới.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s69"
+}
