@@ -62,3 +62,4 @@ def mac(S):
     for ma, R in (('s17', [-7, 4, -2.5, 8, 1]), ('s16', [-4, 3.5, 0])):  # cất cánh toả quạt theo chiều ngang khung hình
         H = [h for d in s[ma]['nv'].values() for h in d['hd'] if h['hd'] == 'dung-kiem']
         for i, h in enumerate(H): a, e = h['duong']; h['duong'] = [a, [a[0] + 2.3 + 0.25 * (i % 3), round(-12 + R[i] * 0.75, 2), 11.5 + [0, 1.4, -1.6, 0.6, 2.2][i], round(-5 - R[i] * 0.66, 2)]]
+    [x for x in S if x['ma'] == 's28'][0]['may'] = [dict(t=0, vi=[-4.7, 1.6, 4.9], nhin=[-5.4, 1.35, 3.0], fov=38)]  # góc ngang: thấy cả hai người (trước lưng Vương Lâm che Vương Hạo)
