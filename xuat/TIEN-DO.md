@@ -9,6 +9,14 @@ node dung_tap.mjs tap-NN --song 3     # render mọi shot + am_tap.py + ghép �
 node ghep_tong.mjs                     # khi đủ 6 tập → xuat/tien-nghich-chuong-1-10.mp4 (+ bản nén 720p)
 ```
 
+## CẢNH ĐÁNH MỚI — ĐOẠN MẪU CHỜ MAC RENDER NHÁP (phim-canh-danh 02/01/2027) — ƯU TIÊN
+Chủ dự án (xem tới T24): "Đánh nhau tệ quá. Hiệu ứng, cử động. Nhịp độ đều chối tỉ." → chẩn đoán `xuat/CHAN-DOAN-CANH-DANH.md`, luật `.claude/skills/phim-3d/canh-danh.md`.
+Hệ thống mới: công thức `shot/tran_dau.py` (6 pha biến nhịp, tự kiểm luật cắt), engine `engine/trandau.js` (speed ramp, hit-stop, clip khớp đỉnh đòn, đổi màu khung, xung nhịp tim), âm đòn nặng/ nhẹ/ kiếm/ nổ + nhạc trận theo pha.
+1. **Mac render nháp đoạn mẫu** (26 s, Triệu Long vs Liễu Phong — trận Tập 24): `node opengame_tai.mjs` (nếu chưa có clip) → `node dung_tap.mjs mau-canh-danh --w 854 --h 480` → lên Releases `mau-canh-danh-nhap.mp4`.
+   Soát: (a) cận chiến không có máy chui vào người; (b) khoảnh khắc nổ (shot `ke` ~4,0 s) thấy được bóng người, không trắng xoá; (c) clip đánh có thế chuẩn bị rồi bật (không đứng đơ); (d) người bị hất đáp trên mặt đài, không lún/ lơ lửng; (e) nghe: khoảng lặng trước đòn khựng (`kd`), tiếng va khác nhau. Lỗi ghi vào `kiem/mau-canh-danh.txt` + báo phim-canh-danh.
+   Máy chủ đã thử 6 khung 640×360 (không lỗi trang; đã sửa góc máy cận chiến, giảm loé nổ). Chưa xem được khung sau nổ vì máy chủ quá tải — cần Mac soát.
+2. **Đạt → RENDER LẠI CÁC TRẬN** (phim-3d viết lại khối đánh bằng `tran_dau`, rồi Mac render nháp → nét), theo số shot đánh hiện có: **T39 (39 shot), T35 (30), T37 (30), T42 (17), T38 (16), T46 (12), T24 (11), T29 (9), T03, T06, T34, T47 (6–7), T02, T13, T20, T25, T28 (5)**, rồi T04, T05, T08, T11, T15, T17, T18, T22, T26, T27, T40 (3–4) và các tập 1–2 shot (T01, T07, T09, T10, T12, T14, T19, T21, T30, T32, T36, T44, T48, T50). Gộp vào đợt render lại v2 cùng kiến trúc/ cầm nắm.
+
 
 ## RENDER LẠI VÌ KIẾN TRÚC TÔNG MÔN (phim-kien-truc 02/01/2027) — gộp vào đợt render toàn bộ tiếp theo
 Chủ dự án: "tông môn mà nhà như nhà tranh vách đất". Thư viện `engine/kientruc.js` (điện mái kép đuôi yến, đấu củng, lan can bạch ngọc, sơn môn, lầu, tháp, quần thể núi trong mây) thay nhà vách đất ở các bối cảnh tông môn. Vị trí người/ cửa giữ nguyên → không sửa shot, chỉ render lại:
