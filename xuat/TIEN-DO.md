@@ -13,6 +13,7 @@ node ghep_tong.mjs                     # khi đủ 6 tập → xuat/tien-nghich-
 Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot câm; một giọng cho mọi vai; nhạc ngẫu nhiên. Đã làm tầng chung v2, xem `.claude/skills/phim-3d/am-thanh.md`.
 1. **Mac**: `node dung_tap.mjs mau-am --w 854 --h 480` (65 s, tập 25 s47–s60: đối thoại trưởng lão → hoảng loạn → giao đấu bùa nổ/ linh bảo). Giọng v2 có sẵn. Upload `mau-am-nhap.mp4`. Nghe bằng tai nghe rồi ghi nhận xét vào đây.
    Máy chủ đã trộn thử riêng phần âm (ưu tiên Idle): −14,1 LUFS, đỉnh −2,6 dBFS, stereo thật (S thấp hơn M 4 dB), không có khoảng lặng chết. Nhạc chạy `cang` → `chien` liền suốt trận.
+   - **Mac 02/01/2027 17:25: đã lên Releases `mau-am-nhap.mp4`** (68 s). Đo: I −14,3 LUFS, LRA 5,8, đỉnh −2,0 dBFS, L−R trung bình −20 dB (stereo thật), không khoảng chết trước thẻ cuối. Mac chỉ ĐO, **chưa ai nghe bằng tai** → chờ chủ dự án nghe chấm mặt 12. Sửa `am_tap2.py`: ffmpeg 5.1 không tự nhận stereo sau `aresample` → thêm `aformat=…channel_layouts=stereo` trước `alimiter`. Hình: s51–s52 tay khổng lồ trong suốt khó thấy; s59 đài trống không người lúc linh bảo nổ.
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 

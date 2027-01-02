@@ -161,7 +161,7 @@ def main(tap, ra=None):
         j = json.loads(r[r.rindex('{'):r.rindex('}') + 1])
         af = LN + f":measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
     except Exception: af = LN
-    subprocess.run([FF, '-v', 'error', '-i', tho, '-af', af + ',aresample=192000,alimiter=limit=0.74:attack=3:release=60:level=false', '-ar', '48000', '-ac', '2', '-y', ra], check=True); os.remove(tho)
+    subprocess.run([FF, '-v', 'error', '-i', tho, '-af', af + ',aresample=192000,aformat=sample_fmts=dbl:channel_layouts=stereo,alimiter=limit=0.74:attack=3:release=60:level=false', '-ar', '48000', '-ac', '2', '-y', ra], check=True); os.remove(tho)
     print('ok am v2', ra, round(tong, 1), 's', 'nhạc:', ' → '.join(f'{k}' for _, _, k, _ in cues))
 
 
