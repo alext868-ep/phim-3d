@@ -10,3 +10,5 @@
 | Tên bạn của Hứa Hạo | "Cát Dương" (một chỗ "Cát Đằng") | **Cát Dương** | đa số |
 | "Mặc Quang" | Mã Lương gọi luồng sáng mang châu | giữ "Mặc Quang" (trong ngoặc kép) | tên Mã Lương tự đặt |
 | "nước tu chân cấp bốn" lặp ("tứ cấp, ngũ cấp tu chân quốc cấp bốn") | gõ lặp | "cấp bốn, cấp năm" | lỗi gõ |
+
+- Rà lại 02/01/2027 (tải lại truyenhoan chương 103): bảng trên vẫn đúng; kịch bản Tập 62 sửa mục Mạch bỏ dấu "(?)" cho khớp dòng "hơn mười người đến…" ở trên.

@@ -11,3 +11,5 @@
 | "bệnh" trong "mặt trắng bệnh" | gõ sai | — | "trắng bệch" | lỗi gõ |
 | ấn búa ở xác: câu "trên mi tâm người khổng lồ" (đang tả xác) | như nhau | như nhau | ấn búa **trên mi tâm cái xác** (xác tộc nhân Cự Ma) | đoạn sau Mã Lương nói "vài ngày trước còn gặp một cái" |
 | Cự Ma tộc "tông phái duy nhất trong ngũ cấp tu chân quốc" | như nhau | như nhau | giữ: tông phái duy nhất **của nước cấp năm ấy** | cách hiểu tự nhiên |
+
+- Rà lại 02/01/2027 (tải lại truyenhoan chương 101): bảng trên vẫn đúng; Tập 60 S60-01 bỏ câu "VL chết dưới tay DHN" (chương: DHN không xác định được VL chết chưa).
