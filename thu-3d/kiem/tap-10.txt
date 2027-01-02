@@ -276,3 +276,23 @@ s28: tay ton trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2
 s28: tay ton phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=3.1 — dùng ấn/ tay tự nhiên, khuỷu gập
 s30: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
 s35: máy mốc 1 (trung) vướng khối → xoay về góc 8° t=3.4
+s38: tay ton che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s37: máy mốc 0 bị vật chắn → tiến qua  (vl, t=2.5)
+s39: ton chìm 0.16m → bù
+s39: tay ton phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s40: tay ton phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=3.4 — dùng ấn/ tay tự nhiên, khuỷu gập
+s40b: tay ton phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=3.8 — dùng ấn/ tay tự nhiên, khuỷu gập
+s44: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s42b: k1 lọt vào đồ vật → đẩy ra 0.19m; k2 chìm 0.20m → bù
+s42b: khung trống (không thấy nhân vật nào) t=20.5 — đang có thoại
+s42b: khung trống (không thấy nhân vật nào) t=21.0 — đang có thoại
+s42b: khung trống (không thấy nhân vật nào) t=21.5 — đang có thoại
+s42b: khung trống (không thấy nhân vật nào) t=22.0 — đang có thoại
+s45: tay ton che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s48: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s48: tay vl trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=3.5 — dùng ấn/ tay tự nhiên, khuỷu gập
+s51: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s53: tay vt phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s55: tay vt phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s54: tay vt phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s57: tay vt phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
