@@ -1,0 +1,126 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "nv": {
+  "ld": {
+   "ma": "lam-dich-su-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      1.8
+     ],
+     "huong": 180,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      1.8
+     ],
+     "huong": 180,
+     "p": {
+      "head": [
+       0,
+       0.3,
+       0
+      ]
+     },
+     "t0": 3.2
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      1.8
+     ],
+     "huong": 180,
+     "p": {
+      "head": [
+       0,
+       -0.3,
+       0
+      ]
+     },
+     "t0": 3.6
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      1.8
+     ],
+     "huong": 180,
+     "tay": "buong",
+     "t0": 4.0
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   },
+   "nhin": [
+    [
+     0,
+     [
+      -1.5,
+      7.0,
+      -1.0
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.5
+     }
+    ],
+    [
+     1.6,
+     {
+      "surprised": 0.5
+     }
+    ],
+    [
+     3.0,
+     {
+      "happy": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ld",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ld",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30,
+   "den": {
+    "fov": 28
+   }
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.1) brightness(1.05) contrast(1.05)"
+ },
+ "ma": "s21"
+}

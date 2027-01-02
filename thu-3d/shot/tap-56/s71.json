@@ -1,0 +1,154 @@
+{
+ "dai": 5.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    7,
+    0
+   ],
+   "r": 40,
+   "tu": -1,
+   "mau": 1842210
+  }
+ ],
+ "nv": {
+  "na": {
+   "ma": "nguyen-anh-tu-do-nam",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      1.6,
+      -3.5
+     ],
+     "huong": -20,
+     "cao": 2.6,
+     "mo_mat": false
+    }
+   ],
+   "co": 5.0,
+   "bieucam_co": {
+    "blink": 1,
+    "angry": 0.2
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.6,
+      1.4
+     ],
+     "huong": 160,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {}
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.6,
+      1.4
+     ],
+     "huong": 160,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {
+      "handR": [
+       0.02,
+       1.48,
+       0.2
+      ],
+      "fingR": "cam",
+      "head": [
+       -0.3,
+       0,
+       0
+      ]
+     },
+     "t0": 0.8
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.6,
+      1.4
+     ],
+     "huong": 160,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {
+      "handR": [
+       0.2,
+       0.9,
+       0.4
+      ],
+      "fingR": "cam"
+     },
+     "t0": 3.2
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "ho-lo",
+     "rightHand",
+     {
+      "scale": 1.0
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "loc": "grayscale(0.9) brightness(0.8) contrast(1.2)"
+ },
+ "ma": "s71"
+}

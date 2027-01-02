@@ -1,0 +1,107 @@
+{
+ "dai": 7.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "nv": {
+  "ld": {
+   "ma": "lam-dich-su-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      1.8
+     ],
+     "huong": -160,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      1.8
+     ],
+     "huong": -160,
+     "p": {
+      "head": [
+       0,
+       0.3,
+       0
+      ]
+     },
+     "t0": 0.4
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      1.8
+     ],
+     "huong": -160,
+     "p": {
+      "head": [
+       0,
+       -0.3,
+       0
+      ]
+     },
+     "t0": 0.8
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      1.8
+     ],
+     "huong": -160,
+     "tay": "buong",
+     "t0": 1.2
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   },
+   "nhin": [
+    [
+     0,
+     "nv:pn"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ld",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ld",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.75)"
+ },
+ "thoai": [
+  {
+   "vai": "lds",
+   "text": "Đó cũng chỉ là hồn phiên tiểu thành của nước cấp bốn thôi. Luyện Hồn Tông ở Tì Lư quốc — nước tu chân cấp năm — trấn phái chi bảo là một lá hồn phiên; nghe nói bên trong chứa hơn mười triệu hồn phách, trước sau mấy nghìn năm mới luyện thành.",
+   "at": 0.4,
+   "nv": "ld"
+  }
+ ],
+ "ma": "s77"
+}

@@ -1,0 +1,96 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "hao-quang",
+   "nv": "vl",
+   "tu": 0,
+   "mau": "lam"
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.25,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": false,
+     "p": {}
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 1,
+    "angry": 0.25
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28,
+   "den": {
+    "fov": 26
+   }
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.8
+ },
+ "chu": [
+  {
+   "text": "Tập sau: Cốc mở",
+   "kieu": "giua",
+   "tu": 3.6,
+   "den": 5.0
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "gio",
+    3.4,
+    0.4
+   ]
+  ]
+ },
+ "ma": "s78"
+}

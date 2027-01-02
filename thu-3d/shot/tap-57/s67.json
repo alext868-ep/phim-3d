@@ -1,0 +1,109 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {},
+ "nv": {
+  "hm": {
+   "ma": "dao-nhan-toc-trang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.4,
+      1.6
+     ],
+     "huong": 100,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ld"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  },
+  "ld": {
+   "ma": "lam-dich-su-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      1.6
+     ],
+     "huong": -80,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      1.6
+     ],
+     "huong": -150,
+     "tay": "buong",
+     "t0": 1.2,
+     "tu_huong": -80,
+     "xoay": 0.4
+    }
+   ],
+   "nhin": [
+    [
+     1.2,
+     [
+      -6.3999999999999995,
+      1.0,
+      -6.0
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.3,
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ld",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ld",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28,
+   "den": {
+    "fov": 26
+   }
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "lds",
+   "text": "Thi Âm Tông…… Lần mở thông đạo vực ngoại này — e lại có mấy kẻ đoạt xá thành công, khôi phục tu vi rồi.",
+   "nghi": true,
+   "at": 1.0,
+   "nv": "ld"
+  }
+ ],
+ "ma": "s67"
+}

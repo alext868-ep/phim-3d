@@ -1,0 +1,179 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "cuon-gio",
+   "tam": [
+    -1.5,
+    6.9,
+    -1.0
+   ],
+   "r": 1.5,
+   "cao": 2.2,
+   "tu": -1
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "vg",
+   "tu": -1,
+   "mau": "tim"
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    -1.5,
+    6.9,
+    -1.0
+   ],
+   "r": 1.2,
+   "cao": 2.0,
+   "n": 80,
+   "mau": "tim2",
+   "tu": -1
+  },
+  {
+   "loai": "cuon-gio",
+   "tam": [
+    -1.5,
+    6.9,
+    -1.0
+   ],
+   "r": 1.7999999999999998,
+   "cao": 2.2,
+   "tu": 1.6
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "vg",
+   "tu": 1.6,
+   "mau": "tim"
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    -1.5,
+    6.9,
+    -1.0
+   ],
+   "r": 1.5,
+   "cao": 2.0,
+   "n": 120,
+   "mau": "tim2",
+   "tu": 1.6
+  }
+ ],
+ "nv": {
+  "vg": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.5,
+      -1.0
+     ],
+     "huong": 40,
+     "tay": "buong",
+     "cao": 6.0
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.5,
+      -1.0
+     ],
+     "huong": 40,
+     "p": {
+      "head": [
+       -0.2,
+       0,
+       0
+      ],
+      "cao": 6.0
+     },
+     "t0": 0.6
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.5,
+    "relaxed": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3.5,
+    6.2,
+    4.0
+   ],
+   "nhin": [
+    -1.5,
+    7.0,
+    -1.0
+   ],
+   "fov": 44
+  }
+ ],
+ "cham": [
+  [
+   0.6,
+   4.0,
+   0.5
+  ]
+ ],
+ "hk": {
+  "loc": "brightness(0.8) saturate(1.0)"
+ },
+ "chu": [
+  {
+   "text": "Trúc Cơ sơ kỳ",
+   "kieu": "goc",
+   "tu": 0.4,
+   "den": 1.1
+  },
+  {
+   "text": "trung kỳ",
+   "kieu": "goc",
+   "tu": 1.15,
+   "den": 1.85
+  },
+  {
+   "text": "hậu kỳ",
+   "kieu": "goc",
+   "tu": 1.9,
+   "den": 2.6
+  },
+  {
+   "text": "Kết Đan sơ kỳ",
+   "kieu": "goc",
+   "tu": 2.65,
+   "den": 3.35
+  },
+  {
+   "text": "trung kỳ",
+   "kieu": "goc",
+   "tu": 3.4,
+   "den": 4.1
+  },
+  {
+   "text": "hậu kỳ",
+   "kieu": "goc",
+   "tu": 4.15,
+   "den": 4.85
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Từ Trúc Cơ sơ kỳ lên trung kỳ, lên hậu kỳ — rồi phá Trúc Cơ, vào Kết Đan: sơ kỳ, trung kỳ, hậu kỳ……",
+   "at": 0.3
+  }
+ ],
+ "ma": "s31"
+}

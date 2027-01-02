@@ -1,0 +1,247 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {},
+ "nv": {
+  "ld": {
+   "ma": "lam-dich-su-gia",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       0,
+       5.2,
+       1.5
+      ],
+      [
+       2.4,
+       0,
+       0,
+       1.8
+      ]
+     ],
+     "lech": 0
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      1.8
+     ],
+     "huong": 180,
+     "tay": "buong",
+     "t0": 2.4
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.7
+   }
+  },
+  "pn": {
+   "ma": "phac-nam-tu",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -1.2,
+       5.2,
+       1.0
+      ],
+      [
+       2.6,
+       -1.4,
+       0,
+       1.2
+      ]
+     ],
+     "lech": 0
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -1.4,
+      1.2
+     ],
+     "huong": 180,
+     "tay": "buong",
+     "t0": 2.6
+    }
+   ]
+  },
+  "hm": {
+   "ma": "dao-nhan-toc-trang",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       1.2,
+       5.2,
+       1.0
+      ],
+      [
+       2.6,
+       1.4,
+       0,
+       1.2
+      ]
+     ],
+     "lech": 0
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      1.4,
+      1.2
+     ],
+     "huong": 180,
+     "tay": "buong",
+     "t0": 2.6
+    }
+   ]
+  },
+  "lg": {
+   "ma": "lao-gay-thien-dao",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       0.4,
+       5.2,
+       0.6
+      ],
+      [
+       2.8,
+       0.6,
+       0,
+       0.4
+      ]
+     ],
+     "lech": 0
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      0.4
+     ],
+     "huong": 180,
+     "tay": "buong",
+     "t0": 2.8
+    }
+   ]
+  },
+  "a0": {
+   "ma": "tan-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.6,
+      1.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ]
+  },
+  "a1": {
+   "ma": "thuong-quan-van",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.4,
+      1.4
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ]
+  },
+  "a2": {
+   "ma": "tran-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.2,
+      1.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ]
+  },
+  "a3": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.8,
+      1.0
+     ],
+     "huong": -170,
+     "tay": "buong"
+    }
+   ]
+  },
+  "a4": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.6,
+      1.4
+     ],
+     "huong": -170,
+     "tay": "buong"
+    }
+   ]
+  },
+  "a5": {
+   "ma": "lao-mat-den-vo-phong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.4,
+      1.0
+     ],
+     "huong": -170,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.2,
+    8
+   ],
+   "nhin": [
+    0,
+    1.6,
+    1
+   ],
+   "fov": 58
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "ma": "s61"
+}

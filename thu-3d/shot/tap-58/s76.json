@@ -1,0 +1,91 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "nv": {
+  "pn": {
+   "ma": "phac-nam-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.0,
+      1.5
+     ],
+     "huong": 120,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.0,
+      1.5
+     ],
+     "huong": 120,
+     "p": {
+      "head": [
+       0.3,
+       0,
+       0
+      ]
+     },
+     "t0": 0.4
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -1.0,
+      1.5
+     ],
+     "huong": 120,
+     "tay": "buong",
+     "t0": 0.9
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ld"
+    ]
+   ],
+   "bieucam_co": {
+    "relaxed": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "pn",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "pn",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.75)"
+ },
+ "thoai": [
+  {
+   "vai": "pnt",
+   "text": "Sứ giả đại nhân nói rất phải. Năm xưa ở vực ngoại chiến trường, lão phu từng thấy một lá hồn phiên tụ nghìn vạn hồn phách — uy lực ấy…… thật đáng sợ.",
+   "at": 0.6,
+   "nv": "pn"
+  }
+ ],
+ "ma": "s76"
+}

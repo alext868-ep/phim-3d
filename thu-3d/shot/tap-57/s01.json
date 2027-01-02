@@ -1,0 +1,74 @@
+{
+ "dai": 3.2,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "nv": {
+  "na": {
+   "ma": "nguyen-anh-tu-do-nam",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      1.6,
+      -3.5
+     ],
+     "huong": -20,
+     "cao": 2.6
+    }
+   ],
+   "co": 5.0
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.6,
+      1.4
+     ],
+     "huong": 160,
+     "cao": 0
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -6,
+    6,
+    14
+   ],
+   "nhin": [
+    0.5,
+    2.5,
+    -2
+   ],
+   "fov": 60
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "grayscale(0.9) sepia(0.3) brightness(0.8)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Lâm tế luyện lại phi kiếm, rồi vào mộng cảnh tu luyện, chuẩn bị cho ngày Quyết Minh cốc mở.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

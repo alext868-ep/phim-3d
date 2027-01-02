@@ -202,7 +202,7 @@
     ],
     "fov": 42
    },
-   "t": 12.93
+   "t": 12.97
   },
   {
    "vi": [
@@ -229,7 +229,7 @@
     ],
     "fov": 50
    },
-   "t": 17.22
+   "t": 16.13
   },
   {
    "vi": {
@@ -249,13 +249,13 @@
     ]
    },
    "fov": 31,
-   "t": 20.34
+   "t": 20.4
   }
  ],
  "thoai": [
   {
    "vai": "vl4",
-   "text": "Nhưng ở đây — ta luôn có một cảm giác nguy hiểm. Nhất là lúc nãy đối diện Dạ Tự Tại: thần thái lão trông không có gì khác thường — mà lòng ta cứ như bị một con rắn độc nhìn chằm chằm. Cảm giác ấy — khi lão chú ý tới A Ngốc — mới chuyển từ ta sang A Ngốc. Dù vậy — không được lơi cảnh giác. Dạ Tự Tại này — nhất định không có ý tốt.",
+   "text": "Nhưng ở đây — ta luôn có một cảm giác nguy hiểm. Nhất là lúc nãy đối diện Dạ Tự Tại: thần thái lão trông không có gì khác thường — mà lòng ta cứ như bị một con rắn độc nhìn chằm chằm. Cảm giác ấy — khi lão chú ý tới A Ngốc — mới chuyển từ ta sang A Ngốc.",
    "nghi": true,
    "at": 0.3,
    "nv": "vl"

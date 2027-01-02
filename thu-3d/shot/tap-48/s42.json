@@ -407,7 +407,7 @@
     ],
     "fov": 48
    },
-   "t": 3.01
+   "t": 4.47
   },
   {
    "vi": {
@@ -427,7 +427,7 @@
     ]
    },
    "fov": 33,
-   "t": 6.8
+   "t": 7.22
   },
   {
    "vi": [
@@ -454,7 +454,7 @@
     ],
     "fov": 48
    },
-   "t": 9.13
+   "t": 10.01
   },
   {
    "vi": [
@@ -481,7 +481,7 @@
     ],
     "fov": 42
    },
-   "t": 12.38
+   "t": 12.8
   },
   {
    "vi": {
@@ -501,7 +501,7 @@
     ]
    },
    "fov": 34,
-   "t": 17.01
+   "t": 16.59
   },
   {
    "vi": {
@@ -521,7 +521,7 @@
     ]
    },
    "fov": 32,
-   "t": 19.97
+   "t": 19.51
   }
  ],
  "chu": [
@@ -535,7 +535,7 @@
  "thoai": [
   {
    "vai": "ls",
-   "text": "Kiệt kiệt kiệt… Dạ Tự Tại — ngươi với sư đệ ngươi chẳng qua chỉ là lô đỉnh của bọn ta. Năm xưa sư đệ ngươi chạy nhanh — đi trước khi Tử đại nhân sinh ra thần thức. Buồn cười là hắn còn cầu cứu ngươi — đó gọi là tự chui đầu vào lưới! Dạ Tự Tại — giờ đã biết chỗ hắn ở, ngươi còn không mau đi giúp Tử đại nhân nuốt Ngô Vũ?",
+   "text": "Dạ Tự Tại — ngươi với sư đệ ngươi chẳng qua chỉ là lô đỉnh của bọn ta. Năm xưa sư đệ ngươi chạy nhanh — đi trước khi Tử đại nhân sinh ra thần thức. Buồn cười là hắn còn cầu cứu ngươi — đó gọi là tự chui đầu vào lưới! Dạ Tự Tại — giờ đã biết chỗ hắn ở, ngươi còn không mau đi giúp Tử đại nhân nuốt Ngô Vũ?",
    "at": 0.3,
    "nv": "ls"
   }

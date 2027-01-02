@@ -1,0 +1,116 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "cuon-gio",
+   "tam": [
+    -1.5,
+    6.9,
+    -1.0
+   ],
+   "r": 2.1,
+   "cao": 2.2,
+   "tu": -1
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "vg",
+   "tu": -1,
+   "mau": "tim"
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    -1.5,
+    6.9,
+    -1.0
+   ],
+   "r": 1.7999999999999998,
+   "cao": 2.0,
+   "n": 160,
+   "mau": "tim2",
+   "tu": -1
+  }
+ ],
+ "nv": {
+  "vg": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.5,
+      -1.0
+     ],
+     "huong": 110,
+     "tay": "buong",
+     "cao": 6.0
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.5,
+      -1.0
+     ],
+     "huong": 110,
+     "p": {
+      "handR": [
+       -0.35,
+       1.5,
+       0.6
+      ],
+      "fingR": "chi",
+      "cao": 6.0
+     },
+     "t0": 0.8
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.8,
+    "happy": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vg",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vg",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30,
+   "den": {
+    "fov": 28
+   }
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.85) saturate(1.1)"
+ },
+ "thoai": [
+  {
+   "vai": "vlg",
+   "text": "Ngươi — dám — cùng ta một trận không?",
+   "to": 1.1,
+   "at": 1.2,
+   "nv": "vg"
+  }
+ ],
+ "ma": "s36"
+}

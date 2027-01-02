@@ -1,0 +1,48 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "phap-tran",
+   "vi": [
+    0,
+    0.05,
+    -8
+   ],
+   "co": 3.2,
+   "mau": "xam",
+   "tu": -1,
+   "xoay": 0.05
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    3,
+    10
+   ],
+   "nhin": [
+    0,
+    3,
+    -8
+   ],
+   "fov": 56
+  }
+ ],
+ "hk": {
+  "fade_vao": 1.0
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Thời gian lặng lẽ trôi — chớp mắt, đã tới kỳ hạn cuối của cuộc tranh tư cách vực ngoại chiến trường.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s03"
+}

@@ -1,0 +1,192 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "am": {
+  "sfx": [
+   [
+    "go-duc",
+    0.0,
+    0.7
+   ]
+  ]
+ },
+ "hu": [
+  {
+   "loai": "la-bay",
+   "vi": [
+    0,
+    1.2,
+    4.6
+   ],
+   "tu": 0.4
+  }
+ ],
+ "nv": {
+  "t0": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.2,
+      4.6
+     ],
+     "huong": 20,
+     "tay": "buong"
+    }
+   ],
+   "khong_chop": true,
+   "mau": [
+    0.93,
+    0.92,
+    0.92
+   ],
+   "bieucam_co": {
+    "sad": 0.7,
+    "surprised": 0.6
+   }
+  },
+  "t1": {
+   "ma": "hoang-y-de-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.6,
+      4.8999999999999995
+     ],
+     "huong": 20,
+     "tay": "buong"
+    }
+   ],
+   "khong_chop": true,
+   "mau": [
+    0.93,
+    0.92,
+    0.92
+   ],
+   "bieucam_co": {
+    "sad": 0.7,
+    "surprised": 0.6
+   }
+  },
+  "t2": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.0,
+      4.6
+     ],
+     "huong": 20,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.0,
+      4.6
+     ],
+     "huong": 20,
+     "p": {
+      "handR": [
+       0.02,
+       1.52,
+       0.12
+      ],
+      "fingR": "palm"
+     },
+     "t0": 1.0
+    }
+   ],
+   "khong_chop": true,
+   "mau": [
+    0.93,
+    0.92,
+    0.92
+   ],
+   "bieucam_co": {
+    "sad": 0.7,
+    "surprised": 0.6
+   }
+  },
+  "t3": {
+   "ma": "thanh-nien-ao-hoa",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      4.8999999999999995
+     ],
+     "huong": 20,
+     "tay": "buong"
+    }
+   ],
+   "khong_chop": true,
+   "mau": [
+    0.93,
+    0.92,
+    0.92
+   ],
+   "bieucam_co": {
+    "sad": 0.7,
+    "surprised": 0.6
+   }
+  },
+  "t4": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.2,
+      4.6
+     ],
+     "huong": 20,
+     "tay": "buong"
+    }
+   ],
+   "khong_chop": true,
+   "mau": [
+    0.93,
+    0.92,
+    0.92
+   ],
+   "bieucam_co": {
+    "sad": 0.7,
+    "surprised": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.3,
+    1.6,
+    7.0
+   ],
+   "nhin": [
+    0,
+    1.5,
+    4.6
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.1) brightness(1.05) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Một cơn gió nhẹ thổi qua — mùi máu tản ra. Tu sĩ tiểu phái ngoài cốc chứng kiến cảnh ấy, mặt ai cũng cổ quái; ngay lời bàn tán về Vô Phong Cốc cũng ngưng bặt — không ai dám nhắc tới nữa.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s09"
+}

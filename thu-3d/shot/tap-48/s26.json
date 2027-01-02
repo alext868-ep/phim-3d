@@ -197,7 +197,7 @@
     ],
     "fov": 36
    },
-   "t": 3.3
+   "t": 3.38
   },
   {
    "vi": [
@@ -224,13 +224,13 @@
     ],
     "fov": 40
    },
-   "t": 5.42
+   "t": 5.47
   }
  ],
  "thoai": [
   {
    "vai": "mn",
-   "text": "Sư tổ — vừa rồi thuỷ tổ truyền tin, đã xếp cho ngài một gian tu luyện thất. Giờ ta dẫn ngài tới nhé?",
+   "text": "Sư tổ — vừa rồi lão tổ truyền tin, đã xếp cho ngài một gian tu luyện thất. Giờ ta dẫn ngài tới nhé?",
    "at": 1.3,
    "nv": "mn"
   }

@@ -1,0 +1,150 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "nv": {
+  "m0": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      -1.8000000000000003
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "m1": {
+   "ma": "trung-nien-mat-lanh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.4,
+      -1.9000000000000001
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "lm": {
+   "ma": "lao-mat-den-vo-phong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.1,
+      -2.8000000000000003
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.2
+   }
+  },
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.2,
+      -2.2
+     ],
+     "huong": -160,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  },
+  "v": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      1.6,
+      -3.4
+     ],
+     "den": [
+      5.1000000000000005,
+      -0.8000000000000003
+     ],
+     "t0": 0,
+     "t1": 1.4,
+     "chay": true
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      5.1000000000000005,
+      -0.8000000000000003
+     ],
+     "huong": -30,
+     "t0": 1.5
+    }
+   ],
+   "mau": [
+    0.92,
+    0.9,
+    0.9
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "surprised": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    3.3000000000000007,
+    1.4,
+    1.4
+   ],
+   "nhin": [
+    5.500000000000001,
+    1.0,
+    -1.4000000000000004
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.1) brightness(1.05) contrast(1.05)",
+  "va": [
+   [
+    1.5,
+    0.04
+   ]
+  ]
+ },
+ "am": {
+  "sfx": [
+   [
+    "go-duc",
+    1.5,
+    0.5
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "vps",
+   "text": "Lão tổ — họ chết hết rồi! Cả Vương Bằng đại sư huynh cũng chết…… đệ tử may mắn đứng ở xa — nên mới thoát được một kiếp……",
+   "at": 1.8,
+   "nv": "v"
+  }
+ ],
+ "ma": "s06"
+}

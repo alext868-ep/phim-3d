@@ -1,0 +1,95 @@
+{
+ "dai": 10.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "kiem-bac",
+   "vi": [
+    0.2,
+    0.82,
+    0.6
+   ],
+   "co": 0.9,
+   "mau": [
+    0.6,
+    0.6,
+    0.65
+   ],
+   "rot": [
+    0,
+    0,
+    1.5708
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "kiem-bac",
+   "vi": [
+    0.2,
+    0.6399999999999999,
+    0.6
+   ],
+   "co": 0.5,
+   "mau": [
+    0.35,
+    1.0,
+    0.55
+   ],
+   "rot": [
+    0,
+    0,
+    1.5708
+   ]
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.42000000000000004,
+    0.6399999999999999,
+    0.6
+   ],
+   "tu": 3.0,
+   "mau": "lam2",
+   "co": 0.02
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.2,
+    0.73,
+    1.2999999999999998
+   ],
+   "nhin": [
+    0.2,
+    0.73,
+    0.6
+   ],
+   "fov": 36
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.9)"
+ },
+ "chu": [
+  {
+   "text": "1:5 → 1:15",
+   "kieu": "goc",
+   "tu": 2.0,
+   "den": 9.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Khiến Vương Lâm kinh ngạc hơn — là chuôi kiếm gần như biến mất. Kiếm cũ, chuôi với thân là một phần năm; giờ — gần một phần mười lăm. Chuôi kiếm — coi như bỏ qua được.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s33"
+}

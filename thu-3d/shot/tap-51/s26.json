@@ -623,7 +623,7 @@
     ]
    },
    "fov": 31,
-   "t": 5.17
+   "t": 5.13
   },
   {
    "vi": [
@@ -637,7 +637,7 @@
     0.6
    ],
    "fov": 54,
-   "t": 9.84
+   "t": 9.18
   },
   {
    "vi": {
@@ -657,7 +657,7 @@
     ]
    },
    "fov": 31,
-   "t": 14.97
+   "t": 15.05
   },
   {
    "vi": {
@@ -677,13 +677,13 @@
     ]
    },
    "fov": 31,
-   "t": 20.01
+   "t": 18.84
   }
  ],
  "thoai": [
   {
    "vai": "dtt2",
-   "text": "Vực ngoại chiến trường trăm năm một lần sắp mở. Để giành tư cách vào — phải tranh với chính đạo. Lần tranh này theo lệ cũ — Kết Đan, Nguyên Anh không được tham gia. Lát nữa các ngươi sẽ được đưa tới chỗ tập hợp của bốn tông ma đạo. Tới đó — mọi hành động của Thi Âm Tông ta, lấy Đỗ Trần làm đầu. Đỗ Trần — ra đây.",
+   "text": "Vực ngoại chiến trường trăm năm một lần sắp mở. Để giành tư cách vào — phải tranh với chính đạo. Lần tranh này theo lệ cũ — Kết Đan, Nguyên Anh không được tham gia. Lát nữa các ngươi sẽ được đưa tới Quyết Minh cốc. Tới đó — mọi hành động của Thi Âm Tông ta, lấy Đỗ Trần làm đầu. Đỗ Trần — ra đây.",
    "at": 0.3,
    "nv": "dt"
   }

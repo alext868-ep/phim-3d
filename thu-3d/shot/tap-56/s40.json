@@ -1,0 +1,105 @@
+{
+ "dai": 10.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.25,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {}
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.25,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {
+      "handR": [
+       0.08,
+       0.95,
+       0.4
+      ],
+      "fingR": "chi"
+     },
+     "t0": 0.3
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.25,
+    0.72,
+    1.05
+   ],
+   "nhin": [
+    -0.1,
+    0.45,
+    0.45
+   ],
+   "fov": 32
+  },
+  {
+   "t": 5.0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Lần bế quan chỉnh lý này — tốn một tháng. Tháng còn lại, cậu định tu luyện trong Thiên Nghịch châu — tin rằng ngày xuất quan, tu vi sẽ phá Trúc Cơ sơ kỳ, lên trung kỳ.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s40"
+}

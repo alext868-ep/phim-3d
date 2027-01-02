@@ -1,0 +1,67 @@
+{
+ "ma": "s59c",
+ "dai": 1.6,
+ "boicanh": "nha-vuong",
+ "gio": "chang-vang",
+ "bc": {},
+ "nv": {
+  "c": {
+   "ma": "cha-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.35,
+      0
+     ],
+     "huong": 10,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  },
+  "m": {
+   "ma": "me-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.35,
+      0
+     ],
+     "huong": -10,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.7
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.5,
+    2.6
+   ],
+   "nhin": [
+    0,
+    1.45,
+    0
+   ],
+   "fov": 36
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.3,
+  "fade_ra": 0.3,
+  "loc": "sepia(0.55) saturate(1.2) brightness(1.05) blur(0.6px)"
+ },
+ "am": {
+  "nhac": "tram"
+ }
+}

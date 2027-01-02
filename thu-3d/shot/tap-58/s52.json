@@ -1,0 +1,48 @@
+{
+ "dai": 5.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": false,
+  "cot": -9,
+  "dau": [
+   0.6,
+   99
+  ],
+  "ho": -9
+ },
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    40,
+    30
+   ],
+   "nhin": [
+    0,
+    140,
+    -12
+   ],
+   "fov": 58
+  }
+ ],
+ "cham": [
+  [
+   0.6,
+   4.0,
+   0.5
+  ]
+ ],
+ "hk": {
+  "loc": "brightness(0.55) saturate(0.6) contrast(1.2)",
+  "rung": [
+   [
+    0.6,
+    5
+   ]
+  ]
+ },
+ "ma": "s52"
+}

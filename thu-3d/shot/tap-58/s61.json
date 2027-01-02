@@ -1,0 +1,99 @@
+{
+ "dai": 6.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.7,
+      0.6
+     ],
+     "huong": 40,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      3,
+      2.2,
+      3
+     ]
+    ],
+    [
+     1.6,
+     [
+      2,
+      2.6,
+      3
+     ]
+    ],
+    [
+     2.4,
+     [
+      3,
+      2.2,
+      3
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.5
+     }
+    ],
+    [
+     3.0,
+     {
+      "happy": 0.4,
+      "angry": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28,
+   "den": {
+    "fov": 26
+   }
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.55) contrast(1.2)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Dị biến trên trời vượt ngoài dự tính — phá vỡ kế hoạch ban đầu của cậu. Nhưng rồi mắt Vương Lâm loé lên, đầu óc tính toán cực nhanh……",
+   "at": 0.3
+  }
+ ],
+ "ma": "s61"
+}

@@ -138,7 +138,7 @@
     ]
    },
    "fov": 33,
-   "t": 3.01
+   "t": 3.05
   },
   {
    "vi": {
@@ -158,13 +158,13 @@
     ]
    },
    "fov": 33,
-   "t": 4.8
+   "t": 4.84
   }
  ],
  "thoai": [
   {
    "vai": "mn",
-   "text": "Sư tổ — đây là tu luyện thất thuỷ tổ xếp cho ngài — là một trong những hang hợp tu luyện nhất của Thi Âm Tông ta.",
+   "text": "Sư tổ — đây là tu luyện thất lão tổ xếp cho ngài — là một trong những hang hợp tu luyện nhất của Thi Âm Tông ta.",
    "at": 0.3,
    "nv": "mn"
   }

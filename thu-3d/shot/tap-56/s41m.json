@@ -1,0 +1,71 @@
+{
+ "ma": "s41m",
+ "dai": 2.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "ngoc-gian",
+   "vi": [
+    0,
+    1.2,
+    0
+   ],
+   "co": 3.0
+  },
+  {
+   "loai": "suong-den",
+   "nv": "h",
+   "tu": 0.3
+  }
+ ],
+ "nv": {
+  "h": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -0.6
+     ],
+     "huong": 0,
+     "cao": 0.6
+    }
+   ],
+   "hon": [
+    0.5,
+    0.6,
+    0.9
+   ],
+   "hon_mo": 0.6,
+   "bieucam_co": {
+    "angry": 1,
+    "aa": 0.8
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.6,
+    2.6
+   ],
+   "nhin": [
+    0,
+    1.4,
+    -0.4
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.3,
+  "fade_ra": 0.3,
+  "loc": "sepia(0.55) saturate(1.2) brightness(1.05) blur(0.6px)"
+ }
+}

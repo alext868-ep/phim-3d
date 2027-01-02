@@ -1,0 +1,179 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "phap-tran",
+   "vi": [
+    0,
+    0.05,
+    -8
+   ],
+   "co": 3.2,
+   "mau": "lam2",
+   "tu": -1,
+   "xoay": 0.4
+  },
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    0,
+    -8
+   ],
+   "r": 2.6,
+   "tu": -0.7,
+   "mau": 14741759
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    1.2,
+    -8
+   ],
+   "tu": -0.6,
+   "mau": "lam2",
+   "co": 0.175
+  }
+ ],
+ "nv": {
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.4,
+      1.0
+     ],
+     "huong": -150,
+     "tay": "sau"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      4.4,
+      1.0
+     ],
+     "huong": -150,
+     "p": {
+      "spine": [
+       0.15,
+       0,
+       0
+      ]
+     },
+     "t0": 2.0
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   },
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.5
+     }
+    ],
+    [
+     1.4,
+     {
+      "happy": 0.5,
+      "angry": 0.6,
+      "blink": 0.5
+     }
+    ]
+   ],
+   "mau": [
+    1.0,
+    0.92,
+    0.9
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dh",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.5,
+    "cao": -0.03
+   },
+   "nhin": {
+    "nv": "dh",
+    "bo": "dau",
+    "lech": [
+     0,
+     0.02,
+     0
+    ]
+   },
+   "fov": 26,
+   "den": {
+    "fov": 20
+   }
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.15) brightness(1.08) contrast(1.05)",
+  "fade_ra": 0.4
+ },
+ "chu": [
+  {
+   "text": "Tập sau: Thiên Huyễn Biến",
+   "kieu": "giua",
+   "tu": 4.6,
+   "den": 6.0
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "tim",
+    0.6,
+    0.6
+   ],
+   [
+    "tim",
+    1.6,
+    0.6
+   ],
+   [
+    "tim",
+    2.6,
+    0.7
+   ],
+   [
+    "tim",
+    3.4,
+    0.8
+   ]
+  ],
+  "nhac": "im"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Chỉ chờ Vương Lâm xuất hiện — lão sẽ lập tức thuấn di ra.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s72"
+}

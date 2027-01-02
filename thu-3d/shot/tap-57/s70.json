@@ -1,0 +1,59 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {},
+ "nv": {
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.4,
+      1.0
+     ],
+     "huong": -150,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.4
+   },
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dh",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Dù là khách khanh lão tổ của Vô Phong Cốc — Đằng Hoá Nguyên cũng phải cố gắng hết sức, mới lấy được khối lệnh bài ấy.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s70"
+}

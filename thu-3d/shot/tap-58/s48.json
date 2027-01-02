@@ -1,0 +1,87 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "vet-sang",
+   "a": [
+    1.5,
+    7.25,
+    -0.44999999999999996
+   ],
+   "b": [
+    0.9,
+    7.3,
+    0.30000000000000004
+   ],
+   "tu": 0.6,
+   "den": 3.6,
+   "mau": "do"
+  }
+ ],
+ "nv": {
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.5,
+      -0.6
+     ],
+     "huong": -100,
+     "tay": "buong",
+     "cao": 6.0
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.6
+   },
+   "nhin": [
+    [
+     0,
+     [
+      -1.5,
+      7.0,
+      -1.0
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dh",
+    "bo": "nguc",
+    "goc": 30,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dh",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.1) brightness(1.05) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Đằng Hoá Nguyên toàn tâm nhìn đối phương — dù thấy sức nguyền rủa hơi dao động, lão cũng không để tâm.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s48"
+}

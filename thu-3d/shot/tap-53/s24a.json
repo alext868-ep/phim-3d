@@ -181,7 +181,7 @@
    ],
    "bieucam_co": {
     "happy": 0.6,
-    "angry": 0.5
+    "surprised": 0.3
    }
   },
   "t1": {
@@ -198,7 +198,7 @@
     }
    ],
    "bieucam_co": {
-    "angry": 0.3,
+    "happy": 0.6,
     "surprised": 0.3
    }
   },
@@ -216,7 +216,7 @@
     }
    ],
    "bieucam_co": {
-    "angry": 0.3,
+    "happy": 0.6,
     "surprised": 0.3
    }
   },
@@ -261,37 +261,26 @@
  "may": [
   {
    "t": 0,
-   "vi": {
-    "nv": "t0",
-    "bo": "dau",
-    "goc": -30,
-    "xa": 0.8,
-    "cao": 0
-   },
-   "nhin": {
-    "nv": "t0",
-    "bo": "dau",
-    "lech": [
-     0,
-     -0.04,
-     0
-    ]
-   },
-   "fov": 28
+   "vi": [
+    9.4,
+    1.5,
+    3.0
+   ],
+   "nhin": [
+    7,
+    1.35,
+    0.5
+   ],
+   "fov": 40
   }
  ],
  "thoai": [
   {
-   "vai": "tdtk",
-   "text": "Nộp lên — được tặng một pháp bảo cấp Anh biến; môn phái được tặng mười cỗ luyện thi tu vi ngang Hoá Thần; tu chân quốc của mình — lên một cấp……",
-   "nghi": true,
+   "vai": "tdna",
+   "text": "Nộp lên trên — được thưởng một bộ pháp bảo Anh biến; môn phái được mười bộ ngang Hoá Thần; nước nào có nó — lên một cấp……",
+   "to": 0.8,
    "at": 0.3,
-   "nv": "t0"
-  },
-  {
-   "vai": "tdtk",
-   "text": "Bất kể có phải hay không — lấy được trước đã.",
-   "nv": "t0"
+   "nv": "t1"
   }
  ],
  "ma": "s24a"

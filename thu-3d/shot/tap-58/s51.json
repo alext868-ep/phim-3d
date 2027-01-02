@@ -1,0 +1,109 @@
+{
+ "dai": 5.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": false,
+  "cot": -9,
+  "ho": -9
+ },
+ "hu": [
+  {
+   "loai": "may-den",
+   "vi": [
+    0,
+    60,
+    -20
+   ],
+   "tu": 0
+  }
+ ],
+ "nv": {
+  "vg": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6,
+      0
+     ],
+     "huong": 110,
+     "tay": "buong",
+     "cao": 20
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.4,
+    "relaxed": 0.4
+   }
+  },
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6,
+      0
+     ],
+     "huong": -100,
+     "tay": "buong",
+     "cao": 20
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2,
+    40
+   ],
+   "nhin": [
+    0,
+    40,
+    -20
+   ],
+   "fov": 62,
+   "den": {
+    "nhin": [
+     0,
+     70,
+     -20
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.45) saturate(0.6) contrast(1.2)",
+  "va": [
+   [
+    0.4,
+    0.06
+   ]
+  ]
+ },
+ "am": {
+  "sfx": [
+   [
+    "gio-manh",
+    0,
+    0.6
+   ],
+   [
+    "trong",
+    0.4,
+    0.6,
+    4
+   ]
+  ]
+ },
+ "ma": "s51"
+}

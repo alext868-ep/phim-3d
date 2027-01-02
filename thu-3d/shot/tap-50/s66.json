@@ -229,7 +229,7 @@
     ]
    },
    "fov": 33,
-   "t": 3.09
+   "t": 1.17
   },
   {
    "vi": [
@@ -256,7 +256,7 @@
     ],
     "fov": 38
    },
-   "t": 7.59
+   "t": 2.33
   },
   {
    "vi": {
@@ -276,7 +276,7 @@
     ]
    },
    "fov": 33,
-   "t": 10.88
+   "t": 3.5
   },
   {
    "vi": [
@@ -303,7 +303,7 @@
     ],
     "fov": 50
    },
-   "t": 15.93
+   "t": 4.67
   },
   {
    "vi": [
@@ -330,7 +330,7 @@
     ],
     "fov": 42
    },
-   "t": 19.05
+   "t": 5.83
   }
  ],
  "chu": [
@@ -344,7 +344,7 @@
  "thoai": [
   {
    "vai": "vl4",
-   "text": "Tu vi mạnh hơn trước gần năm lần. Lần trước dùng cách Tư Đồ Nam dạy — dùng linh khí bức trận pháp trong vỏ ra — đánh hơn năm nghìn đạo, cuối cùng kiệt sức. Giờ mới đánh một nghìn đạo — trận pháp đã hiện. Tu vi tuy tăng nhiều — so với Kết Đan vẫn kém quá xa. Tư Đồ từng nói — Kết Đan chỉ cần vài đạo là bức được trận ra.",
+   "text": "Tu vi mạnh hơn trước gần năm lần. Lần trước dùng cách Tư Đồ Nam dạy — dùng linh khí bức trận pháp trong vỏ ra — đánh hơn năm nghìn đạo, cuối cùng kiệt sức, không còn tinh lực luyện tiếp. Giờ mới đánh một nghìn đạo — trận pháp đã hiện. Tu vi tuy tăng nhiều — so với Kết Đan vẫn kém quá xa. Tư Đồ từng nói — Kết Đan chỉ cần vài đạo là bức được trận ra.",
    "nghi": true,
    "at": 0.3,
    "nv": "vl"

@@ -307,7 +307,7 @@
     ],
     "fov": 36
    },
-   "t": 4.84
+   "t": 2.72
   },
   {
    "vi": {
@@ -327,7 +327,7 @@
     ]
    },
    "fov": 32,
-   "t": 7.76
+   "t": 5.55
   },
   {
    "vi": {
@@ -347,7 +347,7 @@
     ]
    },
    "fov": 32,
-   "t": 11.84
+   "t": 10.05
   },
   {
    "vi": [
@@ -374,7 +374,7 @@
     ],
     "fov": 44
    },
-   "t": 15.43
+   "t": 12.05
   },
   {
    "vi": [
@@ -401,13 +401,13 @@
     ],
     "fov": 46
    },
-   "t": 19.3
+   "t": 15.43
   }
  ],
  "thoai": [
   {
    "vai": "dtt2",
-   "text": "Vương Lâm nói hẳn là thật. Sư đệ trước khi đi từng nói thi khôi sắp thăng cấp; lời vừa rồi cũng hợp tính sư đệ. Thi khôi phản chủ… haizz. Sư đệ à — thi khôi phản chủ đâu dễ dàng như ngươi nói? Thi khôi ấy — ngay ta cũng không có cách nào thắng. Ngươi để Vương Lâm này đưa tin — e là còn thâm ý khác……",
+   "text": "Vương Lâm nói hẳn là thật. Sư đệ trước khi đi từng nói thi khôi sắp thăng cấp; lời vừa rồi cũng hợp tính sư đệ. Thi khôi phản chủ… haizz. Sư đệ à — thi khôi phản chủ đâu dễ dàng như ngươi nói? Thi khôi ấy — ngay ta cũng không có cách nào thắng.",
    "nghi": true,
    "at": 0.3,
    "nv": "dt"

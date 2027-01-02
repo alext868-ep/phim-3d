@@ -1,0 +1,76 @@
+{
+ "dai": 7.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "hao-quang",
+   "nv": "vl",
+   "tu": 0,
+   "mau": "lam"
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -0.7,
+      0.6
+     ],
+     "huong": 40,
+     "p": {
+      "handR": [
+       0.05,
+       1.05,
+       0.35
+      ],
+      "fingR": "nam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-so",
+     "rightHand",
+     {
+      "scale": 0.35
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.35,
+    1.08,
+    1.0
+   ],
+   "nhin": [
+    -0.55,
+    1.03,
+    0.8
+   ],
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.6) contrast(1.2)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Hai tháng bế quan — Vương Lâm đã nghiên cứu kỹ pháp bảo này: người nó hoá ra, mặt mũi đổi được theo ý cậu. Và khi hút linh lực của cậu — ngay cả tia nguyền rủa trên người cậu cũng bị rút theo một tia.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s66"
+}

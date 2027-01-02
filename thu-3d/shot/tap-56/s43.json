@@ -1,0 +1,132 @@
+{
+ "dai": 4.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.25,
+    0.72,
+    0.4
+   ],
+   "tu": 1.6,
+   "mau": "tim",
+   "co": 0.03
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.25,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {}
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.25,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {
+      "handR": [
+       0.02,
+       0.72,
+       0.15
+      ],
+      "handL": [
+       -0.2,
+       0.55,
+       0.35
+      ],
+      "fingR": "palm",
+      "fingL": "cam"
+     },
+     "t0": 0.4
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.25,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {
+      "handL": [
+       -0.2,
+       0.55,
+       0.35
+      ],
+      "fingL": "cam"
+     },
+     "t0": 2.2
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "ho-lo",
+     "leftHand",
+     {
+      "scale": 1.0
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   },
+   "bieucam": [
+    [
+     2.0,
+     {
+      "blink": 1,
+      "relaxed": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.9,
+    0.9,
+    1.9
+   ],
+   "nhin": [
+    0,
+    0.5,
+    0.4
+   ],
+   "fov": 42
+  }
+ ],
+ "ma": "s43"
+}

@@ -1,0 +1,77 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "phap-tran",
+   "vi": [
+    0,
+    0.05,
+    -8
+   ],
+   "co": 3.2,
+   "mau": "xam",
+   "tu": -1,
+   "xoay": 0.05
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    0,
+    2,
+    -18
+   ],
+   "tu": -1
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    60,
+    -20
+   ],
+   "nhin": [
+    0,
+    0,
+    -20
+   ],
+   "fov": 60,
+   "den": {
+    "vi": [
+     0,
+     6,
+     4
+    ],
+    "nhin": [
+     0,
+     0.5,
+     -8
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "chu": [
+  {
+   "text": "Quyết Minh cốc — lối ra",
+   "kieu": "goc",
+   "tu": 3.0,
+   "den": 5.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Nhìn từ trên trời — Quyết Minh cốc là một quả hồ lô. Miệng hồ lô chính là lối ra: hai ngọn núi cao sừng sững, giữa là một lối nhỏ; cuối lối — một trận pháp bát giác khổng lồ.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s12"
+}

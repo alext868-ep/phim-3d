@@ -1,0 +1,52 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "hoi-nuoc",
+   "vi": [
+    0,
+    0.5,
+    2
+   ],
+   "tu": 0
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.6,
+    6
+   ],
+   "nhin": [
+    0,
+    6,
+    -10
+   ],
+   "fov": 60,
+   "den": {
+    "nhin": [
+     0,
+     12,
+     -10
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.2) brightness(1.15) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Trưa hôm ấy — trời không một gợn mây, màn trời xanh như tấm lụa. Nắng đứng bóng chiếu xuống, nóng mỗi lúc một gắt.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s10"
+}

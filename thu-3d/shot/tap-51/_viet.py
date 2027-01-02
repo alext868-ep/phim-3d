@@ -57,7 +57,7 @@ shot('s07', dai=6.0, **SAU, hu=[dict(loai='loe-diem', vi=[0, 1.2, -0.6], tu=0.2,
 DT_D = lambda *extra, **k: DTg(dung([0, 0.4], 180), *extra, **k)
 shot('s08', dai=3.6, **SAU, nv=dict(dt=DT_D(tt([0, 0.4], 180, t0=0.3, handR=[-0.05, 1.68, 0.12], fingR='chi'), bieucam_co=dict(angry=0.5, sad=0.3)), qn=QN_GOC), may=[cam('dt', goc=20, xa=0.75, fov=28)], thoai=[dtt(0.6, 'Phác Nam Tử kia — ngươi có chắc giết được không?')])
 shot('s09', dai=7.0, **SAU, nv=dict(dt=DT_D(bieucam_co=dict(blink=0.5, sad=0.3)), qn=QN_GOC), may=[cam('dt', goc=-20, xa=0.7, fov=26)],
-     thoai=[noi('ls', 'dt', 0.3, 'Tiểu bối ấy tuy chỉ Nguyên Anh trung kỳ — nhưng đã tới đỉnh; may mắn thì trăm năm ắt vào hậu kỳ, thành cao thủ tột cùng nước cấp ba. Nếu lão phu đã nuốt xong — đương nhiên chẳng để hắn vào mắt. Còn bây giờ thì…… khó nói — lão phu cũng không muốn chuốc thêm phiền toái.', vong=True)])
+     thoai=[noi('ls', 'dt', 0.3, 'Tiểu bối ấy tuy chỉ Nguyên Anh trung kỳ — nhưng đã tới đỉnh; may mắn thì trăm năm ắt vào hậu kỳ, thành cao thủ tột cùng nước cấp ba. Nếu lão phu nuốt được nó — đương nhiên chẳng để hắn vào mắt. Nhưng bây giờ — lão phu không muốn gây thêm phiền toái.', vong=True)])
 NGX = [['ngoc-gian', 'rightHand', dict(pos=[0, 0.03, 0.03])]]
 shot('s10', dai=5.0, **SAU, hu=[dict(loai='loe-diem', vi=[0.15, 1.3, 0.85], tu=0.8 + i * 0.3, mau='do', co=0.03) for i in range(8)], nv=dict(dt=dict(DT_D(tt([0, 0.4], 180, t0=0.4, handR=[-0.05, 1.3, 0.35], fingR='cam')), cam=NGX), qn=QN_GOC), may=[cam('dt', bo='tayP', goc=-30, xa=0.6, fov=30)],
      thoai=[dtt(1.6, 'Đệ tử Trúc Cơ từ động bảy mươi bảy tới động chín mươi chín — mau tới động ba mươi sáu tập hợp.', vong=True)])
@@ -75,7 +75,7 @@ shot('s14', dai=4.0, **H5, hu=KHOI_NG, nv=dict(mn=MNd(MN_NGOI, dict(MN_NGOI, t0=
      cham=[[0.6, 3.0, 0.5]], may=[cam('mn', goc=-35, xa=1.0, fov=30)])
 BGN = H('bang', dong=-3, mo=3.4)
 shot('s15', dai=5.0, **H('duong'), nv=dict(mn=MNd(dung([1.8, 0], 90), tt([1.8, 0], 90, t0=0.4, handR=[-0.05, 1.2, 0.5], fingR='palm'), dung([1.8, 0], 90, t0=1.6), bieucam_co=dict(happy=0.3))), may=[cam('mn', goc=-40, xa=1.0, fov=30)], hk=dict(va=[[0.6, 0.05], [0.9, 0.05]]),
-     thoai=[noi('mn', 'mn', 1.8, 'Sư tổ — lão tổ triệu tập đệ tử Trúc Cơ tới động ba mươi sáu. Tôi tới dẫn đường cho ngài.', to=1.05)])
+     thoai=[noi('mn', 'mn', 1.8, 'Sư tổ — lão tổ triệu tập đệ tử Trúc Cơ tới động ba mươi sáu. Ta tới đây dẫn đường cho ngài.', to=1.05)])
 shot('s16', dai=6.0, **H('duong'), nv=dict(mn=MNd(dung([1.8, 0], 90), bieucam=[[0.4, dict(angry=0.3)], [3.0, dict(happy=0.3, angry=0.4)]])), may=[cam('mn', goc=25, xa=0.75, fov=28)],
      thoai=[dan(0.3, 'Qua truyền âm lão tổ vừa gửi, Mộc Nhũng biết Vương Lâm không được ưa. Lại thêm trước đó lão tổ rời đi còn dặn riêng mấy đệ tử Trúc Cơ — cả lão — canh giữ các lối quanh đây; đủ thấy Vương Lâm thật ra chẳng khác gì tù nhân. Nhưng Mộc Nhũng tâm cơ thâm trầm — tất nhiên không để lộ ra lời.')])
 shot('s17', dai=4.0, **BGN, nv=dict(vl=VLd(dict(hd='toa-thien', vi=[0, 0], huong=90), dung([0.6, 0], 90, t0=0.6), di([0.6, 0], [2.8, 0], 1.2, 3.4), mau=[0.88, 0.9, 0.94], bieucam_co=dict(sad=0.5, blink=0.4))), may=[dict(t=0, vi=[-1.6, 1.5, 1.5], nhin=[2.4, 1.2, 0], fov=54)], hk=dict(va=[[0.3, 0.08]]), am=dict(sfx=[['go-duc', 0.2, 0.5, 1.2]]),
@@ -100,20 +100,20 @@ shot('s22', dai=3.6, **D36(), nv=dict(DOAN(), mn=MNd(dung([6, 4], 180), dung([6,
 shot('s23', dai=6.0, **D36(), nv=DOAN(vl=VLd(dung(VL36, 180), nhin=[[0.6, [0, 1.5, 2]], [2.6, [-3, 1.5, 2.2]]], khong_chop=True, bieucam_co=dict(angry=0.3, surprised=0.3))), may=[cam(goc=-40, xa=0.8, fov=28)],
      thoai=[dan(0.4, 'Phần lớn ở đây rõ ràng vừa vào Trúc Cơ. Và kỳ lạ là — đa số thần thái đờ đẫn, không chút linh tính.')])
 shot('s24', dai=5.0, **D36(), nv=DOAN(), may=[dict(t=0, vi=[2.4, 1.7, -0.9], nhin=[2.3, 1.5, 2.4], fov=50)],
-     thoai=[dan(0.3, 'Tu sĩ Trúc Cơ trung kỳ — không có một ai. Nhưng Trúc Cơ hậu kỳ — có ba người. Ba người này khác hẳn những kẻ khác — như người sống đứng giữa người chết.')])
+     thoai=[dan(0.3, 'Tu sĩ Trúc Cơ trung kỳ — không có một ai. Nhưng Trúc Cơ hậu kỳ — có ba người. Có điều — ba người này nhìn chẳng khác gì người chết.')])
 DTK = lambda *hd, **k: dict(dict(ma=DTT, hd=list(hd) or [dung([0, -2], 0, 'sau', cao=3.6)]), **k)
 shot('s25', dai=4.0, **D36(toi=0.6), nv=dict(DOAN(), dt=dict(DTK(), hon=[0.5, 0.8, 0.7], hon_mo=0.7)), cham=[[0.6, 3.0, 0.5]], may=[dict(t=0, vi=[0, 2.4, -5.5], nhin=[0, 2.6, 2], fov=62)], hk=dict(va=[[0.6, 0.12]]))
 S[-1]['nv'].update({f'n{i}': dict(NNd(i), bieucam=[[1.0, dict(happy=0.5, surprised=0.4)]]) for i in range(0, 14, 2)})
 D36T = D36(toi=-3)
 shot('s26', dai=8.0, **D36T, nv=dict(DOAN(), dt=DTK(nhin=[[0, [0, 1.5, 2]], [5.0, 'nv:vl'], [6.0, 'nv:dtr']])), may=[cam('dt', bo='nguc', goc=-20, xa=1.6, cao=-0.4, fov=34)],
-     thoai=[dtt(0.3, 'Vực ngoại chiến trường trăm năm một lần sắp mở. Để giành tư cách vào — phải tranh với chính đạo. Lần tranh này theo lệ cũ — Kết Đan, Nguyên Anh không được tham gia. Lát nữa các ngươi sẽ được đưa tới chỗ tập hợp của bốn tông ma đạo. Tới đó — mọi hành động của Thi Âm Tông ta, lấy Đỗ Trần làm đầu. Đỗ Trần — ra đây.')])
+     thoai=[dtt(0.3, 'Vực ngoại chiến trường trăm năm một lần sắp mở. Để giành tư cách vào — phải tranh với chính đạo. Lần tranh này theo lệ cũ — Kết Đan, Nguyên Anh không được tham gia. Lát nữa các ngươi sẽ được đưa tới Quyết Minh cốc. Tới đó — mọi hành động của Thi Âm Tông ta, lấy Đỗ Trần làm đầu. Đỗ Trần — ra đây.')])
 DTR_RA = [-3.0, 0.6]
 shot('s27', dai=4.6, **D36T, nv=dict(DOAN(dtr=dict(ma=DTR, hd=[dung(HK['dtr'], 180), di(HK['dtr'], DTR_RA, 0.4, 2.0), dung(DTR_RA, 160, t0=2.0)], cam=QUAN)), dt=DTK()), may=[cam('dtr', goc=-30, xa=1.2, fov=32)], chu=[dict(text='Đỗ Trần — Trúc Cơ hậu kỳ (giả đan)', kieu='goc', tu=2.0, den=4.4)])
 DOAN2 = lambda **k: DOAN(**dict(dict(dtr=dict(ma=DTR, hd=[dung(DTR_RA, 160)], cam=QUAN)), **k))
 LB = dict(loai='vat-bay', ten='lenh-bai', duong=[[0.6, 0, 3.6, -1.6], [1.4, DTR_RA[0] + 0.2, 1.3, DTR_RA[1] + 0.3]], co=1.0)
 shot('s28', dai=7.0, **D36T, hu=[LB], nv=dict(DOAN2(dtr=dict(ma=DTR, hd=[dung(DTR_RA, 160), tt(DTR_RA, 160, t0=1.3, handR=[-0.05, 1.25, 0.35], fingR='cam')], cam=QUAN + [['lenh-bai', 'rightHand', dict(pos=[0, 0.03, 0.03], tu=1.4)]])), dt=DTK(tt([0, -2], 0, t0=0.3, cao=3.6, handR=[-0.3, 1.3, 0.5], fingR='palm'), dung([0, -2], 0, 'sau', cao=3.6, t0=1.2))),
      may=[dict(t=0, vi=[3, 2.6, -4.5], nhin=[-1, 2.6, 0], fov=56)],
-     thoai=[dtt(1.6, 'Đây là lệnh bài vào vực ngoại chiến trường — ngươi giữ cho kỹ. Nhớ lấy: lần tranh đoạt này — mục đích căn bản là cướp lệnh bài của đối phương. Ngoài ra cũng phải cẩn thận ba phái ma đạo kia. Kẻ nào giết được năm địch — được tự do linh hồn.')])
+     thoai=[dtt(1.6, 'Đây là lệnh bài vào vực ngoại chiến trường — ngươi giữ cho kỹ. Nhớ lấy: lần tranh đoạt này — mục đích căn bản là cướp lệnh bài của đối phương. Ngoài ra cũng phải cẩn thận ba phái ma đạo kia. Kẻ nào giết được năm địch — được tự do thu lấy linh hồn.')])
 NG3 = [['ngoc-gian', 'rightHand', dict(pos=[0, 0.03, 0.03])], ['ngoc-gian', 'rightHand', dict(pos=[0.03, 0.03, 0.03])], ['ngoc-gian', 'rightHand', dict(pos=[-0.03, 0.03, 0.03])]]
 DT_NG = lambda **k: dict(DTK(tt([0, -2], 0, cao=3.6, handR=[-0.1, 1.3, 0.4], fingR='cam'), **k), cam=NG3)
 shot('s29', dai=5.0, **D36T, nv=dict(DOAN2(), dt=DT_NG(nhin=[[1.2, 'nv:vl']], bieucam_co=dict(angry=0.3))), may=[cam('dt', goc=-40, xa=0.8, fov=28)], thoai=[dtt(1.4, 'Một tia linh hồn của mọi người ở đây — đều nằm trong những ngọc giản này. Chỉ thiếu một — là ngươi.')])
@@ -134,11 +134,11 @@ VAO = lambda i, v, t: [dung(v, 180), di(v, [CUA_V[0] + 0.5, CUA_V[2] + 0.5], t, 
 shot('s37', dai=4.0, **D36T, hu=CUA(-3), nv=dict(DOAN2(dtr=dict(ma=DTR, hd=VAO(0, DTR_RA, 0.8), cam=QUAN)), dt=DTK()), may=[dict(t=0, vi=[3, 2.4, -1.5], nhin=[-4, 2, -3], fov=58)], thoai=[dtt(0.2, 'Vào đi. Ta chờ tin tốt của các ngươi.')])
 # ĐOẠN F — NHÂN KHÔI
 shot('s38', dai=7.0, **D36T, nv=dict(dt=DTK()), may=[dict(t=0, vi=[0, 3, 10], nhin=[0, 4, -2], fov=58)], chu=[dict(text='Nhân khôi', kieu='goc', tu=3.0, den=6.0)],
-     thoai=[noi('ls', 'dt', 0.3, 'Dạ Tự Tại — có hơn hai mươi cỗ nhân khôi này, lại thêm máu thịt thằng nhóc kia làm dẫn — nhân khôi hút xong ắt cuồng tính bùng phát, tu vi trong chớp mắt vọt lên giả đan. Tư cách vực ngoại lần này — Thi Âm Tông coi như nắm chắc.', vong=True)])
+     thoai=[noi('ls', 'dt', 0.3, 'Dạ Tự Tại — có hơn hai mươi người này, lại thêm máu thịt thằng nhóc kia làm dẫn — thi khôi hút họ xong ắt cuồng tính bùng phát, tu vi trong chớp mắt vọt lên giả đan. Tư cách vực ngoại lần này — Thi Âm Tông coi như nắm chắc.', vong=True)])
 shot('s39', dai=9.0, **D36T, nv=dict(dt=DTK(bieucam_co=dict(blink=0.4))), may=[cam('dt', goc=-20, xa=0.7, fov=26)],
-     thoai=[dtt(0.3, 'Âm hàn chi khí trong người Vương Lâm cực tinh thuần — trên người nó ắt có bí mật. Nếu gặp nó sớm vài năm, có khi ta còn hứng điều tra. Nhưng giờ — ta sống không quá ba tháng; ngày vực ngoại mở là ngày ta bị nuốt trọn — những thứ ấy không còn quan trọng. Đã quyết không chọn nó làm lô đỉnh — thì dứt khoát lấy nó làm dẫn cho nhân khôi, tăng thêm mấy phần tu vi cho nhân khôi.')])
+     thoai=[dtt(0.3, 'Âm hàn chi khí trong người Vương Lâm cực tinh thuần — trên người nó ắt có bí mật. Nếu gặp nó sớm vài năm, có khi ta còn hứng điều tra. Nhưng giờ — ta sống không quá ba tháng; ngày vực ngoại mở là ngày ta bị nuốt trọn — những thứ ấy không còn quan trọng. Đã quyết không chọn nó làm lô đỉnh — thì dứt khoát lấy nó làm dẫn, tăng thêm mấy phần tu vi cho đám thi khôi kia.')])
 shot('s40', dai=8.0, **D36T, nv=dict(dt=DTK(bieucam_co=dict(angry=0.3))), may=[cam('dt', goc=25, xa=0.75, fov=28)],
-     thoai=[dtt(0.3, 'La Sát — ta yêu cầu ngươi đẩy A Ngốc lên Kết Đan. Nó sẽ là lô đỉnh của ta. Còn thi khôi — ta mong sau khi vực ngoại mở, ngươi vào đó chọn giúp ta một cỗ. Đổi lại — ta sẽ đi Khô Mang tùng lâm một chuyến, giúp Tử đại nhân nuốt sư đệ Ngô Vũ.'), noi('ls', 'dt', None, 'Kiệt kiệt kiệt kiệt!', vong=True, to=1.1)])
+     thoai=[dtt(0.3, 'La Sát — ta yêu cầu ngươi đẩy A Ngốc lên Kết Đan. Nó sẽ là lô đỉnh của ta. Còn thi khôi — ta mong sau khi vực ngoại mở, ngươi vào đó chọn giúp ta một cỗ để hoán đổi. Ta sẽ đi Khô Mang tùng lâm một chuyến, giúp Tử đại nhân nuốt sư đệ Ngô Vũ.'), noi('ls', 'dt', None, 'Kiệt kiệt kiệt kiệt!', vong=True, to=1.1)])
 # ĐOẠN G — QUYẾT MINH CỐC (bãi trống phía bắc; cửa tròn trái)
 QM = dict(boicanh='man-hoang', gio='sang-suong', bc=dict(trong=True), dienanh=dict(preset='may-xam'))
 CUA2 = [-5, 1.8, -1]
@@ -147,7 +147,7 @@ HANG_QM = [[-3 + i * 0.7, 1.2 + (i % 3) * 0.7] for i in range(12)]
 GIU = [1.2, 0.2]; VLq = [3.2, 0.9]
 DOAN_QM = lambda **k: dict(dict({f'n{i}': NNd(i) for i in range(12)}, h1=dict(ma='ma-truong-lao', hd=[dung(GIU, 180)], cam=QUAN), h2=dict(ma='trung-nien-mat-lanh', hd=[dung([2.0, -0.6], 180)], cam=QUAN), dtr=dict(ma=DTR, hd=[dung([0.4, -0.5], 180)], cam=QUAN), vl=VLd(dung(VLq, -120))), **k)
 shot('s41', dai=6.0, **QM, nv={}, may=[dict(t=0, vi=[0, 8, 16], nhin=[0, 1, -6], fov=62, den=dict(vi=[0, 12, 24]))], chu=[dict(text='Quyết Minh cốc', kieu='goc', tu=1.0, den=5.6)],
-     thoai=[dan(0.3, 'Quyết Minh cốc — nằm ở phía nam Triệu quốc; trong cốc rất rộng, có cả mấy khu rừng, suối chảy. Là nơi diễn ra trận tranh tư cách vực ngoại trăm năm một lần — quanh năm sương mù bao phủ.')])
+     thoai=[dan(0.3, 'Quyết Minh cốc — nằm trong vùng Thiên Nam của Triệu quốc; trong cốc rất rộng, có cả mấy khu rừng, suối chảy. Là nơi diễn ra trận tranh tư cách vực ngoại trăm năm một lần — quanh năm sương mù bao phủ.')])
 shot('s42', dai=4.0, **QM, hu=CUA_QM(0.4), nv={f'n{i}': dict(ma=DT, hd=[dict(hd='dung', vi=[200, 200], huong=0), di([CUA2[0] + 0.4, CUA2[2] + 0.3], HANG_QM[i], 1.0 + i * 0.2, 2.6 + i * 0.2)], cam=QUAN) for i in range(8)}, cham=[[0.6, 3.0, 0.5]], may=[dict(t=0, vi=[3, 2.4, 7], nhin=[-3, 1.6, -0.5], fov=60)])
 shot('s43', dai=3.0, **QM, hu=CUA_QM(-3, den=1.6) + [dict(loai='hat-linh', tam=CUA2, r=1.8, cao=0.5, n=60, mau='tim2', tu=1.4, den=3.0)], nv=DOAN_QM(), may=[dict(t=0, vi=[4, 2.4, 7], nhin=[-2, 1.6, -0.5], fov=60)])
 BOP = lambda v, h: dict(ma='ma-truong-lao', hd=[dung(v, h), tt(v, h, t0=1.0, handR=[-0.1, 1.2, 0.4], fingR='fist')], cam=QUAN + [['ngoc-gian', 'rightHand', dict(pos=[0, 0.03, 0.03])]])
@@ -209,14 +209,14 @@ VLr = [-2, 2]
 shot('s63', dai=6.0, **RUNG, nv=dict(vl=VLd(dung(VLr, 90), khong_chop=True, bieucam_co=dict(angry=0.5))), may=[cam(goc=-30, xa=0.75, fov=28)],
      thoai=[nghi(0.3, 'Độc ác của Thi Âm Tông — ta coi như được thấy. Nếu lúc nãy ta không chặn trước khi người kia bóp ngọc giản — giờ ta đã thành mồi của lũ quái ấy rồi.')])
 shot('s64', dai=8.0, **RUNG, nv=dict(vl=VLd(dung(VLr, 90), bieucam=[[0.3, dict(happy=0.3, angry=0.4)]])), may=[cam(bo='nguc', goc=25, xa=1.3, fov=32)],
-     thoai=[nghi(0.3, 'Quyết Minh cốc này nguy cơ tứ phía — chính ma hai đạo Triệu quốc gần như tụ cả ở đây. Chuyện vực ngoại — ta không định tham dự. Tìm lối ra, rời khỏi đây — giờ việc ta muốn làm là tìm đất âm hàn, bế quan, nâng tu vi. Càng tiếp xúc giới tu chân — càng thấy quanh mình đâu cũng nguy hiểm. Muốn đi tiếp an toàn, chỉ có cách khiến mình mạnh lên. Còn vật liệu thuộc tính mộc cho hạt châu — cũng là trọng điểm ta phải nhớ.')])
+     thoai=[nghi(0.3, 'Quyết Minh cốc này nguy cơ tứ phía — chính ma hai đạo Triệu quốc gần như tụ cả ở đây. Chuyện vực ngoại — ta không định tham dự. Tìm lối ra, rời khỏi đây — giờ việc ta muốn làm là tìm đất âm hàn, bế quan, nâng tu vi.')])
 # ĐOẠN L — THIÊN ĐẠO MÔN
 TN_V = [1.6, 1.4]; VLr2 = [-3.2, 2.2]
 TNd = lambda *hd, **k: dict(dict(ma=TNAH, hd=list(hd) or [dung(TN_V, -100)], bieucam_co=dict(happy=0.5, angry=0.3)), **k)
 shot('s65', dai=3.0, **RUNG, hu=[dict(loai='vet-sang', a=[6, 1.2, 1.5], b=[-6, 1.2, 2.2], tu=0.5, den=1.2, mau='tim')], nv=dict(vl=VLd(dung(VLr, 90), dict(hd='bi-day', vi=VLr, huong=90, den=VLr2, bay=0.4, t0=0.3), dung(VLr2, 90, t0=0.8))), cham=[[0.2, 2.0, 0.5]], may=[dict(t=0, vi=[-2.6, 1.4, 5], nhin=[0, 1.2, 2], fov=54)], hk=dict(va=[[0.6, 0.1]]),
      thoai=[noi('tnah', None, 1.6, 'Kiệt kiệt……', to=0.8)])
 HAI_T = lambda **k: dict(dict(vl=VLd(dung(VLr2, 90), nhin=[[0, 'nv:tn']]), tn=TNd(nhin=[[0, 'nv:vl']])), **k)
-shot('s66', dai=5.0, **RUNG, nv=HAI_T(tn=TNd(di([6, 0.8], TN_V, 0, 2.0), dung(TN_V, -100, t0=2.0), nhin=[[2.0, 'nv:vl']])), may=[cam('tn', goc=-30, xa=1.0, fov=30)], thoai=[noi('tnah', 'tn', 2.2, 'Tiểu tử — né cũng nhanh đấy. Ngươi là người phái nào?'), vl4(None, 'Thi Âm Tông.')])
+shot('s66', dai=5.0, **RUNG, nv=HAI_T(tn=TNd(di([6, 0.8], TN_V, 0, 2.0), dung(TN_V, -100, t0=2.0), nhin=[[2.0, 'nv:vl']])), may=[cam('tn', goc=-30, xa=1.0, fov=30)], thoai=[noi('tnah', 'tn', 2.2, 'Tiểu tử — tránh nhanh thật. Ngươi là người của môn phái nào?'), vl4(None, 'Thi Âm Tông.')])
 shot('s67', dai=4.0, **RUNG, nv=HAI_T(tn=TNd(bieucam=[[0.2, dict(surprised=0.4)], [0.8, dict(happy=0.7)]])), may=[cam('tn', goc=20, xa=0.8, fov=28)], thoai=[noi('tnah', 'tn', 0.6, 'Thi Âm Tông? Nghe đồn đệ tử Thi Âm Tông lúc nào cũng mang theo một cỗ quan tài — quan tài của ngươi đâu?')])
 shot('s68', dai=4.0, **RUNG, hu=[dict(loai='loe-diem', vi=[TN_V[0] - 0.35, 1.45, TN_V[1] + 0.05], tu=0.8, mau='tim', co=0.06)], nv=HAI_T(tn=TNd(dung(TN_V, -100), tt(TN_V, -100, t0=0.6, handR=[-0.1, 1.45, 0.5], fingR='chi'), bieucam_co=dict(angry=0.6))), may=[cam('tn', goc=-25, xa=0.75, fov=28)],
      thoai=[noi('tnah', 'tn', 0.8, 'Bất kể ngươi có phải Thi Âm Tông hay không — để lại túi trữ vật.')])
@@ -245,7 +245,7 @@ shot('s77', dai=4.0, **RUNG, hu=[dict(loai='vat-bay', ten='ngoc-gian', duong=[[0
      nv=dict(tn=dict(ma=TNAH, hd=[dict(hd='nga', vi=TN_V, huong=-100, day=99)]), vl=VLd(dung(VLr3, 90), tt(VLr3, 90, t0=1.4, handR=[-0.4, 1.3, 0.5], fingR='palm'), di(VLr3, [-9, 4], 2.6, 4.0))), may=[dict(t=0, vi=[-1, 2.2, 5.6], nhin=[-1.4, 1.0, 2], fov=58)])
 TDM = [('su-huynh-thien-dao', [5, 0.6]), ('su-ty-thien-dao', [5.6, 1.6]), ('trung-nien-mat-vang', [4.6, 2.4])]
 shot('s78', dai=4.0, **RUNG, nv=dict(dict(tn=dict(ma=TNAH, hd=[dict(hd='nga', vi=TN_V, huong=-100, day=99)])), **{f't{i}': dict(ma=m, hd=[di([v[0] + 4, v[1]], v, 0, 1.2), dung(v, -100, t0=1.2)], bieucam_co=dict(angry=0.7)) for i, (m, v) in enumerate(TDM)}),
-     may=[cam('t0', goc=-30, xa=1.2, fov=32)], thoai=[noi('tdm1', 't0', 2.0, 'Đuổi!', to=1.1)])
+     may=[cam('t0', goc=-30, xa=1.2, fov=32)], thoai=[noi('tdm1', 't0', 2.0, 'Đuổi theo!', to=1.1)])
 # ĐOẠN M — ĐẰNG HOÁ NGUYÊN (trấn biên thuỳ phía bắc, nắng khô)
 TRAN = dict(boicanh='cho-huyen', gio='sang', bc={})
 KHO = dict(loc='sepia(0.35) saturate(0.8) brightness(1.05)')

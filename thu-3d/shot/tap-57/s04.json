@@ -1,0 +1,325 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "phap-tran",
+   "vi": [
+    0,
+    0.05,
+    -8
+   ],
+   "co": 3.2,
+   "mau": "xam",
+   "tu": -1,
+   "xoay": 0.05
+  }
+ ],
+ "nv": {
+  "g0": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -8.0,
+      1.0
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1,
+      -8
+     ]
+    ]
+   ]
+  },
+  "g1": {
+   "ma": "hoang-y-de-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.5,
+      2.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1,
+      -8
+     ]
+    ]
+   ]
+  },
+  "g2": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.0,
+      4.2
+     ],
+     "huong": 200,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1,
+      -8
+     ]
+    ]
+   ]
+  },
+  "g3": {
+   "ma": "thanh-nien-ao-hoa",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.5,
+      1.0
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1,
+      -8
+     ]
+    ]
+   ]
+  },
+  "g4": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.0,
+      2.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1,
+      -8
+     ]
+    ]
+   ]
+  },
+  "g5": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.5,
+      4.2
+     ],
+     "huong": 200,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1,
+      -8
+     ]
+    ]
+   ]
+  },
+  "g6": {
+   "ma": "dan-lang-2",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      1.0
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1,
+      -8
+     ]
+    ]
+   ]
+  },
+  "g7": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.5,
+      2.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1,
+      -8
+     ]
+    ]
+   ]
+  },
+  "g8": {
+   "ma": "hoang-y-de-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.0,
+      4.2
+     ],
+     "huong": 200,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1,
+      -8
+     ]
+    ]
+   ]
+  },
+  "g9": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.5,
+      1.0
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1,
+      -8
+     ]
+    ]
+   ]
+  },
+  "g10": {
+   "ma": "thanh-nien-ao-hoa",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7.0,
+      2.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1,
+      -8
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -7,
+    2.6,
+    8
+   ],
+   "nhin": [
+    -3,
+    1.2,
+    -2
+   ],
+   "fov": 56,
+   "den": {
+    "vi": [
+     3,
+     2.6,
+     8
+    ],
+    "nhin": [
+     2,
+     1.2,
+     -2
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Từ cả tháng trước, ngoài Quyết Minh cốc đã lục tục kéo tới rất nhiều tu sĩ — hoặc tìm chỗ tốt nhất, nhìn chằm chằm vào lối ra duy nhất của cốc; hoặc lảng vảng ở thị trấn gần đó.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s04"
+}

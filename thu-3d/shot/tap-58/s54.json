@@ -1,0 +1,49 @@
+{
+ "dai": 4.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": false,
+  "cot": -9,
+  "dau": [
+   -9,
+   99
+  ],
+  "ho": -9
+ },
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    100,
+    40
+   ],
+   "nhin": [
+    0,
+    145,
+    -14
+   ],
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.55) saturate(0.6) contrast(1.2)",
+  "rung": [
+   [
+    0.3,
+    4
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "cmt",
+   "text": "Thời gian ba tháng đã hết — thông đạo vực ngoại chiến trường, mở ra.",
+   "to": 1.2,
+   "at": 0.3
+  }
+ ],
+ "ma": "s54"
+}

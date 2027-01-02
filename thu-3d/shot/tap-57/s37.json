@@ -1,0 +1,274 @@
+{
+ "dai": 4.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {},
+ "nv": {
+  "th": {
+   "ma": "tan-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.4,
+      -2.4
+     ],
+     "huong": 60,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tq"
+    ]
+   ],
+   "bieucam_co": {
+    "relaxed": 0.4
+   }
+  },
+  "tq": {
+   "ma": "thuong-quan-van",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.2,
+      -1.8
+     ],
+     "huong": 170,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3
+   }
+  },
+  "n1": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.6,
+      -1.4
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ]
+  },
+  "n2": {
+   "ma": "ly-truong-lao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.8,
+      -2.0
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "rh": {
+   "ma": "tran-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.4,
+      -3.2
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "rn": {
+   "ma": "tran-nghien",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.5,
+      -3.4000000000000004
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "p0": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.4,
+      -3.4
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  },
+  "p1": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.8,
+      -3.4
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  },
+  "p2": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.2,
+      -3.4
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  },
+  "p3": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.6,
+      -3.4
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  },
+  "p4": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.4,
+      -4.0
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  },
+  "p5": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.8,
+      -4.0
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  },
+  "p6": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.2,
+      -4.0
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  },
+  "p7": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.6,
+      -4.0
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "th",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "th",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "tanh",
+   "text": "Sư huynh lão nhân gia đi đón sứ giả Thông Thiên tháp rồi — lát nữa sẽ tới.",
+   "at": 0.3,
+   "nv": "th"
+  }
+ ],
+ "ma": "s37"
+}

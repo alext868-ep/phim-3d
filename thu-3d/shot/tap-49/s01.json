@@ -87,7 +87,7 @@
     -1.3
    ],
    "fov": 42,
-   "t": 3.37
+   "t": 3.33
   },
   {
    "vi": {
@@ -107,7 +107,7 @@
     ]
    },
    "fov": 32,
-   "t": 6.2
+   "t": 6.28
   }
  ],
  "hk": {
@@ -126,7 +126,7 @@
  "thoai": [
   {
    "vai": "dan",
-   "text": "Vương Lâm thành đệ tử Thi Âm Tông. Cậu không biết: thuỷ tổ Dạ Tự Tại đang bị chính thi khôi của mình nuốt dần — và cả cậu lẫn A Ngốc đều là \"lô đỉnh\" trong mắt chúng.",
+   "text": "Vương Lâm thành đệ tử Thi Âm Tông. Cậu không biết: lão tổ Dạ Tự Tại đang bị chính thi khôi của mình nuốt dần — và cả cậu lẫn A Ngốc đều là \"lô đỉnh\" trong mắt chúng.",
    "at": 0.2
   }
  ],

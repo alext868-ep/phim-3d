@@ -1,0 +1,95 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "cuon-gio",
+   "tam": [
+    -1.5,
+    6.9,
+    -1.0
+   ],
+   "r": 2.1,
+   "cao": 2.2,
+   "tu": -1
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "vg",
+   "tu": -1,
+   "mau": "tim"
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    -1.5,
+    6.9,
+    -1.0
+   ],
+   "r": 1.7999999999999998,
+   "cao": 2.0,
+   "n": 160,
+   "mau": "tim2",
+   "tu": -1
+  }
+ ],
+ "nv": {
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.5,
+      -0.6
+     ],
+     "huong": -100,
+     "tay": "buong",
+     "cao": 6.0
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5,
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dh",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28,
+   "den": {
+    "fov": 26
+   }
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.1) brightness(1.05) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Nếu chỉ Nguyên Anh sơ kỳ — Đằng Hoá Nguyên còn dám liều. Nhưng tu vi đối phương lộ ra — là trung kỳ. Lão không thể không cẩn thận.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s43"
+}

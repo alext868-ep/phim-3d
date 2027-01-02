@@ -1,0 +1,202 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "co-phuon",
+   "vi": [
+    -7.4,
+    0,
+    -3.0
+   ],
+   "mau": 14737632,
+   "cao": 3.0,
+   "huong": 180
+  },
+  {
+   "loai": "co-phuon",
+   "vi": [
+    -5.0,
+    0,
+    -2.2
+   ],
+   "mau": 14200896,
+   "cao": 3.0,
+   "huong": 180
+  },
+  {
+   "loai": "co-phuon",
+   "vi": [
+    -3.8,
+    0,
+    -2.6
+   ],
+   "mau": 3170464,
+   "cao": 3.0,
+   "huong": 180
+  },
+  {
+   "loai": "co-phuon",
+   "vi": [
+    5.6,
+    0,
+    -3.0
+   ],
+   "mau": 1315350,
+   "cao": 3.0,
+   "huong": 180
+  },
+  {
+   "loai": "co-phuon",
+   "vi": [
+    3.0,
+    0,
+    -3.2
+   ],
+   "mau": 8001552,
+   "cao": 3.0,
+   "huong": 180
+  }
+ ],
+ "nv": {
+  "th": {
+   "ma": "tan-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.4,
+      -2.4
+     ],
+     "huong": 160,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.4
+   }
+  },
+  "tq": {
+   "ma": "thuong-quan-van",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.2,
+      -1.8
+     ],
+     "huong": 170,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3
+   }
+  },
+  "n1": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.6,
+      -1.4
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ]
+  },
+  "n2": {
+   "ma": "ly-truong-lao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.8,
+      -2.0
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "rh": {
+   "ma": "tran-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.4,
+      -3.2
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "rn": {
+   "ma": "tran-nghien",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.5,
+      -3.4000000000000004
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -8,
+    1.7,
+    1.6
+   ],
+   "nhin": [
+    -6.6,
+    1.4,
+    -2.6
+   ],
+   "fov": 44,
+   "den": {
+    "vi": [
+     -3.6,
+     1.7,
+     1.6
+    ],
+    "nhin": [
+     -4.2,
+     1.4,
+     -2.4
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "chu": [
+  {
+   "text": "Tân Hải — lão tổ Phiêu Miểu Tông",
+   "kieu": "goc",
+   "tu": 3.6,
+   "den": 5.8
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Lúc này — tám đại phái chính ma, trừ Tịch Diệt Tông vì Nguyên Anh toạ hoá, không có lệnh bài nên không dự — bảy phái còn lại, lão tổ đều đã tới.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s22"
+}

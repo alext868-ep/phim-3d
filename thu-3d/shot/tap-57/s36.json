@@ -1,0 +1,274 @@
+{
+ "dai": 4.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {},
+ "nv": {
+  "th": {
+   "ma": "tan-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.4,
+      -2.4
+     ],
+     "huong": 160,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.4
+   }
+  },
+  "tq": {
+   "ma": "thuong-quan-van",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.2,
+      -1.8
+     ],
+     "huong": -120,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:th"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  },
+  "n1": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.6,
+      -1.4
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ]
+  },
+  "n2": {
+   "ma": "ly-truong-lao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.8,
+      -2.0
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "rh": {
+   "ma": "tran-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.4,
+      -3.2
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "rn": {
+   "ma": "tran-nghien",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.5,
+      -3.4000000000000004
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "p0": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.4,
+      -3.4
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  },
+  "p1": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.8,
+      -3.4
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  },
+  "p2": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.2,
+      -3.4
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  },
+  "p3": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.6,
+      -3.4
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  },
+  "p4": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.4,
+      -4.0
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  },
+  "p5": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.8,
+      -4.0
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  },
+  "p6": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.2,
+      -4.0
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  },
+  "p7": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.6,
+      -4.0
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tq",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tq",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "tqv",
+   "text": "Tân huynh — không biết sao Hư Mi đạo hữu lại không tới?",
+   "at": 0.4,
+   "nv": "tq"
+  }
+ ],
+ "ma": "s36"
+}

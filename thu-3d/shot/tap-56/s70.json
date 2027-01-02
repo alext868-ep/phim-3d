@@ -1,0 +1,104 @@
+{
+ "dai": 11.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "hao-quang",
+   "nv": "a",
+   "tu": 1.0,
+   "mau": "vang"
+  }
+ ],
+ "nv": {
+  "t": {
+   "ma": "tu-do-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -0.6
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "hon": [
+    0.9,
+    0.85,
+    0.8
+   ],
+   "hon_mo": 0.55
+  },
+  "a": {
+   "ma": "nguyen-anh-tu-do-nam",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      -0.6
+     ],
+     "huong": 0,
+     "cao": 0.9
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      -0.6
+     ],
+     "huong": 0,
+     "cao": 0.9,
+     "t0": 6.0
+    }
+   ],
+   "co": 0.15
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.3,
+    3.0
+   ],
+   "nhin": [
+    0,
+    1.0,
+    -0.6
+   ],
+   "fov": 44
+  },
+  {
+   "t": 6.0,
+   "vi": [
+    0,
+    2.0,
+    5.5
+   ],
+   "nhin": [
+    0,
+    1.8,
+    -0.6
+   ],
+   "fov": 54
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.3,
+  "fade_ra": 0.3,
+  "loc": "sepia(0.5) hue-rotate(-60deg) saturate(1.3) brightness(0.75) contrast(1.15)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Nhưng Tư Đồ Nam bảo: Anh biến — là quá trình nguyên anh biến dị. Trong quá trình ấy, nguyên anh càng lúc càng lớn — nhưng nhục thân không đổi. Chỉ khi nguyên anh xuất thể — mới thành như vậy.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s70"
+}

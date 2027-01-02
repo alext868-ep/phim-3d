@@ -1,0 +1,64 @@
+{
+ "ma": "s59b",
+ "dai": 1.6,
+ "boicanh": "man-hoang",
+ "gio": "chang-vang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "co-phuon",
+   "vi": [
+    -4,
+    0,
+    -6
+   ],
+   "mau": 5904400,
+   "cao": 3.0,
+   "huong": 90
+  },
+  {
+   "loai": "co-phuon",
+   "vi": [
+    0,
+    0,
+    -6
+   ],
+   "mau": 5904400,
+   "cao": 3.0,
+   "huong": 90
+  },
+  {
+   "loai": "co-phuon",
+   "vi": [
+    4,
+    0,
+    -6
+   ],
+   "mau": 5904400,
+   "cao": 3.0,
+   "huong": 90
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.6,
+    6
+   ],
+   "nhin": [
+    0,
+    2.6,
+    -6
+   ],
+   "fov": 54
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.3,
+  "fade_ra": 0.3,
+  "loc": "sepia(0.55) saturate(1.2) brightness(1.05) blur(0.6px)"
+ }
+}

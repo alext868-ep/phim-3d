@@ -1,0 +1,107 @@
+{
+ "dai": 4.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "phap-tran",
+   "vi": [
+    0,
+    0.05,
+    -8
+   ],
+   "co": 3.2,
+   "mau": "lam2",
+   "tu": -1,
+   "xoay": 0.4
+  },
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    0,
+    -8
+   ],
+   "r": 2.6,
+   "tu": -0.7,
+   "mau": 14741759
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    1.2,
+    -8
+   ],
+   "tu": -0.6,
+   "mau": "lam2",
+   "co": 0.35
+  }
+ ],
+ "nv": {
+  "v": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -7.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      0,
+      -7.6
+     ],
+     "den": [
+      0.6,
+      -5.6
+     ],
+     "t0": 1.2,
+     "t1": 4.0
+    }
+   ],
+   "mau": [
+    0.92,
+    0.9,
+    0.9
+   ],
+   "bieucam_co": {
+    "sad": 0.7,
+    "surprised": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.7,
+    -2.4
+   ],
+   "nhin": [
+    0,
+    1.2,
+    -7
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.1) brightness(1.05) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Người ấy — căn bản không phải Vương Lâm, mà là một đệ tử Vô Phong Cốc tu vi Trúc Cơ sơ kỳ.",
+   "at": 0.4
+  }
+ ],
+ "ma": "s04"
+}

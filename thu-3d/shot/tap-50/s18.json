@@ -264,7 +264,7 @@
     ]
    },
    "fov": 33,
-   "t": 3.3
+   "t": 1.97
   },
   {
    "vi": [
@@ -291,7 +291,7 @@
     ],
     "fov": 46
    },
-   "t": 5.88
+   "t": 2.13
   },
   {
    "vi": {
@@ -311,13 +311,13 @@
     ]
    },
    "fov": 33,
-   "t": 8.59
+   "t": 2.63
   }
  ],
  "thoai": [
   {
    "vai": "vl4",
-   "text": "Giờ châu lại tự thêm một lá… chuyện này đáng ngẫm. Không vội đi nữa. Ít nhất — phải đợi châu tiến hoá xong, hoặc hiểu được bí ẩn trong đó, rồi hãy đi.",
+   "text": "Giờ châu lại tự thêm một lá… chuyện này đáng ngẫm.",
    "nghi": true,
    "at": 0.3,
    "nv": "vl"

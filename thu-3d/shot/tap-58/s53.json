@@ -1,0 +1,45 @@
+{
+ "dai": 5.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": false,
+  "cot": -9,
+  "dau": [
+   -9,
+   99
+  ],
+  "ho": -9
+ },
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    100,
+    40
+   ],
+   "nhin": [
+    0,
+    145,
+    -14
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.55) saturate(0.6) contrast(1.2)"
+ },
+ "am": {
+  "sfx": [
+   [
+    "trong-nho",
+    1.0,
+    0.5,
+    2.0
+   ]
+  ]
+ },
+ "ma": "s53"
+}

@@ -1,0 +1,131 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {},
+ "nv": {
+  "th": {
+   "ma": "tan-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.4,
+      -2.4
+     ],
+     "huong": 160,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.4
+   }
+  },
+  "tq": {
+   "ma": "thuong-quan-van",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.2,
+      -1.8
+     ],
+     "huong": 170,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3
+   }
+  },
+  "n1": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.6,
+      -1.4
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ]
+  },
+  "n2": {
+   "ma": "ly-truong-lao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.8,
+      -2.0
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "rh": {
+   "ma": "tran-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.4,
+      -3.2
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  },
+  "rn": {
+   "ma": "tran-nghien",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.5,
+      -3.4000000000000004
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -5.9,
+    1.6,
+    -0.8000000000000003
+   ],
+   "nhin": [
+    -6.0,
+    1.45,
+    -3.2
+   ],
+   "fov": 36
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Lúc đệ tử Phiêu Miểu Tông ra, hai người đã để ý hành động của Tân Hải — nhưng đoán không ra. Giờ xem ngọc giản — trong lòng đã rõ.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s53"
+}

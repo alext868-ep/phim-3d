@@ -1,0 +1,56 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.7,
+      0.6
+     ],
+     "huong": 40,
+     "tay": "buong"
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.6,
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.45,
+    "cao": -0.03
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     0.02,
+     0
+    ]
+   },
+   "fov": 26,
+   "den": {
+    "fov": 22
+   }
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.6) contrast(1.25)"
+ },
+ "ma": "s47"
+}

@@ -262,7 +262,7 @@
     ],
     "fov": 40
    },
-   "t": 3.55
+   "t": 2.38
   },
   {
    "vi": {
@@ -309,13 +309,13 @@
     ],
     "fov": 36
    },
-   "t": 10.22
+   "t": 10.26
   }
  ],
  "thoai": [
   {
    "vai": "mn",
-   "text": "Thi khôi của Ngô Vũ thuỷ tổ — là loại chỉ kém phi thiên la sát của Dạ thuỷ tổ. Thi khôi cấp càng cao, càng dễ có vấn đề. Nhưng với tu vi của thuỷ tổ — chắc xử lý dễ như trở bàn tay.",
+   "text": "Thi khôi của Ngô Vũ lão tổ — là loại chỉ kém phi thiên la sát của Dạ lão tổ. Thi khôi cấp càng cao, càng dễ có vấn đề. Nhưng với tu vi của lão tổ — chắc xử lý dễ như trở bàn tay.",
    "at": 0.3,
    "nv": "mn"
   }

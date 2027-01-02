@@ -1,0 +1,96 @@
+{
+ "dai": 8.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "nv": {
+  "ld": {
+   "ma": "lam-dich-su-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      1.8
+     ],
+     "huong": 180,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      1.8
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       0.0,
+       1.5,
+       0.2
+      ],
+      "fingR": "cam"
+     },
+     "t0": 0.4
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.6,
+    "relaxed": 0.3
+   },
+   "nhin": [
+    [
+     0,
+     [
+      -1.5,
+      7.0,
+      -1.0
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ld",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ld",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.1) brightness(1.05) contrast(1.05)"
+ },
+ "chu": [
+  {
+   "text": "Thiên Huyễn Biến — pháp bảo Huyễn Thành",
+   "kieu": "goc",
+   "tu": 2.0,
+   "den": 6.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "lds",
+   "text": "Nhóc nhà ai tới địa bàn ta chơi đây? Cầm Thiên Huyễn Biến của Huyễn Thành nước tu chân cấp năm — lai lịch ắt không nhỏ. Pháp bảo thiên huyễn này, ngay ở Huyễn Thành cũng hiếm thấy — nhớ là chia ba cấp, từ Nguyên Anh tới Anh biến; cấp càng cao, thân phận càng tôn quý.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "ld"
+  }
+ ],
+ "ma": "s38"
+}

@@ -42,7 +42,7 @@ TOAN_HANG = dict(t=0, vi=[14.5, 6.5, 0], nhin=[0, 2.4, 0], fov=60)
 
 # ĐOẠN A — MỞ
 shot('s01', dai=3.2, boicanh='ong-sao', gio='dem', bc={}, nv=dict(vl=dict(ma='vuong-lam-27t-truc-co', hd=[bay([[0, 0, -0.9, 0], [9, 0, -0.9, 0]], lech=90)], cam=CHAU_CO)), may=[dict(t=0, vi=[-3, 0.2, 2.2], nhin=[1, -0.2, 0], fov=60)], hk=VA(), chu=[dict(text='Tập trước', kieu='goc', tu=0.2, den=3.0)],
-     thoai=[dan(0.2, 'Nguyên anh Ngô Vũ — thuỷ tổ Thi Âm Tông — mở truyền tống trận, nhờ Vương Lâm tới tông cầu cứu sư huynh Dạ Tự Tại. Vương Lâm cùng A Ngốc bị hút vào ống sao.')])
+     thoai=[dan(0.2, 'Nguyên anh Ngô Vũ — lão tổ Thi Âm Tông — mở truyền tống trận, nhờ Vương Lâm tới tông cầu cứu sư huynh Dạ Tự Tại. Vương Lâm cùng A Ngốc bị hút vào ống sao.')])
 shot('s02', dai=2.6, **HC(), may=[dict(t=0, vi=[0, 2, 10], nhin=[0, 2, 0], fov=40)], hk=dict(loc='brightness(0)'), chu=[dict(text='TIÊN NGHỊCH', phu='Tập 47: Thi Âm Tông', kieu='tieu-de', tu=0.2, den=2.4)], am=dict(sfx=[['trong', 0.2, 0.6], ['chuong', 0.3, 0.3, 2.5]], nhac='im'))
 # ĐOẠN B — THI ÂM TÔNG (DẪN lớn, minh hoạ tranh cổ)
 BD = dict(boicanh='ban-do', gio='sang', bc=dict(diem=[['Thiên Đạo Môn', 0.55, 0.42, 1.2], ['Huyền Đạo Tông', 0.35, 0.55, 1], ['Hằng Nhạc', 0.62, 0.62, 1], ['?', 0.14, 0.4, 1.4]], tu=0.8, lau=3))
@@ -57,7 +57,7 @@ shot('s05', dai=6.0, boicanh='phe-tich', gio='dem', bc=dict(han=0.6, quan_tai=di
 shot('s06', dai=7.0, boicanh='man-hoang', gio='chang-vang', bc=dict(ngoai=True), hu=[dict(loai='hao-quang', nv='k', tu=0.6, mau='tim'), dict(loai='suong-den', nv='a', tu=4.6, an=5.6)],
      nv=dict(a=dict(ma=DT, hd=[dung([0, 0], 0, 'sau')]), k=dict(ma='thi-khoi-a-moc', hd=[dung([0.9, -0.6], 0)], co=1.35), **{f'x{i}': dict(ma='dan-lang', hd=[dung([-3 + i * 1.5, 4.5], 180)], bieucam_co=dict(surprised=0.8)) for i in range(5)}),
      may=[dict(t=0, vi=[0, 1.4, 7.5], nhin=[0, 1.6, 0], fov=50)], hk=MH,
-     thoai=[dan(0.3, 'Một công pháp đầy sắc màu kỳ tích: đệ tử Thi Âm Tông ngoài tu vi bản thân, tu vi của thi khôi cũng là trọng điểm. Năm trăm năm trước, một đệ tử Trúc Cơ hậu kỳ — bên cạnh lại có một thi khôi Nguyên Anh! Người ấy cuối cùng mất tích khó hiểu — nhưng sự xuất hiện của hắn khiến cả giới tu chân Triệu quốc chấn động: ai cũng mơ nhập Thi Âm Tông — mà không ai tìm được sơn môn.')])
+     thoai=[dan(0.3, 'Một công pháp đầy sắc màu kỳ tích: đệ tử Thi Âm Tông ngoài tu vi bản thân, tu vi của thi khôi cũng là trọng điểm. Năm trăm năm trước, một đệ tử Trúc Cơ hậu kỳ — bên cạnh lại có một thi khôi Nguyên Anh! Người ấy cuối cùng mất tích khó hiểu — nhưng sự xuất hiện của hắn khiến cả giới tu chân Triệu quốc chấn động; nhất là kẻ tu vi thấp — ai cũng mơ được nhập Thi Âm Tông. Nhưng mặc người ta tìm thế nào — sơn môn ấy như làn khói mây, không ai tìm thấy.')])
 BN = dict(boicanh='hoang-mac', gio='sang-suong', bc={}, dienanh=dict(preset='may-xam'))
 KHI_DAT = [dict(loai='khoi', vi=[(i - 3) * 6, 0.3, -6 - (i % 3) * 5], cao=1.2, n=10, co=0.8, a=0.35, mau=[0.2, 0.12, 0.24]) for i in range(7)]
 shot('s07', dai=6.0, **BN, hu=KHI_DAT, nv={}, may=[dict(t=0, vi=[0, 4, 12], nhin=[0, 1, -10], fov=58, den=dict(vi=[0, 6, 18]))], hk=dict(loc='saturate(0.35) brightness(0.9) hue-rotate(-10deg)'), chu=[dict(text='Cửu địa chi khí', kieu='goc', tu=2.4, den=5.6)],
@@ -65,7 +65,7 @@ shot('s07', dai=6.0, **BN, hu=KHI_DAT, nv={}, may=[dict(t=0, vi=[0, 4, 12], nhin
 CAM = dict(loai='man-sang', vi=[0, 0, -6], r=7, tu=0, vo=1.6, mau=0xb0a0c0)
 shot('s08', dai=7.0, **BN, hu=KHI_DAT + [CAM], nv={f'm{i}': dict(ma=['hac-y-nhan', 'dan-lang', 'hac-y-nhan'][i % 3], hd=[dung([-3 + i * 1.2, 4], 180), di([-3 + i * 1.2, 4], [-4 + i * 1.6, -3 - (i % 2)], 2.0, 4.0), tt([-4 + i * 1.6, -3 - (i % 2)], 180, t0=4.6, spine=[0.45, 0, 0], head=[0.3, 0, 0])]) for i in range(6)},
      may=[dict(t=0, vi=[2, 3, 9], nhin=[0, 1, -2], fov=58)], hk=dict(MH, va=[[1.6, 0.15]]),
-     thoai=[dan(0.3, 'Cấm chế lợi hại thế — ắt có trọng bảo. Nghĩ vậy không ít — mấy cự kiêu ma đạo dẫn đầu, vô số cao thủ ùa tới, loay hoay mãi mới phá được cấm chế, vào tìm. Nhưng điều khiến tất cả sửng sốt — bình nguyên chẳng có gì. Có kẻ tức tối đào cả dưới đất — cuối cùng vẫn không thu được gì. Lần tìm báu ấy thành trò cười bị chính đạo chê bai — dần dần, bình nguyên bị quên lãng.')])
+     thoai=[dan(0.3, 'Cấm chế lợi hại thế — ắt có trọng bảo. Nghĩ vậy không ít — mấy cự kiêu ma đạo dẫn đầu, vô số cao thủ ùa tới, loay hoay mãi mới phá được cấm chế, vào tìm. Nhưng điều khiến tất cả sửng sốt — bình nguyên chẳng có gì. Có kẻ tức tối đào cả dưới đất — cuối cùng vẫn không thu được gì. Lần tìm báu ấy thành một trò cười, bị chính đạo liên minh chê cười. Dần dần — nơi có cấm chế lợi hại mà không có bảo vật ấy, bị mọi người lãng quên.')])
 shot('s09', dai=5.0, **dict(BN, gio='chang-vang'), hu=[dict(loai='vat', ten='mat-nuoc', vi=[0, 0.03, 0], co=14, mau=[0.18, 0.2, 0.16]), dict(loai='hoi-nuoc', vi=[0, 0, 0], r=14, tu=-3)], nv={},
      may=[dict(t=0, vi=[0, 14, 14], nhin=[0, 0, 0], fov=56, den=dict(vi=[0, 0.6, 2], nhin=[0, -2, -1]))], hk=dict(loc='saturate(0.5) brightness(0.85)', fade_ra=0.6), thoai=[dan(0.3, 'Ngay trung tâm bình nguyên có một vùng sương mù bao phủ. Trong sương — là một đầm lầy rộng mênh mông.')])
 shot('s10', dai=6.0, **HD(ra=80), nv={}, may=[dict(t=0, vi=[-8, 1.2, 0], nhin=[20, 1.0, 0], fov=60, den=dict(vi=[-9.5, 1.3, 0]))], hk=dict(fade_vao=0.5),
@@ -93,7 +93,7 @@ shot('s23', dai=4.0, **HC(vong=[[-3, 40]]), nv=TG_QUY(0.6), may=[dict(t=0, vi=[-
 shot('s24', dai=4.0, **HC(vong=[[-3, 40], [0.3, 43]]), nv=TG_QUY(-3), may=[dict(t=0, vi=[0, 9, 4], nhin=[0, 0, 0], fov=56)], hk=dict(va=[[0.3, 0.2]]), chu=[dict(text='43', kieu='goc', tu=0.4, den=3.8)])
 HC43 = HC(vong=[[-3, 43]])
 shot('s25', dai=6.0, **HC43, nv=TG_QUY(0.4, True), may=[dict(t=0, vi=[BE[1][0] * 0.6, 5.8, BE[1][2] * 0.6 + 1.6], nhin=[BE[1][0], 5.0, BE[1][2]], fov=44)],
-     thoai=[dan(0.6, 'Trận này mà sáng bốn mươi vòng — nghĩa là người tới có địa vị cao trong Thi Âm Tông. Quá bốn mươi vòng — ngoài địa vị cao, còn nghĩa là người tới là thuỷ tổ Nguyên Anh.')])
+     thoai=[dan(0.6, 'Trận này mà sáng bốn mươi vòng — nghĩa là người tới có địa vị cao trong Thi Âm Tông. Quá bốn mươi vòng — ngoài địa vị cao, còn nghĩa là người tới là lão tổ Nguyên Anh.')])
 # ĐOẠN D — TỚI
 HAN = lambda tu=0.8: [dict(loai='hat-linh', tam=[-0.4, 1.0, -0.2], r=1.4, cao=1.4, n=60, mau='lam2', tu=tu), dict(loai='suong', vi=[0, 0.5, 0], tu=tu)]
 TG_S = lambda: TG_QUY(-3, True)
@@ -132,7 +132,7 @@ shot('s38', dai=3.0, **HD(), nv=HANG2(vl=VLd(dung([0.6, 0.35], 80), khong_chop=T
 shot('s39', dai=5.0, **HD(), nv=HANG2(tdd=TDDd(dung([2.6, 0], -100), bieucam=[[0.3, dict(surprised=0.7)], [3.0, dict(happy=0.3)]])), may=[cam('tdd', goc=-25, xa=0.75, fov=28)],
      thoai=[dan(0.3, 'Quan tài đựng thi khôi vốn chặn được thần thức — vậy mà đối phương nhìn một cái đã ra tu vi. Rõ ràng không phải Trúc Cơ thường — có khi đã Trúc Cơ hậu kỳ.'), noi('tdd', 'tdd', None, 'Tiền bối — kẻ sau lưng ngài…… là thi khôi của ngài?')])
 shot('s40', dai=5.0, **HD(), nv=HANG2(tdd=TDDd(dung([2.6, 0], -100), nhin=[[0, 'nv:qn']], bieucam_co=dict(surprised=0.5, happy=0.4))), may=[dict(t=0, vi=[3.6, 1.7, 1.1], nhin=[0, 1.4, 0], fov=46)], chu=[dict(text='Phi thiên la sát', kieu='goc', tu=2.6, den=4.6)],
-     thoai=[noi('tdd', 'tdd', 0.3, 'Tiền bối — thi khôi này linh tính dồi dào thế — ngài tế luyện thế nào vậy? Thi khôi có linh tính thế này — chỉ có phi thiên la sát của Dạ thuỷ tổ mới có.')])
+     thoai=[noi('tdd', 'tdd', 0.3, 'Tiền bối — thi khôi này linh tính dồi dào thế — ngài tế luyện thế nào vậy? Thi khôi có linh tính thế này — chỉ có phi thiên la sát của Dạ lão tổ mới có.')])
 shot('s41', dai=3.6, **HD(), nv=HANG2(qn=QNd(dung([-0.6, -0.2], 80), bieucam=[[0.4, dict(angry=1, aa=0.8)]], nhin=[[0, 'nv:tdd']])), may=[cam('qn', goc=-20, xa=0.75, fov=28)], thoai=[qn(0.5, 'Oa! Oa… ka!', to=1.2)])
 shot('s42', dai=3.0, **HD(), nv=HANG2(tdd=TDDd(dict(hd='bi-day', vi=[2.6, 0], huong=-100, den=[2.9, 0], bay=0.3), dung([2.9, 0], -100, t0=0.5), bieucam_co=dict(surprised=1))), may=[cam('tdd', goc=-30, xa=0.8, fov=28)],
      thoai=[noi('tdd', 'tdd', 0.4, 'Tiền bối — thi khôi của ngài đã tiến hoá tới mức nói được rồi ư?', to=1.1)])
@@ -152,33 +152,33 @@ shot('s47', dai=3.6, **H5(), hu=[dict(loai='than-thuc', vi=[VL5[0], 1.3, VL5[1]]
      may=[cam('mn', goc=-40, xa=0.75, fov=28)], hk=dict(va=[[0.4, 0.08]]))
 HAI5 = lambda **k: dict(dict(mn=MNd(nhin=[[0, 'nv:vl']]), vl=VLd(dung(VL5, 60)), qn=QNd(dung(QN5, 60))), **k)
 shot('s48', dai=4.0, **H5(), nv=HAI5(tdd=TDDd(dung(TDD5, 60, 'chap'), tt(TDD5, 60, t0=0.2, spine=[0.3, 0, 0], handR=[-0.05, 1.15, 0.3], handL=[0.05, 1.15, 0.3], fingR='om', fingL='om'))), may=[cam('tdd', goc=-40, xa=1.0, fov=30)],
-     thoai=[noi('tdd', 'tdd', 0.3, 'Trưởng lão — vị tiền bối này vừa ra từ truyền tống trận, mở bốn mươi ba vòng sáng — muốn gặp Dạ thuỷ tổ.')])
+     thoai=[noi('tdd', 'tdd', 0.3, 'Trưởng lão — vị tiền bối này vừa ra từ truyền tống trận, mở bốn mươi ba vòng sáng — muốn gặp Dạ lão tổ.')])
 shot('s49', dai=4.0, **H5(), nv=HAI5(mn=MNd(nhin=[[0, 'nv:vl']], bieucam=[[0.3, dict(surprised=0.4, angry=0.4)]]), tdd=TDDd(dung(TDD5, 60))), may=[cam('mn', goc=-35, xa=0.75, fov=28)],
      thoai=[noi('mn', 'mn', 0.3, 'Vị đạo hữu này — ai mở trận pháp Thi Âm Tông ta cho ngươi?'), vl4(None, 'Ngô Vũ!', to=1.0)])
 MN_DUNG = dung(CG, -90, cao=CGC)
 shot('s50', dai=4.6, **H5(), nv=HAI5(mn=MNd(dict(hd='toa-thien', vi=CG, huong=-90, cao=CGC), dict(MN_DUNG, t0=0.4), khong_chop=True, bieucam_co=dict(surprised=0.9)), tdd=TDDd(dung(TDD5, 60))), may=[cam('mn', bo='nguc', goc=-35, xa=1.4, fov=32)],
-     thoai=[noi('mn', 'mn', 0.6, 'Ngô Vũ thuỷ tổ — người đã mất tích mấy trăm năm? Ngài ấy…… ngươi là gì của ngài?', to=1.05), vl4(None, 'Đệ tử.')])
+     thoai=[noi('mn', 'mn', 0.6, 'Ngô Vũ lão tổ — người đã mất tích mấy trăm năm? Ngài ấy…… ngươi là gì của ngài?', to=1.05), vl4(None, 'Đệ tử.')])
 MNs = lambda **k: MNd(MN_DUNG, **k)
 shot('s51', dai=5.0, **H5(), nv=HAI5(mn=MNs(bieucam=[[0, dict(surprised=0.6)], [2.6, dict(happy=0.8)]]), tdd=TDDd(dung(TDD5, 60))), may=[cam('mn', goc=-30, xa=0.75, fov=28)], chu=[dict(text='Mộc Nhũng — chấp sự trưởng lão', kieu='goc', tu=3.0, den=4.8)],
      thoai=[dan(0.3, 'Ngô Vũ — vai vế trong Thi Âm Tông Triệu quốc cực cao. Nếu lời đối phương là thật — lão tuyệt đối không được đắc tội.'), noi('mn', 'mn', None, 'Hoá ra là sư thúc về tông! Vãn bối Mộc Nhũng — không biết sư thúc cao danh quý tánh?')])
 shot('s52', dai=3.6, **H5(), nv=HAI5(mn=MNs(), vl=VLd(dung(VL5, 60), bieucam_co=dict(happy=0.3))), may=[cam(bo='nguc', goc=-35, xa=1.4, fov=32)], thoai=[vl4(0.3, 'Tại hạ Vương Lâm. Cái xưng hô sư thúc gì đó — không dám nhận.')])
 shot('s53', dai=4.0, **H5(), nv=HAI5(mn=MNs(bieucam=[[0, dict(happy=0.7)], [1.0, dict(angry=0.6)]], nhin=[[0.8, 'nv:tdd']]), tdd=TDDd(dung(TDD5, 60), dung(TDD5, -120, t0=2.2, tu_huong=60, xoay=0.4), di(TDD5, [-9, 4], 2.6, 4.0), bieucam=[[2.2, dict(sad=0.5, angry=0.3)]])),
-     may=[dict(t=0, vi=[-4.5, 2.8, 4.5], nhin=[0, 2.2, 0], fov=58)], thoai=[noi('mn', 'mn', 0.6, 'Không có việc của ngươi nữa — về đi! Vương sư thúc để ta đưa tới chỗ Dạ thuỷ tổ.'), noi('tdd', 'tdd', None, 'Vâng… vâng… (lẩm bẩm) người ta mới nói được có mấy câu……', to=0.6)])
+     may=[dict(t=0, vi=[-4.5, 2.8, 4.5], nhin=[0, 2.2, 0], fov=58)], thoai=[noi('mn', 'mn', 0.6, 'Không có việc của ngươi nữa — về đi! Vương sư thúc để ta đưa tới chỗ Dạ lão tổ.'), noi('tdd', 'tdd', None, 'Vâng… vâng… (lẩm bẩm) người ta mới nói được có mấy câu……', to=0.6)])
 VLc = [CG[0] - 1.0, CG[1] + 0.2]
 HAI_COT = lambda **k: dict(dict(mn=MNs(nhin=[[0, 'nv:vl']]), vl=VLd(dung(VLc, 80, cao=CGC)), qn=QNd(dung(QN5, 60))), **k)
 shot('s54', dai=5.0, **H5(), nv=dict(mn=MNs(nhin=[[0, 'nv:vl']], bieucam_co=dict(happy=0.6)), vl=VLd(dung(VL5, 60), bay([[0.6, VL5[0], 0, VL5[1]], [1.6, VLc[0], CGC, VLc[1]]], t0=0.6, lech=90), dung(VLc, 80, cao=CGC, t0=1.6)), qn=QNd(dung(QN5, 60))),
-     may=[dict(t=0, vi=[CG[0] - 2.6, CGC + 1.8, CG[1] + 2.4], nhin=[CG[0] - 0.5, CGC + 1.1, CG[1]], fov=48)], thoai=[noi('mn', 'mn', 2.0, 'Vương huynh — không biết sao lần này thuỷ tổ không cùng về?')])
+     may=[dict(t=0, vi=[CG[0] - 2.6, CGC + 1.8, CG[1] + 2.4], nhin=[CG[0] - 0.5, CGC + 1.1, CG[1]], fov=48)], thoai=[noi('mn', 'mn', 2.0, 'Vương huynh — không biết sao lần này lão tổ không cùng về?')])
 shot('s55', dai=4.0, **H5(), nv=HAI_COT(vl=VLd(dung(VLc, 80, cao=CGC), khong_chop=True, bieucam_co=dict(relaxed=0.3))), may=[cam(goc=-30, xa=0.75, fov=28)], thoai=[vl4(0.3, 'Lão nhân gia — thi khôi có chút vấn đề, đang gấp xử lý.')])
 shot('s56', dai=5.0, **H5(), nv=HAI_COT(mn=MNs(nhin=[[0, 'nv:vl']], bieucam_co=dict(happy=0.4))), may=[cam('mn', goc=-35, xa=0.8, fov=28)],
-     thoai=[noi('mn', 'mn', 0.3, 'Thi khôi của Ngô Vũ thuỷ tổ — là loại chỉ kém phi thiên la sát của Dạ thuỷ tổ. Thi khôi cấp càng cao, càng dễ có vấn đề. Nhưng với tu vi của thuỷ tổ — chắc xử lý dễ như trở bàn tay.')])
+     thoai=[noi('mn', 'mn', 0.3, 'Thi khôi của Ngô Vũ lão tổ — là loại chỉ kém phi thiên la sát của Dạ lão tổ. Thi khôi cấp càng cao, càng dễ có vấn đề. Nhưng với tu vi của lão tổ — chắc xử lý dễ như trở bàn tay.')])
 NG = [['ngoc-gian', 'rightHand', dict(pos=[0, 0.03, 0.03], den=2.6)]]
 shot('s57', dai=4.6, **H5(), hu=[dict(loai='vat-bay', ten='ngoc-gian', duong=[[2.6, CG[0] - 0.2, CGC + 1.4, CG[1] + 0.3], [3.4, CG[0] + 3, CGC + 2, CG[1] - 6]], co=1.0), dict(loai='loe-diem', vi=[CG[0] - 0.2, CGC + 1.4, CG[1] + 0.3], tu=2.2, mau='lam2', co=0.08)],
      nv=HAI_COT(mn=dict(MNs(), hd=[MN_DUNG, tt(CG, -90, t0=0.8, cao=CGC, handR=[-0.1, 1.35, 0.35], fingR='cam'), tt(CG, -90, t0=2.6, cao=CGC, handR=[-0.3, 1.6, 0.5], fingR='palm')], cam=NG)), cham=[[0.4, 3.0, 0.5]], may=[cam('mn', bo='tayP', goc=-35, xa=0.9, fov=32)],
-     thoai=[noi('mn', 'mn', 0.2, 'Vương huynh chờ chút — ta liên lạc Dạ thuỷ tổ ngay.')])
+     thoai=[noi('mn', 'mn', 0.2, 'Vương huynh chờ chút — ta liên lạc Dạ lão tổ ngay.')])
 shot('s58', dai=4.6, **H5(), nv=HAI_COT(vl=VLd(dung(VLc, 80, cao=CGC), nhin=[[0.2, [CG[0] + 4.5 * math.cos(0.5), 3.7, CG[1] + 4.5 * math.sin(0.5)]]], bieucam_co=dict(surprised=0.3))), may=[cam(goc=-50, xa=0.8, fov=30)],
      thoai=[vl4(0.6, 'Mộc huynh — khí tức cầu lửa lam này toả ra âm mà có dương — không phải vật thường.')])
 shot('s59', dai=6.0, **H5(), nv=HAI_COT(mn=MNs(nhin=[[0, 'nv:vl']], bieucam_co=dict(happy=0.7))), may=[cam('mn', bo='nguc', goc=-30, xa=1.3, fov=32)], chu=[dict(text='Lam viêm ma hoả', kieu='goc', tu=1.0, den=4.6)],
-     thoai=[noi('mn', 'mn', 0.3, 'Vương huynh — lam viêm ma hoả này do kim đan của mấy cao thủ Kết Đan chính đạo liên minh mấy trăm năm trước hoá thành; sau được Dạ Tự Tại thuỷ tổ tế luyện — thành một bảo vật nữa của Thi Âm Tông ta. Với việc tu luyện của bọn ta — lợi ích rất nhiều; nhất là thi khôi, càng có lợi lớn.')])
+     thoai=[noi('mn', 'mn', 0.3, 'Vương huynh — lam viêm ma hoả này do kim đan của mấy cao thủ Kết Đan chính đạo liên minh mấy trăm năm trước hoá thành; sau được Dạ Tự Tại lão tổ tế luyện — thành một bảo vật nữa của Thi Âm Tông ta. Với việc tu luyện của bọn ta — lợi ích rất nhiều; nhất là thi khôi, càng có lợi lớn.')])
 TAY = [VLc[0] + 0.3, CGC + 1.2, VLc[1] + 0.2]
 CAU4 = [CG[0] + 4.5 * math.cos(0.5), 3.7, CG[1] + 4.5 * math.sin(0.5)]
 shot('s60', dai=5.0, **H5(), hu=[dict(loai='phun-khi', tu_vi=CAU4, den_vi=TAY, tu=0.4, den=1.8, mau=[0.4, 0.65, 1.0], day=0.03), dict(loai='hat-linh', tam=TAY, r=0.12, cao=0.15, n=30, mau='lam', tu=1.4, den=2.6), dict(loai='qua-cau', vi=TAY, mau=[0.55, 0.8, 1.0], r=0.04, tu=2.8), dict(loai='suong', vi=TAY, tu=2.6)],

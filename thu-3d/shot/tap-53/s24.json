@@ -257,5 +257,13 @@
    "fov": 26
   }
  ],
+ "thoai": [
+  {
+   "vai": "tdtk",
+   "text": "Bất kể có phải hay không — lấy được trước đã.",
+   "at": 3.6,
+   "nv": "t0"
+  }
+ ],
  "ma": "s24"
 }

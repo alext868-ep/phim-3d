@@ -228,7 +228,7 @@
     ],
     "fov": 42
    },
-   "t": 3.88
+   "t": 1.88
   },
   {
    "vi": {
@@ -248,7 +248,7 @@
     ]
    },
    "fov": 40,
-   "t": 7.47
+   "t": 3.88
   },
   {
    "vi": {
@@ -268,7 +268,7 @@
     ]
    },
    "fov": 33,
-   "t": 12.38
+   "t": 6.01
   },
   {
    "vi": [
@@ -295,7 +295,7 @@
     ],
     "fov": 50
    },
-   "t": 14.93
+   "t": 7.47
   },
   {
    "vi": [
@@ -322,7 +322,7 @@
     ],
     "fov": 42
    },
-   "t": 19.47
+   "t": 9.55
   },
   {
    "vi": {
@@ -342,13 +342,13 @@
     ]
    },
    "fov": 33,
-   "t": 21.8
+   "t": 12.38
   }
  ],
  "thoai": [
   {
    "vai": "vl4",
-   "text": "Muốn tăng uy lực phi kiếm — vỏ kiếm nhất định phải tế luyện lại. Ta không có kim đan — nhưng có hàn đan tu được từ Hoàng Tuyền Thăng Khiếu Quyết. Linh lực âm hàn trong người giờ đều lấy hàn đan làm chủ. Tư Đồ từng dặn: hàn đan kém kim đan rất xa — không tới bất đắc dĩ, đừng để nó rời thân; lâu một chút là tan mất. Nhưng giờ tu vi đã tới đỉnh Trúc Cơ sơ kỳ — luyện hẳn dễ hơn lần trước.",
+   "text": "Muốn tăng uy lực phi kiếm — vỏ kiếm nhất định phải tế luyện lại. Ta không có kim đan — nhưng có hàn đan tu được từ Hoàng Tuyền Thăng Khiếu Quyết. Linh lực âm hàn trong người giờ đều lấy hàn đan làm chủ.",
    "nghi": true,
    "at": 0.3,
    "nv": "vl"

@@ -249,7 +249,7 @@
     ]
    },
    "fov": 33,
-   "t": 4.17
+   "t": 2.72
   },
   {
    "vi": [
@@ -276,7 +276,7 @@
     ],
     "fov": 50
    },
-   "t": 7.84
+   "t": 5.59
   },
   {
    "vi": {
@@ -296,7 +296,7 @@
     ]
    },
    "fov": 33,
-   "t": 11.51
+   "t": 8.34
   },
   {
    "vi": [
@@ -323,7 +323,7 @@
     ],
     "fov": 44
    },
-   "t": 15.05
+   "t": 11.55
   },
   {
    "vi": [
@@ -350,7 +350,7 @@
     ],
     "fov": 46
    },
-   "t": 18.93
+   "t": 13.8
   },
   {
    "vi": {
@@ -370,13 +370,13 @@
     ]
    },
    "fov": 33,
-   "t": 22.18
+   "t": 16.38
   }
  ],
  "thoai": [
   {
    "vai": "vl4",
-   "text": "Trương Hổ từng nói — kiếm và vỏ là sư phụ y tìm được trong một cổ động; ngoài sư phụ y ra — chưa tới Kết Đan thì không luyện hoá được. Lời ấy thật giả lẫn lộn: không phải không luyện được — mà dưới Kết Đan thì tốn quá lâu, hao linh lực quá lớn; nếu Kết Đan thành — nhờ đan hoả, có thể rút ngắn rất nhiều. Tiếc là huyết luyện chỉ dùng được cho một vật — không thì làm luôn cho vỏ kiếm, mọi chuyện đơn giản hơn nhiều.",
+   "text": "Trương Hổ từng nói — kiếm và vỏ là sư phụ y tìm được trong một cổ động; ngoài sư phụ y ra — chưa tới Kết Đan thì không luyện hoá được. Lời ấy thật giả lẫn lộn: không phải không luyện được — mà dưới Kết Đan thì tốn quá lâu, hao linh lực quá lớn; nếu Kết Đan thành — nhờ đan hoả, có thể rút ngắn rất nhiều.",
    "nghi": true,
    "at": 0.3,
    "nv": "vl"

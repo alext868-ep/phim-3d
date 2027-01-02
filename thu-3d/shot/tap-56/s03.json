@@ -1,0 +1,194 @@
+{
+ "dai": 11.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "hao-quang",
+   "nv": "vl",
+   "tu": 0,
+   "mau": "lam"
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    0.0,
+    1.15,
+    0.4
+   ],
+   "co": 0.7,
+   "tu": 0.8,
+   "mau": [
+    0.9,
+    0.8,
+    0.5
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    0.12,
+    1.15,
+    0.4
+   ],
+   "co": 0.7,
+   "tu": 1.8,
+   "mau": [
+    0.9,
+    0.8,
+    0.5
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    0.24,
+    1.15,
+    0.4
+   ],
+   "co": 0.7,
+   "tu": 2.8,
+   "mau": [
+    0.9,
+    0.8,
+    0.5
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    0.36000000000000004,
+    1.15,
+    0.4
+   ],
+   "co": 0.7,
+   "tu": 3.8,
+   "mau": [
+    0.9,
+    0.8,
+    0.5
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    0.4799999999999999,
+    1.15,
+    0.4
+   ],
+   "co": 0.7,
+   "tu": 4.8,
+   "mau": [
+    0.9,
+    0.8,
+    0.5
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    0.6000000000000001,
+    1.15,
+    0.4
+   ],
+   "co": 0.7,
+   "tu": 5.8,
+   "mau": [
+    0.15,
+    0.12,
+    0.15
+   ]
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.72,
+    1.15,
+    0.4
+   ],
+   "tu": 7.0,
+   "mau": "trang",
+   "co": 0.03
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.25,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {}
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.9,
+    "cao": 0.05
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "chu": [
+  {
+   "text": "?",
+   "kieu": "goc",
+   "tu": 7.0,
+   "den": 10.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Lệnh bài — tổng cộng bảy khối. Đã qua tay Vương Lâm: hai khối từ tay Lý Sơn, rồi Huyền Đạo Tông, Phiêu Miểu Tông, Hợp Hoan Tông mỗi phái một — cộng lại năm. Trừ khối Thi Âm Tông mang đi — còn lại một khối cuối.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s03"
+}

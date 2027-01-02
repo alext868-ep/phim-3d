@@ -1,0 +1,279 @@
+{
+ "dai": 7.0,
+ "boicanh": "cho-huyen",
+ "gio": "trua",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "linh-thach",
+   "vi": [
+    -2.6,
+    0.9,
+    -3.2
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "vat",
+   "ten": "binh-su",
+   "vi": [
+    -2.2,
+    0.9,
+    -3.2
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "vat",
+   "ten": "hop-dan",
+   "vi": [
+    -1.8,
+    0.9,
+    -3.2
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "vat",
+   "ten": "kiem-bac",
+   "vi": [
+    1.6,
+    0.9,
+    -3.2
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "vat",
+   "ten": "ngoc-phu",
+   "vi": [
+    2.0,
+    0.9,
+    -3.2
+   ],
+   "co": 1.2
+  }
+ ],
+ "nv": {
+  "p0": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -4.0,
+      -2.0
+     ],
+     "den": [
+      -3.0,
+      -1.2
+     ],
+     "t0": 0,
+     "t1": 7
+    }
+   ]
+  },
+  "p1": {
+   "ma": "hoang-y-de-tu",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -1.8,
+      -2.0
+     ],
+     "den": [
+      -0.8,
+      -1.2
+     ],
+     "t0": 0,
+     "t1": 7
+    }
+   ]
+  },
+  "p2": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      0.4,
+      -2.0
+     ],
+     "den": [
+      1.4,
+      -1.2
+     ],
+     "t0": 0,
+     "t1": 7
+    }
+   ]
+  },
+  "p3": {
+   "ma": "thanh-nien-ao-hoa",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      2.6,
+      -2.0
+     ],
+     "den": [
+      3.6,
+      -1.2
+     ],
+     "t0": 0,
+     "t1": 7
+    }
+   ]
+  },
+  "p4": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -4.0,
+      -0.4
+     ],
+     "den": [
+      -3.0,
+      0.4
+     ],
+     "t0": 0,
+     "t1": 7
+    }
+   ]
+  },
+  "p5": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -1.8,
+      -0.4
+     ],
+     "den": [
+      -0.8,
+      0.4
+     ],
+     "t0": 0,
+     "t1": 7
+    }
+   ]
+  },
+  "p6": {
+   "ma": "dan-lang-2",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      0.4,
+      -0.4
+     ],
+     "den": [
+      1.4,
+      0.4
+     ],
+     "t0": 0,
+     "t1": 7
+    }
+   ]
+  },
+  "p7": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      2.6,
+      -0.4
+     ],
+     "den": [
+      3.6,
+      0.4
+     ],
+     "t0": 0,
+     "t1": 7
+    }
+   ]
+  },
+  "p8": {
+   "ma": "hoang-y-de-tu",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -4.0,
+      1.2
+     ],
+     "den": [
+      -3.0,
+      2.0
+     ],
+     "t0": 0,
+     "t1": 7
+    }
+   ]
+  },
+  "p9": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -1.8,
+      1.2
+     ],
+     "den": [
+      -0.8,
+      2.0
+     ],
+     "t0": 0,
+     "t1": 7
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4,
+    2.2,
+    5
+   ],
+   "nhin": [
+    -1,
+    1.2,
+    -1.5
+   ],
+   "fov": 56,
+   "den": {
+    "vi": [
+     2,
+     2.2,
+     5
+    ],
+    "nhin": [
+     1,
+     1.2,
+     -1.5
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Trong nghìn dặm quanh Quyết Minh cốc — nhờ thịnh sự trăm năm một lần — mọc lên một thị trấn lớn. Vực ngoại mở là tụ gần hết tu sĩ Triệu quốc — nên cứ trăm năm, thị trấn ấy thành nơi giao dịch lớn nhất của Triệu quốc. Nhiều vật liệu, pháp bảo ngày thường hiếm thấy — lần lượt xuất hiện.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s06"
+}

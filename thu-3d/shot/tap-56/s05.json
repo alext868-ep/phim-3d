@@ -1,0 +1,187 @@
+{
+ "dai": 11.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0.08000000000000002,
+    0.62,
+    0.55
+   ],
+   "r": 0.012,
+   "mau": [
+    0.35,
+    1.0,
+    0.55
+   ]
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.08000000000000002,
+    0.62,
+    0.55
+   ],
+   "mau": "luc",
+   "co": 0.05
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0.2,
+    0.62,
+    0.55
+   ],
+   "r": 0.012,
+   "mau": [
+    0.15,
+    0.7,
+    0.38
+   ]
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.2,
+    0.62,
+    0.55
+   ],
+   "mau": "luc",
+   "co": 0.05
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0.32,
+    0.62,
+    0.55
+   ],
+   "r": 0.012,
+   "mau": [
+    0.15,
+    0.7,
+    0.38
+   ]
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.32,
+    0.62,
+    0.55
+   ],
+   "mau": "luc",
+   "co": 0.05
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.25,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {}
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.25,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {
+      "handR": [
+       0.2,
+       0.95,
+       0.5
+      ],
+      "fingR": "palm"
+     },
+     "t0": 0.3
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.2,
+    0.7,
+    1.15
+   ],
+   "nhin": [
+    0.2,
+    0.62,
+    0.55
+   ],
+   "fov": 30
+  },
+  {
+   "t": 6.0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "chu": [
+  {
+   "text": "1 đơn · 2 hai-trong-một",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 5.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Cậu nghĩ ngay tới việc chuẩn bị cho trận lớn hai tháng sau. Trước hết là hạt gạo xanh: bù lại hạt đã dùng — có ba hạt. Chỉ một hạt là đơn; hai hạt kia đều là pháp bảo hai-trong-một siêu mạnh.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s05"
+}

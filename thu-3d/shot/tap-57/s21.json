@@ -1,0 +1,413 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {},
+ "nv": {
+  "t0": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.0,
+      4.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t1": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.6,
+      5.0
+     ],
+     "huong": 240,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -0.6,
+      5.0
+     ],
+     "huong": 240,
+     "p": {
+      "head": [
+       0,
+       0.3,
+       0
+      ]
+     },
+     "t0": 0.6
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -0.6,
+      5.0
+     ],
+     "huong": 240,
+     "p": {
+      "head": [
+       0,
+       -0.3,
+       0
+      ]
+     },
+     "t0": 1.0
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -0.6,
+      5.0
+     ],
+     "huong": 240,
+     "tay": "buong",
+     "t0": 1.4
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.4
+   }
+  },
+  "t2": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.8,
+      4.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t3": {
+   "ma": "thanh-nien-ao-hoa",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.2,
+      4.5
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t4": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.4,
+      4.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t5": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      4.5
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t6": {
+   "ma": "dan-lang-2",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.6,
+      4.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t7": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.0,
+      5.5
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t8": {
+   "ma": "hoang-y-de-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.4,
+      5.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t9": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.8,
+      5.5
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t10": {
+   "ma": "thanh-nien-ao-hoa",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.2,
+      5.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t11": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.4,
+      5.5
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t12": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      5.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t13": {
+   "ma": "dan-lang-2",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.6,
+      5.5
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "t1",
+    "bo": "dau",
+    "goc": 170,
+    "xa": 0.85,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "t1",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "tt1",
+   "text": "Trương huynh — phái của huynh cao nhất mới Kết Đan sơ kỳ. Phiêu Miểu Tông tuỳ tiện phái một vị sư tổ là đủ diệt các huynh rồi. Theo ta — Phiêu Miểu Tông thua lần này, là vì đệ tử ma đạo quá mạnh.",
+   "at": 0.3,
+   "nv": "t1"
+  }
+ ],
+ "ma": "s21"
+}

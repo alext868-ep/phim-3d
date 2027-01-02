@@ -1,0 +1,202 @@
+{
+ "dai": 4.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "phap-tran",
+   "vi": [
+    0,
+    0.05,
+    -8
+   ],
+   "co": 3.2,
+   "mau": "lam2",
+   "tu": -1,
+   "xoay": 0.4
+  },
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    0,
+    -8
+   ],
+   "r": 2.6,
+   "tu": -0.7,
+   "mau": 14741759
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    1.2,
+    -8
+   ],
+   "tu": -0.6,
+   "mau": "lam2",
+   "co": 0.21
+  },
+  {
+   "loai": "cuon-gio",
+   "tam": [
+    4.2,
+    1,
+    -2.2
+   ],
+   "r": 0.8,
+   "cao": 2,
+   "tu": 0.3,
+   "den": 2.2
+  }
+ ],
+ "nv": {
+  "m0": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      -1.8000000000000003
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "m1": {
+   "ma": "trung-nien-mat-lanh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.4,
+      -1.9000000000000001
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "lm": {
+   "ma": "lao-mat-den-vo-phong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.1,
+      -2.8000000000000003
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.2
+   }
+  },
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.2,
+      -2.2
+     ],
+     "huong": -160,
+     "tay": "sau"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      4.2,
+      -2.2
+     ],
+     "huong": -160,
+     "p": {
+      "spine": [
+       0.15,
+       0,
+       0
+      ]
+     },
+     "t0": 0.3
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      4.2,
+      -2.2
+     ],
+     "huong": -160,
+     "tay": "sau",
+     "t0": 2.2
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   },
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.6,
+      "happy": 0.4
+     }
+    ],
+    [
+     2.2,
+     {
+      "surprised": 0.5,
+      "angry": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dh",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.1) brightness(1.05) contrast(1.05)",
+  "va": [
+   [
+    0.3,
+    0.04
+   ]
+  ]
+ },
+ "ma": "s03"
+}

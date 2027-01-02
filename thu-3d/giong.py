@@ -65,6 +65,14 @@ VAI = {
     'lgd': ('vi-VN-NamMinhNeural', '-6%', '-32Hz', '+0%'),  # lão giả đan Vô Phong Cốc, ngạo
     'lp': ('vi-VN-NamMinhNeural', '+0%', '-8Hz', '+0%'),  # Liễu Phong ~30
     'msh': ('vi-VN-NamMinhNeural', '-4%', '-26Hz', '+5%'),  # Mã sư huynh, âm trầm
+    'tanh': ('vi-VN-NamMinhNeural', '-6%', '-24Hz', '+0%'),  # tập 57: Tân Hải lão tổ Phiêu Miểu, trầm giận
+    'tqv': ('vi-VN-NamMinhNeural', '+2%', '-12Hz', '+5%'),  # Thượng Quan Vân: béo, cười cợt
+    'pmd1': ('vi-VN-NamMinhNeural', '+6%', '-2Hz', '+0%'),  # đệ tử Phiêu Miểu quỳ
+    'hmi': ('vi-VN-NamMinhNeural', '-8%', '-18Hz', '+0%'),  # Hư Mi chân nhân: điềm, cười
+    'vps': ('vi-VN-NamMinhNeural', '+10%', '+2Hz', '+5%'),  # tập 58: đệ tử Vô Phong sống sót, run
+    'lmd': ('vi-VN-NamMinhNeural', '-10%', '-30Hz', '+0%'),  # lão mặt đen Vô Phong Cốc, lạnh
+    'vlg': ('vi-VN-NamMinhNeural', '-6%', '-20Hz', '+10%'),  # Vương Lâm giả (Thiên Huyễn Biến): tà, vang
+    'tt1': ('vi-VN-NamMinhNeural', '+0%', '-8Hz', '+0%'), 'tt2': ('vi-VN-NamMinhNeural', '+6%', '+2Hz', '+5%'), 'tt3': ('vi-VN-NamMinhNeural', '+10%', '-4Hz', '+0%'), 'tt4': ('vi-VN-NamMinhNeural', '+4%', '-14Hz', '+0%'), 'tt5': ('vi-VN-NamMinhNeural', '+8%', '+6Hz', '+0%'), 'tt6': ('vi-VN-NamMinhNeural', '+12%', '-6Hz', '+5%'),  # tán tu
     'dhn': ('vi-VN-NamMinhNeural', '-10%', '-38Hz', '+5%'),  # Đằng Hoá Nguyên: lão tổ, trầm, uy, sát khí
     'na': ('vi-VN-NamMinhNeural', '-6%', '-30Hz', '+5%'),  # nguyên anh Đằng Hoá Nguyên: nhỏ, gắt
     'dl': ('vi-VN-NamMinhNeural', '+6%', '-2Hz', '+0%'), 'dga': ('vi-VN-NamMinhNeural', '-8%', '-28Hz', '+0%'), 'css': ('vi-VN-NamMinhNeural', '-10%', '-14Hz', '-5%'), 'ddg': ('vi-VN-NamMinhNeural', '+8%', '-6Hz', '+0%'),  # Đằng Lệ, Đằng Giáp/Ất, chủ sạp sách, đệ tử Đằng gia

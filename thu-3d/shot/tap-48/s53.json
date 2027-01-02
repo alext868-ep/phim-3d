@@ -265,7 +265,7 @@
     ],
     "fov": 42
    },
-   "t": 3.01
+   "t": 3.42
   },
   {
    "vi": {
@@ -285,13 +285,13 @@
     ]
    },
    "fov": 34,
-   "t": 6.05
+   "t": 6.55
   }
  ],
  "thoai": [
   {
    "vai": "ls",
-   "text": "Kiệt kiệt kiệt! Dạ Tự Tại — nhục thân A Ngốc này — không tệ. Rất hợp làm đối tượng đoạt xá cho thần thức thể của ngươi đấy.",
+   "text": "Dạ Tự Tại — nhục thân A Ngốc này — không tệ. Rất hợp làm đối tượng đoạt xá cho thần thức thể của ngươi đấy.",
    "at": 0.3,
    "nv": "ls"
   }

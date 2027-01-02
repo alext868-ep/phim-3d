@@ -1,0 +1,101 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {},
+ "nv": {
+  "hm": {
+   "ma": "dao-nhan-toc-trang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.4,
+      1.6
+     ],
+     "huong": 100,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ld"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  },
+  "ld": {
+   "ma": "lam-dich-su-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      1.6
+     ],
+     "huong": 70,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.5
+   }
+  },
+  "lm": {
+   "ma": "lao-mat-den-vo-phong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      1.6
+     ],
+     "huong": -110,
+     "tay": "om"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.8,
+    1.6,
+    4.2
+   ],
+   "nhin": [
+    1.8,
+    1.5,
+    1.6
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "chu": [
+  {
+   "text": "Vô Phong Cốc",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 4.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "lds",
+   "text": "Vô Phong Cốc — cũng không để lệnh bài trong cốc, huỷ tư cách. Nhưng vì các ngươi đưa lệnh bài cho phái khác — nên phái nhận được lệnh bài không bị hạn chế, có thể giữ hai khối.",
+   "at": 0.3,
+   "nv": "ld"
+  }
+ ],
+ "ma": "s68"
+}

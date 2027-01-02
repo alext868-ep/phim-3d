@@ -1,0 +1,357 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {},
+ "nv": {
+  "th": {
+   "ma": "tan-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.4,
+      -2.4
+     ],
+     "huong": -10,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.8
+   }
+  },
+  "tq": {
+   "ma": "thuong-quan-van",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.2,
+      -1.8
+     ],
+     "huong": 170,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3
+   }
+  },
+  "n1": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.6,
+      -1.4
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ]
+  },
+  "n2": {
+   "ma": "ly-truong-lao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.8,
+      -2.0
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "rh": {
+   "ma": "tran-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.4,
+      -3.2
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "rn": {
+   "ma": "tran-nghien",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.5,
+      -3.4000000000000004
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "p0": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.8,
+      -1.2
+     ],
+     "huong": 170,
+     "tay": "buong"
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      -5.8,
+      -1.2
+     ],
+     "huong": 170,
+     "t0": 0.5
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "surprised": 0.5
+   }
+  },
+  "p1": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.1,
+      -1.2
+     ],
+     "huong": 170,
+     "tay": "buong"
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      -5.1,
+      -1.2
+     ],
+     "huong": 170,
+     "t0": 1.18
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "surprised": 0.5
+   }
+  },
+  "p2": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.4,
+      -1.2
+     ],
+     "huong": 170,
+     "tay": "buong"
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      -4.4,
+      -1.2
+     ],
+     "huong": 170,
+     "t0": 1.26
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "surprised": 0.5
+   }
+  },
+  "p3": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.7,
+      -1.2
+     ],
+     "huong": 170,
+     "tay": "buong"
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      -3.7,
+      -1.2
+     ],
+     "huong": 170,
+     "t0": 1.3399999999999999
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "surprised": 0.5
+   }
+  },
+  "p4": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.8,
+      -0.5
+     ],
+     "huong": 170,
+     "tay": "buong"
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      -5.8,
+      -0.5
+     ],
+     "huong": 170,
+     "t0": 1.42
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "surprised": 0.5
+   }
+  },
+  "p5": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.1,
+      -0.5
+     ],
+     "huong": 170,
+     "tay": "buong"
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      -5.1,
+      -0.5
+     ],
+     "huong": 170,
+     "t0": 1.5
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "surprised": 0.5
+   }
+  },
+  "p6": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.4,
+      -0.5
+     ],
+     "huong": 170,
+     "tay": "buong"
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      -4.4,
+      -0.5
+     ],
+     "huong": 170,
+     "t0": 1.58
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "surprised": 0.5
+   }
+  },
+  "p7": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.7,
+      -0.5
+     ],
+     "huong": 170,
+     "tay": "buong"
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      -3.7,
+      -0.5
+     ],
+     "huong": 170,
+     "t0": 1.6600000000000001
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "surprised": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -5.0,
+    1.2,
+    1.2000000000000002
+   ],
+   "nhin": [
+    -5.000000000000001,
+    0.8,
+    -0.7999999999999999
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.15) brightness(1.08) contrast(1.05)",
+  "va": [
+   [
+    0.5,
+    0.05
+   ]
+  ]
+ },
+ "am": {
+  "sfx": [
+   [
+    "go-duc",
+    0.5,
+    0.5
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "pmd1",
+   "text": "Lão tổ — chết hết rồi…… Ngoài chúng con — các đệ tử khác đều chết cả.",
+   "at": 1.4,
+   "nv": "p0"
+  }
+ ],
+ "ma": "s29"
+}

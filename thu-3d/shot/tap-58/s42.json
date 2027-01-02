@@ -1,0 +1,131 @@
+{
+ "dai": 8.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "cuon-gio",
+   "tam": [
+    -1.5,
+    6.9,
+    -1.0
+   ],
+   "r": 2.1,
+   "cao": 2.2,
+   "tu": -1
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "vg",
+   "tu": -1,
+   "mau": "tim"
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    -1.5,
+    6.9,
+    -1.0
+   ],
+   "r": 1.7999999999999998,
+   "cao": 2.0,
+   "n": 160,
+   "mau": "tim2",
+   "tu": -1
+  }
+ ],
+ "nv": {
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.5,
+      -0.6
+     ],
+     "huong": -100,
+     "tay": "buong",
+     "cao": 6.0
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5,
+    "sad": 0.3
+   },
+   "mau": [
+    1.0,
+    0.95,
+    0.95
+   ]
+  },
+  "vg": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.5,
+      -1.0
+     ],
+     "huong": 110,
+     "tay": "buong",
+     "cao": 6.0
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.4,
+    "relaxed": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dh",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  },
+  {
+   "t": 4.0,
+   "vi": [
+    0.0,
+    7.2,
+    4.2
+   ],
+   "nhin": [
+    0.0,
+    7.2,
+    -1.0
+   ],
+   "fov": 50
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.1) brightness(1.05) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Lão kinh nghi bất định. Thật lòng — lão không tin Vương Lâm tới Nguyên Anh. Nhưng cảnh trước mắt buộc lão phải tin: khí tức, thần thức — giống hệt Nguyên Anh; vừa rồi lại dùng thuấn di — thứ chỉ Nguyên Anh mới nắm được. Mọi dấu hiệu đều nói: đối phương — đích xác là Nguyên Anh.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s42"
+}

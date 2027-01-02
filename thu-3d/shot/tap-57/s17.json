@@ -1,0 +1,436 @@
+{
+ "dai": 4.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "phap-tran",
+   "vi": [
+    0,
+    0.05,
+    -8
+   ],
+   "co": 3.2,
+   "mau": "lam2",
+   "tu": -1,
+   "xoay": 0.4
+  },
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    0,
+    -8
+   ],
+   "r": 2.6,
+   "tu": -0.7,
+   "mau": 14741759
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    1.2,
+    -8
+   ],
+   "tu": -0.6,
+   "mau": "lam2",
+   "co": 0.175
+  }
+ ],
+ "nv": {
+  "t0": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.0,
+      4.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t1": {
+   "ma": "hoang-y-de-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.4,
+      4.5
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t2": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.8,
+      4.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t3": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.2,
+      4.4
+     ],
+     "huong": 180,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -0.2,
+      4.4
+     ],
+     "huong": 120,
+     "tay": "buong",
+     "t0": 0.6,
+     "tu_huong": 180,
+     "xoay": 0.4
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -0.2,
+      4.4
+     ],
+     "huong": 120,
+     "p": {
+      "handR": [
+       -0.3,
+       1.5,
+       0.6
+      ],
+      "fingR": "chi"
+     },
+     "t0": 1.0
+    }
+   ]
+  },
+  "t4": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.4,
+      4.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t5": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      4.5
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t6": {
+   "ma": "dan-lang-2",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.6,
+      4.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t7": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.0,
+      5.5
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t8": {
+   "ma": "hoang-y-de-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.4,
+      5.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t9": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.8,
+      5.5
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t10": {
+   "ma": "thanh-nien-ao-hoa",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.2,
+      5.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t11": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.4,
+      5.5
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t12": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      5.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  },
+  "t13": {
+   "ma": "dan-lang-2",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.6,
+      5.5
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      1.2,
+      -8
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    1.7,
+    7.4
+   ],
+   "nhin": [
+    -0.2,
+    1.5,
+    4.4
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "am": {
+  "sfx": [
+   [
+    "dam-dong",
+    0,
+    0.5
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "tt3",
+   "text": "Ra rồi — xem kìa! Lệ thường, phái ra đầu tiên mười phần tám chín là mất tư cách. Không biết lần này phái nào?",
+   "at": 0.5,
+   "nv": "t3"
+  }
+ ],
+ "ma": "s17"
+}

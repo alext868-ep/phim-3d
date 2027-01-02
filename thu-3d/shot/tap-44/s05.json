@@ -84,6 +84,14 @@
    ]
   ]
  },
+ "thoai": [
+  {
+   "vai": "tk",
+   "text": "Cút ra ngoài.",
+   "vong": true,
+   "at": 1.2
+  }
+ ],
  "ma": "s05",
  "cham": null,
  "cuu_khung": false

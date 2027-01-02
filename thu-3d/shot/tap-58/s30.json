@@ -1,0 +1,141 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "cuon-gio",
+   "tam": [
+    -1.5,
+    6.9,
+    -1.0
+   ],
+   "r": 1.2,
+   "cao": 2.2,
+   "tu": -1
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "vg",
+   "tu": -1,
+   "mau": "tim"
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    -1.5,
+    6.9,
+    -1.0
+   ],
+   "r": 0.8999999999999999,
+   "cao": 2.0,
+   "n": 40,
+   "mau": "tim2",
+   "tu": -1
+  },
+  {
+   "loai": "cuon-gio",
+   "tam": [
+    -1.5,
+    6.9,
+    -1.0
+   ],
+   "r": 1.5,
+   "cao": 2.2,
+   "tu": 2.0
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "vg",
+   "tu": 2.0,
+   "mau": "tim"
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    -1.5,
+    6.9,
+    -1.0
+   ],
+   "r": 1.2,
+   "cao": 2.0,
+   "n": 80,
+   "mau": "tim2",
+   "tu": 2.0
+  }
+ ],
+ "nv": {
+  "vg": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.5,
+      -1.0
+     ],
+     "huong": 40,
+     "tay": "buong",
+     "cao": 6.0
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.5,
+      -1.0
+     ],
+     "huong": 40,
+     "p": {
+      "head": [
+       -0.2,
+       0,
+       0
+      ],
+      "cao": 6.0
+     },
+     "t0": 0.6
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.5,
+    "relaxed": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.5,
+    6.5,
+    4.0
+   ],
+   "nhin": [
+    -1.5,
+    7.0,
+    -1.0
+   ],
+   "fov": 44
+  }
+ ],
+ "cham": [
+  [
+   0.6,
+   4.0,
+   0.5
+  ]
+ ],
+ "hk": {
+  "loc": "brightness(0.85) saturate(1.0)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Trong mắt họ — tu vi thanh niên ấy đang tăng vọt. Chuyện này — cả đời họ chưa từng thấy.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s30"
+}

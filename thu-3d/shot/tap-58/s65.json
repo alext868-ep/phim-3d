@@ -1,0 +1,101 @@
+{
+ "dai": 4.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "vet-sang",
+   "a": [
+    -0.6,
+    1.0,
+    0.75
+   ],
+   "b": [
+    -0.55,
+    1.0,
+    0.9
+   ],
+   "tu": 0.6,
+   "den": 4,
+   "mau": "lam"
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.7,
+      0.6
+     ],
+     "huong": 40,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -0.7,
+      0.6
+     ],
+     "huong": 40,
+     "p": {
+      "handR": [
+       0.05,
+       1.05,
+       0.35
+      ],
+      "fingR": "nam"
+     },
+     "t0": 0.3
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-so",
+     "rightHand",
+     {
+      "scale": 0.35
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.2,
+    1.1,
+    1.5
+   ],
+   "nhin": [
+    -0.55,
+    1.0,
+    0.85
+   ],
+   "fov": 30,
+   "den": {
+    "fov": 26
+   }
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.6) contrast(1.2)"
+ },
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Tấn công!",
+   "nghi": true,
+   "at": 0.8,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s65"
+}

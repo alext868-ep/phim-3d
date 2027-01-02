@@ -1,0 +1,81 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {},
+ "nv": {
+  "hm": {
+   "ma": "dao-nhan-toc-trang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.4,
+      1.6
+     ],
+     "huong": 100,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ld"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  },
+  "ld": {
+   "ma": "lam-dich-su-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      1.6
+     ],
+     "huong": -80,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.1,
+    1.6,
+    4.0
+   ],
+   "nhin": [
+    0.1,
+    1.5,
+    1.6
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "hmi",
+   "text": "Sứ giả đại nhân — ngài xem đệ tử Thi Âm Tông này, ai nấy lệ khí đậm đặc. Nghe nói Thi Âm Tông có bí pháp cho đệ tử dung hợp với thi khôi — năm người này, chắc là cái gọi là nhân khôi.",
+   "at": 0.3,
+   "nv": "hm"
+  },
+  {
+   "vai": "lds",
+   "text": "Năm người này — đúng là nhân khôi.",
+   "nv": "ld"
+  }
+ ],
+ "ma": "s65"
+}

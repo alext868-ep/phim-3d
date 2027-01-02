@@ -1,0 +1,316 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "nv": {
+  "d0": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.4,
+      -4.6
+     ],
+     "huong": 160,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -2.4,
+      -4.6
+     ],
+     "huong": 160,
+     "p": {
+      "handR": [
+       -0.1,
+       1.8,
+       0.5
+      ],
+      "fingR": "chi"
+     },
+     "t0": 0.3
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -1.5,
+      7.0,
+      -1.0
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.7,
+    "surprised": 0.4
+   }
+  },
+  "d1": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.4,
+      -3.9999999999999996
+     ],
+     "huong": 160,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.4,
+      -3.9999999999999996
+     ],
+     "huong": 160,
+     "p": {
+      "handR": [
+       -0.1,
+       1.8,
+       0.5
+      ],
+      "fingR": "chi"
+     },
+     "t0": 0.44999999999999996
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -1.5,
+      7.0,
+      -1.0
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.7,
+    "surprised": 0.4
+   }
+  },
+  "d2": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.4,
+      -4.6
+     ],
+     "huong": 160,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -0.4,
+      -4.6
+     ],
+     "huong": 160,
+     "p": {
+      "handR": [
+       -0.1,
+       1.8,
+       0.5
+      ],
+      "fingR": "chi"
+     },
+     "t0": 0.6
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -1.5,
+      7.0,
+      -1.0
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.7,
+    "surprised": 0.4
+   }
+  },
+  "d3": {
+   "ma": "nu-de-tu-hop-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      -3.9999999999999996
+     ],
+     "huong": 160,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.6,
+      -3.9999999999999996
+     ],
+     "huong": 160,
+     "p": {
+      "handR": [
+       -0.1,
+       1.8,
+       0.5
+      ],
+      "fingR": "chi"
+     },
+     "t0": 0.75
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -1.5,
+      7.0,
+      -1.0
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.7,
+    "surprised": 0.4
+   }
+  },
+  "d4": {
+   "ma": "de-tu-huyen-dao-nu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      -4.6
+     ],
+     "huong": 160,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.6,
+      -4.6
+     ],
+     "huong": 160,
+     "p": {
+      "handR": [
+       -0.1,
+       1.8,
+       0.5
+      ],
+      "fingR": "chi"
+     },
+     "t0": 0.8999999999999999
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -1.5,
+      7.0,
+      -1.0
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.7,
+    "surprised": 0.4
+   }
+  },
+  "d5": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.6,
+      -3.9999999999999996
+     ],
+     "huong": 160,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      2.6,
+      -3.9999999999999996
+     ],
+     "huong": 160,
+     "p": {
+      "handR": [
+       -0.1,
+       1.8,
+       0.5
+      ],
+      "fingR": "chi"
+     },
+     "t0": 1.05
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -1.5,
+      7.0,
+      -1.0
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.7,
+    "surprised": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.5,
+    1.5,
+    -1.2
+   ],
+   "nhin": [
+    -0.5,
+    1.5,
+    -4.6
+   ],
+   "fov": 52
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.1) brightness(1.05) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "tt3",
+   "text": "Là hắn — chính hắn giết đại sư huynh!",
+   "at": 0.3,
+   "nv": "d0"
+  },
+  {
+   "vai": "tt5",
+   "text": "Hắn cướp lệnh bài của chúng con — lão tổ, chính là hắn!",
+   "nv": "d1"
+  },
+  {
+   "vai": "tt2",
+   "text": "Con còn thấy hắn giết người của Vô Phong Cốc!",
+   "nv": "d2"
+  }
+ ],
+ "ma": "s16"
+}

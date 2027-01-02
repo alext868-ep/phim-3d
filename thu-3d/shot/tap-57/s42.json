@@ -1,0 +1,129 @@
+{
+ "dai": 8.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {},
+ "nv": {
+  "m0": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      -1.8
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  },
+  "m1": {
+   "ma": "trung-nien-mat-lanh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.4,
+      -1.9
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  },
+  "m2": {
+   "ma": "ma-truong-lao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.8,
+      -3.2
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  },
+  "m3": {
+   "ma": "lao-mat-den-vo-phong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.1,
+      -2.8
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  },
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.2,
+      -2.2
+     ],
+     "huong": -160,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.7,
+    "happy": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dh",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "dhn",
+   "text": "Vương Lâm — nếu ngươi thật lạnh lùng tới mức mặc kệ sống chết người thân, nhất quyết không ra — thì ta Đằng Hoá Nguyên xem thường ngươi rồi. Nhưng lên trời xuống đất — dù lần này ngươi chạy thoát, đợi ta tới Nguyên Anh trung kỳ, tăng sức nguyền rủa — nhất định tìm ra ngươi.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "dh"
+  }
+ ],
+ "ma": "s42"
+}

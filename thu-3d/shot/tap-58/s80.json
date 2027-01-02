@@ -1,0 +1,96 @@
+{
+ "dai": 4.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "co-phuon",
+   "vi": [
+    2.8000000000000003,
+    6.2,
+    -0.3
+   ],
+   "mau": 1709600,
+   "cao": 2.3,
+   "huong": -100,
+   "tu": -1
+  }
+ ],
+ "nv": {
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      3.1,
+      -0.6
+     ],
+     "huong": -100,
+     "p": {
+      "handR": [
+       -0.3,
+       1.8,
+       0.5
+      ],
+      "fingR": "nam",
+      "cao": 6.0
+     }
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 1,
+    "aa": 0.4
+   },
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dh",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28,
+   "den": {
+    "fov": 22
+   }
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7)",
+  "fade_ra": 0.4
+ },
+ "chu": [
+  {
+   "text": "Tập sau: Thân vong",
+   "kieu": "giua",
+   "tu": 2.6,
+   "den": 4.0
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "gio-manh",
+    2.4,
+    0.5
+   ]
+  ]
+ },
+ "ma": "s80"
+}

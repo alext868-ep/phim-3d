@@ -15,7 +15,7 @@
    "loai": "suong-den",
    "nv": "a",
    "tu": 13.44,
-   "an": 17.54
+   "an": 16.63
   },
   {
    "loai": "phun-khi",
@@ -29,8 +29,8 @@
     1.5,
     -0.5
    ],
-   "tu": 15.84,
-   "den": 18.14,
+   "tu": 14.93,
+   "den": 17.23,
    "mau": [
     0.7,
     0.15,
@@ -176,7 +176,7 @@
       200
      ],
      "huong": 0,
-     "t0": 17.54
+     "t0": 16.63
     }
    ],
    "mau": [
@@ -373,13 +373,13 @@
     ],
     "fov": 42
    },
-   "t": 16.34
+   "t": 15.43
   }
  ],
  "thoai": [
   {
    "vai": "dan",
-   "text": "Năm trăm năm ấy, lão không biết mình sống sót thế nào: mỗi ngày mấy trận đại chiến, sống chết chỉ trong một khoảnh. Lão thấy vô số tu sĩ mạnh mẽ — có kẻ chỉ động ngón tay là giết được lão. Những Nguyên Anh khác của Triệu quốc — như một vị thuỷ tổ của Hằng Nhạc Phái — lão tận mắt thấy bị một tu sĩ trông rất bình thường nuốt cả da lẫn xương.",
+   "text": "Năm trăm năm ấy, lão không biết mình sống sót thế nào: mỗi ngày mấy trận đại chiến, sống chết chỉ trong một khoảnh. Lão thấy vô số tu sĩ mạnh mẽ — có kẻ chỉ động ngón tay là giết được lão. Những Nguyên Anh khác của Triệu quốc — như một vị lão tổ của Hằng Nhạc Phái — lão tận mắt thấy bị một tu sĩ trông rất bình thường nuốt cả da lẫn xương.",
    "at": 0.3
   }
  ],

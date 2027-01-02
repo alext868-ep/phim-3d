@@ -13,7 +13,7 @@
     1.2,
     0.6
    ],
-   "tu": 10.03,
+   "tu": 4.7,
    "mau": "trang",
    "co": 0.6
   }
@@ -38,7 +38,7 @@
       200
      ],
      "huong": 0,
-     "t0": 10.03
+     "t0": 4.7
     }
    ],
    "bieucam_co": {
@@ -65,7 +65,7 @@
       200
      ],
      "huong": 0,
-     "t0": 10.03
+     "t0": 4.7
     }
    ],
    "bieucam_co": {
@@ -119,7 +119,7 @@
     ],
     "fov": 44
    },
-   "t": 3.26
+   "t": 3.4
   }
  ],
  "am": {
@@ -129,7 +129,7 @@
  "thoai": [
   {
    "vai": "km",
-   "text": "Tạo nghiệt thật… Chuyện này ta làm — không biết là đúng hay sai… Nhưng hán tử trung niên này gan dạ bất phàm — cứu được một người, thì cứu một người.",
+   "text": "Nghiệp chướng… Việc này ta làm — cũng không biết là đúng hay sai… Nhưng mà — có thể cứu, thì hãy cứu vậy.",
    "nghi": true,
    "at": 0.3,
    "nv": "km"

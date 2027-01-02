@@ -1,0 +1,278 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "man-sang",
+   "vi": [
+    -4.800000000000001,
+    0,
+    -1.2
+   ],
+   "r": 2.0,
+   "tu": -1,
+   "mau": 16052456
+  }
+ ],
+ "nv": {
+  "th": {
+   "ma": "tan-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.4,
+      -2.4
+     ],
+     "huong": -10,
+     "tay": "sau"
+    }
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.5
+     }
+    ],
+    [
+     2.6,
+     {
+      "surprised": 0.6,
+      "angry": 0.7
+     }
+    ]
+   ]
+  },
+  "tq": {
+   "ma": "thuong-quan-van",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.2,
+      -1.8
+     ],
+     "huong": 170,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3
+   }
+  },
+  "n1": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.6,
+      -1.4
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ]
+  },
+  "n2": {
+   "ma": "ly-truong-lao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.8,
+      -2.0
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "rh": {
+   "ma": "tran-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.4,
+      -3.2
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "rn": {
+   "ma": "tran-nghien",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.5,
+      -3.4000000000000004
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "p0": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -5.8,
+      -1.2
+     ],
+     "huong": 170
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  },
+  "p1": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -5.1,
+      -1.2
+     ],
+     "huong": 170
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  },
+  "p2": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -4.4,
+      -1.2
+     ],
+     "huong": 170
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  },
+  "p3": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -3.7,
+      -1.2
+     ],
+     "huong": 170
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  },
+  "p4": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -5.8,
+      -0.5
+     ],
+     "huong": 170
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  },
+  "p5": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -5.1,
+      -0.5
+     ],
+     "huong": 170
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  },
+  "p6": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -4.4,
+      -0.5
+     ],
+     "huong": 170
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  },
+  "p7": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -3.7,
+      -0.5
+     ],
+     "huong": 170
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3.8000000000000003,
+    1.5,
+    0.3999999999999999
+   ],
+   "nhin": [
+    -4.9,
+    1.2,
+    -1.7999999999999998
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.9) brightness(1.15) blur(0.5px)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Chặn thần thức người ngoài rồi — Tân Hải mới cho đệ tử nói. Nghe xong — lão ngẩn ra, mắt hàn quang chợt loé.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s34"
+}

@@ -1,0 +1,216 @@
+{
+ "dai": 18.5,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "hao-quang",
+   "nv": "g",
+   "tu": 0,
+   "mau": "vang"
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0.8,
+    4,
+    -3
+   ],
+   "r": 2.5,
+   "cao": 5,
+   "n": 150,
+   "mau": "vang2"
+  }
+ ],
+ "nv": {
+  "g": {
+   "ma": "ao-anh-lao-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.8,
+      -3
+     ],
+     "huong": -10,
+     "tay": "sau",
+     "cao": 1.0
+    }
+   ],
+   "hon": [
+    1.0,
+    0.82,
+    0.3
+   ],
+   "hon_mo": 0.95,
+   "co": 3.2
+  },
+  "t": {
+   "ma": "tu-do-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.2,
+      1.2
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.2
+   },
+   "co": 0.55
+  },
+  "c0": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.6,
+      -2.0
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "hon": [
+    0.35,
+    0.3,
+    0.45
+   ],
+   "hon_mo": 0.9,
+   "co": 1.2
+  },
+  "c1": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.3,
+      -2.0
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "hon": [
+    0.35,
+    0.3,
+    0.45
+   ],
+   "hon_mo": 0.9,
+   "co": 1.2
+  },
+  "c2": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.8,
+      -2.0
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "hon": [
+    0.35,
+    0.3,
+    0.45
+   ],
+   "hon_mo": 0.9,
+   "co": 1.2
+  },
+  "c3": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.8,
+      -2.0
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "hon": [
+    0.35,
+    0.3,
+    0.45
+   ],
+   "hon_mo": 0.9,
+   "co": 1.2
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.4,
+    0.6,
+    4.2
+   ],
+   "nhin": [
+    0.6,
+    3.2,
+    -3
+   ],
+   "fov": 60,
+   "den": {
+    "nhin": [
+     0.6,
+     5.0,
+     -3
+    ]
+   }
+  },
+  {
+   "t": 6.5,
+   "vi": [
+    -2.6,
+    1.6,
+    2.6
+   ],
+   "nhin": [
+    -1.2,
+    0.9,
+    1.2
+   ],
+   "fov": 40
+  },
+  {
+   "t": 12.5,
+   "vi": [
+    0,
+    3,
+    9
+   ],
+   "nhin": [
+    0.4,
+    3,
+    -2
+   ],
+   "fov": 60
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.3,
+  "fade_ra": 0.3,
+  "loc": "sepia(0.35) brightness(0.8) contrast(1.15)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Chỉ có một người — lão hoàn toàn chắc: vượt xa lão. Nếu không có người ấy ra tay, lão đã không bỏ nhục thân — bạn bè lão không ít; ngang tu vi thì lão vẫn chiếm địa lợi nhân hoà. Nhưng người ấy ra tay — lão biết: tìm ai tới giúp cũng vô ích — tới một người, chết một người. Tu vi người ấy — căn bản không cùng một tầng.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s52"
+}

@@ -224,13 +224,13 @@
     ]
    },
    "fov": 36,
-   "t": 3.59
+   "t": 3.76
   }
  ],
  "thoai": [
   {
    "vai": "lds",
-   "text": "Giám sát sứ tu chân quốc cấp ba — Lâm Dịch — cung nghênh sứ giả liên minh giá lâm!",
+   "text": "Sứ giả giám sát tu chân quốc cấp ba — Lâm Dịch — cung nghênh sứ giả liên minh giá lâm!",
    "to": 1.1,
    "at": 1.8,
    "nv": "sg"

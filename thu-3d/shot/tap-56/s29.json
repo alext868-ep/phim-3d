@@ -1,0 +1,181 @@
+{
+ "dai": 4.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "kiem-bac",
+   "vi": [
+    0.2,
+    0.7,
+    0.6
+   ],
+   "co": 0.8,
+   "mau": [
+    0.5,
+    0.2,
+    0.52
+   ],
+   "rot": [
+    0,
+    0,
+    1.5708
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.25,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {}
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.25,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {
+      "handR": [
+       0.06,
+       1.0,
+       0.4
+      ],
+      "handL": [
+       -0.06,
+       1.0,
+       0.4
+      ],
+      "fingR": "chi",
+      "fingL": "chi"
+     },
+     "t0": 0
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.25,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {
+      "handR": [
+       0.1,
+       1.08,
+       0.42
+      ],
+      "handL": [
+       -0.02,
+       0.95,
+       0.42
+      ],
+      "fingR": "chi",
+      "fingL": "palm"
+     },
+     "t0": 0.8
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.25,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {
+      "handR": [
+       0.02,
+       0.95,
+       0.42
+      ],
+      "handL": [
+       -0.1,
+       1.08,
+       0.42
+      ],
+      "fingR": "palm",
+      "fingL": "chi"
+     },
+     "t0": 1.6
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.25,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {
+      "handR": [
+       0.06,
+       1.0,
+       0.4
+      ],
+      "handL": [
+       -0.06,
+       1.0,
+       0.4
+      ],
+      "fingR": "chi",
+      "fingL": "chi"
+     },
+     "t0": 2.4
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.7
+   },
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.15,
+    0.7,
+    1.05
+   ],
+   "nhin": [
+    -0.25,
+    0.5,
+    0.4
+   ],
+   "fov": 34
+  }
+ ],
+ "ma": "s29"
+}

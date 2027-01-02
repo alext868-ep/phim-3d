@@ -1,0 +1,147 @@
+{
+ "dai": 11.5,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    7,
+    0
+   ],
+   "r": 40,
+   "tu": -1,
+   "mau": 1842210
+  }
+ ],
+ "nv": {
+  "na": {
+   "ma": "nguyen-anh-tu-do-nam",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      1.6,
+      -3.5
+     ],
+     "huong": -20,
+     "cao": 2.6,
+     "mo_mat": false
+    }
+   ],
+   "co": 5.0,
+   "bieucam_co": {
+    "blink": 1,
+    "angry": 0.2
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.5,
+      1.5
+     ],
+     "huong": 150,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.5,
+      1.5
+     ],
+     "huong": 150,
+     "p": {
+      "head": [
+       -0.4,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8,
+    "sad": 0.3
+   },
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": -0.35
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     0.05,
+     0
+    ]
+   },
+   "fov": 32
+  },
+  {
+   "t": 6.0,
+   "vi": [
+    -2.2,
+    1.0,
+    3.6
+   ],
+   "nhin": [
+    1.6,
+    4.2,
+    -3.5
+   ],
+   "fov": 58
+  }
+ ],
+ "hk": {
+  "loc": "grayscale(0.9) brightness(0.8) contrast(1.2)"
+ },
+ "chu": [
+  {
+   "text": "Nguyên anh Tư Đồ Nam",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 5.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Đây không phải lần đầu cậu thấy nguyên anh của Tư Đồ Nam — nhưng lần nào thấy, cũng chấn động cực độ. Cậu từng nghĩ: nguyên anh to thế — thì nhục thân Tư Đồ Nam trước kia còn to tới mức nào?",
+   "at": 0.3
+  }
+ ],
+ "ma": "s69"
+}

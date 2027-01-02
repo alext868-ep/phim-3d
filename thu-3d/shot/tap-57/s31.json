@@ -1,0 +1,261 @@
+{
+ "dai": 4.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {},
+ "nv": {
+  "th": {
+   "ma": "tan-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.4,
+      -2.4
+     ],
+     "huong": -10,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.9,
+    "happy": 0.2
+   }
+  },
+  "tq": {
+   "ma": "thuong-quan-van",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.2,
+      -1.8
+     ],
+     "huong": 170,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3
+   }
+  },
+  "n1": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.6,
+      -1.4
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ]
+  },
+  "n2": {
+   "ma": "ly-truong-lao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.8,
+      -2.0
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "rh": {
+   "ma": "tran-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.4,
+      -3.2
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "rn": {
+   "ma": "tran-nghien",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.5,
+      -3.4000000000000004
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "p0": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -5.8,
+      -1.2
+     ],
+     "huong": 170
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  },
+  "p1": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -5.1,
+      -1.2
+     ],
+     "huong": 170
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  },
+  "p2": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -4.4,
+      -1.2
+     ],
+     "huong": 170
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  },
+  "p3": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -3.7,
+      -1.2
+     ],
+     "huong": 170
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  },
+  "p4": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -5.8,
+      -0.5
+     ],
+     "huong": 170
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  },
+  "p5": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -5.1,
+      -0.5
+     ],
+     "huong": 170
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  },
+  "p6": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -4.4,
+      -0.5
+     ],
+     "huong": 170
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  },
+  "p7": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -3.7,
+      -0.5
+     ],
+     "huong": 170
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "th",
+    "bo": "dau",
+    "goc": -160,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "th",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "tanh",
+   "text": "Chết nhiều thế — tốt. Phái nào giết?",
+   "at": 0.3,
+   "nv": "th"
+  }
+ ],
+ "ma": "s31"
+}

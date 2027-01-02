@@ -1,0 +1,951 @@
+{
+ "dai": 7.0,
+ "boicanh": "man-hoang",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "cuon-gio",
+   "tam": [
+    0,
+    4,
+    -10
+   ],
+   "r": 12,
+   "cao": 8,
+   "tu": 0
+  },
+  {
+   "loai": "la-bay",
+   "vi": [
+    0,
+    1,
+    2
+   ],
+   "tu": 0
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0,
+    4,
+    -6
+   ],
+   "r": 14,
+   "cao": 8,
+   "n": 200,
+   "mau": "trang"
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    60,
+    -60
+   ],
+   "tu": -1,
+   "mau": "trang",
+   "co": 3.0
+  }
+ ],
+ "nv": {
+  "t0": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.0,
+      4.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t1": {
+   "ma": "hoang-y-de-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.4,
+      4.3
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t2": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.8,
+      4.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t3": {
+   "ma": "thanh-nien-ao-hoa",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.2,
+      4.3
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t4": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.4,
+      4.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t5": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      4.3
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t6": {
+   "ma": "dan-lang-2",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.6,
+      4.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t7": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.0,
+      5.3
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t8": {
+   "ma": "hoang-y-de-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.4,
+      5.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t9": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.8,
+      5.3
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t10": {
+   "ma": "thanh-nien-ao-hoa",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.2,
+      5.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t11": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.4,
+      5.3
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t12": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      5.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t13": {
+   "ma": "dan-lang-2",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.6,
+      5.3
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t14": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.0,
+      6.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t15": {
+   "ma": "hoang-y-de-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.4,
+      6.3
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t16": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.8,
+      6.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t17": {
+   "ma": "thanh-nien-ao-hoa",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.2,
+      6.3
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t18": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.4,
+      6.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t19": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      6.3
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "t20": {
+   "ma": "dan-lang-2",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.6,
+      6.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "m0": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      -1.8000000000000003
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "m1": {
+   "ma": "trung-nien-mat-lanh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.4,
+      -1.9000000000000001
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "lm": {
+   "ma": "lao-mat-den-vo-phong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.1,
+      -2.8000000000000003
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   },
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ]
+  },
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.2,
+      -2.2
+     ],
+     "huong": -160,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   },
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ]
+  },
+  "th": {
+   "ma": "tan-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.4,
+      -2.4
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "tq": {
+   "ma": "thuong-quan-van",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.2,
+      -1.8
+     ],
+     "huong": 170,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "rh": {
+   "ma": "tran-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.4,
+      -3.2
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "rn": {
+   "ma": "tran-nghien",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.5,
+      -3.4000000000000004
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "ld": {
+   "ma": "lam-dich-su-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      1.8
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   },
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ]
+  },
+  "pn": {
+   "ma": "phac-nam-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.4,
+      1.2
+     ],
+     "huong": 170,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "hm": {
+   "ma": "dao-nhan-toc-trang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.4,
+      1.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    6,
+    16
+   ],
+   "nhin": [
+    0,
+    6,
+    -10
+   ],
+   "fov": 62,
+   "den": {
+    "vi": [
+     0,
+     18,
+     30
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.5) saturate(0.6) contrast(1.2)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Toàn bộ linh khí trong Triệu quốc đổ dồn về đây. Mắt thường không thấy được — mọi người chỉ cảm nhận linh khí từ bốn phương tám hướng đang tụ lại, bị thông đạo hình tròn hút vào.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s58"
+}

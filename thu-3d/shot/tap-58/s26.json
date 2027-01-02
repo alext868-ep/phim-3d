@@ -1,0 +1,78 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "nv": {
+  "pn": {
+   "ma": "phac-nam-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.4,
+      1.2
+     ],
+     "huong": 170,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -1.5,
+      7.0,
+      -1.0
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.3,
+    "angry": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "pn",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "pn",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28,
+   "den": {
+    "fov": 26
+   }
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.1) brightness(1.05) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "pnt",
+   "text": "Thanh niên này chẳng qua Trúc Cơ — sao Đằng Hoá Nguyên lại không dám ra tay?",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "pn"
+  },
+  {
+   "vai": "dan",
+   "text": "Không chỉ lão — gần như mọi Nguyên Anh đều thấy khó hiểu."
+  }
+ ],
+ "ma": "s26"
+}

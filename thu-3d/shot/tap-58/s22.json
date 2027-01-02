@@ -1,0 +1,92 @@
+{
+ "dai": 7.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "nv": {
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      -6.199999999999999
+     ],
+     "huong": -110,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.6,
+      -6.199999999999999
+     ],
+     "huong": -110,
+     "p": {
+      "head": [
+       -0.45,
+       0,
+       0
+      ],
+      "handR": [
+       -0.2,
+       1.6,
+       0.5
+      ],
+      "fingR": "chi"
+     },
+     "t0": 0.6
+    }
+   ],
+   "bieucam_co": {
+    "angry": 1.0
+   },
+   "nhin": [
+    [
+     0,
+     [
+      -1.5,
+      7.0,
+      -1.0
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dh",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.85,
+    "cao": -0.1
+   },
+   "nhin": {
+    "nv": "dh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.1) brightness(1.05) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "dhn",
+   "text": "Chư vị đạo hữu! Kẻ này giết huyền tôn của ta — thù không đội trời chung. Hôm nay ta chém hắn — đồ trên người hắn, ta không lấy thứ gì. Nhưng nếu ai cản trở — đừng trách Đằng mỗ trở mặt!",
+   "to": 1.15,
+   "at": 0.3,
+   "nv": "dh"
+  }
+ ],
+ "ma": "s22"
+}

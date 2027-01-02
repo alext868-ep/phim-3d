@@ -1,0 +1,217 @@
+{
+ "dai": 10.5,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "kiem-bac",
+   "vi": [
+    0.2,
+    0.7,
+    0.6
+   ],
+   "co": 0.5,
+   "mau": [
+    0.35,
+    1.0,
+    0.55
+   ],
+   "rot": [
+    0,
+    0,
+    1.5708
+   ],
+   "den": 2.0
+  },
+  {
+   "loai": "vat",
+   "ten": "kiem-bac",
+   "vi": [
+    0.2,
+    0.7,
+    0.6
+   ],
+   "co": 0.5,
+   "mau": [
+    0.35,
+    1.0,
+    0.55
+   ],
+   "rot": [
+    0,
+    0,
+    1.5708
+   ],
+   "tu": 3.6
+  },
+  {
+   "loai": "bui-no",
+   "vi": [
+    -1.6,
+    1.2,
+    -0.8
+   ],
+   "tu": 2.2
+  },
+  {
+   "loai": "bui-no",
+   "vi": [
+    1.5,
+    0.8,
+    -1.0
+   ],
+   "tu": 2.35
+  },
+  {
+   "loai": "bui-no",
+   "vi": [
+    0.2,
+    1.9,
+    -1.6
+   ],
+   "tu": 2.5
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.25,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {}
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.25,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {
+      "handR": [
+       0.2,
+       1.1,
+       0.55
+      ],
+      "fingR": "chi"
+     },
+     "t0": 1.6
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.25,
+      0.3
+     ],
+     "huong": 0,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {},
+     "t0": 3.6
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.2,
+    1.3,
+    2.2
+   ],
+   "nhin": [
+    -0.2,
+    0.9,
+    -0.3
+   ],
+   "fov": 62
+  },
+  {
+   "t": 5.5,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "cham": [
+  [
+   2.0,
+   4.0,
+   0.5
+  ]
+ ],
+ "hk": {
+  "va": [
+   [
+    2.2,
+    0.05
+   ]
+  ]
+ },
+ "am": {
+  "sfx": [
+   [
+    "vut-nhanh",
+    2.0,
+    0.6
+   ],
+   [
+    "da-vo",
+    2.2,
+    0.3
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Như bây giờ — thử một chút: tốc độ nhanh hơn trước. Dốc toàn lực — với nhãn lực hiện giờ, Vương Lâm không thấy được vệt bay của kiếm. Thêm thuấn di của kiếm — đáng sợ phi thường.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s35"
+}

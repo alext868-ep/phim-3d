@@ -36,14 +36,14 @@ MNd = lambda *hd, **k: dict(dict(ma=MN, hd=list(hd)), **k)
 # ĐOẠN A — MỞ
 shot('s01', dai=3.2, boicanh='hang-thi-am', gio='dem', bc=dict(kieu='sau'), nv=dict(dt=dict(ma=DTT, hd=[dict(hd='toa-thien', vi=[0, -1], huong=0, cao=0.55)]), ls=dict(ma='hac-y-nhan', hd=[dung([1.4, 0.2], -60, 'sau', cao=0.6)], mau=[0.42, 0.42, 0.46], hon=[0.62, 0.62, 0.68], hon_mo=0.5)),
      may=[dict(t=0, vi=[0.2, 1.6, 3], nhin=[0.5, 1.2, -0.5], fov=50)], hk=VA(), chu=[dict(text='Tập trước', kieu='goc', tu=0.2, den=3.0)],
-     thoai=[dan(0.2, 'Vương Lâm thành đệ tử Thi Âm Tông. Cậu không biết: thuỷ tổ Dạ Tự Tại đang bị chính thi khôi của mình nuốt dần — và cả cậu lẫn A Ngốc đều là "lô đỉnh" trong mắt chúng.')])
+     thoai=[dan(0.2, 'Vương Lâm thành đệ tử Thi Âm Tông. Cậu không biết: lão tổ Dạ Tự Tại đang bị chính thi khôi của mình nuốt dần — và cả cậu lẫn A Ngốc đều là "lô đỉnh" trong mắt chúng.')])
 shot('s02', dai=2.6, **TH(), may=[dict(t=0, vi=[0, 6, 30], nhin=[0, 30, -20], fov=50)], hk=dict(loc='brightness(0)'), chu=[dict(text='TIÊN NGHỊCH', phu='Tập 49: Biến lớn', kieu='tieu-de', tu=0.2, den=2.4)], am=dict(sfx=[['trong', 0.2, 0.6], ['chuong', 0.3, 0.3, 2.5]], nhac='im'))
 # ĐOẠN B — TU LUYỆN THẤT
 shot('s03', dai=4.0, **HD(), hu=[dict(loai='khoi', vi=[4 + i * 2, 0.2, 0], cao=1.2, n=8, co=0.4, a=0.25, mau=[0.85, 0.9, 0.95]) for i in range(4)], nv=dict(mn=MNd(bay([[0, 0, 0.4, 0], [4, 10, 0.2, 0]], lech=90)), vl=VLd(bay([[0, -1.6, 0.4, 0.3], [4, 8.4, 0.2, 0.3]], lech=90))),
      may=[dict(t=0, vi=[-1, 1.5, 1.6], nhin=dict(nv='mn', bo='nguc'), fov=52, den=dict(vi=[8, 1.3, 1.6]))])
 CUA = [3.6, 0]
 shot('s04', dai=4.0, **HD(), nv=dict(mn=MNd(dung([CUA[0] + 0.6, -0.5], 150, 'chap'), tt([CUA[0] + 0.6, -0.5], 150, t0=0.3, spine=[0.25, 0, 0], handR=[-0.3, 1.1, 0.35], fingR='palm'), bieucam_co=dict(happy=0.4, sad=0.2)), vl=VLd(dung([CUA[0] - 0.8, 0.3], 60))), may=[cam('mn', goc=-30, xa=0.9, fov=30)],
-     thoai=[noi('mn', 'mn', 0.3, 'Sư tổ — đây là tu luyện thất thuỷ tổ xếp cho ngài — là một trong những hang hợp tu luyện nhất của Thi Âm Tông ta.')])
+     thoai=[noi('mn', 'mn', 0.3, 'Sư tổ — đây là tu luyện thất lão tổ xếp cho ngài — là một trong những hang hợp tu luyện nhất của Thi Âm Tông ta.')])
 shot('s05', dai=5.0, **HB(), nv=dict(vl=VLd(di([3.6, 0], [0.6, 0], 0, 2.6), dung([0.6, 0], -90, t0=2.6), nhin=[[2.6, [-2.5, 1.4, 1]], [3.8, [-2.5, 1.2, -1]]])), may=[dict(t=0, vi=[1.8, 1.7, 1.9], nhin=[-0.5, 0.9, -0.3], fov=62, den=dict(vi=[2.3, 1.9, 2.1]))])
 shot('s06', dai=4.0, **HB(), hu=[dict(loai='suong', vi=[0.15, 0.3, 0.35], tu=1.2)], nv=dict(vl=VLd(dung([0.6, 0], -90), dict(hd='ngoi-xom', vi=[0.6, 0], huong=-90, t0=0.3), tt([0.6, 0], -90, t0=0.9, spine=[0.7, 0, 0], handR=[-0.1, 0.1, 0.45], fingR='palm'))), cham=[[0.6, 3.0, 0.5]],
      may=[dict(t=0, vi=[0.9, 0.7, 1.0], nhin=[0.2, 0.2, 0.2], fov=40)], am=dict(sfx=[['tach', 1.4, 0.3]]), thoai=[dan(1.6, 'Vương Lâm mặt thản nhiên — âm hàn linh lực trong người cậu vượt xa hàn khí mặt đất.')])
@@ -54,7 +54,7 @@ KIN = HB(dong=-3)
 shot('s08', dai=6.0, **KIN, nv=dict(vl=TOA(bieucam_co=dict(blink=0.5))), may=[cam(goc=-30, xa=0.75, fov=28)],
      thoai=[nghi(0.3, 'Nhập Thi Âm Tông — là bất đắc dĩ. Hôm ấy ở phế tích, nếu không vào truyền tống trận — ắt bị cuốn vào chuyện giữa thi khôi và Ngô Vũ. Giờ xem ra — Ngô Vũ không nói dối: nơi này quả hợp tu Hoàng Tuyền Thăng Khiếu Quyết.')])
 shot('s09', dai=7.0, **KIN, nv=dict(vl=TOA(khong_chop=True, bieucam_co=dict(angry=0.4, sad=0.2))), may=[cam(goc=25, xa=0.7, fov=26)],
-     thoai=[nghi(0.3, 'Nhưng ở đây — ta luôn có một cảm giác nguy hiểm. Nhất là lúc nãy đối diện Dạ Tự Tại: thần thái lão trông không có gì khác thường — mà lòng ta cứ như bị một con rắn độc nhìn chằm chằm. Cảm giác ấy — khi lão chú ý tới A Ngốc — mới chuyển từ ta sang A Ngốc. Dù vậy — không được lơi cảnh giác. Dạ Tự Tại này — nhất định không có ý tốt.')])
+     thoai=[nghi(0.3, 'Nhưng ở đây — ta luôn có một cảm giác nguy hiểm. Nhất là lúc nãy đối diện Dạ Tự Tại: thần thái lão trông không có gì khác thường — mà lòng ta cứ như bị một con rắn độc nhìn chằm chằm. Cảm giác ấy — khi lão chú ý tới A Ngốc — mới chuyển từ ta sang A Ngốc.')])
 shot('s09b', dai=1.6, boicanh='hang-thi-am', gio='dem', bc=dict(kieu='nam-cot'), nv=dict(dt=dict(ma=DTT, hd=[dung([2.6, -1.1], -90, 'sau', cao=3.2)])), may=[cam('dt', goc=-25, xa=0.75, fov=28)], hk=dict(VA(), loc='sepia(0.3) hue-rotate(60deg) saturate(0.6) brightness(0.8)'))
 shot('s10', dai=5.0, **KIN, nv=dict(vl=VLd(dict(hd='toa-thien', vi=[0, 0], huong=90, p=dict(handR=[0.02, 1.2, 0.15], fingR='palm')), bieucam_co=dict(sad=0.3, angry=0.2))), may=[cam(bo='nguc', goc=-20, xa=0.9, fov=30)],
      thoai=[vl4(0.3, 'Tiếc là Tư Đồ vẫn ngủ say — không thì với kiến thức của lão, ắt đoán ra đối phương đang nghĩ gì. Giờ chỉ có thể tìm dịp trốn khỏi đây. Nhưng đã tới rồi — thì cứ mượn chỗ này tu luyện một phen.', to=0.8)])
@@ -109,7 +109,7 @@ shot('s26', dai=8.0, **VUC(), hu=[dict(loai='va-cham', vi=[-2 + i, 2 + (i % 2), 
      thoai=[dan(0.3, 'Đây là lần thứ hai lão tới đây. Lần đầu — năm trăm năm trước: toàn bộ Nguyên Anh Triệu quốc — hai mươi ba người — chịu áp lực của nước cấp bốn, cứng đầu bước vào vực ngoại chiến trường. Năm trăm năm sau — trở về chỉ mình lão.')])
 shot('s27', dai=7.0, **VUC(), hu=[dict(loai='suong-den', nv='a', tu=3.0, an=3.8)], nv=dict(a=dict(ma='ly-truong-lao', hd=[dung([0.6, -0.4], -90)], mau=[0.8, 0.75, 0.6]), b=dict(ma='hac-y-nhan', hd=[dung([-0.6, -0.4], 90), tt([-0.6, -0.4], 90, t0=2.4, head=[-0.3, 0, 0], handR=[-0.3, 1.5, 0.5], fingR='palm')]),
      p=dict(ma='phac-nam-tu', hd=[dung([-3.5, 2.5], 120)], bieucam_co=dict(surprised=0.9, sad=0.8))), may=[dict(t=0, vi=[-4.6, 1.6, 4.4], nhin=[0, 1.2, -0.4], fov=50)],
-     thoai=[dan(0.3, 'Năm trăm năm ấy, lão không biết mình sống sót thế nào: mỗi ngày mấy trận đại chiến, sống chết chỉ trong một khoảnh. Lão thấy vô số tu sĩ mạnh mẽ — có kẻ chỉ động ngón tay là giết được lão. Những Nguyên Anh khác của Triệu quốc — như một vị thuỷ tổ của Hằng Nhạc Phái — lão tận mắt thấy bị một tu sĩ trông rất bình thường nuốt cả da lẫn xương.')])
+     thoai=[dan(0.3, 'Năm trăm năm ấy, lão không biết mình sống sót thế nào: mỗi ngày mấy trận đại chiến, sống chết chỉ trong một khoảnh. Lão thấy vô số tu sĩ mạnh mẽ — có kẻ chỉ động ngón tay là giết được lão. Những Nguyên Anh khác của Triệu quốc — như một vị lão tổ của Hằng Nhạc Phái — lão tận mắt thấy bị một tu sĩ trông rất bình thường nuốt cả da lẫn xương.')])
 shot('s28', dai=6.0, **TH(), nv=dict(p=PNd(dung(PN, 150, 'sau'), dung(PN, 150, 'chap', t0=3.6), tt(PN, 150, t0=3.8, spine=[0.35, 0, 0], handR=[-0.05, 1.15, 0.3], handL=[0.05, 1.15, 0.3], fingR='om', fingL='om'), bieucam_co=dict(sad=0.4, angry=0.3))), may=[cam('p', goc=-20, xa=0.8, fov=28)],
      thoai=[dan(0.3, 'Càng thấy nhiều — lão càng sợ. Càng sợ — lão càng không cam: không cam cả đời mắc kẹt ở Nguyên Anh. Năm trăm năm vực ngoại cho lão biết — trên Nguyên Anh, ngoài Hoá Thần, còn có Anh biến.'), noi('pnt', 'p', None, 'Huyền Đạo Tông Phác Nam Tử — bái kiến sứ giả đại nhân.')])
 HAI_T = lambda **k: dict(dict(p=PNd(dung(PN, 150, 'sau'), nhin=[[0, 'nv:sg']]), sg=SGd(nhin=[[0, 'nv:p']])), **k)
@@ -148,14 +148,14 @@ BON = dict(p=PNd(dung(PN, 150, 'sau')), dt=dict(ma=DTT, hd=[dung(DT_T, 170, 'sau
 shot('s41', dai=5.0, **CAN(), hu=GIO, nv=dict(BON), may=[dict(t=0, vi=[-8, 1.6, -2], nhin=[-3, 1.4, -8], fov=50, den=dict(vi=[8, 1.6, -2], nhin=[3, 1.4, -8]))],
      chu=[dict(text='Phác Nam Tử · Dạ Tự Tại · đạo nhân tóc trắng (Phiêu Miểu Tông) · lão gầy (Thiên Đạo Môn)', kieu='goc', tu=0.6, den=4.6)])
 shot('s42', dai=4.6, **CAN(), nv=dict(BON, sg=SGd(bay([[0, SG[0], 0, SG[1]], [1.6, SG[0], 6, SG[1] + 2]], lech=-20), tt([SG[0], SG[1] + 2], -20, t0=1.6, cao=6, spine=[0.2, 0, 0], head=[-0.4, 0, 0], handR=[-0.05, 1.15, 0.3], handL=[0.05, 1.15, 0.3], fingR='om', fingL='om'), bieucam_co=dict(sad=0.2, angry=0.2))),
-     may=[dict(t=0, vi=[-4, 2, -4], nhin=dict(nv='sg', bo='nguc'), fov=48)], thoai=[noi('lds', 'sg', 1.8, 'Giám sát sứ tu chân quốc cấp ba — Lâm Dịch — cung nghênh sứ giả liên minh giá lâm!', to=1.1)])
+     may=[dict(t=0, vi=[-4, 2, -4], nhin=dict(nv='sg', bo='nguc'), fov=48)], thoai=[noi('lds', 'sg', 1.8, 'Sứ giả giám sát tu chân quốc cấp ba — Lâm Dịch — cung nghênh sứ giả liên minh giá lâm!', to=1.1)])
 SG_TREN = lambda: SGd(tt([SG[0], SG[1] + 2], -20, cao=6, spine=[0.2, 0, 0], head=[-0.4, 0, 0]))
 shot('s43', dai=5.0, **CAN(dau=[0.4, 99]), nv=dict(BON, sg=SG_TREN()), cham=[[0.6, 4.0, 0.5]], may=[dict(t=0, vi=[0, 4, 30], nhin=[0, 140, -20], fov=68)], hk=dict(rung=[[0.6, 0.8]], va=[[1.4, 0.15]]), am=dict(sfx=[['gio-manh', 0.4, 0.7, 4.4], ['gam', 1.4, 0.8]]))
 NGUC = lambda v: dict(loai='loe-diem', vi=[v[0], 1.3, v[1]], tu=0.4, mau='trang', co=0.15)
 shot('s44', dai=5.0, **CAN(dau=[-9, 99]), hu=[NGUC(PN), NGUC(DT_T), NGUC([-5.4, -7.2]), NGUC([6, -7])], nv={k: dict(v, bieucam_co=dict(sad=0.8, surprised=0.8), nhin=[[0, [0, 140, -8]]]) for k, v in BON.items()}, may=[dict(t=0, vi=[0, 1.0, 0], nhin=[0, 2.4, -10], fov=64)], hk=dict(rung=[[0, 5]]),
      thoai=[dan(0.4, 'Không ai nghi ngờ: chỉ cần đối phương nhìn thêm một lát — nguyên anh trong người họ sẽ không chịu nổi uy áp mà tự nổ.')])
 shot('s45', dai=6.0, **CAN(dau=[-9, 99]), nv=dict(p=PNd(dung(PN, 150, 'sau'), khong_chop=True, mau=[0.85, 0.85, 0.85], bieucam_co=dict(surprised=0.6, sad=0.7), nhin=[[0, [0, 140, -8]]])), may=[cam('p', goc=-30, xa=0.75, fov=28)], chu=[dict(text='Cự Ma tộc', kieu='goc', tu=3.0, den=5.6)],
-     thoai=[noi('pnt', 'p', 0.3, 'Hình dạng này ta quá quen… là cao thủ Cự Ma tộc ở vực ngoại chiến trường — tộc này chỉ dựa vào nuốt người khác mà tăng tu vi. Vị thuỷ tổ Hằng Nhạc năm ấy — chính là bị một cao thủ Cự Ma tộc chưa lộ bản thể… nuốt mất.', nghi=True)])
+     thoai=[noi('pnt', 'p', 0.3, 'Hình dạng này ta quá quen… là cao thủ Cự Ma tộc ở vực ngoại chiến trường — tộc này chỉ dựa vào nuốt người khác mà tăng tu vi. Vị lão tổ Hằng Nhạc năm ấy — chính là bị một cao thủ Cự Ma tộc chưa lộ bản thể… nuốt mất.', nghi=True)])
 # ĐOẠN H — LỆNH BÀI, HẠT CHÂU
 DAUc = CAN(dau=[-9, 99])
 shot('s46', dai=8.0, **DAUc, nv=dict(BON, sg=SG_TREN()), may=[dict(t=0, vi=[0, 40, 30], nhin=[0, 140, -12], fov=58)], hk=dict(rung=[[0.4, 7]]),

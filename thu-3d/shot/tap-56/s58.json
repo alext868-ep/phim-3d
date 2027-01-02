@@ -1,0 +1,113 @@
+{
+ "dai": 12.5,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    7,
+    0
+   ],
+   "r": 40,
+   "tu": -1,
+   "mau": 1842210
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 20,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.5,
+    "relaxed": 0.3
+   },
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30,
+   "den": {
+    "fov": 28
+   }
+  },
+  {
+   "t": 6.5,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 1.3,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 36
+  }
+ ],
+ "hk": {
+  "loc": "grayscale(0.85) brightness(0.95) contrast(1.1)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Quy tắc sinh tồn của tu chân giới — giờ cậu đã thấm vào thân: tu chân giới tàn khốc hơn phàm giới. Vật cạnh thiên trạch, nhược nhục cường thực — muốn sống, phải mạnh lên. Mạnh tới mức ai cũng sợ — mới không bị ức hiếp.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s58"
+}

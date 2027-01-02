@@ -78,7 +78,7 @@ NGU = [dict(loai='qua-cau', vi=[-2 + i, 2.2, -2], r=0.3, mau=m, tu=0.4 + i * 0.3
 shot('s17', dai=9.0, **MC, hu=NGU, nv={}, may=[dict(t=0, vi=[0, 2.0, 2.8], nhin=[0, 1.9, -2], fov=54)], hk=MH, chu=[dict(text='Kim · Mộc · Thuỷ · Hoả · Thổ', kieu='goc', tu=0.6, den=8.6)],
      thoai=[dan(0.3, 'Theo phỏng đoán của Tư Đồ Nam: hạt châu phải hút kim, mộc, thuỷ, hoả, thổ — năm loại linh khí — tới viên mãn, mới thật sự mở được, để nhận chủ. Linh khí thuỷ đã viên mãn từ lâu — nên hình mây trên châu mất, đổi thành lá cây: nghĩa là cần linh khí thuộc tính mộc. Nhưng vật liệu mộc cực khó tìm — ở giao dịch hội Đằng gia thành cậu từng thấy vài món, giá trên trời; cậu cũng không biết có được thì làm sao cho châu hút; thậm chí không chắc chúng có giúp châu tiến hoá được không — nên ý ấy đành gác lại.')])
 shot('s18', dai=4.6, **HB(), hu=LA(2, -3), nv=dict(vl=VL_CHAU(khong_chop=True, bieucam=[[0, dict(surprised=0.3)], [2.6, dict(angry=0.3)]])), may=[CAM_NHIN()],
-     thoai=[nghi(0.3, 'Giờ châu lại tự thêm một lá… chuyện này đáng ngẫm. Không vội đi nữa. Ít nhất — phải đợi châu tiến hoá xong, hoặc hiểu được bí ẩn trong đó, rồi hãy đi.')])
+     thoai=[nghi(0.3, 'Giờ châu lại tự thêm một lá… chuyện này đáng ngẫm.')])
 # ĐOẠN D — THỬ LỐI
 shot('s19', dai=4.0, **HB(mo=1.0), hu=[dict(loai='phun-khi', tu_vi=[0.4, 1.25, 0.1], den_vi=[2.9, 0.9, 0], tu=0.6, den=1.2, mau=[0.4, 0.7, 1.0], day=0.03), dict(loai='suong', vi=[2.8, 0.9, 0], tu=1.0)],
      nv=dict(vl=VLd(dict(hd='toa-thien', vi=[0, 0], huong=90), dict(hd='toa-thien', vi=[0, 0], huong=90, t0=0.4, p=dict(handR=[-0.1, 1.3, 0.5], fingR='chi')), bieucam=[[0.4, dict(angry=0.5)]])), cham=[[0.4, 3.0, 0.5]], may=[dict(t=0, vi=[-1.6, 1.5, 1.6], nhin=[2.2, 1.0, 0], fov=54)], hk=dict(va=[[1.0, 0.1]]))
@@ -87,7 +87,7 @@ CG = [2, -1]; CGC = 3.2
 H5 = lambda **bc: dict(boicanh='hang-thi-am', gio='dem', bc=dict(dict(kieu='nam-cot'), **bc))
 MN_NGOI = dict(ma=MN, hd=[dict(hd='toa-thien', vi=[-1.2, 0.2], huong=-90)], bieucam_co=dict(angry=0.2), nhin=[[0, 'nv:vl']])
 shot('s21', dai=5.0, **H5(), nv=dict(mn=MN_NGOI, vl=VLd(di([-6, 0.4], [-3.4, 0.4], 0, 1.0), dung([-3.4, 0.4], 90, t0=1.0), bieucam=[[1.0, dict(surprised=0.4)]])), may=[cam('mn', goc=-35, xa=1.2, fov=32)],
-     thoai=[noi('mn', 'mn', 0.8, 'Sư tổ xin trở về. Thuỷ tổ trước khi đi dặn kỹ: bất kỳ ai cũng không được tự ý rời hang của mình. Sư tổ đừng làm khó tôi.')])
+     thoai=[noi('mn', 'mn', 0.8, 'Sư tổ xin trở về. Lão tổ trước khi đi dặn kỹ: bất kỳ ai cũng không được tự ý rời hang của mình. Sư tổ đừng làm khó tôi.')])
 shot('s22', dai=5.0, **H5(), nv=dict(mn=MN_NGOI, vl=VLd(dung([-3.4, 0.4], 90), tt([-3.4, 0.4], 90, t0=0.4, head=[0.2, 0, 0]), dung([-3.4, 0.4], 90, t0=0.8), di([-3.4, 0.4], [-5.6, 0.4], 1.4, 2.6), dung([-5.6, 0.4], -90, t0=2.6), khong_chop=True, bieucam_co=dict(angry=0.4))), may=[cam(goc=-30, xa=0.8, fov=28)],
      thoai=[nghi(0.3, 'Chuyện có biến! Canh gác nghiêm — là trong dự liệu. Nhưng nghiêm đến mấy, cũng đâu cần đặt một cao thủ Trúc Cơ trung kỳ ngay ngoài hang ta? Lúc tới — ta nhớ rõ chỗ ấy chỉ có một đệ tử tầng mười ba.')])
 QX = [['quan-tai-nho', 'spine', dict(pos=[0, 0.1, -0.55])]]
@@ -135,7 +135,7 @@ TIEU_VL = [dict(loai='loe-diem', vi=[6, 1.2, 4], tu=0, mau='lam2', co=0.08)]
 shot('s41', dai=6.0, **HS(), hu=CAY + TIEU_VL, nv=dict(x=XAC()), cham=[[0.6, 5.0, 0.5]], may=[dict(t=0, vi=[6, 5.5, 11], nhin=[1, 1.2, -2], fov=60, den=dict(vi=[9, 7, 15], fov=64))], hk=dict(TT_HK, loc='brightness(1.3) saturate(0.7) hue-rotate(20deg) contrast(1.1)'))
 shot('s42', dai=6.0, **HS(), hu=CAY, nv=dict(x=XAC()), cham=[[0, 6, 0.6]], may=[dict(t=0, vi=[1.5, 4.0, 2.5], nhin=[0.5, 1.4, -2], fov=44, den=dict(fov=38))], hk=dict(TT_HK, loc='brightness(1.3) saturate(0.7) hue-rotate(20deg) contrast(1.1)'))
 shot('s43', dai=6.0, **HB(khi=-3), nv=dict(vl=TOA(khong_chop=True, bieucam_co=dict(surprised=0.5, angry=0.3))), may=[CAM_NHIN()],
-     thoai=[nghi(0.3, 'Cái xác khổng lồ này — rõ ràng bị cố ý ném vào đây — để làm chất dinh dưỡng cho thứ cây tím xanh kia. Thi Âm Tông có được hàn khí phẩm địa âm — đáp án là thứ cây này. Cả việc châu tiến hoá — ắt cũng liên quan mật thiết tới nó.')])
+     thoai=[nghi(0.3, 'Cái xác khổng lồ này — rõ ràng bị cố ý ném vào đây — để làm chất dinh dưỡng cho thứ cây tím xanh kia.')])
 # ĐOẠN F — TIẾNG LẨM BẨM
 shot('s44', dai=4.0, **HS(), hu=CAY, nv=dict(x=XAC()), may=[dict(t=0, vi=[12, 2.5, 10], nhin=[0, 3.5, -2], fov=56)], hk=dict(TT_HK, loc='brightness(0.8) saturate(0.6) hue-rotate(20deg) contrast(1.2)'))
 shot('s45', dai=4.0, **HS(), hu=CAY + [dict(loai='khoi', vi=[0, 2, -8], cao=3, n=18, co=1.0, a=0.5, mau=[0.3, 0.3, 0.35], tu=0.8)], nv=dict(x=XAC()), may=[dict(t=0, vi=[8, 2.4, 8], nhin=[-2, 3, -6], fov=60)], hk=dict(TT_HK, loc='brightness(0.75) saturate(0.6) contrast(1.2)'),
@@ -156,7 +156,7 @@ shot('s53', dai=4.0, **HB(), hu=LA(3, -3), nv=dict(vl=VL_CHAU()), may=[dict(CAN_
 shot('s54', dai=7.0, **HB(), nv=dict(vl=VL_CHAU(bieucam_co=dict(sad=0.2))), may=[CAM_NHIN()],
      thoai=[nghi(0.3, 'Số lá — chắc cũng như mây trước kia — mười cái. Theo kinh nghiệm lúc thêm mây: càng về sau, thêm lá càng chậm. Nếu chỉ nhờ hàn khí nơi này thấm — e phải mấy năm mới đủ linh khí mộc viên mãn.')])
 shot('s55', dai=6.0, **HB(), nv=dict(vl=TOA(bieucam=[[0, dict(sad=0.3)], [2.0, dict(angry=0.3, happy=0.2)]])), may=[cam(goc=25, xa=0.75, fov=28)],
-     thoai=[nghi(0.3, 'Nhưng Thi Âm Tông không phải chỗ ở lâu… Hay là — dò lần nữa, tìm đường cho thân thể vào được, tự xuống bắt mấy cây tím xanh — ắt khiến hạt châu tiến hoá điên cuồng……')])
+     thoai=[nghi(0.3, 'Hay là — dò lần nữa, tìm đường cho thân thể vào được, tự xuống bắt mấy cây tím xanh — ắt khiến hạt châu tiến hoá điên cuồng……')])
 shot('s56', dai=6.0, **HB(), nv=dict(vl=TOA(bieucam=[[0, dict(sad=0.4, angry=0.3)], [4.0, dict(blink=0.5)]])), may=[CAM_NHIN()],
      thoai=[nghi(0.3, 'Nhưng — quá nguy hiểm. Với tu vi hiện tại, cẩn thận đến mấy, cơ hội lấy được cây cũng không lớn — lại rất có thể mất mạng vì nó.')])
 # ĐOẠN H — VỎ KIẾM (lơ lửng trước người, ở (0.75, 1.2, 0))
@@ -168,9 +168,9 @@ shot('s57', dai=4.0, **HB(), hu=[dict(loai='vat-bay', ten='vo-kiem', duong=[[0.4
 shot('s58', dai=7.0, **HB(), hu=[VK()], nv=dict(vl=TOA()), may=[dict(CAN_VK, den=dict(fov=30))],
      thoai=[dan(0.3, 'Từ khi có được vỏ kiếm, Vương Lâm chỉ tế luyện nó một lần — trong lần bế quan sau khi đoạt cơ Đằng Lệ. Tuy chưa thành, cậu đã nắm được chút cách dùng; hiệu quả chưa tốt nhất — tới giờ, tối đa chỉ cho kiếm chìm ba phần năm. Cậu nghiên cứu nó rất lâu — ngay Tư Đồ Nam cũng nói: vỏ kiếm này rất lạ, giá trị vượt xa thanh tiểu kiếm đã huyết luyện.')])
 shot('s59', dai=8.0, **HB(), hu=[VK()], nv=dict(vl=TOA(bieucam_co=dict(blink=0.3))), may=[cam(goc=-20, xa=0.8, fov=28)],
-     thoai=[nghi(0.3, 'Trương Hổ từng nói — kiếm và vỏ là sư phụ y tìm được trong một cổ động; ngoài sư phụ y ra — chưa tới Kết Đan thì không luyện hoá được. Lời ấy thật giả lẫn lộn: không phải không luyện được — mà dưới Kết Đan thì tốn quá lâu, hao linh lực quá lớn; nếu Kết Đan thành — nhờ đan hoả, có thể rút ngắn rất nhiều. Tiếc là huyết luyện chỉ dùng được cho một vật — không thì làm luôn cho vỏ kiếm, mọi chuyện đơn giản hơn nhiều.')])
+     thoai=[nghi(0.3, 'Trương Hổ từng nói — kiếm và vỏ là sư phụ y tìm được trong một cổ động; ngoài sư phụ y ra — chưa tới Kết Đan thì không luyện hoá được. Lời ấy thật giả lẫn lộn: không phải không luyện được — mà dưới Kết Đan thì tốn quá lâu, hao linh lực quá lớn; nếu Kết Đan thành — nhờ đan hoả, có thể rút ngắn rất nhiều.')])
 shot('s60', dai=8.0, **HB(), hu=[VK()], nv=dict(vl=TOA(bieucam_co=dict(angry=0.3))), may=[cam(goc=25, xa=0.8, fov=28)],
-     thoai=[nghi(0.3, 'Muốn tăng uy lực phi kiếm — vỏ kiếm nhất định phải tế luyện lại. Ta không có kim đan — nhưng có hàn đan tu được từ Hoàng Tuyền Thăng Khiếu Quyết. Linh lực âm hàn trong người giờ đều lấy hàn đan làm chủ. Tư Đồ từng dặn: hàn đan kém kim đan rất xa — không tới bất đắc dĩ, đừng để nó rời thân; lâu một chút là tan mất. Nhưng giờ tu vi đã tới đỉnh Trúc Cơ sơ kỳ — luyện hẳn dễ hơn lần trước.')])
+     thoai=[nghi(0.3, 'Muốn tăng uy lực phi kiếm — vỏ kiếm nhất định phải tế luyện lại. Ta không có kim đan — nhưng có hàn đan tu được từ Hoàng Tuyền Thăng Khiếu Quyết. Linh lực âm hàn trong người giờ đều lấy hàn đan làm chủ.')])
 SUONG_VK = [dict(loai='phun-khi', nv='vl', den_vi=VKV, tu=0.6, den=1.6, mau=[0.4, 0.7, 1.0], day=0.04), dict(loai='suong', vi=VKV, tu=1.4), dict(loai='hat-linh', tam=VKV, r=0.35, cao=0.12, n=30, mau='lam2', tu=1.4)]
 shot('s61', dai=5.0, **HB(), hu=[VK()] + SUONG_VK, nv=dict(vl=TOA(bieucam=[[0.5, dict(aa=0.6)]])), cham=[[0.6, 4.0, 0.5]], may=[dict(t=0, vi=[1.5, 1.6, 1.2], nhin=[0.5, 1.2, 0], fov=48)])
 XOAY_VK = [dict(loai='vat-bay', ten='vo-kiem', duong=[[0, *VKV], [5, *VKV]], co=1.1, cung=0), dict(loai='kim-giao', tam=VKV, r=0.5, toc=0.5, mau=[0.45, 0.75, 1.0]), dict(loai='hat-linh', tam=VKV, r=0.5, cao=0.15, n=40, mau='lam2')]
@@ -182,7 +182,7 @@ NAM_CANH = [dict(loai='phap-tran', vi=VKV, co=0.32, mau='lam', tu=1.0, dung=[1, 
 shot('s65', dai=5.0, **HB(), hu=XOAY_VK + NAM_CANH, nv=dict(vl=TOA()), cham=[[0.6, 4.0, 0.5]], may=[dict(CAN_VK, den=dict(fov=28))], chu=[dict(text='trận pháp năm cánh', kieu='goc', tu=2.0, den=4.6)])
 VK_YEN = [VK(), dict(NAM_CANH[0], tu=-3)]
 shot('s66', dai=7.0, **HB(), hu=VK_YEN, nv=dict(vl=TOA(bieucam=[[0, dict(relaxed=0.4)]])), may=[cam(goc=-30, xa=0.75, fov=28)], chu=[dict(text='5000 đạo → 1000 đạo', kieu='goc', tu=2.0, den=6.4)],
-     thoai=[nghi(0.3, 'Tu vi mạnh hơn trước gần năm lần. Lần trước dùng cách Tư Đồ Nam dạy — dùng linh khí bức trận pháp trong vỏ ra — đánh hơn năm nghìn đạo, cuối cùng kiệt sức. Giờ mới đánh một nghìn đạo — trận pháp đã hiện. Tu vi tuy tăng nhiều — so với Kết Đan vẫn kém quá xa. Tư Đồ từng nói — Kết Đan chỉ cần vài đạo là bức được trận ra.')])
+     thoai=[nghi(0.3, 'Tu vi mạnh hơn trước gần năm lần. Lần trước dùng cách Tư Đồ Nam dạy — dùng linh khí bức trận pháp trong vỏ ra — đánh hơn năm nghìn đạo, cuối cùng kiệt sức, không còn tinh lực luyện tiếp. Giờ mới đánh một nghìn đạo — trận pháp đã hiện. Tu vi tuy tăng nhiều — so với Kết Đan vẫn kém quá xa. Tư Đồ từng nói — Kết Đan chỉ cần vài đạo là bức được trận ra.')])
 TT = lambda *pha, vi='hong', **k: dict({'loai': 'than-trong', 'nv': 'vl', 'vi': vi, 'pha': [list(p) for p in pha]}, **k)
 shot('s67', dai=5.0, **HB(), hu=VK_YEN + [TT((0, 'tinh-the', dict(r=0.15))), TT((2.0, 'xuc-tu', dict(r=0.12)), vi='nguc', tu=2.0)], nv=dict(vl=VLd(dict(hd='toa-thien', vi=[0, 0], huong=90, p=dict(handR=[0.02, 0.9, 0.2], fingR='chi')), dict(hd='toa-thien', vi=[0, 0], huong=90, t0=1.6, p=dict(handR=[0.02, 1.25, 0.2], fingR='chi')), mau=[0.75, 0.85, 1.0], bieucam=[[0.6, dict(sad=0.9, angry=0.6)]])),
      cham=[[0.6, 4.0, 0.5]], may=[dict(t=0, vi=dict(nv='vl', bo='nguc', goc=15, xa=1.2, cao=-0.1), nhin=dict(nv='vl', bo='nguc', lech=[0, -0.1, 0]), fov=34)], hk=dict(loc='brightness(0.75) saturate(0.7) contrast(1.15)'))

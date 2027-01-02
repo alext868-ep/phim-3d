@@ -1,0 +1,187 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "phap-tran",
+   "vi": [
+    0,
+    0.05,
+    -8
+   ],
+   "co": 3.2,
+   "mau": "xam",
+   "tu": -1,
+   "xoay": 0.05
+  }
+ ],
+ "nv": {
+  "t0": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.2,
+      4.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.2,
+      4.6
+     ],
+     "huong": 180,
+     "p": {
+      "head": [
+       -0.2,
+       0,
+       0
+      ]
+     },
+     "t0": 0.6
+    }
+   ]
+  },
+  "t1": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.6,
+      5.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -0.6,
+      5.0
+     ],
+     "huong": 180,
+     "p": {
+      "head": [
+       -0.2,
+       0,
+       0
+      ]
+     },
+     "t0": 0.8
+    }
+   ]
+  },
+  "t2": {
+   "ma": "dan-lang-2",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      4.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1,
+    "relaxed": 0.6
+   }
+  },
+  "t3": {
+   "ma": "hoang-y-de-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      5.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.6,
+      5.0
+     ],
+     "huong": 180,
+     "p": {
+      "head": [
+       -0.2,
+       0,
+       0
+      ]
+     },
+     "t0": 1.2000000000000002
+    }
+   ]
+  },
+  "t4": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.2,
+      4.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.2,
+      4.6
+     ],
+     "huong": 180,
+     "p": {
+      "head": [
+       -0.2,
+       0,
+       0
+      ]
+     },
+     "t0": 1.4
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.4,
+    1.7,
+    7.0
+   ],
+   "nhin": [
+    0,
+    1.4,
+    4.6
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Tiểu phái, gia tộc, tán tu — không có tư cách vào vực ngoại. Họ tới để xem cho biết. Nghe nói, lúc vực ngoại mở, từ thông đạo sẽ toả ra rất nhiều linh khí — hấp thu được một chút — cũng bằng bao nhiêu ngày tu luyện.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s08"
+}

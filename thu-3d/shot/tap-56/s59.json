@@ -1,0 +1,143 @@
+{
+ "dai": 15.5,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    7,
+    0
+   ],
+   "r": 40,
+   "tu": -1,
+   "mau": 1842210
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 20,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 20,
+     "p": {
+      "handR": [
+       0.05,
+       1.3,
+       0.18
+      ],
+      "fingR": "om"
+     },
+     "t0": 9.0
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   },
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.4
+     }
+    ],
+    [
+     9.0,
+     {
+      "sad": 0.9,
+      "angry": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  },
+  {
+   "t": 8.0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "grayscale(0.85) brightness(0.95) contrast(1.1)"
+ },
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Nếu giờ ta là Hoá Thần, hay Anh biến — dù giết Đằng Lệ, hay giết sạch cả Đằng gia thành — Đằng Hoá Nguyên chắc cũng không dám nói một chữ \"không\", càng không dám đi tìm cha mẹ ta…… Thực lực — tất cả là thực lực. Chỉ thành cường giả — mới quyết định được sinh tử người khác.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s59"
+}

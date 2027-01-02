@@ -240,7 +240,7 @@
     ]
    },
    "fov": 32,
-   "t": 15.22
+   "t": 15.18
   },
   {
    "vi": [
@@ -267,12 +267,12 @@
     ],
     "fov": 40
    },
-   "t": 17.59
+   "t": 17.63
   }
  ],
  "chu": [
   {
-   "text": "Xanh — thuỷ tổ · Lam thẫm — sư tổ · Lam nhạt — trưởng lão · Trắng — đệ tử",
+   "text": "Xanh — lão tổ · Lam thẫm — sư tổ · Lam nhạt — trưởng lão · Trắng — đệ tử",
    "kieu": "goc",
    "tu": 14.5,
    "den": 20.8
@@ -281,7 +281,7 @@
  "thoai": [
   {
    "vai": "mn",
-   "text": "Sư tổ — lúc nãy ngài chưa có ngọc giản, ta với ngài xưng ngang vai không sao. Giờ ngài có rồi — môn quy Thi Âm Tông nghiêm ngặt, ta sao dám gọi Vương huynh nữa…… Ngài xem màu ngọc giản của ta — ngọc giản là bằng chứng thân phận duy nhất của Thi Âm Tông: thuỷ tổ màu xanh, sư tổ lam thẫm, trưởng lão lam nhạt; còn lại đệ tử — đều màu trắng.",
+   "text": "Sư tổ — lúc nãy ngài chưa có ngọc giản, ta với ngài xưng ngang vai không sao. Giờ ngài có rồi — môn quy Thi Âm Tông nghiêm ngặt, ta sao dám gọi Vương huynh nữa…… Ngài xem màu ngọc giản của ta — ngọc giản là bằng chứng thân phận duy nhất của Thi Âm Tông: lão tổ màu xanh, sư tổ lam thẫm, trưởng lão lam nhạt; còn lại đệ tử — đều màu trắng.",
    "at": 0.3,
    "nv": "mn"
   }

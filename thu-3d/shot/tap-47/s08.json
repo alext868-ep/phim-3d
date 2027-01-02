@@ -82,7 +82,7 @@
   {
    "loai": "khoi",
    "vi": [
-    -8.430860982720548,
+    -8.430860982720546,
     0.05,
     -3.5
    ],
@@ -190,7 +190,7 @@
   {
    "loai": "khoi",
    "vi": [
-    5.35299007468245,
+    5.352990074682451,
     0.05,
     -9.9
    ],
@@ -748,7 +748,7 @@
       200
      ],
      "huong": 0,
-     "t0": 19.43
+     "t0": 19.88
     }
    ],
    "bieucam": [
@@ -1016,7 +1016,7 @@
       200
      ],
      "huong": 0,
-     "t0": 19.43
+     "t0": 19.88
     }
    ],
    "bieucam": [
@@ -1284,7 +1284,7 @@
       200
      ],
      "huong": 0,
-     "t0": 19.43
+     "t0": 19.88
     }
    ],
    "bieucam": [
@@ -1552,7 +1552,7 @@
       200
      ],
      "huong": 0,
-     "t0": 19.43
+     "t0": 19.88
     }
    ],
    "bieucam": [
@@ -1820,7 +1820,7 @@
       200
      ],
      "huong": 0,
-     "t0": 19.43
+     "t0": 19.88
     }
    ],
    "bieucam": [
@@ -2088,7 +2088,7 @@
       200
      ],
      "huong": 0,
-     "t0": 19.43
+     "t0": 19.88
     }
    ],
    "bieucam": [
@@ -2256,7 +2256,7 @@
     ],
     "fov": 54
    },
-   "t": 19.43
+   "t": 19.88
   }
  ],
  "hk": {
@@ -2267,7 +2267,7 @@
  "thoai": [
   {
    "vai": "dan",
-   "text": "Cấm chế lợi hại thế — ắt có trọng bảo. Nghĩ vậy không ít — mấy cự kiêu ma đạo dẫn đầu, vô số cao thủ ùa tới, loay hoay mãi mới phá được cấm chế, vào tìm. Nhưng điều khiến tất cả sửng sốt — bình nguyên chẳng có gì. Có kẻ tức tối đào cả dưới đất — cuối cùng vẫn không thu được gì. Lần tìm báu ấy thành trò cười bị chính đạo chê bai — dần dần, bình nguyên bị quên lãng.",
+   "text": "Cấm chế lợi hại thế — ắt có trọng bảo. Nghĩ vậy không ít — mấy cự kiêu ma đạo dẫn đầu, vô số cao thủ ùa tới, loay hoay mãi mới phá được cấm chế, vào tìm. Nhưng điều khiến tất cả sửng sốt — bình nguyên chẳng có gì. Có kẻ tức tối đào cả dưới đất — cuối cùng vẫn không thu được gì. Lần tìm báu ấy thành một trò cười, bị chính đạo liên minh chê cười. Dần dần — nơi có cấm chế lợi hại mà không có bảo vật ấy, bị mọi người lãng quên.",
    "at": 0.3
   }
  ],

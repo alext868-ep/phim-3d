@@ -66,7 +66,7 @@ shot('s11', dai=6.0, boicanh='cho-huyen', gio='sang', bc={}, nv={}, may=[dict(t=
      thoai=[dan(0.3, 'Cách đó trăm dặm có một trấn nhỏ. Vương gia — trong mười dặm tám làng là vọng tộc nhất nhì. Nghe đồn trong tộc có mấy người đã bái vào môn phái tiên nhân — ở trấn hẻo lánh này, ai ai cũng biết.')])
 shot('s12', dai=5.0, boicanh='cho-huyen', gio='sang', bc={}, hu=[dict(loai='vat', ten='bao-tai', vi=[1.2, 0.2, 0.5], co=1.0), dict(loai='vat', ten='tuong-go', vi=[0.6, 0.8, 0.3], co=3)], nv=dict(a=dict(ma='dan-lang-1', hd=[tt([0.8, 0.2], 180, spine=[0.4, 0, 0], handR=[-0.1, 0.9, 0.4], handL=[0.1, 0.9, 0.4], fingR='cam', fingL='cam')])),
      may=[dict(t=0, vi=[-2, 1.6, 4.5], nhin=[0.5, 1, 0], fov=52, den=dict(vi=[2, 1.6, 4.5]))], hk=NONG,
-     thoai=[dan(0.3, 'Vương gia xuất thân thợ mộc; trong trấn có mấy xưởng, mấy cửa tiệm lớn nhỏ. Trong mắt người ngoài — Vương gia gần như là tộc lớn nhất trong vòng mấy chục dặm. Cả trấn — xa hoa nhất, là đại trạch tổ của Vương gia.')])
+     thoai=[dan(0.3, 'Vương gia xuất thân thợ mộc; trong trấn có vô số cửa hàng, cửa hiệu lớn nhỏ. Trong mắt người ngoài — Vương gia gần như là tộc lớn nhất trong vòng mấy chục dặm. Cả trấn — xa hoa nhất, là đại trạch tổ của Vương gia.')])
 CONG = [0.6, 8.6]; EM = [1.4, 8.2]
 VDd = lambda *hd, **k: dict(dict(ma=VD, hd=list(hd) or [dung(CONG, 180)], cam=[['quat', 'rightHand', dict(pos=[0, 0.03, 0.04])]]), **k)
 EVDd = lambda *hd, **k: dict(dict(ma=EVD, hd=list(hd) or [dung(EM, -110)]), **k)
@@ -74,18 +74,18 @@ DTN = DT('sang')
 shot('s13', dai=5.0, **DTN, hu=[dict(loai='khoi', vi=[0, 0.1, 9], cao=0.6, n=8, co=1.2, a=0.12, mau=[1, 0.95, 0.85])], nv=dict(vd=VDd(tt(CONG, 180, handR=[-0.38, 1.05, 0.3], fingR='cam'), tt(CONG, 180, t0=0.6, handR=[-0.3, 1.15, 0.38], fingR='cam'), tt(CONG, 180, t0=1.2, handR=[-0.38, 1.05, 0.3], fingR='cam'), bieucam_co=dict(sad=0.4, angry=0.3))),
      may=[cam('vd', goc=-25, xa=1.1, fov=30)], hk=NONG, thoai=[noi('vd', 'vd', 0.6, 'Cái trời chết tiệt — nóng không cho người ta sống.')])
 shot('s14', dai=5.0, **DTN, nv=dict(em=EVDd(di([-3, 2], [EM[0], EM[1]], 0, 3.6), dung(EM, -110, t0=3.6), cam=[['bat', 'rightHand', dict(pos=[0, 0.03, 0.04])]], bieucam=[[3.6, dict(happy=0.7)]]), vd=VDd()), may=[dict(t=0, vi=[3, 2.2, 12], nhin=[0, 1.2, 5], fov=54)], hk=NONG,
-     thoai=[noi('evd', 'em', 3.8, 'Anh — uống bát nước mơ chua giải nhiệt đi.')])
+     thoai=[noi('evd', 'em', 3.8, 'Huynh à — uống hết bát canh dâu tây này cho giải khát đi.')])
 HAI = lambda **k: dict(dict(vd=VDd(dung(CONG, 110), nhin=[[0, 'nv:em']]), em=EVDd(nhin=[[0, 'nv:vd']])), **k)
 shot('s15', dai=5.0, **DTN, nv=HAI(vd=VDd(dung(CONG, 110), tt(CONG, 110, t0=0.3, handR=[-0.05, 1.5, 0.2], fingR='cam', head=[-0.3, 0, 0]), dung(CONG, 110, t0=1.6), cam=[['bat', 'rightHand', dict(pos=[0, 0.03, 0.04])]], bieucam=[[1.6, dict(happy=0.8)]])), may=[cam('vd', goc=-30, xa=0.9, fov=30)], hk=NONG,
-     thoai=[noi('vd', 'vd', 1.8, 'Các ông chủ biết hưởng thật — nước mơ chua ướp lạnh ngon quá! Em — lúc ra, không để Hạo thiếu gia thấy chứ?')])
+     thoai=[noi('vd', 'vd', 1.8, 'Chỉ có lão gia là biết hưởng — canh dâu tây này ngon quá! Tiểu muội — lúc ra, có ai thấy không?')])
 shot('s16', dai=5.0, **DTN, nv=HAI(em=EVDd(dung(EM, -110), tt(EM, -110, t0=0.3, handR=[-0.38, 1.1, 0.32], fingR='cam'), cam=[['quat', 'rightHand', dict(pos=[0, 0.03, 0.04])]], bieucam_co=dict(happy=0.6))), may=[cam('em', goc=25, xa=0.85, fov=30)], hk=NONG,
-     thoai=[noi('evd', 'em', 0.4, 'Anh yên tâm — thiếu gia không thấy em đâu, em nhân lúc thiếu gia không để ý mới chạy ra. Mà Hạo thiếu gia tốt lắm — có thấy cũng chẳng sao.')])
+     thoai=[noi('evd', 'em', 0.4, 'Huynh yên tâm — thiếu gia không thấy muội đâu, muội nhân lúc thiếu gia không để ý mới chạy ra. Mà thiếu gia cũng là người tốt — có thấy cũng chẳng sao.')])
 shot('s17', dai=6.0, **DTN, nv=HAI(vd=VDd(dung(CONG, 110), bieucam_co=dict(happy=0.6))), may=[cam('vd', goc=-25, xa=0.85, fov=30)], hk=NONG,
-     thoai=[noi('vd', 'vd', 0.3, 'Đúng đấy — Hạo thiếu gia là tiên nhân mà, sao chấp nhặt bọn mình. Em à — phải thể hiện nhiều vào; mà được Hạo thiếu gia ưng nạp làm thiếp — thì anh mày coi như ngóc đầu lên được; cho anh làm cái chấp sự là anh mãn nguyện rồi.')])
+     thoai=[noi('vd', 'vd', 0.3, 'Đúng đấy — thiếu gia là tiên nhân mà, sao chấp nhặt chuyện nhỏ. Muội à — phải thể hiện nhiều vào; mà được làm tiểu thiếp của thiếu gia — thì nhà mình coi như nở mày nở mặt; cho huynh một công việc là huynh mãn nguyện rồi.')])
 shot('s18', dai=6.0, **DTN, nv=HAI(em=EVDd(bieucam=[[0, dict(happy=0.5, surprised=0.3)], [1.0, dict(angry=0.3, happy=0.4)]])), may=[cam('em', goc=-25, xa=0.8, fov=28)], hk=NONG,
-     thoai=[noi('evd', 'em', 0.6, 'Anh — anh ở Vương gia lâu hơn em. Nghe nói có ba vị thiếu gia được chọn làm tiên nhân — mà em tới đây ba năm rồi, ngoài Hạo thiếu gia ra, chỉ thấy Trác thiếu gia về một lần — sao không thấy người thứ ba?')])
+     thoai=[noi('evd', 'em', 0.6, 'Huynh ở Vương gia lâu hơn muội. Nghe nói có ba vị thiếu gia được chọn làm tiên nhân — mà muội tới đây ba năm rồi, ngoài Hạo thiếu gia ra, chỉ thấy Trác thiếu gia về một lần — sao không thấy người thứ ba?')])
 shot('s19', dai=5.0, **DTN, nv=HAI(vd=VDd(dung(CONG, 110), nhin=[[0, 'nv:em'], [3.6, [4, 30, 30]]], bieucam=[[0, dict(happy=0.6)], [3.6, dict(surprised=0.9)]])), may=[cam('vd', goc=20, xa=0.75, fov=28)], hk=NONG,
-     thoai=[noi('vd', 'vd', 0.3, 'Chuyện này anh biết thật. Vị thiếu gia thứ ba tên là Vương Lâm — không sánh được với Hạo thiếu gia họ đâu, nghe nói là……')])
+     thoai=[noi('vd', 'vd', 0.3, 'Chuyện này huynh biết thật. Vị thiếu gia thứ ba tên là Vương Lâm — không sánh được với Hạo thiếu gia họ đâu, nghe nói là……')])
 # ĐOẠN D — VƯƠNG TRÁC VỀ (đáp trước cổng; VT, VH đứng trái)
 VT_V = [-1.6, 10.4]; VH_V = [-2.6, 8.8]
 VTd = lambda *hd, **k: dict(dict(ma=VT, hd=list(hd) or [dung(VT_V, 120)], bieucam_co=dict(sad=0.3)), **k)
@@ -97,7 +97,7 @@ VD_CUI = lambda: VDd(dung(CONG, 180, 'chap'), tt(CONG, 180, t0=0.2, spine=[0.45,
 EM_NAP = lambda: EVDd(di(EM, [CONG[0] + 0.4, CONG[1] - 0.6], 0.2, 0.8), dung([CONG[0] + 0.4, CONG[1] - 0.6], 180, t0=0.8), bieucam_co=dict(surprised=0.8, sad=0.4))
 shot('s22', dai=3.0, **DTN, nv=dict(vd=VD_CUI(), em=EM_NAP(), vt=VTd()), may=[cam('vd', bo='nguc', goc=-40, xa=1.5, fov=34)], hk=NONG, thoai=[noi('vd', 'vd', 0.2, 'Trác… Trác thiếu gia!')])
 BA = lambda **k: dict(dict(vd=VDd(dung(CONG, 180), cam=[]), em=EVDd(dung([CONG[0] + 0.4, CONG[1] - 0.6], 180)), vt=VTd(nhin=[[0, 'nv:vd']])), **k)
-shot('s23', dai=4.0, **DTN, nv=BA(vd=VDd(dung(CONG, 180), bieucam=[[1.6, dict(happy=0.8, surprised=0.4)]], cam=[])), may=[cam('vt', goc=-30, xa=0.9, fov=30)], hk=NONG, thoai=[noi('vt24', 'vt', 0.3, 'Ngươi tên là Vương Đào phải không?'), noi('vd', 'vd', None, 'Trác thiếu gia — tiểu nhân chính là Vương Đào!')])
+shot('s23', dai=4.0, **DTN, nv=BA(vd=VDd(dung(CONG, 180), bieucam=[[1.6, dict(happy=0.8, surprised=0.4)]], cam=[])), may=[cam('vt', goc=-30, xa=0.9, fov=30)], hk=NONG, thoai=[noi('vt24', 'vt', 0.3, 'Ngươi tên là Vương Đào phải không?'), noi('vd', 'vd', None, 'Trác thiếu gia — nô tài chính là Vương Đào!')])
 shot('s24', dai=4.0, **DTN, nv=BA(), may=[cam('vt', goc=-25, xa=0.75, fov=28)], hk=NONG, thoai=[noi('vt24', 'vt', 0.6, 'Vương Đào — chuyện về Vương Lâm, ai nói với ngươi? Nói thế nào?')])
 shot('s25', dai=5.0, **DTN, nv=BA(vd=VDd(dung(CONG, 180), bieucam_co=dict(surprised=0.5, sad=0.3), cam=[])), may=[cam('vd', goc=25, xa=0.8, fov=28)], hk=NONG,
      thoai=[noi('vd', 'vd', 0.3, 'Là… là quản gia họ nói ạ — nói Lâm thiếu gia chắc là không còn mặt mũi về; còn nói năm xưa cậu ta là đồ phế vật, dám tranh tư cách tu tiên với ngài.')])
@@ -109,7 +109,7 @@ shot('s27', dai=5.0, **DTN, nv=dict(BA(), vh=VHd(di([-2, 3], VH_RA, 0, 2.4), dun
 VH2 = [-2.2, 8.4]
 HAIVT = lambda **k: dict(dict(BA(vt=VTd(dung(VT_V, -150), nhin=[[0, 'nv:vh']])), vh=VHd(dung(VH2, 30), nhin=[[0, 'nv:vt']], bieucam_co=dict(sad=0.4))), **k)
 shot('s28', dai=4.0, **DTN, nv=HAIVT(), may=[dict(t=0, vi=[-4.4, 1.6, 10.4], nhin=[-1.9, 1.4, 9.4], fov=44)], hk=NONG, thoai=[noi('vt24', 'vt', 0.3, 'Vương Hạo — chúng ta ba năm không gặp rồi nhỉ. Ngươi thay đổi nhiều quá.')])
-shot('s29', dai=3.6, **DTN, nv=HAIVT(), may=[cam('vh', goc=-30, xa=0.8, fov=28)], hk=NONG, thoai=[noi('vhtt', 'vh', 0.3, 'Có tin tức gì của Vương Lâm không?'), noi('vt24', 'vt', None, 'Từ khi y rời Hằng Nhạc Phái — không có tin gì nữa.')])
+shot('s29', dai=3.6, **DTN, nv=HAIVT(), may=[cam('vh', goc=-30, xa=0.8, fov=28)], hk=NONG, thoai=[noi('vhtt', 'vh', 0.3, 'Có tin tức gì của Vương Lâm không?'), noi('vt24', 'vt', None, 'Từ khi y theo Hằng Nhạc Phái rời đi — không có tin gì nữa.')])
 shot('s30', dai=5.0, **DTN, nv=HAIVT(), may=[cam('vt', goc=25, xa=0.85, fov=30)], hk=NONG,
      thoai=[noi('vhtt', 'vh', 0.3, 'Giờ ngươi tu vi gì? Ở Huyền Đạo Tông — với tư chất của ngươi, chắc được không ít trưởng bối để mắt?'), noi('vt24', 'vt', None, 'Một lời khó nói hết. Giờ ta Ngưng Khí tầng mười một — mà đó còn là năm ngoái may thắng tỉ thí, được vào hậu sơn mới đột phá được.')])
 shot('s30a', dai=6.0, **DTN, nv=HAIVT(vh=VHd(dung(VH2, 30), nhin=[[0, 'nv:vt']], bieucam=[[2.6, dict(happy=0.3, sad=0.6)]])), may=[dict(t=0, vi=[-4.6, 1.6, 9.6], nhin=[-1.9, 1.4, 9.4], fov=46)], hk=NONG,
@@ -122,7 +122,7 @@ shot('s31', dai=5.0, **DTN, hu=KINH(GT, 2.2, 0.4), nv=dict(HAIVT(), dh=DHd(dict(
      cham=[[0.6, 4.0, 0.5]], may=[dict(t=0, vi=[-5, 1.4, 14], nhin=[2.5, 4, 10], fov=60)], hk=dict(TOI, rung=[[0.4, 0.4]]), am=dict(sfx=[['huyen-ao', 0.4, 0.5, 4]], nhac='im'))
 TG = lambda **k: dict(dict(HAIVT(), dh=DHd(dung(DH_T, -100, 'sau')), km=KMd(dung(KM_T, -100, 'sau'))), **k)
 shot('s32', dai=4.0, **DTN, nv=TG(vt=VTd(dung(VT_V, 60, 'chap'), tt(VT_V, 60, t0=0.3, spine=[0.3, 0, 0], handR=[-0.05, 1.2, 0.3], handL=[0.05, 1.2, 0.3], fingR='om', fingL='om'), bieucam_co=dict(surprised=0.5, sad=0.4)), vh=VHd(dung(VH2, 60), bieucam_co=dict(surprised=0.6))), may=[cam('vt', bo='nguc', goc=-40, xa=1.5, fov=34)], hk=TOI,
-     thoai=[noi('vt24', 'vt', 0.6, 'Vãn bối Vương Trác của Huyền Đạo Tông — bái kiến hai vị tiền bối.')])
+     thoai=[noi('vt24', 'vt', 0.6, 'Vãn bối là đệ tử Huyền Đạo Tông — bái kiến hai vị tiền bối.')])
 NGc = [['ngoc-gian', 'rightHand', dict(pos=[0, 0.03, 0.03])]]
 shot('s33', dai=5.0, **DTN, hu=[dict(loai='vat-bay', ten='ngoc-gian', duong=[[1.6, VT_V[0] + 0.3, 1.3, VT_V[1]], [2.2, KM_T[0] - 0.3, 1.3, KM_T[1]]], co=1.0, den=2.3)], nv=TG(km=KMd(dung(KM_T, -100, 'sau'), tt(KM_T, -100, t0=2.2, handR=[-0.05, 1.3, 0.35], fingR='cam'), nhin=[[0, 'nv:vt'], [4.0, 'nv:vh']], cam=[['ngoc-gian', 'rightHand', dict(pos=[0, 0.03, 0.03], tu=2.2)]])),
      may=[cam('km', goc=-30, xa=0.9, fov=30)], hk=TOI, thoai=[noi('km', 'km', 0.3, 'Huyền Đạo Tông? Ngươi có bằng chứng?'), noi('km', 'km', 3.8, 'Ngươi cũng vậy?')])
@@ -137,7 +137,7 @@ BAT = dict(loai='vat', ten='bat', vi=[CONG[0] + 0.3, 0.05, CONG[1] - 0.2], rot=[
 shot('s37', dai=5.0, **DTN, hu=[BAT, HON([CONG[0], 1.0, CONG[1]], [CO_V[0], 2.2, CO_V[1]], 0.4), HON([CONG[0] + 0.4, 1.0, CONG[1] - 0.6], [CO_V[0], 2.2, CO_V[1]], 0.6), dict(loai='vat-bay', ten='ngoc-phu', duong=[[0, 0, 0, 0]], co=0.01, den=0), CO_DH()],
      nv=TG(dh=DHd(dung(DH_T, -100, 'sau'), tt(DH_T, -100, t0=0.6, handR=[-0.3, 1.6, 0.4], fingR='cam')), **VANG), cham=[[0.6, 4.0, 0.5]], may=[dict(t=0, vi=[DH_T[0] - 2.2, 2.0, DH_T[1] + 2.0], nhin=[CO_V[0], 1.8, CO_V[1]], fov=44)], hk=TOI, chu=[dict(text='Hồn kỳ', kieu='goc', tu=2.2, den=4.6)])
 S[-1]['hu'] = [h for h in S[-1]['hu'] if h.get('ten') != 'ngoc-phu']
-shot('s38', dai=4.0, **DTN, hu=[BAT, CO_DH()], nv=TG(dh=DHd(dung(DH_T, -100, 'sau'), di(DH_T, [0.2, 6.4], 1.4, 4.0), khong_chop=True, bieucam_co=dict(angry=1)), **VANG), may=[cam('dh', goc=-30, xa=0.75, fov=26)], hk=TOI, am=TANG, thoai=[noi('dhn', 'dh', 0.3, 'Hôm nay nơi này — gà chó không tha!', to=1.15)])
+shot('s38', dai=4.0, **DTN, hu=[BAT, CO_DH()], nv=TG(dh=DHd(dung(DH_T, -100, 'sau'), di(DH_T, [0.2, 6.4], 1.4, 4.0), khong_chop=True, bieucam_co=dict(angry=1)), **VANG), may=[cam('dh', goc=-30, xa=0.75, fov=26)], hk=TOI, am=TANG, thoai=[noi('dhn', 'dh', 0.3, 'Hôm nay — mọi kẻ ở đây phải chết hết, không một ai sống sót!', to=1.15)])
 # ĐOẠN F — VL ĐAU (Quyết Minh cốc, chạy trái → phải)
 QM = dict(boicanh='man-hoang', gio='sang-suong', bc={}, dienanh=dict(preset='may-xam'))
 VLd = lambda *hd, **k: dict(dict(ma=VLA, hd=list(hd), cam=CHAU_CO), **k)
@@ -204,19 +204,19 @@ shot('s59', dai=5.0, **DTR(), hu=[VONG_TIM(-3)] + TRO_S + [dict(loai='loe-diem',
 # ĐOẠN H — TỨ THÚC
 TU = TOC[6][1]
 shot('s60', dai=8.0, **DTR(), hu=[VONG_TIM(-3)] + TRO_S, nv=SAN2(x6=dict(ma=TTU, hd=[dung(TU, -110), di(TU, [TU[0] - 0.6, TU[1] + 0.3], 2.0, 2.8), dung([TU[0] - 0.6, TU[1] + 0.3], -110, t0=2.8)], bieucam=[[0, dict(sad=0.8, happy=0.4)], [2.8, dict(angry=0.9)]], nhin=[[2.8, 'nv:dh']])), may=[cam('x6', goc=-30, xa=0.85, fov=30)], hk=TOI, am=TANG,
-     thoai=[dan(0.3, 'Ông một thân một mình — vợ bệnh mất một năm trước, con trai nhiều năm trước gửi tới môn phái giang hồ rèn luyện. Giờ — ông liều rồi.'), noi('ttu', 'x6', None, 'Thượng tiên — Vương gia ta rốt cuộc đắc tội ngài ở đâu? Phàm nhân chúng ta trong mắt các ngài như sâu kiến — nhưng dù là sâu kiến — ngài cũng phải cho chúng ta hiểu rõ: tất cả chuyện này rốt cuộc là vì sao!', to=1.1)])
+     thoai=[dan(0.3, 'Ông một thân một mình — vợ bệnh mất một năm trước, con trai nhiều năm trước gửi tới môn phái giang hồ rèn luyện. Giờ — ông liều rồi.'), noi('ttu', 'x6', None, 'Thượng tiên — nhà họ Vương chúng tôi đã làm gì đắc tội với ngài? Chúng tôi cũng chỉ là người trần mắt thịt mà thôi. Ngài cũng phải cho chúng tôi biết — mọi chuyện rốt cuộc là nguyên cớ do đâu!', to=1.1)])
 TU2 = [TU[0] - 0.6, TU[1] + 0.3]
 TUd = lambda **k: dict(dict(ma=TTU, hd=[dung(TU2, -110)], nhin=[[0, 'nv:dh']], bieucam_co=dict(angry=0.7, sad=0.5)), **k)
 shot('s61', dai=3.0, **DTR(), hu=[VONG_TIM(-3)] + TRO_S, nv=SAN2(x6=TUd(), km=KMd(dung([4.4, 6.4], -140, 'sau'), nhin=[[0, 'nv:x6']], bieucam=[[0.4, dict(surprised=0.4)]])), may=[cam('km', goc=-25, xa=0.75, fov=28)], hk=TOI, am=TANG)
 SONG3 = [dict(loai='bui-no', vi=[3 + (i % 5) * 0.9, 0.6, 1.5 + (i // 5) * 0.9], tu=1.6 + i * 0.15, co=1.2) for i in range(5)] + [HON([4.5, 1.4, 2.0], [DH_S[0] + 0.3, 2.2, DH_S[1] - 0.6], 1.8)]
 shot('s62', dai=6.0, **DTR(), hu=[VONG_TIM(-3)] + TRO_S + SONG3, nv=SAN2(x6=TUd(), dh=DHs(dung(DH_S, -60, 'sau'), tt(DH_S, -60, t0=1.0, handR=[-0.2, 1.4, 0.5], fingR='chi'), tt(DH_S, -60, t0=1.4, handR=[-0.3, 1.4, 0.5], fingR='chi'), tt(DH_S, -60, t0=4.0, handR=[-0.4, 1.0, 0.4], fingR='palm'), nhin=[[0, 'nv:x6']], khong_chop=True, bieucam_co=dict(angry=1))),
      cham=[[0.4, 3.0, 0.5]], may=[cam('dh', goc=-30, xa=0.8, fov=28)], hk=dict(TOI, va=[[1.6, 0.08], [1.9, 0.08], [2.2, 0.08], [4.2, 0.15]], rung=[[4.2, 0.6]]), am=TANG,
-     thoai=[noi('dhn', 'dh', 0.2, 'Vì sao?'), noi('dhn', 'dh', None, 'Vương gia các ngươi sinh ra một nhân vật đấy — dám giết huyền tôn của ta — ta diệt cả tộc nó!', to=1.15)])
+     thoai=[noi('dhn', 'dh', 0.2, 'Vì sao?'), noi('dhn', 'dh', None, 'Vương gia nhà các ngươi đã có người dám ra tay giết cháu ta. Vì vậy — ta phải trả thù!', to=1.15)])
 shot('s63', dai=5.0, **DTR(), hu=[VONG_TIM(-3)] + TRO_S, nv=SAN2(vh=VHd(dict(hd='quy', vi=[-2.6, 3.9], huong=90), dung([-2.6, 3.9], 90, t0=0.4), di([-2.6, 3.9], [-1.6, 3.6], 0.6, 1.0), dict(hd='bi-day', vi=[-1.6, 3.6], huong=90, den=[-2.2, 3.9], bay=0.4, t0=1.2), dict(hd='quy', vi=[-2.2, 3.9], huong=90, t0=1.6), khong_chop=True, bieucam_co=dict(angry=1, sad=1)),
      vt=VTd(di([-2.9, 4.2], [-2.0, 3.9], 0.8, 1.2), tt([-2.0, 3.9], 90, t0=1.2, spine=[0.5, 0, 0], handR=[-0.1, 0.8, 0.4], handL=[0.1, 0.8, 0.4], fingR='fist', fingL='fist'), khong_chop=True, bieucam_co=dict(sad=1))), may=[dict(t=0, vi=[-0.8, 1.3, 5.6], nhin=[-2.2, 0.9, 3.9], fov=46)], hk=TOI, am=TANG,
      thoai=[noi('vt24', 'vt', 1.6, 'Vương Hạo — bất kể trước kia thế nào — giờ chúng ta phải sống! Chỉ có sống — mới báo thù được!', to=0.9)])
 shot('s64', dai=5.0, **DTR(), hu=[VONG_TIM(-3)] + TRO_S, nv=SAN2(x6=TUd(bieucam=[[0, dict(sad=0.8, happy=0.4)], [3.4, dict(surprised=0.8)]])), may=[cam('x6', goc=25, xa=0.8, fov=28)], hk=TOI, am=TANG,
-     thoai=[noi('ttu', 'x6', 0.3, 'Thượng tiên — Vương gia ta sao có người giết được huyền tôn ngài? Mấy trăm năm nay — Vương gia chỉ có ba người tu tiên……')])
+     thoai=[noi('ttu', 'x6', 0.3, 'Thượng tiên — Vương gia chúng tôi sao lại có người giết được cháu của ngài? Mấy trăm năm nay — Vương gia chúng tôi chỉ có ba người tu tiên……')])
 CV = TOC[5][1]
 shot('s65', dai=5.0, **DTR(), hu=[VONG_TIM(-3)] + TRO_S, nv=SAN2(x5=dict(ma=CVT, hd=[dung(CV, -110), dict(hd='quy', vi=[CV[0] - 0.4, CV[1]], huong=-110, t0=0.6)], bieucam_co=dict(sad=0.8, surprised=0.6), nhin=[[0.6, 'nv:dh']])), may=[cam('x5', goc=-30, xa=1.0, fov=30)], hk=TOI, am=TANG,
      thoai=[noi('cvt', 'x5', 1.2, 'Thượng tiên — kẻ giết cháu ngài — có phải tên là Vương Lâm?', to=0.9)])
@@ -226,7 +226,7 @@ shot('s66', dai=4.0, **DTR(), hu=[VONG_TIM(-3)] + TRO_S, nv=SAN2(x5=dict(ma=CVT,
      may=[cam('dh', goc=-30, xa=0.75, fov=28)], hk=TOI, am=TANG, thoai=[noi('dhn', 'dh', 0.3, 'Vương Lâm… hoá ra hắn tên Vương Lâm!', nghi=True), noi('dhn', 'dh', None, 'Kể ta nghe — chuyện về tên Vương Lâm này.')])
 SAN3 = lambda **k: SAN2(x5=dict(ma=CVT, hd=[dung([DH_C[0] + 0.7, DH_C[1]], -90, cao=0.2)], bieucam_co=dict(sad=0.6, angry=0.5)), dh=DHs(dung(DH_C, 90, 'sau')), **k)
 shot('s67', dai=6.0, **DTR(), hu=[VONG_TIM(-3)] + TRO_S, nv=SAN3(), may=[cam('x5', goc=30, xa=0.8, fov=28)], hk=dict(TOI, loc='brightness(0.6) saturate(0.4) contrast(1.2)'), am=dict(nhac='tram', nhac_to=0.6),
-     thoai=[noi('cvt', 'x5', 3.4, 'Chết đi — chết hết đi. Dù không phải mày giết — Vương gia mất hết rồi — cha mẹ mày cũng chôn theo đi.', nghi=True, to=0.6)])
+     thoai=[noi('cvt', 'x5', 3.4, 'Chết đi — chết hết cả đi. Dù sao Vương gia cũng chẳng còn ai nữa — cha mẹ mày cũng phải chết theo.', nghi=True, to=0.6)])
 LOI = [dict(loai='qua-cau', vi=[DH_C[0] + 0.3, 1.3, DH_C[1]], r=0.12, mau=[0.75, 0.45, 1.0], tu=1.2, den=2.4), dict(loai='man-sang', vi=[DH_C[0], 0, DH_C[1]], r=9, tu=2.4, khu=3.6, mau=0xc0a0e0)] + [dict(loai='bui-no', vi=[3 + (i % 5) * 0.9, 0.9, 0.6 + (i // 5) * 0.9], tu=2.6 + i * 0.08, co=0.8, mau=[0.5, 0.48, 0.46]) for i in range(10) if i != 6] + [HON([4.5, 1.2, 1.2], [DH_C[0] + 0.3, 2.2, DH_C[1] - 0.6], 2.8)]
 BIEN = {f'x{i}': dict(ma=m, hd=[dung(v, -110), dict(hd='dung', vi=[200, 200], huong=0, t0=2.6 + i * 0.08)], bieucam_co=dict(sad=0.9)) for i, (m, v) in enumerate(TOC) if i != 6}
 shot('s68', dai=5.0, **DTR(), hu=[VONG_TIM(-3)] + TRO_S + LOI, nv=dict(SAN3(), **dict(BIEN, x5=dict(ma=CVT, hd=[dung([DH_C[0] + 0.7, DH_C[1]], -90, cao=0.2), dict(hd='dung', vi=[200, 200], huong=0, t0=2.5)]), x6=TUd(), dh=DHs(dung(DH_C, 90, 'sau'), tt(DH_C, 90, t0=0.6, handR=[-0.15, 1.3, 0.4], handL=[0.15, 1.3, 0.4], fingR='palm', fingL='palm'), tt(DH_C, 90, t0=2.2, handR=[-0.1, 1.3, 0.7], fingR='palm')))),
@@ -238,7 +238,7 @@ shot('s69', dai=4.0, **DTR(), hu=[VONG_TIM(-3)] + TRO_S + [dict(loai='man-sang',
 shot('s70', dai=5.0, **DTR(), hu=[VONG_TIM(-3)] + TRO_S + [dict(loai='man-sang', vi=[TU2[0], 0, TU2[1]], r=0.9, tu=-3, mau=0xf0f0f0)], nv=dict(DONG, dh=DHs(dung(DH_C, 90, 'sau'), dung(DH_C, 30, 'sau', t0=0.6, tu_huong=90, xoay=0.4), nhin=[[0.8, 'nv:km']], bieucam_co=dict(angry=0.8)), km=KMd(dung([4.4, 6.4], -140, 'sau'), nhin=[[0, 'nv:dh']], bieucam_co=dict(sad=0.4))), may=[dict(t=0, vi=[0.6, 1.7, 8.6], nhin=[2.2, 1.4, 4.6], fov=48)], hk=TOI, am=TANG,
      thoai=[noi('km', 'km', 1.2, 'Đằng đạo hữu — người này để lại đi. Ta có việc dùng.')])
 shot('s71', dai=6.0, **DTR(), hu=[VONG_TIM(-3)] + TRO_S, nv=dict(DONG, dh=DHs(dung(DH_C, 30, 'sau'), tt(DH_C, 30, t0=0.4, handR=[-0.3, 1.4, 0.6], fingR='chi'), dung(DH_C, 30, 'sau', t0=1.4), nhin=[[0.2, 'nv:vt'], [1.6, 'nv:km']]), km=KMd(dung([4.4, 6.4], -140, 'sau'), nhin=[[0, 'nv:dh']], bieucam=[[2.0, dict(happy=0.3, sad=0.3)]])), may=[cam('km', goc=25, xa=0.85, fov=30)], hk=TOI, am=TANG,
-     thoai=[noi('dhn', 'dh', 0.3, 'Hai đứa này — ngươi không nhúng tay chứ?'), noi('km', 'km', None, 'Đằng đạo hữu — cần gì biết rồi còn hỏi. Ngươi mà giết chúng trước mặt ta — lúc ấy ta sẽ không quản. Nhưng Phác Nam Tử tiền bối của Huyền Đạo Tông mà hỏi tới — ta tất nhiên nói thật.')])
+     thoai=[noi('dhn', 'dh', 0.3, 'Hai đứa này — ngươi không nhúng tay chứ?'), noi('km', 'km', None, 'Đằng đạo hữu — cần gì biết rồi còn hỏi. Ngươi mà giết chúng trước mặt ta — lúc ấy ta sẽ không quản. Nhưng Phác Nam Tử của Huyền Đạo Tông mà hỏi tới — ta tất nhiên nói thật.')])
 PHE = [dict(loai='bui-no', vi=[x, 0.5, z], tu=0.8 + i * 0.1, co=3, mau=[0.5, 0.48, 0.45]) for i, (x, z) in enumerate([(-6, -6), (6, -6), (0, -9), (-7, 4), (7, 4), (0, 7.5)])]
 shot('s72', dai=5.0, **DTR(), hu=[VONG_TIM(-3, )] + TRO_S + PHE, nv=dict(DONG, dh=DHs(dung(DH_C, 30, 'sau'), tt(DH_C, 30, t0=0.6, footR=[-0.1, 0.35, 0.2]), bay([[1.6, DH_C[0], 0, DH_C[1]], [3.6, -30, 40, -40]], t0=1.6, lech=-130))), cham=[[0.6, 3.6, 0.5]], may=[dict(t=0, vi=[-9, 5, 16], nhin=[0, 2, 0], fov=62)], hk=dict(TOI, rung=[[0.8, 1.0]], va=[[0.8, 0.2]]), am=dict(TANG, sfx=[['go-duc', 0.8, 0.8, 2.4]]))
 # ĐOẠN I — SAU (phế tích)
@@ -248,9 +248,9 @@ shot('s73', dai=6.0, **PTICH, hu=[dict(loai='khoi', vi=[0, 0.2, 0], cao=0.8, n=1
 S[-1]['hu'].append(dict(loai='loe-diem', vi=[0, 0.4, 1.55], tu=3.0, mau='do', co=0.03))
 shot('s74', dai=3.6, **PTICH, nv=dict(vh=VHd(dict(hd='quy', vi=[1.2, 2.2], huong=180), dict(hd='nga', vi=[1.2, 2.2], huong=180, t0=1.8), bieucam=[[0.6, dict(happy=0.3, sad=1)], [1.8, dict(blink=1)]])), may=[cam('vh', goc=25, xa=0.9, fov=30)], am=TANG)
 shot('s75', dai=5.0, **PTICH, nv=dict(vt=VTd(dung([0.6, 2.2], 90), bay([[1.6, 0.6, 0, 2.2], [5, 20, 14, 30]], t0=1.6), bieucam_co=dict(sad=0.8, angry=0.5)), vh=VHd(dict(hd='nga', vi=[1.2, 2.2], huong=180, day=99), bay([[1.6, 1.2, 0.2, 2.2], [5, 20.4, 14.2, 30]], t0=1.6))), may=[dict(t=0, vi=[-3, 1.6, 6], nhin=[1, 2, 2], fov=56, den=dict(nhin=[6, 6, 10]))], am=TANG,
-     thoai=[dan(1.8, 'Những va vấp, hiềm khích ngày xưa — theo sự diệt vong của Vương gia — quét sạch.')])
+     thoai=[dan(1.8, 'Vương gia — từ nay hoàn toàn biến mất.')])
 shot('s76', dai=6.0, **PTICH, hu=[dict(loai='loe-diem', vi=[2.6, 1.2, 0.6], tu=4.8, mau='trang', co=0.6)], nv=dict(km=KMd(dung([2.2, 0.6], 200, 'sau'), dict(hd='dung', vi=[200, 200], huong=0, t0=4.8), bieucam_co=dict(sad=0.6, blink=0.4)), x6=dict(ma=TTU, hd=[dung([3.0, 0.6], 200), dict(hd='dung', vi=[200, 200], huong=0, t0=4.8)], bieucam_co=dict(sad=0.9))),
-     may=[cam('km', goc=-25, xa=0.75, fov=28)], am=TANG, thoai=[noi('km', 'km', 0.3, 'Tạo nghiệt thật… Chuyện này ta làm — không biết là đúng hay sai… Nhưng hán tử trung niên này gan dạ bất phàm — cứu được một người, thì cứu một người.', nghi=True)])
+     may=[cam('km', goc=-25, xa=0.75, fov=28)], am=TANG, thoai=[noi('km', 'km', 0.3, 'Nghiệp chướng… Việc này ta làm — cũng không biết là đúng hay sai… Nhưng mà — có thể cứu, thì hãy cứu vậy.', nghi=True)])
 # ĐOẠN K — LÀNG (chạng vạng đỏ tím, gió âm; không lộ cha mẹ VL)
 LANG = dict(boicanh='nha-vuong', gio='chang-vang', bc={})
 AM = dict(loc='hue-rotate(-25deg) saturate(0.8) brightness(0.8) contrast(1.1)')
@@ -281,7 +281,7 @@ shot('s87', dai=4.0, **QM, hu=LE, nv=dict(vl=QUY(bieucam=[[0.2, dict(aa=1, sad=1
 BANG = [dict(loai='man-sang', vi=[VLq[0], 0, VLq[1]], r=10, tu=0.6, mau=0x70a8e8), dict(loai='suong-gia', nv='vl', tu=0.4)] + [dict(loai='suong', vi=[VLq[0] + math.cos(i) * (2 + i * 0.6), 0.3, VLq[1] + math.sin(i) * (2 + i * 0.6)], tu=0.6 + i * 0.3) for i in range(8)]
 shot('s88', dai=5.0, **QM, hu=BANG, nv=dict(vl=QUY(mau=[0.82, 0.88, 1.0], bieucam_co=dict(sad=1, angry=0.6))), cham=[[0.6, 4.0, 0.5]], may=[dict(t=0, vi=[VLq[0] + 4, 2.6, VLq[1] + 6], nhin=[VLq[0], 0.8, VLq[1]], fov=54, den=dict(vi=[VLq[0] + 7, 4.5, VLq[1] + 11]))], hk=dict(loc='saturate(0.8) hue-rotate(-10deg)'), am=dict(TANG, sfx=[['gio', 0.6, 0.5, 4]]))
 shot('s89', dai=5.0, **QM, hu=BANG[:2] + LE, nv=dict(vl=QUY(mau=[0.82, 0.88, 1.0], bieucam_co=dict(sad=0.8, relaxed=0.2, blink=0.1))), may=[dict(cam(goc=-20, xa=0.7, fov=28), den=dict(fov=24))], hk=dict(fade_ra=0.6), am=TANG, chu=[dict(text='Tập sau: Cực cảnh giáng thế', kieu='giua', tu=4.0, den=5.0)],
-     thoai=[dan(0.3, 'Khoảnh khắc ấy — cảnh giới "cực" trong linh lực Vương Lâm leo thang không ngừng. Cực cảnh — vô sở bất dụng kỳ cực.')])
+     thoai=[dan(0.3, 'Vào lúc này — linh lực trong người Vương Lâm đã đạt tới cảnh giới cao nhất; tốc độ tăng trưởng của nó tăng lên gấp bội.')])
 
 for s in S:
     for l in s.get('thoai', []):
