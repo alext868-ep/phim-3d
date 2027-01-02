@@ -35,3 +35,6 @@ xuat/**/*.mp4
 
 # tệp gốc VRoid chỉ giữ trên Mac (~/phim-vroid), sao lưu zip ở Releases
 thu-3d/nhan-vat/**/*.vroid
+
+# OpenGame Game Character Database: giấy phép cấm phân phối lại — chỉ để trên máy, không commit/ Releases/ Telegram (kể cả cache chuyển đổi)
+thu-3d/tai-ve/opengame/
