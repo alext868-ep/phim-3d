@@ -482,3 +482,31 @@ const _texVach = () => giaM('vachGo', () => canvasTex(512, 280, (g, w, h) => { c
 export function matVach(dai = 5, cao = 2.8) { const t = _texVach().clone(); t.needsUpdate = true; t.wrapS = THREE.RepeatWrapping; t.repeat.set(Math.max(1, dai / 2.5), 1); return toon(0xffffff, t); }
 // cột gỗ góc phòng/ giữa vách (khối thật có bóng, khớp kẻ dọc của vách)
 export function cotPhong(parent, pos, cao = 2.8) { return box(parent, 0.16, cao, 0.16, giaM('cotPhong', () => toon(0x4a2a18)), [pos[0], cao / 2, pos[2]], { outline: 0.006 }); }
+
+// ---------- NÚI ĐÁ TIÊN SƠN (thay núi chóp hình nón) ----------
+// khối núi kiểu Hoàng Sơn/ Trương Gia Giới: 3–7 cột đá dựng đứng sát nhau, khe nứt dọc, vân tầng ngang, chân loe, đỉnh bằng phủ cỏ (+ tùng nếu gần)
+// o { r (bán kính khối), h (cao), seed, mau (đá), co (màu cỏ đỉnh), n (số cột), tung (số tùng trên đỉnh, mặc định 0), xa, suong 0..1 (pha màu trời) }
+export function nuiDa(parent, pos, o = {}) {
+  const g = new THREE.Group(); g.position.set(...pos); parent.add(g); const r0 = o.r || 10, H = o.h || 30, sd = o.seed || 1, R = rnd(sd * 31 + 7), xa = o.xa;
+  const daC = new THREE.Color(o.mau || 0x7a786e), coC = new THREE.Color(o.co || 0x5a7a44), toiC = daC.clone().multiplyScalar(0.55), sangC = daC.clone().lerp(new THREE.Color(0xd8d2c4), 0.25);
+  const mat = giaM('nuiDa' + (o.mau || 0) + (o.co || 0), () => toon(0xffffff, null, { vertexColors: true }));
+  const n = o.n || 3 + Math.floor(R() * 4);
+  for (let c = 0; c < n; c++) {
+    const a = R() * 6.283, d = c ? r0 * (0.35 + R() * 0.45) : 0, rr = r0 * (c ? 0.32 + R() * 0.25 : 0.5), hh = H * (c ? 0.45 + R() * 0.5 : 1);
+    const seg = xa ? 10 : 16, hs = xa ? 10 : 18, geo = new THREE.CylinderGeometry(rr * 0.78, rr * 1.25, hh, seg, hs, false), P = geo.attributes.position, col = new Float32Array(P.count * 3), k0 = R() * 50;
+    for (let i = 0; i < P.count; i++) { let x = P.getX(i), y = P.getY(i), z = P.getZ(i); const v = (y + hh / 2) / hh, ang = Math.atan2(z, x), rad = Math.hypot(x, z);
+      if (rad < 1e-3) { // nắp: vòm thấp lồi lõm
+        P.setY(i, y + rr * 0.18 * (1 + Math.sin(k0 + x))); col.set([coC.r, coC.g, coC.b], i * 3); continue; }
+      const khe = Math.pow(Math.abs(Math.sin(ang * (3 + (c % 3)) + k0 + v * 0.8)), 0.35); // khe nứt dọc
+      const tang = 0.06 * Math.sin(v * 22 + k0) + 0.04 * Math.sin(v * 57 + ang * 2); // vân tầng
+      const loe = 1 + 0.35 * Math.pow(1 - v, 3); // chân loe
+      const f = loe * (0.82 + 0.18 * khe + tang + 0.1 * Math.sin(ang * 7 + v * 5 + k0));
+      P.setX(i, x * f); P.setZ(i, z * f);
+      const t = clamp(0.35 + 0.65 * khe + tang * 3, 0, 1); const cc = toiC.clone().lerp(sangC, t); if (v > 0.93) cc.lerp(coC, (v - 0.93) / 0.07 * 0.8); else if (v < 0.12) cc.lerp(coC.clone().multiplyScalar(0.8), (0.12 - v) / 0.12 * 0.5);
+      col.set([cc.r, cc.g, cc.b], i * 3); }
+    geo.setAttribute('color', new THREE.BufferAttribute(col, 3)); geo.computeVertexNormals();
+    const m = mesh(geo, mat, g, [Math.cos(a) * d, hh / 2, Math.sin(a) * d], { cast: !xa, outline: false }); m.rotation.y = R() * 6;
+    if (!xa && (o.tung || 0) > 0 && c < 3) for (let q = 0; q < o.tung; q++) { const b = R() * 6.283, e = R() * rr * 0.6; if (g.userData.tung === undefined) g.userData.tung = []; g.userData.tung.push([pos[0] + Math.cos(a) * d + Math.cos(b) * e, pos[1] + hh + rr * 0.15, pos[2] + Math.sin(a) * d + Math.sin(b) * e, 0.6 + R() * 0.5 + hh / 60]); }
+  }
+  return g;
+}

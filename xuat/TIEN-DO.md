@@ -38,6 +38,9 @@ Hệ thống mới: công thức `shot/tran_dau.py` (6 pha biến nhịp, tự k
 2. **Đạt → RENDER LẠI CÁC TRẬN** (phim-3d viết lại khối đánh bằng `tran_dau`, rồi Mac render nháp → nét), theo số shot đánh hiện có: **T39 (39 shot), T35 (30), T37 (30), T42 (17), T38 (16), T46 (12), T24 (11), T29 (9), T03, T06, T34, T47 (6–7), T02, T13, T20, T25, T28 (5)**, rồi T04, T05, T08, T11, T15, T17, T18, T22, T26, T27, T40 (3–4) và các tập 1–2 shot (T01, T07, T09, T10, T12, T14, T19, T21, T30, T32, T36, T44, T48, T50). Gộp vào đợt render lại v2 cùng kiến trúc/ cầm nắm.
 
 
+## RENDER LẠI VÌ KIẾN TRÚC — lượt 6 (phim-kien-truc 02/01/2027): núi đá thay núi chóp — gộp đợt render toàn bộ tiếp theo
+Review vòng 16: đồi T36 "núi chóp". `KT.nuiDa` (cột đá dựng, khe nứt, đỉnh cỏ + tùng) thay nón ở `dinh-nui` và `bac-da`. Không sửa shot, render lại: `dinh-nui` tập 5, 36, 37, 40 (+ mẫu chuẩn m01); `bac-da` tập 3, 6. Ảnh: `xuat/anh-thu/KT-nui-da-truoc-sau.jpg` (trên: đồi T36 rạng đông; dưới: bậc đá).
+
 ## BỐI CẢNH MỚI SẴN CHO T51–56 (phim-kien-truc 02/01/2027) — phim-3d dùng khi viết shot
 - `tran-vuong` = B82 trấn + đại trạch tổ Vương gia (T52); `bc.phe` đại trạch thành phế tích; `bc.bien` = trấn biên thuỳ phía bắc (T51–52).
 - `thach-phu` = B83 thạch phủ vách cốc (T54–56): `bc.lon`, `bc.dom: 3` (ba đốm xanh), `bc.bang`.
