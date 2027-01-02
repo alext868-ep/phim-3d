@@ -18,6 +18,13 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## ẤN QUYẾT + HẾT TAY "CƯƠNG THI" (phim-canh-danh 03/01/2027) — ƯU TIÊN
+Chủ dự án: "hay có kiểu đưa tay ra trước song song mặt đất như cương thi" · "chưa có hành động ngón tay, bàn tay (tụ linh, dẫn lực, bấm quyết)".
+- **Nguyên nhân gốc**: (1) tư thế viết tay trong shot (`tu-the` kiếm chỉ/ chưởng/ điều khiển: tay ≈ ngang vai, xa ~0,5–0,7 m = hết tầm) giữ nguyên cả shot 3–6 s → IK duỗi thẳng khuỷu; (2) preset `tay: chi` đặt tay đúng ngang vai + hết tầm; (3) tư thế dự phòng `ra/ chuong_ra` của tran_dau hai tay đẩy thẳng; (4) engine không có gì ngăn/ kiểm việc giữ lâu. Không phải do clip/ T-pose.
+- **Đã sửa tầng chung**: chongCuongThi tự gập tay giữ > 0,6 s, preset `chi` gập khuỷu, kiểm tự động `KIEM … "cương thi"` (> 1 s), thư viện ấn quyết 14 ấn + ngón chi tiết + hiệu ứng theo tay (`engine/anquyet.js`).
+- **Mac**: (1) render nháp mẫu `node dung_tap.mjs mau-an-quyet --w 854 --h 480` (14,4 s) → Releases `mau-an-quyet-nhap.mp4`; soát ngón (kiếm chỉ 2 ngón duỗi, sen xoè, ôm cầu), không còn dòng "cương thi" trong `kiem/mau-an-quyet.txt`. Máy chủ đã thử 4 khung 640×360: ấn + khối cầu linh khí hiện đúng. (2) **RENDER LẠI vì tay cương thi: 159 shot / 41 tập** — danh sách `xuat/SOAT-TAY-CUONG-THI.md` (nhiều nhất T35 18, T39 13, T51 13, T13 9, T48 9, T16/ T25/ T29/ T36/ T47 8) — gộp đợt render lại v4; không cần sửa shot. Dòng `"cương thi"` còn trong `kiem/tap-NN.txt` sau render → báo phim-3d.
+- Mẫu cảnh đánh `mau-canh-danh` sinh lại (đại chiêu có tụ linh → kiếm quyết, dư âm thu công).
+
 ## CẢNH ĐÁNH MỚI — ĐOẠN MẪU CHỜ MAC RENDER NHÁP (phim-canh-danh 02/01/2027) — ƯU TIÊN
 Chủ dự án (xem tới T24): "Đánh nhau tệ quá. Hiệu ứng, cử động. Nhịp độ đều chối tỉ." → chẩn đoán `xuat/CHAN-DOAN-CANH-DANH.md`, luật `.claude/skills/phim-3d/canh-danh.md`.
 Hệ thống mới: công thức `shot/tran_dau.py` (6 pha biến nhịp, tự kiểm luật cắt), engine `engine/trandau.js` (speed ramp, hit-stop, clip khớp đỉnh đòn, đổi màu khung, xung nhịp tim), âm đòn nặng/ nhẹ/ kiếm/ nổ + nhạc trận theo pha.

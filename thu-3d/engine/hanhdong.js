@@ -34,7 +34,7 @@ const TAY = {
   'mot-tay-sau': () => ({ handL: V(0.04, 0.88, -0.16), handR: V(-0.1, 0.98, 0.16), elbowL: V(0.6, 0, -0.3), elbowR: V(-0.6, -0.4, 0), fingL: 'om', fingR: 'relax', wristR: [0, 0, 0.5] }), // bậc trên: một tay chắp sau lưng, tay kia trước bụng
   'vuot-rau': (u) => ({ handL: V(0.04, 0.88, -0.16), handR: V(-0.02, 1.3 - 0.05 * (0.5 + 0.5 * Math.sin(u * 1.6)), 0.14), elbowL: V(0.6, 0, -0.3), elbowR: V(-0.6, -0.6, 0), fingL: 'om', fingR: 'om', wristR: [0, 0, 0.8] }),
   'tay-cam': () => ({ handL: V(-0.08, 1.02, 0.16), handR: V(-0.02, 1.36, 0.12), elbowL: V(0.5, -0.6, 0.3), elbowR: V(-0.3, -0.8, 0.3), fingL: 'om', fingR: 'om', wristR: [0, 0, 0.9] }), // tay chống cằm suy nghĩ
-  'chi': () => ({ handL: V(0.2, 0.84, 0.02), handR: V(-0.2, 1.3, 0.5), elbowR: V(-0.5, -0.5, 0), fingR: 'sword', wristR: [0, 0, 0.2] }), // chỉ tay về trước
+  'chi': () => ({ handL: V(0.2, 0.84, 0.02), handR: V(-0.2, 1.2, 0.4), elbowR: V(-0.8, -0.6, -0.1), fingR: 'sword', wristR: [0, 0, 0.3] }), // chỉ tay về trước — khuỷu gập, tay dưới vai (trước: y 1.3 z 0.5 = duỗi thẳng ngang vai 'cương thi')
   'giai-thich': (u) => { const w = Math.sin(u * 1.7); return { handL: V(0.18, 1.0 + 0.02 * w, 0.26), handR: V(-0.2, 1.04 - 0.03 * w, 0.3), elbowL: V(0.7, -0.5, 0), elbowR: V(-0.7, -0.5, 0), fingL: 'palm', fingR: 'palm', wristL: [0, 0, -0.5], wristR: [0, 0, -0.6] }; },
   'om-nguc': () => ({ handL: V(0.2, 0.84, 0.02), handR: V(0.0, 0.98, 0.18), elbowR: V(-0.7, -0.5, 0), fingR: 'relax', wristR: [0, 0, 0.9] }),
   'nam-chuoi': () => ({ handL: V(0.16, 0.92, 0.06), handR: V(0.1, 0.94, 0.12), elbowL: V(0.6, 0, -0.2), elbowR: V(-0.4, -0.4, 0.2), fingL: 'fist', fingR: 'fist' }), // tay đặt lên chuôi kiếm bên hông trái

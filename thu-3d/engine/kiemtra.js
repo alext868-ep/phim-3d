@@ -54,3 +54,5 @@ export function bu(KT, defs, S) {
   if (log.length) console.warn('KIEM ' + (S.ma || '') + ': ' + log.join('; '));
   window._kiem = log; return out;
 }
+// Luật 'cương thi' (phim-canh-danh 03/01/2027): cánh tay gần song song mặt đất + khuỷu duỗi thẳng liên tục > 1 s → KIEM. Cài đặt ở anquyet.js, shot.html gọi mỗi khung.
+export { kiemCuongThi, nguyCo } from './anquyet.js';

@@ -120,6 +120,16 @@
       "relaxed": 0.3
      }
     ]
+   ],
+   "quyet": [
+    [
+     1.82,
+     "thu-cong",
+     {
+      "mau": "lam",
+      "chuyen": 0.5
+     }
+    ]
    ]
   },
   "cm": {

@@ -76,3 +76,7 @@ Soát nhịp một tập (review mặt 11, số đo trước khi engine tự nâ
 
 ## 7. Đoạn mẫu
 `thu-3d/shot/mau-canh-danh/` (Triệu Long vs Liễu Phong, Tập 24, 26 s, 28 cú cắt, TB 0,93 s/cú, ngắn nhất 0,5 s, dài nhất 2,15 s). Sinh: `python shot/mau-canh-danh/_viet.py`. Mac: `node opengame_tai.mjs` (nếu chưa) → `node dung_tap.mjs mau-canh-danh --w 854 --h 480`.
+
+## 8. Ấn quyết & tay (lượt 5, 03/01/2027) — `engine/anquyet.js`, xem ENGINE.md mục ẤN QUYẾT
+- Tay nhân vật không bao giờ đưa thẳng ra trước ngang vai quá 0,6 s (engine tự gập, kiểm `KIEM "cương thi"`). Chỉ/ ra chiêu giữ lâu → dùng ấn (`kiem-chi-chi`, `chuong`: khuỷu hơi gập, tay dưới vai).
+- Tu luyện/ toạ thiền: `quyet` `dinh-an` → `tu-linh` (khối cầu lớn dần) → `thu-cong`. Trước đại chiêu: cận tay `kiem-quyet`/ `ket-an` (xung sáng khi ấn thành). Ngự kiếm: `kiem-chi-chi` + `vach` theo đường phi kiếm, mắt `nhin` theo kiếm.

@@ -124,6 +124,8 @@ class Pha:
             for key in ('bieucam', 'gio_toc'):
                 v = spec.get('_' + key, {}).get(self.ten)
                 if v: d[key] = [[c(a), b] for a, b in sorted(v, key=lambda x: x[0])]
+            v = spec.get('_an', {}).get(self.ten)  # ấn quyết (engine/anquyet.js)
+            if v: d['quyet'] = [[c(a), ten, o] if o else [c(a), ten] for a, ten, o in sorted(v, key=lambda x: x[0])]
             if spec.get('bieucam_co'): d['bieucam_co'] = spec['bieucam_co']
             nv[id] = d
         nv.update(tr.xem); nv.update(self.nv_them); S['nv'] = nv
@@ -259,6 +261,8 @@ class Tran:
         pha.tieng('da-vo', het - 0.05, 0.5, 1.2)
         self.nv[id]['pos'] = moi
 
+    def an(self, pha, id, tt, ten, **o): self.nv[id].setdefault('_an', {}).setdefault(pha.ten, []).append([tt, ten, o])  # ấn quyết theo giây thật
+
     def bieu(self, pha, id, tt, e): self.nv[id].setdefault('_bieucam', {}).setdefault(pha.ten, []).append([tt, e])
 
     def gio(self, pha, id, tt, manh, tu_id):  # tóc áo giật theo hướng đòn
@@ -367,7 +371,7 @@ def tran_dau(ma, a, b, chieu_thuc=None, cuong_do=2, thoi_luong=25.0, nen=None, c
     p1.hieu(dict(loai='hao-quang', nv=B, mau=mB, manh=0.7, xung=70), tu=0.8, den=d[0] + 1)
     c0 = round(max(2.1, d[0] * 0.46), 2); c = [c0] + _chia(R, d[0] - c0, 2, 0.8, 1.7) + [0]
     tr.dat(p1, 0, dict(kieu='toan-canh', nv=A, tam=tr.giua(0.8), goc=tr.goc_truc() + 90 + 25, xa=max(9, xa0 * 2.6), cao=2.6, den=dict(xa=max(8, xa0 * 2.3)), em='mem', tien_canh={'loai': 'da', 'ben': 'trai'}))
-    tr.dat(p1, c[0], dict(kieu='dac-ta', nv=A, doi=B, tay=0.15))
+    tr.dat(p1, c[0], dict(kieu='dac-ta', nv=A, doi=B, tay=0.15)); tr.an(p1, A, max(0.3, c[0] - 0.6), 'kiem-chi', mau=mA)
     tr.dat(p1, c[0] + c[1], dict(kieu='can', nv=B, doi=A, ong=95, den=dict(ong=120), em='lin'))
     p1.hieu(dict(loai='bui-no', vi=[tr.nv[B]['pos'][0], cao + 0.02, tr.nv[B]['pos'][1]], co=0.7), tu=c[0] + c[1] + 0.15)  # linh áp đè xuống nền
     tr.gio(p1, A, c[0] + c[1] + 0.15, 1.4, B); tr.gio(p1, B, 0.3, 0.8, A)
@@ -437,6 +441,7 @@ def tran_dau(ma, a, b, chieu_thuc=None, cuong_do=2, thoi_luong=25.0, nen=None, c
     c5 = _chia(R, tu_luc, 2, 1.0, 2.2)
     tr.dat(p5, 0, dict(kieu='goc-thap', nv=ai, ong=24, xa=2.8, den=dict(xa=2.1), em='lin', tay=0.2), True)
     tr.dat(p5, c5[0], dict(kieu='dac-ta', nv=ai, bo='tayP', goc=25, tay=0.15), True)  # cận tay kết ấn
+    tr.an(p5, ai, 0.1, 'tu-linh', mau=mau, tu_dai=c5[0]); tr.an(p5, ai, c5[0] - 0.1, 'kiem-quyet', mau=mau, chuyen=0.3); tr.an(p5, ai, tu_luc - 0.05, None)  # tụ linh → kết kiếm quyết (xung sáng) → nhả để ra chiêu
     p5.lang.append([round(tu_luc + 0.1, 2), round(tr_, 2)])
     # ra chiêu
     kc = CLIP['dai-chuong'] if loai == 'chuong' else CLIP['dai-kiem-khi']
@@ -477,7 +482,7 @@ def tran_dau(ma, a, b, chieu_thuc=None, cuong_do=2, thoi_luong=25.0, nen=None, c
 
     # 6 ── DƯ ÂM: bụi lắng, người ngã, người thắng thở dốc, người xem phản ứng
     p6 = Pha(tr, f'{ma}f', d[5]); p6.nhac = ('tran-du', 0.45); W_ = tr.doi(nguoi_trung) if nguoi_trung else tr.thang; L_ = tr.doi(W_)
-    p6.the(W_, 0, 'tho', clip=dict(id=CLIP['tho'])); tr.bieu(p6, W_, 0, dict(relaxed=0.3))
+    p6.the(W_, 0, 'tho', clip=dict(id=CLIP['tho'])); tr.bieu(p6, W_, 0, dict(relaxed=0.3)); tr.an(p6, W_, round(d[5] * 0.5, 2), 'thu-cong', mau=tr.nv[W_].get('mau', 'lam'), chuyen=0.5)
     if nguoi_trung: p6.hd[L_].append(dict(hd='nam', vi=list(tr.nv[L_]['pos']), huong='nv:' + W_, cao=cao, _tt=0))
     else: p6.the(L_, 0, 'tho', clip=dict(id=CLIP['tho']))
     p6.hieu(dict(loai='bui-no', vi=[tr.nv[L_]['pos'][0], cao + 0.02, tr.nv[L_]['pos'][1]], co=1.2, mau=[0.55, 0.5, 0.45]), tu=-1.4)
