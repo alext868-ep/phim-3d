@@ -139,6 +139,7 @@ def main(tap, ra=None):
         for e in S.get('hu') or []:
             if isinstance(e, dict) and e.get('loai') in ('xe-ngua',): cac['banh-xe'] = max(cac.get('banh-xe', 0), 0.1)
             if isinstance(e, dict) and e.get('loai') in ('dam-nguoi',): cac['dong'] = max(cac.get('dong', 0), 0.1)
+            if isinstance(e, dict) and e.get('loai') == 'mua': cac['mua'] = max(cac.get('mua', 0), 0.12 * float(e.get('manh', 1) or 1))  # 03/01: cảnh mưa có tiếng mưa
         for loai, to in cac.items():
             if loai not in NEN_HAM: continue
             if loai in NHIEU_GIA and not KH.co('nen-' + loai): continue  # 03/01: lớp nhiễu tổng hợp (lá/ người/ đám đông) nghe như tạp âm → chỉ dùng khi có bản thu thật

@@ -110,6 +110,11 @@ def su_kien(S, chan):
                     ev.append((t0, 'vai', 0.09, {'d': 0.4}, k))
                 else: ev.append((t0, 'vai', 0.10, {'d': 0.5}, k))
             if h.get('tay') == 'vung-tay' or hd == 'vung-tay': ev.append((t0 + 0.1, 'phat-ao', 0.3, {}, k))
+            if hd == 'cuoi-ngua':  # 03/01: cưỡi ngựa có di chuyển → vó ngựa suốt đoạn chạy
+                du = h.get('duong') or []
+                if len(du) >= 2 and abs(du[-1][1] - du[0][1]) + abs(du[-1][2] - du[0][2]) > 1:
+                    ev.append((float(du[0][0]), 'vo-ngua', 0.32, {'d': float(du[-1][0] - du[0][0])}, k))
+            if hd in ('leo', 'bo'): ev.append((t0, 'vai', 0.10, {'d': min(1.5, h.get('t1', t0 + 1.5) - t0)}, k))
     for e in S.get('hu') or []:
         if not isinstance(e, dict): continue
         l = e.get('loai'); tu = float(e.get('tu', 0) or 0); den = float(e.get('den', tu + 1.5) or tu + 1.5); nv = e.get('nv')
@@ -129,6 +134,17 @@ def su_kien(S, chan):
             if c: ev.append((float(c), 'va-dap', 0.5, {}, e.get('dich')))
         elif l in ('song-khi', 'cuon-gio', 'phun-khi'): ev.append((tu, 'chem', 0.35, {'d': 0.7}, nv))
         elif l == 'vet-nut': ev.append((tu, 'da-lan', 0.4, {}, nv))
+        # 03/01: hiệu ứng có sự kiện trên hình mà trước đây câm (khói/ sương/ đèn/ hạt/ vật tĩnh vẫn im có chủ đích)
+        elif l == 'rong-tim':  # rồng gầm (tiếng gam-rong của phim-canh-danh); shot đã ghi tay thì thôi
+            if not any(x and x[0] in ('gam', 'gam-rong') for x in ((S.get('am') or {}).get('sfx') or [])): ev.append((tu, 'gam-rong', 0.6, {'d': 2.4}, nv))
+        elif l == 'sen-kiem': ev.append((tu, 'phi-kiem', 0.35, {'d': 1.6}, nv))
+        elif l == 'thuy-mac': ev.append((tu, 'nuoc', 0.35, {}, nv))
+        elif l == 'tay-bang': ev.append((tu, 'da-lan', 0.2, {}, nv))  # băng kết — tiếng nứt nhỏ
+        elif l == 'hut': ev.append((tu, 'hut', 0.3, {'d': min(2.0, d)}, nv))
+        elif l == 'vat-bay':
+            du = e.get('duong')
+            if isinstance(du, list) and len(du) >= 2 and isinstance(du[0], list): ev.append((float(du[0][0]), 'chem', 0.18, {'d': 0.5}, nv))  # vật ném/ bay: vút nhẹ
+        elif l == 'thu' and e.get('ten') == 'ga': ev.append((0.6, 'ga-gay', 0.25, {}, None))  # gà gáy (tiết chế ≤ 1 lần/ 20 s)
     # va chạm (phim-canh-danh): hk.va = [giây, lực, khung_khựng, kiểu nhe|nang|kiem|no]; shot cũ không ghi va mà có hiệu ứng chiêu → sinh như engine (am_tap.va_shot); kiểu suy theo lực
     import am_tap as _V1
     dai_ = float(S.get('_dai') or S.get('dai') or 4); kiem_ = any(isinstance(e, dict) and e.get('loai') in _V1.KIEM_FX for e in S.get('hu') or [])
@@ -173,8 +189,8 @@ def nhac_tu_chon(S):
 # ---------- TIẾT CHẾ (02/01/2027, chủ dự án: "nhiều âm thanh rác, ting ting") ----------
 # Tiếng CHÍNH (có cú đánh/ sự kiện rõ trên hình) đứng dưới thoại ~4 dB. Tiếng PHỤ (vải, bước chân, khí, loé…) đứng dưới thoại ≥ 12 dB.
 # Tiếng NGÂN (kim loại/ khí ngân) tối đa 1 lần mỗi 20 s, trừ cảnh pháp thuật (tối đa 1 lần mỗi 4 s).
-CHINH = {'no-lon', 'va-dap', 'keng2', 'keng-va', 'phi-kiem', 'chem', 'da-lan', 'bua-chay', 'tu-khi', 'sam', 'nga'}
-NGAN = {'loe', 'linh-khi', 'keng2', 'kiem-rung', 'chuong', 'chuong-cao', 'keng', 'huyen-ao'}
+CHINH = {'no-lon', 'va-dap', 'keng2', 'keng-va', 'gam', 'gam-rong', 'phi-kiem', 'chem', 'da-lan', 'bua-chay', 'tu-khi', 'sam', 'nga'}
+NGAN = {'ga-gay', 'loe', 'linh-khi', 'keng2', 'kiem-rung', 'chuong', 'chuong-cao', 'keng', 'huyen-ao'}
 PHAP = {'phap-tran', 'to-linh-khi', 'tho-nap', 'ngoc-phu-9', 'than-thuc', 'khien-sang', 'kiem-quang', 'phi-kiem', 'phi-kiem-la', 'cu-kiem', 'ban-tay-khi', 'hoa-cau'}
 
 
