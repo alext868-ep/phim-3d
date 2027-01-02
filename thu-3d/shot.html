@@ -256,6 +256,7 @@ if (GIO_NHA) { AS.sun.intensity *= 0.45; k.scene.traverse(o => { if (o.isHemisph
 const DEM = /dem/.test(k.gio) || S.hk?.dem;
 // V7 (phim-my-thuat): cảnh lạnh (tổng đèn ngả lam) mà ánh ấm sẵn có tới mặt nhân vật chính quá yếu → một điểm ấm nhỏ, thấp, chếch bên (như hắt đuốc/ linh thạch), lập loè nhẹ
 // → mặt có hơi ấm, không trắng bệch/ tím một tông. Tắt: "diem_am": false; ép bật: true; màu/ độ: "diem_am_mau": 0xff9a50, "diem_am_manh": 2.2
+if (/sepia/.test(S.hk?.loc || '') && /hue-rotate\(1[5-9]\d/.test(S.hk.loc)) S.hk.loc = S.hk.loc.replace(/brightness\(([\d.]+)\)/, (m, b) => +b > 0.94 ? 'brightness(0.94)' : m); // lọc hàn khí/ băng (ngả lam) mà còn tăng sáng thì mặt cháy trắng mất mắt môi (K15, T54 s27–30, T55 s28–29)
 const AM_GOC = 2.2 / Math.pow(Math.max(1, +(/brightness\(([\d.]+)\)/.exec(S.hk?.loc || '') || [])[1] || 1), 1.5); // shot đã tăng sáng bằng hk.loc → giảm điểm ấm theo, không thì mặt cháy trắng (Mac, T46 s14)
 if (S.diem_am !== false) { let r = 0, b = 0; const am = []; k.scene.traverse(o => { if (!o.isLight || o.userData.khongTinh) return; const w = o.intensity * (o.isAmbientLight || o.isHemisphereLight ? 0.6 : 1); r += o.color.r * w; b += o.color.b * w; if (o.isPointLight && o.color.r > o.color.b * 1.4 && o.intensity > 0.4) am.push(o); });
   if (S.diem_am === true || b > r * 1.12) { const DS = Object.entries(defs).filter(([id, d]) => NV[id] && !d.nen).map(([id]) => NV[id]);
