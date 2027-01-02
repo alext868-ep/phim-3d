@@ -72,7 +72,7 @@ P = {
 }
 CLIP = {'chi': 'chem-ra', 'chuong': 'chuong', 'can': ['dam-thang', 'chem-vao', 'cui-cho', 'da-vong', 'lien-quyen'], 'phi-kiem': 'chieu-len',
         'do': 'do-don', 'ne': 'ne-xoay', 'trung': 'trung-don', 'bay': 'nga-ngua', 'cho': None,  # thế chờ: tư thế thủ của engine (tay thấp, kiếm chỉ) — clip fight_idle là thủ thế quyền Anh tay ngang mặt, nhìn xa như gãi đầu, không hợp tiên hiệp (tự soát tran-t24 15:24Z)
-        'ket_an': 'phap-the', 'tho': 'tho', 'dai-kiem-khi': 'quet-chieu', 'dai-chuong': 'song-chuong'}
+        'ket_an': 'phap-the', 'tho': None, 'dai-kiem-khi': 'quet-chieu', 'dai-chuong': 'song-chuong'}
 
 
 class Pha:
@@ -257,6 +257,8 @@ class Tran:
 
     def bay(self, pha, id, tt, lui, atk, den=None, san=None):  # bị hất văng: bay lùi, rơi, trượt, vệt bụi + vết nứt nơi trúng; den/ san: điểm đáp + độ cao sàn đáp (rơi khỏi đài: san 0)
         p = self.nv[id]['pos']; ux, uz = self.huong_uv(id); moi = [round(p[0] - ux * lui, 3), round(p[1] - uz * lui, 3)] if den is None else list(den); lui = math.dist(p, moi); het = tt + 0.45 + 0.12 * lui
+        mep = {'thuong-tung': 4.1}.get(self.nen.get('boicanh'))  # nửa bề rộng đài: văng quá mép thì rơi xuống đất, không nằm lơ lửng ngang mặt đài (Mac)
+        if san is None and mep and self.cao > 0 and max(abs(moi[0]), abs(moi[1])) > mep: san = 0.0
         sn = self.cao if san is None else san; hh = dict(nen=round(self.cao - sn, 3)) if sn < self.cao else {}; self.san_nv[id] = sn; self.lo.append([moi[0], moi[1], 1.6])
         pha.hd[id].append(dict(hd='bi-day', vi=list(p), den=moi, huong='nv:' + atk, cao=round(0.35 + 0.15 * lui, 2), san=sn, cat=True, _tt=tt, _het=het, clip=dict(id=CLIP['bay'], lap=False, dich=False), **hh))
         n = max(3, int(lui * 2))
@@ -491,9 +493,9 @@ def tran_dau(ma, a, b, chieu_thuc=None, cuong_do=2, thoi_luong=25.0, nen=None, c
     # 6 ── DƯ ÂM: bụi lắng, người ngã, người thắng thở dốc, người xem phản ứng
     p6 = Pha(tr, f'{ma}f', d[5]); p6.nhac = ('tran-du', 0.45); W_ = tr.doi(nguoi_trung) if nguoi_trung else tr.thang; L_ = tr.doi(W_)
     p6.the(W_, 0, 'tho', clip=dict(id=CLIP['tho'])); tr.bieu(p6, W_, 0, dict(relaxed=0.3)); tr.an(p6, W_, round(d[5] * 0.5, 2), 'thu-cong', mau=tr.nv[W_].get('mau', 'lam'), chuyen=0.5)
-    if nguoi_trung: p6.hd[L_].append(dict(hd='nam', vi=list(tr.nv[L_]['pos']), huong='nv:' + W_, cao=cao, _tt=0))
+    if nguoi_trung: p6.hd[L_].append(dict(hd='nam', vi=list(tr.nv[L_]['pos']), huong='nv:' + W_, cao=tr.san_nv.get(L_, cao), _tt=0))
     else: p6.the(L_, 0, 'tho', clip=dict(id=CLIP['tho']))
-    p6.hieu(dict(loai='bui-no', vi=[tr.nv[L_]['pos'][0], cao + 0.02, tr.nv[L_]['pos'][1]], co=1.2, mau=[0.55, 0.5, 0.45]), tu=-1.4)
+    p6.hieu(dict(loai='bui-no', vi=[tr.nv[L_]['pos'][0], tr.san_nv.get(L_, cao) + 0.02, tr.nv[L_]['pos'][1]], co=1.2, mau=[0.55, 0.5, 0.45]), tu=-1.4)
     c6 = [round(d[5] * 0.5, 2)] + _chia(R, d[5] * 0.5, 2, 0.6, 1.4)
     tr.dat(p6, 0, dict(kieu='toan-canh', nv=L_, tam=tr.giua(0.6), goc=tr.goc_truc() + 90 + 40, xa=max(10, xa0 * 2.8), cao=2.0, den=dict(xa=max(9, xa0 * 2.5)), em='mem'), True)
     tr.dat(p6, c6[0], dict(kieu='can', nv=W_, doi=L_, ong=85, tay=0.15), True)

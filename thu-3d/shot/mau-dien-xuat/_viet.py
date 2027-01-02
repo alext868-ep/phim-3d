@@ -40,7 +40,7 @@ S['d3'] = {**CHUNG, 'dai': 5.4, 'nv': {
 # 4) Mẹ đặt tay lên vai con, xót xa — VL nghẹn lòng (độc thoại), Cha đứng cạnh mỉm cười
 S['d4'] = {**CHUNG, 'dai': 10.2, 'nv': {'me': nv('me', [{'hd': 'om', 'vi': [6.38, 1.29], 'nv': 'vl', 'huong': 'nv:vl'}]), 'vl': nv(VL, [dung([6.95, 1.5], 'nv:me')]),
     'cha': nv('cha', [dung([7.3, 0.65], 'nv:vl', lech_huong=20)]), **HO(1.1)},
-  'may': [{'t': 0, 'kieu': 'hai-nguoi', 'nv': 'vl', 'doi': 'me'}, {'t': 2.6, 'kieu': 'ots', 'nv': 'me', 'doi': 'vl'}, {'t': 6.1, 'kieu': 'trung', 'nv': 'vl', 'doi': 'me'}, {'t': 8.7, 'kieu': 'hai-nguoi', 'nv': 'me', 'doi': 'vl'}],  # hai người đứng sát (đặt tay vai) → máy tay, tránh cận quá gần
+  'may': [{'t': 0, 'kieu': 'hai-nguoi', 'nv': 'vl', 'doi': 'me'}, {'t': 2.6, 'kieu': 'ots', 'nv': 'me', 'doi': 'vl', 'ben': -1}, {'t': 6.1, 'kieu': 'trung', 'nv': 'vl', 'doi': 'me'}, {'t': 8.7, 'kieu': 'hai-nguoi', 'nv': 'me', 'doi': 'vl'}],  # hai người đứng sát (đặt tay vai) → máy tay, tránh cận quá gần
   'thoai': [cau('s34', 0, 0.5, 'buon'), cau('s35', 0, 6.4, 'nghen')]}
 G = {}
 for ma, s in S.items():

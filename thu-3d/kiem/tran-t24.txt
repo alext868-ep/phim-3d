@@ -198,3 +198,45 @@ kk: máy mốc 0 (trung) người che khung → xoay về góc 90° t=0.0
 kk: diễn xuất — tl quay đầu khỏi máy cận (100°) → engine xoay mặt về máy 9°
 kk: tay lp che mặt t=3.6 → engine hạ tay (sửa shot cho gọn)
 kk: diễn xuất — vl quay đầu khỏi máy cận (106°) → engine xoay mặt về máy 21°
+kb: tay tl che mặt t=0.3 → engine hạ tay (sửa shot cho gọn)
+kb: tay lp phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+kb: diễn xuất — lp (nam-thuy-linh-can) đứng đơ > 3 s lúc có thoại (t≈4.0) — thêm hành động/ bỏ "khong_dien"
+ka: máy mốc 0 (toan-canh) trong khối → xoay về góc 225° t=0.0
+ka: tay tl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+ka: tay lp phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+kc: máy mốc 0 (toan-canh) trong khối → xoay về góc 225° t=0.0
+kc: tay tl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+kc: tay lp phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+kc: diễn xuất — ma quay đầu khỏi máy cận (102°) → engine xoay mặt về máy 17°
+kc: máy mốc 2 (toan-canh) trong khối → xoay về góc 225° t=3.2
+kc: diễn xuất — lp (nam-thuy-linh-can) đứng đơ > 3 s lúc có thoại (t≈4.0) — thêm hành động/ bỏ "khong_dien"
+kc: diễn xuất — tl (trieu-long) đứng đơ > 3 s lúc có thoại (t≈4.5) — thêm hành động/ bỏ "khong_dien"
+kc: máy mốc 5 bị vật chắn → tiến qua cắt đầu → ngóc máy (vl, t=9.6)
+kc: máy mốc 5 bị vật chắn → tiến qua  (vl, t=10.9)
+ke: tay lp phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+kf: tay tl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+kf: tay lp che mặt t=2.4 → engine hạ tay (sửa shot cho gọn)
+kd: máy mốc 0 (toan-canh) trong khối → xoay về góc 225° t=0.0
+kd: tay tl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+kd: tay lp phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+kd: máy mốc 2 (toan-canh) trong khối → xoay về góc 225° t=3.2
+kd: diễn xuất — lp (nam-thuy-linh-can) đứng đơ > 3 s lúc có thoại (t≈4.0) — thêm hành động/ bỏ "khong_dien"
+kd: diễn xuất — tl (trieu-long) đứng đơ > 3 s lúc có thoại (t≈4.5) — thêm hành động/ bỏ "khong_dien"
+kd: máy mốc 5 (toan-canh) trong khối → xoay về góc 225° t=10.8
+kd: máy mốc 6 bị vật chắn → tiến qua  (vl, t=13.3)
+kd: máy mốc 7 (can) người che khung → xoay về góc 50° t=15.3
+kd: máy mốc 9 (toan-canh) trong khối → xoay về góc 225° t=17.3
+kh: tay lp che mặt t=0.2 → engine hạ tay (sửa shot cho gọn)
+kh: tay tl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+ki: tay tl che mặt t=0.4 → engine hạ tay (sửa shot cho gọn)
+ki: tay lp phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+kg: tay lp phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+kg: diễn xuất — ad quay đầu khỏi máy cận (96°) → engine xoay mặt về máy 11°
+kg: diễn xuất — lp (nam-thuy-linh-can) đứng đơ > 3 s lúc có thoại (t≈4.0) — thêm hành động/ bỏ "khong_dien"
+kg: diễn xuất — ma (ma-truong-lao) đứng đơ > 3 s lúc có thoại (t≈11.0) — thêm hành động/ bỏ "khong_dien"
+kj: tay lp phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+kk: máy mốc 0 (trung) người che khung → xoay về góc 90° t=0.0
+kk: tay lp phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+kk: diễn xuất — tl quay đầu khỏi máy cận (100°) → engine xoay mặt về máy 9°
+kk: tay lp che mặt t=3.9 → engine hạ tay (sửa shot cho gọn)
+kk: diễn xuất — vl quay đầu khỏi máy cận (106°) → engine xoay mặt về máy 21°
