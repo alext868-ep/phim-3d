@@ -867,3 +867,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 57: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-57.md, chương 113–114 "Cốc mở") · bối cảnh mới B86; đối chiếu bản dịch Việt 96–97 (khớp), tên theo TU-DIEN-TEN
 - Tập 58: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-58.md, chương 115–116 "Thiên Huyễn Biến") · hết phần miễn phí Khởi Điểm; từ Tập 59 đọc bản dịch Việt (truyenhoan)
 - Tập 64: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-64.md, Việt 105 ≈ Trung 122 "Đi giết hắn"; đối chiếu kich-ban/DOI-CHIEU/chuong-122.md) · bối cảnh mới B90 truyền tống trận vực ngoại
+- Tập 65: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-65.md, Việt 106 ≈ Trung 123 "Ma đầu"; đối chiếu kich-ban/DOI-CHIEU/chuong-123.md)
