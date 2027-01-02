@@ -47,3 +47,18 @@ def mac(S):
     s['s21']['nv']['chu']['nhin'] = [[0, [1, 5, 1]], [1.6, [1, 0.9, 1.4]]]; v, n = theo('chu', -24, 1.05, 0, -0.05); may('s21', (0, v, n, 31))
     s['s13']['nv']['lvc']['nhin'] = [[0, [2, 8.5, -2]]]; v, n = theo('lvc', 24, 1.05, 0, -0.05); may('s13', (0, v, n, 31))
     s['s42']['nv']['vl']['nhin'] = [[0, [-8, 3.5, 1.5]]]
+    # B14: đoàn bay tản hình chữ V, lệch cao thấp và thời điểm — hết cột người/ chuỗi hạt
+    for x in S:
+        B = [d for d in x.get('nv', {}).values() for h in d['hd'] if h['hd'] == 'dung-kiem' and len(h.get('duong', [])) == 2]
+        if len(B) < 3: continue
+        H = [next(h for h in d['hd'] if h['hd'] == 'dung-kiem') for d in B]; E0 = H[0]['duong'][1]; S0 = H[0]['duong'][0]; dat = S0[2] <= 0.7  # cất cánh từ đất hay đang bay
+        dx, dz = E0[1] - S0[1], E0[3] - S0[3]; L = (dx * dx + dz * dz) ** 0.5 or 1; ux, uz = dx / L, dz / L
+        for i, h in enumerate(H):
+            k = (i + 1) // 2; b = (1 if i % 2 else -1) * k * 1.7; lui = k * 1.5 + (i * 37 % 10) * 0.09; cao = ((i * 53 % 10) / 10 - 0.45) * 2.0
+            V = lambda P: [P[0], round(P[1] - ux * lui - uz * b, 2), round(P[2] + cao, 2), round(P[3] - uz * lui + ux * b, 2)]
+            a, e = h['duong']; e = [e[0] + (i * 29 % 7) * 0.05] + E0[1:]
+            h['duong'] = [a if dat else V([a[0]] + S0[1:]), V(e)]
+            if i % 3: h.setdefault('p', {}); h['lech'] = h.get('lech', 0) + [0, 9, -8][i % 3]
+    for ma, R in (('s17', [-7, 4, -2.5, 8, 1]), ('s16', [-4, 3.5, 0])):  # cất cánh toả quạt theo chiều ngang khung hình
+        H = [h for d in s[ma]['nv'].values() for h in d['hd'] if h['hd'] == 'dung-kiem']
+        for i, h in enumerate(H): a, e = h['duong']; h['duong'] = [a, [a[0] + 2.3 + 0.25 * (i % 3), round(-12 + R[i] * 0.75, 2), 11.5 + [0, 1.4, -1.6, 0.6, 2.2][i], round(-5 - R[i] * 0.66, 2)]]
