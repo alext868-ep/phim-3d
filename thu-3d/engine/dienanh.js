@@ -265,8 +265,9 @@ export class DienAnh {
       if (x.shadeColorFactor && !x.userData._daBong) { x.userData._daBong = 1;
         if (da) { x.shadeColorFactor.lerp(new THREE.Color(0.95, 0.72, 0.68).multiply(x.color || new THREE.Color(1, 1, 1)), 0.35); if (x.emissive) { x.emissive.add(new THREE.Color(1, 0.72, 0.6).multiplyScalar(p.da_am ?? 0.03)); } if (x.parametricRimColorFactor) x.parametricRimColorFactor.multiplyScalar(0.6); if (x.color) x.color.multiply(new THREE.Color(...(p.da_mau || [1, 0.95, 0.9]))); }
         else x.shadeColorFactor.multiply(new THREE.Color(...p.bong));
-        // BƯỚC NHẢY 1a (phim-my-thuat 02/01/2027): da bán tả thực — chuyển sáng-tối mềm (toony thấp), bóng da đỏ ấm (tán xạ dưới da giả). Chỉnh: "dienanh": {"da_mem": 0.42} (1 = toon gắt cũ)
-        if (da && x.shadingToonyFactor != null) { x.shadingToonyFactor = Math.min(x.shadingToonyFactor, p.da_mem ?? 0.42); x.shadeColorFactor.lerp(new THREE.Color(0.9, 0.55, 0.5).multiply(x.color || new THREE.Color(1, 1, 1)), 0.25); }
+        // BƯỚC NHẢY 1a (phim-my-thuat 02/01/2027): da bán tả thực — chuyển sáng-tối mềm (toony thấp), bóng da đỏ ấm (tán xạ dưới da giả). Chỉnh: "dienanh": {"da_mem": 0.78} (1 = toon gắt cũ)
+        // 03/01 chủ dự án: bản toony 0,42 làm da "bóng như đánh bóng/ mài" → giữ độ gắt gần cũ (2 tầng rõ, giữ chi tiết mặt), chỉ thêm chút ấm ở vùng tối; da MỜ: viền sáng da giảm còn 0,25, không cộng ánh
+        if (da && x.shadingToonyFactor != null) { x.shadingToonyFactor = Math.min(x.shadingToonyFactor, p.da_mem ?? 0.78); x.shadeColorFactor.lerp(new THREE.Color(0.9, 0.58, 0.52).multiply(x.color || new THREE.Color(1, 1, 1)), 0.12); if (x.parametricRimColorFactor) x.parametricRimColorFactor.multiplyScalar(0.42); if (x.matcapFactor) x.matcapFactor.setRGB(0, 0, 0); }
         if (x.shadingShiftFactor != null) x.shadingShiftFactor = Math.min(x.shadingShiftFactor, -0.05); }
     } });
   }

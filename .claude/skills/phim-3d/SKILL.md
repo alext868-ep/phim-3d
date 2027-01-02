@@ -52,6 +52,7 @@ So với phim gốc Tencent Tiên Nghịch = 10, đích của mình là 6–7/10
 11. Chủ dự án chỉ nêu VÍ DỤ; Claude chịu trách nhiệm nội dung và tự quyết chuyên môn. Chỉ hỏi khi đụng tiền, tài khoản, hoặc đổi hướng lớn.
 
 ## Tiêu chí review thẩm mỹ — THANG v2 (chủ dự án 02/01/2027: "nâng tiêu chuẩn để mọi người vào xem và theo dõi")
+**MỐC CHẤT LƯỢNG ĐÃ DUYỆT (03/01/2027): shot mẫu chuẩn m01–m04** (`thu-3d/shot/mau-chuan/`, bản nháp `mau-chuan-nhap.mp4` 39 s — chủ dự án "Oke"). Mọi tập mới phải đạt ít nhất mẫu chuẩn ở ánh sáng, máy, cầm nắm, đồ đeo, vải; chấm tập = so từng mặt với mẫu chuẩn (kém hơn mẫu = tối đa 3). Thang đo lớn của chủ dự án: mẫu hiện ~1/10 so với Tiên Nghịch gốc (đích 3–4 rồi 6–7, kế hoạch `xuat/BUOC-NHAY-LON.md`).
 Chuẩn so sánh: **khán giả YouTube xem donghua tiên hiệp 3D**. Điểm 3 = "người làm xem được", CHƯA đủ cho khán giả. **Đích: ≥ 4 ở MỌI mặt** (4 = khán giả không thấy gì gợn mắt). Chấm theo tập, ghi ví dụ shot/ giây; mặt nào thấp nhất quyết định việc sửa trước. Mọi phiên (review, Mac, my-thuat, 3d) dùng chung bảng này. Xem tờ khung: `ffmpeg -i tap.mp4 -vf "fps=1/6,scale=480:-2,tile=4x4" k-%02d.jpg` (ưu tiên thấp).
 
 | # | Mặt | 2 (phải sửa) | 3 (người làm xem được) | 4 (khán giả không gợn — ĐÍCH) | 5 (ngang donghua tốt) |
