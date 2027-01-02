@@ -1,0 +1,14 @@
+## tap-49 — Tiên Nghịch — Tập 49: Biến lớn
+Dài 8'18" · 60 shot · **161 cú cắt** · TB **3.1 s**/cú · trung vị 3.0 · p10 1.6 · p90 4.6 · dài nhất 6.9 s
+Phân bố: <1 s 1 · 1–2 25 · 2–3 53 · 3–5 70 · 5–8 12 · **>8 s 0** · đổi cỡ cảnh 81% số cắt · 14 cảnh (đổi bối cảnh/ giờ) · 16 shot có chuyển cảnh (mờ/ đen)
+Theo loại: thoai 15 cú TB 3.5 s (chuẩn 2–5) · lang 12 cú TB 3.5 s (chuẩn 4–8) · hanh-dong 11 cú TB 2.6 s (chuẩn 1.5–4) · thoai-cang 77 cú TB 2.9 s (chuẩn 1.5–3.5) · cang 14 cú TB 2.1 s (chuẩn 1–2.5) · canh 5 cú TB 4.7 s (chuẩn 2.5–6) · thoai-lang 27 cú TB 3.8 s (chuẩn 3–6.5)
+Đường cong (s/cú theo phút): 2.6 → 2.9 → 3.3 → 3.5 → 3.0 → 3.3 → 2.9 → 3.2 → 15.0
+Lỗi nhịp: 8 — deu ×5 · chuyen ×1 · moc ×1 · cong ×1
+- [deu] s15 115.3 s: 3 cú liền cùng độ dài (2/1.5/1.5 s)
+- [deu] s23 178.3 s: 3 cú liền cùng độ dài (3.96/4.09/4.13 s)
+- [deu] s41 337.8 s: 3 cú liền cùng độ dài (2.5/2.5/2.5 s)
+- [deu] s41 340.3 s: 3 cú liền cùng độ dài (2.5/2.5/2.5 s)
+- [deu] s49 418.4 s: 3 cú liền cùng độ dài (1.5/1.5/1.5 s)
+- [chuyen] s03 12.3 s: đổi giờ sang→dem mà cắt thẳng (nên mờ chéo/ cắt đen)
+- [moc] s01 0.0 s: 15 s đầu không có móc câu (cú nhanh/ căng/ câu hỏi)
+- [cong]  : nhịp cả tập phẳng: s/cú theo phút 2.6 2.9 3.3 3.5 3.0 3.3 2.9 3.2 (cao/thấp 1.35 < 1,5)

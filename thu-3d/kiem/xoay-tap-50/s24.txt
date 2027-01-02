@@ -1,0 +1,1 @@
+s24: xoay vòng — vl quay 411° trong 2 s (t=2.2) — hướng muốn đổi liên tục (vòng phản hồi?)

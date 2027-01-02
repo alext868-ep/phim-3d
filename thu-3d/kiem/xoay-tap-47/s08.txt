@@ -1,0 +1,5 @@
+s08: xoay vòng — m0 quay 377° trong 2 s (t=19.7) — hướng muốn đổi liên tục (vòng phản hồi?)
+s08: xoay vòng — m5 quay 446° trong 2 s (t=19.7) — hướng muốn đổi liên tục (vòng phản hồi?)
+s08: xoay vòng — m1 quay 374° trong 2 s (t=19.8) — hướng muốn đổi liên tục (vòng phản hồi?)
+s08: xoay vòng — m2 quay 422° trong 2 s (t=19.8) — hướng muốn đổi liên tục (vòng phản hồi?)
+s08: xoay vòng — m3 quay 422° trong 2 s (t=19.8) — hướng muốn đổi liên tục (vòng phản hồi?)

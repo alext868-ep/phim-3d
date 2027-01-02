@@ -90,3 +90,18 @@ s58: người đang nói (vl) mất đầu khỏi khung t=4.0
 s58: người đang nói (vl) mất đầu khỏi khung t=4.5
 s58: người đang nói (vl) mất đầu khỏi khung t=5.0
 s61: tay mn che mặt t=3.1 → engine hạ tay (sửa shot cho gọn)
+s08: diễn xuất — m0 quay đầu khỏi máy cận (95°) → engine xoay mặt về máy 11°
+s08: tay m0 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.7 — dùng ấn/ tay tự nhiên, khuỷu gập
+s08: tay m1 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.9 — dùng ấn/ tay tự nhiên, khuỷu gập
+s08: tay m2 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=3.2 — dùng ấn/ tay tự nhiên, khuỷu gập
+s08: tay m3 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=3.4 — dùng ấn/ tay tự nhiên, khuỷu gập
+s08: tay m4 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=3.7 — dùng ấn/ tay tự nhiên, khuỷu gập
+s08: diễn xuất — m5 (dan-lang-2) trượt chân (2.25 m/s, t≈10.8) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s08: diễn xuất — m2 quay đầu khỏi máy cận (89°) → engine xoay mặt về máy 4°
+s08: xoay vòng — m0 quay 377° trong 2 s (t=19.7) — hướng muốn đổi liên tục (vòng phản hồi?)
+s08: xoay vòng — m5 quay 446° trong 2 s (t=19.7) — hướng muốn đổi liên tục (vòng phản hồi?)
+s08: xoay vòng — m1 quay 374° trong 2 s (t=19.8) — hướng muốn đổi liên tục (vòng phản hồi?)
+s08: xoay vòng — m2 quay 422° trong 2 s (t=19.8) — hướng muốn đổi liên tục (vòng phản hồi?)
+s08: xoay vòng — m3 quay 422° trong 2 s (t=19.8) — hướng muốn đổi liên tục (vòng phản hồi?)
+s08: diễn xuất — m5 quay đầu khỏi máy cận (104°) → engine xoay mặt về máy 19°
+s08: diễn xuất — m3 quay đầu khỏi máy cận (100°) → engine xoay mặt về máy 15°

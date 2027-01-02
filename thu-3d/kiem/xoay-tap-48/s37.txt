@@ -1,0 +1,1 @@
+s37: xoay vòng — dt quay 393° trong 2 s (t=2.3) — hướng muốn đổi liên tục (vòng phản hồi?)

@@ -242,3 +242,23 @@ kk: tay lp che mặt t=3.9 → engine hạ tay (sửa shot cho gọn)
 kk: diễn xuất — vl quay đầu khỏi máy cận (106°) → engine xoay mặt về máy 21°
 kg: tay lp phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
 kg: diễn xuất — ma (ma-truong-lao) đứng đơ > 3 s lúc có thoại (t≈11.0) — thêm hành động/ bỏ "khong_dien"
+kb: tay tl che mặt t=0.3 → engine hạ tay (sửa shot cho gọn)
+ka: máy mốc 0 (toan-canh) trong khối → xoay về góc 225° t=0.0
+kc: máy mốc 0 (toan-canh) trong khối → xoay về góc 225° t=0.0
+kc: diễn xuất — ma quay đầu khỏi máy cận (102°) → engine xoay mặt về máy 17°
+kc: máy mốc 2 (toan-canh) trong khối → xoay về góc 225° t=3.2
+kc: máy mốc 5 bị vật chắn → tiến qua cắt đầu → ngóc máy (vl, t=9.6)
+kc: máy mốc 5 bị vật chắn → tiến qua  (vl, t=10.9)
+kd: máy mốc 0 (toan-canh) trong khối → xoay về góc 225° t=0.0
+kd: máy mốc 2 (toan-canh) trong khối → xoay về góc 225° t=3.2
+kd: máy mốc 5 (toan-canh) trong khối → xoay về góc 225° t=10.8
+kd: máy mốc 6 bị vật chắn → tiến qua  (vl, t=13.3)
+kd: máy mốc 7 (can) người che khung → xoay về góc 50° t=15.3
+kd: máy mốc 9 (toan-canh) trong khối → xoay về góc 225° t=17.3
+kf: tay lp che mặt t=2.4 → engine hạ tay (sửa shot cho gọn)
+ki: tay tl che mặt t=0.4 → engine hạ tay (sửa shot cho gọn)
+kh: tay lp che mặt t=0.3 → engine hạ tay (sửa shot cho gọn)
+kg: diễn xuất — ma (ma-truong-lao) đứng đơ > 3 s lúc có thoại (t≈11.0) — thêm hành động/ bỏ "khong_dien"
+kk: máy mốc 0 (trung) người che khung → xoay về góc 90° t=0.0
+kk: tay lp che mặt t=3.9 → engine hạ tay (sửa shot cho gọn)
+kk: diễn xuất — vl quay đầu khỏi máy cận (106°) → engine xoay mặt về máy 21°

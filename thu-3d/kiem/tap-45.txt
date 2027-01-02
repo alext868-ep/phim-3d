@@ -42,3 +42,5 @@ s14: tay vl che mặt t=0.6 → engine hạ tay (sửa shot cho gọn)
 s19: tay qn che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
 s28: tay qn che mặt t=1.4 → engine hạ tay (sửa shot cho gọn)
 s35: tay qn che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s30: diễn xuất — vl quay đầu khỏi máy cận (138°) → engine xoay mặt về máy 19°
+s30: xoay vòng — vl quay 392° trong 2 s (t=2.1) — hướng muốn đổi liên tục (vòng phản hồi?)

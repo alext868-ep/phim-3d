@@ -1,0 +1,17 @@
+## tap-48 — Tiên Nghịch — Tập 48: Lô đỉnh
+Dài 10'49" · 61 shot · **214 cú cắt** · TB **3.0 s**/cú · trung vị 3.0 · p10 1.5 · p90 4.2 · dài nhất 6.8 s
+Phân bố: <1 s 1 · 1–2 36 · 2–3 68 · 3–5 96 · 5–8 13 · **>8 s 0** · đổi cỡ cảnh 77% số cắt · 13 cảnh (đổi bối cảnh/ giờ) · 14 shot có chuyển cảnh (mờ/ đen)
+Theo loại: thoai-cang 81 cú TB 2.8 s (chuẩn 1.5–3.5) · lang 3 cú TB 2.2 s (chuẩn 4–8) · cang 6 cú TB 2.1 s (chuẩn 1–2.5) · hanh-dong 7 cú TB 2.4 s (chuẩn 1.5–4) · thoai-lang 73 cú TB 3.6 s (chuẩn 3–6.5) · canh 2 cú TB 1.8 s (chuẩn 2.5–6) · danh 5 cú TB 2.7 s (chuẩn 0.3–2.5) · thoai 37 cú TB 2.9 s (chuẩn 2–5)
+Đường cong (s/cú theo phút): 2.3 → 2.6 → 3.0 → 2.7 → 3.2 → 2.9 → 3.8 → 3.3 → 4.3 → 2.6 → 5.0
+Lỗi nhịp: 11 — deu ×8 · lap-co ×1 · dan-dai ×2
+- [deu] s05 18.5 s: 3 cú liền cùng độ dài (3/2.5/2.5 s)
+- [deu] s07 24.0 s: 3 cú liền cùng độ dài (1.3/1.7/1.5 s)
+- [deu] s24 187.0 s: 3 cú liền cùng độ dài (1.63/2/2 s)
+- [deu] s25 189.0 s: 3 cú liền cùng độ dài (2/2/1.8 s)
+- [deu] s25 190.8 s: 3 cú liền cùng độ dài (2/1.8/2.2 s)
+- [lap-co] s26 193.0 s: 2 cú liền cùng cỡ + cùng người (tay→tay can mn, qua biên shot) = cắt nhảy
+- [deu] s31 256.4 s: 3 cú liền cùng độ dài (3.74/3.8/3.78 s)
+- [deu] s46 416.5 s: 3 cú liền cùng độ dài (5.3/5/5.58 s)
+- [deu] s46 422.1 s: 3 cú liền cùng độ dài (5/5.58/5.24 s)
+- [dan-dai] s27 201.1 s: đoạn dẫn 88 s (s27–s33): 3 kiểu hình, 53% là hang-thi-am/dem, 100% tối, 2 shot có VL nghe/ nghĩ → K13: ≤ 20 s cùng kiểu, xen tranh cuộn/ bản đồ/ cảnh sáng/ chữ số liệu + cận VL nghe
+- [dan-dai] s46 406.2 s: đoạn dẫn 125 s (s46–s51): 3 kiểu hình, 54% là phe-tich/dem, 65% tối, 0 shot có VL nghe/ nghĩ → K13: ≤ 20 s cùng kiểu, xen tranh cuộn/ bản đồ/ cảnh sáng/ chữ số liệu + cận VL nghe

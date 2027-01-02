@@ -1,0 +1,23 @@
+## tap-50 — Tiên Nghịch — Tập 50: Thạch châu
+Dài 9'19" · 72 shot · **179 cú cắt** · TB **3.1 s**/cú · trung vị 2.8 · p10 1.8 · p90 4.6 · dài nhất 9.5 s
+Phân bố: <1 s 0 · 1–2 28 · 2–3 69 · 3–5 66 · 5–8 15 · **>8 s 1** · đổi cỡ cảnh 75% số cắt · 8 cảnh (đổi bối cảnh/ giờ) · 6 shot có chuyển cảnh (mờ/ đen)
+Theo loại: thoai-lang 34 cú TB 4.0 s (chuẩn 3–6.5) · lang 22 cú TB 3.1 s (chuẩn 4–8) · thoai-cang 41 cú TB 2.9 s (chuẩn 1.5–3.5) · hanh-dong 11 cú TB 2.3 s (chuẩn 1.5–4) · thoai 37 cú TB 3.3 s (chuẩn 2–5) · canh 30 cú TB 2.7 s (chuẩn 2.5–6) · cang 4 cú TB 2.2 s (chuẩn 1–2.5)
+Đường cong (s/cú theo phút): 2.9 → 2.9 → 4.3 → 3.5 → 3.3 → 3.3 → 2.5 → 3.0 → 3.3 → 7.5
+Lỗi nhịp: 17 — deu ×17
+- [deu] s10 56.5 s: 3 cú liền cùng độ dài (1.7/1.93/2.1 s)
+- [deu] s10 58.6 s: 3 cú liền cùng độ dài (1.93/2.1/1.52 s)
+- [deu] s12 80.4 s: 3 cú liền cùng độ dài (4.13/4.04/4.07 s)
+- [deu] s14 96.5 s: 3 cú liền cùng độ dài (2.7/2.5/2.5 s)
+- [deu] s15 99.0 s: 3 cú liền cùng độ dài (2.5/2.5/2.3 s)
+- [deu] s15 103.2 s: 3 cú liền cùng độ dài (2.3/1.9/2.09 s)
+- [deu] s48 351.5 s: 3 cú liền cùng độ dài (2/2/2.3 s)
+- [deu] s48 353.8 s: 3 cú liền cùng độ dài (2/2.3/2.33 s)
+- [deu] s52 371.4 s: 3 cú liền cùng độ dài (2.1/2.2/2.1 s)
+- [deu] s52 373.5 s: 3 cú liền cùng độ dài (2.2/2.1/2.1 s)
+- [deu] s52 375.6 s: 3 cú liền cùng độ dài (2.1/2.1/2.52 s)
+- [deu] s53 378.1 s: 3 cú liền cùng độ dài (2.1/2.52/2.2 s)
+- [deu] s57 418.8 s: 3 cú liền cùng độ dài (2.53/2/2 s)
+- [deu] s68 547.5 s: 3 cú liền cùng độ dài (2.2/2/2 s)
+- [deu] s69 549.5 s: 3 cú liền cùng độ dài (2/2/2.4 s)
+- [deu] s69 551.9 s: 3 cú liền cùng độ dài (2/2.4/2.23 s)
+- [deu] s70 554.1 s: 3 cú liền cùng độ dài (2.4/2.23/2.3 s)

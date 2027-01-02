@@ -1,0 +1,14 @@
+## tap-47 — Tiên Nghịch — Tập 47: Thi Âm Tông
+Dài 7'48" · 64 shot · **163 cú cắt** · TB **2.9 s**/cú · trung vị 2.8 · p10 1.6 · p90 4.3 · dài nhất 6.0 s
+Phân bố: <1 s 0 · 1–2 36 · 2–3 54 · 3–5 65 · 5–8 8 · **>8 s 0** · đổi cỡ cảnh 77% số cắt · 8 cảnh (đổi bối cảnh/ giờ) · 9 shot có chuyển cảnh (mờ/ đen)
+Theo loại: thoai-cang 69 cú TB 2.9 s (chuẩn 1.5–3.5) · lang 9 cú TB 3.3 s (chuẩn 4–8) · thoai 15 cú TB 2.9 s (chuẩn 2–5) · canh 15 cú TB 2.4 s (chuẩn 2.5–6) · hanh-dong 6 cú TB 2.0 s (chuẩn 1.5–4) · cang 4 cú TB 2.3 s (chuẩn 1–2.5) · thoai-lang 45 cú TB 3.1 s (chuẩn 3–6.5)
+Đường cong (s/cú theo phút): 3.0 → 3.3 → 2.5 → 2.7 → 3.5 → 3.2 → 2.4 → 3.3
+Lỗi nhịp: 8 — deu ×7 · cong ×1
+- [deu] s14 145.4 s: 3 cú liền cùng độ dài (2.5/2.5/2.1 s)
+- [deu] s15 149.4 s: 3 cú liền cùng độ dài (2.1/1.9/1.9 s)
+- [deu] s15 151.3 s: 3 cú liền cùng độ dài (1.9/1.9/2.1 s)
+- [deu] s19 170.5 s: 3 cú liền cùng độ dài (1.6/2/1.63 s)
+- [deu] s22 181.1 s: 3 cú liền cùng độ dài (2.48/2.35/2.27 s)
+- [deu] s57 404.4 s: 3 cú liền cùng độ dài (2.45/2.45/2.17 s)
+- [deu] s63 459.3 s: 3 cú liền cùng độ dài (2.2/2.42/1.9 s)
+- [cong]  : nhịp cả tập phẳng: s/cú theo phút 3.0 3.3 2.5 2.7 3.5 3.2 2.4 3.3 (cao/thấp 1.47 < 1,5)

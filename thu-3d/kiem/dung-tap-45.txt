@@ -1,0 +1,21 @@
+## tap-45 — Tiên Nghịch — Tập 45: Kình
+Dài 5'19" · 58 shot · **119 cú cắt** · TB **2.7 s**/cú · trung vị 2.5 · p10 1.5 · p90 4.0 · dài nhất 6.0 s
+Phân bố: <1 s 0 · 1–2 32 · 2–3 43 · 3–5 37 · 5–8 7 · **>8 s 0** · đổi cỡ cảnh 81% số cắt · 13 cảnh (đổi bối cảnh/ giờ) · 16 shot có chuyển cảnh (mờ/ đen)
+Theo loại: thoai 10 cú TB 3.1 s (chuẩn 2–5) · lang 14 cú TB 2.7 s (chuẩn 4–8) · hanh-dong 32 cú TB 2.0 s (chuẩn 1.5–4) · thoai-cang 21 cú TB 2.7 s (chuẩn 1.5–3.5) · cang 5 cú TB 2.0 s (chuẩn 1–2.5) · thoai-lang 26 cú TB 3.3 s (chuẩn 3–6.5) · canh 11 cú TB 3.2 s (chuẩn 2.5–6)
+Đường cong (s/cú theo phút): 2.3 → 2.3 → 3.2 → 3.2 → 2.6 → 10.0
+Lỗi nhịp: 15 — deu ×13 · lap-co ×1 · cong ×1
+- [deu] s04 16.4 s: 3 cú liền cùng độ dài (1.7/1.5/1.5 s)
+- [deu] s06 21.9 s: 3 cú liền cùng độ dài (2.2/1.8/2.2 s)
+- [deu] s06 24.1 s: 3 cú liền cùng độ dài (1.8/2.2/1.8 s)
+- [deu] s17 76.9 s: 3 cú liền cùng độ dài (2.1/1.9/2.45 s)
+- [deu] s25 130.1 s: 3 cú liền cùng độ dài (3.5/3.83/3.63 s)
+- [deu] s30 171.0 s: 3 cú liền cùng độ dài (2.2/1.8/1.9 s)
+- [deu] s33 185.7 s: 3 cú liền cùng độ dài (1.5/1.5/2 s)
+- [deu] s35 193.9 s: 3 cú liền cùng độ dài (3/3.2/3 s)
+- [deu] s35 196.9 s: 3 cú liền cùng độ dài (3.2/3/3 s)
+- [deu] s35 199.9 s: 3 cú liền cùng độ dài (3/3/3.05 s)
+- [deu] s41 232.2 s: 3 cú liền cùng độ dài (2.2/2.1/1.7 s)
+- [deu] s46 255.2 s: 3 cú liền cùng độ dài (2.95/2.45/2.72 s)
+- [lap-co] s54 298.3 s: 2 cú liền cùng cỡ + cùng người (tay→tay can vl, qua biên shot) = cắt nhảy
+- [deu] s55 305.1 s: 3 cú liền cùng độ dài (2.4/2.8/2.2 s)
+- [cong]  : nhịp cả tập phẳng: s/cú theo phút 2.3 2.3 3.2 3.2 2.6 (cao/thấp 1.37 < 1,5)
