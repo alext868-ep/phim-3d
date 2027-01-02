@@ -875,3 +875,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 64: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-64.md, Việt 105 ≈ Trung 122 "Đi giết hắn"; đối chiếu kich-ban/DOI-CHIEU/chuong-122.md) · bối cảnh mới B90 truyền tống trận vực ngoại
 - Tập 65: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-65.md, Việt 106 ≈ Trung 123 "Ma đầu"; đối chiếu kich-ban/DOI-CHIEU/chuong-123.md)
 - 03/01 phim-my-thuat: V3 cây tán lá thật (cay(): chùm lá mép tán) — engine tự áp mọi bối cảnh có cây thường; Mac dùng cho nháp tập kế. Render chậm hơn chút ở cảnh rừng nhiều cây (~44 nghìn tấm lá/ rung); nặng quá thì shot "phu_la": false.
+- Tập 66: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-66.md, Việt 107 ≈ Trung 124 "Pháp tắc giới luật"; đối chiếu kich-ban/DOI-CHIEU/chuong-124.md)
