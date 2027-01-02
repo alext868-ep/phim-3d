@@ -55,12 +55,11 @@
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "dh",
     "bo": "dau",
     "goc": -30,
-    "xa": 0.75,
+    "xa": 0.8,
     "cao": 0
    },
    "nhin": {
@@ -68,11 +67,52 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 28
+   "fov": 28,
+   "t": 0
+  },
+  {
+   "vi": {
+    "nv": "dh",
+    "bo": "nguc",
+    "goc": 30,
+    "xa": 1.8,
+    "cao": 0.1
+   },
+   "nhin": {
+    "nv": "dh",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.12,
+     0
+    ]
+   },
+   "fov": 38,
+   "t": 5.62
+  },
+  {
+   "vi": {
+    "nv": "dh",
+    "bo": "dau",
+    "goc": -12,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.06,
+     0
+    ]
+   },
+   "fov": 30,
+   "t": 12.16
   }
  ],
  "hk": {
@@ -95,5 +135,7 @@
    "text": "Nghĩ tới Đằng Lệ, lão không kìm được bi thương: hậu bối đời thứ tư nổi bật nhất Đằng gia, thiên tư tuyệt giai — cứ thế đột ngột bị người giết. Sau khi Đằng Lệ chết, lão đã điều tra kỹ, hiểu rõ đầu đuôi — ngoài Vương Lâm ra, lão ghi hận tất cả những kẻ liên quan tới cái chết ấy."
   }
  ],
- "ma": "s03"
+ "ma": "s03",
+ "cuu_khung": false,
+ "phu_thoai": false
 }

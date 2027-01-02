@@ -108,3 +108,32 @@ s55: tay dh che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
 s55: tay dh phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.3 — dùng ấn/ tay tự nhiên, khuỷu gập
 s56: máy mốc 0 cắt đầu → ngóc máy (vh, t=0.3)
 s56: người đang nói (vh) mất đầu khỏi khung t=4.0
+s57: máy mốc 0 bị vật chắn → tiến qua  (dh, t=0.0)
+s62: tay dh che mặt t=2.0 → engine hạ tay (sửa shot cho gọn)
+s62: tay dh phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=4.3 — dùng ấn/ tay tự nhiên, khuỷu gập
+s63: tay vh che mặt t=1.4 → engine hạ tay (sửa shot cho gọn)
+s65: tay x5 che mặt t=1.5 → engine hạ tay (sửa shot cho gọn)
+s68: dh lọt sâu vào đồ vật (cần sửa shot)
+s69: dh lọt sâu vào đồ vật (cần sửa shot); x6 lọt sâu vào đồ vật (cần sửa shot)
+s69: máy mốc 0 cắt đầu → ngóc máy (x6, t=0.0)
+s70: x6 lọt sâu vào đồ vật (cần sửa shot)
+s77: máy mốc 1 bị vật chắn → tiến qua  (dh, t=5.6)
+s81: tay dh che mặt t=3.2 → engine hạ tay (sửa shot cho gọn)
+s82: khung trống (không thấy nhân vật nào) t=0.0
+s82: khung trống (không thấy nhân vật nào) t=0.5
+s82: khung trống (không thấy nhân vật nào) t=1.0
+s82: khung trống (không thấy nhân vật nào) t=1.5
+s82: khung trống (không thấy nhân vật nào) t=2.0
+s82: khung trống (không thấy nhân vật nào) t=2.5
+s82: khung trống (không thấy nhân vật nào) t=3.0
+s82: khung trống (không thấy nhân vật nào) t=3.5
+s82: khung trống (không thấy nhân vật nào) t=4.0
+s82: khung trống (không thấy nhân vật nào) t=4.5
+s86: máy mốc 0 cắt đầu → ngóc máy (vl, t=0.0)
+s87: máy mốc 0 cắt đầu → ngóc máy (vl, t=3.1)
+s88: vl lọt sâu vào đồ vật (cần sửa shot)
+s88: máy quay nằm trong khối (8.0,6.6)…(11.3,7.2) t=3.5
+s89: vl lọt sâu vào đồ vật (cần sửa shot)
+s05: cầm nắm: đạo cụ của km lẫn vào thân (cách trục người 0.05 m) t=0.5
+s05: tay km che mặt t=0.7 → engine hạ tay (sửa shot cho gọn)
+s13: tay vd phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
