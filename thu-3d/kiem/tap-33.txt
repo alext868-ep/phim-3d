@@ -1,0 +1,17 @@
+s03: máy mốc 0 bị vật chắn → tiến qua  (vl, t=0.0)
+s01: khung trống (không thấy nhân vật nào) t=3.0 — đang có thoại
+s01: khung trống (không thấy nhân vật nào) t=3.5 — đang có thoại
+s01: khung trống (không thấy nhân vật nào) t=4.0 — đang có thoại
+s01: khung trống (không thấy nhân vật nào) t=4.5 — đang có thoại
+s01: khung trống (không thấy nhân vật nào) t=5.0 — đang có thoại
+s01: khung trống (không thấy nhân vật nào) t=5.5 — đang có thoại
+s01: khung trống (không thấy nhân vật nào) t=6.0 — đang có thoại
+s01: khung trống (không thấy nhân vật nào) t=6.5 — đang có thoại
+s01: khung trống (không thấy nhân vật nào) t=7.0 — đang có thoại
+s01: khung trống (không thấy nhân vật nào) t=7.5
+s08: máy mốc 0 bị vật chắn → tiến qua  (ds, t=6.5)
+s09: máy mốc 0 bị vật chắn → tiến qua  (k0, t=1.2)
+s16: tay lln che mặt t=1.8 → engine hạ tay (sửa shot cho gọn)
+s20: máy mốc 0 bị vật chắn → tiến qua  (ds, t=0.0)
+s25: tay ds che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s28: máy mốc 0 bị vật chắn → tiến qua  (lt, t=2.1)

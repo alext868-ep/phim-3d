@@ -1,26 +1,40 @@
 {
  "dai": 6.0,
- "boicanh": "tren-may",
- "gio": "chieu",
+ "boicanh": "ban-do",
+ "gio": "trua",
  "nv": {},
  "may": [
   {
    "t": 0,
    "vi": [
-    0,
-    30,
-    0.1
+    -1.2,
+    0.5,
+    8.2
    ],
    "nhin": [
-    0,
-    0,
+    -0.8,
+    0.3,
     0
    ],
-   "fov": 60
+   "fov": 52
+  },
+  {
+   "t": 6,
+   "vi": [
+    1.0,
+    -0.4,
+    7.4
+   ],
+   "nhin": [
+    1.2,
+    -0.5,
+    0
+   ],
+   "fov": 52
   }
  ],
  "hk": {
-  "loc": "sepia(0.7) brightness(1.05)"
+  "loc": "brightness(0.95)"
  },
  "chu": [
   {
@@ -37,5 +51,10 @@
    "at": 0.3
   }
  ],
- "ma": "s69"
+ "ma": "s69",
+ "bc": {
+  "tu": 0.8,
+  "lau": 4.0
+ },
+ "cuu_khung": false
 }

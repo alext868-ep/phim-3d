@@ -129,3 +129,10 @@ Màu: `lam` `tim` `vang` `do` `luc` `trang` `bac` `lua` `den` hoặc [r,g,b].
 ### Shot mẫu chuẩn — `shot/mau-chuan/` (MỐC CHẤT LƯỢNG MỚI)
 `m01` toàn cảnh núi tiên (cẩu máy + tiền cảnh + góc thấp + cận xoá phông) · `m02` đối thoại OTS chiều tà · `m03` cận mặt đêm trăng · `m04` khối pháp thuật.
 Sinh lại: `python shot/mau-chuan/_viet.py && python giong.py mau-chuan`; Mac: `node dung_tap.mjs mau-chuan --w 854 --h 480` (nháp) → xem → `--w 1920 --h 1080`.
+
+### Mac 02/01/2027
+- Bối cảnh `ban-do` (bản đồ tranh cổ): `bc {diem:[[tên,x,y,cỡ],[…]], tu, lau}` — vệt son chạy từ điểm đầu tới điểm cuối; máy nhìn mặt phẳng z=0 (16×9 m), vd vi [0,0,8].
+- `vach-reu`: lá thường xuân thật, miệng hang méo viền đá; `chong: t` = đá bay tới bít cửa hang (dẫn lực thuật), để nhân vật ở (0,-4.2).
+- `rong-tim` nay là rồng có hình khối (thân vảy, đầu sừng, chân vuốt); `nui-den` `lua:t` có dung nham + lửa bọc + hắt đỏ.
+- `vat-bay` thêm `den` (giờ biến mất); `vet-sang` thiếu `den` mặc định tu+1,6.
+- Sân `tam_hop`: trống trong x −8…8, z 0,6…3,0 — dãy nhà đông choán x 4,5…7,5, z −3,4…0,6: đừng đặt người/máy vào đó. `duong-nui`: mặt đường ở |z|<1,4, đi chéo ra ngoài sẽ lún.
