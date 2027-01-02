@@ -14,13 +14,20 @@
       0
      ],
      "huong": 180,
+     "mo_mat": true,
      "p": {
       "handR": [
-       -0.2,
-       1.2,
-       0.45
+       -0.1,
+       0.86,
+       0.4
       ],
-      "fingR": "chi"
+      "handL": [
+       0.06,
+       0.52,
+       0.22
+      ],
+      "fingR": "chi",
+      "fingL": "relax"
      }
     }
    ],
@@ -38,19 +45,19 @@
      }
     ]
    ],
+   "khong_chop": false,
    "bieucam_co": {
-    "blink": 1
+    "blink": 0.35
    }
   }
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "vl",
     "bo": "dau",
-    "goc": 30,
-    "xa": 1.1,
+    "goc": 26,
+    "xa": 1.2,
     "cao": 0
    },
    "nhin": {
@@ -58,12 +65,29 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.12,
      0
     ]
    },
-   "fov": 32
+   "fov": 33,
+   "t": 0
   }
  ],
- "ma": "s50"
+ "ma": "s50",
+ "hk": {},
+ "hu": [
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0.1,
+    0.9,
+    -0.5
+   ],
+   "r": 0.25,
+   "cao": 0.25,
+   "n": 14,
+   "mau": "lam2"
+  }
+ ],
+ "cuu_khung": false
 }

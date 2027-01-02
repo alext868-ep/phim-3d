@@ -24,7 +24,7 @@
       0,
       8
      ],
-     "huong": 200,
+     "huong": -150,
      "tay": "buong"
     }
    ],
@@ -42,20 +42,19 @@
      }
     ]
    ],
-   "khong_chop": true,
+   "khong_chop": false,
    "bieucam_co": {
-    "surprised": 0.8
+    "surprised": 0.35
    }
   }
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "vl",
     "bo": "dau",
-    "goc": 25,
-    "xa": 0.7,
+    "goc": -24,
+    "xa": 0.9,
     "cao": 0
    },
    "nhin": {
@@ -63,12 +62,16 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 28
+   "fov": 28,
+   "t": 0
   }
  ],
- "ma": "s14"
+ "ma": "s14",
+ "hk": {},
+ "hu": [],
+ "cuu_khung": false
 }

@@ -33,17 +33,24 @@
      }
     ]
    ],
-   "khong_chop": true
+   "khong_chop": false,
+   "bieucam": [
+    [
+     1.4,
+     {
+      "surprised": 0.25
+     }
+    ]
+   ]
   }
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "vl",
     "bo": "dau",
     "goc": 25,
-    "xa": 1.2,
+    "xa": 1.15,
     "cao": 0
    },
    "nhin": {
@@ -51,15 +58,18 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 30
+   "fov": 31,
+   "t": 0
   }
  ],
  "hk": {
-  "loc": "brightness(1.25) saturate(0.8) hue-rotate(-12deg)"
+  "loc": "saturate(0.95) brightness(1.14)"
  },
- "ma": "s30"
+ "ma": "s30",
+ "hu": [],
+ "cuu_khung": false
 }

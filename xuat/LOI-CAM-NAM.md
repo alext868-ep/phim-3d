@@ -36,3 +36,15 @@ Mẹ cầm bát + đũa gắp thức ăn bỏ vào bát Vương Lâm (con chìa 
 
 ## Cách soát (Mac, nháp 480p)
 Mỗi cảnh cầm đồ: (1) đồ nằm trong lòng/ kẽ ngón, không lơ lửng; (2) ngón ôm quanh đồ, không duỗi thẳng; (3) hướng đúng (bát ngửa, đũa chĩa ra trước, tẩu từ miệng chúc xuống, gậy thẳng đứng, sách nằm trên tay); (4) không xuyên tay/ người; (5) hai tay cầm thì tay kia chạm vật. Ghi lỗi còn lại vào bảng này (tập, shot, giây).
+
+## Mac soát nháp m05 (02/01/2027, commit a869872) — CHƯA ĐẠT, chưa render lại tập nào vì cầm nắm
+| Giây | Ai | Lỗi |
+|---|---|---|
+| 1,2–3,2 | Vương Lâm chìa bát | bàn tay úp, bốn ngón duỗi thẳng cắm vào lòng bát (như múc cơm bằng tay) — cần đỡ dưới đáy/ ôm vành ngoài, ngón cong |
+| 1,2–3,2 | mẹ gắp | đầu đũa chĩa ngược lên phía Vương Lâm, không tới bát; bàn tay mẹ chạm tay con; thân mẹ gập về trước, mặt cúi khuất — cần đũa chúc xuống miệng bát, tay cách bát ~15 cm |
+| 1,2–3,2 | Vương Lâm tay trái | đôi đũa nằm ngang trôi cạnh cổ tay, không kẹp giữa ngón |
+| 3,8–4,4 | Vương Lâm ăn | được: bát + đũa đúng chỗ; nhưng tóc che hết mắt, mặt quay nghiêng |
+| 5–7,5 | cha hút tẩu | tẩu lên miệng đúng, hướng đúng; nhưng mẹ đứng che nửa mặt cha → dời máy (`vi`) sang phải ~0,5 m |
+| 0–1,2 | cha | tẩu dựng đứng cạnh tay trên mặt bàn, không ở trong nắm tay |
+Đã đạt khi thử ở cảnh khác: sách mở trên tay (41 s49, s51), hồ lô đưa lên miệng lúc ngồi (40 s22).
+Mac sửa kèm: `toa-thien` nay nhận `p.handR/handL/...` (trước bị bỏ qua, tay luôn nằm trên gối); độ cao > 0,88 hiểu là số đo người đứng, tự hạ 0,58.

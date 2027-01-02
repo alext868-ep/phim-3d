@@ -282,7 +282,9 @@ export const HD = {
     const k = unitK(nv); const p = HD.ngoi(nv, u, { ...a, tay: 'dui', ghe: [a.vi[0], 0.1 * k, a.vi[1]] }); const hy = 0.1 + 0.085; // gốc đặt ở a.cao (mặt đá), hông cao hơn gốc 0.1
     p.footL = V(-0.16, F + 0.01, 0.2); p.footR = V(0.16, F + 0.06, 0.16); p.kneeL = V(1.0, 0.15, 0.35); p.kneeR = V(-1.0, 0.15, 0.35); // bàn chân gác dưới gối bên kia, gối dạt hai bên
     p.handL = V(0.2, hy + 0.06, 0.24); p.handR = V(-0.2, hy + 0.06, 0.24); p.elbowL = V(0.7, -0.3, -0.3); p.elbowR = V(-0.7, -0.3, -0.3); p.fingL = p.fingR = 'palm'; p.wristL = [0, 0, -0.4]; p.wristR = [0, 0, -0.4];
-    const br = Math.sin(u * 2 * Math.PI / 5.5); p.spine = [0.02 + 0.02 * br, 0, 0]; p.chest = [0.015 * br, 0, 0]; p.head = [0.08, 0, 0]; p.expr = { blink: a.mo_mat ? 0 : 1, relaxed: 0.4 }; return p;
+    const br = Math.sin(u * 2 * Math.PI / 5.5); p.spine = [0.02 + 0.02 * br, 0, 0]; p.chest = [0.015 * br, 0, 0]; p.head = [0.08, 0, 0]; p.expr = { blink: a.mo_mat ? 0 : 1, relaxed: 0.4 };
+    if (a.p) { if (a.p.handL) p.wristL = null; if (a.p.handR) p.wristR = null; for (const [key, v] of Object.entries(a.p)) p[key] = (Array.isArray(v) && /^(hand|foot|elbow|knee)/.test(key)) ? V(...v) : v;
+      for (const q of ['handL', 'handR']) if (a.p[q]) p[q].y = p[q].y > 0.88 ? p[q].y - 0.58 : Math.max(0.2, p[q].y - 0.24); } return p; // a.p đè tay/ đầu khi ngồi; độ cao tay: > 0,88 = số đo theo người đứng (ngực 1,0 · miệng 1,2), còn lại = số đo ngồi (đùi 0,5 · ngực 0,66 · chỉ tay 0,8)
   },
   'ngoi-xom'(nv, u, a) { // ngồi xổm (vd Tôn trưởng lão rình trên cành): a.vi [x,z], a.cao = chỗ đặt chân
     const p = coBan(a); p.drop = 0.42; p.footL = V(0.14, F, 0.08); p.footR = V(-0.14, F, 0.02); p.kneeL = V(0.3, 0, 1); p.kneeR = V(-0.3, 0, 1); p.hipPitch = 0.5; p.spine = [0.45, 0, 0]; p.head = [-0.35, 0, 0];

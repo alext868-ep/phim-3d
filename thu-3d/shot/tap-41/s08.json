@@ -3,13 +3,7 @@
  "boicanh": "phe-tich",
  "gio": "may-xam",
  "bc": {},
- "hu": [
-  {
-   "loai": "tho-nap",
-   "nv": "vl",
-   "tu": 0.3
-  }
- ],
+ "hu": [],
  "nv": {
   "vl": {
    "ma": "vuong-lam-27t-truc-co",
@@ -38,6 +32,7 @@
      }
     ]
    ],
+   "khong_chop": false,
    "bieucam": [
     [
      0.4,
@@ -50,12 +45,11 @@
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "vl",
     "bo": "dau",
     "goc": 25,
-    "xa": 0.8,
+    "xa": 0.95,
     "cao": 0
    },
    "nhin": {
@@ -63,12 +57,15 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 28
+   "fov": 28,
+   "t": 0
   }
  ],
- "ma": "s08"
+ "ma": "s08",
+ "hk": {},
+ "cuu_khung": false
 }
