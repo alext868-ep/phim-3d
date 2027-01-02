@@ -1,3 +1,8 @@
+## 🔁 QUY TRÌNH CUỐN CHIẾU (chủ dự án chốt 02/01/2027 — thay mọi luật render lại cũ)
+- TẬP CŨ ĐÃ XONG THÌ GÁC LẠI, KHÔNG BAO GIỜ RENDER LẠI. Bỏ hết các mục "RENDER LẠI", "render lại toàn bộ vN", "Mac render lại tap-NN" còn treo.
+- Vòng lặp: làm xong tập N (nháp → soát → nét) → phim-review rút kinh nghiệm TỪ TẬP N (xuat/KINH-NGHIEM-TAP-NN.md: cái gì chưa tốt, cải tiến gì) → các phiên áp MỌI cải tiến vào engine/ công thức → dùng cho tập N+1 → tập N+1 xong lại rút kinh nghiệm cho N+2… Mỗi tập phải tốt hơn tập trước.
+- Cải tiến engine chỉ cần có trước khi tập kế tiếp render; không chờ, không quay lại.
+
 ## 🆕 ƯU TIÊN TẬP MỚI (chủ dự án 02/01/2027: "sao không làm tập mới mà cứ làm tập cũ hoài")
 - Thứ tự render: TẬP MỚI trước (tập cao nhất đã SẴN shot + giọng mà chưa có nháp → nháp → soát → nét). Render lại tập cũ chỉ xen kẽ: tối đa 1 tập cũ sau mỗi 2 tập mới, và chỉ khi engine có thay đổi LỚN (phiên bản vN) — sửa lặt vặt thì gom, không render lại ngay.
 - Máy chủ: phim-3d ưu tiên viết shot + giọng tập mới (52→59…) trước khi vá shot tập cũ; phim-kb được viết tiếp khi khâu shot theo kịp (giữ khoảng cách ≤ 8 tập).

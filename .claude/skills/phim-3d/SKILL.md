@@ -32,6 +32,9 @@ description: Quy trình DUY NHẤT làm phim Tiên Nghịch 3D toon (three.js + 
 ## ĐÍCH 6–7/10 (chủ dự án 02/01/2027)
 So với phim gốc Tencent Tiên Nghịch = 10, đích của mình là 6–7/10 (thang review v2: mọi mặt ≥ 4/5). Đẩy tối đa bằng đồ miễn phí; khi chạm trần (nâng tiếp không tăng điểm) thì điều phối báo chủ dự án để tính tiếp (AI video/ GPU).
 
+## QUY TRÌNH CUỐN CHIẾU (thay luật render lại)
+Tập cũ xong là gác, KHÔNG render lại. Tập N xong → rút kinh nghiệm (xuat/KINH-NGHIEM-TAP-NN.md) → áp mọi cải tiến vào engine/ công thức → tập N+1 → lặp lại. Mọi chỗ khác trong tài liệu nói 'render lại toàn bộ/ tập cũ' coi như BỎ.
+
 ## ƯU TIÊN TẬP MỚI
 Render/ viết shot: tập mới trước; tập cũ chỉ xen kẽ (≤ 1 cũ / 2 mới) và khi engine đổi lớn.
 
