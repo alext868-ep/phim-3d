@@ -1,1 +1,3 @@
 s05: máy mốc 0 bị vật chắn → tiến qua  (ton, t=0.0)
+s11: máy mốc 0 cắt đầu → ngóc máy (ton, t=0.0)
+s34: máy mốc 0 cắt đầu → ngóc máy (vl, t=0.0)
