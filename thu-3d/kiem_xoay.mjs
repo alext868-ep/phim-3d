@@ -54,7 +54,7 @@ if (!A.page && fs.existsSync(path.join(ROOT, 'env.json'))) await page.evaluate(a
 
 if (A.shot && !A.frames) N = await page.evaluate(() => window._frames);
 let MAY_XOAY = false; try { const SJ = JSON.parse(fs.readFileSync(path.join(ROOT, A.shot), 'utf8')); MAY_XOAY = !!SJ.xoay_may || [].concat(SJ.may || []).some(m => m && (m.kieu === 'quay-vong' || m.duong)); } catch {}
-const D = []; for (let f = 0; f < N; f++) D.push(await page.evaluate(f => { window.renderFrame(f); const o = {}; const yaw = b => { const e = b.matrixWorld.elements; return Math.atan2(e[8], e[10]) * 57.2958; };
+const D = []; for (let f = 0; f < N; f++) D.push(await page.evaluate(f => { window.renderFrame(f); const o = {}; const yaw = b => { const e = b.matrixWorld.elements; if (b !== window._kdo.camera && e[5] / Math.hypot(e[4], e[5], e[6]) < 0.5) return null; /* đang ngã/ nằm/ cúi gập: góc quay quanh trục đứng vô nghĩa */ return Math.atan2(e[8], e[10]) * 57.2958; };
   for (const [id, nv] of Object.entries(window._NVdo)) { if (!nv.vrm?.scene?.visible) continue; o[id] = [yaw(nv.root), yaw(nv.B('hips')), yaw(nv.B('head'))]; } const c = window._kdo.camera; c.updateMatrixWorld(); return { o, cam: yaw(c), p: c.position.toArray() }; }, f));
 await browser.close(); srv.close(); const q = (a, b) => { const d = ((a - b + 540) % 360 + 360) % 360 - 180; return d; }; let loi = 0;
 const ids = new Set(D.flatMap(x => Object.keys(x.o))); ids.add('MÁY');

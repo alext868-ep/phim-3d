@@ -1,0 +1,2 @@
+s14: xoay vòng — c quay 403° trong 2 s (t=6.3) — hướng muốn đổi liên tục (vòng phản hồi?)
+s14: xoay vòng — máy mốc 2 xoay 180° trong 1 s (t=6.8) mà mốc không ghi máy chạy

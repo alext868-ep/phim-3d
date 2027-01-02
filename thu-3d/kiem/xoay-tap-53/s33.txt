@@ -1,0 +1,1 @@
+s33: xoay vòng — tn quay 448° trong 2 s (t=0.7) — hướng muốn đổi liên tục (vòng phản hồi?)

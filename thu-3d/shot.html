@@ -414,17 +414,17 @@ window.renderFrame = (frame) => {
     const b = BU[id]; if (b) { p.pos.x += b.dx; p.pos.z += b.dz; if (kiemTra.DAT.has(((d.hd || [])[kiemTra.hdIdx(d, t)] || {}).hd)) p.pos.y += b.dy; }
     p.wind = (p.wind ? p.wind.clone() : V(0, 0, 0)).add(gioTai(p.pos, t));
     ngoiVai(nv, ((d.hd || [])[kiemTra.hdIdx(d, t)] || {}).hd === 'ngoi');
+    { const y = p.heading || 0; if (nv._yawTruoc != null && lastFrame === frame - 1) { let dy = Math.atan2(Math.sin(y - nv._yawTruoc), Math.cos(y - nv._yawTruoc)); if (Math.abs(dy) > 2.6 && nv._dauQuay) dy = Math.abs(dy) * nv._dauQuay; /* đích gần ngay sau lưng: giữ chiều đang quay, không đảo qua đảo lại */
+        const M = (S.toc_quay_max ?? 240) * Math.PI / 180 / FPS; if (Math.abs(dy) > M && S.gioi_han_quay !== false && !d.quay_nhanh && !LA_DANH) { p.heading = nv._yawTruoc + Math.sign(dy) * M; dy = Math.sign(dy) * M; } if (Math.abs(dy) > 0.01) nv._dauQuay = Math.sign(dy);
+        const L2 = (nv._xoayLog ||= []); L2.push([tt, Math.abs(Math.atan2(Math.sin(y - nv._yawTruoc), Math.cos(y - nv._yawTruoc)))]); while (L2.length && L2[0][0] < tt - 2) L2.shift();
+        const tong = L2.reduce((a, x) => a + x[1], 0); if (tong > 2 * Math.PI && !nv._daBaoXoay) { nv._daBaoXoay = 1; console.warn(`KIEM ${S.ma}: xoay vòng — ${id} quay ${Math.round(tong * 180 / Math.PI)}° trong 2 s (t=${tt.toFixed(1)}) — hướng muốn đổi liên tục (vòng phản hồi?)`); } }
+      nv._yawTruoc = p.heading || 0; } // giới hạn trên p.heading TRƯỚC datTuThe: các bước sau (giữ mặt về máy, hạ tay che mặt) gọi lại datTuThe sẽ không trả hướng cũ làm người rung qua lại (Mac)
     datTuThe(nv, p); capNhatCam(nv); (window._tuThe ||= {})[id] = p; if (!d.nen && !dangBang(d, t)) kiemCuongThi(nv, id, tt, FPS, canh, ((d.hd || [])[kiemTra.hdIdx(d, t)] || {}).hd); // tượng băng giơ tay là cố ý — không báo
     if (nv.tay2) for (const [sd2, t2] of Object.entries(nv.tay2)) if (t2.obj.visible) { t2.obj.updateMatrixWorld(true); const W2 = t2.obj.localToWorld(t2.diem.clone()); W2.isWorld = true; p[sd2 === 'left' ? 'handL' : 'handR'] = W2; p[sd2 === 'left' ? 'elbowL' : 'elbowR'] = V(sd2 === 'left' ? 0.7 : -0.7, -0.5, 0); datTuThe(nv, p); capNhatCam(nv); } // đồ cầm hai tay: tay kia IK tới điểm cầm thứ hai
     nv.vrm.scene.visible = !(d.an && giaTri(d.an, t));
     if (d.tay_sung) { const sc = giaTri(d.tay_sung, t) ?? 1; for (const b of ['rightHand', 'rightLowerArm']) nv.vrm.humanoid.getRawBoneNode(b)?.scale.setScalar(b === 'rightHand' ? sc : 1 + (sc - 1) * 0.3); }
     // CHỐNG XOAY VÒNG (chủ dự án thấy mau-dung T46: nhân vật quay tít — vòng phản hồi người nghe xoay về người nói đang ngồi trên vai mình): hướng thân đi đường ngắn nhất,
     // tối đa 240°/s (ngoài cảnh đánh/ "quay_nhanh"); cộng dồn góc quay 2 s > 360° → KIEM "xoay vòng" (dung_tap chặn không cho đưa lên). Tắt: shot "gioi_han_quay": false.
-    { const y = nv.root.rotation.y; if (nv._yawTruoc != null && lastFrame === frame - 1) { let dy = Math.atan2(Math.sin(y - nv._yawTruoc), Math.cos(y - nv._yawTruoc));
-        const M = (S.toc_quay_max ?? 240) * Math.PI / 180 / FPS; if (Math.abs(dy) > M && S.gioi_han_quay !== false && !d.quay_nhanh && !LA_DANH) { nv.root.rotation.y = nv._yawTruoc + Math.sign(dy) * M; nv.root.updateMatrixWorld(true); dy = Math.sign(dy) * M; }
-        const L2 = (nv._xoayLog ||= []); L2.push([tt, Math.abs(Math.atan2(Math.sin(y - nv._yawTruoc), Math.cos(y - nv._yawTruoc)))]); while (L2.length && L2[0][0] < tt - 2) L2.shift();
-        const tong = L2.reduce((a, x) => a + x[1], 0); if (tong > 2 * Math.PI && !nv._daBaoXoay) { nv._daBaoXoay = 1; console.warn(`KIEM ${S.ma}: xoay vòng — ${id} quay ${Math.round(tong * 180 / Math.PI)}° trong 2 s (t=${tt.toFixed(1)}) — hướng muốn đổi liên tục (vòng phản hồi?)`); } }
-      nv._yawTruoc = nv.root.rotation.y; }
   }
   const cam = datMay(k.camera, S.may || [{ t: 0, vi: [0, 1.6, 6], nhin: [0, 1, 0] }], t, ctx, DAI);
   // máy xoay > 90° trong 1 s trong CÙNG một cú mà mốc không ghi máy chạy (den/ duong/ quay-vong) → KIEM "xoay vòng" (cảnh xoay theo nhân vật quay, lookAt lật…)

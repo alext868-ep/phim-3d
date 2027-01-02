@@ -223,3 +223,5 @@ s83: tay km che mặt t=3.9 → engine hạ tay (sửa shot cho gọn)
 s54: diễn xuất — n0 quay đầu khỏi máy cận (107°) → engine xoay mặt về máy 22°
 s54: tay k0 che mặt t=2.0 → engine hạ tay (sửa shot cho gọn)
 s54: xoay vòng — k0 quay 363° trong 2 s (t=2.3) — hướng muốn đổi liên tục (vòng phản hồi?)
+s20: máy mốc 0 bị vật chắn → tiến qua  (vl, t=1.8)
+s20: diễn xuất — mn quay đầu khỏi máy cận (127°) → engine xoay mặt về máy 10°
