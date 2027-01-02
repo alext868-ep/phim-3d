@@ -41,13 +41,14 @@ import { capNhatCam } from './engine/camnam.js';
 import { moRongDau, danDoanBay, tachNga } from './engine/congthuc.js';
 import { bangThoiGian, mauKhung, nangTran, chenMayDanh, laDanhThat } from './engine/trandau.js';
 import { apAn, chongCuongThi, theoDoiGiu, kiemCuongThi, anQuyetFx, tuAnQuyet } from './engine/anquyet.js';
+import { tuNhanBang, hoaBang, thoiGianBang, dangBang } from './engine/hoabang.js'; // hoá tượng băng + vỡ vụn (phim-canh-danh)
 import { kiemDienXuat, giuMatMay } from './engine/dienxuat.js'; // diễn xuất tự động + kiểm đứng đơ/ trượt chân/ mắt (phim-dien-xuat)
 
 const P = new URLSearchParams(location.search);
 const W = +(P.get('w') || 1920), H = +(P.get('h') || 1080), FPS = +(P.get('fps') || 24);
 const shotUrl = '/' + P.get('shot');
 const S = await (await fetch(shotUrl)).json();
-danDoanBay(S); tachNga(S); moRongDau(S); tuAnQuyet(S); // đoàn bay tự dàn đội hình (B14), người ngã không chồng nhau (B10); công thức đấu pháp 4 nhịp: S.dau → tư thế + hiệu ứng + khung va chạm (backlog B5)
+danDoanBay(S); tachNga(S); moRongDau(S); tuAnQuyet(S); tuNhanBang(S); // đoàn bay tự dàn đội hình (B14), người ngã không chồng nhau (B10); công thức đấu pháp 4 nhịp: S.dau → tư thế + hiệu ứng + khung va chạm (backlog B5)
 const tapDir = shotUrl.replace(/\/[^/]+$/, '');
 let G = {}; try { const r = await fetch(tapDir + '/giong.json'); if (r.ok) G = (await r.json())[S.ma] || {}; } catch { }
 let DP = null; try { const r = await fetch(tapDir + '/dung.json'); if (r.ok) DP = await r.json(); } catch { } // kế hoạch dựng của tập (dungphim.mjs, tap.json "dung_v2")
@@ -281,7 +282,7 @@ ctx.mieng = (id, t0) => { const t = ctx.tt ?? t0;
   for (const l of LINES) if (l.nv === id && t >= l.at && t < l.at + (l.dur || 0)) { const e = l.env || []; return e[Math.floor((t - l.at) * FPS)] ?? 0.3; }
   return 0;
 };
-anQuyetFx(k, ctx, S); // hiệu ứng theo tay của ấn quyết (linh khí lòng tay, đầu ngón, xung ấn)
+anQuyetFx(k, ctx, S); hoaBang(k, ctx, S); // hiệu ứng theo tay của ấn quyết (linh khí lòng tay, đầu ngón, xung ấn)
 for (const h of (S.hu || [])) { if (h.loai === 'than-trong') thanTrong(k, ctx, h); if (h.loai === 'troi-7') troi7(k, h); if (h.loai === 'trieu-han') trieuHan(k, h); if (h.loai === 'ran-nuoc') ranNuoc(k, h); if (h.loai === 'dau-ngon') dauNgon(k, ctx, h); if (h.loai === 'tay-bang') tayBang(k, ctx, h); if (h.loai === 'xoay-gio') xoayGio(k, h); if (h.loai === 'xuong-thu') xuongThu(k, h); if (h.loai === 'thang-pham') thangPham(k, h); if (h.loai === 'chum-sang') chumXa(k, h); if (h.loai === 'tran-ngu-giac') tranNguGiac(k, h); if (h.loai === 'xoay-den') xoayDen(k, h); if (h.loai === 'chay-tan') chayTan(k, ctx, h); if (h.loai === 'loe-dau') loeDau(k, ctx, h); if (h.loai === 'hao-quang') haoQuang(k, ctx, h); if (h.loai === 'tho-nap') thoNap(k, ctx, h); if (h.loai === 'may-bay') mayBay(k, ctx, h); if (h.loai === 'phu-chan') phuChan(k, ctx, h); if (h.loai === 'suong-gia') suongGia(k, ctx, h); if (h.loai === 'mua-hut') muaHut(k, ctx, h); if (h.loai === 'to-linh-khi') toLinhKhi(k, ctx, h); if (h.loai === 'noi-cong') noiCong(k, ctx, h); if (h.loai === 'tan-cong') tanCong(k, ctx, h); if (h.loai === 'gan-xanh') ganXanh(k, ctx, h); if (h.loai === 'kien-bo') kienBo(k, ctx, h); if (h.loai === 'tap-chat') tapChat(k, ctx, h); if (h.loai === 'quang-bac') quangBac(k, ctx, h); if (h.loai === 'lua-ngon') luaNgon(k, ctx, h); if (h.loai === 'ban-tay-khi') banTayKhi(k, ctx, h); if (h.loai === 'soi-khi') soiKhi(k, ctx, h); if (h.loai === 'hut-tui') hutTui(k, ctx, h); if (h.loai === 'tuyet') tuyet(k, ctx, h); if (h.loai === 'hoa-cau') hoaCau(k, ctx, h); if (h.loai === 'suong-den') suongDen(k, ctx, h); if (h.loai === 'ngoc-gian') ngocGian(k, ctx, h); if (h.loai === 'man-chan') manChan(k, ctx, h); if (h.loai === 'than-thuc' && h.nv) thanThuc(k, h, ctx); if (h.loai === 'song-cam-che') songCamChe(k, ctx, h); if (h.loai === 'sen-kiem') senKiem(k, ctx, h); if (h.loai === 'thuy-mac') thuyMac(k, ctx, h); if (h.loai === 'mang-xa') mangXa(k, ctx, h); if (h.loai === 'nui-den') nuiDen(k, h, ctx); if (h.loai === 'phun-khi') phunKhi(k, ctx, h); if (h.loai === 'suong-mau') suongMau(k, ctx, h); if (h.loai === 'phi-kiem-la') phiKiemLa(k, h); if (h.loai === 'tien-xa') tienXa(k, ctx, h); if (h.loai === 'khien-sang') khienSang(k, h); if (h.loai === 'ngoc-phu-9') ngocPhu9(k, ctx, h); if (h.loai === 'kim-giao') kimGiao(k, ctx, h); if (h.loai === 'cu-kiem') cuKiem(k, h); if (h.loai === 'day-lam') dayLam(k, h); if (h.loai === 'qua-cau') quaCau(k, h); }
 // ---- chống cháy sáng mặt: ước lượng ánh sáng tới đầu từng nhân vật chính, vượt ngưỡng thì hạ các đèn điểm/ đèn rọi ----
 const EMAX = S.sang_toi_da ?? (DA ? 6.5 : 4.2); let DEN = null; // N5: có hậu kỳ điện ảnh (đo sáng ưu tiên mặt, mat_max) thì chỉ hạ đèn khi thật quá mạnh
@@ -382,8 +383,8 @@ window.renderFrame = (frame) => {
   for (const [id, d] of Object.entries(defs)) {
     const nv = NV[id]; if (!nv) { if (!window._thieuNV) { window._thieuNV = 1; console.warn('KIEM ' + S.ma + ': thiếu nhân vật ' + id + ' (' + (d.ma || id) + ') trong NV — bỏ qua'); } continue; }
     const nh = d.nhip ?? S.nhip ?? 1; const tn = nh > 1 ? tAt(Math.floor(frame / nh) * nh / FPS)[0] : t; // nhịp anime: tư thế đổi mỗi nh khung
-    ctx.tt = tt; const p = tuThe(nv, d, tn, ctx);
-    { const cur = (d.hd || [])[kiemTra.hdIdx(d, tn)] || {}; apAn(p, d, tn, cur.hd); chongCuongThi(p, d, S, theoDoiGiu(nv, p, tn)); } // ấn quyết (d.quyet) + chống tay 'cương thi' (anquyet.js)
+    ctx.tt = tt; const p = tuThe(nv, d, thoiGianBang(d, tn), ctx); // đóng băng: tư thế đứng yên từ lúc hoá băng
+    { const cur = (d.hd || [])[kiemTra.hdIdx(d, tn)] || {}; apAn(p, d, tn, cur.hd); if (!dangBang(d, tn)) chongCuongThi(p, d, S, theoDoiGiu(nv, p, tn)); } // ấn quyết (d.quyet) + chống tay 'cương thi' (anquyet.js)
     if (d.theo && xe[d.theo]) { const g = xe[d.theo]; g.updateMatrixWorld(true); p.pos = g.localToWorld(p.pos.clone()); p.heading += g.rotation.y; if (g.userData.chay) p.pos.y += 0.012 * Math.abs(Math.sin(t * 9)); }
     if (d.theo_nv && NV[d.theo_nv.nv]) { const o = NV[d.theo_nv.nv]; o.root.updateMatrixWorld(true); p.pos = o.root.localToWorld(V3(d.theo_nv.lech || [0, 0, 0])); p.heading += o.root.rotation.y; }
     if (d.nen) { const ph = d.pha || 0; p.spine[2] += 0.035 * Math.sin(t * 0.7 + ph); p.head[1] += 0.18 * Math.sin(t * 0.3 + ph); p.head[0] += 0.05 * Math.sin(t * 0.45 + ph * 2); p.pos.x += 0.015 * Math.sin(t * 0.7 + ph); }
@@ -418,7 +419,7 @@ window.renderFrame = (frame) => {
       if (sua) { datTuThe(nv, p); if (!window._daCanhChe?.[id]) { (window._daCanhChe ||= {})[id] = 1; console.warn('KIEM ' + S.ma + ': tay ' + id + ' che mặt t=' + tt.toFixed(1) + ' → engine hạ tay (sửa shot cho gọn)'); } } } }
   for (const [id, d] of Object.entries(defs)) {
     const nv = NV[id]; if (!nv) continue; if (d.da) { if (lastFrame < 0) for (let i = 0; i < 40; i++) nv.vrm.update(1 / 24); else { nv.vrm.humanoid.update(); nv.vrm.nodeConstraintManager?.update?.(); } continue; } if (nv.vrm.lookAt) { const lk = giaTri(d.mat, t) ?? giaTri(d.nhin, t); if (lk === 'may') { nv.vrm.lookAt.target = k.camera; nv.vrm.lookAt.autoUpdate = true; } else if (nv._lookTgt && d.mat_theo !== false) { nv._mt = nv._mt || new THREE.Object3D(); nv._mt.position.copy(nv._lookTgt); nv._mt.updateMatrixWorld(true); nv.vrm.lookAt.target = nv._mt; nv.vrm.lookAt.autoUpdate = true; } else { nv.vrm.lookAt.target = null; nv.vrm.lookAt.autoUpdate = false; } } // mắt nhìn theo mục tiêu
-    if (lastFrame < 0) { for (let i = 0; i < 72; i++) nv.vrm.update(1 / FPS / 2); } else { nv.vrm.update(dt / 2); nv.vrm.update(dt / 2); } capNhatDeo(nv, lastFrame < 0 ? 0 : dt);
+    if (lastFrame < 0) { for (let i = 0; i < 72; i++) nv.vrm.update(1 / FPS / 2); } else if (dangBang(d, t)) { nv.vrm.humanoid.update(); } /* tượng băng: tóc áo đứng yên */ else { nv.vrm.update(dt / 2); nv.vrm.update(dt / 2); } capNhatDeo(nv, lastFrame < 0 ? 0 : dt);
   }
   try { kiemDienXuat(NV, defs, ctx, tt, frame, FPS, S); } catch (e) { } // KIEM diễn xuất: đứng đơ > 3 s khi thoại, trượt chân, không nhìn người nói
   k.FX.begin(); k.DUST.begin();

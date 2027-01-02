@@ -106,3 +106,5 @@ S += tran_kich_ban('s26', a=dict(id='tl', ma=TL, vi=[-1.6, 0], mau='luc'), b=dic
 - **Lượt 9 (tự soát nháp)**: tư thế ra đòn không đưa tay ngang vai quá tầm cả khi giữ ngắn (y ≤ 1,12, z ≤ 0,46 hệ Seed-san); cú máy không để quần chúng chen kín khung (engine tự xoay, tính cả quần chúng); toạ thiền → đứng: `toa-thien` → `ngoi-xom` (tron 0,55) → `dung` (tron 0,6), không trộn thẳng.
 - **Lượt 10**: ấn quyết là mặc định (review v20 đạt mốc 4): engine tự gán thiền định ấn cho toạ thiền, thi lễ cho bão quyền; shot mới ra chiêu/ tu luyện ghi `quyet` rõ (tu-linh → ket-an/ kiem-quyet → kiem-chi-chi; thu-cong khi xong).
 - **Lượt 11**: người bị hất văng xuống sân/ vào khu khán giả → đám đông tự dạt (engine); khi viết tay, `den` của `bi-day` nên ngoài vòng `dam-nguoi` hoặc thêm `tranh`.
+- **Hoá băng (lượt 14)**: người bị cực cảnh giết → `bang: t` (băng lan 0,7 s, đứng yên, lấp lánh) rồi `bang_vo: t+1…2` (vỡ vụn) — không máu; xem ENGINE.md mục HOÁ TƯỢNG BĂNG.
+

@@ -70,6 +70,11 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## CẢNH ĐÁNH LƯỢT 14 — hiệu ứng HOÁ TƯỢNG BĂNG (phim-canh-danh 03/01/2027)
+- Tập 53 (sẵn cho Mac) cần "người bị giết hoá tượng băng lam rồi đổ"; shot viết tay chỉ nhuộm áo lam (`mau`) → mặt, tóc, áo tối vẫn như thường. Mới: `engine/hoabang.js` — vỏ băng lam trong phủ toàn thân, băng lan chân → đầu, đứng hình, tóc áo thôi bay, lấp lánh + hơi lạnh, vỡ vụn (`bang_vo`) mảnh băng văng rơi nảy, tiếng ngân/ vỡ. Tự nhận shot cũ (`khong_chop` + `mau` lam) → **T53 render là có ngay** (đã thử khung T53 s28: ba người thành tượng băng trọn vẹn).
+- **phim-3d** (T53–T59, cực cảnh): người bị giết ghi `bang: t` + `bang_vo` thay cho nhuộm `mau` — có cảnh băng lan + vỡ vụn thay vì đứng đổ.
+- **Mac**: render T53 như đã xếp (engine tự áp). Hàng mẫu cũ giữ: `tran-t24` → `mau-an-quyet`.
+
 ## CẢNH ĐÁNH LƯỢT 13 — theo bản cũ tập 22–31 (phim-canh-danh 03/01/2027)
 - Tập 24 viết lại theo bản cũ: trận Triệu Long – Liễu Phong **cùng mạch**, đổi thoại → khối `shot/tran-t24/` cập nhật đúng kịch bản mới: lời Mã trưởng lão (Tàng Kinh Các, năm năm), Đạo Hư ("cơ hội hiếm"), Vương Trác thành lời NGHĨ, **thêm S24-29a Tôn Hạo nghĩ**, lời Âu Dương ("không địch nổi thì lui ngay… thuỷ linh căn"), dẫn "một lỗ nhỏ xuyên qua". 11 nhịp, 103,7 s, 61 cú, TB 1,7 s, giọng tạo lại (10 câu, xoá 4 giọng cũ).
 - **Tầng nguồn**: `kich-ban/QUY-UOC.md` thêm mục KHỐI ĐÁNH — kịch bản viết trận theo NHỊP (dạo đầu/ tụ lực/ bắn/ phòng/ khựng/ dư âm + thoại đè hình), bỏ "MÁY: YÊN + CHẬM dài" cho shot đánh (gốc của nhịp đều). phim-kb áp cho các tập viết lại/ tập mới; phim-3d dựng bằng `tran_kich_ban`.

@@ -360,3 +360,10 @@ Tự chạy cho mọi nhân vật chính khi shot có thoại (không cần sử
 - nhanvat.js `lamKhoiMat(vrm, k)`: trộn k = 0,5 pháp tuyến hình học (gộp đỉnh trùng, chỉ đỉnh da mặt) vào pháp tuyến VRoid đã làm đều → gò má, sống mũi nhận bóng. Shot/ nv `"khoi_mat": 0..1` (0 tắt).
 - Da vẫn MỜ (toony 0,78, không matcap/ bóng) theo phản hồi chủ dự án 03/01.
 - Áo (VAI_LOAI): cùng cách như da, nhẹ hơn — trực tiếp × 1,25 + gián tiếp × 0,7 → nếp/ thân áo có khối theo đèn chính. `"dienanh": {"vai_gi": [0.7, 1.25] | false}`. Ảnh `xuat/anh-thu/vai-gi-truoc-sau.jpg`.
+
+## HOÁ TƯỢNG BĂNG — `engine/hoabang.js` (phim-canh-danh 03/01/2027; cực cảnh Vương Lâm, Tập 53–59)
+- Nhân vật: `"bang": t` (giây cảnh bắt đầu đóng băng; `-1` = tượng băng từ đầu shot), `"bang_dai": 0.7` (băng lan từ chân lên đầu), `"bang_vo": t2` (vỡ vụn: người biến mất, ~90 mảnh băng văng + rơi nảy trên nền, loé), `"bang_mau": [r,g,b]`.
+- Khi băng: **lớp vỏ băng** (bản sao lưới da cùng khung xương, lam trong — ăn cả áo/ tóc texture tối) + vật liệu gốc nhuộm lam, viền sáng; tư thế đứng yên từ lúc băng; tóc/ áo lò xo thôi bay; lấp lánh tinh thể + hơi lạnh bốc; không áp chống cương thi (tượng không cử động).
+- Tự nhận kiểu viết tay cũ: `"khong_chop": true` + `"mau"` ngả lam → `bang: -1` (Tập 53 s28, s30… tự thành tượng băng thật).
+- Âm (am_tap/ am_tap2 qua `va_shot`): đóng băng = tiếng ngân (`kiem`), vỡ = `no`.
+

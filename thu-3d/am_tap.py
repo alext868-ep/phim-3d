@@ -39,6 +39,11 @@ def _pkl(h):  # phi kiếm lao tới đích nhanh (> 4 m/s đoạn cuối) = tr�
     return (p[0], 0.55) if v > 4 else None
 def va_shot(S, dai):  # hk.va của shot; shot có hiệu ứng chiêu mà không ghi va → sinh như engine vaTuFx
     va = (S.get('hk') or {}).get('va', [])
+    bang = []  # hoá băng (engine/hoabang.js): ngân lúc đóng băng, vỡ giòn lúc vỡ vụn — thời gian cảnh ≈ giây thật (shot không quay chậm)
+    for d in (S.get('nv') or {}).values():
+        if isinstance(d, dict) and isinstance(d.get('bang'), (int, float)) and d['bang'] >= 0: bang.append([round(_that(S.get('cham'), d['bang']), 3), 0.45, 0, 'kiem'])
+        if isinstance(d, dict) and isinstance(d.get('bang_vo'), (int, float)): bang.append([round(_that(S.get('cham'), d['bang_vo']), 3), 0.7, 0, 'no'])
+    if bang: return list(va) + bang
     if va or S.get('tran_tu_dong') is False or S.get('toc_do') or S.get('_cat_that'): return va
     L = []
     for h in S.get('hu', []):
