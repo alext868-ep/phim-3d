@@ -122,4 +122,6 @@ def mac(S):
     for x in S:
         v = (x.get('nv') or {}).get('bt')
         if v and v.get('cam') and x['ma'] in ('s45', 's46', 's47', 's48', 's49'): v['cam'] = [['vo-kiem', 'hips', dict(pos=[0.19, 0.02, -0.02], rot=[1.15, 0, 0], scale=0.95)]]
+    for h in s['s49']['hu']:  # đèn vàng 2.5 làm bệt mặt Bạch Triển
+        if h.get('loai') == 'anh-sang': h['manh'] = 1.0
     import luot_may; luot_may.luot(S)
