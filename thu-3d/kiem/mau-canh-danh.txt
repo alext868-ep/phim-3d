@@ -1,0 +1,21 @@
+kc: tay tl che mặt t=0.8 → engine hạ tay (sửa shot cho gọn)
+kc: tay lp che mặt t=2.0 → engine hạ tay (sửa shot cho gọn)
+ka: qc0 chìm 0.30m → bù; qc3 chìm 0.30m → bù; qc1 chìm 0.30m → bù
+ka: máy quay nằm trong khối (-10.1,2.6)…(-8.3,5.1) t=0.0
+ka: máy quay nằm trong khối (-10.1,2.6)…(-8.3,5.1) t=0.5
+ka: tay lp che mặt t=3.8 → engine hạ tay (sửa shot cho gọn)
+kb: qc0 chìm 0.30m → bù; qc2 chìm 0.30m → bù
+kb: tay lp che mặt t=1.1 → engine hạ tay (sửa shot cho gọn)
+kb: tay tl che mặt t=1.7 → engine hạ tay (sửa shot cho gọn)
+kd: tay lp che mặt t=0.4 → engine hạ tay (sửa shot cho gọn)
+ke: qc1 chìm 0.30m → bù
+ke: khung trống (không thấy nhân vật nào) t=0.0
+ke: tay tl che mặt t=0.3 → engine hạ tay (sửa shot cho gọn)
+ke: khung trống (không thấy nhân vật nào) t=3.0
+ke: khung trống (không thấy nhân vật nào) t=3.5
+ke: khung trống (không thấy nhân vật nào) t=4.0
+ke: khung trống (không thấy nhân vật nào) t=4.5
+ke: máy mốc 0 cắt đầu → ngóc máy (tl, t=5.0)
+ke: khung trống (không thấy nhân vật nào) t=5.0
+kf: máy quay nằm trong khối (-10.1,2.6)…(-8.3,5.1) t=2.0
+kf: máy quay nằm trong khối (-10.1,2.6)…(-8.3,5.1) t=2.5

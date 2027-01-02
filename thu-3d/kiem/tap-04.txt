@@ -79,3 +79,5 @@ s31: máy mốc 0 cắt đầu → ngóc máy (me, t=0.0)
 s40: tay cha che mặt t=2.0 → engine hạ tay (sửa shot cho gọn)
 cầm nắm: đạo cụ "ghe-bang" chưa có điểm cầm chuẩn (engine/camnam.js GRIP) → đặt theo pos/rot cũ
 s43: tay cha che mặt t=0.3 → engine hạ tay (sửa shot cho gọn)
+cầm nắm: đạo cụ "ghe-bang" chưa có điểm cầm chuẩn (engine/camnam.js GRIP) → đặt theo pos/rot cũ
+s44: tay cha che mặt t=0.3 → engine hạ tay (sửa shot cho gọn)
