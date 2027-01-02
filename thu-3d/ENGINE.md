@@ -357,3 +357,4 @@ Tự chạy cho mọi nhân vật chính khi shot có thoại (không cần sử
 - dienanh.js: da nhân vật (SKIN/ FACE) `col = trực tiếp × 1,45 + gián tiếp × 0,55` (chèn shader MToon) → đèn chính chếch tạo khối (má khuất tối, hàm tách cổ); trước đây ánh môi trường tô phẳng cả mặt. Chỉnh `"dienanh": {"da_gi": [0.55, 1.45]}` ([1, 1] = cũ).
 - nhanvat.js `lamKhoiMat(vrm, k)`: trộn k = 0,5 pháp tuyến hình học (gộp đỉnh trùng, chỉ đỉnh da mặt) vào pháp tuyến VRoid đã làm đều → gò má, sống mũi nhận bóng. Shot/ nv `"khoi_mat": 0..1` (0 tắt).
 - Da vẫn MỜ (toony 0,78, không matcap/ bóng) theo phản hồi chủ dự án 03/01.
+- Áo (VAI_LOAI): cùng cách như da, nhẹ hơn — trực tiếp × 1,25 + gián tiếp × 0,7 → nếp/ thân áo có khối theo đèn chính. `"dienanh": {"vai_gi": [0.7, 1.25] | false}`. Ảnh `xuat/anh-thu/vai-gi-truoc-sau.jpg`.

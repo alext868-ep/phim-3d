@@ -256,6 +256,7 @@ export class DienAnh {
         if (x.shadeColorFactor) x.shadeColorFactor.multiplyScalar(L.nep); // nếp/ mặt khuất tối hơn → khối vải
         const cu = x.onBeforeCompile, ck = x.customProgramCacheKey?.bind(x);
         x.onBeforeCompile = (sh, r) => { cu?.call(x, sh, r); if (!sh.fragmentShader.includes('// #include <alphamap_fragment>')) return;
+          if (p.vai_gi !== false) { const [ki, kd] = p.vai_gi || [0.7, 1.25]; sh.fragmentShader = sh.fragmentShader.replace('vec3 col = reflectedLight.directDiffuse + reflectedLight.indirectDiffuse;', `vec3 col = reflectedLight.directDiffuse * ${kd.toFixed(3)} + reflectedLight.indirectDiffuse * ${ki.toFixed(3)};`); } // áo có khối theo đèn chính (như da, nhẹ hơn). "vai_gi": [gián, trực] | false
           sh.fragmentShader = sh.fragmentShader.replace('// #include <alphamap_fragment>', `{ vec2 q = uv * ${L.soi.toFixed(1)}; float w = 0.5 + 0.5 * sin(q.x * 6.2832) * sin(q.y * 6.2832); float sx = fract(sin(dot(floor(q * 0.5), vec2(12.9898, 78.233))) * 43758.5453);
             vec2 g = uv * 7.0; float bt = sin(g.x * 3.1 + sin(g.y * 2.3) * 1.7) * sin(g.y * 2.7 + sin(g.x * 1.9)) * 0.5 + 0.5;
             diffuseColor.rgb *= 1.0 + ${L.det.toFixed(3)} * (w - 0.5) + ${(L.det * 0.5).toFixed(3)} * (sx - 0.5) + ${L.bien.toFixed(3)} * (bt - 0.5); } // vân dệt + sợi không đều + loang màu
