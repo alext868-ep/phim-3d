@@ -15,7 +15,7 @@ dung() { # dung <tap> <w> <h>
   ( cd thu-3d && node dung_tap.mjs "$1" --w $2 --h $3 --chi "$DS" --song 3 ) || return 1
   docker run --rm --init --ipc=host -e CPU=1 -v "$GOC":/p -v /p/thu-3d/node_modules -v /System/Library/Fonts/Supplemental/Arial.ttf:/System/Library/Fonts/Supplemental/Arial.ttf:ro -v "/System/Library/Fonts/Supplemental/Arial Bold.ttf:/System/Library/Fonts/Supplemental/Arial Bold.ttf:ro" -w /p/thu-3d phim-render:1 node dung_tap.mjs "$1" --w $2 --h $3 --chi-ghep
 }
-tai_len() { if [ $DK = 0 ]; then gh release upload phim-moi-nhat "$1" --clobber -R "$REPO"; else docker run --rm -v phim-gh:/root/.config/gh -v "$GOC/xuat":/u:ro phim-gh:1 gh release upload phim-moi-nhat "/u/$(basename "$1")" --clobber -R "$REPO"; fi; }
+tai_len() { if [ "${1%.mp4}" != "$1" ] && [ -f thu-3d/am/kiem_am.py ] && ! python3 thu-3d/am/kiem_am.py "$1"; then echo "KIỂM ÂM TRƯỢT — không upload $1 (xem am-thanh.md)"; return 1; fi; if [ $DK = 0 ]; then gh release upload phim-moi-nhat "$1" --clobber -R "$REPO"; else docker run --rm -v phim-gh:/root/.config/gh -v "$GOC/xuat":/u:ro phim-gh:1 gh release upload phim-moi-nhat "/u/$(basename "$1")" --clobber -R "$REPO"; fi; }
 while true; do
   if ! git pull --rebase --autostash -q; then
     git rebase --abort 2>/dev/null

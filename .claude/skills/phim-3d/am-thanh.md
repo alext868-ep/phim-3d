@@ -60,3 +60,9 @@ Cách chấm nhanh: nghe 3 đoạn 20 s (đối thoại, di chuyển, đánh) b�
 - Máy không có FluidSynth/ SoundFont thì lùi về nhạc tổng hợp cũ (`NHAC_CU=1` để ép dùng nhạc cũ).
 
 **Nền sống động:** thêm lớp `la` (lá xào theo gió: rừng, vườn, đường làng) và `nguoi` (người qua lại xa: làng, Vương gia, khu Hằng Nhạc). Cùng với gió, chim ngày, côn trùng đêm, nước, lửa, hang, đám đông.
+
+## RÕ TỪNG CHỮ (03/01/2027 — bài học tập 52 "méo, không rõ, nhiều tạp âm") — ƯU TIÊN TUYỆT ĐỐI
+- Giọng: cắt dưới 80 Hz; nén ≤ 3:1 (đo 30 ms, attack ≥ 10 ms); giãn/ cổng ≤ 6 dB, chậm. KHÔNG bão hoà (tanh) giọng hay cả bản trộn. KHÔNG dời formant lúc trộn (chỉ ở khâu tạo giọng, khi thật cần).
+- Mức (am_tap2 tự ép, ghi `khung-tap-NN/am-kiem.json`): lúc có lời, nền ≥ 18 dB, nhạc ≥ 10 dB (nhường 12 dB), tiếng động ≥ 12 dB, vang ≥ 20 dB dưới thoại. Nền lọc 100 Hz–9 kHz.
+- Master: tổng đỉnh −6 dBFS trước limiter → loudnorm 2 lượt −14 LUFS → limiter trần −1,5 dB. AAC ≥ 192 kb/s stereo.
+- **Kiểm trước khi upload**: `python3 thu-3d/am/kiem_am.py xuat/tap-NN-nhap.mp4` — `mac_tu_chay.sh` tự gọi, TRƯỢT thì không upload.

@@ -81,7 +81,7 @@ def main(tap, ra=None):
     for si, (ma, d) in enumerate(zip(T['shots'], dais)):
         S = json.load(open(os.path.join(sd, ma + '.json'), encoding='utf8')); am = S.get('am', {}) or {}
         kg, chan, nen = TD.boi_canh(S); gui = np.zeros(int((d + 4) * SR))  # kênh gửi vang của shot
-        uot = {'ngoai': 0.10, 'nui': 0.16, 'rung': 0.12, 'phong': 0.12, 'dai': 0.24, 'hang': 0.32, 'huyen': 0.3}.get(kg, 0.1)
+        uot = {'ngoai': 0.06, 'nui': 0.09, 'rung': 0.07, 'phong': 0.07, 'dai': 0.13, 'hang': 0.17, 'huyen': 0.16}.get(kg, 0.06)  # 03/01: vang nhẹ đi ~5 dB (đục chữ)
         # --- thoại ---
         for l in G[ma]['thoai']:
             x = doc(os.path.join(HERE, l['file'])); x = x[int(max(0, l.get('cat', 0) - 0.04) * SR):]
@@ -89,13 +89,13 @@ def main(tap, ra=None):
             sl = next((q for q in S.get('thoai', []) if q.get('text') == l['text']), {}); cam = l.get('cam') or sl.get('cam') or 'thuong'
             g, r_, p_, v_, kf, mau = GVm.lay(l['vai'], V1_VAI)
             if '-v2-' not in l['file']:  # giọng cũ (chế độ "tron"): đổi âm sắc + đoán cảm xúc ngay lúc trộn — không đổi độ dài, không phải render lại hình
-                if abs(kf - 1) > 1e-3: x = XL.doi_formant(x, kf)
+                if abs(kf - 1) > 1e-3 and os.environ.get('AM_FORMANT'): x = XL.doi_formant(x, kf)  # 03/01: TẮT mặc định — dời formant LPC lúc trộn gây rè/ méo (tập 52)
                 if not (l.get('cam') or sl.get('cam')): cam = CX.doan({**sl, 'text': l['text'], 'nghi': l.get('nghi')})
             x = XL.eq(x, [('hp', 75), (320, -2.0, 1.2), (3500, 2.0, 1.0), ('hs', 10000, 1.5)] + GVm.MAU.get(mau, []))
             if cam == 'thi-tham': x = XL.thi_tham(x) * 1.2
-            elif cam == 'het': x = XL.bao_hoa(x / (np.abs(x).max() + 1e-9) * 1.0, 2.2); x = XL.eq(x, [(2500, 3, 1.0)])
-            elif cam in ('so', 'nghen'): x = x * (1 + 0.12 * np.sin(2 * np.pi * 6.5 * XL.t_(len(x) / SR)))[:len(x)]
-            x = XL.cong_nhieu(XL.nen(x, -24, 3.0)); x = chuan(x, -20 + 3 * (sl.get('to', 1.0) - 1))
+            elif cam == 'het': x = XL.eq(x, [(2500, 2, 1.0)])  # 03/01: bỏ bão hoà tanh (méo) — chỉ nhấn dải sáng
+            elif cam in ('so', 'nghen'): x = x * (1 + 0.04 * np.sin(2 * np.pi * 6.5 * XL.t_(len(x) / SR)))[:len(x)]
+            x = XL.eq(x, [('hp', 80)]); x = XL.cong_nhieu(XL.nen(x, -24, 2.5)); x = chuan(x, -20 + 3 * (sl.get('to', 1.0) - 1))
             at = off + l['at'] - 0.04
             if cam in ('tho-doc', 'het', 'so'): b = XL.hoi_tho(0.42, 1, True); mix(VL, chuan(b, -34) , at - 0.5); mix(VR, chuan(b, -34), at - 0.5)
             if cam == 'tho-doc': b = XL.hoi_tho(0.5, 1, False); mix(VL, chuan(b, -33), at + len(x) / SR + 0.05); mix(VR, chuan(b, -33), at + len(x) / SR + 0.05)
@@ -188,12 +188,25 @@ def main(tap, ra=None):
         ML *= g_; MR *= g_; NL *= g_; NR *= g_
     # nhường thoại (ducking): nhạc −9 dB, nền −4 dB dưới lời
     ve = XL.bao(VL + VR, 0.05); c = np.clip((20 * np.log10(ve + 1e-9) + 45) / 15, 0, 1); c = XL.muot(c, 0.06, 0.5)
-    dm = 10 ** (-9 * c / 20); dn = 10 ** (-4 * c / 20)
-    K_NEN = 10 ** (-2 / 20); dx = 10 ** (-4 * c / 20)  # tiếng động cũng nhường thoại 4 dB
-    L = VL + XLb * dx + WL + NL * dn * K_NEN + ML * dm; R = VR + XR * dx + WR + NR * dn * K_NEN + MR * dm
+    dm = 10 ** (-12 * c / 20); dn = 10 ** (-6 * c / 20); dx = 10 ** (-6 * c / 20)  # nhường thoại: nhạc −12 dB, nền −6, tiếng động −6
+    # GAIN STAGING tự động (03/01, tập 52: nền/ nhạc to ngang thoại): đo thoại lúc có lời rồi ép từng lớp dưới ngưỡng
+    sp = c > 0.5; tt_n = int(tong * SR); sp[tt_n:] = False; khong = ~sp; khong[tt_n:] = False
+    def r_(a, m): return np.sqrt(np.mean(a[m] ** 2)) + 1e-12 if m.any() else 1e-12
+    vt = r_(VL + VR, sp) / 2
+    NL = XL.eq(NL, [('hp', 100), ('lp', 9000)]); NR = XL.eq(NR, [('hp', 100), ('lp', 9000)])  # nền: bỏ ù trầm + xì dải cao
+    ML = XL.eq(ML, [('hp', 45)]); MR = XL.eq(MR, [('hp', 45)])
+    def ep(Lx, Rx, d_, tr_db, ng_db):  # hệ số để lớp ≤ thoại + tr_db (lúc có lời) và ≤ thoại + ng_db (ngoài lời)
+        a = r_((Lx + Rx) / 2 * d_, sp); b = r_((Lx + Rx) / 2, khong)
+        return min(1.0, vt * 10 ** (tr_db / 20) / a, vt * 10 ** (ng_db / 20) / b)
+    kn = ep(NL, NR, dn, -18, -14); km = ep(ML, MR, dm, -12, -6); kx = ep(XLb, XR, dx, -12, +2); kw = min(1.0, vt * 10 ** (-20 / 20) / r_((WL + WR) / 2, sp))
+    NL, NR, ML, MR, XLb, XR, WL, WR = NL * kn, NR * kn, ML * km, MR * km, XLb * kx, XR * kx, WL * kw, WR * kw
+    KIEM = {'thoai_db': 20 * np.log10(vt), 'nen_duoi_thoai': 20 * np.log10(vt / r_((NL + NR) / 2 * dn, sp)), 'nhac_duoi_thoai': 20 * np.log10(vt / r_((ML + MR) / 2 * dm, sp)),
+            'tieng_dong_duoi_thoai': 20 * np.log10(vt / r_((XLb + XR) / 2 * dx, sp)), 'vang_duoi_thoai': 20 * np.log10(vt / r_((WL + WR) / 2, sp)), 'he_so': [kn, km, kx, kw]}
+    L = VL + XLb * dx + WL + NL * dn + ML * dm; R = VR + XR * dx + WR + NR * dn + MR * dm
+    L = XL.eq(L, [('hp', 30)]); R = XL.eq(R, [('hp', 30)])
     if os.environ.get('AM_DO'):  # đo từng lớp (RMS dBFS trước chuẩn hoá) để cân mix
         for ten, a in (('thoai', VL), ('foley', XLb), ('vang', WL), ('nen', NL * dn), ('nhac', ML * dm)): print(f'  {ten:6s} {rms_db(a[:int(tong * SR)]):6.1f} dB')
-    st = np.stack([L, R], 1)[:int(tong * SR)]; st = st / max(1e-9, np.abs(st).max()) * 0.9
+    st = np.stack([L, R], 1)[:int(tong * SR)]; st = st / max(1e-9, np.abs(st).max()) * 0.5  # đỉnh −6 dBFS trước loudnorm/ limiter (headroom)
     od = os.path.join(HERE, 'khung-' + tap); os.makedirs(od, exist_ok=True); tho = os.path.join(od, 'am_tho.wav'); ra = ra or os.path.join(od, 'am.wav')
     subprocess.run([FF, '-v', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '2', '-i', '-', '-y', tho], input=(st * 32767).astype(np.int16).tobytes(), check=True)
     LN = 'loudnorm=I=-14:TP=-1.5:LRA=11'
@@ -203,7 +216,8 @@ def main(tap, ra=None):
         af = LN + f":measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
     except Exception: af = LN
     giua_ = os.path.join(od, 'am_giua.wav'); subprocess.run([FF, '-v', 'error', '-i', tho, '-af', af, '-ar', '48000', '-ac', '2', '-y', giua_], check=True)  # hai bước: tránh lỗi 'reinitializing filters' (như am_tap.py)
-    subprocess.run([FF, '-v', 'error', '-i', giua_, '-af', 'aresample=192000,aformat=sample_fmts=dbl:channel_layouts=stereo,alimiter=limit=0.74:attack=3:release=60:level=false', '-ar', '48000', '-ac', '2', '-y', ra], check=True); os.remove(tho); os.remove(giua_)
+    subprocess.run([FF, '-v', 'error', '-i', giua_, '-af', 'aresample=192000,aformat=sample_fmts=dbl:channel_layouts=stereo,alimiter=limit=0.84:attack=5:release=50:level=false', '-ar', '48000', '-ac', '2', '-y', ra], check=True); os.remove(tho); os.remove(giua_)
+    json.dump({k: (round(v, 2) if isinstance(v, float) else [round(float(q), 3) for q in v]) for k, v in KIEM.items()}, open(os.path.join(od, 'am-kiem.json'), 'w'), ensure_ascii=False)
     print('ok am v2', ra, round(tong, 1), 's', 'nhạc:', ' → '.join(f'{k}' for _, _, k, _ in cues))
 
 

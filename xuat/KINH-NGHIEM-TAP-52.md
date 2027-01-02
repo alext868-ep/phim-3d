@@ -53,3 +53,31 @@ Kiến trúc lượt 3–9 (王府, sư tử đá, lan can, chợ, phế tích);
 - Nguyên nhân: mặc định DOF theo cỡ cảnh quá mạnh (cận 1,0, đặc tả 1,3, qua vai 0,9, cả trung cảnh 0,5/ hai người 0,35); DOF tự bật cho mọi khung hẹp < 1,6 m (mức 0,7); nhoè tối đa 14 px cả tiền cảnh lẫn trời → hậu cảnh thành mảng màu, tiền cảnh mờ che mặt.
 - Đã sửa (mayquay.js + dienanh.js): cận 0,35, đặc tả 0,5, qua vai 0,3, qua-vai-điểm 0,2; **trung/ toàn/ hai người/ theo lưng/ xoay vòng = 0**; DOF tự động chỉ khi khung < 0,9 m (mức 0,3); trần chung 0,45 (shot ghi cao hơn cũng bị chặn, `"dienanh": {"dof_max"}` để đổi); nhoè tối đa 8 px; tiền cảnh chỉ mờ một nửa.
 - Ảnh trước/ sau: `xuat/anh-thu/dof-giam-T36-T52.jpg` (trái cũ, phải mới: bụi cây sau lưng nhận ra hình, mặt vẫn tách nền).
+
+## Âm thanh (phim-am-thanh, 03/01/2027)
+Chủ dự án xem nháp tập 52: "tiếng bị méo, không nghe rõ, nhiều tạp âm nghe rất khó chịu".
+
+**Đo (ffmpeg, mức Idle) `tap-52-nhap.mp4`:** −14,1 LUFS, đỉnh −1,5 dBFS, **0 mẫu cắt đỉnh** (Flat factor 0), AAC 192 kb/s stereo. Tức là không vỡ tiếng ở khâu cuối; hỏng nằm ở các lớp bên trong. Tập 52 trộn bằng `am_tap2.py` (âm thanh v2 "tron" mặc định từ review vòng 17) với giọng edge-tts cũ.
+
+**Dựng lại từng lớp (am_tap2 + số đo RMS):**
+| Lớp | Lúc có lời | Ngoài lời | Chuẩn mới |
+|---|---|---|---|
+| Thoại | −22,4 dB | — | — |
+| Nền môi trường | −32,2 (**chỉ dưới thoại 10 dB**) | −30,0 | ≥ 18 dB dưới thoại |
+| Nhạc | −36,3 | −29,6 | ≥ 10 dB (nhường 12 dB) |
+| Vang | −36,6 (đục chữ) | −41,5 | ≥ 20 dB dưới thoại |
+| Tiếng động | −41,3 | −35,6 | ≥ 12 dB |
+Bản cuối: RMS lúc có lời −16,8, lúc không lời −17,6, **phổ hai lúc gần như nhau**. Nền (gió, tiếng phòng, đám đông, lá: toàn nhiễu dải rộng) và nhạc lấp kín khoảng giữa các câu, nghe như một lớp "xì ù" liên tục. Dải < 120 Hz dày (ù trầm từ gió/ tiếng phòng/ dây trầm).
+
+**Nguồn MÉO (khâu xử lý giọng, không phải cắt đỉnh):**
+1. Dời formant bằng LPC lúc trộn (chế độ "tron", cả 67 câu): chia/ nhân đường bao phổ từng khung 32 ms → tiếng rè, kim loại.
+2. Bộ nén đo 10 ms, attack 3 ms → gain dao động trong từng chu kỳ giọng (100–150 Hz) → méo biên độ.
+3. Cổng nhiễu hạ 20 dB, attack 2 ms → cắt đuôi chữ, nghe "không rõ".
+4. Câu "hét" (tự đoán từ dấu !!) bị bão hoà tanh 2,2 → vỡ tiếng có chủ ý, nhưng quá tay. Câu sợ/ nghẹn rung biên độ 12 %.
+5. Bộ trộn cũ `am_tap.py`: bão hoà tanh cả bản trộn + cộng nhiễu trắng theo giọng cho nhóm "lão nhân" (hiss).
+
+**Đã sửa (tầng chung, áp từ TẬP KẾ TIẾP — không render lại 52):**
+- Giọng: TẮT dời formant lúc trộn (`AM_FORMANT=1` mới bật lại); nén 30 ms/ attack 10 ms/ release 150 ms, ≤ 2,5:1, bù ≤ +4 dB; giãn nhẹ (hạ tối đa 6 dB, chậm); cắt dưới 80 Hz; bỏ bão hoà câu hét (chỉ nhấn 2,5 kHz +2 dB); rung 4 %; vang giảm ~5 dB.
+- GAIN STAGING TỰ ĐỘNG trong `am_tap2`: đo thoại lúc có lời rồi ép nền ≤ thoại −18 dB (ngoài lời ≤ −14), nhạc ≤ −12 dB (ngoài lời ≤ −6), tiếng động ≤ −12 dB, vang ≤ −20 dB. Nhường thoại: nhạc −12 dB, nền −6, tiếng động −6. Nền lọc 100 Hz–9 kHz (bỏ ù + xì), nhạc cắt dưới 45 Hz, tổng cắt dưới 30 Hz.
+- Master: tổng chuẩn về đỉnh −6 dBFS trước loudnorm 2 lượt; limiter trần −1,5 dB (attack 5 ms). `am_tap.py` cũ: bỏ tanh cả bản trộn, bỏ cộng nhiễu trắng, cùng trần limiter.
+- KIỂM TỰ ĐỘNG `thu-3d/am/kiem_am.py`: 0 mẫu cắt đỉnh · true peak ≤ −1 dBTP · −14 ± 1,5 LUFS · AAC ≥ 192k stereo · đọc `khung-tap-NN/am-kiem.json` (am_tap2 ghi) để kiểm nền/ nhạc/ tiếng động dưới thoại. `mac_tu_chay.sh` gọi trước mỗi lần upload mp4: TRƯỢT thì không upload.

@@ -93,7 +93,7 @@ def chat_giong(x, vai):
     t = np.arange(len(x)) / SR; g = [k for k, v in NHOM_GIONG.items() if vai in v]
     if 'gia' in g or 'nu_gia' in g:
         x = x * (1 + 0.1 * np.sin(2 * np.pi * 5.5 * t)); lp = _loc_thap(x, 3200); x = lp * 0.8 + x * 0.2
-        rng = np.random.default_rng(len(x)); env = np.abs(_loc_thap(np.abs(x), 30)); x = x + rng.normal(0, 1, len(x)) * env * 0.05
+        pass  # 03/01: bỏ cộng nhiễu trắng theo giọng (gây rè/ tạp âm tập 52)
     if 'phan' in g:
         lp = _loc_thap(x, 260); x = x + lp * 0.6; x = vang(x, 0.09, 0.22, 3)
     if 'quai' in g:
@@ -159,7 +159,7 @@ def main(tap):
     def tre(x, ms): n = int(SR * ms / 1000); return np.concatenate([np.zeros(n), x[:len(x) - n]])
     rong = (M * 0.9 + N * 0.8) * duck; giua = V * 1.0 + X * 0.9
     L = giua + rong * 0.85 + tre(rong, 11) * 0.3; R = giua + tre(rong, 17) * 0.85 - tre(rong, 5) * 0.15
-    st = np.stack([L, R], 1); st = np.tanh(st * 1.1) / np.tanh(1.1); st = st / max(1e-9, np.abs(st).max()) * 0.9
+    st = np.stack([L, R], 1); st = st / max(1e-9, np.abs(st).max()) * 0.5  # 03/01: bỏ bão hoà tanh cả bản trộn (méo), chừa −6 dBFS trước limiter
     od = os.path.join(HERE, 'khung-' + tap); os.makedirs(od, exist_ok=True); tho = os.path.join(od, 'am_tho.wav'); ra = os.path.join(od, 'am.wav')
     subprocess.run([FF, '-v', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '2', '-i', '-', '-y', tho], input=(st * 32767).astype(np.int16).tobytes(), check=True)
     # chuẩn âm 2 lượt: −14 LUFS, đỉnh thật −1.5 dBTP, LRA ≤ 11 (YouTube)
@@ -171,7 +171,7 @@ def main(tap):
     except Exception: af = LN
     # hai bước tách riêng: nối loudnorm với alimiter trong một chuỗi lọc làm ffmpeg lỗi 'Error reinitializing filters' ở vài tập
     giua_ = os.path.join(od, 'am_giua.wav'); subprocess.run([FF, '-v', 'error', '-i', tho, '-af', af, '-ar', str(SR), '-ac', '2', '-y', giua_], check=True)
-    subprocess.run([FF, '-v', 'error', '-i', giua_, '-af', 'aresample=192000,alimiter=limit=0.74:attack=3:release=60:level=false', '-ar', str(SR), '-ac', '2', '-y', ra], check=True); os.remove(tho); os.remove(giua_)
+    subprocess.run([FF, '-v', 'error', '-i', giua_, '-af', 'aresample=192000,alimiter=limit=0.84:attack=5:release=50:level=false', '-ar', str(SR), '-ac', '2', '-y', ra], check=True); os.remove(tho); os.remove(giua_)
     print('ok am.wav', round(tong, 1), 's')
 
 

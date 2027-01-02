@@ -48,19 +48,20 @@ def muot(e, tang=0.005, giam=0.12, sr=SR):
     return np.maximum(tb(e, tang), tb(e, giam) * 0.98)
 
 
-def nen(x, nguong_db=-22, ti_le=3.0, sr=SR, bu=True):
-    """nén nhẹ cho giọng: đo RMS 10 ms, giảm phần vượt ngưỡng theo tỉ lệ."""
-    e = bao(x, 0.01, sr) + 1e-9; db = 20 * np.log10(e)
+def nen(x, nguong_db=-22, ti_le=2.5, sr=SR, bu=True):
+    """nén nhẹ cho giọng (03/01: sửa méo) — đo RMS 30 ms, attack 10 ms, release 150 ms, tỉ lệ ≤ 3:1, bù tối đa +4 dB.
+    Bản cũ đo 10 ms/ attack 3 ms → gain dao động trong từng chu kỳ giọng = rè, méo."""
+    ti_le = min(ti_le, 3.0); e = bao(x, 0.03, sr) + 1e-9; db = 20 * np.log10(e)
     giam = np.where(db > nguong_db, (db - nguong_db) * (1 - 1 / ti_le), 0)
-    g = 10 ** (-muot(giam, 0.003, 0.08, sr) / 20); y = x * g
-    if bu: y *= 10 ** (min(8, np.mean(giam[e > 1e-4]) if np.any(e > 1e-4) else 0) / 20 * 0.7)
+    g = 10 ** (-muot(giam, 0.010, 0.15, sr) / 20); y = x * g
+    if bu: y *= 10 ** (min(4, np.mean(giam[e > 1e-4]) if np.any(e > 1e-4) else 0) / 20 * 0.7)
     return y
 
 
-def cong_nhieu(x, nguong_db=-50, sr=SR):
-    """cổng nhiễu mềm: hạ nền ồn giữa các câu (khử ồn nhẹ)."""
-    e = bao(x, 0.02, sr) + 1e-9; db = 20 * np.log10(e)
-    g = np.clip((db - nguong_db) / 10, 0, 1) * 0.9 + 0.1; return x * muot(g, 0.002, 0.15, sr)
+def cong_nhieu(x, nguong_db=-55, sr=SR):
+    """giãn nhẹ (03/01): chỉ hạ ồn nền giữa câu tối đa 6 dB, chậm — không cắt đuôi chữ (bản cũ hạ 20 dB, attack 2 ms)."""
+    e = bao(x, 0.04, sr) + 1e-9; db = 20 * np.log10(e)
+    g = np.clip((db - nguong_db) / 12, 0, 1) * 0.5 + 0.5; return x * muot(g, 0.02, 0.30, sr)
 
 
 def bao_hoa(x, muc=1.5): return np.tanh(x * muc) / np.tanh(muc)

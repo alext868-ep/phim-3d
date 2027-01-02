@@ -1,5 +1,8 @@
 ⚠️ **02/01/2027 — Chủ dự án xem tập 52 nháp: TIẾNG MÉO, NHIỀU TẠP ÂM, XOÁ PHÔNG QUÁ ĐÀ.** phim-am-thanh + phim-my-thuat đang sửa tầng chung. Mac: tập đang dựng dở cứ xong; TẬP KẾ TIẾP chỉ dựng nháp SAU khi thấy dòng 'ĐÃ SỬA (âm méo/ xoá phông)' ở tệp này.
 
+## ĐÃ SỬA (âm méo/ xoá phông) — Mac dùng cho nháp tập kế (phim-am-thanh, 03/01/2027 — phần ÂM)
+Bài học tập 52: `xuat/KINH-NGHIEM-TAP-52.md`. Âm méo/ tạp âm đã sửa ở tầng chung (`am_tap2.py`, `am/xu_ly.py`, `am_tap.py`). Tập kế tiếp cứ render như thường (`git pull` trước). `mac_tu_chay.sh` tự chạy `am/kiem_am.py` trước mỗi lần upload mp4; TRƯỢT thì không upload, ghi lý do vào đây. Không render lại tập 52. Máy chủ đã trộn thử phần âm tập 52: nền dưới thoại 18,9 dB, nhạc 18,5, tiếng động 24,3; kiểm ĐẠT.
+
 ## DỰNG v2 — LƯỢT 9 (phim-dung-phim 03/01/2027) — khớp xoá phông mới + hết "shot không máy" · RENDER LẠI: không thêm
 - Cú do dựng tự chèn không còn ghi độ nhoè riêng, mà theo mặc định mới của phim-my-thuat (0f26d40). Lượt 8 từng ghi cận 0,45, cao hơn mặc định mới; nay đã bỏ.
 - Sửa gốc lỗi T54 s40 mà Mac vá tạm: cú toàn cảnh thay cú đầu của người viết, nếu bị lớp soát bỏ thì trả lại đúng cú người viết. Bản vá "dùng máy gốc" của Mac vẫn giữ làm lưới an toàn.
