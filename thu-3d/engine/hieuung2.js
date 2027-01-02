@@ -456,11 +456,16 @@ export function daoTang(k, o) {
 
 // ===== chương 47b–48: giao lưu Thương Tùng phong =====
 // sen kiếm: từ chân o.nv nở ra n đoá sen trắng sữa bay lên phình to quanh người; o.ban [t0,t1]: sen xoay tít bắn mưa kiếm khí xanh về o.dich (điểm/ nv); o {nv, tu, n, ban, dich}
-export function senKiem(k, ctx, o) {
-  const N = o.n ?? 9; k.capNhat.push(t => { if (!trong(t, o)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const C = nv.root.getWorldPosition(V()); const d = t - (o.tu ?? 0); const ban = o.ban && t >= o.ban[0] && t <= o.ban[1]; const xoay = ban ? t * 6 : t * 0.8;
+export function senKiem(k, ctx, o) { // 03/01 phim-my-thuat: hoa sen thật (2 tầng × 8 cánh giọt nước trắng sữa, mép/ nhuỵ sáng) thay vòng đốm tròn mờ (tran-t24: "chấm trắng như bụi ống kính")
+  const N = o.n ?? 9; const canh = new THREE.Shape(); canh.moveTo(0, 0); canh.bezierCurveTo(0.34, 0.18, 0.3, 0.72, 0, 1); canh.bezierCurveTo(-0.3, 0.72, -0.34, 0.18, 0, 0);
+  const gC = new THREE.ShapeGeometry(canh, 10); { const P = gC.attributes.position; for (let q = 0; q < P.count; q++) { const y = P.getY(q), x = P.getX(q); P.setZ(q, 0.18 * y * y - 0.12 * x * x); } gC.computeVertexNormals(); } // cánh cong lòng thuyền
+  const mC = new THREE.MeshBasicMaterial({ color: 0xeef6ee, transparent: true, opacity: 0.5, side: THREE.DoubleSide, depthWrite: false }), mT = new THREE.MeshBasicMaterial({ color: 0xdff5e6, transparent: true, opacity: 0.55, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending });
+  const hoa = []; for (let j = 0; j < N; j++) { const g = new THREE.Group(); g.visible = false; k.scene.add(g); for (let t2 = 0; t2 < 2; t2++) for (let c = 0; c < 8; c++) { const m = new THREE.Mesh(gC, t2 ? mT : mC); const a = c / 8 * 6.283 + t2 * 0.39; const pv = new THREE.Group(); pv.rotation.y = a; g.add(pv); m.rotation.x = -(t2 ? 0.55 : 1.05); m.scale.setScalar(t2 ? 0.72 : 1); m.renderOrder = 6; pv.add(m); m.userData.mo = t2 ? 0.55 : 1.05; } hoa.push(g); }
+  k.capNhat.push(t => { const an = !trong(t, o); const nv = ctx.nv[o.nv]; for (const g of hoa) g.visible = false; if (an || !nv) return; const C = nv.root.getWorldPosition(V()); const d = t - (o.tu ?? 0); const ban = o.ban && t >= o.ban[0] && t <= o.ban[1]; const xoay = ban ? t * 6 : t * 0.8;
     const D = typeof o.dich === 'string' ? ctx.nv[o.dich]?.diem('nguc') : o.dich && V3(o.dich);
-    for (let j = 0; j < N; j++) { const mo = clamp((d - j * 0.12) / 0.6, 0, 1); if (mo <= 0) continue; const a = j / N * 6.283 + xoay; const P = C.clone().add(V(Math.cos(a) * (0.6 + mo * 1.2), 0.2 + mo * (1.0 + (j % 3) * 0.5), Math.sin(a) * (0.6 + mo * 1.2))); const R = 0.15 + mo * 0.45;
-      for (let q = 0; q < 8; q++) { const b = q / 8 * 6.283 + t; k.FX.emit(P.clone().add(V(Math.cos(b) * R, 0.05 * Math.sin(b * 2), Math.sin(b) * R)), 0.25 + R * 0.5, [1, 0.97, 0.92], 0.8); } k.FX.emit(P, R * 2.0, [0.95, 1, 0.95], 0.5);
+    for (let j = 0; j < N; j++) { const mo = clamp((d - j * 0.12) / 0.6, 0, 1); if (mo <= 0) continue; const a = j / N * 6.283 + xoay; const P = C.clone().add(V(Math.cos(a) * (0.6 + mo * 1.2), 0.2 + mo * (1.0 + (j % 3) * 0.5), Math.sin(a) * (0.6 + mo * 1.2))); const R = 0.1 + mo * 0.24;
+      const g = hoa[j]; g.visible = true; g.position.copy(P); g.scale.setScalar(R * 1.15); g.rotation.set(0.25 * Math.sin(t + j), t * (ban ? 3 : 0.6) + j, 0.25 * Math.cos(t * 0.8 + j)); for (const pv of g.children) { const m = pv.children[0]; m.rotation.x = -m.userData.mo * (0.35 + 0.65 * mo); }
+      k.FX.emit(P, R * 0.35, [1, 0.95, 0.8], 0.5); // nhuỵ sáng nhỏ
       if (ban && D) for (let q = 0; q < 4; q++) { const ph = (t * 2.4 + hash(q, j)) % 1; const p = P.clone().lerp(D.clone().add(V((hash(q, j + 3) - 0.5) * 1.6, (hash(q, j + 4) - 0.5) * 1.2, (hash(q, j + 5) - 0.5) * 1.6)), ph); k.FX.emit(p, 0.2, [0.4, 1, 0.6], 0.95); k.FX.emit(p.clone().lerp(P, 0.05), 0.12, [0.6, 1, 0.75], 0.7); } } });
 }
 // thuỷ mạc: giọt nước từ bốn phương tụ về thành màn nước cầu vồng trước o.nv (hướng về o.huong [dx,dz]); o.hut [t0,t1]: kiếm khí chìm vào như mưa rơi hồ; o.phan [t0,t1]: bắn ngược mưa kiếm khí về o.dich
