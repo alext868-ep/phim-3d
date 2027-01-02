@@ -189,7 +189,7 @@ export const HD = {
     const pts = a.duong; let i = 0; while (i < pts.length - 2 && u > pts[i + 1][0]) i++;
     const [t0, ...p0] = pts[i], [t1, ...p1] = pts[i + 1]; const x = clamp((u - t0) / (t1 - t0));
     const pos = V3(p0).lerp(V3(p1), x); const dir = V3(p1).sub(V3(p0)); const p = coBan(a);
-    p.pos = pos; p.heading = Math.atan2(dir.x, dir.z) + deg(a.lech ?? 60);
+    p.pos = pos; p.heading = a.huong != null ? deg(a.huong) : Math.atan2(dir.x, dir.z) + deg(a.lech ?? 60); // a.huong: nhảy/ bay quãng ngắn mà giữ nguyên hướng mặt (T46 s25 quay gần một vòng)
     p.footL = V(0.13, F, 0.12); p.footR = V(-0.12, F, -0.14); p.drop = 0.06; p.handL = V(0.15, 0.84, -0.12); p.elbowL = V(0.3, -0.35, -1); p.handR = V(-0.07, 1.0, 0.27); p.fingR = 'sword'; p.elbowR = V(-0.5, -0.8, 0);
     const vn = Math.hypot(dir.x, dir.z), toc = vn / Math.max(0.05, t1 - t0), suc = 2.2 * clamp(toc / 2.5); /* gió theo tốc độ NGANG: đứng yên / chỉ bay lên thì tóc rủ, không dựng ngược */ p.wind = vn > 1e-3 ? V(-dir.x / vn * suc, 0.2 * suc, -dir.z / vn * suc) : V(0, 0, 0);
     for (const [key, v] of Object.entries(a.p || {})) p[key] = (Array.isArray(v) && /^(hand|foot|elbow|knee)/.test(key)) ? V(...v) : v; // a.p: đè tay/đầu khi đang bay
