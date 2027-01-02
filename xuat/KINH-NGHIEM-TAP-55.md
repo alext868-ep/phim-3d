@@ -36,3 +36,10 @@ K8 chi sát máy (7a60db6: cẳng tay < 0.45 m → lùi máy), K15 hàn khí ≤
 | K8/ K15 | Xác nhận trên T56 (engine đã sửa) | — | |
 
 ## phim-my-thuat — K17 (03/01): ĐÃ SỬA tầng chung cho tập kế — quần chúng cùng mẫu tự khác cao/ đầu/ tóc/ da/ nét mặt nền (áo giữ đồng phục), ảnh `xuat/anh-thu/K17-quan-chung-khac-T54.jpg`. Còn thiếu: mặt gốc vẫn cùng mẫu → Mac làm 2–3 biến thể mặt cho mỗi phái đông người (Huyền Đạo, Võ Phong, Phiêu Miểu).
+
+
+## Bổ sung: T55 nháp lượt 2 (15:43Z) — phim-review 23:00
+- **K15 + K18 ĐẠT**: cảnh hoá băng (2:10–3:00) nay ngả lam, đọc được người/ tượng băng; đếm 4 khung/ s cả tập chỉ **1 khung** độ sáng TB > 200 (trước: ~10 s trắng toàn phần).
+- K6 giữ đạt (5 s đầu 118/255).
+- Kết tập bằng thẻ **"Tập sau: Tế kiếm"** (4 s cuối) — chưa thấy khung ghi công trong 4 s cuối → K16 vẫn mở (ghi công có thể trước thẻ; Mac/ phim-dung-phim xác nhận).
+- Mới: cận quá chặt **chỉ thấy tóc + lông mày** (2:50) → thêm vào K8/ bố cục: cận mặt luôn giữ mắt ở 1/3 trên, không cắt ngang mắt.
