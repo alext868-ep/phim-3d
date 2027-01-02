@@ -393,3 +393,4 @@ Tự chạy cho mọi nhân vật chính khi shot có thoại (không cần sử
 - Âm: sfx `gam-rong` (gằn trầm, vang núi), `linh-ngan` (linh khí ngân mềm, không 'ting').
 
 - `man-sang` (vòm màn sáng, hieuung2.js) 03/01: vân lục giác + mây chỉ còn 30% ở chỗ nhìn thẳng (mép vẫn rực theo fresnel), đoạn vòm cách máy < 1–4 m mờ dần → nhìn xuyên vòm người phía sau không còn thành bóng trắng (T53 5:31–5:41). Ảnh `xuat/anh-thu/man-sang-xuyen-T53.jpg`.
+- **Máy ra khỏi khối** (phim-canh-danh lượt 17, shot.html `raKhoi`): mọi mốc máy nằm trong khối lớn (bia, tường, đá) → tiến theo hướng nhìn ra ngoài (≤ 8 m), không được thì nâng lên. Tắt `"ra_khoi": false`. Chống cương thi: đếm giữ tay đặt lại khi tay rời neo > 15 cm.

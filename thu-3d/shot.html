@@ -328,6 +328,9 @@ const nguoiChe = (c) => { // người khác (không phải chủ thể) gần m�
     if (rayNg.intersectObjects(L, false).length) return 1.5; }
   return 0; };
 let _meshNguoi = null; const rayNg = new THREE.Raycaster();
+const raKhoi = () => { const cam = k.camera; if (S.ra_khoi === false || !trongKhoi(cam.position)) return; cam.updateMatrixWorld(true); const f = V(0, 0, -1).applyQuaternion(cam.quaternion); const P0 = cam.position.clone();
+  for (let d = 0.3; d <= 8; d += 0.3) { cam.position.copy(P0).addScaledVector(f, d); if (!trongKhoi(cam.position)) { cam.updateMatrixWorld(true); return; } }
+  for (let h = 0.5; h <= 10; h += 0.5) { cam.position.copy(P0).add(V(0, h, 0)); if (!trongKhoi(cam.position)) { cam.updateMatrixWorld(true); return; } } cam.position.copy(P0); };
 const xauMay = c => (thongDen(c) < 0.98 ? 1 : 0) + (trongKhoi(k.camera.position) ? 2 : 0) + nguoiChe(c);
 const neVach = (i, t) => {
   const c = (S.may || [])[i]; if (!c || !c.kieu || c.kieu === 'duong' || c.xuyen_vach) return; const cam = k.camera;
@@ -405,6 +408,7 @@ window.renderFrame = (frame) => {
   }
   const cam = datMay(k.camera, S.may || [{ t: 0, vi: [0, 1.6, 6], nhin: [0, 1, 0] }], t, ctx, DAI);
   neVach(cam, t); // mốc kieu: đổi bên/ kéo gần giữ cỡ khung (Mac)
+  raKhoi(); // mọi mốc (kể cả toạ độ tay): máy nằm trong khối lớn → tiến theo hướng nhìn ra khỏi khối, không được thì nâng lên (phim-canh-danh)
   const cut = cam !== lastShot; lastShot = cam;
   if (S.cuu_khung !== false && !(S.may?.[cam]?.cuu === false)) { if (!NV_MESH.size) for (const nv of Object.values(NV)) nv.vrm.scene.traverse(m => { if (m.isMesh) NV_MESH.add(m); });
     const ct0 = k.camera.userData.chuThe || chuThe(k.camera, NV, defs, LINES, tt)?.id; if (ct0) { const sk = cuuKhung(k.camera, k, ctx, ct0); if (sk && !window._daCuu?.[cam + sk]) { (window._daCuu ||= {})[cam + sk] = 1; console.warn('KIEM ' + S.ma + ': máy mốc ' + cam + ' ' + (sk.includes('chan') ? 'bị vật chắn → tiến qua ' : '') + (sk.includes('dau') ? 'cắt đầu → ngóc máy' : '') + ' (' + ct0 + ', t=' + tt.toFixed(1) + ')'); } } }

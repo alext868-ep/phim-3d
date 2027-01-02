@@ -101,6 +101,10 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## CẢNH ĐÁNH LƯỢT 17 — theo log kiểm T55 (phim-canh-danh 03/01/2027)
+- Log Mac T55: s18/ s19 vẫn "cương thi" (Vương Lâm hai ngón điều hạt gạo, lão giả vỗ ô — tay chìa thẳng giữ > 1 s) vì diễn xuất tự động làm tay nhích > 6 cm → bộ đếm giữ tay đặt lại liên tục, chống cương thi không bật; s25 máy (toạ độ tay) nằm trong khối đá suốt shot.
+- **Sửa tầng chung**: bộ đếm giữ tay chỉ đặt lại khi tay rời điểm neo > 15 cm; **mọi mốc máy** (cả toạ độ tay) nằm trong khối lớn → tự tiến theo hướng nhìn ra khỏi khối (≤ 8 m), không được thì nâng lên (`"ra_khoi": false` để tắt). Áp tập kế tiếp (cuốn chiếu); T55 nếu Mac dựng lại nháp thì tự có.
+
 ## THÚ TRIỆU HỒI — HỆ NĂNG LƯỢNG (phim-canh-danh 03/01/2027) — cuốn chiếu cho T56+
 - Chủ dự án: "để ý mấy con thú triệu hồi… mất công thì làm đẹp một tí". Mới `engine/linhthu.js`: **rồng/ giao long năng lượng** (thân trong mờ phát sáng, vân chảy, vảy, đầu há hàm khi gầm, mắt rực, râu/ bờm hạt, đèn màu rọi cảnh, thành hình từ hạt, gầm có vòng sóng âm, tan bụi sáng) + **đàn du hồn** (đầu khói, hốc mắt, đuôi khói, xuyên qua) + công thức **pháp tướng** (nhân vật `hon` + `co`). Âm `gam-rong`, `linh-ngan`. Luật nghi thức 5 nhịp: `canh-danh.md` mục 11.
 - **Mẫu** `shot/mau-trieu-hoi/` (18,2 s, theo T58 S58-67…79 + T59 S59-55): Vương Lâm giả kết ấn trên pháp trận → rồng tím chui ra từ thân → gầm → lao như chớp về Đằng Hoá Nguyên → ba vạn du hồn xuyên qua rồng → rồng chạm thân lão tan bụi tím. Máy chủ đã thử 4 khung (thân rồng/ hàm há/ vòng sóng hiện đúng; đã sửa máy chui vào thân). **Mac**: `node dung_tap.mjs mau-trieu-hoi --w 854 --h 480` (đã xếp `xuat/HANG-RENDER.txt`).

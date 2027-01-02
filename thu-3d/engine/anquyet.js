@@ -108,10 +108,10 @@ export function chongCuongThi(p, d, S, giu) { // giu: giây tư thế tay hiện
     const wr = p['wrist' + s] || [0, 0, 0]; p['wrist' + s] = [wr[0], wr[1], wr[2] * (1 - 0.5 * r)]; // cổ tay bớt bẻ
     (p._chongCT ||= []).push(s); }
 }
-// thời gian tư thế tay đã giữ: tính lại mỗi khi đích tay đổi > 6 cm
+// thời gian tư thế tay đã giữ: tính lại khi đích tay rời điểm neo > 15 cm (cử chỉ nhỏ của diễn xuất tự động không phá đếm — T55 s18/s19)
 export function theoDoiGiu(nv, p, t) {
   const g = nv._giuTay ||= { R: { h: null, t0: t }, L: { h: null, t0: t } }; const out = {};
-  for (const s of ['R', 'L']) { const h = p['hand' + s]; const x = g[s]; if (!h?.isVector3 || !x.h || h.distanceTo(x.h) > 0.06 || t < x.t0) { x.h = h?.isVector3 ? h.clone() : null; x.t0 = t; } out[s] = t - x.t0; }
+  for (const s of ['R', 'L']) { const h = p['hand' + s]; const x = g[s]; if (!h?.isVector3 || !x.h || h.distanceTo(x.h) > 0.15 || t < x.t0) { x.h = h?.isVector3 ? h.clone() : null; x.t0 = t; } out[s] = t - x.t0; }
   return Math.max(out.R, out.L);
 }
 const NAM_NGA = new Set(['nam', 'nam-ngat', 'nga', 'bi-day', 'ngoi-bet', 'roi', 'quy']);
