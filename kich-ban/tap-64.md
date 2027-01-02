@@ -89,11 +89,13 @@ Nhóm bay **phải → trái** (về truyền tống trận bên trái); du hồ
 
 ## ĐOẠN D — LÊN ĐƯỜNG
 
-#### S64-17 · 4.0s · CẬN DSH · MÁY: YÊN
-- DSH (già nhất, giục): "Mau — tới **truyền tống trận**!"
+#### S64-17 · 6.0s · CẬN DSH · MÁY: YÊN
+- Diễn: Dương sư huynh (già nhất nhóm) vẫn còn sợ, **đảo mắt nhìn quanh** một lượt rồi vội giục.
+- DSH: "Sư muội! Lũ sinh vật này không biết vì sao không đánh chúng ta — nhưng nơi này **không thể ở lâu**. Mau tới **truyền tống trận**, rời khỏi đây!"
 
 #### S64-18 · 5.0s · CẬN CTH · MÁY: YÊN
-- CTH (nói với VL-ML): "Tu vi ngươi **thấp nhất** — phải theo sát. Bị mấy thứ đó nhào vào là **hồn bay phách lạc** đấy."
+- Diễn: Chu Tử Hồng **rùng mình**, vội gật đầu, quay sang VL-ML.
+- CTH: "Tu vi ngươi **thấp nhất** — phải theo sát. Bị mấy thứ đó nhào vào là **hồn bay phách lạc** đấy."
 
 #### S64-19 · 4.0s · CẬN LDAO · MÁY: YÊN + VA
 - LDAO (sốt ruột): "**Nói nhiều làm gì!** Không đi thì ta đi trước!"
@@ -118,7 +120,7 @@ Nhóm bay **phải → trái** (về truyền tống trận bên trái); du hồ
 - Diễn: vừa bay, ba người uống **đan bổ linh lực**; Chu Tử Hồng chìa cho VL-ML một viên.
 
 #### S64-24 · 6.0s · CẬN viên đan + hình nhớ · MÁY: đẩy vào 6%
-- Hình nhớ: Thiên Nghịch châu ngâm trong nước → nước thành **linh dịch** sáng (Tập 24/26); hồ lô linh dịch.
+- Hình nhớ: Thiên Nghịch châu ngâm trong nước → nước thành **linh dịch** sáng (Tập 8/11); hồ lô linh dịch.
 - DẪN: "Nhìn viên đan — Vương Lâm nhớ tới **Thiên Nghịch châu**: ngâm vào nước sẽ thành **linh dịch**, thứ hồi phục tốt nhất."
 
 #### S64-25 · 5.0s · CẬN VL-ML · MÁY: YÊN
@@ -143,7 +145,7 @@ Nhóm bay **phải → trái** (về truyền tống trận bên trái); du hồ
 
 #### S64-29 · 6.0s · TOÀN minh hoạ · MÁY: YÊN
 - Hình minh hoạ: bản đồ vực ngoại — **bốn đốm sáng trắng** (bốn truyền tống trận lớn); nhóm bay về đốm **gần nhất**.
-- DẪN: "Cả vực ngoại chiến trường có **bốn truyền tống trận lớn**. Nhóm người bay về cái gần nhất."
+- DẪN: "Cả vực ngoại chiến trường có **bốn truyền tống trận lớn**. Nhóm người bay về cái gần nhất. Với Vương Lâm — đi trận nào **cũng như nhau**."
 
 #### S64-30 · 6.0s · CẬN ngọc phù · MÁY: YÊN
 - Diễn: trước ngực Chu Tử Hồng — **ngọc phù tư cách** đỏ cam của Hoả Phần quốc khẽ sáng.
@@ -156,9 +158,9 @@ Nhóm bay **phải → trái** (về truyền tống trận bên trái); du hồ
 - Hình nhớ: Hứa Hạo cười "Cút" — Cát Dương "Ta chưa nói tha ngươi" (Tập 62 S62-39/S62-43).
 - DẪN: "Tốt nhất — là tìm được **Hứa Hạo và Cát Dương**. Vương Lâm đã xếp họ vào loại **phải chết** — không phải báo thù cho Mã Lương, mà vì **họ biết Mã Lương thật đã chết**. Không thể để **hậu hoạ**."
 
-#### S64-33 · 6.0s · TOÀN · MÁY: YÊN
+#### S64-33 · 8.0s · TOÀN · MÁY: YÊN
 - Diễn: VL-ML bay; từ người cậu một gợn thần thức mảnh toả đi xa; ở ba phía chân trời, **ba khối thần thức** (ba thôn hồn) khẽ **đáp lại**; rồi từng đàn du hồn khắp nơi đổi hướng như đi tìm.
-- DẪN: "Dọc đường — Vương Lâm dựa vào trí nhớ Mã Lương (biết mặt hai kẻ ấy), **liên lạc với ba "hàng xóm"**, nhờ tìm. Toàn bộ du hồn trong vực ngoại — thành **tai mắt** của cậu."
+- DẪN: "Dọc đường — Vương Lâm dựa vào trí nhớ Mã Lương (biết mặt hai kẻ ấy), **liên lạc với ba hàng xóm**, nhờ tìm. Toàn bộ du hồn trong vực ngoại — thành **tai mắt** của cậu. Có tin — hàng xóm sẽ báo ngay. Tới cuối mà vẫn không có tin — thì có lẽ hai kẻ ấy **đã chết**."
 
 ## ĐOẠN H — DU HỒN NÉ
 
@@ -208,7 +210,7 @@ Nhóm bay **phải → trái** (về truyền tống trận bên trái); du hồ
 - TH1 (giọng trầm, trong thần thức): "Hai kẻ ngươi tìm — **đã chết**. Túi của chúng — đang mang tới."
 
 #### S64-45 · 5.0s · TOÀN · MÁY: YÊN + VA — KHỐI (CHẬM 0.6–4.0s)
-- Diễn: **một du hồn hư ảo hai sừng** (DHBD) bay tới, **dừng trước mặt** nhóm; ba người Chiến Thần điện **cứng người**.
+- Diễn: **một du hồn hư ảo hai sừng** (DHBD) từ xa bay nhanh tới; ba người Chiến Thần điện lúc đầu không để ý — thấy nó càng lúc càng gần thì **bất giác nhìn về phía VL-ML**; nó **dừng trước mặt** nhóm.
 
 #### S64-46 · 4.0s · CẬN tay · MÁY: YÊN + VA
 - Diễn: nó vung tay — **ba túi trữ vật** bay vào tay VL-ML; rồi nó **quay đi** ngay.
@@ -217,11 +219,11 @@ Nhóm bay **phải → trái** (về truyền tống trận bên trái); du hồ
 - VL-ML (quát): "**Dừng lại!**"
 
 #### S64-48 · 4.0s · TOÀN DHBD · MÁY: YÊN
-- Diễn: du hồn **run rẩy**, chậm chạp quay lại.
+- Diễn: du hồn **run rẩy**, chậm chạp quay lại; VL-ML **không thèm nhìn** ba người, nhẹ nhàng bay tới **trước mặt** nó.
 
 #### S64-49 · 8.0s · CẬN DHBD · MÁY: đẩy vào 10% — ĐIỂM NHẤN
 - Diễn: (cận) thân nó **đục nhiều lớp**; bên trong thấp thoáng **nhiều gương mặt mờ** chưa tan, như vết khắc sâu.
-- DẪN: "Vương Lâm đã nuốt **cả vạn** du hồn, không đếm nổi — nên nhìn ra con này **khác thường**. Du hồn vốn là một dạng sống như thần thức tích tụ — có trí tuệ, nhưng bản năng là **nuốt mọi thứ**. Con này thân **hỗn tạp** — nhiều hồn nó nuốt **chưa tiêu hoá**, để lại vết sâu. Tích tới mức nào đó — thể chất nó sẽ **đổi hẳn**."
+- DẪN: "Du hồn Vương Lâm đã nuốt — không một vạn thì cũng **tám nghìn**, chưa từng đếm — nên nhìn ra con này **khác thường**. Du hồn vốn là một dạng sống như thần thức tích tụ — có trí tuệ, nhưng bản năng là **nuốt mọi thứ**. Con này thân **hỗn tạp** — nhiều hồn nó nuốt **chưa tiêu hoá**, để lại vết sâu. Tích tới mức nào đó — thể chất nó sẽ **đổi hẳn**."
 - CHÚ THÍCH: "**Du hồn biến dị**".
 
 #### S64-50 · 6.0s · CẬN VL-ML + hình nhớ · MÁY: YÊN
@@ -229,7 +231,7 @@ Nhóm bay **phải → trái** (về truyền tống trận bên trái); du hồ
 - DẪN: "Cậu thấy ở nó — một cảm giác giống lần nhìn **nguyên anh Tư Đồ Nam** trong mộng cảnh. Hai bên có **điểm chung**."
 
 #### S64-51 · 3.0s · CẬN LDAO · MÁY: YÊN
-- Diễn: Lâm Đào đứng bên phải, mặt tái, mắt vẫn **lấp loé** liếc VL-ML.
+- Diễn: Lâm Đào đứng bên phải, lặng lẽ liếc VL-ML.
 
 #### S64-52 · 3.0s · CẬN tay VL-ML · MÁY: YÊN + VA — ĐIỂM NHẤN
 - Diễn: tay phải VL-ML **giơ lên** — chỉ thẳng Lâm Đào.
@@ -259,10 +261,11 @@ Nhóm bay **phải → trái** (về truyền tống trận bên trái); du hồ
 - ÂT: ù trầm → đen. Chữ: "Tập sau: **Ma đầu**".
 
 ---
-**Tổng ≈ 285 s hình + khoảng thở giọng → ~6'30"** (60 shot; máy chủ giãn shot theo giọng). Máy chuyển động: S64-03, 04, 22, 24, 27, 32, 40, 41, 49, 53 → **50/60 shot máy yên**.
+**Tổng ≈ 289 s hình + khoảng thở giọng → ~6'30"** (60 shot; máy chủ giãn shot theo giọng). Máy chuyển động: S64-03, 04, 22, 24, 27, 32, 40, 41, 49, 53 → **50/60 shot máy yên**.
 **Khối đặc sắc:** S64-03…07 (**Chu Tử Hồng tuyệt vọng — ký ức Mã Lương nhát như chuột, tiểu sư muội, viên đan**), S64-08…16 (**"Mã Lương, chạy mau!" — vạt áo dính máu — "Cút!" — du hồn tán**), S64-17…22 (lên đường — Lâm Đào — vì sao cứu), S64-23…26 (**viên đan — Thiên Nghịch châu còn, phi kiếm hoà vào linh hồn**), S64-27…28 (du hồn đáng sợ hơn sụp đổ), S64-29…33 (**bốn truyền tống trận — ngọc phù — về Hoả Phần quốc — Hứa Hạo, Cát Dương phải chết — thôn hồn làm tai mắt**), S64-34…40 (**du hồn né — con nhào vào Chu Tử Hồng thét chạy — Lâm Đào mắt lấp loé**), S64-41…43 (**truyền tống trận — quầng sáng trắng, xác khô lơ lửng — còn hai ngày**), S64-44…60 (**du hồn biến dị mang ba túi — giống nguyên anh TDN — "Đi giết hắn!"**).
 **Nhân vật cần:** VL-ML (**vạt áo dính máu khô**), CTH, **DSH (mới)**, **LDAO (mới)**, DH, **DHBD (mới)**, TH1–3 (giọng), NGU, hình nhớ: ML cũ, tiểu sư muội (mặt trái xoan, mắt phượng), Hứa Hạo, Cát Dương, DHN, nguyên anh TDN. **Bối cảnh:** B88, **B90 mới** (đài truyền tống lớn + quầng sáng trắng úp như bát + vòng xác khô lơ lửng). **Đạo cụ:** viên đan bổ linh lực, **ngọc phù tư cách Hoả Phần quốc** (đỏ cam), ba túi trữ vật. **Hiệu ứng mới:** du hồn khựng lại/ né/ thét bỏ chạy, quầng sáng trắng truyền tống, thân du hồn biến dị đục nhiều lớp mặt người.
 
 ## Rà soát trung thành nguyên tác (03/01/2027, phiên kịch bản — nguồn `truyen/tom-tat-chuong-122-127.md` chương 122 = bản dịch Việt chương 105, hai trang khớp từng chữ)
 - Đủ theo thứ tự: mười người Chiến Thần điện trừ Mã Lương bỏ đi riêng bốn ngày trước, sau ba ngày còn ba; Chu Tử Hồng ngoái nhìn sinh vật đuổi gần, tuyệt vọng nhắm mắt, nghĩ Mã Lương (nhát như chuột, sợ chết, mặt dày, mắng chẳng để tâm; tiểu sư muội bị quấn không chịu nổi nên đưa hắn vào vực ngoại; nàng thương hại nhiều lần cứu; mấy hôm trước hắn tặng viên đan giữ nhan sắc, không biết thật giả); sư huynh hốt hoảng "Mã Lương, chạy mau!"; mở mắt thấy thanh niên mày thanh mắt tú, khí lạnh ẩn, vạt áo trước ngực dính máu bay tới; Dương chán nản "Mã sư đệ, lần này khó thoát kiếp"; VL liếc không nói; hơn mười du hồn khựng lại do dự; VL hừ khẽ, sóng thần thức "Cút!", du hồn tán sạch; Chu Tử Hồng ngẩn, nghĩ buồn cười chẳng lẽ sợ Mã Lương rồi tự phủ nhận; hai người không hiểu; thở phào; Dương già nhất giục tới truyền tống trận; Chu Tử Hồng dặn ML tu vi thấp nhất phải theo sát, bị nhào vào là hồn bay phách lạc; người kia sốt ruột "nói nhiều làm gì, không đi thì ta đi trước" lao đi — qua trí nhớ ML biết là Lâm Đào; Dương theo; Chu Tử Hồng khẽ "Cẩn thận đấy!" rồi bay; VL chưa kịp nói, ung dung theo; lý do cứu: tính toán riêng + ký ức ML cảm kích Chu Tử Hồng, chiếm thân thì làm giúp một việc; dọc đường uống đan bổ linh lực, nàng đưa VL một viên; VL nhớ Thiên Nghịch châu ngâm nước thành linh dịch hồi phục tốt nhất; tiếc hồ lô linh dịch và bảo vật bị DHN bóp nát; cảm hạt châu còn, phi kiếm huyết luyện như hoà vào linh hồn; chưa tra, ra khỏi vực ngoại tìm chỗ bế quan; vực ngoại sụp chậm lại nhưng vô ích — du hồn đáng sợ hơn sụp đổ (sụp chỉ tan biến; bị nuốt thì thấy hồn mình bị nuốt, kêu thảm, thành thây khô; ai cũng chọn chết vì sụp); bốn truyền tống trận lớn, bay tới cái gần nhất; chỉ nhận người có ngọc phù tư cách (ai vào cũng được phát: chắn gió + tín vật); VL không có tín vật Triệu quốc, ở thân ML → chọn về Hoả Phần quốc; cứu ba người còn để kiếm ngọc phù; tốt nhất tìm được Hứa Hạo và Cát Dương, xếp vào loại phải chết, không phải báo thù cho ML mà vì họ biết ML thật đã chết, không để hậu hoạ; dựa trí nhớ ML liên lạc ba hàng xóm nhờ tìm; du hồn thành tai mắt; ba người khó hiểu vì sinh vật thấy họ đều né; có con lao tới rồi quay đi; về sau chỉ chậm lại chờ nhóm qua rồi tăng tốc; một con nhào thẳng vào Chu Tử Hồng, sắp chạm như thấy thứ khủng khiếp, thét chói tai bỏ chạy; ba người ghép lại biết đáp án ở VL; Chu Tử Hồng trợn mắt muốn hỏi không dám; hai người kia làm như không thấy vì không dám, sợ đắc tội bỏ mạng; Lâm Đào quay lưng VL, mắt lấp loé có chủ ý riêng rồi bình thường; gần tới, tu sĩ tụ đông; VL dò: nhiều người đã vào trận chờ mở; quầng sáng trắng phủ trận; ngoài lơ lửng nhiều xác khô như muốn lao vào; du hồn chui ra vào các xác; trận mở theo giờ — còn hai ngày; người trong trận căng thẳng, gió thổi là hoảng; dần thấy du hồn không dám chạm quầng sáng, thở phào; đang bay mặt VL đổi: hàng xóm báo hai người cần tìm đã chết, túi đang mang tới; du hồn hư ảo hai sừng bay tới, vung tay, ba túi bay vào tay VL, quay đi; VL quát "Dừng lại!", nó run rẩy quay lại; VL (nuốt cả vạn) nhìn ra nó khác thường: du hồn là dạng sống như thần thức tích tụ, có trí tuệ nhưng bản năng nuốt; con này thân hỗn tạp, nhiều hồn chưa tiêu hoá để vết sâu, tích tới mức nào đó thể chất đổi hẳn; cảm giác giống lần nhìn nguyên anh TDN, có điểm chung; tay phải chỉ Lâm Đào: "Đi giết hắn!".
 - "Đồng sư muội" (bản Việt) ≈ **Từ Tư** (Việt 109–110) → phim gọi "tiểu sư muội" ở tập này (ghi ở `DOI-CHIEU/chuong-122.md`). Lời báo của thôn hồn (S64-44) là lời hoá thành thoại cho ý "hàng xóm báo đã thấy hai người — đã chết — túi đang mang tới" của truyện. S64-51…59 là nhịp phản ứng kết tập, không thêm sự kiện (việc du hồn có giết Lâm Đào không — để Tập 65 theo chương 123).
+- Rà lại với bản Việt (03/01/2027): đọc lại truyenhoan chương 105 — mạch, thứ tự, thoại khớp. Sửa: S64-17 lời Dương sư huynh đủ ý bản Việt ("không biết vì sao không đánh chúng ta — nơi này không thể ở lâu — tới truyền tống trận") + Dương đảo mắt nhìn quanh, S64-18 Chu Tử Hồng rùng mình gật đầu (4,0 → 6,0 s); S64-29 thêm "đi trận nào cũng như nhau"; S64-33 thêm "có tin hàng xóm báo ngay, tới cuối không tin thì có lẽ hai kẻ đã chết", bỏ ngoặc kép lồng (6,0 → 8,0 s); S64-45 ba người không để ý rồi bất giác nhìn VL (bỏ "cứng người" tự thêm); S64-48 VL không thèm nhìn ba người, bay tới trước du hồn; S64-49 "không một vạn thì cũng tám nghìn"; S64-51 bỏ "mặt tái" (bản Việt: Lâm Đào tái mặt sau lệnh giết — Tập 65); S64-24 sửa tham chiếu sai "Tập 24/26" → Tập 8/11 (nước ngâm châu, linh dịch). Không thêm/bớt shot (60).
