@@ -1,0 +1,4 @@
+Đọc và làm theo .claude/skills/phim-3d/SKILL.md (luật 0 KHÔNG render). TIẾP TỤC việc hoạ sĩ bối cảnh/ kiến trúc (phiên phim-kien-truc) theo phien/kien-truc-2027-01-02.txt, làm liên tục, không hỏi.
+- ĐẦU LƯỢT: git pull; đọc xuat/BACKLOG-CAI-TIEN.md, nhận mục bối cảnh/ kiến trúc; làm tiếp tông môn/ đại điện/ thành trì/ địa danh còn thô theo thứ tự tập; nâng thư viện kiến trúc; ghi RENDER LẠI vào TIEN-DO.
+- Đích chất lượng: 6–7/10 so với phim gốc Tencent (khí phái, quy mô, chi tiết).
+Báo cáo ngắn khi hết lượt: đã dựng/ nâng gì.
