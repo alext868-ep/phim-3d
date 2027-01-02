@@ -148,3 +148,99 @@ s50: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
 s50: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
 s50: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
 s50: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s51: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s51: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s51: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s51: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s51: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s52: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s52: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s52: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s52: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s52: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s53: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s53: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s53: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s53: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s54: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s54: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s54: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s54: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s55: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s55: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s55: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s55: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s55: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
+s57: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s57: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s57: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s57: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s56: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s56: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s56: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s56: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s56: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s58: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s58: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s58: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s58: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s58: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s60: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s60: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s60: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s60: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
+s59: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s59: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s59: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s59: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s59: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s62: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s62: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s62: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s62: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s61: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s61: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s61: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s61: tay nv che mặt t=4.1 → engine hạ tay (sửa shot cho gọn)
+s61: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
+s61: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s64: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s64: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s64: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s64: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s63: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s63: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s63: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s63: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s63: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s66: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s66: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s66: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s66: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s65: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s65: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s65: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s65: người đang nói (vl) mất đầu khỏi khung t=3.0
+s65: người đang nói (vl) mất đầu khỏi khung t=3.5
+s65: người đang nói (vl) mất đầu khỏi khung t=4.0
+s65: người đang nói (vl) mất đầu khỏi khung t=4.5
+s65: người đang nói (vl) mất đầu khỏi khung t=5.0
+s65: người đang nói (vl) mất đầu khỏi khung t=5.5
+s67: qn lọt vào đồ vật → đẩy ra 0.08m
+s67: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s67: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s67: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s67: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s69: qn lọt vào đồ vật → đẩy ra 0.08m
+s69: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s69: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s69: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s69: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s69: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s71: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s71: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s71: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s70: qn lọt vào đồ vật → đẩy ra 0.08m
+s70: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s70: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s70: đèn quá mạnh ở mặt → đã hạ đèn còn 27%

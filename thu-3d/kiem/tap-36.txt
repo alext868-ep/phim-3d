@@ -72,3 +72,5 @@ s20: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
 s20: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
 s20: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
 s22b: tc lọt vào đồ vật → đẩy ra 0.21m
+s27: lln chìm 0.63m → bù; t1 chìm 0.63m → bù
+s30: vl lọt vào đồ vật → đẩy ra 0.58m

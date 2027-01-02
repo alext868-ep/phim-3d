@@ -243,10 +243,11 @@ export function suong(k, o) { const P = V3(o.vi); k.capNhat.push(t => { const d 
 
 // ---------- khối hành động ----------
 // bụi đá nổ tung tại o.vi lúc o.tu (đáp đất, móng cào, va chạm): vòng bụi toả + mảnh đá văng
-export function buiNo(k, o) { const C = V3(o.vi), s = o.co || 1, mau = o.mau || [0.62, 0.56, 0.5];
+export function buiNo(k, o) { const C = V3(o.vi), s = o.co || 1, toi = /dem/.test(k.gio || '') ? 0.45 : 1, mau = (o.mau || [0.5, 0.45, 0.39]).map(x => x * toi);
+  // Mac 02/01/2027: cuộn bụi có khối (hạt to nhỏ, sáng tối khác nhau, nâng khỏi đất theo cỡ) — cũ: 110 hạt chồng nhau thành mảng be phẳng, bị mặt đất cắt ngang
   k.capNhat.push(t => { const d = t - o.tu; if (d < 0 || d > 2.5) return;
-    for (let i = 0; i < 110; i++) { const a = hash(i, 1) * 6.283, sp = (1.2 + hash(i, 2) * 2.6) * s, life = 0.9 + hash(i, 3) * 1.4; if (d > life) continue;
-      const r = sp * (1 - Math.exp(-d * 3)) / 3; k.DUST.emit(V(C.x + Math.cos(a) * r, C.y + 0.08 + hash(i, 4) * 0.5 * s * (1 - Math.exp(-d * 2)), C.z + Math.sin(a) * r), (0.25 + d * 0.6) * s, mau, 0.55 * (1 - d / life)); }
+    for (let i = 0; i < 74; i++) { const a = hash(i, 1) * 6.283, sp = (0.9 + hash(i, 2) * 3.2) * s, life = 0.9 + hash(i, 3) * 1.4; if (d > life) continue; const u = d / life, c = (0.18 + hash(i, 6) * 0.3 + d * (0.3 + hash(i, 7) * 0.35)) * s, v = 0.62 + hash(i, 8) * 0.62;
+      const r = sp * (1 - Math.exp(-d * 3)) / 3, cao = hash(i, 4) * 0.95 * s * (1 - Math.exp(-d * 1.8)); k.DUST.emit(V(C.x + Math.cos(a) * r, C.y + 0.05 + c * 0.32 + cao, C.z + Math.sin(a) * r), c, mau.map(x => x * v * (1 + 0.25 * hash(i, 4))), 0.26 * (1 - u) * Math.min(1, d * 9)); }
     for (let i = 0; i < 24; i++) { const a = hash(i, 5) * 6.283, v = (2 + hash(i, 6) * 3) * s; const p = V(C.x + Math.cos(a) * v * d, C.y + 0.1 + v * 0.9 * d - 4.9 * d * d, C.z + Math.sin(a) * v * d); if (p.y < C.y - 0.05) continue; k.DUST.emit(p, 0.05 * s, [0.35, 0.32, 0.3], 0.9); } }); }
 // tia lửa / mảnh sáng văng (va kim loại, móng vuốt cào đá)
 export function tiaLua(k, o) { const C = V3(o.vi), col = MAU[o.mau || 'vang'] || o.mau || [1, 0.8, 0.4];

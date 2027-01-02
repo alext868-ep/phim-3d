@@ -12,7 +12,7 @@ const GIO = {
   'sang': { sun: [0xfff4e0, 2.6], sunPos: [5, 7, 4], hemi: [0xe0ecff, 0x80704a, 1.1], fog: [0xc8d8e8, 30, 160], sky: [[0.35, 0.58, 0.9], [0.65, 0.8, 0.95], [0.9, 0.92, 0.9]], sunDir: [0.6, 0.35, 0.7] },
   'trua': { sun: [0xfffbf0, 3.0], sunPos: [3, 9, 3], hemi: [0xe8f0ff, 0x80704a, 1.1], fog: [0xd0e0f0, 40, 220], sky: [[0.3, 0.55, 0.92], [0.6, 0.78, 0.96], [0.88, 0.92, 0.95]], sunDir: [0.3, 0.9, 0.3] },
   'hoang-hon': { sun: [0xffb184, 1.9], sunPos: [-8, 2.5, 3], hemi: [0xb4aed0, 0x4a4258, 1.1], fog: [0x9a6a62, 25, 160], sky: [[0.25, 0.12, 0.25], [0.85, 0.32, 0.22], [1.0, 0.55, 0.25]], sunDir: [-0.9, 0.08, 0.35] },
-  'may-xam': { sun: [0xdde2ea, 1.0], sunPos: [2, 8, 4], hemi: [0xc8ccd4, 0x5a5a5a, 1.3], fog: [0xa8adb5, 20, 110], sky: [[0.48, 0.5, 0.55], [0.62, 0.64, 0.68], [0.72, 0.73, 0.75]], sunDir: [0.2, 0.8, 0.5] },
+  'may-xam': { sun: [0xffe4bc, 2.1], sunPos: [5, 6, 4], hemi: [0xa4bce0, 0x5c5646, 1.05], fog: [0x8fa9c6, 40, 230], sky: [[0.2, 0.33, 0.52], [0.47, 0.6, 0.74], [0.95, 0.84, 0.68]], sunDir: [0.6, 0.22, 0.6] }, // trời giông có nắng xiên: nắng ấm, bóng lạnh, chân trời vàng nhạt (B3, Mac 02/01/2027; cũ: xám trung tính nên mọi thứ chìm)
   'trang-dem': { sun: [0xb8ccff, 1.2], sunPos: [-4, 6, -6], hemi: [0x5060a0, 0x101018, 0.6], fog: [0x0c1224, 30, 220], sky: [[0.01, 0.015, 0.05], [0.05, 0.07, 0.16], [0.16, 0.17, 0.3]], sunDir: [-0.3, 0.32, -0.9], moon: true, bigMoon: true },
 };
 export function anhSang(k, gio) {
