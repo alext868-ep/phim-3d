@@ -1,0 +1,3 @@
+Đọc và làm theo .claude/skills/phim-3d/SKILL.md (luật 0 KHÔNG render). TIẾP TỤC việc đạo diễn diễn xuất (phiên phim-dien-xuat) theo phien/dien-xuat-2027-01-02.txt, làm liên tục, không hỏi.
+- ĐẦU LƯỢT: git pull; đọc xuat/BACKLOG-CAI-TIEN.md + review mới nhất mục tư thế/ diễn; nâng hệ diễn xuất ở tầng chung; ghi RENDER LẠI vào TIEN-DO.
+Báo cáo ngắn khi hết lượt.

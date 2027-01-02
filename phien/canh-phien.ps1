@@ -10,6 +10,7 @@ $ds = @(
   @{ ten = 'phim-kien-truc'; mau = 'kien-truc';                 de = 'phien\tiep-tuc-kien-truc.txt'; tieude = 'Tiep tuc kien truc boi canh' },
   @{ ten = 'phim-canh-danh'; mau = 'canh-danh';                 de = 'phien\tiep-tuc-canh-danh.txt'; tieude = 'Tiep tuc canh danh' },
   @{ ten = 'phim-am-thanh';  mau = 'am-thanh';                  de = 'phien\tiep-tuc-am-thanh.txt';  tieude = 'Tiep tuc am thanh' },
+  @{ ten = 'phim-dien-xuat'; mau = 'dien-xuat';                 de = 'phien\tiep-tuc-dien-xuat.txt'; tieude = 'Tiep tuc dien xuat' },
   @{ ten = 'phim-review';    mau = 'review-toan-dien';          de = 'phien\review-toan-dien.txt';   tieude = 'Review toan dien 14 mat' }
 )
 $han = (Get-Date).AddHours($Gio)
