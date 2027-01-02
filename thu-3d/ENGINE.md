@@ -193,3 +193,7 @@ Sinh lại: `python shot/mau-chuan/_viet.py && python giong.py mau-chuan`; Mac: 
 - Tấm vải mỏng hai mặt: **không bật viền mực** (`outline: false`) — vỏ ngược dẫm độ sâu với mặt → mảng đen loang.
 - Đêm (`gio` chứa "dem"): `nuiXa` tự tối núi thành bóng + viền trăng sống núi (tắt `nuiXa(k, {dem: false})`); hậu kỳ thêm **viền trăng** fresnel lạnh cho vật tĩnh mặt đứng — chỉnh `"dienanh": {"vien_trang": 0.5}` (0 = tắt; ban ngày cũng bật được nếu cần viền).
 - Ngựa đi theo `duong`: clip + nhịp tự theo tốc độ (đứng < 0,05 m/s, đi ≤ 3,2 m/s nhịp = tốc/1,5, trên đó phi). Giữ lịch tay: `"tu_dong": false`.
+
+### Tán cây lá rộng liền khối (phim-my-thuat 02/01/2027)
+- `cay()` (boicanh.js) — dùng ở mọi bối cảnh ngoài trời: cụm lá `cumLa` trước bị vỡ thành mảnh tam giác vụn (lưới icosa của three không chia sẻ đỉnh + nhiễu theo chỉ số đỉnh → mỗi tam giác lệch riêng). Nay gộp đỉnh (`mergeVertices`) rồi nhiễu theo vị trí → cụm lá liền, pháp tuyến mượt, viền mực liền nét. Cùng số tam giác như cũ.
+- Luật chung: **muốn làm méo khối đa diện (Icosahedron/Dodecahedron/Octahedron) thì nhiễu theo vị trí, không theo chỉ số đỉnh**; cần mượt thì `mergeVertices` trước.

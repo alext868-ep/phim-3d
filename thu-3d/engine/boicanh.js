@@ -1,6 +1,7 @@
 // BoiCanh: dựng bối cảnh theo tên + giờ trong ngày. Mỗi hàm dựng trả về { capNhat(t), diem: {...} }
 import { THREE, V, V3, clamp, lerp, sm, rnd, hash, toon, addOutline, mesh, box, canvasTex, woodTex, noiseTex, deg } from './core.js';
 import { nhieu, vanDa, daMat, daKhoi, nhuDa, baiXuong, tiaSang } from './chatlieu.js';
+import { mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
 
 // ---------- ánh sáng theo giờ ----------
 const GIO = {
@@ -195,8 +196,9 @@ export function khoi(k, pos, o = {}) { // cột khói bếp/ khói tẩu
 // cây tán (phim-my-thuat): thân cong + 3 cành, tán gồm nhiều cụm lá gồ ghề (nhiễu), màu loang tối dưới/ sáng trên theo đỉnh, viền lá răng cưa → bóng dáng tự nhiên, không còn khối tròn
 const _laCay = toon(0xffffff, null, { vertexColors: true });
 function cumLa(r, seed, c0, c1) {
-  const g = new THREE.IcosahedronGeometry(r, 2); const P = g.attributes.position; const col = []; const A = new THREE.Color(c0), B = new THREE.Color(c1);
-  for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i), z = P.getZ(i); const n = 0.78 + 0.22 * Math.sin(x * 7.3 / r + seed) * Math.sin(z * 6.1 / r + seed * 2) + 0.12 * Math.sin(y * 11 / r + x * 5 / r + seed * 3) + 0.14 * (hash(i, seed) - 0.5);
+  // lưới icosa của three không chia sẻ đỉnh: nhiễu theo chỉ số đỉnh làm từng tam giác lệch riêng → tán vỡ thành mảnh vụn. Gộp đỉnh trước + nhiễu theo vị trí → khối lá liền, mượt
+  let g = new THREE.IcosahedronGeometry(r, 2); g.deleteAttribute('normal'); g.deleteAttribute('uv'); g = mergeVertices(g, 1e-4); const P = g.attributes.position; const col = []; const A = new THREE.Color(c0), B = new THREE.Color(c1);
+  for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i), z = P.getZ(i); const n = 0.78 + 0.22 * Math.sin(x * 7.3 / r + seed) * Math.sin(z * 6.1 / r + seed * 2) + 0.12 * Math.sin(y * 11 / r + x * 5 / r + seed * 3) + 0.1 * (hash(Math.round(x * 9 / r) + Math.round(y * 9 / r) * 31 + Math.round(z * 9 / r) * 977, seed) - 0.5);
     P.setXYZ(i, x * n, y * n * 0.8, z * n); const h = THREE.MathUtils.clamp((y / r + 1) / 2, 0, 1); const c = A.clone().lerp(B, h * h * (0.85 + 0.3 * hash(i, seed + 5))); col.push(c.r, c.g, c.b); }
   g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); g.computeVertexNormals(); return g;
 }
