@@ -14,8 +14,8 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 - **Nguyền rủa (240–300s) — khối lớn:** mấy vạn dặm ngoài, lão giả **áo đen** trên đỉnh núi: "**Lệ nhi… lên trời xuống đất cũng báo thù**"; phun **máu đen**, vạch — ký hiệu quỷ dị; **nguyên anh tím** ra khỏi thiên linh ngồi giữa không: "**Chú — khởi! Chú — thừa!**" (nguyên anh héo rút), trận phủ **nửa bầu trời**, sấm; "**Chú — chuyển!**" — chớp máu thành **hình thoi**; "**Chú — hợp!**" — trận thu vào hình thoi, in lên trán tiểu nhân: "tất chịu Đằng Hoá Nguyên ta nguyền rủa!"
 - **Căn — hình thoi (300–345s):** bốn cầu trước mặt VL; **điểm sáng linh căn** bay ra — một phần ba tan, một phần ba bài xích tan, **một phần ba** hoà; **trán VL hiện hình thoi tím**; TDN: **Nguyên Anh liều tốn thọ nguyền rủa** — vào phạm vi là lão **thuấn tức tới**; cách phá? — không công, chỉ định vị; lão phu từng nghiên cứu — **che được**; còn là **cơ duyên**: thượng cổ bí thuật **phản phệ** qua nguyền rủa — cần Kết Đan — lấy **một nửa tu vi**.
 - **Vòng sáng (345–385s):** huyết, nhục, cốt, hồn lần lượt vào linh vụ — **vòng sáng**; cắn lưỡi phun máu; uy áp trăm dặm; **dị thú** lao tới; vòng sáng **nhập ngực**; VL lao đi; **mãng xà** ngửi, **vượn cao trượng** lục hốc — bỏ đi.
-- **Ba năm (385–420s):** lỗ chân lông **rỉ chất đen**, đau xé; dẫn lực **đào hố sâu**, nhảy xuống, đất lấp — **bế quan lần ba**; ba năm — lá mục, độc trùng; đất rung — **bóng người đen kịt** trồi lên: "**đoạt cơ đại pháp quả thần kỳ — cuối cùng đã Trúc Cơ**".
-- **Lên đường (420–450s):** kiếm + vỏ (đã tế gần xong); TDN **ngủ say hơn hai năm** (vì che nguyền rủa); nhớ hết **Hoàng Tuyền Thăng Khiếu Quyết** — tìm **đất cực âm**; bay bắc, **tắm sông** sạch cáu; nhớ **Trương Hổ** — cầu y qua kiếp; đánh **bạch quang** tìm cực âm — trắng → xám → đen — **tan**. "Tập sau: Phế tích".
+- **Hai năm (385–420s):** lỗ chân lông **rỉ chất đen**, đau xé; dẫn lực **đào hố sâu**, nhảy xuống, đất lấp — **bế quan lần ba**; hai năm — lá mục, độc trùng; đất rung — **bóng người đen kịt** trồi lên: "**đoạt cơ đại pháp quả thần kỳ — cuối cùng đã Trúc Cơ**".
+- **Lên đường (420–450s):** kiếm + vỏ (đã tế gần xong); TDN **ngủ say hơn một năm** (vì che nguyền rủa); nhớ hết **Hoàng Tuyền Thăng Khiếu Quyết** — tìm **đất cực âm**; bay bắc, **tắm sông** sạch cáu; nhớ **Trương Hổ** — cầu y qua kiếp; đánh **bạch quang** tìm cực âm — trắng → xám → đen — **tan**. "Tập sau: Phế tích".
 
 ## Ánh sáng
 chiều xuống trong rừng → tối trong hốc cây: **chỉ ánh lục** của tiểu kiếm lượn ngoài + **ánh lam** của băng → sáng hôm sau: tia nắng xanh lọt khe hốc; nghi thức: mỗi cầu một màu (huyết đỏ sẫm, nhục hồng tím, cốt trắng xám, hồn tím), linh vụ **xanh lam sôi** → đỉnh núi xa: **trời chiều tím**, mây dồn, **chớp máu** đỏ, trận phủ nửa trời → trán VL: hình thoi **tím** sáng → vòng sáng: **trắng vàng chói**, uy áp → dưới đất: đen tuyệt đối, chỉ ánh lam mờ linh lực → ba năm: **bốn mùa nhảy** trên lá mục → trồi lên: ngày xám → tắm sông: nắng trong, nước bắn bạc.
@@ -115,7 +115,7 @@ Hốc cây: VL4 **phải**, thân DL **trái** (nằm/ ngồi dựa vách). Các
 - HU: bụi trắng tụ thành cầu (chính).
 
 #### S40-24 · 4.0s · CẬN ba cầu · MÁY: đẩy vào 6% — ĐIỂM NHẤN
-- Diễn: **huyết, nhục, cốt** — ba quả cầu cỡ nắm tay xếp **hình chữ phẩm** (品), toả **ánh yêu dị**.
+- Diễn: **huyết, nhục, cốt** — ba quả cầu cỡ nắm tay xếp **hình chữ phẩm**, toả **ánh yêu dị**.
 - HU: ba cầu đỏ/ hồng tím/ trắng xám (chính).
 
 #### S40-25 · 5.0s · CẬN VL4 · MÁY: YÊN
@@ -291,7 +291,7 @@ Hốc cây: VL4 **phải**, thân DL **trái** (nằm/ ngồi dựa vách). Các
 #### S40-69 · 4.6s · TOÀN hốc cây · MÁY: YÊN
 - Diễn: lát sau — **một con mãng xà khổng lồ** từ rừng bên cạnh **thò đầu ra** ầm ầm, ngửi mấy cái, mặt **khó hiểu**, lắc đầu bò đi; rồi **một con vượn cao hơn một trượng** nhanh như điện lao tới, **chui vào hốc cây** lục soát một hồi, **không cam lòng** bỏ đi; thêm mấy dị thú mạnh nữa tới — đều **mờ mịt quay về**.
 
-## ĐOẠN I — BA NĂM
+## ĐOẠN I — HAI NĂM
 
 #### S40-70 · 4.6s · TRUNG VL4 chạy · MÁY: lia theo 8%
 - Diễn: VL4 chạy trong rừng — trong người linh khí **nồng tới cực điểm**; từ **mọi lỗ chân lông** rỉ ra **chất đen hôi thối**; mày VL4 nhíu — **cảm giác xé rách** từ trong người không ngừng.
@@ -305,9 +305,9 @@ Hốc cây: VL4 **phải**, thân DL **trái** (nằm/ ngồi dựa vách). Các
 - DẪN: "Nơi sâu dưới đất tĩnh lặng không ai quấy — Vương Lâm bắt đầu **lần bế quan thứ ba**."
 
 #### S40-73 · 5.0s · TOÀN mặt đất · MÁY: YÊN (cắt nhảy mùa)
-- Diễn: cùng một khung mặt đất: lá mục **dày thêm từng lớp**; độc trùng chui ra chui vào; mùa đổi ba lượt.
-- Chữ nhảy góc: "Năm thứ nhất… thứ hai… **thứ ba**."
-- DẪN: "Thời gian vội vã, năm tháng như ca — thoắt cái, **ba năm** trôi qua."
+- Diễn: cùng một khung mặt đất: lá mục **dày thêm từng lớp**; độc trùng chui ra chui vào; mùa đổi hai lượt.
+- Chữ nhảy góc: "Năm thứ nhất… **thứ hai**."
+- DẪN: "Thời gian vội vã, năm tháng như ca — thoắt cái, **hai năm** trôi qua."
 
 #### S40-74 · 4.6s · TOÀN · MÁY: YÊN + rung 0.6s — VA — KHỐI (CHẬM 0.6–3.6s)
 - Diễn: một ngày — đất **rung lên**; vô số độc trùng hoảng hốt bò khỏi đống lá; đất **gạt sang bốn phía** — **một bóng người đen kịt** từ dưới đất **trồi lên**; côn trùng xung quanh **kêu sợ hãi**, lùi xa.
@@ -321,11 +321,11 @@ Hốc cây: VL4 **phải**, thân DL **trái** (nằm/ ngồi dựa vách). Các
 
 #### S40-76 · 4.6s · CẬN · MÁY: YÊN
 - Diễn: VL27 **nhả một đạo lục quang** — tiểu kiếm xanh loé hiện trước mặt; tay phải chỉ — **vỏ kiếm** trong túi chậm rãi **bay lên**.
-- VL27 (lẩm bẩm): "Vỏ kiếm này ba năm nay — **đã tế luyện gần xong**. Phối với phi kiếm — hiệu quả ắt **phi thường**."
+- VL27 (lẩm bẩm): "Vỏ kiếm này hai năm nay — **đã tế luyện gần xong**. Phối với phi kiếm — hiệu quả ắt **phi thường**."
 
 #### S40-77 · 6.0s · CẬN ngực VL27 · MÁY: YÊN
 - Diễn: VL27 cất kiếm, vỏ; **sờ hạt châu** trước ngực — châu **không ấm, không sáng**.
-- NGHĨ VL27: "Tư Đồ… ba năm trước tốn quá nhiều nguyên anh tinh hoa; nhất là lúc ta bế quan lại thi pháp **che giấu nguyền rủa** — càng suy yếu. Đã **ngủ say hơn hai năm**, không biết bao giờ tỉnh. May mà **tâm pháp Hoàng Tuyền Thăng Khiếu Quyết** ta đã nhớ hết. Việc quan trọng nhất bây giờ — là tìm **đất cực âm**, tu luyện Hoàng Tuyền Thăng Khiếu Quyết."
+- NGHĨ VL27: "Tư Đồ… hai năm trước tốn quá nhiều nguyên anh tinh hoa; nhất là lúc ta bế quan lại thi pháp **che giấu nguyền rủa** — càng suy yếu. Đã **ngủ say hơn một năm**, không biết bao giờ tỉnh. May mà **tâm pháp Hoàng Tuyền Thăng Khiếu Quyết** ta đã nhớ hết. Việc quan trọng nhất bây giờ — là tìm **đất cực âm**, tu luyện Hoàng Tuyền Thăng Khiếu Quyết."
 
 #### S40-78 · 4.6s · TOÀN sông trong rừng · MÁY: YÊN
 - Ánh sáng: nắng trong.
@@ -346,9 +346,11 @@ Hốc cây: VL4 **phải**, thân DL **trái** (nằm/ ngồi dựa vách). Các
 
 ---
 **Tổng ≈ 350 s hình + khoảng thở giọng → ~7'10"** (81 shot). Máy chuyển động: S40-24, S40-49, S40-51, S40-66, S40-70, S40-81 → **75/81 shot máy yên**.
-**Khối đặc sắc:** S40-04/05 (khoét hốc cây, kiếm lượn canh), S40-07…16 (**huyết: linh vụ sôi — phù máu — huyết cầu**), S40-17…24 (**nhục, cốt — ba cầu hình chữ phẩm**), S40-25/26 ("quá tàn nhẫn" — đoạt đan đại pháp), S40-27…45 (**hồn: tiểu nhân khói trắng — lồng ba thước — hoàng quang — "thái gia gia cứu ta!" — hồ lô vào sợi chỉ — hoá thân bên ngoài — "tất chịu nguyền rủa"**), S40-46…54 (**nguyên anh tím — Chú khởi/ thừa/ chuyển/ hợp — trận phủ nửa trời — hình thoi**), S40-55…62 (**linh căn một phần ba — hình thoi tím trên trán — TDN: che được, còn là cơ duyên phản phệ**), S40-63…69 (**vòng sáng — uy áp trăm dặm — mãng xà, vượn khổng lồ tới muộn**), S40-71…75 (**đào hố chôn mình — ba năm — trồi lên đen kịt: "đã Trúc Cơ"**), S40-77 (TDN ngủ say), S40-80/81 (bạch quang tìm cực âm — đen — tan).
+**Khối đặc sắc:** S40-04/05 (khoét hốc cây, kiếm lượn canh), S40-07…16 (**huyết: linh vụ sôi — phù máu — huyết cầu**), S40-17…24 (**nhục, cốt — ba cầu hình chữ phẩm**), S40-25/26 ("quá tàn nhẫn" — đoạt đan đại pháp), S40-27…45 (**hồn: tiểu nhân khói trắng — lồng ba thước — hoàng quang — "thái gia gia cứu ta!" — hồ lô vào sợi chỉ — hoá thân bên ngoài — "tất chịu nguyền rủa"**), S40-46…54 (**nguyên anh tím — Chú khởi/ thừa/ chuyển/ hợp — trận phủ nửa trời — hình thoi**), S40-55…62 (**linh căn một phần ba — hình thoi tím trên trán — TDN: che được, còn là cơ duyên phản phệ**), S40-63…69 (**vòng sáng — uy áp trăm dặm — mãng xà, vượn khổng lồ tới muộn**), S40-71…75 (**đào hố chôn mình — hai năm — trồi lên đen kịt: "đã Trúc Cơ"**), S40-77 (TDN ngủ say), S40-80/81 (bạch quang tìm cực âm — đen — tan).
 **Nhân vật cần:** VL4 → **VL27 (mới, + biến thể cáu đen)**, TDN, DLT (bóng/ nửa tối), **HON tiểu nhân khói (phim-3d)**, **DHN (mới)**, **NA nguyên anh tím (phim-3d)**; dị thú: **mãng xà + vượn** (phim-3d). **Bối cảnh:** B64 (rừng, cổ thụ, sông), **B65 hốc cây (mới)**, đỉnh núi xa (B60 đổi trời tím), dưới đất (đen). **Đạo cụ:** PK, VK, HL. **Hiệu ứng mới:** linh vụ sôi co giãn, phù máu vẽ cách không, **bốn cầu huyết/ nhục/ cốt/ hồn**, lồng vô hình ba thước, dây hồng quang, sợi chỉ linh khí to lên, sương vàng hư thân, **máu đen → ký hiệu → trận pháp nửa trời → chớp máu hình thoi**, điểm sáng linh căn tan, **hình thoi tím trên trán**, vòng sáng nhập ngực, sóng uy áp, lỗ chân lông rỉ đen, đất gạt ra/ lấp lại, **bạch quang đổi màu dẫn đường**.
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Viết theo tóm tắt cuối chương 84, chương 85, đầu chương 86 (`truyen/tom-tat-chuong-81-90.md`, tóm từ chữ gốc): đủ theo thứ tự — TDN truyền khẩu quyết tới tối; khoét hốc, kiếm canh, rửa vết thương trán, tĩnh toạ; sáng: linh vụ + lam quang sôi, giải băng, linh vụ vào thất khiếu; phù máu 1 (máu bay lên tụ, đỏ bừng, rỉ qua da), phù máu 2 (mạch vỡ, huyết cầu lớn, trắng bệch); co huyết cầu bằng nắm tay; mồ hôi; linh vụ lại vào; mở mắt vô hồn; phù trán — cơ dồn ngực — nhục cầu tách, da bọc xương, co; uống linh dịch; xương thành bột — cốt cầu; ba cầu chữ phẩm; lời VL "huyết nhục cốt hồn căn… quá tàn nhẫn"; TDN: đoạt đan đại pháp (đau cả người thi pháp, giảm thọ, <1%); rút hồn (khói trắng, tiểu nhân giống Đằng Lệ, oán độc, gào không tiếng); hồng quang, lồng ba thước; lao vào, bị trói kéo; lý do phải nguyên vẹn; quá nửa — hoàng quang, dây vỡ, ngưng thực; "thái gia gia Nguyên Anh"; sợi chỉ; "đã biết, sắp tới"; giật — "cứu ta", giằng co; hồ lô — chỉ to bằng ngón tay, lôi ra; sương vàng, "dừng tay, từ từ nói"; TDN giải thích hoá thân bên ngoài (không công, không thấy, chỉ nghe, giới hạn cự ly, tia thần thức); cầu tím; "tất chịu nguyền rủa… Đằng Hoá Nguyên"; lão áo đen mấy vạn dặm ngoài, lời thề; máu đen, ký hiệu; nguyên anh tím ra thiên linh; Chú khởi/ thừa (héo rút, trận nửa trời, sấm)/ chuyển (chớp máu hình thoi)/ hợp (phun nguyên anh chi khí, thu vào hình thoi); in lên trán nguyên anh, lời cuối; bốn cầu; linh căn — 1/3 tan, 1/3 bài xích, 1/3 hoà; hình thoi tím trên trán VL; TDN: Nguyên Anh liều thọ, định vị thuấn tức, trận pháp cao minh; "cách phá?"; không công, lão nghiên cứu, che được, không quá gần thì không phát hiện; cơ duyên — thượng cổ bí thuật phản phệ, cần Kết Đan + linh vật, nửa tu vi; hoà huyết/ nhục/ cốt vào linh vụ → vòng sáng; hồn cầu; ánh chói, phun máu; uy áp trăm dặm, khí tức mạnh lao tới; vòng sáng nhập ngực; chạy; mãng xà, vượn, dị thú khác mờ mịt về; lỗ chân lông rỉ đen, xé rách; dẫn lực đào hố, lấp; bế quan lần ba; ba năm, lá mục, độc trùng; trồi lên đen kịt, côn trùng sợ; "đoạt cơ thần kỳ — Trúc Cơ"; kiếm + vỏ tế gần xong; TDN ngủ hơn hai năm (vì che nguyền rủa), nhớ hết tâm pháp, tìm cực âm; bay bắc, tắm sông; nhớ Trương Hổ; bạch quang tìm cực âm (trắng → xám → đen → tan). (Cảnh phế tích → đầu Tập 41.)
 - Đối chiếu bản dịch Việt (02/01/2027): khớp, không thêm. Lệch nhỏ giữ kịch bản: bản Việt bế quan dưới đất "hai năm", Tư Đồ Nam "ngủ say hơn một năm" (ta theo bản Trung: ba năm, hơn hai năm); lời chú "Chú — lên/ nhận/ chuyển/ hợp" (ta: khởi/ thừa/ chuyển/ hợp).
+- Đối chiếu 3 nguồn — phần chương 86 (02/01/2027, kich-ban/DOI-CHIEU/chuong-086): lật theo bản cũ — bế quan dưới đất **hai năm** (không phải ba; chương 87 cả ba nguồn cũng ghi "hai năm"), Tư Đồ Nam **ngủ say hơn một năm**, tốn tinh hoa "hai năm trước": sửa S40-73 (chữ góc, DẪN, mùa), S40-76, S40-77, tên ĐOẠN I, Mạch, chân tập. Mã VL27 giữ nguyên. Các chỗ bản Việt dịch lệch (luồng sáng "đen" trước khi đậm dần) giữ kịch bản.
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-084…085, phần chương 84–85): Trung 84–85 ↔ Việt 72. Khớp; giữ "thái gia gia" (bản Việt lẫn "ông nội"), "Chú — khởi/ thừa/ chuyển/ hợp" (bản Việt dịch nôm "lên/ nhận"), "dừng tay" (bản Việt dịch lệch "trợ thủ"), mặt hồn giống hệt Đằng Lệ (bản Việt dịch ngược). Không sửa shot.

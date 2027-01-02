@@ -182,10 +182,10 @@ Hằng Nhạc (nay Huyền Đạo Tông) ở **phải** (như các tập trướ
 
 #### S32-33 · 7.0s · TRUNG TP · MÁY: YÊN
 - Diễn: TP lắc đầu, **cười khổ**.
-- TP: "Nói thiên tài thật — phải là **Liễu Phong sư huynh**: sắp bằng tu vi đại sư huynh rồi, sắp đột phá **tầng mười ba**. Còn **Liễu Mi sư tỷ** — nghe nói cũng tới **tầng mười hai**. Họ là đệ tử **gốc** Huyền Đạo Tông, nên tự nhiên có tư cách vào hậu sơn. Ta thì khác — **xuất thân Hằng Nhạc**, phải đi thi giành suất… mong lần này thắng."
+- TP: "Nói thiên tài thật — phải là **Liễu Phong sư huynh**: tu vi rồi sẽ **vượt qua đại sư huynh**, sắp đột phá **tầng mười ba**. Còn **Liễu Mi sư tỷ** — nghe nói cũng tới **tầng mười hai**. Họ là đệ tử **gốc** Huyền Đạo Tông, nên tự nhiên có tư cách vào hậu sơn. Ta thì khác — **xuất thân Hằng Nhạc**, phải đi thi giành suất… mong lần này thắng."
 
 #### S32-34 · 6.0s · CẬN LH hừ · MÁY: YÊN
-- LH (bất mãn): "Thằng Liễu Phong ấy — chẳng phải nhờ **vào hậu sơn** mới tu nhanh thế sao? Năm xưa lão tổ chính vì **ưng hậu sơn Hằng Nhạc** nên mới đòi lấy. Không có lão tổ — nó sao nhanh được. Tư chất có tốt đến mấy, không có linh khí dồi dào thì cũng **mất mấy năm** mới lên một tầng."
+- LH (bất mãn): "Thằng Liễu Phong ấy — chẳng phải nhờ **vào hậu sơn** mới tu nhanh thế sao? Năm xưa lão tổ chính vì **ưng hậu sơn Hằng Nhạc** nên mới đòi lấy. Không có lão tổ — nó sao nhanh được. Tư chất có tốt đến mấy, không có **linh khí dồi dào** thì sao mới **mấy năm** đã đột phá được?"
 - Hình mờ 1.0s: hậu sơn B48 — vách tổ ong.
 
 #### S32-35 · 4.0s · TRUNG TP · MÁY: YÊN
@@ -246,7 +246,7 @@ Hằng Nhạc (nay Huyền Đạo Tông) ở **phải** (như các tập trướ
 - VL4 (giọng, vang): "Huyền Đạo Tông……"
 
 #### S32-50 · 6.0s · CẬN LH · MÁY: YÊN
-- NGHĨ LH: "Nếu chỉ một mình ta, thấy không ổn là chạy được ngay. Nhưng sư muội, sư đệ ở đây — ta bỏ chạy, sư phụ tất truy cứu… Chỉ mong hắn kiêng Huyền Đạo Tông ở gần…"
+- NGHĨ LH: "Nếu chỉ một mình ta, thấy không ổn là chạy được ngay. Nhưng sư muội, sư đệ ở đây — ta bỏ chạy, sư phụ tất truy cứu… Chỉ mong hắn kiêng Huyền Đạo Tông ở gần… ba người mình lại **chưa làm gì quá đáng**…"
 - Diễn: giọng kia im lặng — LH **cắn răng**, mắt lạnh lại.
 - NGHĨ LH: "**Mạng mình vẫn quan trọng nhất.** Hắn mà ra tay — ta mặc kệ người khác, **tự chạy trước**."
 
@@ -261,7 +261,7 @@ Hằng Nhạc (nay Huyền Đạo Tông) ở **phải** (như các tập trướ
 
 #### S32-53 · 4.0s · TOÀN · MÁY: YÊN
 - Diễn: im lặng **rất lâu** — rồi **một tiếng thở dài u uẩn**.
-- VL4 (giọng): "**Các ngươi đi đi!**"
+- VL4 (giọng): "**Ngươi đi đi.**"
 
 #### S32-54 · 3.6s · TOÀN · MÁY: YÊN — KHỐI (CHẬM 0.4–2.4s) — VA
 - Diễn: trên trời như có **một bàn tay vô hình** gạt nhẹ — **quạt một cái** — ba người không đứng vững, **bị quạt bay** ra xa về phía phải.
@@ -274,8 +274,8 @@ Hằng Nhạc (nay Huyền Đạo Tông) ở **phải** (như các tập trướ
 ## ĐOẠN H — BƯỚC RA
 
 #### S32-56 · 4.0s · TOÀN vách rêu · MÁY: YÊN — KHỐI (CHẬM 0.6–3.2s)
-- Diễn: vách rêu **kêu giòn** — từng tảng đá lớn **rơi xuống**, dây leo đứt, lộ ra **một cửa hang tối đen**.
-- ÂT: đá rơi lộp độp, rồi lặng.
+- Diễn: vách rêu **kêu một tiếng nhỏ** — **một tảng đá lớn bị đẩy lệch sang bên**, dây leo đứt, lộ ra **một cửa hang tối đen**.
+- ÂT: đá nghiến rèn rẹt, vài viên sỏi lăn, rồi lặng.
 
 #### S32-57 · 5.0s · TRUNG thấp VL4 · MÁY: YÊN — ĐIỂM NHẤN
 - Ánh sáng: ngược sáng chiều.
@@ -301,7 +301,7 @@ Hằng Nhạc (nay Huyền Đạo Tông) ở **phải** (như các tập trướ
 - Diễn: VL4 trầm ngâm, **thở dài, cười khổ**.
 - VL4: "Tư Đồ — **đoạt cơ đại pháp** độc ác thế này, thuần tuý **hại người lợi mình**. Người bị đoạt cơ — **chắc chắn phải chết**. Cứ… xem thêm đã."
 - CHÚ THÍCH: "**Đoạt cơ đại pháp**".
-- TDN (bực): "Ngươi đấy — ta khuyên bao nhiêu lần rồi! Giới tu chân **cá lớn nuốt cá bé** — hại người lợi mình là **lẽ trời**! Tâm thái thế này, bao giờ mới tới **Anh biến kỳ**? Hừ — không muốn dùng cách của ta cũng được: ngươi mà kiếm được **vật liệu thuộc tính mộc cực phẩm**, nâng cấp hạt châu một lần, rồi tu bằng linh khí mộc — cũng đủ Trúc Cơ. Hoặc có **một cao thủ Nguyên Anh** giúp. Bằng không — **đừng mơ**!"
+- TDN (bực): "Ngươi đấy — ta khuyên bao nhiêu lần rồi! Giới tu chân — **quan trọng nhất là thực lực**! Cứ để ý chuyện hại người lợi mình, thì bao giờ mới tới **Anh biến kỳ**? Hừ — không muốn dùng cách của ta cũng được: ngươi mà kiếm được **vật liệu thuộc tính mộc cực phẩm**, nâng cấp hạt châu một lần, rồi tu bằng linh khí mộc — cũng đủ Trúc Cơ. Hoặc có **một cao thủ Nguyên Anh** giúp. Bằng không — **đừng mơ**!"
 
 #### S32-62 · 8.0s · TOÀN VL4 đứng giữa thung lũng · MÁY: YÊN
 - VL4 (sau một lúc): "Không biết người khác… Trúc Cơ thế nào?"
@@ -339,7 +339,7 @@ Hằng Nhạc (nay Huyền Đạo Tông) ở **phải** (như các tập trướ
 - CHÚ THÍCH: "**Thiên Thuỷ thành**".
 
 #### S32-70 · 6.0s · CẬN VL4 · MÁY: YÊN
-- Hình mờ 1.4s (sepia): thầy đồ kể chuyện cho đám trẻ; cậu bé VL mơ màng nhìn xa.
+- Hình mờ 1.4s (sepia): dưới gốc cây đầu làng, mấy người lớn kể chuyện Thiên Thuỷ thành; cậu bé VL ngồi nghe, mơ màng nhìn xa.
 - DẪN: "Thiên Thuỷ thành — Vương Lâm chỉ nghe người ta kể: rộng lớn vô cùng, nơi **mười vạn quân** Triệu quốc đồn trú. Từ nhỏ đã mơ được tới xem. Trước khi bước vào giới tu chân, ước mơ lớn nhất của cậu là **đỗ đạt kỳ thi huyện**, rồi lên kinh làm quan."
 
 #### S32-71 · 4.0s · TOÀN · MÁY: YÊN — kết tập
@@ -355,3 +355,4 @@ Hằng Nhạc (nay Huyền Đạo Tông) ở **phải** (như các tập trướ
 - Viết thẳng từ chữ gốc chương 71, 72 và đoạn đầu chương 73 (bản Khởi Điểm hiện hành): đủ theo thứ tự — đêm không ngủ, uống linh dịch, câu về sương; TDN hỏi vật liệu mộc, VL trả lời; nửa tháng ở nhà, tiễn biệt, "mấy năm hay cả một đời"; bỏ hang phong nhãn (nguồn nước, gần Hằng Nhạc); hang núi trọc có mạch nước ngầm, phân thú, không lối khác, dẫn lực bịt đá; bốn năm, dây leo, thú và dị thú thổ nạp; ba người: Lịch Hải áo đen kiếm xanh, Từ Phi xin tinh thú làm kiếm linh cho thi vào hậu sơn (= cô gái họ Từ thầm yêu Vương Trác), Lịch Hải ngẩn người, tiểu sư đệ sợ bay nhanh, bị mắng, khen Từ Phi tầng 4→7, nhờ che chở khỏi Lý Sơn; Liễu Phong sắp 13, Liễu Mi 12, gốc Huyền Đạo Tông tự vào hậu sơn, cô xuất thân Hằng Nhạc phải thi; Lịch Hải: nhờ hậu sơn, lão tổ ưng hậu sơn mới lấy; hỏi vì sao thú tụ; linh khí hai năm trước, trưởng lão kết luận linh huyệt; tiểu sư đệ tiếc; chọn bảy tám tinh thú; thú cùng gầm về vách rêu; thần thức khổng lồ, tầng 12 bị nhìn thấu; hai người rơi, Lịch Hải chộp, mồ hôi; xưng tên; "Huyền Đạo Tông…"; Lịch Hải tính chạy một mình; Từ Phi rụt rè; "ngươi họ Từ?", thở dài, "đi đi", bàn tay vô hình quạt; Lịch Hải chạy thục mạng; vách vỡ, nam tử tóc dài tới eo, thú run — VL; đối thoại đoạt cơ đầy đủ (bắt sống Trúc Cơ, TDN liều một lần, kẻ vừa Trúc Cơ, độc ác — người bị đoạt chắc chết, Anh biến kỳ, mộc cực phẩm hoặc Nguyên Anh, người khác Trúc Cơ thế nào, Nguyên Anh ở nước lão như Trúc Cơ ở đây); năm thứ hai tầng 15, nhìn như tầng 8; Cự Phú; thú tản; ngược cương phong; lướt qua làng không ngoảnh lại; Thiên Thuỷ thành, mấy chục vạn quân, mơ ước thi huyện làm quan đón cha mẹ; bay về tây nam. (Lạc đường mười ngày sau → đầu Tập 33.)
 - Đối chiếu bản dịch Việt (02/01/2027, Vn 62 – 63 + đầu Vn 64): khớp, không thêm; sửa thoại: không. **Không chèn** đoạn chỉ có ở bản CŨ: VL định bế quan gần nhà "đồng thời theo dõi Chu Bằng"; trong bốn năm, người Hằng Nhạc ở Tượng Xà sơn tưởng VL đã chết, Lữ Tung thành đại sư huynh, năm đầu VL liên lạc với khôi lỗi Chu Bằng, Chu Bằng ngầm trừ mấy đệ tử liên quan Hằng Nhạc — phụ thuộc mạch bản cũ Tập 30–31. Giữ khác biệt nhỏ: tóc VL "dài tới lưng" (kịch bản: tới eo); Hằng Nhạc ở "tây bắc" Triệu quốc, Thiên Thuỷ thành cách "cả ngàn dặm", đóng "mười vạn quân" (kịch bản: cực bắc, hơn vạn dặm, mấy chục vạn); Từ Phi gọi "Phong sư huynh" (kịch bản: Liễu Phong sư huynh); ước mơ xưa không nhắc "đón cha mẹ".
 - Soát mạch bản cũ (02/01/2027): đọc lại Việt 62–64 (truyenhoan). Chèn phần chỉ bản cũ có mà lượt trước bỏ: VL định bế quan gần nhà "đồng thời theo dõi Chu Bằng" (S32-07 + hình mờ khôi lỗi); **S32-20a…20e mới** — người Hằng Nhạc ở Tượng Xà sơn tưởng VL đã chết, Lưu Văn Cử và Vương sư tổ tiếc, Lữ Tung gần như thành đại sư huynh, Hoàng Long quên dần; năm đầu VL liên lạc khôi lỗi Chu Bằng (Trúc Cơ Huyền Đạo Tông bế quan hậu sơn nên không ai phát hiện; đại đệ tử không ai dám chọc); Chu Bằng âm thầm giải quyết mấy đệ tử liên quan Hằng Nhạc (diễn bằng bóng + đèn tắt, không máu). Lật các khác biệt nhỏ theo bản Việt: "chuẩn bị sớm" (S32-05, bản Việt không nói "sương"), tóc "dài tới lưng", trông chừng hai mươi tuổi (S32-57; mẫu VL4 giữ mã), Hằng Nhạc ở **tây bắc** Triệu quốc, Thiên Thuỷ thành cách **cả ngàn dặm**, **mười vạn quân**, nghe "người ta" kể, ước mơ xưa không có "đón cha mẹ" (S32-69/70). Giữ "Liễu Phong sư huynh" (bản Việt "Phong sư huynh" — cùng người, gọi đủ cho người xem dễ hiểu).
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-071…073): Trung 71–73 ↔ Việt 62–64 (truyenhoan = metruyenchu, trùng chữ). Tập đã theo bản cũ ở lượt trước (theo dõi Chu Bằng, S32-20a…20e, tây bắc, nghìn dặm, mười vạn quân, tóc tới lưng); chỗ Khởi Điểm điền không mâu thuẫn (mộc cực phẩm, Nguyên Anh nước TDN ngang Trúc Cơ) giữ. Khớp, không sửa shot.
