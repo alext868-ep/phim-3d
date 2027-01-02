@@ -14,7 +14,7 @@ def mac(S):
     v, n = theo('pnt', 32, 2.6, 0.1, -0.35); may('s30', (0, v, n, 34))
     v, n = theo('pnt', 22, 2.1, -0.2, -0.3); may('s33', (0, v, n, 34))
     v, n = theo('pnt', 50, 4.2, -0.9, 0.75); may('s46', (0, v, n, 46))
-    s['s48']['cuu_khung'] = False
+    s['s48']['cuu_khung'] = False; s['s48']['nv']['vl']['hd'][1]['lui'] = True
     for h in s['s30']['hu']:
         if h['loai'] == 'nui-den': h['tay'] = 'pnt'; h['duong'] = [[0.5, 0, 0, 0, 0.001], [1.0, 0, 0, 0, 0.2], [3, 0, 0, 0, 0.22]]
     p = s['s33']['nv']['pnt']['hd'][0]['p']; p['handR'] = [-0.06, 1.1, 0.36]; p['handL'] = [0.06, 1.1, 0.36]

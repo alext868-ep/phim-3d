@@ -97,7 +97,7 @@ function viTri(v, ctx) {
   if (Array.isArray(v)) return V3(v);
   if (v && v.nv) {
     const nv = ctx.nv[v.nv]; if (!nv) return V(0, 1.5, 5);
-    const c = nv.diem(v.bo || 'dau'); const h = nv.root.rotation.y + deg(v.goc || 0);
+    const c = nv.diem(v.bo || 'dau'); const h = (v.huong_giu ?? nv.root.rotation.y) + deg(v.goc || 0); // huong_giu: người xoay mạnh giữa góc máy → máy giữ hướng (shot.html tự tính)
     return c.add(V(Math.sin(h) * (v.xa || 1.2), v.cao || 0, Math.cos(h) * (v.xa || 1.2)));
   }
   return V(0, 1.5, 5);

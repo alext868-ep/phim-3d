@@ -30,3 +30,4 @@ s51: khung trống (không thấy nhân vật nào) t=3.5 — đang có thoại
 s51: khung trống (không thấy nhân vật nào) t=4.0 — đang có thoại
 s51: khung trống (không thấy nhân vật nào) t=4.5 — đang có thoại
 s51: khung trống (không thấy nhân vật nào) t=5.0
+s39: máy mốc 0 cắt đầu → ngóc máy (ton, t=6.8)

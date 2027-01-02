@@ -53,3 +53,15 @@ s54: khung trống (không thấy nhân vật nào) t=2.0
 s54: khung trống (không thấy nhân vật nào) t=2.5
 s54: khung trống (không thấy nhân vật nào) t=3.0
 s54: khung trống (không thấy nhân vật nào) t=3.5
+s04: tay pnt che mặt t=1.8 → engine hạ tay (sửa shot cho gọn)
+s05: tay c che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s06: g chìm 0.04m → bù
+s06: khung trống (không thấy nhân vật nào) t=0.0
+s06: khung trống (không thấy nhân vật nào) t=0.5
+s06: khung trống (không thấy nhân vật nào) t=1.0
+s06: khung trống (không thấy nhân vật nào) t=1.5
+s06: khung trống (không thấy nhân vật nào) t=2.0
+s06: khung trống (không thấy nhân vật nào) t=2.5
+s06: khung trống (không thấy nhân vật nào) t=3.0
+s06: khung trống (không thấy nhân vật nào) t=3.5
+s09: tay pnt che mặt t=1.6 → engine hạ tay (sửa shot cho gọn)

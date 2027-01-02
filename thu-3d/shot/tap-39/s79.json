@@ -21,8 +21,8 @@
   "dlt": {
    "ma": "dang-le-tham-hai",
    "mau": [
-    0.42,
-    0.7,
+    0.95,
+    0.97,
     1.0
    ],
    "hd": [
@@ -133,7 +133,7 @@
   }
  ],
  "hk": {
-  "loc": "saturate(1.0) brightness(1.22)",
+  "loc": "sepia(0.6) hue-rotate(172deg) saturate(1.7) brightness(1.12)",
   "fade_ra": 0.5
  },
  "chu": [

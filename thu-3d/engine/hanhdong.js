@@ -85,10 +85,10 @@ export const HD = {
     const k = unitK(nv); const x = clamp(u / D);
     const g = x => x - Math.sin(2 * Math.PI * x) / (2 * Math.PI) * (a.em ?? 1);
     const s = Ld * g(x), v = Ld / D * (1 - (a.em ?? 1) * Math.cos(2 * Math.PI * x));
-    const p = coBan({ ...a, vi: [0, 0] }); p.pos = A.clone().addScaledVector(dir, s); p.heading = Math.atan2(dir.x, dir.z);
+    const p = coBan({ ...a, vi: [0, 0] }); p.pos = A.clone().addScaledVector(dir, s); const nguoc = a.lui ? -1 : 1; p.heading = Math.atan2(dir.x * nguoc, dir.z * nguoc); // lui: true = bước giật lùi, mặt vẫn hướng trước
     const vu = v / k; // tốc độ theo đơn vị Seed-san
     const T = a.chuky || 1.0, S = clamp(vu * T, 0.02, 1.2), ph = u / T + (a.pha || 0), amp = clamp(vu / 0.8);
-    const Lf = footRel(ph, S), Rf = footRel(ph + 0.5, S);
+    const Lf = footRel(ph, S), Rf = footRel(ph + 0.5, S); if (a.lui) { Lf.z *= -1; Rf.z *= -1; }
     p.drop = 0.035 * amp - 0.018 * amp * Math.cos(4 * Math.PI * (ph - 0.3)) + 0.01;
     p.hipPitch = 0.04 * amp; p.hipYaw = 0.08 * amp * Math.sin(2 * Math.PI * ph);
     p.footL = V(0.09, F + Lf.lift * amp, Lf.z); p.footR = V(-0.09, F + Rf.lift * amp, Rf.z);
