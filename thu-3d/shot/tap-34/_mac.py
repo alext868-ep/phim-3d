@@ -95,7 +95,7 @@ def mac(S):
             for h in v['hd']: h['huong'] = -108
     may('s50', (0, [0.9, 1.9, 8.0], [5.0, 0.9, 11.9], 56)); can('s51', 'hz', -25, 1.1); can('s53', 'hz', 20, 1.0, 28)
     hd('s52', 'vl', tt(VL, 70, handR=[-0.16, 1.08, 0.38], fingR='cam')); can('s52', 'vl', 26, 1.25, 32, lech=-0.14)
-    s['s52']['nv']['vl']['cam'] = s['s52']['nv']['vl']['cam'][:1]; s['s52']['hu'] = s['s52']['hu'] + [dict(loai='vat', ten='bua-vang', vi=[2.24, 1.4, 9.98], rot=[math.pi / 2, 0, -math.radians(96)], co=1.25)]
+    s['s52']['nv']['vl']['cam'] = s['s52']['nv']['vl']['cam'][:1]; s['s52']['hu'] = s['s52']['hu'] + [dict(loai='vat', ten='bua-vang', vi=[2.37, 1.4, 9.97], rot=[math.pi / 2, 0, -math.radians(96)], co=1.25)]
     can('s54', 'vl', -24, 1.0, 28); s['s54']['nv']['vl']['nhin'] = [[0, [4, 1.5, 10.6]], [1.6, [5, 5.5, 11.6]]]
     tay = [2.3, 1.06, 9.75]
     hd('s55', 'vl', tt(VL, 70, handR=[-0.12, 1.0, 0.35], fingR='cam'), tt(VL, 70, 0.8, handR=[-0.25, 1.15, 0.55], fingR='palm')); may('s55', (0, [2.3, 1.55, 12.9], [3.0, 1.2, 10.0], 46))
