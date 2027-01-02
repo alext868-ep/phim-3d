@@ -330,3 +330,5 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 45: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-45.md, chương 92 "Kình")
 - Tập 44: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-44.md, chương 91 "Cực âm linh lực") · bắt đầu lô chương 91–100 (tóm tắt: truyen/tom-tat-chuong-91-100.md)
 - Tập 53: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-53.md, chương 105–106 "Cực cảnh giáng thế") · người chết = hoá tượng băng, không máu; các DẪN dài đã chia minh hoạ
+
+- 02/01/2027 (phim-my-thuat): engine thêm 16 biểu cảm trộn (dau-don, cuoi-khay, kinh-hai, quyet-tam…), chia xoắn cổ tay sang cẳng tay, kiểm tra bớt báo nhầm (đèn mặt/ khung trống/ mất đầu). **Mac render nháp lại**: tập có cận mặt xoay cổ tay (cầm chén, chỉ tay) — dung_tap.mjs tự nhận engine đổi; biểu cảm mới chỉ hiện khi kịch bản dùng tên mới.

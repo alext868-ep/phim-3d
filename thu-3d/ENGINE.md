@@ -174,3 +174,10 @@ Sinh lại: `python shot/mau-chuan/_viet.py && python giong.py mau-chuan`; Mac: 
 - **Quần chúng đa dạng** (backlog B8): 8 mẫu xen kẽ, chiều cao ±5%, 4 màu tóc; đổi bộ mẫu `"quan_chung_mau_nv": ["de-tu-hnp", …]`.
 - **Đoàn bay** (backlog B14, `congthuc.js danDoanBay`): nhiều người `dung-kiem` cùng hướng bay → tự dàn đội hình (ngang cách ≥ 1,4 m, lệch cao ±0,6 m, so le, đường bay lệch dần, góc đứng khác nhau). Tắt `"doan_bay": false`.
 - **Tách người ngã/ nằm** (backlog B10, `congthuc.js tachNga`): điểm ngã (`bi-day`/`nga` → `den`) hoặc chỗ nằm (`nam`) của hai người cách < 1 m → đẩy người sau ra 1,05 m. Tắt `"tach_nga": false`.
+
+### Biểu cảm trộn, xoắn cổ tay, kiểm tra đỡ báo nhầm (phim-my-thuat 02/01/2027, backlog N3/N4/N5)
+- **Biểu cảm trộn** (`BIEUCAM` trong hanhdong.js): dùng tên công thức như biểu cảm chuẩn, số = độ mạnh 0..1, trộn được với nhau/ với chuẩn:
+  `"bieucam": [[0, {"dau-don": 1}], [2, {"quyet-tam": 0.8}]]`, hoặc giữ cả shot `"bieucam_co": {"cuoi-khay": 0.8}`.
+  Tên: `dau-don, nghien-rang, gian-du, cuoi-khay, kinh-hai, quyet-tam, met-la, nghi-ngo, buon-lang, ngac-nhien, cam-dong, lanh-lung, so-hai, mim-cuoi, khinh-bi, ngu-ngac`.
+- **Xoắn cổ tay** (nhanvat.js): 55% góc xoay cổ tay dồn sang cẳng tay → hết "xoắn kẹo" khi ngửa/ úp tay.
+- **Kiểm tra** (shot.html): `"sang_toi_da": 6.5` = trần độ sáng mặt (mặc định ban ngày 6,5/ trong nhà-đêm 4,2); "khung trống" không báo khi `"co_y_trong": true` (shot) hoặc `"co_y": true` (mốc máy) hoặc máy nhìn điểm cách mọi nhân vật > 3 m; "người nói mất đầu" không báo khi máy đang quay người khác có đầu trong khung.

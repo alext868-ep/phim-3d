@@ -310,6 +310,16 @@ function viTriNv(ctx, id) { const o = ctx?.nv?.[id]; const dd = ctx?.defs?.[id];
 function gocToi(a, dich, ctx, id) { const p = typeof dich === 'string' ? viTriNv(ctx, dich.replace(/^nv:/, '')) : dich; const me = a.vi || a.tu; if (!p || !me) return 0; return Math.atan2(p[0] - me[0], p[1] - me[1]) * 180 / Math.PI + (a.lech_huong || 0); }
 function giaiHuong(a, nv, ctx) { if (!a || (typeof a.huong !== 'string' && !Array.isArray(a.huong) && typeof a.tu_huong !== 'string')) return a; const b = { ...a };
   if (typeof a.huong === 'string' || Array.isArray(a.huong)) b.huong = gocToi(a, a.huong, ctx); if (typeof a.tu_huong === 'string') b.tu_huong = gocToi(a, a.tu_huong, ctx); return b; }
+// ---------- BIỂU CẢM TRỘN (backlog N3, phim-my-thuat): tên biểu cảm riêng → trộn từ 14 biểu cảm chuẩn VRM ----------
+// dùng trong shot: "bieucam": [[0, {"dau-don": 1}], [2, {"quyet-tam": 0.8, "aa": 0.2}]] — số = độ mạnh 0..1, trộn được với biểu cảm chuẩn
+export const BIEUCAM = {
+  'dau-don': { sad: 0.7, blink: 0.45, angry: 0.35, ee: 0.3 }, 'nghien-rang': { angry: 0.9, ee: 0.5, blink: 0.15 }, 'gian-du': { angry: 1, blink: 0.1, aa: 0.15 },
+  'cuoi-khay': { happy: 0.35, relaxed: 0.45, blink: 0.25, angry: 0.12 }, 'kinh-hai': { surprised: 0.95, sad: 0.35, oh: 0.45 }, 'quyet-tam': { angry: 0.45, relaxed: 0.15, blink: 0.12 },
+  'met-la': { relaxed: 0.55, sad: 0.4, blink: 0.55, aa: 0.25 }, 'nghi-ngo': { angry: 0.3, blink: 0.3, relaxed: 0.2 }, 'buon-lang': { sad: 0.85, blink: 0.35 }, 'ngac-nhien': { surprised: 0.75, aa: 0.3 },
+  'cam-dong': { sad: 0.5, happy: 0.4, blink: 0.25 }, 'lanh-lung': { relaxed: 0.5, blink: 0.2, angry: 0.1 }, 'so-hai': { surprised: 0.6, sad: 0.55, ih: 0.2 }, 'mim-cuoi': { happy: 0.45, relaxed: 0.3 },
+  'khinh-bi': { angry: 0.35, relaxed: 0.4, blink: 0.3, happy: 0.1 }, 'ngu-ngac': { surprised: 0.4, aa: 0.45, relaxed: 0.2 },
+};
+function moBieuCam(e) { let o = null; for (const k of Object.keys(e)) { const r = BIEUCAM[k]; if (!r) continue; o = o || { ...e }; delete o[k]; for (const [b, v] of Object.entries(r)) o[b] = Math.max(o[b] || 0, v * e[k]); } return o || e; }
 // ---------- đánh giá một nhân vật tại thời điểm t ----------
 const LINE_ON = (ctx, id, t) => !!(ctx.dangNoi && ctx.dangNoi(id, t));
 export function tuThe(nv, d, t, ctx) {
@@ -358,8 +368,8 @@ export function tuThe(nv, d, t, ctx) {
   } else nv._lookTgt = null;
   // biểu cảm theo mốc
   const ex = { ...(p.expr || {}) };
-  let daNham = false; for (const [tt, e] of (d.bieucam || [])) { const k = seg(t, tt, tt + (daNham && e.blink == null ? 0.12 : 0.3)); if (k > 0) { for (const key of Object.keys(e)) ex[key] = lerp(ex[key] || 0, e[key], k); if (daNham && e.blink == null) ex.blink = lerp(ex.blink || 0, 0, k); } if (e.blink != null) daNham = e.blink > 0.3; } // mốc trước nhắm mắt, mốc sau không nhắc tới → mở mắt lại (trước đây nhắm luôn tới hết cảnh)
-  if (d.bieucam_co) Object.assign(ex, d.bieucam_co);
+  let daNham = false; for (const [tt, e0] of (d.bieucam || [])) { const e = moBieuCam(e0); const k = seg(t, tt, tt + (daNham && e.blink == null ? 0.12 : 0.3)); if (k > 0) { for (const key of Object.keys(e)) ex[key] = lerp(ex[key] || 0, e[key], k); if (daNham && e.blink == null) ex.blink = lerp(ex.blink || 0, 0, k); } if (e.blink != null) daNham = e.blink > 0.3; } // mốc trước nhắm mắt, mốc sau không nhắc tới → mở mắt lại (trước đây nhắm luôn tới hết cảnh)
+  if (d.bieucam_co) Object.assign(ex, moBieuCam(d.bieucam_co));
   // nhép miệng
   const m = ctx.mieng?.(nv.id, t) || 0;
   if (!d.khong_dien) {

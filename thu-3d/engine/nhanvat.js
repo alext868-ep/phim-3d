@@ -198,7 +198,8 @@ export function datTuThe(nv, p) {
     }
     else { up.rotation.set(0.05, 0, -k * 1.3); lo.rotation.set(0, -k * 0.25, 0); }
     const wr = p[sd === 'left' ? 'wristL' : 'wristR'];
-    if (wr) hd.rotation.set(wr[0], wr[1] * k, wr[2] * k); else hd.rotation.set(0, 0, 0);
+    // backlog N4: xoắn cổ tay (quanh trục cẳng tay) chia 55% cho cẳng tay → hết "xoắn kẹo" ở cổ tay (mẫu không có xương twist)
+    if (wr) { const tw = wr[0] * 0.55; lo.rotateX(tw); hd.rotation.set(wr[0] - tw, wr[1] * k, wr[2] * k); } else hd.rotation.set(0, 0, 0);
     const gc = ngonCam(nv, sd); if (gc) ngonTheoCam(nv, sd, gc); else fingers(nv, sd, p[sd === 'left' ? 'fingL' : 'fingR'] || 'relax'); // đang cầm đồ: ngón ôm theo kiểu cầm
   }
   const em = nv.vrm.expressionManager; if (em) for (const k of [...EXPR, ...BC_RIENG]) em.setValue(k, clamp((p.expr || {})[k] || 0));
