@@ -196,6 +196,11 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## THÚ TRIỆU HỒI — THÂN RỒNG VẢY CÁ CHÉP (phim-canh-danh 03/01/2027)
+- Thân `linh-long` hết kiểu "lưới kẻ ô": vảy cá chép hàng so le (viền sáng, lòng đậm dần), bụng (mặt hướng xuống) tấm vảy ngang pha vàng kim — đúng đặc điểm long (sinh-vat.md). Ảnh: `xuat/anh-thu/than-rong-vay.jpg`.
+- Chân móng ưng: mô hình CC0 chân dính liền vòng cuộn, tách hỏng → chưa làm; tìm mô hình chân/ móng riêng có giấy phép (việc sau).
+- RENDER LẠI: mau-trieu-hoi (đã trong HANG-RENDER, gộp với đầu rồng mới). Tập kế tiếp có rồng tự dùng.
+
 ## THÚ TRIỆU HỒI — ĐẦU RỒNG THẬT (phim-canh-danh 03/01/2027, theo chủ dự án "đầu rồng như thổi bóng bay")
 - Bỏ đầu rồng tự nặn bằng khối cầu. Đầu mới cắt từ mô hình **rồng Trung Hoa CC0** (Mint free library, mint.gg/free-3d-models/chinese-dragon — CC0 1.0, không cần ghi công): sọ + mõm dài + nanh + gờ mày + sừng hươu + bờm trước; tách **hàm dưới** để há khi gầm. Công cụ `thu-3d/tai_sinh_vat.py` (tải + cắt + đưa về hệ chuẩn) → `tai-ve/sinh-vat/dau-rong.glb` (không commit; mac_tu_chay tự tải). Giấy phép: `thu-3d/tai-ve/sinh-vat/GIAY-PHEP.md`.
 - engine/linhthu.js: phủ shader năng lượng lên đầu thật (giữ vân mô hình pha màu công pháp, viền fresnel, sừng ánh vàng), **râu dài** dải uốn sóng từ mép mõm, mắt rực đặt đúng hốc mắt. Thiếu tệp → KIEM + đầu khối tạm (không quay cận).

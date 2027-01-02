@@ -58,10 +58,15 @@ function vatLieu(M) {
         if (nz < tan) discard;                                                       // tan biến lấm tấm
         float fr = pow(1. - abs(dot(normalize(vN), normalize(vV))), 2.2);           // viền fresnel
         float chay = 0.5 + 0.5 * sin(s * 46. - t * 7. + n2(vec2(s * 12. - t * 2., vUv.y * 4.)) * 6.); // vân năng lượng chảy dọc thân
-        float vay = smoothstep(0.55, 0.95, fract(s * 90. + floor(vUv.y * 10.) * 0.5)) * 0.35;        // vảy mờ
+        // vảy cá chép: hàng so le, mỗi vảy là cung tròn có viền sáng + lòng đậm dần về gốc (thay lưới kẻ ô cũ — nhìn như lưới thép)
+        vec2 g = vec2(s * 64., vUv.y * 9.); g.x += mod(floor(g.y), 2.) * 0.5; vec2 f = fract(g) - vec2(0.5, 0.); float d = length(f * vec2(1., 1.25));
+        float vay = smoothstep(0.36, 0.46, d) * (1. - smoothstep(0.46, 0.6, d)) * 0.7; float long_ = 0.5 + 0.75 * (1. - clamp(d * 1.5, 0., 1.));
+        float bung = smoothstep(-0.02, -0.42, vN.y) * step(0.001, s);                // bụng (mặt hướng xuống): tấm vảy ngang màu vàng kim
+        float tam = smoothstep(0.78, 0.95, fract(s * 52.));
         float mep = smoothstep(hien - 0.06, hien, s) * 1.5;                          // mép đang thành hình sáng rực
-        vec3 c = mix(mau * 0.6, mix(mau, vec3(1.), 0.3), fr) + mau * chay * 0.35 + mau * vay + vec3(mep);
-        float a = (0.16 + 0.75 * fr + 0.2 * chay + vay * 0.5 + mep) * trong * (1. - tan);
+        vec3 c = mix(mau * 0.6, mix(mau, vec3(1.), 0.3), fr) * long_ + mau * chay * 0.35 + mix(mau, vec3(1.), 0.4) * vay + vec3(mep);
+        c = mix(c, mix(mau, vec3(1., 0.86, 0.5), 0.6) * (0.75 + 0.3 * chay) * (1. - 0.3 * tam), bung * 0.9);
+        float a = (0.16 + 0.75 * fr + 0.2 * chay + vay * 0.6 + mep + bung * 0.35) * trong * (1. - tan);
         float che = clamp(dac + 0.3 * fr, 0., 1.) * trong * (1. - tan); gl_FragColor = vec4(c * a + mau * 0.32 * che * (0.55 + 0.45 * abs(vN.y)), che); }` });
 }
 
