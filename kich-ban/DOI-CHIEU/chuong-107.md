@@ -1,4 +1,5 @@
 # Đối chiếu chương Trung 107 — "Ánh sáng hạt gạo"
+n> **Lật theo bản cũ (02/01/2027):** nguồn chuẩn = bản cũ/ đa số bản dịch Việt. Các dòng dưới đây "Chọn: Trung" về tình tiết/ đoạn chỉ bản Việt có → nay **theo bản Việt**, trừ lỗi dịch rõ ràng/ mâu thuẫn logic (ghi riêng). Kịch bản tập 51–59 đã sửa theo.
 
 - **Trung:** Khởi Điểm, chương 107 "Mễ lạp chi quang".
 - **Việt (truyenhoan):** chương 90 "Mễ Lạp chi quang". **Việt (metruyenchu):** chương 90 (chữ trùng truyenhoan).
@@ -20,3 +21,22 @@
 | lech-vn.txt (Việt 90): "Khuôn mặt Vương Lâm lạnh như băng lẩm bẩm: 'Là hắn?'" | — | có | có | — | **chỉ tách đoạn**, không thiếu chữ |
 
 **Tổng:** 11 chỗ lệch · sửa kịch bản 0 chỗ (kịch bản đã theo Trung).
+
+### Chọn theo bản cũ (02/01/2027 tối)
+Luật mới: theo bản Việt (bản cũ, 2 trang) cho tình tiết/ con số; chỉ giữ Trung khi bản Việt sai rõ.
+
+| Chỗ lệch | Chọn theo bản cũ (02/01/2027 tối) | Shot |
+|---|---|---|
+| Tên cốc | giữ **Quyết Minh cốc** — "Quang Minh Cốc" là lỗi gõ (cùng bản Việt nơi khác ghi Quyết Minh) | — |
+| Cây trúng hạt gạo | **Việt: hoá bông tuyết** | S54-23 |
+| Vùng băng lần 1 | **Việt: ba trăm thước** | S54-25 (+ Mạch, HU) |
+| Chất hạt gạo | giữ "không cùng hạng" — câu Việt "có thể so sánh được" cụt, trái logic cả đoạn (hạt gạo mạnh hơn hẳn) | S54-30 DẪN giữ |
+| Lời VL | **Việt: "đúng là một thứ pháp bảo rất tốt!"** | S54-30 |
+| Giờ hồi linh lực | **Việt: nửa đêm** | S54-32 |
+| Cần ném bao nhiêu hạt | **Việt: mười mấy** | S54-35 |
+| Gộp ba thành một | **Việt: làm thêm được ba hạt nữa** | S54-36 |
+| Ngọc phù phòng ngự | **Việt: một ngọc phù, lấy từ túi trữ vật** | S54-37 |
+| Vùng băng lần 2 | **Việt: khoảng một dặm** | S54-45, S54-46 |
+| Thuộc tính kiếm | **Việt: "cực hàn"** | S54-53 (+ Mạch) |
+
+**Kết quả (bản cũ):** 11 chỗ · lật theo Việt 9 · giữ 2 (lỗi gõ tên cốc; câu Việt cụt nghĩa).

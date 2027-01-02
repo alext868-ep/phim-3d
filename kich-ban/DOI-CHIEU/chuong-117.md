@@ -1,4 +1,5 @@
 # Đối chiếu chương Trung 117 (chương trả phí)
+n> **Lật theo bản cũ (02/01/2027):** nguồn chuẩn = bản cũ/ đa số bản dịch Việt. Các dòng dưới đây "Chọn: Trung" về tình tiết/ đoạn chỉ bản Việt có → nay **theo bản Việt**, trừ lỗi dịch rõ ràng/ mâu thuẫn logic (ghi riêng). Kịch bản tập 51–59 đã sửa theo.
 
 - **Nguồn:** (1) Khởi Điểm — **không có**: chương 117 là chương VIP trả phí (không mua), không lấy được bản Trung; (2) truyenhoan — Việt 100 "Vương Lâm bỏ mạng"; (3) metruyenchu — Việt 100 "Vương Lâm bỏ mạng". Ngày 02/01/2027.
 - **Tập:** 59.
@@ -15,3 +16,6 @@
 | Chỗ đeo túi DHN | không có nguồn (Trung 116: "eo") | "trên lưng" | = | "bên eo" (giữ) | Liền mạch với Trung 116; đã ghi ở Tập 59 |
 
 **Kết quả:** 6 chỗ đánh dấu; **sửa 1** (S59-42 + dòng Mạch); 2 chỗ chờ bản Trung (Hoàng Tuyền Tông, "mấy nghìn thước").
+
+### Chọn theo bản cũ (02/01/2027 tối)
+Không có dòng nào chọn Trung thay Việt (chương này không có bản Trung) → **không lật**. Giữ hai chỗ sửa theo logic truyện: Đằng Lệ → "sai người" (nhân vật đã chết — lỗi Việt), túi "bên eo" (bản Việt tự lệch giữa ch.99 và ch.100). "Hoàng Tuyền Tông", "mấy nghìn thước" giữ đúng bản Việt. Tập 59 giữ 76 shot.

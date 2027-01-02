@@ -9,7 +9,7 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 - **Mở (0–12s):** nhắc: Lý Sơn bán bom do hắn điều khiển bằng thần thức; VL mua ba quả. → tiêu đề.
 - **Giải mã quả bom (12–60s):** Lý Sơn rao tín vật Hợp Hoan Tông; VL về vườn, soi bom — **bên trong có một đạo thần thức của Lý Sơn**; VL bắt chước — **bọc thần thức mình quanh nó** (muốn xoá lúc nào cũng được).
 - **Ý tưởng (60–95s):** "thần thức dùng được thế — vậy **ngưng tụ lên hạt châu** được không?"; soi lâu — không gì; ra chỗ kín trong núi, **vào mộng, toả toàn bộ thần thức**.
-- **Bóng tối (95–130s) — khối bí ẩn:** nửa nén, một nén, hai nén nhang… vật phát sáng gần nhất **tắt** → **dây chuyền** — cả mộng cảnh chìm vào **bóng tối tuyệt đối**.
+- **Bóng tối (95–130s) — khối bí ẩn:** một phút, ba phút, mười phút, ba mươi phút… vật phát sáng gần nhất **tắt** → **dây chuyền** — cả mộng cảnh chìm vào **bóng tối tuyệt đối**.
 - **Giọng nói (130–245s) — khối tiết lộ lớn:** "Thiên Nghịch châu… linh động kỳ giả viên mãn…"; ba mươi năm bị giám sát; lão mắng VL hiền — "ai chọc ngươi, giết kẻ đó"; khen Trương Hổ, Lưu; giục tu tới **anh biến kỳ**; giảng **tu chân quốc cấp 1–6**, Hoá Thần, tu chân liên minh; **đốm sáng = nguyên anh tinh hoa** của lão; vì sao không ai nhìn thấu VL; **lai lịch**: tranh Thiên Nghịch châu, bị huỷ nhục thân, trốn vào châu, **không ra được**; định đoạt xá VL — không thể; châu cần **ngũ hành** để nhận chủ; xưng tên: **Tư Đồ Nam**.
 - **Kết (245–280s):** "Có người tới!" — bị đẩy ra; (đôi nội môn lén tới chỗ vắng — VL lặng lẽ rời đi); VL về phòng ngẫm: không tin hết — nhưng **tu chân quốc phân cấp** thì chắc thật; nhìn hạt châu — giờ đã biết tên. "Tập sau: Thương Tùng phong".
 
@@ -88,7 +88,7 @@ Trong bóng tối mộng cảnh: VL ở **giữa-dưới**, giọng TDN **từ t
 - HU: thần thức bung tròn (chính) · ÂT: ù trầm dâng.
 
 #### S23-14 · 4.0s · ghép thời gian · MÁY: YÊN
-- 3 nhịp: chữ nổi "**nửa nén nhang**" — "**một nén**" — "**hai nén**"; VL vẫn ngồi, mồ hôi trán (duy trì thần thức mệt); vật phát sáng **không đổi**.
+- 4 nhịp: chữ nổi "**một phút**" — "**ba phút**" — "**mười phút**" — "**ba mươi phút**"; VL **sờ quai hàm** buồn rầu; VL vẫn ngồi, mồ hôi trán (duy trì thần thức mệt); vật phát sáng **không đổi**.
 - VL (thì thầm, nhăn mặt): "Chẳng lẽ… thật sự không lưu thần thức vào hạt châu được?"
 
 ## ĐOẠN D — BÓNG TỐI (khối bí ẩn)
@@ -150,7 +150,7 @@ Trong bóng tối mộng cảnh: VL ở **giữa-dưới**, giọng TDN **từ t
 - VL: "Tiền bối, vãn bối…"
 
 #### S23-28 · 4.6s · TOÀN · MÁY: YÊN
-- TDN (cắt ngang): "**Đừng cắt lời, ta chưa nói xong!** Cái môn phái nhỏ của các ngươi cũng có mấy đứa con gái xinh xắn — tiểu tử nhà ngươi đúng là **không biết hưởng thụ**! Đổi là lão phu…" (giọng nhỏ lại, **cười khà khà** đầy tà khí) "…hừ hừ — ba mươi năm rồi lão phu chưa được nếm lại cảm giác ấy."
+- TDN (cắt ngang): "**Đừng cắt lời, ta chưa nói xong!** Cái môn phái nhỏ của các ngươi cũng có mấy đứa con gái xinh xắn — tiểu tử nhà ngươi đúng là **không biết hưởng thụ**! Đổi là lão phu…" (giọng nhỏ lại, **cười khà khà** đầy tà khí) "…hừ hừ — lão phu mới **ba mươi tuổi** đã nếm qua cái cảm giác ấy rồi."
 - Diễn: quầng đỏ **híp lại** như cười.
 - Lưu ý: **không nói rõ hơn** — chỉ để người xem hiểu lão là kẻ tà dâm.
 
@@ -233,8 +233,8 @@ Trong bóng tối mộng cảnh: VL ở **giữa-dưới**, giọng TDN **từ t
 - Diễn: cách mười trượng, **hai bóng người** (một nam một nữ nội môn, áo đỏ – áo trắng) lén lút đi tới, **dừng sau một bụi cây**, **thì thầm to nhỏ**, tựa vào nhau.
 - DẪN (nhỏ): "Một đôi nội môn lén tới chỗ vắng hẹn hò."
 - NGHĨ VL (nhận ra): "Cùng đi tập huấn với ta…"
-- Diễn: VL **nhẹ nhàng đứng dậy**, lặng lẽ **rời đi** theo lối khác (không quay đầu).
-- Lưu ý: không quay gì thêm.
+- Diễn: VL **tò mò nhìn về phía ấy một lúc** (máy ở sau lưng VL, đôi kia chỉ là hai bóng mờ sau bụi cây), rồi **nhẹ nhàng đứng dậy**, lặng lẽ **rời đi** theo lối khác.
+- Lưu ý: không quay gì thêm — chỉ tiếng thì thầm xa.
 
 #### S23-48 · 3.6s · TRUNG VL về phòng · MÁY: YÊN
 - Bối cảnh: B35 phòng nhỏ, đèn dầu.
@@ -260,7 +260,7 @@ Trong bóng tối mộng cảnh: VL ở **giữa-dưới**, giọng TDN **từ t
 - DẪN: "Ba ngày sau — giao lưu chính thức. Ở **Thương Tùng phong**."
 
 #### S23-54 · 4.0s · TOÀN Thương Tùng phong (nhá) · MÁY: đẩy vào 8% — kết tập
-- Diễn: mây mù trên Thương Tùng phong **rẽ ra một khe** — thấp thoáng **tám khối bạch ngọc khổng lồ** đứng quanh một thạch đài, toả **ánh sát khí lạnh**.
+- Diễn: mây mù trên Thương Tùng phong **rẽ ra một khe** — thấp thoáng **tám cột bạch ngọc khổng lồ** đứng quanh một thạch đài, toả **ánh sát khí lạnh**.
 - ÂT: nhạc trận mạc trầm → trống một tiếng. Chữ: "Tập sau: **Thương Tùng phong**".
 
 ---
@@ -270,4 +270,5 @@ Trong bóng tối mộng cảnh: VL ở **giữa-dưới**, giọng TDN **từ t
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự. Ghi chú: lời thô tục của Tư Đồ Nam và cảnh đôi nam nữ (chương 47) cố ý nói giảm vì chuẩn nội dung YouTube — ý nghĩa giữ nguyên.
-- Đối chiếu bản dịch Việt (02/01/2027, Vn 46 + đầu Vn 47): thêm S23-02a (VL chào Lý Sơn "Vương mỗ cáo từ" trước khi Lý Sơn dặn với theo); sửa thoại: không. Khác biệt nhỏ giữ nguyên: bản Việt đo thời gian toả thần thức bằng phút (một, ba, mười, ba mươi phút) — kịch bản giữ "nửa nén / một nén / hai nén nhang"; câu dâm tà của Tư Đồ Nam bản Việt nói rõ hơn ("ba mươi tuổi đã nếm") — kịch bản nói giảm; bản Việt để VL tò mò nhìn đôi nam nữ một lúc rồi mới đi — kịch bản cho VL lặng lẽ rời đi ngay (chuẩn nội dung); câu "môn phái nhìn giống như hổ" ở bản Việt là dịch nhầm tên Trương Hổ — kịch bản đúng.
+- Đối chiếu bản dịch Việt (02/01/2027, Vn 46 + đầu Vn 47): thêm S23-02a (VL chào Lý Sơn "Vương mỗ cáo từ" trước khi Lý Sơn dặn với theo). Câu "môn phái nhìn giống như hổ" ở bản Việt là dịch nhầm tên Trương Hổ — kịch bản đúng.
+- Viết lại theo bản cũ (02/01/2027, Việt 46 + đầu 47 trên truyenhoan + metruyenchu — cùng một bản dịch): chương này **bản cũ và bản sửa cùng mạch**, không đổi tình tiết, không thêm shot. Lật các chỗ trước đây chọn theo bản Trung sang bản Việt: đo thời gian toả thần thức "một, ba, mười, ba mươi phút" (S23-14, Mạch); Tư Đồ Nam "mới ba mươi tuổi đã nếm" (S23-28, vẫn nói giảm phần dâm tà — chuẩn nội dung, ý giữ nguyên); VL tò mò nhìn đôi nam nữ một lúc rồi mới đi (S23-47, chỉ thấy hai bóng mờ, không quay gì thêm). Chi tiết: `kich-ban/DOI-CHIEU/viet-046.md`, `viet-047.md`.

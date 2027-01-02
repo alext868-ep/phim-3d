@@ -1,19 +1,19 @@
 # Tập 22 — "Độc rết" (Chương 43–45)
 
-~4'40" · 58 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` · tóm tắt `truyen/tom-tat-chuong-41-50.md`.
-Mã: VL = vuong-lam-20t-ao-do · CHA (hồi ức, ~40 → già hơn) · VL-BE (VL ~10 tuổi — vuong-lam-15t thu nhỏ 0.8) · THAYLANG (dan-lang-1 râu bạc) · VH = vuong-hao-20t · TAM = tam-su-huynh · LS = ly-son · TRIEU = đệ tử họ Triệu (de-tu-hnp đổi mặt) · TH2 = ton-hao · DTHD · nội môn · NGO.
+~6'20" · 77 shot · 16:9. **Theo bản cũ** (bản dịch Việt 43–45; đối chiếu `kich-ban/DOI-CHIEU/viet-043…045.md`). Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` · tóm tắt `truyen/tom-tat-chuong-41-50.md`.
+Mã: VL = vuong-lam-20t-ao-do · CHA (hồi ức, ~40 → già hơn) · VL-BE (VL ~10 tuổi — vuong-lam-15t thu nhỏ 0.8) · THAYLANG (dan-lang-1 râu bạc) · VH = vuong-hao-20t (gầy rộc, xanh xao) · TAM = tam-su-huynh = **Lữ Vân Kiệt** (lần đầu gọi tên) · C3 (tam-thuc, cha VH — hình mờ) · MEVH (mẹ VH — nu-quyen đổi màu, hình mờ) · DTTK (đệ tử Tàng Kinh Các — de-tu-hnp áo đen, hồi ức) · LS = ly-son · TRIEU = đệ tử họ Triệu (de-tu-hnp đổi mặt) · TH2 = ton-hao · DTHD · nội môn · NGO.
 Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
 ## Mạch
 - **Mở (0–12s):** nhắc: VL bị giao cho rết ăn; khí đen của rết. → tiêu đề.
 - **Hồi ức cha (12–70s) — cảm xúc:** trẻ làng bắt rết con; cha nghèo lên núi đốn gỗ, **phong hàn nhập thể** suýt chết; bệnh căn — **trời mưa đau khắp người**; VL bé bắt rết cho cha; giờ: **rết to — độc có thể trị dứt bệnh cha**; bài thuốc dân gian làm rết nhả độc.
-- **Vương Hạo (70–130s):** lén chui ra cửa hông đan phòng (Tam sư huynh đang luyện đan); VH 4 năm không gặp, hớn hở hỏi tu vi; VL quét thần thức — **linh khí VH chạy lối quái dị, rút tinh khí ngũ tạng** (điềm xấu); VH: "công pháp em lén đổi được"; nhận lời nấu thuốc.
-- **Lý Sơn rao hàng (130–215s) — hài:** khách phòng đông người; **Tý Ngọ kim tiền kiếm** "trộm ra được" — đồng môn vạch là đồ giả; họ Triệu mua "cho cha mổ lợn"; **bom thối** thử nổ (vách nứt, hôi); Lý Sơn nghĩ thầm âm mưu; rao "chống tình địch"; nhắm VL "phế vật — khách sộp".
-- **Bí mật quả bom (215–265s):** Tôn Hạo thử ném — VL **cảm được tia linh khí từ Lý Sơn lúc bom nổ** (bom do Lý Sơn điều khiển); Tôn Hạo mua 10 quả; Lý Sơn nghĩ: "người ngoài lấy dùi đập cũng không nổ!"
-- **Kết (265–280s):** Lý Sơn thấy VL cười như không cười — bị **một ánh mắt nhìn thấu**; VL mua 3 quả bằng phù; Lý Sơn thầm: "cảm giác khác thường — ngươi sẽ nhớ suốt đời". "Tập sau: Thiên Nghịch".
+- **Vương Hạo — dược lô (70–230s) — khối bi kịch (bản cũ):** VH lách ra cửa hông đan phòng (Tam sư huynh đang luyện đan), thở dài, kéo VL chạy xa; hỏi tu vi; VL quét thần thức — **linh khí VH chạy lối quỷ dị, bị ngũ tạng hút dần — sắp khí tán thân vong**; VH kể: giao dịch hội không đổi được Tạo Hoá Đan → **Lữ Vân Kiệt** cho một viên, đổi lấy làm dược đồng, đưa công pháp "tốt hơn bản môn"; hai năm thân suy, đút lót Tàng Kinh Các → **Lô Hoả Khai Đỉnh đại pháp** (Lỗ quốc 500 năm trước, mười người một hai người sống); **bị luyện làm dược lô — nhân thọ đan thêm ba năm tuổi thọ**; đồng tử không thuộc về mình, cha mẹ bị doạ, còn ~một năm; "sau này giết Lữ Vân Kiệt báo thù cho em" — VL gật; VL **không nhắc bài thuốc**; VH nhớ ngày thi dưới chân núi, bỏ đi; **VL ngộ đạo: "cá lớn nuốt cá bé"**.
+- **Lý Sơn rao hàng (230–315s) — hài:** khách phòng đông người; **Tý Ngọ kim tiền kiếm** "trộm ra được" — đồng môn vạch là đồ giả; họ Triệu mua "cho cha mổ lợn"; **bom thối** thử nổ (vách nứt, hôi); Lý Sơn nghĩ thầm âm mưu; rao "chống tình địch"; nhắm VL "phế vật — khách sộp".
+- **Bí mật quả bom (315–365s):** Tôn Hạo thử ném — VL **cảm được tia linh khí từ Lý Sơn lúc bom nổ** (bom do Lý Sơn điều khiển); Tôn Hạo mua 10 quả; Lý Sơn nghĩ: "người ngoài lấy dùi đập cũng không nổ!"
+- **Kết (365–380s):** Lý Sơn thấy VL cười như không cười — bị **một ánh mắt nhìn thấu**; VL mua 3 quả bằng phù; Lý Sơn thầm: "cảm giác khác thường — ngươi sẽ nhớ suốt đời". "Tập sau: Thiên Nghịch".
 
 ## Ánh sáng
-chiều muộn quảng trường → **hồi ức màu sepia ấm** (làng, nhà cũ, **mưa xám** khi cha đau) → chạng vạng đan phòng: **lửa lò đỏ** hắt qua khe cửa hông → đêm khách phòng: đèn lồng treo, **ánh lam từ kim tiền kiếm**, tro đen + khói xanh xám thối (hài) → nhân vật đứng dưới đèn lồng.
+chiều muộn quảng trường → **hồi ức màu sepia ấm** (làng, nhà cũ, **mưa xám** khi cha đau) → chạng vạng đan phòng: **lửa lò đỏ** hắt qua khe cửa hông → chỗ vắng chạng vạng: trời tím lạnh, mặt VH xám xanh; **hồi ức Lữ Vân Kiệt lam xám lạnh** (đối lập lửa lò đỏ), minh hoạ dược lô: **đỏ lửa + khói trắng**, không tả thân thể → VL ngộ đạo: **sao đầu hôm**, làn sáng trong như nước (lạnh, tĩnh) → đêm khách phòng: đèn lồng treo, **ánh lam từ kim tiền kiếm**, tro đen + khói xanh xám thối (hài) → nhân vật đứng dưới đèn lồng.
 
 ## Trục
 Đan phòng: cửa hông **trái**, VH chui ra kéo VL chạy **sang trái** (xa đan phòng). Khách phòng: Lý Sơn **giữa vòng**, khách Huyền Đạo Tông **phải**, Hằng Nhạc **trái**; VL đứng **mép trái-sau** quan sát.
@@ -77,56 +77,144 @@ chiều muộn quảng trường → **hồi ức màu sepia ấm** (làng, nhà
 - Diễn: VL **gật đầu**, quay người đi về phía Chính Viện.
 - NGHĨ VL: "Chỗ đủ thảo dược nhất phái — là **đan phòng**. Cũng nhân dịp… bốn năm chưa gặp Vương Hạo."
 
-## ĐOẠN C — VƯƠNG HẠO
+## ĐOẠN C — VƯƠNG HẠO (bản cũ: dược lô)
 
 #### S22-13 · 3.6s · TOÀN đan phòng chạng vạng · MÁY: YÊN
 - Bối cảnh: B42, chạng vạng; lửa lò đỏ hắt qua khe cửa lớn.
-- Diễn: VL tới — **cửa hông bên trái** hé mở, một người **lén lút chui ra** (VH 20t, áo cộc, tạp dề); thấy VL — VH **đặt ngón tay lên môi "suỵt"**, xua tay ra hiệu đi ra ngoài.
+- Diễn: VL tới — **cửa hông bên trái** hé mở, một người **cẩn thận lách ra** (VH 20t, áo cộc, tạp dề, **gầy rộc, mặt xanh xao**); thấy VL — VH **đặt ngón tay lên môi "suỵt"**, **thở dài** một hơi, vẫy tay ra hiệu VL ra ngoài trước.
 
 #### S22-14 · 3.0s · TRUNG xuyên vách (thần thức VL) · MÁY: YÊN
 - Diễn: (góc thần thức, nhìn xuyên vách mờ) trong đan phòng **TAM** mặt nghiêm nghị, **liên tục ném dược liệu vào lò đan** đỏ rực, hoàn toàn chuyên chú.
+- Diễn: VL khựng một nhịp, rồi đi ra xa.
 
 #### S22-15 · 3.6s · TOÀN VH kéo chạy · MÁY: theo (lia theo hai người chạy)
-- Diễn: VH rón rén ra tới chỗ VL, **không nói gì**, **kéo tay VL chạy một mạch** (sang trái) xa khỏi đan phòng; tới chỗ vắng mới dừng, thở hồng hộc.
+- Diễn: VH rón rén bước tới chỗ VL, **không nói gì**, **kéo tay VL chạy như điên** (sang trái) xa khỏi đan phòng; tới thật xa mới dừng, thở phào.
 
 #### S22-16 · 4.0s · TCN VH · MÁY: YÊN
-- Diễn: VH thở xong, **mặt đắc ý**, hỏi dồn. CHÚ THÍCH: "**Vương Hạo** — bốn năm sau".
-- VH: "Vương Lâm! Nghe nói bốn năm trước anh đi tập huấn — thế nào, giờ **Ngưng Khí tầng mấy** rồi?"
+- Diễn: VH thở hổn hển, **mắt vẫn sợ hãi liếc về phía đan phòng**, rồi quay lại hỏi dồn, mặt đầy **kỳ vọng**. CHÚ THÍCH: "**Vương Hạo** — bốn năm sau".
+- VH: "Vương Lâm! Nghe nói bốn năm trước anh đã bắt đầu tu luyện — giờ **Ngưng Khí tầng mấy** rồi?"
 
 #### S22-17 · 2.6s · TCN VL · MÁY: YÊN
 - VL: "Tầng ba… **ơ?**" — mắt VL **khựng lại** nhìn VH.
 
 #### S22-18 · 5.6s · nhìn xuyên thân VH · MÁY: YÊN — ĐIỂM NHẤN đáng ngại (CHẬM 1.0–4.6s)
-- Diễn: góc thần thức VL — người VH **như trong suốt**: đã **tầng một**, nhưng linh khí **không chạy theo đường bình thường** — mà theo **một lối rẽ quái dị** (đường sáng màu **tím sẫm** ngoằn ngoèo); mỗi vòng chạy qua, nó **rút một sợi sáng trắng mờ** từ **tim, gan, phổi…** (ngũ tạng phát sáng mờ) hoà vào dòng tím.
-- HU: dòng linh khí tím quái dị + sợi tinh khí bị rút (chính) · ÂT: tiếng ù trầm bất an.
-- DẪN: "Mỗi vòng chạy — nó lại rút một tia **tinh khí** từ ngũ tạng lục phủ của Vương Hạo."
+- Diễn: góc thần thức VL — người VH **như trong suốt**: đã **tầng một**, nhưng linh khí **không chạy theo đường bình thường** mà theo **một lối quỷ dị** (dòng sáng **tím sẫm** ngoằn ngoèo); mỗi vòng chạy qua, **tim, gan, phổi…** (lục phủ ngũ tạng phát sáng mờ) **hút lấy một phần linh khí**, nuốt vào trong — dòng tím **mỏng dần** sau mỗi vòng.
+- HU: dòng linh khí tím quái dị + ngũ tạng hút sáng (chính) · ÂT: tiếng ù trầm bất an.
+- DẪN: "Cứ đà này — chẳng bao lâu nữa, Vương Hạo sẽ **khí tán thân vong**."
 
 #### S22-19 · 2.6s · TCN VH · MÁY: YÊN
-- Diễn: VH **cười đắc ý**, nháy mắt.
+- Diễn: VH **cười chua xót**.
 - VH: "Anh nhìn ra rồi à?"
 
 #### S22-20 · 2.6s · TCN VL · MÁY: YÊN
-- Diễn: VL **nghiêm mặt**.
-- VL: "Vương Hạo — nói cho ta nghe, rốt cuộc là chuyện gì?"
+- Diễn: VL **gật đầu**, nghiêm mặt.
+- VL (trầm): "Vương Hạo — nói cho ta nghe, rốt cuộc vì sao lại thế này?"
 
-#### S22-21 · 4.0s · TCN VH · MÁY: YÊN
-- Diễn: VH **thần bí** liếc quanh, cười hì hì.
-- VH: "Công pháp em **lén đổi được** — hì hì. Đợi em luyện đại thành rồi kể anh nghe kỹ. À — anh Thiết Trụ, anh tìm em có việc gì?"
+#### S22-21 · 5.0s · TCN VH · MÁY: YÊN
+- Diễn: VH **nắm chặt nắm đấm**, nghiến răng.
+- VH: "Năm đó mình đi giao dịch hội — không đổi được **Tạo Hoá Đan**, em canh cánh mãi. Sau đó tình cờ… chủ nhân — **không** — **Lữ Vân Kiệt**… cho em một viên Tạo Hoá Đan, đổi lại em làm **dược đồng** cho hắn."
+- Hình mờ 1.0s: Tập 16 S16-50 — viên Tạo Hoá Đan vàng óng trên bãi giao dịch, giá vọt, VH hét giá.
 
-#### S22-22 · 3.4s · CẬN VL · MÁY: YÊN
-- Diễn: VL nhìn VH **thật sâu** — mày khẽ nhíu (bất an) → thấy VH đang hào hứng, **thôi không nói**.
-- NGHĨ VL: "Tu vi của nó… quá quái dị."
+#### S22-21a · 4.0s · hồi ức — TRUNG · MÁY: YÊN
+- Bối cảnh: hồi ức lạnh (lam xám) — đan phòng B42 ban đêm, lửa lò.
+- Diễn: TAM (áo đen viền bạc, mặt hiền hoà) **đặt một viên đan vàng** vào tay VH; VH **mừng rỡ cúi rạp**; TAM mỉm cười, rút ra **một quyển sách cũ bìa đỏ sẫm** đưa tiếp. CHÚ THÍCH: "**Lữ Vân Kiệt** — Tam sư huynh, chủ đan phòng".
+- VH (giọng kể): "Em mừng lắm. Rồi hắn đưa em một quyển công pháp — bảo còn **tốt hơn công pháp bản môn**. Em chẳng nghĩ nhiều — luyện luôn."
 
-#### S22-23 · 4.0s · TRUNG hai người · MÁY: YÊN
-- Diễn: VL kể (miệng nói, tiếng nhỏ dần — DẪN phủ lên), tay khoa khoa tả con rết, bài thuốc; VH **vỗ ngực bồm bộp**, gật lia lịa.
-- VH: "Chuyện nhỏ! Cứ để em! Thuốc gì em cũng kiếm được!"
-- Diễn: hai người nói thêm vài câu, VH vội vã quay về đan phòng.
+#### S22-21b · 3.0s · TCN VL · MÁY: YÊN
+- Diễn: VL **thở dài**, chìa tay.
+- VL: "Công pháp đâu? Đưa ta xem."
+- Diễn: VH lấy quyển sách đỏ sẫm **ném cho VL**; VL bắt gọn.
+
+#### S22-21c · 5.0s · TCN VH · MÁY: YÊN
+- Diễn: VH cúi nhìn hai bàn tay gầy guộc của mình.
+- VH: "Luyện được hai năm — người em mỗi ngày một yếu. Trong người cũng luyện ra linh khí, nhưng **không dùng được**. Em lén **đút lót mấy đệ tử Tàng Kinh Các**, nhờ họ tra tư liệu giùm — mới biết công pháp đó tên là **Lô Hoả Khai Đỉnh đại pháp**."
+- Hình mờ 1.0s: VH dúi túi đồ cho một đệ tử áo đen ở cửa Tàng Kinh Các, giá sách cao ngất, nến leo lét.
+
+#### S22-21d · 6.0s · ĐT sách + minh hoạ · MÁY: YÊN — khối (CHẬM 1.0–5.0s)
+- Diễn: VL lật từng trang, **càng xem mặt càng biến**. Minh hoạ mờ chồng lên trang sách (vệt sáng như nét vẽ):
+  - trái: **Ngưng Khí tam thiên** — linh khí toả **từ trong ra ngoài**, dịu, lan đều, người sáng ấm dần;
+  - phải: **công pháp này** — linh khí nhập thể cuộn thành **một cơn lốc xoáy** giữa bụng, xoáy lớn dần, rồi **nuốt linh khí trời đất từ ngoài vào**; cạnh đó một vầng sáng trắng (tinh khí) **mờ dần** — nếu vầng trắng tắt trước khi lốc xoáy thành hình, hình người **sụp tối**.
+- DẪN: "Ngưng Khí tam thiên ôn hoà, từ trong ra ngoài, chậm rãi lên tầng. Công pháp này thì vô cùng bá đạo: may mắn — lốc xoáy thành hình trước khi tinh khí tán hết thì sống; không thì — **chắc chắn chết**."
+- HU: nét minh hoạ sáng trên trang sách, lốc xoáy linh khí (chính) · ÂT: gió xoáy trầm.
+
+#### S22-21e · 3.6s · TCN VH · MÁY: YÊN
+- Diễn: VH nghiến răng, giọng hằn học.
+- VH: "Tàng Kinh Các ghi: đây là công pháp của **Lỗ quốc năm trăm năm trước**. Mười người luyện — chỉ **một hai người** may mắn thoát chết."
+
+#### S22-21f · 2.6s · CẬN VL · MÁY: YÊN
+- Diễn: mắt VL **chớp động** — đã nhìn ra mấu chốt.
+- VL: "Lữ Vân Kiệt cho ngươi luyện thứ này… là có ý gì?"
+
+#### S22-21g · 3.0s · CẬN VH · MÁY: YÊN — ĐIỂM NHẤN
+- Diễn: trong mắt VH **loé một tia hàn quang**; giọng âm trầm.
+- VH: "Hắn muốn đem em — làm **dược lô**."
+- ÂT: nhạc tắt, một tiếng trống trầm.
+
+#### S22-21h · 6.0s · minh hoạ dược lô · MÁY: YÊN — khối (CHẬM 1.0–5.0s)
+- Diễn: (minh hoạ theo lời kể — dựng bằng **ánh sáng và khói**, không tả thân thể) một **lò đan khổng lồ** đỏ rực trong bóng tối; trong quầng lửa chỉ thấy **một bóng người ngồi xếp bằng**, mờ như bóng in trên giấy dầu; **khói trắng** từ lò bốc lên, cuộn xoáy, **hút dần ánh sáng** của bóng người — bóng mờ đi, nhạt đi — khói **tụ lại thành một viên đan đỏ** sáng rực trên miệng lò.
+- VH (giọng kể): "Theo ghi chép trong Tàng Kinh Các — người luyện Lô Hoả Khai Đỉnh, **ngay trước lúc tinh khí tán hết mà chết**, nếu bị dùng một số thủ đoạn, có thể luyện ra **một viên nhân thọ đan**. Uống vào — **thêm ba năm tuổi thọ**."
+- HU: lửa lò, khói trắng cuộn, đan đỏ (chính) · ÂT: lửa reo, gió lò, một tiếng ngân mảnh khi đan thành.
+
+#### S22-21i · 2.6s · CẬN VL · MÁY: YÊN
+- Diễn: VL **hít một hơi khí lạnh**, tay siết quyển sách.
+- NGHĨ VL: "Tam sư huynh Lữ Vân Kiệt… **độc ác đến thế**."
+
+#### S22-22 · 6.0s · TCN VH · MÁY: YÊN
+- Diễn: VH cười khổ, lắc đầu.
+- VH: "Chuyện này em **không dám** tìm trưởng lão hay chưởng môn. Em đã là đồng tử của Lữ Vân Kiệt — theo quy củ, **sống chết không còn thuộc về mình**, hoàn toàn nằm trong tay hắn. Biết thế này, ngày ấy em đã không nhận làm dược đồng… giờ hối cũng muộn."
+
+#### S22-22a · 5.0s · hồi ức — TRUNG · MÁY: YÊN
+- Bối cảnh: hồi ức lạnh — đan phòng, một năm trước.
+- Diễn: TAM đứng quay lưng về lò, mặt **lạnh tanh**, nhìn VH đang quỳ; trong khói lò thoáng hiện **hình mờ C3 và MEVH** (cha mẹ VH) ở sân nhà quê; TAM **khép bàn tay** — hình mờ tan; VH cúi gục.
+- VH (giọng kể): "Một năm trước, hắn biết em đã phát hiện bí mật của công pháp — liền **đem cha mẹ em ra ép**."
+
+#### S22-22b · 4.6s · ĐT tay VH · MÁY: YÊN
+- Diễn: bàn tay gầy của VH **run run** dốc một bình ngọc — **cả nắm đan** lăn ra lòng tay; VH nhìn nắm đan như nhìn thuốc độc.
+- VH: "Giờ em thân bất do kỷ. Ngày nào cũng phải **nuốt rất nhiều linh đan**, linh khí trong người cứ tăng lên… Theo tiến độ này — em chỉ còn sống được **chừng một năm** nữa."
+
+#### S22-23 · 3.0s · TRUNG hai người · MÁY: YÊN
+- Diễn: VL **trầm mặc** một lúc.
+- VL: "Ngươi đã tính gì chưa? Có cần ta giúp không?"
+
+#### S22-23a · 6.0s · TCN VH · MÁY: YÊN
+- Diễn: VH **thở dài**, lắc đầu; rồi **nắm chặt lấy tay VL**, mắt đỏ hoe.
+- VH: "Anh mới tầng ba — không giúp được em đâu. Lữ Vân Kiệt đã **Ngưng Khí tầng sáu**, lại giỏi luyện đan, được chưởng môn quý lắm. Em hết hy vọng rồi." (siết tay) "Vương Lâm — mấy năm ở Hằng Nhạc, anh em mình là anh em tốt, anh là anh của em. Em xin anh một việc: sau này tu vi anh cao rồi — **giết Lữ Vân Kiệt, báo thù cho em!**"
+
+#### S22-23b · 2.6s · CẬN VL · MÁY: YÊN — điểm nhấn
+- Diễn: VL nhìn VH — **gật đầu thật mạnh**.
+
+#### S22-23c · 4.0s · TCN VH · MÁY: YÊN
+- Diễn: VH **cười thảm**.
+- VH: "Anh Thiết Trụ — anh tìm em có việc gì? Nhân lúc em còn sống, anh cần gì cứ nói. Linh đan à? Chỗ em còn nhiều lắm — anh lấy không?"
+
+#### S22-23d · 5.6s · CẬN VL · MÁY: YÊN
+- Diễn: VL nhìn VH **thật sâu** — rồi **lắc đầu**, không nhắc tới bài thuốc.
+- NGHĨ VL: "Ta muốn giúp nó… nhưng Lữ Vân Kiệt là tầng sáu. Thần thức ta có chút khác thường, dẫn lực thuật đã luyện trong mộng cảnh hơn hai mươi năm — nhưng **chưa từng giao thủ với ai**. Sức mình tới đâu… ta không dám chắc."
+
+#### S22-23e · 5.6s · TRUNG VH đi · MÁY: YÊN
+- Diễn: thấy VL im lặng, VH **cay đắng vỗ vỗ vạt áo**, cười gượng.
+- VH: "Anh Thiết Trụ — anh có bản lĩnh hơn em. Nhớ năm đó mình thi dưới chân núi… có lúc em thấy như một giấc mộng. Thời gian trôi nhanh thật…"
+- Diễn: VH thở dài, **quay người bước đi**, bóng gầy **nhỏ dần** vào chạng vạng.
+- Hình mờ 1.0s: Tập 2 — hai đứa trẻ quê (VL, VH 15 tuổi) đứng cạnh nhau trong hàng thử linh căn.
+
+#### S22-23f · 4.0s · TOÀN VL một mình · MÁY: YÊN
+- Diễn: VL **đứng ngây** tại chỗ, ngẩng nhìn trời chạng vạng, sao đầu hôm le lói.
+- VL (lẩm bẩm): "Cá lớn nuốt cá bé… tất cả đều dựa vào thực lực. Đây — chính là **giới tu chân** sao…"
+
+#### S22-23g · 6.0s · CẬN → TOÀN VL ngộ đạo · MÁY: YÊN — KHỐI (CHẬM 1.0–5.0s)
+- Diễn: một **làn sáng lạnh trong suốt** như **nước xối từ đỉnh đầu** chảy trùm xuống người VL, lan thành gợn trên mặt đất quanh chân; gió ngừng, lá lơ lửng một nhịp; mắt VL **trong vắt**.
+- DẪN: "Khoảnh khắc ấy, Vương Lâm bước vào một cảnh giới gọi là **ngộ đạo**. Không phải tu vi tăng vọt, cũng không phải thần thức — mà như bị dội nước lạnh lên đầu: **một lĩnh ngộ về quy luật của trời đất**. Muốn tu tiên — trước hết phải có **tâm tính của người tu tiên**."
+- HU: làn sáng như nước xối, gợn sáng quanh chân (chính) · ÂT: một tiếng chuông xa, rồi lặng.
+
+#### S22-23h · 3.6s · TCN VL · MÁY: YÊN
+- VL (lẩm bẩm): "Mạnh được yếu thua… thật sự là tâm tính người tu tiên nhất định phải có sao?"
+- Diễn: VL **thở ra một hơi dài** — thân hình **khẽ động, biến mất** tại chỗ (tàn ảnh mờ).
 
 ## ĐOẠN D — LÝ SƠN RAO HÀNG (hài)
 
 #### S22-24 · 3.6s · TOÀN khách phòng · MÁY: YÊN
 - Bối cảnh: **B51** khách phòng Huyền Đạo Tông — sân nhỏ trước dãy phòng khách, đèn lồng treo, đêm; **đông nghịt** đệ tử hai phái vây thành vòng.
-- Diễn: VL đang về thì **khựng**, nhìn về phía đó, **đổi hướng** đi tới.
+- Diễn: VL (thân hình hiện ra trên đường về vườn thuốc) chợt **khựng**, mặt thoáng cổ quái, nhìn về phía đó, trầm ngâm rồi **đổi hướng** đi tới.
 - Giọng LS (vọng, khoa trương): "…tuyệt thế trân bảo!"
 
 #### S22-25 · 5.6s · TRUNG LS giữa vòng · MÁY: YÊN
@@ -146,7 +234,7 @@ chiều muộn quảng trường → **hồi ức màu sepia ấm** (làng, nhà
 - NGHĨ VL (thoáng): "Người họ Triệu… tầng năm."
 
 #### S22-29 · 3.0s · TRUNG nội môn mỉa · MÁY: YÊN
-- ND (biết hàng, cười lạnh): "Chẳng qua một thanh **sắt thường** pha thêm ít **toái linh kim** — thế mà đem ra bán! Huyền Đạo Tông cũng chỉ đến thế!"
+- ND (biết hàng, cười lạnh): "Chẳng qua một thanh **sắt thường** pha thêm ít **linh kim** — thế mà đem ra bán! Huyền Đạo Tông cũng chỉ đến thế!"
 
 #### S22-30 · 3.6s · TCN LS · MÁY: YÊN
 - LS (không chút ngượng): "Sư huynh nói thế là sai — sư đệ ta đã nói rõ là đồ giả rồi, vậy mà Hằng Nhạc các vị vẫn có người mua đấy thôi! Thứ này mua về **sưu tầm** — thì tuyệt nhất!"
@@ -167,7 +255,7 @@ chiều muộn quảng trường → **hồi ức màu sepia ấm** (làng, nhà
 - Diễn: mọi người **há hốc mồm**; mấy nữ đệ tử **bịt mũi lùi** vội mấy bước, mặt nhăn nhó.
 
 #### S22-35 · 5.0s · TCN LS giải thích · MÁY: YÊN
-- LS (đắc ý): "Thế nào? **Ám khí độc môn** của Lý Sơn ta! Uy lực không lớn, nhưng trúng vào người — **tro đen này ngay ta cũng không rửa sạch được**. Nhất là **cái mùi** — ta khổ công gom dịch của **mấy chục loài dị thú** mà chế — tuyệt đối là **lợi khí làm người ta buồn nôn**!"
+- LS (đắc ý): "Thế nào? **Ám khí độc môn** của Lý Sơn ta! Uy lực không lớn, nhưng trúng vào người — **tro đen này ngay ta cũng không rửa sạch được**. Nhất là **cái mùi** — ta khổ công gom dịch của **hơn mười loài dị thú** mà chế — tuyệt đối là **lợi khí làm người ta buồn nôn**!"
 
 #### S22-36 · 2.6s · CẬN VL · MÁY: YÊN
 - Diễn: VL quét **thần thức** qua quả bom còn lại trong tay LS → **mặt thoáng kỳ quặc** (nhướng mày, khoé miệng giật).
@@ -212,7 +300,7 @@ chiều muộn quảng trường → **hồi ức màu sepia ấm** (làng, nhà
 - TH2: "Thứ này thật thần thế sao? Ngươi lấy ra mấy quả, để ta **chọn một quả thử** — nếu thật, ta mua mấy quả chơi."
 
 #### S22-46 · 3.6s · ĐT LS bày bom · MÁY: YÊN
-- Diễn: LS **lấy từ túi trữ vật mấy chục quả cầu đen**, **đặt nhẹ nhàng** xuống đất từng quả như sợ chúng nổ.
+- Diễn: LS **lấy từ túi trữ vật hơn mười quả cầu đen**, **đặt nhẹ nhàng** xuống đất từng quả như sợ chúng nổ.
 - LS: "Bảo bối này nhớ cho kỹ — **nhẹ tay cầm, nhẹ tay đặt**. Lúc dùng chỉ cần ném ra — gặp vật cản là **tự nổ**."
 
 #### S22-47 · 3.4s · TCN TH2 săm soi · MÁY: YÊN
@@ -242,7 +330,7 @@ chiều muộn quảng trường → **hồi ức màu sepia ấm** (làng, nhà
 - NGHĨ LS: "Ném mấy lần không thành, tới chỗ ta — ta chỉ thì thành một hai lần. Dù sao mấy hôm nữa ta đi rồi — có nghi cũng muộn."
 
 #### S22-54 · 4.6s · CẬN LS · MÁY: YÊN
-- Diễn: mấy chục quả gần hết; LS **liếc đám đông Hằng Nhạc đầy khinh bỉ**.
+- Diễn: bán mãi, chỉ còn lại hơn mười quả; LS **liếc đám đông Hằng Nhạc đầy khinh bỉ**.
 - NGHĨ LS: "Một lũ ngốc! Ba ngày sau không dùng thì thôi — cùng lắm bị ta lừa một vố. Dùng rồi — thì có trò hay! Quả bom này **hoàn toàn do ta điều khiển** — người ngoài có lấy **dùi đập** cũng không nổ! Mẹ nó — mong tới ngày giao lưu quá!"
 
 ## ĐOẠN F — KẾT
@@ -266,10 +354,11 @@ chiều muộn quảng trường → **hồi ức màu sepia ấm** (làng, nhà
 - ÂT: trống hài một tiếng. Chữ: "Tập sau: **Thiên Nghịch**".
 
 ---
-**Tổng ≈ 222 s hình + khoảng thở giọng → ~4'40"** (58 shot). Máy chuyển động: S22-15 (lia theo hai người chạy), S22-58 (đẩy kết) → **56/58 shot máy yên**.
-**Khối đặc sắc:** S22-04…11 (**hồi ức cha** — sepia: bắt rết, phong hàn, trời mưa đau, bài thuốc), S22-14 (thần thức xuyên vách thấy Tam sư huynh luyện đan), S22-18 (**linh khí Vương Hạo chạy lối tà, rút tinh khí ngũ tạng**), S22-25…44 (**Lý Sơn rao hàng** — kiếm tiền đồng, bom thối nổ, "tình địch"), S22-49/50 (**khoảnh khắc "Nổ" — VL nhìn ra bí mật**), S22-57 (Lý Sơn bị nhìn thấu).
-**Nhân vật cần:** VL 20t, CHA trẻ (~30) + CHA ~35 (hồi ức — cha thu trẻ), ME (hồi ức), VL-BE ~10t, THAYLANG, bà cụ làng (nu-quyen già), trẻ làng ×3, **VH 20t (mới)**, TAM, **LS (mới)**, TRIEU, TH2, DTHD ×3, nội môn ~20. **Bối cảnh:** B47 ngoài, làng (hồi ức sepia: bờ suối, núi tuyết, buồng nhà, hiên mưa), B42 (cửa hông), **B51 khách phòng Huyền Đạo Tông (mới)**. **Đạo cụ:** rìu, gói thuốc có rết khô, ống tre bắt rết, cối giã thuốc, **Tý Ngọ kim tiền kiếm** (tiền đồng ánh lam), **phích lịch đạn** (quả cầu đen ×~40), đồ đổi chác. **Hiệu ứng mới:** thần thức xuyên vách, **linh khí tà đạo** (đường tím ngoằn ngoèo + tinh khí ngũ tạng bị rút), **nổ tro đen + khói thối** (hài), **sợi linh khí điều khiển nổ** (chỉ góc thần thức).
+**Tổng ≈ 302 s hình + khoảng thở giọng → ~6'20"** (77 shot). Máy chuyển động: S22-15 (lia theo hai người chạy), S22-58 (đẩy kết) → **75/77 shot máy yên**.
+**Khối đặc sắc:** S22-04…11 (**hồi ức cha** — sepia: bắt rết, phong hàn, trời mưa đau, bài thuốc), S22-14 (thần thức xuyên vách thấy Tam sư huynh luyện đan), S22-18 (**linh khí Vương Hạo chạy lối quỷ dị, bị ngũ tạng hút dần**), S22-21…22b (**Vương Hạo kể chuyện dược lô** — Tạo Hoá Đan đổi thân làm dược đồng, sách Lô Hoả Khai Đỉnh, minh hoạ hai công pháp, **lò đan — khói trắng — nhân thọ đan** dựng bằng ánh sáng/ khói, cha mẹ bị doạ, nắm linh đan), S22-23a/b (**"giết Lữ Vân Kiệt, báo thù cho em!" — VL gật**), S22-23e (VH bỏ đi, nhớ ngày thi dưới chân núi), S22-23g (**ngộ đạo** — làn sáng như nước xối), S22-25…44 (**Lý Sơn rao hàng** — kiếm tiền đồng, bom thối nổ, "tình địch"), S22-49/50 (**khoảnh khắc "Nổ" — VL nhìn ra bí mật**), S22-57 (Lý Sơn bị nhìn thấu).
+**Nhân vật cần:** VL 20t, CHA trẻ (~30) + CHA ~35 (hồi ức — cha thu trẻ), ME (hồi ức), VL-BE ~10t, THAYLANG, bà cụ làng (nu-quyen già), trẻ làng ×3, **VH 20t (mới, gầy xanh)**, TAM (Lữ Vân Kiệt — hiền hoà trong hồi ức đầu, lạnh tanh hồi ức sau), C3 + MEVH (hình mờ trong khói), DTTK (hồi ức), **LS (mới)**, TRIEU, TH2, DTHD ×3, nội môn ~20. **Bối cảnh:** B47 ngoài, làng (hồi ức sepia: bờ suối, núi tuyết, buồng nhà, hiên mưa), B42 (cửa hông; + đan phòng đêm trong hồi ức), cửa Tàng Kinh Các (hồi ức, giá sách + nến), chỗ vắng chạng vạng, **B51 khách phòng Huyền Đạo Tông (mới)**. **Đạo cụ:** rìu, gói thuốc có rết khô, ống tre bắt rết, cối giã thuốc, **viên Tạo Hoá Đan** (vàng), **sách Lô Hoả Khai Đỉnh** (bìa đỏ sẫm, có trang minh hoạ), bình ngọc + nắm linh đan, **lò đan khổng lồ** (minh hoạ), **nhân thọ đan** (viên đỏ), **Tý Ngọ kim tiền kiếm** (tiền đồng ánh lam), **phích lịch đạn** (quả cầu đen ×~25), đồ đổi chác. **Hiệu ứng mới:** thần thức xuyên vách, **linh khí tà đạo** (đường tím ngoằn ngoèo + ngũ tạng hút sáng), nét minh hoạ sáng trên trang sách (lốc xoáy linh khí), **minh hoạ dược lô** (lò đỏ, bóng người mờ, khói trắng hút sáng tụ thành đan — không tả thân thể), **ngộ đạo** (làn sáng như nước xối + gợn quanh chân), **nổ tro đen + khói thối** (hài), **sợi linh khí điều khiển nổ** (chỉ góc thần thức).
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự.
-- Đối chiếu bản dịch Việt (02/01/2027, Vn 43–45): phần Lý Sơn rao hàng và bí mật quả bom khớp, không thêm shot; sửa thoại: không. Đoạn Vương Hạo ở bản Việt là bản CŨ (Tam sư huynh Lữ Vân Kiệt đổi tạo hoá đan lấy việc làm dược đồng, đưa "Lô hoả Khai đình đại pháp" để biến VH thành dược lô luyện nhân thọ đan, doạ cha mẹ VH, VH chỉ còn ~1 năm, xin VL sau này giết Lữ Vân Kiệt, VL không kể bài thuốc, VL "ngộ đạo" cá lớn nuốt cá bé) — KHÔNG chèn vì trái mạch bản hiện hành (VH tự đắc "công pháp lén đổi được", nhận lời nấu thuốc). Khác biệt nhỏ giữ nguyên: bản Việt Lý Sơn bày "hơn mười" quả bom (kịch bản "mấy chục"); xưng hô VH–VL giữ "anh – em" theo quyết định mục 9 của TU-DIEN-TEN.
+- Đối chiếu bản dịch Việt (02/01/2027, Vn 43–45): phần Lý Sơn rao hàng và bí mật quả bom khớp, không thêm shot. Xưng hô VH–VL giữ "anh – em" theo quyết định mục 9 của TU-DIEN-TEN.
+- Viết lại theo bản cũ (02/01/2027, Việt 43–45 trên truyenhoan + metruyenchu — hai trang cùng một bản dịch, chỉ khác chữ kiểm duyệt): **thay trọn ĐOẠN C**. Bỏ mạch bản sửa (VH tự đắc "công pháp lén đổi được", nhận lời nấu thuốc cho rết) → theo bản cũ: VH thở dài, mắt sợ hãi; linh khí bị ngũ tạng hút, sắp khí tán thân vong (S22-18 sửa); kể Lữ Vân Kiệt đổi Tạo Hoá Đan lấy thân dược đồng, đưa **Lô Hoả Khai Đỉnh đại pháp** (Lỗ quốc 500 năm trước, 1–2/10 sống sót), mục đích **dược lô — nhân thọ đan +3 năm tuổi thọ**, đồng tử sống chết thuộc chủ, cha mẹ bị doạ, còn ~1 năm; VL hỏi có cần giúp — VH xin **sau này giết Lữ Vân Kiệt báo thù**, VL gật; VL **giấu chuyện bài thuốc**, tự biết chưa từng giao thủ; VH nhớ ngày thi dưới chân núi, bỏ đi; **VL ngộ đạo "cá lớn nuốt cá bé / mạnh được yếu thua"**, thân hình biến mất. Thêm S22-21a…21i, S22-22a/b, S22-23a…23h (19 shot); sửa S22-13…23. Dược lô dựng bằng lửa, khói, bóng mờ — không tả thân thể. Theo đa số bản Việt: bom Lý Sơn bày "hơn mười" (S22-46, S22-54), dịch "hơn mười loài dị thú" (S22-35), "linh kim" (S22-29). Chi tiết: `kich-ban/DOI-CHIEU/viet-043.md`, `-044.md`, `-045.md`.

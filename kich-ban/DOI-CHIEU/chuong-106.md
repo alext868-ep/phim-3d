@@ -1,4 +1,5 @@
 # Đối chiếu chương Trung 106 — "Cấp bậc"
+n> **Lật theo bản cũ (02/01/2027):** nguồn chuẩn = bản cũ/ đa số bản dịch Việt. Các dòng dưới đây "Chọn: Trung" về tình tiết/ đoạn chỉ bản Việt có → nay **theo bản Việt**, trừ lỗi dịch rõ ràng/ mâu thuẫn logic (ghi riêng). Kịch bản tập 51–59 đã sửa theo.
 
 - **Trung:** Khởi Điểm, chương 106 "Đẳng cấp" (cấp bậc).
 - **Việt (truyenhoan):** chương 89 — tên chương ghi **"Lô đỉnh"** (không khớp nội dung; nội dung = Trung 106). **Việt (metruyenchu):** chương 89 (chữ trùng truyenhoan).

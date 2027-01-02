@@ -302,6 +302,13 @@ Mô tả: `truyen/tom-tat-chuong-111-116.md`.
 - [ ] (Tập 58) **Vương Lâm giả** (Thiên Huyễn Biến): dùng mẫu vuong-lam-27t-ao-den + biểu cảm lạnh/ tà, **tóc bay ngược** (gió lốc quanh người) · phim-3d lo: **hồn phiên** (đại kỳ bảy thước, mặt người khói xám gào không tiếng, du hồn chỉ có đầu), **rồng tím** khổng lồ (chui ra từ thân người, gầm sóng âm), **muỗi máu** từ huyết vụ, **vòng hắc quang giao long** + **màng vực ngoại** (xác/ pháp bảo trôi phía sau) + **linh vụ trắng** từ bốn phía, **nguyên anh một thước** ló trên đầu, chữ cảnh giới nổi đổi liên tiếp; bối cảnh **trong thông đạo** sau trận bát giác (B86 — lối tối giữa hai núi)
 - [ ] (Tập 59) **hồn cha/ hồn mẹ Vương Lâm**: bóng sáng trắng mờ mang nét mặt mẫu cha-me (Tập 3/31), không thương tích; **khối băng hồn** lam trong nhỏ · **nguyên anh Đằng Hoá Nguyên** (tiểu nhân mặt lão ~1 thước, nhỏ dần) · **nội giáp vàng** dưới áo DHN (lộ qua góc áo rách) · VL27A **cụt tay phải** (tay áo trống, mép băng lam) · phim-3d lo: **lưới máu**, **tám cột đỏ lồng giam → tượng băng**, **thân tan thành bụi sáng xám** (thay mọi cảnh cắn nuốt — không máu), **thân nổ thành luồng sáng**
 
+## Bản cũ — tập 22–31 viết lại (02/01/2027, chủ dự án chốt nguồn chuẩn = bản cũ; thêm tập 25b, 25c, 30b)
+- [ ] duong-nghi — **Dương Nghị** (nhị sư huynh Huyền Đạo Tông, đấu VL ở Tập 25b) · [ ] me-vuong-hao (hình mờ) · Trương Nhân = người mặt vàng Tập 3 (gọi tên ở Tập 25b–c) · Chu Bằng giữ mã TNB
+- [ ] thuong-quan-truong-lao — **trưởng lão Thượng Quan** (Trúc Cơ, áo vải lam, mặt khô gầy — biến thể cam-bao-lao) · giọng **sư tổ** (không hiện hình — dùng giọng luu-van-cu)
+- [ ] tong-duc · dai-han-mat-den · hai cường giả Huyền Đạo Tông (1 mẫu) · **chu-bang-hac-bao** · **chu-bang-khoi-loi** (khôi lỗi: mắt đờ, phù trên trán) · Trương Cuồng mặc áo Huyền Đạo Tông
+- [ ] phim-3d lo bối cảnh: B42 **đan phòng + lò đan khổng lồ** (25c) · B47n nội điện · B52c **cấm địa Thương Tùng** (đá lởm chởm, lầu các cổ) · B52t **Tàng Kinh Các** 4 tầng (ngọc giản lơ lửng tầng hai) · B54a núi lẻ · B54b trời mây đen (chở rết) · B54c **Tượng Xà sơn** + môn phủ · B55a đại thụ ngoài làng · B55b hang
+- [ ] đạo cụ: ngọc bội tím (mở cấm địa), ấm đất + chén sứ, ngọc giản nhãn đỏ, hồ lô đỏ, chuông đen, bình dịch thể, ngọc giản mở cửa, **bình nước sông** (đổi lấy độc rết)
+
 ## Ghi chú từ phim-3d (01/01/2027)
 - [x] (Mac đã xuất lại, giấy phép mới: thương mại doanh nghiệp + cho sửa/phân phối lại + ai cũng dùng được) vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.
 

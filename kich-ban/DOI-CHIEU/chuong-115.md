@@ -1,4 +1,5 @@
 # Đối chiếu chương Trung 115
+n> **Lật theo bản cũ (02/01/2027):** nguồn chuẩn = bản cũ/ đa số bản dịch Việt. Các dòng dưới đây "Chọn: Trung" về tình tiết/ đoạn chỉ bản Việt có → nay **theo bản Việt**, trừ lỗi dịch rõ ràng/ mâu thuẫn logic (ghi riêng). Kịch bản tập 51–59 đã sửa theo.
 
 - **Nguồn:** (1) Khởi Điểm — Trung 115 (không tên chương); (2) truyenhoan — Việt 98; (3) metruyenchu — Việt 98. Ngày 02/01/2027.
 - **Tập:** 58.
@@ -17,3 +18,15 @@
 | Tên | Thiên Huyễn Biến, Huyễn Thành, Vương Bằng | = | = | từ điển | Trùng |
 
 **Kết quả:** 9 chỗ; kịch bản đã đúng 7; **sửa 2** (cùng shot S58-41 + dòng Mạch).
+
+### Chọn theo bản cũ (02/01/2027 tối)
+Luật mới (`nguyen-tac.md`): chuẩn = bản cũ = bản dịch Việt đa số (2 trang).
+- Số hồn bị bóp → giữ **"hơn mười"**: Việt "hơn mười một" cùng ý (nằm trong "hơn mười"), nghi dịch vụng chữ "mười mấy"; không đổi tình tiết.
+- Lời tố → **Việt**: "giết người của Vô Phong Cốc" (sửa S58-16 + Mạch).
+- "huyền tôn" ↔ "cháu ta" → giữ **huyền tôn**: chính bản Việt ch.117 gọi "thái gia gia", nên "cháu" ở đây là cách nói chung (cháu chắt); không phải lệch bản.
+- Nguyên anh cao một thước → giữ (chỉ Trung có, không trái).
+- "trung niên nhân" → giữ **thanh niên**: lỗi Việt, tự mâu thuẫn (cùng chương gọi "thanh niên giữa không").
+- DHN trước khi nói → **Việt**: "nhớ tới lời Lâm Dịch", **do dự**, **hừ lạnh** (sửa S58-39, S58-41). Việc hiện cách mười trượng (S58-40) giữ — chỉ Trung có, không trái.
+- Hạn chế trận → **Việt**: "từ Kết Đan trở lên không vào được" (S58-41 + Mạch). Không mâu thuẫn logic: người vào cốc đều Trúc Cơ.
+
+**Kết quả (bản cũ):** lật 3 chỗ (S58-16, S58-39/41, câu hạn chế trận); Tập 58 giữ 80 shot.

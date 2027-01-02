@@ -1,265 +1,286 @@
-# Tập 27 — "Chén trà" (Chương 52–61, bản rút gọn)
+# Tập 27 — "Sư tổ" (Chương Việt 52 "Sư tổ" — bản cũ)
 
-~4'50" · 58 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` (+ mục "Chương 51–70" trong `VIEC-MAC.md`) · bối cảnh `kich-ban/boi-canh-c11-50.md` (B53, B34, B44, B43) · tóm tắt `truyen/tom-tat-chuong-51-70.md` (mục "Chương 52–61").
-Mã: VL = vuong-lam-20t-ao-do (vác Cự Phú) · TON = ton-dai-tru · TDN (giọng + quầng đỏ) · CHAU (Thiên Nghịch châu) · TUI = túi trữ vật xám của Tôn.
-Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
+~5'30" · 64 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` (+ mục "Chương 51–70" trong `VIEC-MAC.md`) · bối cảnh `kich-ban/boi-canh-c11-50.md` (B35, B43, B47, B52, B52c, B52t) · đối chiếu `kich-ban/DOI-CHIEU/viet-052.md` (đánh số theo chương **Việt**).
+Mã: VL = vuong-lam-20t-ao-do · TDN (giọng + quầng đỏ) · CHAU (Thiên Nghịch châu — biến thể không chữ, hình lá mờ lục; từ S27-34 có dây đeo cổ) · CM = chuong-mon (Hoàng Long chân nhân) · ST = **giọng sư tổ** (= giọng `luu-van-cu`, không hiện hình) · TCTL = bóng Trúc Cơ trưởng lão trong lầu (chỉ thần thức, không hiện người).
+Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`. Giọng không hình (TDN trong đầu, ST trong lầu): máy `qua-vai-diem` nhìn vào nguồn (quầng đỏ/ cửa lầu).
 
-## Mạch (chương 52–61 bản rút gọn — giữ đủ, đúng thứ tự)
-- **Mở (0–12s):** nhắc: Chu Bằng thắng, "mai Phác Nam Tử tới"; TDN "ngươi đã tầng mười bốn"; Tôn mở cửa "Theo ta!". → tiêu đề.
-- **Chén trà (12–60s):** VL do dự — nhớ lời TDN, yên tâm theo; vườn thuốc; **chén trà trên bàn đá**: "linh dược vi sư chuẩn bị… uống xong thu dọn theo ta rời Hằng Nhạc, ở đây hết chỗ sống"; VL quét thần thức — trà có linh khí; "đệ tử không khát"; Tôn hàn quang: "**Uống! Đừng ép vi sư động thủ!**"
-- **Đổ trà (60–110s) — khối phép:** tay trái cầm chén, **tay phải trong tay áo bấm quyết** → **bàn tay dẫn lực khổng lồ từ trời chụp xuống tóm Tôn**; Tôn giãy không thoát, kinh hãi "đây là phép gì?!"; VL **vỗ nhẹ ngực** — Tôn há miệng — **đổ cả chén trà**; Tôn dữ tợn: "giết thầy diệt tổ… Hằng Nhạc không tha… chưởng môn gọi ta, ta không tới sẽ có người tới"; VL im; **chỉ bạc bò theo mạch máu lên đầu**, mặt Tôn dãn ra, mắt đờ đẫn.
-- **Tra hỏi (110–200s):** VL: "người động ác ý trước"; hỏi lần lượt — trà có **tam thi tuyến trùng thảo** (khống chế hành vi ngắn hạn, để **luyện khôi lỗi**); vì sao: nghi từ khi thấy **hồ lô linh khí** → nhận đệ tử chờ tầng một để **sưu hồn**; đã cho uống **hoá linh thảo** tưởng mười năm không lên nổi nên thôi; nay VL tầng ba + Hằng Nhạc đại nạn → trước khi đi muốn xem bí mật; hoá linh thảo = thứ dùng khi **tán công**; **chưa nói với ai**; cỏ đổi năm ngoái bằng **điển tịch trộm của phái**, định dùng lên **Tam sư huynh** moi Tạo Hoá Đan; "không sợ bị phát hiện?" — "ta già rồi, không tiến thì Trúc Cơ vô vọng"; "chưởng môn gọi ông — thật không?" — "Giả."
-- **Một chưởng (200–215s):** VL vỗ đỉnh đầu — Tôn thất khiếu chảy máu ngã.
-- **Sau (215–250s):** VL ngây nhìn xác — **lần đầu giết người, giết chính sư phụ**; thu xác, rời Hằng Nhạc, ném xuống **khe núi**; **giữ túi trữ vật**; về phòng, thần thức để **dấu cảnh báo**; lấy châu — **ba ngày trước chữ trên châu biến hết, hiện hình lá mờ**: thuỷ viên mãn, cần **mộc**; TDN đã nhiều lần giục đi tìm; VL hiểu mình **Ngưng Khí tầng 14**.
-- **Mộng (250–280s):** cất châu vào túi trữ vật rồi vào mộng; TDN: "khá lắm, có phong thái lão phu… giới tu chân tàn khốc, cá lớn nuốt cá bé; còn chất phác e sống không lâu"; VL hỏi **Trúc Cơ**; TDN: rất khó, tìm **chỗ u tĩnh bế quan**, linh tuyền/ tuyết thuỷ không dùng được nữa, phải chuẩn bị **nhiều sương**; VL: "sương thì dễ, chỉ tốn thời gian." "Tập sau: Kiếp tới".
+## Mạch (chương Việt 52 — giữ đủ, đúng thứ tự)
+- **Mở (0–12s):** nhắc: chén trà, một chưởng giết Tôn, ném xác khe núi. → tiêu đề.
+- **Phòng đêm (12–50s):** về phòng, **thần thức để dấu vết** bốn phía; lấy châu — **ba ngày trước chữ trên châu biến hết, hiện hình lá mờ**: thuỷ viên mãn, tới mộc; TDN nhiều lần **giục rời Hằng Nhạc** tìm vật liệu mộc; VL biết mình **tầng mười bốn** — lạ là không có khẩu quyết, nhờ TDN; **cất châu vào túi trữ vật** ngay trước khi vào mộng.
+- **Mộng — lời Tư Đồ Nam (50–215s):** bất mãn "sao không giết luôn mấy tên đó… con rết ngâm rượu đại bổ"; khen **giết Tôn Đại Trụ** đúng phong phạm lão; giới tu chân thảm khốc, kẻ yếu làm mồi, tâm tính chất phác không sống lâu; VL hỏi chuẩn bị **Trúc Cơ**, chưa thấy khẩu quyết; "ta biết là được" — rất khó, tìm **chỗ u tĩnh bế quan**; linh tuyền hết tác dụng, cần **sương**; VL: sương cần nhiều thời gian; linh động kỳ = Ngưng Khí cải tạo thân thể; xung Trúc Cơ được nhưng **khuyên tầng mười lăm**; tư chất kém, **mười năm** tinh hoa; công kích chỉ dẫn lực thuật; **Hoàng Tuyền Thăng Khiếu Quyết** — tuyệt đỉnh tu chân quốc cấp sáu, cần nơi chí âm chí hàn, linh lực âm hàn, viên mãn liều được cao thủ cấp bảy; **mai vào Tàng Kinh Các xem qua**; **đeo châu trước ngực**; hai ngày trong mộng.
+- **Sáng — cấm địa (215–330s):** tỉnh, uống linh tuyền, tu tiếp; hôm sau **bay về chính điện**; chưởng môn cười hoà ái hơn hôm qua: "đi theo ta"; tới **Thương Tùng phong**, qua thạch đài, vào sâu tới **bãi đá lởm chởm**; "đây là **cấm địa** — trưởng lão Trúc Cơ, tổ sư Kết Đan bế quan, đừng dò thần thức"; **ngọc bội tím — "Khai!"** — vòng sáng bán nguyệt; vào: **lầu các cổ xưa**, uy áp từ trời, **bảy tám đạo thần thức** quét; giọng tang thương: "ngươi là Vương Lâm?" — "tham kiến trưởng lão"; TDN: "**mười hai Trúc Cơ, hai Kết Đan** — cũng được"; chưởng môn: "**đây là Tổ sư!**"; sư tổ: lễ tiết thế tục vô dụng — **lập công lớn, tuỳ ý chọn pháp thuật trong Tàng Kinh Các** — đầy đủ nhất Triệu quốc — **chớ tham nhiều**; TDN khinh "Kết Đan mà cũng tổ sư"; VL như không nghe; chưởng môn dẫn tới **toà nhà uy nghiêm cổ xưa**. "Tập sau: Kiếp tới".
 
 ## Ánh sáng
-chiều muộn (tiếp Tập 26): gian nhà cũ ngược sáng → vườn thuốc B34 **nắng chiều vàng đục**, bóng tre dài; khi bàn tay dẫn lực chụp xuống: **bóng tối hình bàn tay** phủ vườn, gió ép cỏ thuốc rạp → lúc tra hỏi: nắng tắt dần, **hoàng hôn đỏ** → giết: tối lạnh, không nhạc → khe núi B44: **chạng vạng tím**, sương → phòng đêm đèn dầu, **châu toả lục nhạt** (hình lá) → mộng B43 sáng (các vật phát sáng đã trở lại), quầng đỏ TDN.
+phòng nhỏ B35 **đêm đèn dầu ấm**, châu toả **lục nhạt lạnh** (tách nóng–lạnh trên mặt VL) → mộng B43 sáng (vật phát sáng trắng lam, VL viền lam) + quầng đỏ TDN **nóng** → rạng sáng xanh nhạt qua cửa sổ → sáng trong: trời xanh, nắng vàng trên mái chính điện → Thương Tùng phong: **biển mây trắng**, tùng cổ xanh thẫm, nắng xiên → bãi đá cấm địa: **bóng đá lạnh, nắng viền** → vòng sáng ngọc bội **tím** → bên trong cấm địa: **ánh sáng trầm vàng cổ** qua sương mỏng, lầu gỗ sẫm, **tia sáng lọt giữa hai mái** → khi thần thức quét: tối sầm một nhịp (như mây che).
 
 ## Trục
-Trong vườn: **Tôn trái, VL phải** (VL đến từ cổng bên phải). Bàn tay dẫn lực rơi **từ trên xuống** thẳng đứng. Lúc tra hỏi giữ nguyên trục; giết xong VL **quay lưng sang phải** rời đi. Khe núi: VL đứng mép **phải**, xác rơi xuống **giữa khung**.
+- Phòng: VL ngồi giữa giường, cửa sổ **trái**, cửa ra **phải**.
+- Đường bay: **trái → phải** (về Thương Tùng phong và cấm địa — đi sâu vào thế giới tu tiên). CM bay trước (phải), VL theo sau (trái).
+- Cấm địa: vòng sáng cửa ở **phải**; các lầu cổ xếp **phải-sau** thành tầng lớp; CM đứng **phải** VL, nửa bước trước; giọng ST từ **lầu cao nhất phải-trên** — VL ngẩng nhìn **lên phải**.
 
 ---
 
 ## ĐOẠN A — MỞ
 
 #### S27-01 · 3.4s · TOÀN · MÁY: YÊN
-- Hình Tập 26 S26-34 (rết mang đoàn Huyền Đạo Tông bay đi) → S26-45 (quầng đỏ TDN) → S26-50 (Tôn ngược sáng ở cửa). Chữ "**Tập trước**".
-- DẪN: "Huyền Đạo Tông thắng, báo rằng ngày mai lão tổ Phác Nam Tử sẽ tới. Tư Đồ Nam nói Vương Lâm đã là Ngưng Khí tầng mười bốn — thì sư phụ Tôn Đại Trụ đẩy cửa bước vào."
+- Hình Tập 26 S26-50 (chén trà lơ lửng chặn cổng) → S26-81 (một chưởng) → S26-87 (xác rơi vào sương khe núi). Chữ "**Tập trước**".
+- DẪN: "Tôn Đại Trụ bày chén trà có tam thi tuyến trùng thảo định hại Vương Lâm — bị cậu bắt tự uống, khai hết âm mưu. Một chưởng — Vương Lâm giết chính sư phụ mình."
 
 #### S27-02 · 2.6s · đen → chữ
-- **TIÊN NGHỊCH** — "Tập 27: Chén trà".
+- **TIÊN NGHỊCH** — "Tập 27: Sư tổ".
 
-## ĐOẠN B — CHÉN TRÀ
+## ĐOẠN B — PHÒNG ĐÊM
 
-#### S27-03 · 3.0s · TRUNG VL trên giường · MÁY: YÊN
-- Bối cảnh: B53 (gian nhà nội môn cũ), ngược sáng cửa.
-- Diễn: VL **ngồi yên một nhịp**, mắt hơi nheo nhìn TON — do dự.
-- NGHĨ VL: "Lão muốn gì?"
-
-#### S27-04 · 3.0s · CẬN VL · MÁY: YÊN
-- Hình mờ 0.8s: quầng đỏ TDN — "tầng mười bốn".
-- Diễn: mày VL **giãn ra**, đứng dậy.
-- NGHĨ VL: "Tiền bối nói ta đã tầng mười bốn… vậy thì chẳng có gì phải sợ."
-
-#### S27-05 · 3.0s · TOÀN đường Chính Viện · MÁY: YÊN
-- Diễn: TON đi trước, **không ngoái lại**; VL theo sau cách ba bước. Chiều muộn, bóng hai người dài trên đường đá.
-
-#### S27-06 · 3.0s · TOÀN vườn thuốc · MÁY: YÊN
-- Bối cảnh: B34 (thêm: **một bàn đá tròn, hai ghế đá** giữa vườn). Trên bàn: **một chén trà sứ trắng**, hơi nước mảnh bốc lên.
-- Diễn: TON bước qua cổng tre (cấm chế loé tím), VL theo vào — đứng bên **phải** bàn, TON bên **trái**.
-
-#### S27-07 · 5.4s · TRUNG TON chỉ chén · MÁY: YÊN
-- Diễn: TON **chỉ chén trà**, giọng cố tỏ ra hiền hoà.
-- TON: "Đồ nhi, uống đi. Đây là linh dược vi sư chuẩn bị cho ngươi. Uống xong thì về thu dọn hành lý — theo ta **rời Hằng Nhạc**."
-
-#### S27-08 · 4.6s · TRUNG TON · MÁY: YÊN
-- Diễn: TON thở dài, nhìn về phía Thương Tùng phong.
-- TON: "Ở đây **hết chỗ sống** rồi. Lão tổ Huyền Đạo Tông tới — ai nấy đều phải chạy lấy mạng."
-
-#### S27-09 · 3.2s · CẬN chén trà · MÁY: YÊN
-- Diễn: **thần thức VL** (gợn sóng trong suốt) lướt qua chén — trong nước trà **ánh lên những đốm linh khí** li ti.
-- NGHĨ VL: "Có linh khí thật…"
-
-#### S27-10 · 2.4s · TCN VL · MÁY: YÊN
-- Diễn: VL **không nhúc nhích**, mặt bình thản.
-- VL: "Đệ tử **không khát**."
-
-#### S27-11 · 2.2s · CẬN mắt TON · MÁY: YÊN + VA
-- Diễn: mắt TON **loé hàn quang**, nụ cười tắt.
-
-#### S27-12 · 3.0s · TRUNG TON · MÁY: đẩy vào 5%
-- Diễn: TON bước lên nửa bước, giọng gằn.
-- TON: "**Uống!** Đừng ép vi sư **động thủ**!"
-- ÂT: nhạc tắt, chỉ còn gió lay tre.
-
-## ĐOẠN C — ĐỔ TRÀ (khối phép)
-
-#### S27-13 · 3.0s · TRUNG VL · MÁY: YÊN
-- Diễn: VL **cúi đầu như ngoan ngoãn**, **tay trái** đưa ra cầm chén trà lên.
-
-#### S27-14 · 2.6s · CẬN tay phải VL trong tay áo · MÁY: YÊN — KHỐI (CHẬM 0.4–2.0s)
-- Diễn: trong tay áo rộng, **tay phải VL bấm quyết** — ngón tay khép, **một tia sáng nhạt** chạy giữa các ngón.
-- ÂT: tiếng "ông" rất nhỏ.
-
-#### S27-15 · 4.0s · TOÀN từ thấp nhìn trời · MÁY: ngẩng 10% — KHỐI (CHẬM 0.6–3.4s)
-- Diễn: trên trời vườn thuốc, không khí **vặn xoắn**, ngưng thành **một bàn tay khổng lồ trong suốt** (viền sáng nhạt), **từ trên chụp thẳng xuống**.
-- HU: bàn tay dẫn lực (chính), gió ép cỏ thuốc **rạp tròn** quanh TON, bóng tối hình bàn tay phủ vườn · ÂT: gió ù, một tiếng "vù" nặng.
-
-#### S27-16 · 3.0s · TOÀN · MÁY: YÊN + rung 0.2s
-- Diễn: bàn tay **nắm trọn TON** — năm ngón khép chặt từ vai xuống gối; TON **bị ghim đứng tại chỗ**.
-
-#### S27-17 · 3.6s · TRUNG TON giãy · MÁY: YÊN
-- Diễn: TON **ngây ra một nhịp**, rồi **giãy mạnh** — vai vặn, linh lực loé quanh người — **không xê xích được chút nào**.
-
-#### S27-18 · 3.0s · CẬN TON · MÁY: YÊN — ĐIỂM NHẤN
-- Diễn: mắt TON **dần đầy kinh hãi**, môi run.
-- TON: "Đây… **đây là phép gì?!**"
-
-#### S27-19 · 3.2s · TRUNG · MÁY: YÊN
-- Diễn: VL cầm chén **bước tới**, giơ tay **vỗ nhẹ một cái lên ngực TON** — TON **bất giác há miệng** —
-
-#### S27-20 · 3.0s · CẬN · MÁY: YÊN — KHỐI (CHẬM 0.5–2.4s)
-- Diễn: VL **dốc cả chén trà** vào miệng TON; nước trà chảy một vệt xuống cằm.
-- ÂT: tiếng nuốt ực.
-
-#### S27-21 · 5.6s · TRUNG TON · MÁY: YÊN
-- Diễn: TON **biến sắc**, mặt dữ tợn, gân cổ nổi.
-- TON: "Vương Lâm! Ngươi làm gì?! Ngươi muốn **giết thầy diệt tổ** sao? Giết ta — **Hằng Nhạc không tha cho ngươi**!"
-
-#### S27-22 · 4.6s · CẬN TON · MÁY: YÊN
-- TON (gấp): "Chưởng môn sư huynh vừa bảo lát nữa ta phải tới chỗ người — ta không tới, người **sẽ cho người tới gọi**!"
-
-#### S27-23 · 2.4s · CẬN VL · MÁY: YÊN
-- Diễn: VL **im lặng**, mắt không chớp, nhìn chằm chằm TON.
-
-#### S27-24 · 4.6s · CẬN TON · MÁY: YÊN — KHỐI (CHẬM 0.8–3.8s)
-- Diễn: (thần thức VL thấy) trà trong người TON **tan hết** — hoá thành **những sợi chỉ bạc** li ti bò theo mạch máu cổ **lên đầu**, chui vào sau thái dương.
-- HU: chỉ bạc dưới da (chính, lớp mờ trong suốt) · ÂT: tiếng rì rào rất nhỏ như côn trùng.
-
-#### S27-25 · 3.0s · CẬN TON · MÁY: YÊN
-- Diễn: nét dữ tợn trên mặt TON **dãn ra từng chút**; **ánh mắt đờ đẫn**, môi trễ xuống.
-
-## ĐOẠN D — TRA HỎI
-
-#### S27-26 · 5.0s · TRUNG VL · MÁY: YÊN
-- Ánh sáng: nắng bắt đầu tắt.
-- VL (chậm, trầm): "Sư phụ — đệ tử **không muốn giết thầy**. Là người **động ác ý trước**. Chén trà này nếu ta uống thật — e là đã bị người hại rồi."
-
-#### S27-27 · 2.6s · TRUNG TON đờ đẫn · MÁY: YÊN
-- TON (giọng đều đều, vô hồn): "Trà… không được uống."
-- VL: "Vì sao?"
-
-#### S27-28 · 3.0s · CẬN TON · MÁY: YÊN
-- TON: "Trong trà có **tam thi tuyến trùng thảo**."
-- CHÚ THÍCH: "**Tam thi tuyến trùng thảo**".
-
-#### S27-29 · 4.6s · TRUNG · MÁY: YÊN
-- VL: "Tác dụng?"
-- TON: "**Khống chế mọi hành vi** của người khác trong thời gian ngắn. Là vật cần thiết để **luyện khôi lỗi**."
-- Hình minh hoạ 1.2s: một hình nhân đờ đẫn bị sợi chỉ bạc giật như con rối.
-
-#### S27-30 · 2.2s · CẬN VL · MÁY: YÊN
-- Diễn: hàm VL **siết lại**.
-- VL: "Vì sao cho ta uống?"
-
-#### S27-31 · 6.0s · TRUNG TON · MÁY: YÊN
-- TON: "Từ khi phát hiện ngươi có **hồ lô linh khí**, ta đã nghi. Nên nhận ngươi làm đệ tử — định chờ ngươi tới **tầng một** thì **sưu hồn**."
-- Hình mờ 1.2s: Tập 9 — Tôn nhìn quả hồ lô; Tập 10 — hình minh hoạ sưu hồn.
-
-#### S27-32 · 6.0s · TRUNG TON · MÁY: YÊN
-- TON: "Nhưng ta đã cho ngươi uống **hoá linh thảo** — tưởng mười năm ngươi cũng không lên nổi tầng một, nên thôi. Không ngờ giờ ngươi đã **tầng ba**… mà Hằng Nhạc lại **đại nạn lâm đầu**, tu vi ta quá thấp…"
-- Hình mờ 1.0s: Tập 10 — bát cơm có hoá linh thảo.
-
-#### S27-33 · 3.6s · CẬN TON · MÁY: YÊN
-- TON: "Trước khi đi — muốn xem ngươi rốt cuộc **có bí mật gì không**. Nên chuẩn bị chén trà này."
-
-#### S27-34 · 5.0s · TCN VL · MÁY: YÊN
-- VL (dồn dập, lạnh): "**Hoá linh thảo** là gì? Chuyện của ta — ông **đã nói với ai chưa**? Tam thi tuyến trùng thảo — sao trước kia **không dùng**?"
-
-#### S27-35 · 4.6s · TRUNG TON · MÁY: YÊN
-- TON: "Hoá linh thảo là thứ cần khi **tán công** — làm tiêu tan linh khí trong người."
-- Hình mờ 1.0s: Tập 11 — VL tán công, thứ trọc khí cuối cùng thoát ra.
-
-#### S27-36 · 5.4s · TRUNG TON · MÁY: YÊN
-- TON: "Chuyện của ngươi — ta **chưa nói với ai**. Trước là sợ kẻ khác **tranh hồ lô**; sau là vì quá đột ngột — nói ra chẳng có lợi gì, chi bằng **tự mình làm**."
-
-#### S27-37 · 7.0s · TRUNG TON · MÁY: YÊN
-- TON: "Tam thi tuyến trùng thảo trước kia ta không có. Năm ngoái xuống núi, ta lấy **điển tịch trộm của phái** đổi với một đạo hữu. Người đó nói — dưới Trúc Cơ thì **thành công mười phần**, không màu không mùi. Ta vốn định dùng lên **Tam sư điệt** ở đan phòng… để moi **Tạo Hoá Đan**."
-- Hình mờ 1.0s: cửa đan phòng (B42), Tam sư huynh áo đen.
-
-#### S27-38 · 2.4s · CẬN VL · MÁY: YÊN
-- Diễn: mắt VL **giận sôi**, gân tay nổi.
-- VL: "Không sợ bị ta phát hiện?"
-
-#### S27-39 · 4.6s · CẬN TON · MÁY: YÊN — ĐIỂM NHẤN
-- TON (đờ đẫn, mà lời như tự đáy lòng): "Để có được bí mật của ngươi… ta chẳng màng được nhiều. Ta **già rồi** — không tiến thêm nữa, thì đời này **Trúc Cơ vô vọng**."
-
-#### S27-39a · 4.6s · CẬN TON · MÁY: YÊN
-- Diễn: mắt TON vẫn đờ đẫn, giọng đều đều, ngón tay khẽ co.
-- TON: "Thật ra ta cũng **không chắc thành**. Ta **đánh cược một lần** — nên mới pha sẵn chén trà này chờ ngươi."
-
-#### S27-40 · 4.0s · CẬN VL · MÁY: YÊN
-- Ánh sáng: hoàng hôn đỏ hắt nửa mặt VL.
-- VL (lạnh): "Lúc nãy ông nói — **chưởng môn gọi ông**. Có thật không?"
-
-#### S27-41 · 2.0s · CẬN TON · MÁY: YÊN
-- TON: "**Giả.**"
-
-## ĐOẠN E — MỘT CHƯỞNG
-
-#### S27-42 · 2.4s · TRUNG · MÁY: YÊN + VA — KHỐI (CHẬM 0.6–1.8s)
-- Diễn: TON vừa dứt lời — mắt VL **loé**, **một chưởng vỗ xuống đỉnh đầu TON**.
-- ÂT: tiếng "bộp" khô, đục. Nhạc tắt hẳn.
-
-#### S27-43 · 3.0s · CẬN TON · MÁY: YÊN
-- Diễn: TON **giật một cái**; từ mắt, mũi, tai, miệng **rỉ ra máu** (thất khiếu — vệt mảnh, không ghê rợn); bàn tay dẫn lực tan thành gió.
-
-#### S27-44 · 3.0s · TOÀN · MÁY: YÊN
-- Diễn: TON **đổ nghiêng xuống** bên bàn đá; chén trà rỗng lăn trên mặt bàn, dừng lại.
-
-## ĐOẠN F — SAU
-
-#### S27-45 · 5.0s · TRUNG VL nhìn xác · MÁY: YÊN
-- Diễn: VL **đứng ngây**, nhìn xác TON; tay buông thõng, ngón tay khẽ run.
-- DẪN: "Cảm giác ấy không sao nói thành lời. **Lần đầu tiên giết người** — mà người bị giết lại là **chính sư phụ mình**."
-
-#### S27-46 · 3.0s · TOÀN vườn tối · MÁY: YÊN
-- Diễn: VL lặng đứng rất lâu (gió lay tre, trời tối dần); rồi **cúi xuống thu xác** (xác biến vào túi trữ vật của VL), **gỡ túi trữ vật xám** bên hông TON.
-
-#### S27-47 · 3.0s · TOÀN · MÁY: YÊN
-- Diễn: VL **thất thần** bước ra khỏi cổng vườn, quay lưng sang phải, đi về phía núi ngoài Hằng Nhạc.
-
-#### S27-48 · 4.0s · TOÀN khe núi · MÁY: YÊN
-- Bối cảnh: B44 (khe núi sâu), chạng vạng tím, sương.
-- Diễn: VL đứng mép vực bên phải; xác TON **rơi xuống giữa khung**, mất hút trong sương.
-- ÂT: gió khe, không có tiếng rơi.
-
-#### S27-49 · 3.0s · CẬN tay VL · MÁY: YÊN
-- Diễn: VL nhìn túi trữ vật của TON trong tay; mở ra — ánh vài vật toả sáng nhẹ (**ít đồ tốt**); **buộc túi vào hông**.
-
-#### S27-50 · 3.6s · TRUNG phòng đêm · MÁY: YÊN
-- Bối cảnh: B53 đêm, đèn dầu.
-- Diễn: VL đóng cửa; **thần thức toả ra** như một lớp tơ mờ quanh bốn vách, cửa, cửa sổ — **dấu cảnh báo**.
+#### S27-03 · 3.6s · TRUNG phòng đêm · MÁY: YÊN · (từ S27-50 cũ)
+- Bối cảnh: B35 (phòng nhỏ sau vườn thuốc), đêm, đèn dầu.
+- Diễn: VL đóng cửa, ngồi **khoanh chân trên giường**; **thần thức toả ra** như một lớp tơ mờ, để lại **một tia dấu vết** trên bốn vách, cửa, cửa sổ.
 - HU: lưới thần thức mờ (chính).
+- DẪN: "Kẻ nào dò xét căn phòng — cậu sẽ biết ngay."
 
-#### S27-51 · 5.0s · CẬN CHAU · MÁY: YÊN — ĐIỂM NHẤN
-- Diễn: VL lấy châu ra; trên châu **không còn ký tự nào** — chỉ còn **một hình lá cây mờ** toả lục nhạt.
-- DẪN: "Từ **ba ngày trước**, mọi ký tự trên hạt châu đã biến mất — thay vào đó là **một hình lá cây**."
-- Hình mờ 1.0s: ba ngày trước — các ký tự trên châu tắt dần từng cái.
+#### S27-04 · 3.0s · ĐT tay VL · MÁY: YÊN
+- Diễn: VL lấy **hạt châu** ra, đặt trong lòng bàn tay, **trầm tư**.
 
-#### S27-52 · 5.0s · TRUNG VL ngắm châu · MÁY: YÊN
-- DẪN: "Tư Đồ Nam nói — trong ngũ hành, **thuỷ nguyên tố đã viên mãn**; giờ cần **mộc nguyên tố**. Lão đã nhiều lần giục Vương Lâm rời Hằng Nhạc, đi tìm vật liệu thuộc tính mộc."
+#### S27-05 · 5.0s · CẬN CHAU · MÁY: YÊN — ĐIỂM NHẤN · (từ S27-51 cũ)
+- Diễn: trên châu **không còn ký tự nào** — chỉ còn **một hình lá cây mờ** toả lục nhạt.
+- DẪN: "**Ba ngày trước**, văn tự trên mặt hạt châu đã biến mất hoàn toàn — thay vào đó là **hình một chiếc lá** nhàn nhạt."
+- Hình mờ 1.0s: các ký tự trên châu tắt dần từng cái.
+
+#### S27-06 · 5.6s · TRUNG VL ngắm châu · MÁY: YÊN · (từ S27-52 cũ)
+- DẪN: "Tư Đồ Nam nói — trong ngũ hành, **thuỷ nguyên tố đã viên mãn**; giờ tới lượt **mộc**. Vì thế lão đã không chỉ một lần giục Vương Lâm **rời Hằng Nhạc**, đi tìm vật liệu thuộc tính mộc."
 - Hình minh hoạ 1.2s: năm vòng ngũ hành — vòng **thuỷ** sáng đầy, vòng **mộc** sáng lên chờ.
 
-#### S27-53 · 3.0s · CẬN VL · MÁY: YÊN
-- NGHĨ VL: "Giờ thì ta hiểu rồi — tu vi của ta… là **Ngưng Khí tầng mười bốn**."
+#### S27-07 · 3.6s · CẬN VL · MÁY: YÊN · (từ S27-53 cũ)
+- Diễn: ánh lục nhạt hắt lên nửa mặt VL; nửa kia ấm màu đèn dầu.
+- NGHĨ VL: "Tu vi của ta… giờ đã là **Ngưng Khí tầng mười bốn**."
 
-#### S27-53a · 3.6s · TRUNG VL ngắm châu · MÁY: YÊN
-- Diễn: VL xoay hạt châu trong tay, ánh lục nhạt hắt lên mặt; mày khẽ nhíu.
-- DẪN: "Lạ ở chỗ — cậu chưa từng có khẩu quyết nào, vậy mà vẫn tu tới bậc này. Điều ấy, phần lớn là nhờ Tư Đồ Nam."
+#### S27-08 · 4.0s · TRUNG VL · MÁY: YÊN · (từ S27-53a cũ)
+- Diễn: VL xoay hạt châu trong tay, mày khẽ nhíu.
+- DẪN: "Lạ ở chỗ — cậu chưa từng có khẩu quyết nào, vậy mà vẫn tu tới bậc này. Điều ấy, phần lớn là nhờ **Tư Đồ Nam**."
 
-## ĐOẠN G — MỘNG
+#### S27-09 · 3.0s · ĐT tay · MÁY: YÊN · (từ S27-54 cũ)
+- Diễn: VL nắm châu, **nhắm mắt** — đúng khoảnh khắc trước khi ý thức chìm vào mộng, tay **nhanh chóng cất châu vào túi trữ vật** bên người.
 
-#### S27-54 · 2.6s · CẬN tay · MÁY: YÊN
-- Diễn: VL thấy mắt nặng dần — **nhanh tay cất châu vào túi trữ vật**, ngả xuống giường, nhắm mắt.
+## ĐOẠN C — MỘNG: LỜI TƯ ĐỒ NAM
 
-#### S27-55 · 6.0s · TOÀN mộng cảnh · MÁY: YÊN
-- Bối cảnh: B43 (sáng — các vật phát sáng lơ lửng), quầng đỏ TDN.
-- TDN (cười khà khà): "Khá lắm — **có phong thái lão phu năm xưa**! Vương Lâm, nhớ kỹ: giới tu chân **tàn khốc** — cá lớn nuốt cá bé. Ngươi còn giữ cái tâm tính **chất phác** như trước — e là **sống không lâu**."
+#### S27-10 · 5.6s · TOÀN mộng cảnh · MÁY: YÊN
+- Bối cảnh: B43 (sáng — vật phát sáng lơ lửng), quầng đỏ TDN trên cao.
+- Diễn: VL vừa hiện ra — quầng đỏ **bùng lên bất mãn**.
+- TDN: "Trong trận tỷ thí, **sao ngươi không giết luôn mấy tên đó**? Theo tính lão phu — cả bọn chẳng đứa nào về nổi! Còn con rết khổng lồ kia — đem **ngâm rượu**, ắt là **đại bổ**!"
 
-#### S27-56 · 7.0s · TRUNG VL · MÁY: YÊN — kết tập
-- Diễn: VL **im lặng hồi lâu**, rồi ngẩng đầu.
-- VL: "Tiền bối — tu luyện tiếp theo, có phải nên chuẩn bị **Trúc Cơ**? Khẩu quyết Trúc Cơ, vãn bối không biết chút nào."
-- TDN: "Lão phu biết là được. Trúc Cơ mới thật sự **bước vào hàng tu tiên** — rất khó. Tốt nhất tìm **chỗ u tĩnh bế quan**. Linh tuyền, tuyết thuỷ — **không dùng được nữa**; lúc Trúc Cơ cần linh khí khổng lồ — phải chuẩn bị **rất nhiều sương**."
-- VL (gật): "Sương thì dễ — chỉ **tốn thời gian**."
-- ÂT: nhạc trầm → đen. Chữ: "Tập sau: **Kiếp tới**".
+#### S27-11 · 2.4s · CẬN VL · MÁY: YÊN
+- Diễn: VL **cười khổ**, không đáp.
+
+#### S27-12 · 5.0s · TRUNG quầng đỏ · MÁY: YÊN
+- Diễn: quầng đỏ dịu lại, tiếng cười khà khà.
+- TDN: "Hừ. Có điều tiểu tử ngươi cũng làm được một việc **hợp ý lão phu** — giết cái tên **Tôn Đại Trụ**. Đúng là có **phong phạm của lão phu**!"
+- Hình mờ 0.8s: một chưởng trong vườn thuốc (Tập 26).
+
+#### S27-13 · 6.0s · TOÀN · MÁY: YÊN — ĐIỂM NHẤN · (từ S27-55 cũ)
+- Diễn: quầng đỏ hạ thấp xuống ngang mặt VL, giọng nghiêm.
+- TDN: "Vương Lâm — ngươi phải nhớ: giới tu chân là nơi **rất thảm khốc**, **kẻ yếu làm mồi cho kẻ mạnh**. Với cái tâm tính **chất phác** trước kia của ngươi — **không sống lâu được đâu**."
+
+#### S27-14 · 3.0s · CẬN VL · MÁY: YÊN
+- Diễn: VL **trầm mặc hồi lâu** — mắt nhìn xuống mặt sương phản chiếu bóng mình.
+
+#### S27-15 · 5.6s · TRUNG VL · MÁY: YÊN · (từ S27-56 cũ)
+- Diễn: VL ngẩng đầu, ôm quyền.
+- VL: "Tiền bối — trước khi tu tiếp, có nên **chuẩn bị cho Trúc Cơ** không? Khẩu quyết Trúc Cơ, vãn bối **chưa được xem qua chút nào**."
+
+#### S27-16 · 5.0s · TRUNG quầng đỏ · MÁY: YÊN
+- TDN (hừ lạnh): "**Ta biết là được.** Có điều muốn đột phá Trúc Cơ — chính thức **bước vào hàng tu tiên** — quả thật rất khó."
+
+#### S27-17 · 4.6s · TOÀN · MÁY: YÊN
+- TDN: "Tốt nhất ngươi tìm **một chỗ u tĩnh** mà bế quan — như vậy khả năng thành công sẽ tăng lên rất nhiều."
+- Hình minh hoạ 1.2s: một hang đá vắng giữa núi sâu, cửa hang bịt kín.
+
+#### S27-18 · 5.6s · TRUNG quầng đỏ · MÁY: YÊN
+- TDN: "Còn nữa — **linh tuyền** giờ đã **không còn tác dụng** với ngươi. Lúc quá quan cần **linh khí khổng lồ** — ngươi nên chuẩn bị một ít **sương**."
+- Hình mờ 0.8s: giọt sương rỉ từ hạt châu (Tập 5).
+
+#### S27-19 · 3.6s · TCN VL · MÁY: YÊN
+- Diễn: VL gật đầu.
+- VL: "Sương thì tốt rồi… chỉ là phải **mất nhiều thời gian** mới gom được."
+
+#### S27-20 · 6.0s · TOÀN mộng cảnh · MÁY: YÊN · (từ S28-03 cũ)
+- TDN: "Linh động kỳ — tức là Ngưng Khí của các ngươi — thực chất là dùng **linh khí trời đất cải tạo thân thể**. Tất cả đều để chuẩn bị cho **Trúc Cơ**."
+- Hình minh hoạ 1.4s: thân người trong suốt, linh khí chảy khắp kinh mạch, xương thịt sáng dần lên.
+
+#### S27-21 · 5.0s · TRUNG quầng đỏ · MÁY: YÊN · (từ S28-04 cũ)
+- TDN: "Giờ ngươi đã có thể **xung kích Trúc Cơ**. Nhưng ta khuyên — **tu tới tầng mười lăm** rồi hãy bắt đầu Trúc Cơ."
+
+#### S27-22 · 7.0s · TOÀN · MÁY: YÊN · (từ S28-05 cũ)
+- Diễn: quầng đỏ **mờ đi một nhịp** như thở dài.
+- TDN: "**Tư chất** ngươi không tốt. Dù ta đã tốn **tinh hoa mười năm** để cải tạo thân thể cho ngươi — chuyện **nghịch thiên** như thế, nếu nhục thân ta còn thì miễn cưỡng làm được; giờ thì chỉ có thể **trông vào chính ngươi**."
+- Hình mờ 1.2s: VL trong mộng cảnh nhiều năm, quầng đỏ bao quanh (Tập 19).
+
+#### S27-23 · 2.4s · CẬN VL · MÁY: YÊN · (từ S28-06 cũ)
+- Diễn: VL **cúi đầu**, gật nhẹ — không nói.
+
+#### S27-24 · 5.6s · TRUNG quầng đỏ · MÁY: YÊN · (từ S28-07 cũ)
+- TDN: "Hơn nữa — thủ đoạn công kích của ngươi giờ **chỉ có mỗi dẫn lực thuật**, thứ tiên pháp cơ bản nhất. Như thế không ổn. Tiếc là công pháp ta nắm — đều phải **vào Trúc Cơ** mới tu được."
+- Hình mờ 0.8s: đôi bàn tay dẫn lực trắng trên Thương Tùng phong (Tập 25).
+
+#### S27-25 · 3.6s · TOÀN · MÁY: YÊN · (từ S28-08 cũ)
+- TDN: "Ngươi mau vào Trúc Cơ đi — ta sẽ truyền cho ngươi **Hoàng Tuyền Thăng Khiếu Quyết**."
+- CHÚ THÍCH: "**Hoàng Tuyền Thăng Khiếu Quyết**".
+
+#### S27-26 · 2.2s · CẬN VL · MÁY: YÊN · (từ S28-09 cũ)
+- Diễn: VL **ngẩn ra**, mắt sáng.
+- VL: "Hoàng Tuyền… Thăng Khiếu Quyết?"
+
+#### S27-27 · 6.0s · TRUNG quầng đỏ · MÁY: YÊN — ĐIỂM NHẤN · (từ S28-10 cũ)
+- Diễn: quầng đỏ **bùng to**, tiếng cười đắc ý.
+- TDN: "Không sai — ha ha! Công pháp này, ở **tu chân quốc cấp sáu** của bọn ta, cũng tính là **công pháp tuyệt đỉnh**! Tiếc là lúc tu phải tìm nơi **chí âm chí hàn** — không thì tiến rất chậm."
+- Hình minh hoạ 1.4s: một vùng đất tối lạnh, sương đen là là mặt đất, hàn khí trắng bốc lên.
+
+#### S27-28 · 5.6s · TOÀN · MÁY: YÊN · (từ S28-11 cũ)
+- TDN: "Nhưng một khi tu ra **linh lực âm hàn** — **uy lực kinh khủng vô cùng**. Lại thêm: tu pháp này, **tỉ lệ kết đan thành công là cao nhất**."
+- Hình minh hoạ 1.0s: linh lực lam đen lạnh buốt xoáy quanh một bàn tay, đóng băng không khí.
+
+#### S27-29 · 5.0s · TRUNG quầng đỏ · MÁY: YÊN · (từ S28-11a cũ)
+- Diễn: quầng đỏ **bùng lên** một nhịp.
+- TDN: "Tu tới **cảnh giới viên mãn** — dù gặp cao thủ của **tu chân quốc cấp bảy**, cũng có thể **liều một trận**!"
+- Diễn người nghe: VL khẽ mở to mắt.
+
+#### S27-30 · 5.6s · TOÀN · MÁY: YÊN
+- TDN (đắc ý): "Thế này đi — **ngày mai** ngươi vào **Tàng Kinh Các** của phái ngươi mà xem qua. Có điều — chưa tới Trúc Cơ thì **chưa tu được** Hoàng Tuyền Thăng Khiếu Quyết."
+
+#### S27-31 · 2.6s · CẬN VL · MÁY: YÊN
+- Diễn: VL **trầm ngâm** một lúc, rồi **gật đầu**.
+
+#### S27-32 · 6.0s · TRUNG quầng đỏ · MÁY: YÊN · (từ S28-12 cũ)
+- TDN: "Còn nữa, Vương Lâm — hạt châu nghịch thiên này **đừng để trong túi trữ vật**. Tốt nhất **treo trước ngực**. Như thế ngươi **không cần vào mộng** ta cũng nói chuyện được với ngươi; ngươi cũng có thể **thông qua ta mà vào mộng**."
+- Hình mờ 0.8s: S27-09 — VL cất châu vào túi.
+
+#### S27-33 · 3.6s · TOÀN mộng cảnh → chớp · MÁY: YÊN · (từ S28-13 cũ)
+- Diễn: vật phát sáng xoay chậm — các vì sáng **đổi chỗ mấy vòng** (thời gian trôi); quầng đỏ nói không ngớt, VL ngồi nghe.
+- DẪN: "Tư Đồ Nam giảng giải — **hai ngày** trong mộng cảnh chậm rãi trôi qua."
+
+## ĐOẠN D — SÁNG: CẤM ĐỊA
+
+#### S27-34 · 3.6s · CẬN ngực VL · MÁY: YÊN · (từ S28-14 cũ)
+- Bối cảnh: B35 rạng sáng xanh nhạt.
+- Diễn: VL mở mắt, lấy châu từ túi trữ vật, **xâu dây đeo vào cổ**, nhét **sát ngực** dưới áo đỏ; châu ấm lên một nhịp (ánh lục nhạt qua vải).
+
+#### S27-35 · 3.6s · TRUNG VL thổ nạp · MÁY: YÊN · (từ S28-15 cũ)
+- Diễn: VL uống **một ngụm linh tuyền** từ bình nhỏ, ngồi xếp bằng **tu luyện tiếp** — hơi thở trắng mỏng ra vào đều.
+
+#### S27-36 · 3.6s · TOÀN cửa phòng · MÁY: YÊN · (từ S28-16 cũ)
+- Ánh sáng: nắng sớm trong.
+- Diễn: ngày hôm sau — VL **đẩy cửa** bước ra; thân thể **khẽ động** đã nhẹ nhàng **bay lên không**.
+
+#### S27-37 · 3.6s · TOÀN trời Hằng Nhạc · MÁY: lia theo 10% (động cơ: theo vệt sáng)
+- Diễn: VL **hoá thành một vệt sáng**, lướt trái → phải qua mái ngói xanh các lầu, phóng về phía **chính điện**.
+- ÂT: tiếng gió vút.
+
+#### S27-38 · 4.0s · TOÀN quảng trường chính điện (góc thấp) · MÁY: YÊN
+- Bối cảnh: B47 (quảng trường + bậc cao), nắng vàng.
+- Diễn: trên bầu trời chính điện, CM vừa bước ra cửa điện — thấy VL tới, trên mặt **nở nụ cười hoà ái**, rạng rỡ hơn hôm qua.
+
+#### S27-39 · 3.0s · TCN CM (OTS qua vai VL) · MÁY: YÊN
+- CM (ôn tồn): "Vương Lâm — **đi theo ta**."
+
+#### S27-40 · 3.6s · TOÀN trời · MÁY: YÊN · tiền cảnh: cành tùng nhoè mép trái
+- Diễn: CM **phất tay áo**, **đạp mây** bay đi trước (phải); VL **vội đuổi theo** — hai vệt sáng nối nhau trên biển mây.
+
+#### S27-41 · 4.6s · TOÀN Thương Tùng phong · MÁY: YÊN
+- Bối cảnh: B52 (cầu đá vòm trăng khuyết, thạch đài, tám khối bạch ngọc), biển mây trắng, nắng xiên.
+- Diễn: hai vệt sáng lướt qua cầu đá, bay **ngang thạch đài** hôm qua tỷ thí — **không dừng**, tiếp tục vào **sâu trong núi**.
+- DẪN: "Thương Tùng phong — ngọn núi thứ hai của Hằng Nhạc."
+
+#### S27-42 · 4.0s · TOÀN bãi đá · MÁY: YÊN
+- Bối cảnh: B52c — **cấm địa** sâu trong Thương Tùng phong (mới): bãi đá xám **nhô lên lởm chởm** như nanh, rêu xanh thẫm, tùng cổ mọc xiên qua khe đá, sương mỏng đọng chân đá; không một bóng người.
+- Diễn: CM và VL **đáp xuống** trước bãi đá.
+
+#### S27-43 · 6.0s · TRUNG CM (hai người) · MÁY: YÊN
+- Diễn: CM quay lại, giọng hạ thấp, nghiêm.
+- CM: "Vương Lâm — đây là **cấm địa** của Hằng Nhạc, nơi các **trưởng lão Trúc Cơ** và **tổ sư Kết Đan** bế quan. Thần thức của ngươi **đừng dò xét lung tung** — kẻo mạo phạm các vị trưởng bối."
+
+#### S27-44 · 2.0s · CẬN VL · MÁY: YÊN
+- Diễn: VL vội cúi đầu.
+- VL: "Vâng."
+
+#### S27-45 · 3.6s · ĐT tay CM · MÁY: YÊN
+- Diễn: CM **hít sâu một hơi**, lấy ra **một khối ngọc bội màu tím**, khắc mây cuộn; hai tay **kết thủ ấn**, môi niệm pháp quyết.
+
+#### S27-46 · 2.0s · CẬN CM · MÁY: YÊN
+- CM (quát khẽ): "**Khai!**"
+
+#### S27-47 · 4.0s · TOÀN · MÁY: YÊN + VA — KHỐI (CHẬM 0.4–3.0s)
+- Diễn: ngọc bội **loé quang mang**; một **quả cầu sáng** lấy ngọc bội làm tâm **lan toả** ra — hoá thành **một vòng sáng hình bán nguyệt** dựng giữa bãi đá, **vừa đủ một người đi qua**; bên kia vòng sáng thấp thoáng mái lầu cổ.
+- HU: vòng sáng tím (chính), gợn không gian rung như mặt nước · ÂT: tiếng ngân trầm.
+
+#### S27-48 · 3.0s · TRUNG · MÁY: YÊN
+- Diễn: CM không nói thêm, **một bước bước vào** — bóng tan trong vòng sáng. VL **do dự một nhịp** (liếc bãi đá vắng sau lưng) — rồi lập tức theo vào.
+
+#### S27-49 · 5.0s · TOÀN bên trong cấm địa · MÁY: cẩu lên 10% (động cơ: lộ quy mô) — ĐIỂM NHẤN
+- Bối cảnh: bên trong B52c — thung đá kín giữa các vách, **mấy toà lầu các cực kỳ cổ xưa** tầng tầng lớp lớp theo sườn (gỗ sẫm đen bóng thời gian, mái cong phủ rêu, chuông đồng xanh gỉ dưới góc mái), sương vàng nhạt, một tia nắng lọt giữa hai mái rọi xuống sân đá.
+- Diễn: VL đứng nhỏ bé giữa sân, ngẩng nhìn các lầu.
+- ÂT: chuông gió đồng rất xa, rồi im.
+
+#### S27-50 · 3.6s · TRUNG VL · MÁY: YÊN + rung 0.2s
+- Diễn: **một tia uy áp** từ trời **giáng xuống** — vai VL **trĩu xuống**, vạt áo ép sát người, hơi thở nặng, mặt hơi đỏ — **huyết khí không thông**.
+- HU: không khí méo nhẹ quanh VL (chính).
+
+#### S27-51 · 4.0s · TOÀN · MÁY: YÊN — KHỐI (CHẬM 0.4–3.0s)
+- Diễn: cùng lúc — từ các toà lầu, **bảy tám đạo thần thức** cường hãn **ập tới** (gợn sóng trong suốt như những luồng mắt nhìn vô hình, mỗi luồng một sắc mờ), **quét qua người VL** — rồi **rút về** nhanh như lúc tới.
+- Ánh sáng: tối sầm một nhịp như mây che, rồi sáng lại.
+- ÂT: tiếng "vù" nối nhau, rồi lặng.
+
+#### S27-52 · 4.6s · TOÀN lầu cao nhất (qua-vai-diem: qua vai VL nhìn lên cửa lầu) · MÁY: YÊN
+- Diễn: cửa sổ lầu cao nhất phải-trên vẫn khép, không thấy người — **một giọng nói** mang chút **tang thương** vọng xuống.
+- ST: "**Khá lắm.** Ngươi là **Vương Lâm**, đúng không?"
+
+#### S27-53 · 3.0s · TRUNG VL · MÁY: YÊN
+- Diễn: VL **thất kinh** trong lòng, vội **ôm quyền cúi người** về phía lầu.
+- VL: "Đệ tử Vương Lâm — **tham kiến trưởng lão**."
+
+#### S27-54 · 5.0s · CẬN ngực VL · MÁY: YÊN
+- Diễn: dưới áo, hạt châu **ấm lên, loé lục nhạt**; giọng TDN vang **trong đầu** VL (chỉ VL nghe).
+- TDN: "Chỗ này cũng coi như **một cái tiểu môn phái** — **mười hai Trúc Cơ, hai Kết Đan**. **Cũng được!**"
+
+#### S27-55 · 2.6s · CẬN CM · MÁY: YÊN
+- Diễn: CM **biến sắc**, quay sang VL, quát khẽ.
+- CM: "Đây không phải trưởng lão — **là Tổ sư!**"
+
+#### S27-56 · 2.0s · CẬN VL · MÁY: YÊN
+- Diễn: VL **ngẩn ra**, lưng cúi thấp thêm.
+
+#### S27-57 · 5.6s · TOÀN lầu (qua-vai-diem) · MÁY: YÊN
+- ST (ôn hoà, chậm): "Thôi. Lễ tiết thế tục — **chẳng có tác dụng gì**. Lần này ngươi đã **lập công lớn** cho bổn môn. Mọi pháp thuật trong **Tàng Kinh Các** — cho phép ngươi **tuỳ ý chọn**."
+
+#### S27-58 · 6.0s · TRUNG CM + VL nghe · MÁY: YÊN
+- Diễn: CM cúi đầu nghe, mặt **hãnh diện lây**; VL ngước mắt nhìn lên lầu.
+- ST: "Tàng Kinh Các trong chính điện — **không thể so** với nơi này. Đây mới là chỗ cất **điển tịch quý giá nhất**. Đi khắp mọi môn phái giới tu chân Triệu quốc — cũng **không nơi nào** có được một Tàng Kinh Các **đầy đủ** như của Hằng Nhạc ta."
+
+#### S27-59 · 3.6s · TOÀN lầu · MÁY: YÊN
+- ST: "Nhưng ngươi nhớ kỹ — **chớ có tham nhiều**! Hoàng Long, dẫn nó đi đi."
+
+#### S27-60 · 5.6s · CẬN ngực VL · MÁY: YÊN
+- Diễn: châu **loé đỏ** một nhịp dưới vải; giọng TDN **khinh khỉnh** trong đầu.
+- TDN: "Kết Đan cỏn con mà cũng xưng **tổ sư**! Năm xưa lúc lão tử **danh chấn thiên hạ** — bọn tiểu bối Kết Đan **xếp hàng cung phụng**, nữ tu Kết Đan muốn được hầu hạ lão tử còn **chẳng tới lượt**!"
+
+#### S27-61 · 2.6s · CẬN VL · MÁY: YÊN
+- Diễn: mặt VL **như thường**, không một nét động — coi như **không nghe thấy** gì.
+
+#### S27-62 · 3.6s · TRUNG CM kéo VL · MÁY: YÊN
+- Diễn: CM **cung kính vâng dạ** về phía lầu, rồi **kéo tay áo VL** đi về phía một toà nhà trong thung.
+
+#### S27-63 · 4.0s · TOÀN Tàng Kinh Các (góc thấp) · MÁY: YÊN · tiền cảnh: mái lầu bên nhoè mép phải
+- Bối cảnh: B52t — **Tàng Kinh Các cấm địa** (mới), ngoài: toà lầu **bốn tầng** gỗ đá sẫm, cột đá khắc chữ cổ mờ mòn, cửa gỗ dày nặng, bậc đá mòn lõm.
+- Diễn: hai bóng người nhỏ đi tới chân toà lầu.
+- DẪN: "Nhìn từ bên ngoài — toà nhà toát ra vẻ **uy nghiêm**, như đã tồn tại từ rất, rất lâu rồi."
+
+#### S27-64 · 3.0s · CẬN VL ngước nhìn · MÁY: đẩy vào 6% — kết tập
+- Diễn: VL ngước nhìn tấm biển gỗ cũ trên cửa, mắt **sáng lên** chờ mong.
+- ÂT: nhạc cổ cầm một nốt ngân → cắt đen. Chữ: "Tập sau: **Kiếp tới**".
 
 ---
-**Tổng ≈ 216 s hình + khoảng thở giọng → ~4'50"** (58 shot). Máy chuyển động: S27-12 (đẩy), S27-15 (ngẩng lộ bàn tay) → **56/58 shot máy yên**.
-**Khối đặc sắc:** S27-06…12 (chén trà trên bàn đá, "Uống! Đừng ép vi sư động thủ!"), S27-14…20 (**bấm quyết trong tay áo — bàn tay dẫn lực khổng lồ chụp từ trời — vỗ ngực, đổ trà**), S27-24/25 (**chỉ bạc bò lên não, mắt đờ đẫn**), S27-26…41 (tra hỏi — lộ hết âm mưu sưu hồn, hoá linh thảo, Tạo Hoá Đan), S27-42…44 (một chưởng — thất khiếu), S27-48 (ném xác xuống khe), S27-51/52 (**châu mất chữ, hiện hình lá — cần mộc**), S27-55/56 (TDN: giới tu chân tàn khốc; Trúc Cơ cần sương).
-**Nhân vật cần:** VL 20t, TON, TDN (quầng đỏ). **Bối cảnh:** B53 (chiều + đêm), B34 (**thêm bàn đá tròn + hai ghế đá**), đường Chính Viện, B44 (chạng vạng), B43 sáng. **Đạo cụ:** **chén trà sứ trắng** (mới), TUI xám của Tôn, CHAU (**biến thể: không chữ, hình lá mờ lục**). **Hiệu ứng mới:** bàn tay dẫn lực khổng lồ chụp từ trời + giữ người, **chỉ bạc bò dưới da**, thất khiếu rỉ máu (mảnh), lưới thần thức cảnh báo quanh phòng, vòng ngũ hành minh hoạ.
+**Tổng ≈ 264 s hình + khoảng thở giọng → ~5'30"** (64 shot). Máy chuyển động: S27-37 (lia theo vệt sáng), S27-49 (cẩu lộ cấm địa), S27-64 (đẩy kết) → **61/64 shot máy yên**.
+**Khối đặc sắc:** S27-03…09 (**dấu vết thần thức, châu mất chữ hiện hình lá**), S27-10…13 (TDN: "sao không giết — con rết ngâm rượu", khen giết Tôn, giới tu chân thảm khốc), S27-20…32 (**Tư Đồ Nam giảng: Trúc Cơ, tầng mười lăm, Hoàng Tuyền Thăng Khiếu Quyết, nơi chí âm chí hàn, đeo châu trước ngực**), S27-36…41 (**bay về chính điện — theo chưởng môn đạp mây qua Thương Tùng phong**), S27-45…49 (**ngọc bội tím "Khai!" — vòng sáng bán nguyệt — lầu các cổ xưa**), S27-50/51 (**uy áp giáng, bảy tám thần thức quét người**), S27-52…60 (**giọng sư tổ**, "đây là Tổ sư!", TDN đếm "12 Trúc Cơ 2 Kết Đan", chê "Kết Đan mà cũng tổ sư").
+**Nhân vật cần:** VL 20t, CM, TDN (quầng đỏ), ST = giọng LVC (không hình). **Bối cảnh:** B35 (đêm + rạng sáng), B43 sáng, trời Hằng Nhạc (B54 sáng trong), B47 quảng trường, B52, **B52c cấm địa (mới: bãi đá lởm chởm ngoài + thung lầu các cổ bên trong)**, **B52t Tàng Kinh Các cấm địa — mặt ngoài (mới)**. **Đạo cụ:** CHAU (không chữ, hình lá; **dây đeo cổ** từ S27-34), bình linh tuyền nhỏ, **ngọc bội tím khắc mây** (mới). **Hiệu ứng:** lưới thần thức dấu vết, VL tự bay hoá vệt sáng, **vòng sáng bán nguyệt mở cấm địa**, **uy áp ép người**, **bảy tám thần thức quét** (gợn nhiều sắc), giọng không hình từ lầu, minh hoạ ngũ hành/ linh khí cải tạo thân/ đất chí âm.
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
-- Viết theo tóm tắt chương 52–61 (bản rút gọn hiện hành trên Khởi Điểm): đủ theo thứ tự — VL do dự rồi yên tâm nhờ lời TDN; chén trà, lời Tôn "rời Hằng Nhạc, hết chỗ sống"; VL quét thần thức, từ chối; Tôn ép; dẫn lực thuật hoá bàn tay tóm Tôn; vỗ ngực đổ trà; Tôn doạ (giết thầy, Hằng Nhạc không tha, chưởng môn gọi); chỉ bạc lên não; VL nói "người động ác ý trước"; đủ các câu hỏi–đáp (tác dụng cỏ, lý do, hồ lô, sưu hồn, hoá linh thảo, chưa nói với ai, nguồn cỏ đổi bằng điển tịch trộm, định dùng lên Tam sư điệt moi Tạo Hoá Đan, "không sợ bị phát hiện", Trúc Cơ vô vọng, chưởng môn gọi là giả); một chưởng, thất khiếu; lần đầu giết người; ném xác khe núi, giữ túi trữ vật; dấu cảnh báo thần thức; châu mất chữ ba ngày trước, hình lá, thuỷ viên mãn cần mộc, TDN từng giục; hiểu tầng 14; cất châu vào túi rồi vào mộng; lời TDN về giới tu chân tàn khốc; Trúc Cơ: u tĩnh bế quan, không dùng linh tuyền/ tuyết thuỷ, cần nhiều sương.
-- Đối chiếu bản dịch Việt (02/01/2027, Vn 51 nửa sau + Vn 52 đầu): thêm S27-39a (Tôn thú nhận không chắc thành, đánh cược một lần), S27-53a (chưa có khẩu quyết mà vẫn tới tầng 14 — nhờ Tư Đồ Nam); sửa thoại: không. Bản Việt ở đây là bản CŨ (trước đó VL đã thắng Chu Bằng; chưởng môn chất vấn VL, trưởng lão Thượng Quan, cứu Vương Hạo khỏi lò đan của Lữ Vân Kiệt…) — các đoạn chỉ có ở bản cũ KHÔNG chèn vì trái mạch bản hiện hành. Giữ khác biệt nhỏ về cách diễn chén trà: bản Việt để VL từ chối vì "mệt", Tôn mời ở phòng mình, VL bắt Tôn tự uống (Tôn ngậm linh lực giữ trà, VL vỗ ngực làm tan); Tôn tầng năm; kịch bản giữ bàn tay dẫn lực + đổ trà theo bản hiện hành. Lời TDN đầu mộng ở bản Việt có thêm câu trách "sao không giết mấy tên đó, con rết ngâm rượu" (thuộc bản cũ) — không thêm.
+- (Bản trước = "Chén trà" theo tóm tắt chương Trung 52–61 bản rút gọn: Tôn "Theo ta!", bàn tay dẫn lực khổng lồ chụp Tôn, đổ trà, "rời Hằng Nhạc — hết chỗ sống"… **Chén trà đã chuyển sang Tập 26 và viết lại theo bản cũ**; phần mộng cuối bản trước — dấu vết thần thức, châu hình lá, TDN "thảm khốc", Trúc Cơ cần sương — giữ ở đây, ghi "(từ S27-xx cũ)". Phần TDN giảng Hoàng Tuyền Thăng Khiếu Quyết và đeo châu lấy từ Tập 28 cũ, ghi "(từ S28-xx cũ)".)
+- **Viết lại theo bản cũ (02/01/2027, Việt 52 "Sư tổ", truyenhoan + metruyenchu — cùng một bản dịch):** đủ theo thứ tự — dấu vết thần thức bốn phía phòng; châu mất chữ ba ngày trước, hình lá, thuỷ viên mãn tới mộc, TDN nhiều lần giục rời phái; VL biết mình tầng 14, không khẩu quyết mà tu tới — nhờ TDN; cất châu vào túi ngay trước khi vào mộng; TDN trách không giết, rết ngâm rượu; khen giết Tôn; thảm khốc, tâm tính chất phác không sống lâu; VL hỏi chuẩn bị Trúc Cơ; "ta biết là được", khó, chỗ u tĩnh, linh tuyền vô dụng, cần sương; VL: sương tốn thời gian; linh động kỳ cải tạo thân; khuyên tầng 15; tư chất kém, tinh hoa mười năm, chỉ trông vào chính mình; chỉ có dẫn lực thuật, công pháp của lão phải Trúc Cơ; Hoàng Tuyền Thăng Khiếu Quyết tuyệt đỉnh cấp sáu, cần chí âm chí hàn, âm hàn uy lực kinh khủng, viên mãn liều được cấp bảy; mai vào Tàng Kinh Các, chưa Trúc Cơ chưa tu được; đeo châu trước ngực; hai ngày trong mộng; tỉnh, linh tuyền, tu tiếp; hôm sau bay về chính điện; chưởng môn cười "đi theo ta"; Thương Tùng phong, qua thạch đài, bãi đá lởm chởm; lời dặn cấm địa; ngọc bội tím "Khai!", vòng sáng bán nguyệt; vào, chưởng môn không nói, VL do dự rồi theo; lầu các cổ, uy áp, bảy tám thần thức; giọng tang thương, "tham kiến trưởng lão"; TDN "12 Trúc Cơ 2 Kết Đan"; "đây là Tổ sư"; sư tổ cho tuỳ ý chọn, Tàng Kinh Các đầy đủ nhất Triệu quốc, chớ tham; TDN khinh Kết Đan; VL như không nghe; chưởng môn dẫn tới toà nhà cổ uy nghiêm.
+- Giữ từ bản sửa (không mâu thuẫn bản cũ): câu "tỉ lệ kết đan thành công cao nhất" (S27-28). Bỏ: ý nghĩ "đây là dịp rời đi" lúc rạng sáng (bản sửa — bản cũ VL đi gặp chưởng môn). Bản cũ: TDN nói "tinh hoa **mười năm**" (bản sửa "mấy chục năm") — theo bản cũ. Câu thô tục của TDN ("nam giết nữ…", "nữ tu thoát áo…") diễn ý nhẹ đi, giữ tính ngông của lão. "Mười hai Trúc Cơ" (TDN) ≠ "mười trưởng lão" (Tập 26) — bản Việt tự lệch, giữ nguyên lời từng người (có thể gồm cả chưởng môn và đệ tử Trúc Cơ khác). Giọng sư tổ bản Việt không nói là ai — kịch bản gán cho sư tổ tóc hạc (cùng giọng LVC) cho nhất quán.

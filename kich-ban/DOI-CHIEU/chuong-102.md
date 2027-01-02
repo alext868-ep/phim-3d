@@ -1,4 +1,5 @@
 # Đối chiếu chương Trung 102 — "Điệu kiếp"
+n> **Lật theo bản cũ (02/01/2027):** nguồn chuẩn = bản cũ/ đa số bản dịch Việt. Các dòng dưới đây "Chọn: Trung" về tình tiết/ đoạn chỉ bản Việt có → nay **theo bản Việt**, trừ lỗi dịch rõ ràng/ mâu thuẫn logic (ghi riêng). Kịch bản tập 51–59 đã sửa theo.
 
 - **Trung:** Khởi Điểm, chương 102 "Điệu kiếp".
 - **Việt (truyenhoan):** chương 87 "Điệu kiếp", phần đầu (tới lời Khải Minh "oan có đầu nợ có chủ"). **Việt (metruyenchu):** chương 87, cùng đoạn (chữ trùng truyenhoan).

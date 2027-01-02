@@ -6,15 +6,15 @@ Mã: VL27A = vuong-lam-27t-ao-den · ALG = lão giả áo trắng ảo (Tập 42
 
 ## Mạch (giữ đủ, đúng thứ tự)
 - **Mở:** nhắc: bóp nát bốn lệnh bài, bế quan. → tiêu đề.
-- **Lệnh bài:** tổng **bảy**; đếm những khối đã qua tay (Lý Sơn, Huyền Đạo, Phiêu Miểu, Hợp Hoan — **năm**); trừ khối **Thi Âm Tông mang đi** → còn **một khối cuối**; tìm khắp các phái **không thấy**, có thể giấu nơi khác — **không định tìm**: chiếm năm là đủ, bảo đảm **vào được vực ngoại**.
-- **Hạt gạo + túi:** nghĩ chuẩn bị trận hai tháng sau; **ba hạt** — một đơn, **hai hai-trong-một**; cất kỹ; mở túi — giết nhiều nên gom được không ít; lục lâu — **viên châu nhỏ** (1/10 nắm tay, trơn, không hoa văn, mép nứt) = **món pháp bảo đầu tiên A Ngốc tặng**; thở nhẹ; nhìn, mắt loé — **rất lâu sau nhếch miệng cười âm trầm**; cất lại.
-- **Tế kiếm — khối lớn:** nhả kiếm; khiển **vướng** từ khi biến dị — uy lực tăng vô số lần nhưng vướng là **không cho phép** → tế luyện lại; bắt quyết bọc linh lực; **hồ lô** — cắn răng rót **một phần ba** — giọt nước cỡ nắm tay, **vách phủ sương**; chạm mũi kiếm, chảy xuống — **trong suốt**; cắn lưỡi phun máu → **huyết vụ** → **hồng nhạt**; lại phun, **ngón trỏ vẽ phù**, hất in lên kiếm — hết máu; **vỗ ngực — tâm huyết**, mặt trắng bệch, vẽ tiếp → **đỏ sẫm, hơi tím**; "**Hợp!**" — kiếm run, tần số tăng, tay đổi quyết; **xèo xèo, khói trắng**, dịch hết; kiếm: **vệt máu**, **nhỏ còn nửa**, **chuôi gần mất (1:5 → 1:15)**.
-- **Lột xác "cực" — DẪN:** đang lột xác về cực — **một phương diện** vô sở bất dụng kỳ cực; nay: **tốc độ** — dốc toàn lực **mắt VL không thấy vệt**; + **thuấn di của kiếm**; **Kết Đan** không phòng ngự — **sống chết khó lường**; phá giới hạn pháp bảo; nhưng với **Nguyên Anh còn thiếu** — mới Trúc Cơ; cực cảnh tới **Nguyên Anh** mới tối đa; kiếm tinh xảo hơn, **tơ băng lam chợt hiện chợt tắt**.
-- **Kế hoạch:** nuốt kiếm vào **tử phủ**; bấm tay: bế quan **một tháng**; tháng còn lại tu trong **châu**, tin **lên Trúc Cơ trung kỳ**; trung kỳ có mấy pháp thuật mạnh, nhất là **hồn quỷ thuật** (ngọc giản Thi Âm) gọi **lệ hồn**; vì **đoạt hồn kỳ** khi đối đầu DHN — **dốc mọi thủ đoạn**; lấy hồ lô linh lực, sờ châu — vào **mộng cảnh**.
+- **Lệnh bài:** tổng **bảy**; đếm những khối đã qua tay (Lý Sơn **hai**, Huyền Đạo, Phiêu Miểu, Hợp Hoan mỗi phái **một** — **năm**); trừ khối **Thi Âm Tông mang đi** → còn **một khối cuối**; tìm khắp các phái **không thấy**, có thể giấu nơi khác — **không định tìm**: chiếm năm là đủ, bảo đảm **vào được vực ngoại**.
+- **Hạt gạo + túi:** nghĩ chuẩn bị trận hai tháng sau; **ba hạt** — một đơn, **hai hai-trong-một**; bày ra xem, trầm ngâm; mở túi — giết nhiều nên gom được không ít; lục lâu — **viên châu nhỏ** (1/10 nắm tay, trơn, không hoa văn, mép nứt) = **món pháp bảo đầu tiên A Ngốc tặng**; thở nhẹ; nhìn, mắt loé — **một lúc sau nhếch mép mỉm cười**; cất lại.
+- **Tế kiếm — khối lớn:** nhả kiếm; khiển **vướng** từ khi biến dị — uy lực tăng vô số lần nhưng vướng là **không cho phép** → tế luyện lại; bắt quyết bọc linh lực; **hồ lô** — cắn răng rót **một phần ba** — giọt nước cỡ nắm tay, **vách phủ sương**; chạm mũi kiếm, chảy xuống — **trong suốt**; cắn lưỡi phun máu → **huyết vụ** → **hồng nhạt**; lại phun, **ngón trỏ dùng máu vẽ phù lên kiếm** — hết máu; **vỗ ngực — tâm huyết**, mặt trắng bệch, vẽ tiếp → **đỏ sẫm, hơi tím**; "**Hợp!**" — kiếm run, tần số tăng, tay đổi quyết; **xèo xèo, khói trắng**, dịch hết; kiếm: **vệt máu**, **nhỏ còn nửa**, **chuôi gần mất (1:5 → 1:15)**.
+- **Lột xác "cực" — DẪN:** đang lột xác về cực — **một phương diện** vô sở bất dụng kỳ cực; nay: **tốc độ** — dốc toàn lực **mắt VL không thấy vệt**; + **thuấn di của kiếm**; **Kết Đan** không phòng ngự — **sống chết khó lường**; phá giới hạn pháp bảo; nhưng với **Nguyên Anh còn thiếu** — mới Trúc Cơ; cực cảnh tới **Nguyên Anh** mới tối đa; kiếm tinh xảo hơn, **ánh lam thi thoảng hiện** trên thân.
+- **Kế hoạch:** nuốt kiếm **vào trong người**; bấm tay: bế quan **một tháng**; tháng còn lại tu trong **châu**, tin **lên Trúc Cơ trung kỳ**; trung kỳ có mấy pháp thuật mạnh, nhất là **hồn quỷ thuật** (ngọc giản Thi Âm) gọi **lệ hồn**; vì **đoạt hồn kỳ** khi đối đầu DHN — **dốc mọi thủ đoạn**; lấy hồ lô linh lực, sờ châu — vào **mộng cảnh**.
 - **Mộng cảnh:** xám mờ vô biên, **tầng xám đè trên đầu** — áp bức; **vật sáng thanh dài** — trước bất động, từ **thuỷ viên mãn** thì **trôi**; chạm — **xuyên qua**; nhưng **điều khiển được** — xếp hình, tản, tụ.
-- **Lịch sử châu — DẪN + minh hoạ:** TDN cũng không rõ — châu cực quỷ dị, mộng cảnh chỉ một công dụng, ngoài **nghịch chuyển thời gian** không phân tích ra; **đệ nhất cường giả nước cấp sáu** cướp được châu — vốn không ai dám chọc; nhưng **mấy cường giả** từ đâu không biết **truy sát**, ép **bỏ nhục thân** trốn vào châu; **không phải người tinh cầu này** (cường giả bản tinh TDN quen hết); phần lớn **ngang TDN**, chỉ **một người vượt hẳn** — không có người ấy TDN đã không bỏ nhục thân (bạn bè không ít, địa lợi nhân hoà); người ấy ra tay — **tới một chết một**; đáp án: **nước cấp bảy**; thứ cấp bảy tranh → **bảo vật hiếm**; dặn **cẩn thận ba lần** — lộ là **xương cốt không còn, hồn phi phách tán**; cấp bảy ra **lệnh tìm vật** cho cấp sáu là cực dễ.
-- **Thực lực:** VL đồng ý — riêng **nghịch chuyển thời gian** đã nghịch thiên; **tu vi = thọ mệnh**; đẳng cấp **cực nghiêm**: Trúc Cơ nhìn phàm nhân/ Ngưng Khí — **không bằng heo chó**; Nguyên Anh nhìn Trúc Cơ/ Kết Đan cũng vậy; Anh biến nhìn dưới Hoá Thần — **muốn giết là giết**; tu chân giới **tàn khốc hơn phàm giới**, nhược nhục cường thực — **phải mạnh**, mạnh tới mức ai cũng sợ; NGHĨ: "**nếu ta Hoá Thần, Anh biến — giết Đằng Lệ, giết sạch Đằng gia thành, DHN cũng không dám nói chữ không, càng không dám tìm cha mẹ ta… thực lực — tất cả là thực lực**"; tim đau thắt, mắt hàn quang.
-- **Nguyên anh TDN:** nhắm mắt, thần thức tản; chộp — vật sáng tụ thành **"cửa"** (TDN mò ra sau thuỷ viên mãn — đi lại tự do trong mộng cảnh); bước qua — **người khổng lồ ba trượng** ngồi lơ lửng, quanh thân dày vật sáng; mặt **bình thường** mà **âm trầm**; **nửa trong suốt**, **ngực gần trong suốt** như sắp tan, trong có **linh khí đậm** gợn; nhắm mắt, **chợt sáng chợt tối**, không để ý VL; lần nào thấy cũng **chấn động**; từng nghĩ nhục thân TDN còn to hơn — TDN bảo: **Anh biến** = nguyên anh **biến dị càng lớn**, nhục thân **không đổi**, chỉ khi **nguyên anh xuất thể** mới thế.
+- **Lịch sử châu — DẪN + minh hoạ:** TDN cũng không rõ — châu cực quỷ dị, mộng cảnh chỉ một công dụng, còn chuyện **thời gian đổi khác** trong châu lão **cũng không tìm hiểu được**; **đệ nhất cường giả nước cấp sáu** cướp được châu — trên thế giới tu chân vốn không ai dám chọc; nhưng **mấy cường giả** từ đâu không biết **truy sát**, ép **bỏ nhục thân** trốn vào châu; **không phải người tinh cầu này** (cường giả bản tinh TDN quen hết); phần lớn **ngang TDN**, chỉ **một người vượt hẳn** — không có người ấy TDN đã không bỏ nhục thân (bạn bè không ít, địa lợi nhân hoà); người ấy ra tay — **tới một chết một**; đáp án: **nước cấp bảy**; thứ cấp bảy tranh → **bảo vật hiếm**; dặn **nhất định phải cẩn thận** — lộ là **thi cốt thành tro, hồn phi phách tán**; cấp bảy ra **lệnh tìm vật** cho cấp sáu là cực dễ.
+- **Thực lực:** VL đồng ý — riêng **nghịch chuyển thời gian** đã nghịch thiên; **tu vi = thọ mệnh**; đẳng cấp **cực nghiêm**: Trúc Cơ nhìn Ngưng Khí — **không bằng heo chó**; Nguyên Anh nhìn Trúc Cơ/ Kết Đan cũng vậy; Anh biến nhìn dưới Hoá Thần — **muốn giết là giết**; tu chân giới **tàn khốc hơn phàm giới**, nhược nhục cường thực — **phải mạnh**, mạnh tới mức ai cũng sợ; NGHĨ: "**nếu ta Hoá Thần, Anh biến — giết Đằng Lệ, giết sạch Đằng gia thành, DHN cũng không dám nói chữ không, càng không dám tìm cha mẹ ta… thực lực — tất cả là thực lực; thành cường giả mới quyết định sinh tử người khác**"; tim đau thắt, mắt hàn quang.
+- **Nguyên anh TDN:** nhắm mắt, thần thức tản; chộp — vật sáng tụ thành **"cửa"** (TDN mò ra sau thuỷ viên mãn — đi lại tự do trong mộng cảnh); bước qua — **người khổng lồ ba trượng** ngồi lơ lửng, **vô số luồng sáng toả ra từ thân**; mặt **bình thường** mà **âm trầm**; **nửa trong suốt**, **ngực gần trong suốt** như sắp tan, trong có **linh khí đậm** gợn; nhắm mắt, **chợt sáng chợt tối**, không để ý VL; lần nào thấy cũng **chấn động**; từng nghĩ nhục thân TDN còn to hơn — TDN bảo: **Anh biến** = nguyên anh **biến dị càng lớn**, nhục thân **không đổi**, chỉ khi **nguyên anh xuất thể** mới thế.
 - **Thổ nạp:** ngồi, **uống một ngụm lớn** hồ lô, thổ nạp **xung kích Trúc Cơ trung kỳ** — tu ở đây vì TDN nói **có lợi cho lão hồi phục**. "Tập sau: Cốc mở".
 
 ## Ánh sáng
@@ -39,7 +39,7 @@ Thạch phủ: VL ngồi **giữa hơi trái**, kiếm/ châu lơ lửng **phả
 #### S56-03 · 11.0s · CẬN VL27A · MÁY: YÊN
 - Bối cảnh: B83 — thạch phủ, cửa đá đã bịt, ánh lam mờ.
 - Hình chồng mờ bên phải: bảy ô lệnh bài — năm ô **sáng** lần lượt theo lời, một ô **đen** (Thi Âm Tông), một ô **trống** có dấu hỏi.
-- DẪN: "Lệnh bài — tổng cộng **bảy khối**. Đã qua tay Vương Lâm: của **Lý Sơn**, của **Huyền Đạo Tông**, **Phiêu Miểu Tông**, **Hợp Hoan Tông** — cộng lại **năm**. Trừ khối **Thi Âm Tông** mang đi — còn lại **một khối cuối**."
+- DẪN: "Lệnh bài — tổng cộng **bảy khối**. Đã qua tay Vương Lâm: **hai khối** từ tay **Lý Sơn**, rồi **Huyền Đạo Tông**, **Phiêu Miểu Tông**, **Hợp Hoan Tông** mỗi phái một — cộng lại **năm**. Trừ khối **Thi Âm Tông** mang đi — còn lại **một khối cuối**."
 
 #### S56-04 · 11.0s · CẬN VL27A · MÁY: YÊN
 - Diễn: VL27A trầm ngâm, ngón tay gõ nhẹ đầu gối.
@@ -52,7 +52,7 @@ Thạch phủ: VL ngồi **giữa hơi trái**, kiếm/ châu lơ lửng **phả
 - DẪN: "Cậu nghĩ ngay tới việc chuẩn bị cho **trận lớn hai tháng sau**. Trước hết là hạt gạo xanh: bù lại hạt đã dùng — có **ba hạt**. Chỉ một hạt là **đơn**; hai hạt kia đều là pháp bảo **hai-trong-một** siêu mạnh."
 
 #### S56-06 · 5.0s · TRUNG · MÁY: YÊN
-- Diễn: VL27A **cẩn thận** cất ba hạt; trầm ngâm chút, **mở túi trữ vật**, đổ ra trước mặt một đống đồ lặt vặt (bình, ngọc giản, pháp bảo vỡ, đá).
+- Diễn: VL27A **bày ba hạt** ra trước mặt ngắm; trầm ngâm chút, **mở túi trữ vật**, đổ ra trước mặt một đống đồ lặt vặt (bình, ngọc giản, pháp bảo vỡ, đá).
 - DẪN: "Dạo này cậu **giết không ít người** — túi trữ vật ít nhiều gom được khá nhiều thứ."
 
 #### S56-07 · 5.0s · CẬN tay · MÁY: đẩy vào 8%
@@ -64,7 +64,7 @@ Thạch phủ: VL ngồi **giữa hơi trái**, kiếm/ châu lơ lửng **phả
 - DẪN: "Cầm viên châu — cậu bất giác nhớ tới **quái nhân A Ngốc**. Đây là **món pháp bảo đầu tiên** A Ngốc tặng cậu."
 
 #### S56-09 · 6.0s · CẬN mắt VL27A · MÁY: đẩy vào 10% — ĐIỂM NHẤN
-- Diễn: VL27A gác tâm tư, nhìn châu trong tay — mắt **loé động**; rất lâu — **khoé miệng nhếch lên**: một nụ cười **âm trầm**.
+- Diễn: VL27A gác tâm tư, nhìn châu trong tay — mắt **loé động**; một lúc sau — **khoé miệng hơi nhếch lên**: **mỉm cười**.
 
 #### S56-10 · 3.0s · CẬN tay · MÁY: YÊN
 - Diễn: VL27A **cất châu lại** vào túi.
@@ -86,7 +86,7 @@ Thạch phủ: VL ngồi **giữa hơi trái**, kiếm/ châu lơ lửng **phả
 
 #### S56-15 · 5.0s · CẬN HLO · MÁY: YÊN
 - Diễn: VL27A vỗ túi — **hồ lô** hiện trong tay; **cắn răng**, mở nút, rót ra **khoảng một phần ba** dịch lạnh.
-- DẪN: "Với pháp bảo **huyết luyện** của chính mình — Vương Lâm chịu **bỏ vốn**."
+- DẪN: "Huyết luyện pháp bảo — giờ Vương Lâm đã **có chút kinh nghiệm**."
 
 #### S56-16 · 5.0s · CẬN giọt nước · MÁY: YÊN — KHỐI (CHẬM 0.6–4.0s)
 - Diễn: VL27A phất tay — dịch lơ lửng giữa không, **hoà thành một giọt nước cỡ nắm tay**; **hàn khí** từng tia toả ra.
@@ -106,7 +106,7 @@ Thạch phủ: VL ngồi **giữa hơi trái**, kiếm/ châu lơ lửng **phả
 - Diễn: huyết vụ dày đặc **tràn lên** thân kiếm đang bọc dịch, **thấm dần** vào — dịch bọc kiếm thành **màu hồng nhạt**.
 
 #### S56-21 · 6.0s · CẬN tay · MÁY: YÊN + VA ×3
-- Diễn: VL27A thở mấy hơi, **lại cắn lưỡi** phun máu; **ngón trỏ vẽ phù hiệu** ngay trong máu giữa không — vẽ xong mỗi cái, **hất tay** ném lên kiếm — phù **in vào** thân kiếm (đốm đỏ loé).
+- Diễn: VL27A thở mấy hơi, **lại cắn lưỡi** phun máu; **ngón trỏ dùng máu tươi vẽ phù chú** thẳng lên thân kiếm — mỗi nét xong, phù **in vào** thân kiếm (đốm đỏ loé).
 - ÂT: mỗi phù in — "tách" khẽ.
 
 #### S56-22 · 4.0s · CẬN KIEM · MÁY: YÊN
@@ -173,14 +173,14 @@ Thạch phủ: VL ngồi **giữa hơi trái**, kiếm/ châu lơ lửng **phả
 - DẪN: "Nhưng đối với **Nguyên Anh** — vẫn **thiếu nhiều**. Tu vi của Vương Lâm hiện giờ — chỉ mới **Trúc Cơ**; dù có cực cảnh, vẫn **quá yếu**. Cực cảnh — chỉ tới **Nguyên Anh** mới phát huy tối đa. Sự đáng sợ của nó — từ đó mới mở ra."
 
 #### S56-38 · 5.0s · CẬN KIEM · MÁY: đẩy vào 8%
-- Diễn: tiểu kiếm **tinh xảo** hơn hẳn; trên thân **từng tơ băng lam** chợt **hiện** — chợt **tắt**, quỷ dị khó lường.
-- HU: tơ băng chớp tắt trên kiếm.
+- Diễn: tiểu kiếm **tinh xảo** hơn hẳn; trên thân **một chút ánh sáng lam** thi thoảng lại **hiện ra**, thoáng nhìn quỷ dị.
+- HU: ánh lam chớp tắt trên kiếm.
 
 ## ĐOẠN F — KẾ HOẠCH
 
 #### S56-39 · 4.0s · CẬN VL27A · MÁY: YÊN + VA
 - Diễn: VL27A **há miệng nuốt kiếm** — kiếm hoá lục quang chui vào miệng; mắt cậu **sáng như điện**.
-- DẪN: "Cậu nuốt kiếm vào **tử phủ**."
+- DẪN: "Cậu nuốt kiếm **vào trong người**."
 
 #### S56-40 · 10.0s · CẬN tay VL27A · MÁY: YÊN
 - Diễn: VL27A **bấm đốt tay** tính.
@@ -221,11 +221,11 @@ Thạch phủ: VL ngồi **giữa hơi trái**, kiếm/ châu lơ lửng **phả
 
 #### S56-48 · 12.5s · CẬN VL27A · MÁY: YÊN
 - Hình: shot dài vì lời dẫn — **chia 2–3 khung minh hoạ nối nhau** (mỗi khung ≤ 7 s), không giữ một khung.
-- DẪN: "Về những vật sáng này — cậu từng hỏi Tư Đồ Nam. Tư Đồ Nam **cũng không rõ**. Theo lời lão: Thiên Nghịch châu **cực kỳ quỷ dị** — mộng cảnh chỉ là **một công dụng**; ngoài **nghịch chuyển thời gian**, những công dụng khác lão **không phân tích ra**."
+- DẪN: "Về những vật sáng này — cậu từng hỏi Tư Đồ Nam. Tư Đồ Nam **cũng không rõ**. Theo lời lão: Thiên Nghịch châu **cực kỳ quỷ dị** — mộng cảnh chỉ là **một công dụng**; còn chuyện **thời gian đổi khác** trong châu — lão **cũng không tìm hiểu được**."
 
 #### S56-49 · 8.5s · TOÀN hồi tưởng minh hoạ · MÁY: YÊN
 - Hình minh hoạ (tranh cổ, tím đen): TDN (thân thật, trung niên uy nghi — bóng) đứng trên đỉnh núi tinh cầu, tay cầm **hạt châu** toả sáng; dưới chân muôn tu sĩ cúi đầu.
-- DẪN: "Lão chỉ biết: với thân phận **đệ nhất cường giả nước tu chân cấp sáu** — lúc lão cướp được hạt châu, vốn dĩ trên tinh cầu này **không ai dám chọc** lão."
+- DẪN: "Lão chỉ biết: với thân phận **đệ nhất cường giả nước tu chân cấp sáu** — lúc lão cướp được hạt châu, vốn dĩ trên **thế giới tu chân** **không ai dám chọc** lão."
 
 #### S56-50 · 11.5s · TOÀN minh hoạ · MÁY: YÊN + VA
 - Hình minh hoạ: từ khoảng trời trống, **mấy bóng cường giả** (CGx4) bỗng hiện, lao tới **truy sát**; TDN chống đỡ — nhục thân **vỡ thành ánh sáng**, nguyên anh chui vào châu.
@@ -249,7 +249,7 @@ Thạch phủ: VL ngồi **giữa hơi trái**, kiếm/ châu lơ lửng **phả
 #### S56-54 · 14.0s · CẬN CHAU · MÁY: YÊN
 - Hình: shot dài vì lời dẫn — **chia 2–3 khung minh hoạ nối nhau** (mỗi khung ≤ 7 s), không giữ một khung.
 - Hình hồi tưởng (giọng TDN vang như trong ký ức, nền mờ): châu đen ba lá trên ngực VL.
-- TDN (hồi tưởng, nghiêm): "**Cẩn thận — cẩn thận — rồi lại cẩn thận!** Hạt châu này mà **lộ ra** — hai ta chỉ có một kết cục: **thi cốt thành tro, hồn phi phách tán**. Nếu kẻ kia thật từ nước cấp bảy — ra **một lệnh tìm vật** cho nước cấp sáu, là chuyện **cực dễ**. Phải **đề phòng**."
+- TDN (hồi tưởng, nghiêm): "**Nhất định phải cẩn thận!** Hạt châu này mà **lộ ra** — hai ta chỉ có một kết cục: **thi cốt thành tro, hồn phi phách tán**. Nếu kẻ kia thật từ nước cấp bảy — ra **một lệnh tìm vật** cho nước cấp sáu, là chuyện **cực dễ**. Phải **đề phòng**."
 
 ## ĐOẠN I — THỰC LỰC
 
@@ -263,8 +263,8 @@ Thạch phủ: VL ngồi **giữa hơi trái**, kiếm/ châu lơ lửng **phả
 
 #### S56-57 · 19.5s · TOÀN minh hoạ bậc thang · MÁY: ngẩng dần 12%
 - Hình: shot dài vì lời dẫn — **chia 2–3 khung minh hoạ nối nhau** (mỗi khung ≤ 7 s), không giữ một khung.
-- Hình minh hoạ: bậc thang cảnh giới — trên mỗi bậc, một bóng nhìn xuống bậc dưới **khinh rẻ**: Trúc Cơ nhìn phàm nhân + Ngưng Khí; Nguyên Anh nhìn Trúc Cơ + Kết Đan; Anh biến nhìn **mọi kẻ dưới Hoá Thần** — phất tay là một đám **tắt đi**.
-- DẪN: "Chưa kể cảm giác **cao cao tại thượng** khi tu vi cao. Đẳng cấp tu chân giới **cực kỳ nghiêm**: trong mắt Trúc Cơ — phàm nhân với Ngưng Khí là gì? Nói **"không bằng heo chó"** có lẽ khó nghe — nhưng sự thật là thế. Trong mắt Nguyên Anh — Trúc Cơ với Kết Đan cũng vậy. Trong mắt lão quái **Anh biến** — dưới Hoá Thần đều **không bằng heo chó**, **muốn giết là giết**."
+- Hình minh hoạ: bậc thang cảnh giới — trên mỗi bậc, một bóng nhìn xuống bậc dưới **khinh rẻ**: Trúc Cơ nhìn Ngưng Khí; Nguyên Anh nhìn Trúc Cơ + Kết Đan; Anh biến nhìn **mọi kẻ dưới Hoá Thần** — phất tay là một đám **tắt đi**.
+- DẪN: "Chưa kể cảm giác **cao cao tại thượng** khi tu vi cao. Đẳng cấp tu chân giới **cực kỳ nghiêm**: trong mắt Trúc Cơ — Ngưng Khí là gì? Nói **"không bằng heo chó"** có lẽ khó nghe — nhưng sự thật là thế. Trong mắt Nguyên Anh — Trúc Cơ với Kết Đan cũng vậy. Trong mắt lão quái **Anh biến** — dưới Hoá Thần đều **không bằng heo chó**, **muốn giết là giết**."
 
 #### S56-58 · 12.5s · CẬN VL27A · MÁY: đẩy vào 6%
 - Hình: shot dài vì lời dẫn — **chia 2–3 khung minh hoạ nối nhau** (mỗi khung ≤ 7 s), không giữ một khung.
@@ -274,7 +274,7 @@ Thạch phủ: VL ngồi **giữa hơi trái**, kiếm/ châu lơ lửng **phả
 #### S56-59 · 15.5s · CẬN VL27A + hình mờ · MÁY: YÊN — ĐIỂM NHẤN
 - Hình: shot dài vì lời dẫn — **chia 2–3 khung minh hoạ nối nhau** (mỗi khung ≤ 7 s), không giữ một khung.
 - Hình mờ (chuỗi): Đằng Lệ (Tập 40) → **Đằng gia thành** (tường thành, cờ Đằng) → DHN âm u → cổng nhà VL khép (Tập 52 S52-79) → **gương mặt hiền cha mẹ**.
-- NGHĨ VL27A: "Nếu giờ ta là **Hoá Thần**, hay **Anh biến** — dù giết Đằng Lệ, hay **giết sạch cả Đằng gia thành** — Đằng Hoá Nguyên chắc cũng **không dám nói một chữ "không"**, càng **không dám** đi tìm cha mẹ ta…… **Thực lực — tất cả là thực lực.** Chỉ thành cường giả — mới **quyết định được đời người khác**."
+- NGHĨ VL27A: "Nếu giờ ta là **Hoá Thần**, hay **Anh biến** — dù giết Đằng Lệ, hay **giết sạch cả Đằng gia thành** — Đằng Hoá Nguyên chắc cũng **không dám nói một chữ "không"**, càng **không dám** đi tìm cha mẹ ta…… **Thực lực — tất cả là thực lực.** Chỉ thành cường giả — mới **quyết định được sinh tử người khác**."
 - Diễn: tim VL27A **đau thắt**, tay nắm chặt ngực áo; mắt lộ **hàn quang**.
 
 ## ĐOẠN K — NGUYÊN ANH TƯ ĐỒ NAM
@@ -296,7 +296,7 @@ Thạch phủ: VL ngồi **giữa hơi trái**, kiếm/ châu lơ lửng **phả
 - Diễn: VL27A hiện ra — vẫn là mộng cảnh, nhưng cảnh **hơi khác**: màu xám đậm hơn, vật sáng dày hơn phía trước.
 
 #### S56-65 · 7.0s · TOÀN NATDN · MÁY: ngẩng 15% — KHỐI (CHẬM toàn shot) — ĐIỂM NHẤN
-- Diễn: trước mặt VL27A — **một người khổng lồ cao chừng ba trượng** **ngồi xếp bằng lơ lửng** giữa không; quanh thân **dày đặc vô số vật sáng**.
+- Diễn: trước mặt VL27A — **một người khổng lồ cao chừng ba trượng** **ngồi xếp bằng lơ lửng** giữa không; **vô số luồng sáng** toả ra từ thân.
 - HU: nguyên anh khổng lồ (chính).
 - ÂT: một nốt trầm kéo dài.
 
@@ -348,8 +348,8 @@ Thạch phủ: VL ngồi **giữa hơi trái**, kiếm/ châu lơ lửng **phả
 
 ---
 **Tổng ≈ 565 s hình (đã giãn theo độ dài lời đọc) + khoảng thở giọng → ~10'10"** (78 shot). Máy chuyển động: S56-07, 09, 25, 32, 38, 42, 44, 45, 52, 53, 57, 58, 65, 66, 74, 78 → **62/78 shot máy yên**.
-**Khối đặc sắc:** S56-03…04 (**bảy lệnh bài — chiếm năm là đủ**), S56-05…10 (**ba hạt gạo — viên châu của A Ngốc — nụ cười âm trầm**), S56-11…33 (**tế kiếm: hàn dịch → huyết vụ → phù máu → tâm huyết → "Hợp!" → khói trắng → kiếm nhỏ nửa, chuôi 1:15**), S56-34…38 (**lột xác "cực": tốc độ không thấy vệt; Kết Đan sống chết khó lường; Nguyên Anh còn thiếu**), S56-39…43 (kế hoạch: Trúc Cơ trung kỳ, hồn quỷ thuật, đoạt hồn kỳ), S56-44…47 (**mộng cảnh: vật sáng trôi, điều khiển được**), S56-48…54 (**lịch sử châu: đệ nhất cấp sáu bị truy sát, một người vượt hẳn — nước cấp bảy — "cẩn thận ba lần"**), S56-55…59 (**đẳng cấp tu chân — "thực lực, tất cả là thực lực"**), S56-60…70 (**cửa vật sáng — nguyên anh Tư Đồ Nam ba trượng**), S56-71…78 (thổ nạp xung kích trung kỳ).
-**Nhân vật cần:** VL27A, **NATDN (mới — nguyên anh TDN: người khổng lồ ba trượng, mặt bình thường âm trầm, nửa trong suốt, ngực trong suốt)**, TDN thân thật (bóng — minh hoạ), CG7 (bóng vàng kim), CGx4 (bóng); hình mờ: QN, ALG (Tập 42), DL, DHN, cha mẹ VL. **Bối cảnh:** B83 (thạch phủ), **B85 mới** (mộng cảnh không gian). **Đạo cụ:** CHAU, **ACH** (viên châu A Ngốc — đã có Tập 42), ba hạt gạo, túi trữ vật + đồ lặt vặt, **KIEM mới** (nhỏ nửa, chuôi gần mất, vệt máu, tơ băng chớp), HLO, hồ lô linh lực, ngọc giản Thi Âm. **Hiệu ứng mới:** **giọt hàn dịch chảy bọc kiếm**, **huyết vụ thấm**, **phù máu vẽ giữa không rồi in lên kiếm**, **dịch đổi màu dần (trong → hồng → đỏ sẫm → tím)**, **kiếm rung tần số cao + khói trắng xèo xèo**, **vật sáng thanh dài trôi/ xếp hình/ xếp thành cửa**, minh hoạ tinh không + bóng vàng kim.
+**Khối đặc sắc:** S56-03…04 (**bảy lệnh bài — chiếm năm là đủ**), S56-05…10 (**ba hạt gạo — viên châu của A Ngốc — mỉm cười**), S56-11…33 (**tế kiếm: hàn dịch → huyết vụ → phù máu → tâm huyết → "Hợp!" → khói trắng → kiếm nhỏ nửa, chuôi 1:15**), S56-34…38 (**lột xác "cực": tốc độ không thấy vệt; Kết Đan sống chết khó lường; Nguyên Anh còn thiếu**), S56-39…43 (kế hoạch: Trúc Cơ trung kỳ, hồn quỷ thuật, đoạt hồn kỳ), S56-44…47 (**mộng cảnh: vật sáng trôi, điều khiển được**), S56-48…54 (**lịch sử châu: đệ nhất cấp sáu bị truy sát, một người vượt hẳn — nước cấp bảy — "nhất định phải cẩn thận"**), S56-55…59 (**đẳng cấp tu chân — "thực lực, tất cả là thực lực"**), S56-60…70 (**cửa vật sáng — nguyên anh Tư Đồ Nam ba trượng**), S56-71…78 (thổ nạp xung kích trung kỳ).
+**Nhân vật cần:** VL27A, **NATDN (mới — nguyên anh TDN: người khổng lồ ba trượng, mặt bình thường âm trầm, nửa trong suốt, ngực trong suốt)**, TDN thân thật (bóng — minh hoạ), CG7 (bóng vàng kim), CGx4 (bóng); hình mờ: QN, ALG (Tập 42), DL, DHN, cha mẹ VL. **Bối cảnh:** B83 (thạch phủ), **B85 mới** (mộng cảnh không gian). **Đạo cụ:** CHAU, **ACH** (viên châu A Ngốc — đã có Tập 42), ba hạt gạo, túi trữ vật + đồ lặt vặt, **KIEM mới** (nhỏ nửa, chuôi gần mất, vệt máu, ánh lam chớp), HLO, hồ lô linh lực, ngọc giản Thi Âm. **Hiệu ứng mới:** **giọt hàn dịch chảy bọc kiếm**, **huyết vụ thấm**, **phù máu vẽ thẳng lên kiếm**, **dịch đổi màu dần (trong → hồng → đỏ sẫm → tím)**, **kiếm rung tần số cao + khói trắng xèo xèo**, **vật sáng thanh dài trôi/ xếp hình/ xếp thành cửa**, minh hoạ tinh không + bóng vàng kim.
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đủ theo thứ tự chương 111: tổng bảy lệnh bài; các khối đã qua tay (Lý Sơn, HĐT, Phiêu Miểu, Hợp Hoan) = năm; trừ khối Thi Âm mang đi còn một khối cuối; tìm khắp không thấy, có thể giấu nơi khác, không định tìm nhiều, chiếm năm là đủ, bảo đảm vào vực ngoại; nghĩ chuẩn bị trước trận hai tháng sau; hạt gạo: bù hạt đã dùng có ba, một đơn hai hai-trong-một; cất kỹ, trầm ngâm, mở túi lục (giết nhiều nên gom nhiều); lấy ra viên châu (nhỏ hơn TNC nhiều, 1/10 nắm tay, rất trơn, không hoa văn, mép nứt li ti); nhớ quái nhân A Ngốc — món pháp bảo đầu tiên y tặng; thở nhẹ, gác tâm tư, nhìn châu mắt loé, rất lâu sau nhếch miệng cười âm trầm, cất lại; hít sâu nhả lục quang, kiếm lơ lửng bất động; khiển vướng từ khi biến dị, uy lực tăng vô số lần nhưng vướng là tuyệt không cho phép → tế luyện lại; bắt quyết đánh linh lực bọc kiếm; vỗ túi lấy hồ lô, cắn răng (chịu bỏ vốn cho pháp bảo huyết luyện) rót 1/3; phất tay thành giọt cỡ nắm tay, hàn khí, vách xoạt phủ sương; chỉ tay, chạm mũi kiếm, chảy như mây trôi nước chảy, kiếm trong suốt; cắn lưỡi phun máu, tay xoay thành huyết vụ tràn lên kiếm, thấm, hồng nhạt; thở mấy hơi, lại phun, ngón trỏ vẽ phù trong máu, mỗi cái hất in lên kiếm, càng nhiều, máu hết; liếc kiếm, không nói vỗ ngực, linh lực cuộn, ép ngực phun tâm huyết; mặt trắng bệch, không do dự vẽ tiếp; phù + tâm huyết → đỏ sẫm hơi tím; giọt cuối in lên, định khí ngưng thần "Hợp!"; ong, kiếm run, tần số tăng, chăm chú, hai tay cách không đổi quyết; dịch như bị lửa vô hình hơ, xèo xèo, khói trắng, ít dần, hết; kiếm vẫn xanh, thêm vệt máu, nhỏ còn nửa; chuôi gần mất 1:5 → 1:15; (DẪN) lột xác về cực, khi tới cực cảnh thì một phương diện vô sở bất dụng kỳ cực; thử: tốc độ nhanh hơn, toàn lực không thấy vệt, thêm thuấn di của kiếm thì phi thường; Kết Đan không phòng ngự/ không giáp ăn một kiếm sống chết khó lường; phá giới hạn pháp bảo, một thuộc tính tới cực; với Nguyên Anh còn thiếu nhiều, mới Trúc Cơ, cực cảnh chỉ tới Nguyên Anh mới phát huy tối đa; kiếm tinh xảo hơn, tơ băng lam chợt hiện chợt tắt; nuốt kiếm vào tử phủ, mắt như điện, bấm tay: bế quan một tháng, tháng còn lại tu trong châu, tin lên trung kỳ.
@@ -358,3 +358,5 @@ Thạch phủ: VL ngồi **giữa hơi trái**, kiếm/ châu lơ lửng **phả
 - Lệch truyện: ch111 ghi "2 khối của Lý Sơn" và "trong tay 5 khối" (trái ch108 là 3 khối, ch110 đã bóp 4 giữ 1) → phim nói **"đã qua tay năm khối"**, không nêu số từng người, không mâu thuẫn Tập 54–55. Hình minh hoạ S56-36/ 52/ 53/ 56/ 57/ 70 chỉ minh hoạ lời DẪN, không thêm tình tiết. S56-73…77 là cảnh thở (không thêm sự kiện).
 - Đối chiếu bản dịch Việt (02/01/2027): không thiếu tình tiết, không thêm shot; sửa DẪN S56-15 (VL đã có chút kinh nghiệm huyết luyện), sửa thoại S56-54 ("thi cốt thành tro, hồn phi phách tán").
 - Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-111.md, chuong-112.md, chuong-113.md): kịch bản đã theo bản Trung ở các chỗ bản Việt dịch sai (cất kỹ ba hạt — Việt "xuất ra"; lột xác: một phương diện tới cực — Việt "ngoài thuộc tính thì mọi mặt"; ngoài nghịch chuyển thời gian TDN không phân tích ra — Việt ngược nghĩa; "giết sạch Đằng gia thành" — Việt thiếu; tơ băng lam — Việt "ánh lam"). **Sửa DẪN S56-15**: bỏ "đã có chút kinh nghiệm" (chữ bản Việt, bản Trung là "chịu bỏ vốn cho pháp bảo huyết luyện của mình"). Không thêm/ bớt shot.
+- Theo BẢN CŨ (02/01/2027): lật theo bản Việt (DOI-CHIEU/chuong-111.md, chuong-112.md). Đổi: S56-03 (+ Mạch) lệnh bài **hai khối từ Lý Sơn** + Huyền Đạo, Phiêu Miểu, Hợp Hoan mỗi phái một = năm — nay khớp Tập 54–55 bản cũ (dòng "Lệch truyện" ở trên hết hiệu lực); S56-06 bày ba hạt ra ngắm (Việt "xuất ra", không phải "cất kỹ"); S56-09 **mỉm cười** (bỏ "âm trầm"); S56-15 chỉ "đã có chút kinh nghiệm" (bỏ "chịu bỏ vốn"); S56-21 phù vẽ **thẳng lên kiếm**; S56-38 **ánh sáng lam** thi thoảng hiện (bỏ "tơ băng"); S56-39 nuốt kiếm **vào trong người**; S56-48 chuyện **thời gian đổi khác** trong châu TDN cũng không tìm hiểu được; S56-49 "trên **thế giới tu chân**"; S56-54 "**Nhất định phải cẩn thận!**"; S56-57 Trúc Cơ nhìn **Ngưng Khí** (bỏ "phàm nhân"); S56-59 "quyết định **sinh tử** người khác"; S56-65 **vô số luồng sáng toả ra từ thân** nguyên anh. Giữ: S56-34 "một phương diện tới cực" (câu Việt "ngoài thuộc tính thì mọi mặt tới cực hạn" tự mâu thuẫn với câu sau "phát huy một thuộc tính đến mức cao nhất"); "giết sạch Đằng gia thành" (chỉ bản hiện tại thêm, không trái bản cũ); tên Thiên Nghịch châu, hồn quỷ thuật (từ điển). Không thêm/ bớt shot (78).
+- Lật theo bản cũ (02/01/2027 — nguồn chuẩn = bản cũ/ đa số bản dịch Việt, xem `.claude/skills/phim-3d/nguyen-tac.md`): các chỗ đợt "Đối chiếu 3 nguồn" đã chọn theo Khởi Điểm (bản sửa) được đổi lại theo bản Việt — khôi phục S52-30a/b, S55-77a, S57-46a, S54-81a đủ; S52-26, S53-24/24a, S55-70, S56-15, S58-41, S51-09/21 về lời bản Việt; giữ S59-42 (Đằng Lệ đã chết → "sai người truy sát").

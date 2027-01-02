@@ -1,4 +1,5 @@
 # Đối chiếu chương Trung 105 — "Cực cảnh lâm thế"
+n> **Lật theo bản cũ (02/01/2027):** nguồn chuẩn = bản cũ/ đa số bản dịch Việt. Các dòng dưới đây "Chọn: Trung" về tình tiết/ đoạn chỉ bản Việt có → nay **theo bản Việt**, trừ lỗi dịch rõ ràng/ mâu thuẫn logic (ghi riêng). Kịch bản tập 51–59 đã sửa theo.
 
 - **Trung:** Khởi Điểm, chương 105 "Cực cảnh lâm thế" — ghi rõ **"đã sửa, thêm gần nghìn chữ"**.
 - **Việt (truyenhoan):** chương 88 "Cực cảnh lâm thế". **Việt (metruyenchu):** chương 88 (chữ trùng truyenhoan, chỉ khác tách đoạn/ kiểm duyệt).

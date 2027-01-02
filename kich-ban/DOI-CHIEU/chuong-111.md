@@ -1,4 +1,5 @@
 # Đối chiếu chương Trung 111
+n> **Lật theo bản cũ (02/01/2027):** nguồn chuẩn = bản cũ/ đa số bản dịch Việt. Các dòng dưới đây "Chọn: Trung" về tình tiết/ đoạn chỉ bản Việt có → nay **theo bản Việt**, trừ lỗi dịch rõ ràng/ mâu thuẫn logic (ghi riêng). Kịch bản tập 51–59 đã sửa theo.
 
 - **Nguồn:** (1) Khởi Điểm — Trung 111 (không tên chương); (2) truyenhoan — Việt 94; (3) metruyenchu — Việt 94. Ngày 02/01/2027.
 - **Tập:** 56.
@@ -17,3 +18,20 @@
 | Tên châu | Thiên Nghịch châu | "Nghịch Thiên châu" | = | Thiên Nghịch | Từ điển |
 
 **Kết quả:** 9 chỗ; kịch bản đã theo Trung 8 chỗ; **sửa 1**: DẪN S56-15.
+
+### Chọn theo bản cũ (02/01/2027 tối)
+Luật mới: theo bản Việt (bản cũ, 2 trang) cho tình tiết/ con số; chỉ giữ Trung khi bản Việt sai rõ.
+
+| Chỗ lệch | Chọn theo bản cũ (02/01/2027 tối) | Shot |
+|---|---|---|
+| Ba hạt gạo | **Việt: xuất ra (bày ra ngắm)** rồi mở túi | S56-06 (+ Mạch) |
+| Nụ cười khi nhìn châu A Ngốc | **Việt: nhếch mép mỉm cười** | S56-09 (+ Mạch) |
+| Lý do rót hàn dịch | **Việt: đã có chút kinh nghiệm** (bỏ "chịu bỏ vốn") | S56-15 |
+| Lột xác "cực" | giữ **một phương diện** — câu Việt tự mâu thuẫn (ngay sau đó Việt viết "phát huy một thuộc tính đến mức cao nhất") | S56-34 |
+| Trên thân kiếm | **Việt: ánh sáng màu lam** thi thoảng hiện | S56-38 (+ Mạch) |
+| Nuốt kiếm | **Việt: vào trong người** | S56-39 (+ Mạch) |
+| Phù máu | **Việt: vẽ thẳng lên kiếm** | S56-21 (+ Mạch) |
+| Số lệnh bài (2 của Lý Sơn, 5 trong tay) | **Việt: hai của Lý Sơn + Huyền Đạo + Phiêu Miểu + Hợp Hoan = năm** — nay khớp chương 108/110 bản Việt (2 rồi 4 rồi 5) | S56-03 (+ Mạch) |
+| Tên châu | Thiên Nghịch (từ điển, không đổi) | — |
+
+**Kết quả (bản cũ):** 9 chỗ · lật theo Việt 7 · giữ 2 (câu Việt tự mâu thuẫn; tên). Lệch số lệnh bài trước đây hết, vì Tập 54–55 đã theo số bản Việt.

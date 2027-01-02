@@ -1,4 +1,5 @@
 # Đối chiếu chương Trung 101 — "Ngọc giản hồn phách"
+n> **Lật theo bản cũ (02/01/2027):** nguồn chuẩn = bản cũ/ đa số bản dịch Việt. Các dòng dưới đây "Chọn: Trung" về tình tiết/ đoạn chỉ bản Việt có → nay **theo bản Việt**, trừ lỗi dịch rõ ràng/ mâu thuẫn logic (ghi riêng). Kịch bản tập 51–59 đã sửa theo.
 
 - **Trung:** Khởi Điểm, chương 101 "Hồn phách ngọc giản" (bản hiện hành, không ghi sửa).
 - **Việt (truyenhoan):** chương 86 "Ngọc giản hồn phách". **Việt (metruyenchu):** chương 86 — cùng một bản dịch; so từng chữ: trùng nhau, chỉ khác tách đoạn và chữ kiểm duyệt kiểu "ch.ết", "tr.a".

@@ -1,4 +1,5 @@
 # Đối chiếu chương Trung 104 — "Điệu kiếp (hết)"
+n> **Lật theo bản cũ (02/01/2027):** nguồn chuẩn = bản cũ/ đa số bản dịch Việt. Các dòng dưới đây "Chọn: Trung" về tình tiết/ đoạn chỉ bản Việt có → nay **theo bản Việt**, trừ lỗi dịch rõ ràng/ mâu thuẫn logic (ghi riêng). Kịch bản tập 51–59 đã sửa theo.
 
 - **Trung:** Khởi Điểm, chương 104 "Điệu kiếp (chung)".
 - **Việt (truyenhoan):** chương 87, đoạn cuối (từ "cảm giác chưa từng có" tới hết chương). **Việt (metruyenchu):** chương 87, cùng đoạn (chữ trùng).

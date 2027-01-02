@@ -1,25 +1,25 @@
 # Tập 24 — "Thương Tùng phong" (nửa sau Chương 47 – Chương 48)
 
-~4'45" · 57 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (**B52 Thương Tùng phong** — mới, xem cuối tệp) · tóm tắt `truyen/tom-tat-chuong-41-50.md`.
+~4'45" · 57 shot · 16:9. **Theo bản cũ** (Việt 47 phần giữa; đối chiếu `kich-ban/DOI-CHIEU/viet-047.md`). Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (**B52 Thương Tùng phong** — mới, xem cuối tệp) · tóm tắt `truyen/tom-tat-chuong-41-50.md`.
 Mã: VL = vuong-lam-20t-ao-do (vác Cự Phú) · TON · TDN (giọng trong mộng) · CM · MA (sư phụ Triệu Long) · DH · AD · TCL · TNB · LP = Liễu Phong · LM · LS · ADSM · DTHD · TL = trieu-long · VT = vuong-trac-21t · TH2 = ton-hao · nội môn ~40.
 Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
 ## Mạch
 - **Mở (0–12s):** nhắc: Tư Đồ Nam trong Thiên Nghịch châu; tu chân quốc phân cấp. → tiêu đề.
-- **Ba ngày với Tư Đồ Nam (12–40s):** VL gần như không ra khỏi cửa, trò chuyện trong mộng; lão là **đệ nhất cường giả Chu Tước quốc**, ngang ngược, giết người đoạt bảo.
-- **Thương Tùng phong (40–110s) — khối lộ cảnh lớn:** **cầu đá vòm** nối hai đỉnh (chính cây cầu trăng khuyết VL thấy ngày đầu tới Hằng Nhạc — Tập 2); nơi hai Kết Đan bế quan; **tám khối bạch ngọc** khắc lịch sử 500 năm — **sát ý ngập trời**; Âu Dương phất tay hoá giải, đệ tử Huyền Đạo Tông tái mặt; chưởng môn **bấm ấn — mây mù rẽ ra**, sát ý tan.
+- **Ba ngày với Tư Đồ Nam (12–40s):** VL gần như không ra khỏi cửa, trò chuyện trong mộng; lão là **cường giả Chu Tước quốc**, ngang ngược, giết người đoạt bảo.
+- **Thương Tùng phong (40–110s) — khối lộ cảnh lớn:** **cầu đá vòm** nối hai đỉnh (chính cây cầu trăng khuyết VL thấy ngày đầu tới Hằng Nhạc — Tập 2); nơi hai Kết Đan bế quan; **tám cột bạch ngọc** khắc lịch sử 500 năm — **sát ý ngập trời**; Âu Dương phất tay hoá giải, đệ tử Huyền Đạo Tông tái mặt; chưởng môn **bấm ấn — mây mù rẽ ra**, sát ý tan.
 - **Trận một (110–235s) — KHỐI ĐÁNH NHAU CHÍNH:** Liễu Phong lên đài; Triệu Long (tầng 6) ra; Âu Dương: "**cho phép dùng năm thành**" — Hằng Nhạc tức giận; **liên hoa kiếm khí** — sen trắng, kiếm khí mưa rào; **thuỷ mạc** — giọt nước tụ thành màn bảy sắc, kiếm khí biến mất; "có đi có lại" — **màn nước phản xạ toàn bộ kiếm khí**; Triệu Long ném hơn chục phù thành sương đen — vẫn bị **xuyên thủng**, hất văng, hộc máu.
 - **Sau trận (235–270s):** Liễu Phong: "chỉ dùng một nửa"; Mã trưởng lão hoá mây đỏ cứu đệ tử: "không có tầng tám không phá được"; đệ tử Huyền Đạo Tông hả hê — "áo tím của Hằng Nhạc chưa ra đâu".
 - **Kết (270–280s):** Hằng Nhạc lặng ngắt; chưởng môn mặt trầm; Tôn: "một đệ tử giỏi hơn cả ta"; VL nhìn Liễu Phong — lúc dùng thuỷ mạc, VL đã **nhìn thấu tu vi** hắn. "Tập sau: Tự bạo".
 
 ## Ánh sáng
-mộng cảnh tối — quầng đỏ TDN (ĐOẠN B) → sáng sớm trên cầu đá: **mây mù trắng xoá** dưới chân, nắng xiên → đỉnh Thương Tùng: tám khối bạch ngọc **toả ánh trắng lạnh như băng**, khi sát ý bùng: **bầu trời tối sẫm đỏ như chiến trường** (ảo giác) → chưởng môn hoá giải: **mây rẽ, nắng vàng tràn xuống** thạch đài → trận đấu: **sen trắng sữa phát sáng**, kiếm khí **xanh ngọc**, thuỷ mạc **lấp loá cầu vồng** dưới nắng; máu đỏ (giữ mức vừa phải).
+mộng cảnh tối — quầng đỏ TDN (ĐOẠN B) → sáng sớm trên cầu đá: **mây mù trắng xoá** dưới chân, nắng xiên → đỉnh Thương Tùng: tám cột bạch ngọc **toả ánh trắng lạnh như băng**, khi sát ý bùng: **bầu trời tối sẫm đỏ như chiến trường** (ảo giác) → chưởng môn hoá giải: **mây rẽ, nắng vàng tràn xuống** thạch đài → trận đấu: **sen trắng sữa phát sáng**, kiếm khí **xanh ngọc**, thuỷ mạc **lấp loá cầu vồng** dưới nắng; máu đỏ (giữ mức vừa phải).
 
 ## Trục
 Thạch đài ở giữa. **Hằng Nhạc đứng bên TRÁI** đài, **Huyền Đạo Tông bên PHẢI** (giữ từ Tập 20). Trên đài: **người Hằng Nhạc ở trái, người Huyền Đạo Tông ở phải** — máy luôn ở phía NAM (trước đài). Kiếm khí Triệu Long bay **trái → phải**; phản xạ bay **phải → trái**.
 
 ## B52 — Thương Tùng phong (bối cảnh mới)
-Phó phong của Hằng Nhạc, nối với đỉnh chính bằng **một cây cầu đá vòm cong như trăng khuyết** (chính cây cầu thấy ở Tập 2 S02-32) giữa biển mây; đỉnh có **tùng cổ thụ** xanh thẫm; giữa đỉnh **một thạch đài** vuông ~20×20 m cao ngang ngực, bậc lên bốn phía; quanh đài **tám khối bạch ngọc khổng lồ** (mỗi khối cao ~6 m) dựng thành vòng, mặt ngọc **khắc chi chít** cảnh tiền nhân đánh trận, cưỡi mây, chém yêu thú; hai bên đài là khu đứng của hai phái. Khi sát ý bùng: ngọc **toả khí trắng lạnh** + ảo giác bầu trời chiến trường đỏ sẫm.
+Phó phong của Hằng Nhạc, nối với đỉnh chính bằng **một cây cầu đá vòm cong như trăng khuyết** (chính cây cầu thấy ở Tập 2 S02-32) giữa biển mây; đỉnh có **tùng cổ thụ** xanh thẫm; giữa đỉnh **một thạch đài** vuông ~20×20 m cao ngang ngực, bậc lên bốn phía; quanh đài **tám cột bạch ngọc khổng lồ** (mỗi cột cao ~6 m, tròn, chân và đỉnh tạc hoa văn mây) dựng thành vòng, mặt ngọc **khắc chi chít** cảnh tiền nhân đánh trận, cưỡi mây, chém yêu thú; hai bên đài là khu đứng của hai phái. Khi sát ý bùng: ngọc **toả khí trắng lạnh** + ảo giác bầu trời chiến trường đỏ sẫm.
 
 ---
 
@@ -41,7 +41,7 @@ Phó phong của Hằng Nhạc, nối với đỉnh chính bằng **một cây c
 
 #### S24-04 · 5.6s · hồi ức ảo ảnh TDN · MÁY: YÊN
 - Diễn: ảo ảnh đỏ: **TDN** (bóng mờ rực lửa) đứng trên một **thành trì lửa** (Chu Tước quốc) — **một tay bóp nát** pháp bảo của kẻ khác, **chộp lấy** một hộp ngọc; phía sau xác pháp bảo vỡ vụn bay tán loạn.
-- DẪN: "Lão là **đệ nhất cường giả Chu Tước quốc** — tu chân quốc cấp sáu. Tu vi sâu không lường được. Ngang ngược, kiêu căng — hễ chút là **giết người đoạt bảo**."
+- DẪN: "Lão là một **cường giả của Chu Tước quốc** — tu chân quốc cấp sáu. Tu vi sâu không lường được. Ngang ngược, kiêu căng — hễ chút là **giết người đoạt bảo**."
 - HU: thành lửa, pháp bảo vỡ · ÂT: lửa gầm.
 
 #### S24-05 · 3.0s · CẬN VL · MÁY: YÊN
@@ -59,17 +59,17 @@ Phó phong của Hằng Nhạc, nối với đỉnh chính bằng **một cây c
 
 #### S24-07 · 3.6s · TRUNG VL trên cầu · MÁY: YÊN
 - Diễn: VL đi sau TON, **vác Cự Phú vàng chói** sau lưng, áo đỏ; liếc xuống biển mây dưới cầu; TON **liếc đồ đệ, vuốt râu hài lòng**.
-- DẪN: "Từ khi Vương Lâm lên tầng ba, Tôn Đại Trụ không còn ghét cậu như trước — tuy chưa thể gọi là thích. Dĩ nhiên — nếu mười năm nữa cậu vẫn tầng ba, chắc lão lại ghét."
+- DẪN: "Từ khi Vương Lâm lên tầng ba, Tôn Đại Trụ không còn ghét cậu như trước — tuy chưa thể gọi là thích. Dĩ nhiên — nếu qua một thời gian nữa cậu vẫn tầng ba, chắc lão lại ghét như cũ."
 
 #### S24-08 · 4.0s · TOÀN đỉnh Thương Tùng · MÁY: YÊN
-- Diễn: đoàn người lên tới đỉnh: **tùng cổ thụ** xanh thẫm, giữa đỉnh **thạch đài vuông**, quanh là **tám khối bạch ngọc khổng lồ** dựng thành vòng, mặt ngọc khắc chi chít.
-- DẪN: "Thương Tùng phong là nơi hai vị sư tổ **Kết Đan** bế quan quanh năm — linh khí không kém hậu sơn. Tám khối bạch ngọc khắc lại lịch sử huy hoàng của Hằng Nhạc năm trăm năm trước."
+- Diễn: đoàn người lên tới đỉnh: **tùng cổ thụ** xanh thẫm, giữa đỉnh **thạch đài vuông**, quanh là **tám cột bạch ngọc khổng lồ** dựng thành vòng, mặt ngọc khắc chi chít.
+- DẪN: "Thương Tùng phong là một trong những nơi quan trọng nhất của Hằng Nhạc — linh khí dồi dào, **không kém chỗ hai vị sư tổ Kết Đan đang bế quan**. Tám cột bạch ngọc khắc lại những trang huy hoàng trong lịch sử Hằng Nhạc."
 
 #### S24-09 · 4.0s · ĐT mặt bạch ngọc · MÁY: lia ngang chậm (theo nét khắc — hợp lệ: đọc tranh)
 - Diễn: trên mặt ngọc: tiền nhân Hằng Nhạc **cưỡi mây** chém một con **yêu thú khổng lồ**, hàng nghìn kiếm quang như mưa, đại quân tu sĩ dưới cờ Hằng Nhạc.
 
 #### S24-10 · 5.0s · TOÀN · MÁY: YÊN + rung 0.4s — KHỐI sát khí (CHẬM 1.0–4.0s)
-- Diễn: đoàn khách vừa bước vào vòng ngọc → **tám khối bạch ngọc bừng sáng trắng lạnh** → **khí thế hùng vĩ** cuộn ra → lập tức **hoá thành sát ý ngập trời**: bầu trời quanh đỉnh (ảo giác) **tối sầm đỏ như chiến trường**, tiếng **binh khí, gào thét** vọng lên, **khí trắng lạnh** như đao quét qua người khách.
+- Diễn: đoàn khách vừa bước vào vòng ngọc → **tám cột bạch ngọc bừng sáng trắng lạnh** → **khí thế hùng vĩ** cuộn ra → lập tức **hoá thành sát ý ngập trời**: bầu trời quanh đỉnh (ảo giác) **tối sầm đỏ như chiến trường**, tiếng **binh khí, gào thét** vọng lên, **khí trắng lạnh** như đao quét qua người khách.
 - HU: ngọc sáng + khí trắng như đao, trời đỏ ảo giác (chính) · ÂT: tiếng trận mạc vọng, gió gào lạnh.
 
 #### S24-11 · 2.6s · TRUNG DTHD tái mặt · MÁY: YÊN
@@ -77,13 +77,13 @@ Phó phong của Hằng Nhạc, nối với đỉnh chính bằng **một cây c
 
 #### S24-12 · 4.0s · TCN AD · MÁY: YÊN
 - Diễn: AD **nghiêm mặt**, **phất mạnh tay áo** → quanh đoàn khách **một vòng sáng** nở ra đẩy lùi khí trắng.
-- AD (cảm thán): "Hoàng Long đạo hữu — tám khối bạch ngọc của quý phái, lần nào thấy ta cũng cảm khái khác nhau. Quả không hổ là **trọng bảo** của giới tu chân Triệu quốc!"
+- AD (cảm thán): "Hoàng Long đạo hữu — tám cột bạch ngọc của quý phái, lần nào thấy ta cũng cảm khái khác nhau. Quả không hổ là **trọng bảo** của giới tu chân Triệu quốc!"
 
 #### S24-13 · 4.6s · TCN CM · MÁY: YÊN
 - CM (nhàn nhạt): "Âu Dương đạo hữu — đây là bảo vật do **sư tổ tệ phái tự tay chế tạo**. Ai không phải đệ tử Hằng Nhạc mà ở trong vòng **trăm trượng** quanh bạch ngọc đều chịu ảnh hưởng của sát ý phủ trên đó. Điều này đạo hữu đã biết — thất lễ, xin lượng thứ!"
 
 #### S24-14 · 5.0s · TOÀN · MÁY: YÊN — khối tiên pháp (CHẬM 1.0–4.0s)
-- Diễn: CM **hai tay biến ấn** liên tục, miệng niệm quyết → từ tám khối ngọc **toả ra những luồng sáng dịu** → **mây mù quanh Thương Tùng phong như bị hai bàn tay khổng lồ vén ra**, rẽ sang hai bên → **nắng vàng tràn xuống** thạch đài; sát ý **tan sạch**, trời trong lại.
+- Diễn: CM **hai tay biến ấn** liên tục, miệng niệm quyết → từ tám cột ngọc **toả ra những luồng sáng dịu** → **mây mù quanh Thương Tùng phong như bị hai bàn tay khổng lồ vén ra**, rẽ sang hai bên → **nắng vàng tràn xuống** thạch đài; sát ý **tan sạch**, trời trong lại.
 - HU: mây rẽ hai bên, nắng tràn (chính) · ÂT: nhạc hùng vĩ dâng.
 
 #### S24-15 · 3.0s · TRUNG hàng đệ tử Hằng Nhạc · MÁY: YÊN
@@ -129,7 +129,7 @@ Phó phong của Hằng Nhạc, nối với đỉnh chính bằng **một cây c
 - TL: "Liễu sư huynh — **mời!**"
 
 #### S24-26 · 5.6s · TOÀN đài · MÁY: YÊN — KHỐI liên hoa (CHẬM 1.0–5.0s)
-- Diễn: TL **giậm mạnh chân** (VA) → dưới chân **nở ra từng đoá sen trắng sữa** — một, ba, bảy, chín đoá — **bay lên, phình to** bằng cái nia, **lượn vòng quanh người** TL; từ **mỗi cánh sen** toả ra **những sợi kiếm khí xanh ngọc** rung rung; áo TL **không gió mà bay phần phật**.
+- Diễn: TL **dẫm nhẹ chân một cái** → dưới chân **nở ra từng đoá sen trắng sữa** — một, ba, bảy, chín đoá — **bay lên, phình to** bằng cái nia, **lượn vòng quanh người** TL; từ **mỗi cánh sen** toả ra **những sợi kiếm khí xanh ngọc** rung rung; áo TL **không gió mà bay phần phật**.
 - HU: sen trắng phát sáng + kiếm khí (chính) · ÂT: tiếng "ong" như chuông, kiếm khí rít.
 
 #### S24-27 · 3.6s · TCN CM · MÁY: YÊN
@@ -165,7 +165,7 @@ Phó phong của Hằng Nhạc, nối với đỉnh chính bằng **một cây c
 
 #### S24-34 · 5.6s · TCN AD dạy đệ tử · MÁY: YÊN
 - Diễn: AD mỉm cười, nói với đệ tử sau lưng (vẫn nhìn đài).
-- AD: "Liên hoa kiếm khí của Hằng Nhạc rất khó luyện — nhất là Triệu Long này, đã tới cảnh giới **kiếm ý**, công kích tuyệt hảo. Sau này các ngươi gặp phải — nhớ kỹ: **không được đối cứng**, phải vòng vèo mà thắng. Trừ phi như Liễu Phong — có **đơn thuỷ linh căn**, thuỷ thuộc tính trong trời đất **tuỳ tâm mà động**."
+- AD: "Liên hoa kiếm khí của Hằng Nhạc rất khó luyện — vậy mà Triệu Long luyện tới cảnh giới này, uy lực rất mạnh. Sau này các ngươi gặp phải — nhớ kỹ: **không địch nổi thì lui ngay**. Còn muốn thắng — trừ phi các ngươi có **thuỷ linh căn** như Liễu Phong; khi ấy thuộc tính thuỷ trong trời đất **tuỳ các ngươi điều động**."
 - Diễn: đệ tử Huyền Đạo Tông gật đầu thụ giáo — **riêng TNB ở cuối lộ vẻ khinh thường** (khoé môi nhếch).
 
 #### S24-35 · 4.0s · ĐT màn nước · MÁY: YÊN — CHẬM 0.4–3.0s
@@ -187,19 +187,19 @@ Phó phong của Hằng Nhạc, nối với đỉnh chính bằng **một cây c
 - Diễn: TL **biến sắc**, **lùi bật** về sau (tàn ảnh) — nhưng kiếm khí **nhanh hơn**.
 
 #### S24-40 · 3.6s · TRUNG TL ném phù · MÁY: YÊN — khối
-- Diễn: TL **cắn răng**, vung tay — **hơn chục tờ tiên phù** bay ra từ túi trữ vật → vừa hiện ra đã **loé sáng vàng**, **tự bốc cháy** không lửa → hoá thành **từng mảng sương đen** dày đặc che trước người.
+- Diễn: TL **cắn răng**, vung tay — **mười tờ tiên phù** bay ra từ túi trữ vật → vừa hiện ra đã **loé sáng vàng**, **tự bốc cháy** không lửa → hoá thành **từng mảng sương đen** dày đặc che trước người.
 - ÂT: "phừng phừng" nhiều tiếng.
 
 #### S24-41 · 3.6s · TOÀN · MÁY: YÊN — CHẬM 0.4–2.6s
 - Diễn: kiếm khí **đâm vào sương đen** — phần lớn **tiêu tan**, sương đen cũng **tan chảy nhanh chóng** → chỉ còn **vài đạo kiếm khí** lọt qua sương —
 
 #### S24-42 · 3.0s · TRUNG TL trúng · MÁY: YÊN + VA mạnh — ĐIỂM NHẤN
-- Diễn: mấy đạo kiếm khí **xuyên thẳng qua người TL** (vệt sáng xanh xuyên qua — máu bắn **vừa phải**, che bằng góc máy nghiêng) → sức xung kích **hất TL văng lên không** về phía sau.
+- Diễn: vài đạo kiếm khí lọt qua sương — một đạo **xuyên thẳng qua người TL** (vệt sáng xanh xuyên qua — máu bắn **vừa phải**, che bằng góc máy nghiêng) → sức xung kích **hất TL văng lên không** về phía sau.
 - ÂT: "phập phập" + tiếng rên.
 
 #### S24-43 · 3.6s · TOÀN · MÁY: YÊN — CHẬM 0.4–2.4s
 - Diễn: TL **bay vòng cung** giữa không, **hộc máu** (vệt đỏ bay), rơi **"bịch"** xuống mép đài (VA, bụi); giãy giụa mãi **không đứng dậy nổi**.
-- DẪN: "Trên người mấy lỗ xuyên thủng — may không trúng chỗ hiểm, không nguy tới tính mạng."
+- DẪN: "Trên người một lỗ nhỏ xuyên qua — may không trúng chỗ hiểm, không nguy tới tính mạng."
 
 ## ĐOẠN E — SAU TRẬN
 
@@ -230,7 +230,7 @@ Phó phong của Hằng Nhạc, nối với đỉnh chính bằng **một cây c
 
 #### S24-51 · 3.6s · TCN TON · MÁY: YÊN — hài nhẹ
 - Diễn: TON **hít một hơi khí lạnh**, lẩm bẩm.
-- TON: "Mẹ nó — **một đệ tử** mà còn giỏi hơn cả ta… Huyền Đạo Tông thu đồ đệ kiểu gì thế… sao ta **không có cái số này**!"
+- TON: "Mẹ kiếp — không ngờ chúng có được **một đệ tử lợi hại thế này**… Huyền Đạo Tông vớ được hắn — **may mắn quá**!"
 
 #### S24-52 · 4.6s · CẬN VL · MÁY: YÊN — điểm nhấn
 - Diễn: VL nhìn LP thật sâu; góc thần thức: **đúng khoảnh khắc thuỷ mạc bung** (hình mờ 0.8s S24-33) — lớp sương quanh LP **mỏng đi một nhịp**, chữ nổi thoáng hiện "**tầng sáu**".
@@ -254,9 +254,10 @@ Phó phong của Hằng Nhạc, nối với đỉnh chính bằng **một cây c
 
 ---
 **Tổng ≈ 221 s hình + khoảng thở giọng → ~4'45"** (57 shot). Máy chuyển động: S24-06 (lia theo đoàn trên cầu), S24-09 (lia đọc tranh khắc), S24-56 (đẩy kết) → **54/57 shot máy yên**.
-**Khối đặc sắc:** S24-06 (**cầu đá trăng khuyết giữa biển mây** — vần hình Tập 2), S24-10 (**sát ý tám khối bạch ngọc** — trời chiến trường đỏ), S24-14 (**chưởng môn vén mây**), S24-26…43 (**TRẬN MỘT**: sen trắng liên hoa kiếm khí → mưa kiếm khí → **thuỷ mạc** tụ giọt nước thành màn cầu vồng → kiếm khí chìm vào màn nước → **phản xạ toàn bộ** → phù hoá sương đen → **xuyên thủng, hất văng**), S24-45 (Mã trưởng lão hoá mây đỏ).
+**Khối đặc sắc:** S24-06 (**cầu đá trăng khuyết giữa biển mây** — vần hình Tập 2), S24-10 (**sát ý tám cột bạch ngọc** — trời chiến trường đỏ), S24-14 (**chưởng môn vén mây**), S24-26…43 (**TRẬN MỘT**: sen trắng liên hoa kiếm khí → mưa kiếm khí → **thuỷ mạc** tụ giọt nước thành màn cầu vồng → kiếm khí chìm vào màn nước → **phản xạ toàn bộ** → phù hoá sương đen → **xuyên thủng, hất văng**), S24-45 (Mã trưởng lão hoá mây đỏ).
 **Nhân vật cần:** VL 20t (Cự Phú), TON, TDN (ảo ảnh), CM, MA, DH, AD, TCL, lão giả khách thứ ba, TNB, **LP**, LM, **LS**, ADSM, DTHD ×~25, **TL (mới)**, VT 21t, TH2, nội môn ~40. **Bối cảnh:** B43 (tối), **B52 Thương Tùng phong (mới)**, thành lửa Chu Tước (ảo ảnh). **Đạo cụ:** Cự Phú, hơn chục tiên phù (cháy thành sương đen), thuốc quý, bom của Tôn Hạo (giấu). **Hiệu ứng mới:** sát khí bạch ngọc (khí trắng như đao + trời đỏ ảo giác), vén mây, **sen kiếm khí**, **mưa kiếm khí**, **thuỷ mạc** (giọt nước tụ + màn nước cầu vồng + kiếm khí chìm + phản xạ), phù cháy thành sương đen, hoá mây đỏ.
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự.
-- Đối chiếu bản dịch Việt (02/01/2027, phần giữa Vn 47 "Tỷ Thí" — từ ba ngày với Tư Đồ Nam tới lúc Tôn Hạo xin ra trận hai): thêm S24-29a (Tôn Hạo thầm phục liên hoa kiếm khí của Triệu Long); sửa thoại: không. Phần này chung cho cả hai bản, tình tiết khớp. Vn 48 "Xuất Trận" (Chu Bằng một mình thách cả nội môn, nuốt Trương Cuồng bằng mãng xà, VL đứng ra và thắng Chu Bằng, rồi đấu Dương Nghị) là bản CŨ, lại nằm sau mạch tập này — KHÔNG chèn. Khác biệt nhỏ giữ nguyên: bản Việt gọi "tám cây cột đá trắng" (kịch bản "tám khối bạch ngọc"); bản Việt nói linh khí Thương Tùng phong "không kém chỗ hai sư tổ Kết Đan bế quan" (kịch bản: đây là nơi hai vị bế quan); bản Việt chỉ nói Tư Đồ Nam là "cường giả" Chu Tước quốc (kịch bản "đệ nhất cường giả"); Tôn Đại Trụ ghét lại "nếu qua một thời gian" vẫn tầng ba (kịch bản "mười năm"); lời dặn của Âu Dương: bản Việt "không địch nổi thì lui ngay" (kịch bản "không đối cứng, vòng vèo mà thắng").
+- Đối chiếu bản dịch Việt (02/01/2027, phần giữa Vn 47 "Tỷ Thí" — từ ba ngày với Tư Đồ Nam tới lúc Tôn Hạo xin ra trận hai): thêm S24-29a (Tôn Hạo thầm phục liên hoa kiếm khí của Triệu Long).
+- Viết lại theo bản cũ (02/01/2027, Việt 47 phần giữa trên truyenhoan + metruyenchu — cùng một bản dịch): phần này **bản cũ và bản sửa cùng mạch**, không đổi tình tiết, giữ 57 shot cùng mã. Lật theo bản Việt các chỗ trước chọn theo bản Trung: "tám **cột** bạch ngọc" (hình trụ, thay "khối"; cả B52, S23-54, Tập 25); Thương Tùng phong linh khí "không kém chỗ hai sư tổ Kết Đan bế quan" (không phải nơi họ bế quan, S24-08); Tư Đồ Nam là "cường giả" Chu Tước quốc (bỏ "đệ nhất", S24-04, Mạch); Tôn ghét lại "nếu qua một thời gian" (S24-07); Triệu Long **dẫm nhẹ** chân gọi sen (S24-26); **mười** tờ tiên phù (S24-40); **một lỗ nhỏ** xuyên người (S24-42/43); Âu Dương dặn "**không địch nổi thì lui ngay**, muốn thắng trừ phi có thuỷ linh căn" (S24-34); Tôn: "Huyền Đạo Tông có được hắn — may mắn quá" (S24-51). Giữ theo logic: nội môn Hằng Nhạc "vào phái trong hai mươi năm" (S24-49) — bản Việt ghi "ít nhất hai mươi năm", trái với việc kỳ giao lưu trước cách đây hai mươi năm; ghi ở bảng lệch. Thứ tự: đoạn "ba ngày với Tư Đồ Nam" bản Việt kể xen sau lúc Liễu Phong lên đài — kịch bản giữ ở đầu tập theo trình tự sự việc (chuyện xảy ra trước).
