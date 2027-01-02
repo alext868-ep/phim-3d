@@ -198,6 +198,17 @@ Mô tả: `truyen/tom-tat-chuong-71-80.md`.
 - Tập 36 (không cần nhân vật mới). Phim-3d lo: hai củ khoai lang nướng, ngọc giản, lam quang mắt + lam mang (hoá thần thuật), đạp kim châu bay, B60 đỉnh núi đá.
 - Tập 37 cần: **de-tu-dang-gia**, **tu-si-truc-co-dang** (đã ghi ở trên). Phim-3d lo: B61 Đằng gia thành, B62 phòng khách điếm, sương máu + phù máu vẽ cách không, kiếm bay ra từ miệng, hai kim quang giao long.
 
+## Chương 81–90 (lô mới — Tập 38 →)
+Mô tả: `truyen/tom-tat-chuong-81-90.md`.
+- [ ] dang-le — **Đằng Lệ** (thiếu chủ Đằng gia, Trúc Cơ hậu kỳ): ~25, mắt sao mày kiếm, **áo trắng như tuyết**, cổ tay áo **thêu một cành dây leo đen**; lớp trong **nội giáp vàng** — biến thể `dang-le-tham-hai`: nội giáp mất ánh bong từng mảng, tay phải rũ, tóc xoã rối, mặt xanh mét
+- [ ] dang-giap-at — **Đằng Giáp / Đằng Ất**: hai lão giả mặt đầy nếp nhăn giống nhau, áo xám vàng (1 mẫu, dùng hai lần)
+- [ ] chu-sap-sach — chủ sạp bán sách trận: ~30, mí mắt sụp, áo bào xám
+- [ ] dang-hoa-nguyen — **Đằng Hoá Nguyên** (lão tổ Nguyên Anh Đằng gia): lão giả **áo bào đen**, râu bạc dài, mặt âm trầm uy áp
+- [ ] vuong-lam-27t-truc-co — VL sau 3 năm dưới đất (Trúc Cơ): như `vuong-lam-24t-toc-dai` nhưng **áo bào xanh đen sẫm** mới (tự quyết), tóc dài buộc nửa; biến thể `...-den` toàn thân **phủ cáu đen** lúc trồi lên
+- [ ] lam-phu-quai-nhan — **quái nhân da lam**: hình người cao to cơ bắp, **da lam**, **ký hiệu kỳ dị kín từng tấc da** (vân sáng được), **chín lá bùa vàng nửa tấc** dán trên người, tóc đen rối, mắt khát máu
+- [ ] ao-anh-lao-gia — lão giả ảo ảnh trong hạt châu: **áo trắng**, tuổi cổ lai hy, **tóc hạc da gà, mỏ diều mắt cắt**, chắp tay sau lưng
+- Phim-3d lo: cự kiếm Nguyên Anh + lôi cầu tím, thuấn di (tinh thể lam lan khắp người), Man Hoang tùng lâm sương tím đen, **lam tuyến đằng** (dây leo có chỉ lam), **thi mị** (xác thối lộ xương đen + lục đan), chuông nhỏ hoá bán trong suốt úp người, tượng băng lam, huyết/ nhục/ cốt/ hồn cầu, nguyên anh tím + trận nguyền rủa hình thoi, mãng xà + vượn khổng lồ, **phế tích thành chết** (tháp gãy, hai tượng cầm kiếm, thạch châu 2 trượng, cột sáng chữa thương), tiểu mê tung trận, hàn khí cuộn như thuỷ triều, **cỗ quan tài + bàn tay khô tím đen**.
+
 ## Ghi chú từ phim-3d (01/01/2027)
 - [x] (Mac đã xuất lại, giấy phép mới: thương mại doanh nghiệp + cho sửa/phân phối lại + ai cũng dùng được) vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.
 
