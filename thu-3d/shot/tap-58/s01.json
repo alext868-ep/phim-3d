@@ -1,8 +1,14 @@
 {
  "dai": 3.2,
- "boicanh": "man-hoang",
+ "boicanh": "ngoai-coc",
  "gio": "chieu",
- "bc": {},
+ "bc": {
+  "tran_vi": [
+   0,
+   -8
+  ],
+  "tran_r": 3.6
+ },
  "hu": [
   {
    "loai": "vat",

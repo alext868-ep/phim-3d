@@ -357,6 +357,11 @@ s37a (Dạ Tự Tại) đại điện Hằng Nhạc → `hang-thi-am` kieu `sau`
 ## K1 ĐẠT khung thử — vách hang Thi Âm (phim-kien-truc 02/01/2027) — áp tập kế tiếp
 Tu luyện thất (`hang-thi-am` kieu `bang`): vách có gờ/ vệt đá thật, lỗ khí bớt một nửa (hết "chấm bi"). Theo cuốn chiếu không đề xuất render lại tập cũ; tập nào dùng tu luyện thất (T49–51, T54+) dựng lại sẽ tự có. Ảnh: `xuat/anh-thu/KT-K1-vach-hang-T50-T51.jpg`.
 
+## T56–T58 — bối cảnh đúng nơi (phim-kien-truc 03/01/2027), trước khi Mac render nháp
+- T57, T58 ngoài Quyết Minh cốc (B86): `man-hoang` (rừng) → `ngoai-coc` + `bc: { tran_vi: [0, −8], tran_r: 3,6 }` — bàn trận đá khắc trùng đúng hiệu ứng trận của shot, hai núi canh miệng cốc + khe lối nhỏ sau trận, đồi cỏ cho đám đông, thị trấn giao dịch phía sau (z 28+). Sửa `NGOAI` trong `_viet.py` (T57 cả s03; T58 cả s58 + shot đêm chèn), chạy lại bộ sinh — chỉ đổi dòng bối cảnh.
+- T56 thạch phủ B83: `hang-da` → `thach-phu` `{ lon, dom: 3 }` (ba đốm xanh như đèn); s59a (Đằng Lệ) quảng trường làng → Đằng gia thành (`cho-huyen` `cong`).
+Ảnh: `xuat/anh-thu/KT-T57-ngoai-coc.jpg`.
+
 ## BỐI CẢNH MỚI CHO TẬP VIẾT LẠI 25c–28 (phim-kien-truc 02/01/2027) — phim-3d dùng khi dựng lại shot
 - **T22/ T23 B51 khách phòng Huyền Đạo Tông** → `khach-phong` (`bc.no` vách nổ cháy đen) · **T30/ T30b B54c Tượng Xà sơn** ngoài → `tuong-xa`, trong (mật thất đá thô, cửa sáng trên vách) → `thach-phu` + `bc: { tho: true, cuaTren: true }`. Mẫu `shot/_kt/x1–x3.json`, ảnh `xuat/anh-thu/KT-moi-T22-T30.jpg`.
 - B42 đan phòng trong (T25c) → `dan-phong` · B47n nội điện (T25c, T26) → `noi-dien` · B52c cấm địa + B52t Tàng Kinh Các mặt ngoài (T27, T28) → `cam-dia` · B52t bên trong (T28): tầng một giá ngọc giản → `tang-kinh` + `bc.ngoc`, tầng hai ngọc giản lơ lửng → thêm `bc.lo`. · B34 vườn thuốc bàn đá tròn + hai ghế đá (T26, T27) → `vuon-thuoc` + `bc.banDa: true` (ảnh `xuat/anh-thu/KT-vuon-thuoc-ban-da.jpg`, mẫu `shot/_kt/w1.json`).

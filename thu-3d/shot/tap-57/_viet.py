@@ -26,7 +26,7 @@ def LOI(ma, ma_vai=None):  # lời trong kịch bản của shot S57-ma; ma_vai=
 def dan(at, ma): return noi('dan', None, at, ' '.join(LOI(ma)))
 def vai(v, nv, at, ma, ma_vai, i=0, **k): return noi(v, nv, at, LOI(ma, ma_vai)[i], **k)
 VA = dict(fade_vao=0.25, fade_ra=0.25, loc='sepia(0.6) brightness(0.9)')
-NGOAI = dict(boicanh='man-hoang', gio='trua', bc={})
+NGOAI = dict(boicanh='ngoai-coc', gio='trua', bc={'tran_vi': [0, -8], 'tran_r': 3.6})  # B86 ngoài Quyết Minh cốc (phim-kien-truc): trận đá khắc trùng TRAN, hai núi miệng cốc sau trận, thị trấn z 28+
 NONG = dict(loc='saturate(1.15) brightness(1.08) contrast(1.05)')   # chính ngọ
 TRAN = [0, -8]
 def TRAN_SANG(tu=0, den=None, manh=1.0):
@@ -66,7 +66,7 @@ shot('s01', dai=3.2, boicanh='mong-canh', gio='dem', bc={}, nv=dict(na=dict(ma='
      thoai=[dan(0.2, '01')])
 shot('s02', dai=2.6, **NGOAI, may=[dict(t=0, vi=[0, 2, 10], nhin=[0, 2, 0], fov=40)], hk=dict(loc='brightness(0)'), chu=[dict(text='TIÊN NGHỊCH', phu='Tập 57: Cốc mở', kieu='tieu-de', tu=0.2, den=2.4)], am=dict(sfx=[['trong', 0.2, 0.6], ['chuong', 0.3, 0.3, 2.5]], nhac='im'))
 # ĐOẠN B — TRƯỚC NGÀY MỞ
-shot('s03', dai=5.0, boicanh='man-hoang', gio='sang-suong', bc={}, hu=TRAN_TAT, nv={}, may=[dict(t=0, vi=[0, 3, 10], nhin=[0, 3, -8], fov=56)], hk=dict(fade_vao=1.0),
+shot('s03', dai=5.0, boicanh='ngoai-coc', gio='sang-suong', bc={'tran_vi': [0, -8], 'tran_r': 3.6}, hu=TRAN_TAT, nv={}, may=[dict(t=0, vi=[0, 3, 10], nhin=[0, 3, -8], fov=56)], hk=dict(fade_vao=1.0),
      thoai=[dan(0.3, '03')])
 DOI = {f'g{i}': dict(ma=TT_M[i % 7], hd=[dung([round(-8 + i * 1.5, 1), round(1 + (i % 3) * 1.6, 1)], 180 + (i % 3 - 1) * 20)], nhin=[[0, [0, 1, -8]]]) for i in range(11)}
 shot('s04', dai=6.0, **NGOAI, hu=TRAN_TAT, nv=DOI, may=[dict(t=0, vi=[-7, 2.6, 8], nhin=[-3, 1.2, -2], fov=56, den=dict(vi=[3, 2.6, 8], nhin=[2, 1.2, -2]))], hk=NONG,

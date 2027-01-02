@@ -1,8 +1,11 @@
 {
  "dai": 13.0,
- "boicanh": "hang-da",
+ "boicanh": "thach-phu",
  "gio": "dem",
- "bc": {},
+ "bc": {
+  "lon": true,
+  "dom": 3
+ },
  "hu": [
   {
    "loai": "vat",

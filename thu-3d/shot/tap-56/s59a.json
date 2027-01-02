@@ -1,9 +1,11 @@
 {
  "ma": "s59a",
  "dai": 1.6,
- "boicanh": "quang-truong",
+ "boicanh": "cho-huyen",
  "gio": "sang",
- "bc": {},
+ "bc": {
+  "cong": true
+ },
  "nv": {
   "d": {
    "ma": "dang-le",

@@ -25,7 +25,7 @@ MO = dict(fade_vao=0.3, fade_ra=0.3, loc='sepia(0.55) saturate(1.2) brightness(1
 CO = dict(fade_vao=0.3, fade_ra=0.3, loc='sepia(0.5) hue-rotate(-60deg) saturate(1.3) brightness(0.75) contrast(1.15)')   # minh hoạ tranh cổ tím đen
 CO_V = dict(fade_vao=0.3, fade_ra=0.3, loc='sepia(0.35) brightness(0.8) contrast(1.15)')   # minh hoạ có bóng vàng kim (không xoay màu)
 XAM = dict(loc='grayscale(0.85) brightness(0.95) contrast(1.1)')                                                           # mộng cảnh xám
-PHU = dict(boicanh='hang-da', gio='dem', bc={})
+PHU = dict(boicanh='thach-phu', gio='dem', bc={'lon': True, 'dom': 3})  # B83 thạch phủ mới (phim-kien-truc): lớn hơn, ba đốm xanh lơ lửng như đèn
 MC = dict(boicanh='mong-canh', gio='dem', bc={})
 BANG = [0.62, 0.8, 1.0]; XANH = [0.35, 1.0, 0.55]
 NGOI = [-0.25, 0.3]
@@ -205,7 +205,7 @@ shot('s57', dai=19.5, **MC, hu=[dict(loai='suong-gia', nv=f'n{j}', tu=14.0 + j *
      thoai=[dan(0.3, ' '.join(DAN_KB('57')))])
 shot('s58', dai=12.5, **MCX, hu=TANG, nv=dict(vl=VLm(dung([0, 0], 20), khong_chop=True, bieucam_co=dict(angry=0.5, relaxed=0.3))), may=[dict(cam(goc=-20, xa=0.8, fov=30), den=dict(fov=28)), cam(goc=30, xa=1.3, fov=36, t=6.5)], hk=XAM,
      thoai=[dan(0.3, ' '.join(DAN_KB('58')))])
-MO_CHUOI = [dict(ma='s59a', dai=1.6, boicanh='quang-truong', gio='sang', bc={}, nv=dict(d=dict(ma='dang-le', hd=[dung([0, 0], 20)], bieucam_co=dict(happy=0.4, angry=0.4))), may=[cam('d', goc=20, xa=0.8, fov=30)], hk=MO),
+MO_CHUOI = [dict(ma='s59a', dai=1.6, boicanh='cho-huyen', gio='sang', bc={'cong': True}, nv=dict(d=dict(ma='dang-le', hd=[dung([0, 0], 20)], bieucam_co=dict(happy=0.4, angry=0.4))), may=[cam('d', goc=20, xa=0.8, fov=30)], hk=MO),
             dict(ma='s59b', dai=1.6, boicanh='man-hoang', gio='chang-vang', bc={}, hu=[dict(loai='co-phuon', vi=[x, 0, -6], mau=0x5a1810, cao=3.0, huong=90) for x in (-4, 0, 4)], nv={}, may=[dict(t=0, vi=[0, 1.6, 6], nhin=[0, 2.6, -6], fov=54)], hk=MO),
             dict(ma='s59c', dai=1.6, boicanh='nha-vuong', gio='chang-vang', bc={}, nv=dict(c=dict(ma='cha-gia', hd=[dung([-0.35, 0], 10)], bieucam_co=dict(happy=0.6)), m=dict(ma='me-gia', hd=[dung([0.35, 0], -10)], bieucam_co=dict(happy=0.7))), may=[dict(t=0, vi=[0, 1.5, 2.6], nhin=[0, 1.45, 0], fov=36)], hk=MO, am=dict(nhac='tram'))]
 shot('s59', dai=15.5, **MCX, hu=TANG, nv=dict(vl=VLm(dung([0, 0], 20), tt([0, 0], 20, t0=9.0, handR=[0.05, 1.3, 0.18], fingR='om'), bieucam=[[0, dict(angry=0.4)], [9.0, dict(sad=0.9, angry=0.5)]])), may=[cam(goc=-20, xa=0.75, fov=28), cam(goc=25, xa=0.9, fov=30, t=8.0)], hk=XAM,
