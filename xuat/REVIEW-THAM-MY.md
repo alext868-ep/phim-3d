@@ -39,8 +39,8 @@ Thêm: T5 s02 hổ rình nên quay góc nghiêng qua bụi (mặt thẳng mẫu 
 | 02 Tiên nhân | 4 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 4 | Đạt (render lại engine lượt 13). Bãi khảo hạch có bìa rừng mọi hướng; cầu đá nối liền hai đỉnh. |
 | 03 Vô tình | 4 | 3 | 3 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt (render lại engine lượt 13–18, hết cây trắng). Sân đỉnh có núi nhô khỏi mây, đại điện có cột/ cửa sổ, Kiếm Linh Các có rừng. |
 | 04 Thế lợi | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 4 | Đạt. Render lại engine lượt 13–18: cảnh đêm có đèn lồng, cửa sổ sáng, rõ mặt. |
-| 05 Hạt châu đá | 4 | 3 | 4 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt. Đỉnh núi có biển mây; xe đêm có khung cửa + hàng cây lùi; hang đá rõ khối. |
-| 06 Nhập môn | 4 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 4 | Đạt. Vách vực có vân đá, phòng có cửa mở ra sân, khối tinh thiết làm lại. |
+| 05 Hạt châu đá | 4 | 3 | 4 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt (render lại engine lượt 13–24). Đỉnh núi có biển mây; xe đêm có khung cửa + hàng cây lùi; hang đá rõ khối. |
+| 06 Nhập môn | 4 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 4 | Đạt (render lại engine lượt 13–25). Vách vực có vân đá, phòng có cửa mở ra sân, khối tinh thiết làm lại. |
 | 07 Tiên phù | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 4 | Đạt sau 2 vòng. Sửa hơn 20 cảnh máy nằm trong nhà/tảng đá, thùng chìm đất, đầu bị cắt; Tôn Đại Trụ + bạch y đang là bản tạm. |
 | 08 Dị biến | 4 | 3 | 3 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt sau 2 vòng (sửa ~35 cảnh). Thêm tiêu chí mới: 10 tương phản 4 · 11 chiều sâu 3 · 12 máy quay 3 · 13 tư thế 3. Cỏ rừng thành lá thon, người nằm giường đúng chiều, mẹ khâu áo vải mềm. |
 | 09 Sư phụ | 4 | 3 | 3 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt sau 2 vòng (sửa ~50 cảnh: hướng đứng, hồ lô che mặt, người đứng chắn cửa). Thêm: 10 tương phản 4 · 11 chiều sâu 3 · 12 máy quay 3 · 13 tư thế 3. |
