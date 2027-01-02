@@ -5,17 +5,17 @@ import numpy as np
 
 # ---------- bối cảnh → (không gian vang, nền chân, lớp nền [(loại, to)]) ----------
 BC = {
-    'trong-nha': ('phong', 'go', [('phong', 0.05)]), 'nha-vuong': ('phong', 'go', [('phong', 0.05)]), 'phong-luu': ('phong', 'go', [('phong', 0.05)]),
+    'trong-nha': ('phong', 'go', [('phong', 0.05)]), 'nha-vuong': ('phong', 'go', [('phong', 0.05), ('nguoi', 0.03)]), 'phong-luu': ('phong', 'go', [('phong', 0.05)]),
     'trong-xe': ('phong', 'go', [('banh-xe', 0.10)]), 'kiem-linh-cac': ('ngoai', 'dat', [('gio', 0.05)]), 'dai-dien': ('dai', 'da', [('phong-lon', 0.07)]),
     'hang': ('hang', 'da', [('hang', 0.12)]), 'hang-da': ('hang', 'da', [('hang', 0.12)]), 'hoc-cay': ('phong', 'la', [('gio', 0.06)]), 'hoc-giau': ('hang', 'da', [('hang', 0.08)]),
     'vach-reu': ('hang', 'da', [('hang', 0.09)]), 'day-vuc': ('nui', 'da', [('gio', 0.10), ('hang', 0.05)]), 'vach-vuc': ('nui', 'da', [('gio', 0.16)]),
-    'thuong-tung': ('nui', 'da', [('gio', 0.10)]), 'hnp-khu': ('ngoai', 'dat', [('gio', 0.07)]), 'chinh-vien': ('ngoai', 'da', [('gio', 0.07)]),
+    'thuong-tung': ('nui', 'da', [('gio', 0.10)]), 'hnp-khu': ('ngoai', 'dat', [('gio', 0.07), ('nguoi', 0.03)]), 'chinh-vien': ('ngoai', 'da', [('gio', 0.07)]),
     'quan-dao': ('ngoai', 'dat', [('gio', 0.08)]), 'phe-tich': ('nui', 'da', [('gio', 0.11)]), 'mong-canh': ('huyen', 'da', [('huyen', 0.06)]),
-    'man-hoang': ('rung', 'la', [('gio', 0.06), ('rung', 0.08)]), 'rung': ('rung', 'la', [('gio', 0.05), ('rung', 0.08)]),
-    'vuon-thuoc': ('ngoai', 'co', [('gio', 0.05)]), 'dai-trach': ('ngoai', 'da', [('gio', 0.04)]), 'lo-ren': ('phong', 'dat', [('lua', 0.10), ('phong', 0.04)]), 'cong-nui': ('nui', 'da', [('gio', 0.10)]), 'hau-son': ('nui', 'da', [('gio', 0.09)]),
+    'man-hoang': ('rung', 'la', [('gio', 0.06), ('rung', 0.08), ('la', 0.05)]), 'rung': ('rung', 'la', [('gio', 0.05), ('rung', 0.08), ('la', 0.05)]),
+    'vuon-thuoc': ('ngoai', 'co', [('gio', 0.05), ('la', 0.04)]), 'dai-trach': ('ngoai', 'da', [('gio', 0.04), ('nguoi', 0.035)]), 'lo-ren': ('phong', 'dat', [('lua', 0.10), ('phong', 0.04)]), 'cong-nui': ('nui', 'da', [('gio', 0.10)]), 'hau-son': ('nui', 'da', [('gio', 0.09)]),
     'bai-hoi': ('ngoai', 'dat', [('gio', 0.07), ('dong', 0.05)]), 'cho-huyen': ('ngoai', 'dat', [('dong', 0.16)]), 'bai-khao-hach': ('ngoai', 'da', [('gio', 0.07), ('dong', 0.08)]),
     'bac-da': ('ngoai', 'da', [('gio', 0.08)]), 'dinh-nui': ('nui', 'da', [('gio', 0.16)]), 'tren-may': ('nui', 'da', [('gio-cao', 0.16)]),
-    'suoi-nui': ('ngoai', 'da', [('suoi', 0.14), ('gio', 0.04)]), 'duong-lang': ('ngoai', 'dat', [('gio', 0.05)]), 'dau-lang': ('ngoai', 'dat', [('gio', 0.05)]),
+    'suoi-nui': ('ngoai', 'da', [('suoi', 0.14), ('gio', 0.04)]), 'duong-lang': ('ngoai', 'dat', [('gio', 0.05), ('la', 0.04)]), 'dau-lang': ('ngoai', 'dat', [('gio', 0.05), ('la', 0.04), ('nguoi', 0.03)]),
     'duong-nui': ('nui', 'dat', [('gio', 0.09)]), 'quang-truong': ('ngoai', 'da', [('gio', 0.06), ('dong', 0.06)]), 'dem-trang': ('ngoai', 'co', [('gio', 0.05)]),
     'hoang-mac': ('ngoai', 'cat', [('gio', 0.13)]), 'khe-nui': ('nui', 'da', [('gio', 0.12)]), 'bien-may': ('nui', 'da', [('gio-cao', 0.14)]), 'dong-mon': ('ngoai', 'da', [('gio', 0.06)]),
 }
@@ -104,7 +104,7 @@ def su_kien(S, chan):
                 elif hd == 'quy': ev.append((t0 + 0.35, 'quy-goi', 0.3, {}, k))
                 elif hd in ('nga', 'bi-day', 'roi', 'nam-ngat', 'nhay-xuong'): ev.append((t0 + 0.3, 'nga', 0.42, {}, k))
                 elif hd == 'dung-kiem': ev.append((t0, 'phi-kiem', 0.35, {'d': 1.6}, k))
-                elif hd == 'toa-thien': ev.append((t0, 'linh-khi', 0.08, {'d': 3.0}, k))
+                elif hd == 'toa-thien': pass  # tu luyện: nhạc drone lo, không thêm tiếng ngân
                 elif hd == 'tu-the':
                     tay = (h.get('p') or {}) if isinstance(h.get('p'), dict) else {}
                     ev.append((t0, 'vai', 0.09, {'d': 0.4}, k))
@@ -118,10 +118,10 @@ def su_kien(S, chan):
             du = e.get('duong'); d = (du[-1][0] - du[0][0]) if du and isinstance(du[0], list) else 1.4
             ev.append((tu, 'phi-kiem', 0.32, {'d': max(0.8, min(3.5, d))}, nv))
         elif l == 'cu-kiem': ev.append((tu, 'phi-kiem', 0.5, {'d': 2.2}, nv))  # tiếng trúng đích: va_shot
-        elif l in ('kiem-quang', 'kiem-khi', 'vong-chem', 'vet-sang', 'vet-tay'): ev.append((tu, 'chem', 0.4, {'d': 0.4}, nv)); ev.append((tu + 0.25, 'keng2', 0.12, {}, nv))
+        elif l in ('kiem-quang', 'kiem-khi', 'vong-chem', 'vet-sang', 'vet-tay'): ev.append((tu, 'chem', 0.4, {'d': 0.4}, nv))  # kiếm quang: vút; tiếng kim loại chỉ khi chạm thật (va_shot)
         elif l == 'bui-no': ev.append((tu, 'no-lon', 0.45 * min(1.5, float(e.get('co', 1) or 1)), {}, nv))  # va-cham: tiếng va do va_shot lo (không nổ đôi)
-        elif l in ('loe-diem', 'loe-dau', 'hao-quang', 'man-sang', 'khien-sang'): ev.append((tu, 'loe', 0.2, {}, nv))
-        elif l in ('qua-cau', 'hat-linh', 'to-linh-khi', 'than-thuc', 'tho-nap', 'ngoc-phu-9', 'soi-khi', 'hut-tui'): ev.append((tu, 'linh-khi', 0.14, {'d': min(8, d)}, nv))
+        elif l in ('hao-quang', 'man-sang', 'khien-sang') or (l in ('loe-diem', 'loe-dau') and float(e.get('co', 0.3) or 0.3) >= 1.0): ev.append((tu, 'loe', 0.2, {}, nv))  # loé nhỏ (409 chỗ) im lặng — chỉ loé lớn có tiếng
+        elif l in ('to-linh-khi', 'tho-nap', 'ngoc-phu-9', 'than-thuc'): ev.append((tu, 'linh-khi', 0.12, {'d': min(6, d)}, nv))  # chỉ khi nhân vật chủ động vận công; hạt/ quả cầu trôi nền thì im
         elif l == 'phap-tran': ev.append((tu, 'phap-tran', 0.25, {'d': min(8, max(2, d))}, nv))
         elif l in ('hoa-cau', 'chay-tan', 'tia-lua', 'phu-chan'): ev.append((tu, 'bua-chay', 0.3, {}, nv))
         elif l == 'ban-tay-khi':
@@ -138,7 +138,7 @@ def su_kien(S, chan):
         if cu_: mm = max(0.3, mm)
         k = m[2] if len(m) > 2 and m[2] else ('no' if mm >= 1.1 else 'nang' if mm >= 0.5 else 'kiem' if kiem_ else 'nhe')
         if k == 'nhe': ev.append((float(ti), 'va-dap', 0.32 * max(mm, 0.6), {}, None))
-        elif k == 'kiem': ev.append((float(ti), 'keng2', 0.5, {}, None)); ev.append((float(ti), 'va-dap', 0.2, {}, None))
+        elif k == 'kiem': ev.append((float(ti), 'keng-va', 0.5, {}, None))  # chạm kiếm thật: không bị tiết chế; ev.append((float(ti), 'va-dap', 0.2, {}, None))
         elif k == 'no': ev.append((float(ti), 'no-lon', 0.8 * min(1.5, mm), {}, None)); ev.append((float(ti) + 0.05, 'da-lan', 0.35, {}, None))
         else: ev.append((float(ti), 'va-dap', 0.55 * mm, {}, None)); ev.append((float(ti), 'no-lon', 0.3 * mm, {}, None))
     return ev
@@ -168,3 +168,24 @@ def nhac_tu_chon(S):
             if k == 'tu-luyen' and gio in DEM: return 'huyen'
             return k
     return 'tram' if gio in DEM else 'em'
+
+
+# ---------- TIẾT CHẾ (02/01/2027, chủ dự án: "nhiều âm thanh rác, ting ting") ----------
+# Tiếng CHÍNH (có cú đánh/ sự kiện rõ trên hình) đứng dưới thoại ~4 dB. Tiếng PHỤ (vải, bước chân, khí, loé…) đứng dưới thoại ≥ 12 dB.
+# Tiếng NGÂN (kim loại/ khí ngân) tối đa 1 lần mỗi 20 s, trừ cảnh pháp thuật (tối đa 1 lần mỗi 4 s).
+CHINH = {'no-lon', 'va-dap', 'keng2', 'keng-va', 'phi-kiem', 'chem', 'da-lan', 'bua-chay', 'tu-khi', 'sam', 'nga'}
+NGAN = {'loe', 'linh-khi', 'keng2', 'kiem-rung', 'chuong', 'chuong-cao', 'keng', 'huyen-ao'}
+PHAP = {'phap-tran', 'to-linh-khi', 'tho-nap', 'ngoc-phu-9', 'than-thuc', 'khien-sang', 'kiem-quang', 'phi-kiem', 'phi-kiem-la', 'cu-kiem', 'ban-tay-khi', 'hoa-cau'}
+
+
+def la_phap(S):
+    return sum(isinstance(e, dict) and e.get('loai') in PHAP for e in S.get('hu') or []) >= 1
+
+
+class TietChe:
+    def __init__(s): s.cuoi = -1e9
+
+    def cho(s, ten, t_tuyet_doi, phap):
+        if ten not in NGAN: return True
+        if t_tuyet_doi - s.cuoi < (4.0 if phap else 20.0): return False
+        s.cuoi = t_tuyet_doi; return True

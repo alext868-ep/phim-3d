@@ -40,6 +40,11 @@ Luật: `.claude/skills/phim-3d/am-thanh.md`. Chẩn đoán: `xuat/CHAN-DOAN-AM-
 2. **Đạt** (chủ dự án hoặc Mac chấm mặt 12 ≥ 4) → mọi tập trong đợt RENDER LẠI TOÀN BỘ đều bật `am_v2`. Máy chủ (phim-am-thanh) bật cờ và tạo giọng v2 cho từng tập. Mac pull rồi render như thường. Chỉ cần trộn lại âm cho tập đã có hình: `python3 am_tap.py tap-NN`, rồi ghép lại (`dung_tap.mjs` tự bỏ qua shot không đổi).
 3. (Tuỳ chọn) Thư viện tiếng động CC0 thật: `python3 am/tai_am.py` tải vào `thu-3d/am/kho/` (đã .gitignore). Có tệp `kho/<tên>.wav` thì bộ trộn dùng thay tiếng tổng hợp. Chỉ nhận CC0/CC-BY, ghi công vào GIAY-PHEP.md.
 
+## 🎼 Nhạc tự soạn (phim-am-thanh 02/01/2027): cài FluidSynth + SoundFont trên Mac (ngoài repo)
+1. Cài một lần: `brew install fluid-synth` (nếu không dùng Homebrew: `curl -Ls https://micro.mamba.pm/api/micromamba/osx-arm64/latest | tar -xvj bin/micromamba && ./bin/micromamba create -y -p ~/fs -c conda-forge fluidsynth`, rồi `export FLUIDSYNTH=~/fs/bin/fluidsynth`). SoundFont: `mkdir -p ~/tts-giong/sf2 && curl -L -o ~/tts-giong/sf2/GeneralUser-GS.sf2 https://raw.githubusercontent.com/mrbumpy409/GeneralUser-GS/main/GeneralUser-GS.sf2`.
+2. `am/soan.py` tự tìm `fluidsynth` (PATH, /opt/homebrew/bin, $FLUIDSYNTH) và `~/tts-giong/sf2/GeneralUser-GS.sf2` ($SOUNDFONT). Mỗi tập chỉ mất vài chục giây CPU để phối nhạc.
+3. **Làm lại mẫu âm:** `git pull && cd thu-3d && node dung_tap.mjs mau-am --w 854 --h 480` → upload `mau-am-nhap.mp4` (--clobber). Dòng log phải in `nhạc: …`, và trong `khung-mau-am/` phải có `nhac-*.wav`. Không có thì FluidSynth chưa cài được → báo TIEN-DO.
+
 ## 🎙️ Giọng mới (phim-am-thanh 02/01/2027): CHỦ DỰ ÁN ĐÃ ĐỒNG Ý, cài trên Mac (ngoài repo, không commit mô hình)
 Bộ đọc: **VieNeu-TTS v3 Turbo** (Apache-2.0, 25 giọng có sẵn, thẻ mô hình cho phép nội dung kiếm tiền) cho các vai chính, và **Piper vi_VN-vais1000** (dữ liệu CC BY 4.0, giọng nữ) cho vai `nu`. Bảng vai: `kich-ban/GIONG-VAI.md`. Giấy phép: `thu-3d/GIAY-PHEP.md` mục "Giọng đọc mới".
 1. Cài một lần:

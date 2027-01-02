@@ -182,7 +182,7 @@ def nhac(kieu, d):
     n = int(d * SR); out = np.zeros(n)
     if kieu.startswith('tran-'): return nhac_tran(kieu, d)
     if kieu == 'huyen':
-        out += nen([hz(-33), hz(-26)], d, 0.18); mix_into(out, chuong(hz(3), min(d, 3.5), 0.15), 0.2)
+        out += nen([hz(-33), hz(-26)], d, 0.18)  # 02/01: bỏ chuông 'ting' đầu đoạn
     elif kieu == 'em':
         out += hop_am(d, AM, 0.09); out += giai_dieu(d, 0, (0.75, 1.5), to=0.2)
     elif kieu == 'lang':
@@ -276,5 +276,5 @@ def nhac_tran(kieu, d):  # nhạc trận theo pha: dao (dạo đầu) · don (d�
         out += hop_am(d, [(-26, -14, -7), (-24, -12, -5), (-21, -9, -2)], 0.1, max(0.8, d / 3)); b = 0.0; st = 0.5
         while b < d - 0.1: mix_into(out, trong(100, 45, 0.5, 0.25 + 0.45 * b / d), b); b += st; st = max(0.1, st * 0.86)
     elif kieu == 'tran-du':  # dư âm: nền thấp, một tiếng chuông xa
-        out += nen([hz(-31), hz(-24), hz(-19)], d, 0.09); mix_into(out, chuong(hz(3), min(d, 3.0), 0.12), 0.3)
+        out += nen([hz(-31), hz(-24), hz(-19)], d, 0.09)  # 02/01: bỏ chuông xa
     return out

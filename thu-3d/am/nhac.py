@@ -125,7 +125,7 @@ KIEU = {
     'lang': (CUNG, 60, 84, 'gia-dinh', 'sao', 'tranh-nhip'),
     'le-hoi': (CUNG, 62, 112, 'hung-trang', 'sao', 'trong-vui'),
     'tu-luyen': (THUONG, 50, 50, 'tu-luyen', 'tieu', 'cam-tram'),
-    'huyen': (THUONG, 52, 46, 'tu-luyen', 'chuong', 'nen-huyen'),
+    'huyen': (THUONG, 52, 46, 'tu-luyen', 'tieu', 'nen-huyen'),
     'cang': (VU, 45, 72, None, None, 'cang'),
     'tram': (VU, 45, 50, None, None, 'nen-tram'),
     'dang': (CUNG, 57, 88, 'vuong-lam', 'sao', 'trong-dang'),
@@ -177,7 +177,7 @@ def _dem(out_L, out_R, kieu, d, r, to):
         vao(day_nen([bac(thang, goc, 0) - 12, bac(thang, goc, 2), bac(thang, goc, 4)], d, to * 0.5), 0)
         at = 1.0
         while at < d - 1:
-            vao(chuong(hz(bac(thang, goc, int(r.integers(5, 10)))), to * 0.18, 3.5), at, float(r.uniform(-0.6, 0.6))); at += float(r.uniform(3, 6))
+            vao(cam(hz(bac(thang, goc, int(r.integers(0, 5))) - 12), 3.0, to * 0.2), at, float(r.uniform(-0.4, 0.4))); at += float(r.uniform(5, 9))  # 02/01: cổ cầm trầm thay chuông
         if dem == 'nen-tram': vao(chieng(to * 0.3, 55, min(d, 6)), 0.2)
     elif dem == 'cang':
         t = t_(d); dr = 0.5 * (np.sin(2 * np.pi * hz(goc - 12) * t) + 0.5 * np.sin(2 * np.pi * hz(goc - 5) * t)) * (0.7 + 0.3 * np.sin(2 * np.pi * 0.25 * t))

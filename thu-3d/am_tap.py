@@ -61,10 +61,10 @@ def va_shot(S, dai):  # hk.va của shot; shot có hiệu ứng chiêu mà khôn
 KIEM_FX = {'kiem-khi', 'vet-chem', 'vong-chem', 'cu-kiem', 'phi-kiem', 'phi-kiem-la', 'kiem-quang', 'tia-lua'}
 SFX = {
     'go': lambda d: A.go(600, 1), 'go-duc': lambda d: A.go(900, 1), 'go-tau': lambda d: A.go(420, 1), 'cop': lambda d: A.cop(1), 'tach': lambda d: A.tach(1),
-    'vut': lambda d: A.vut(d or 1.0, 1), 'vut-nhanh': lambda d: A.vut(d or 0.4, 1, 400, 6000), 'chuong': lambda d: A.chuong(A.hz(3), d or 3, 1), 'chuong-cao': lambda d: A.chuong(A.hz(15), d or 2, 1),
+    'vut': lambda d: A.vut(d or 1.0, 1), 'vut-nhanh': lambda d: A.vut(d or 0.4, 1, 400, 6000), 'chuong': lambda d: 0.5 * A.loc_pho(A.chuong(A.hz(-21), d or 3, 1), 0, 1500), 'chuong-cao': lambda d: 0.4 * A.vut(d or 1.5, 1, 600, 2500),  # 02/01: bỏ 'ting' — chuông trầm xa / khí mềm
     'vo-ngua': lambda d: A.vo_ngua(d or 2, 0.45, 1), 'vo-ngua-gap': lambda d: A.vo_ngua(d or 2, 0.3, 1), 'ngua-hi': lambda d: A.ngua_hi(1), 'banh-xe': lambda d: A.banh_xe(d or 2, 1),
     'bat-dua': lambda d: A.bat_dua(d or 2.5, 1), 'tim': lambda d: A.tim(d or 3, 1), 'cuoi-xa': lambda d: A.cuoi_xa(d or 2, 1), 'huyen-ao': lambda d: A.huyen_ao(d or 3, 1),
-    'ga-gay': lambda d: A.ga_gay(1), 'gam': lambda d: A.trong(70, 35, 1.5, 0.6) + 0.5 * A.vut(1.5, 1, 100, 900)[:int(1.5 * A.SR)], 'keng': lambda d: A.chuong(A.hz(20), 0.9, 1), 'whoosh': lambda d: A.whoosh(d or 0.35, 1), 'kiem-rung': lambda d: A.kiem_rung(d or 1.6, 1), 'tu-luc': lambda d: A.tu_luc(d or 2.5, 1), 'hut': lambda d: A.hut(d or 0.5, 1), 'song-xung': lambda d: A.song_xung(1), 'da-vo': lambda d: A.da_vo(d or 1.4, 1), 'tho-doc': lambda d: A.tho_doc(d or 2.0, 1), 'va-nhe': lambda d: A.va('nhe'), 'va-nang': lambda d: A.va('nang'), 'va-kiem': lambda d: A.va('kiem'), 'va-no': lambda d: A.va('no'), 'no': lambda d: A.trong(60, 30, 2.0, 1) + 0.6 * A.vut(2.0, 1, 60, 1500), 'trong': lambda d: A.trong(90, 45, 1.2, 1), 'trong-nho': lambda d: A.trong(330, 180, 0.25, 1), 'gio-manh': lambda d: A.gio(d or 2, 1), 'nuoc': lambda d: 0.7 * A.vut(0.6, 1, 900, 4000)[:int(0.6 * A.SR)] + 0.3 * A.tach(1)[:int(0.6 * A.SR)] if len(A.tach(1)) >= int(0.6 * A.SR) else 0.7 * A.vut(0.6, 1, 900, 4000)[:int(0.6 * A.SR)],
+    'ga-gay': lambda d: A.ga_gay(1), 'gam': lambda d: A.trong(70, 35, 1.5, 0.6) + 0.5 * A.vut(1.5, 1, 100, 900)[:int(1.5 * A.SR)], 'keng': lambda d: 0.6 * A.loc_pho(A.va('kiem'), 0, 5000), 'whoosh': lambda d: A.whoosh(d or 0.35, 1), 'kiem-rung': lambda d: A.kiem_rung(d or 1.6, 1), 'tu-luc': lambda d: A.tu_luc(d or 2.5, 1), 'hut': lambda d: A.hut(d or 0.5, 1), 'song-xung': lambda d: A.song_xung(1), 'da-vo': lambda d: A.da_vo(d or 1.4, 1), 'tho-doc': lambda d: A.tho_doc(d or 2.0, 1), 'va-nhe': lambda d: A.va('nhe'), 'va-nang': lambda d: A.va('nang'), 'va-kiem': lambda d: A.va('kiem'), 'va-no': lambda d: A.va('no'), 'no': lambda d: A.trong(60, 30, 2.0, 1) + 0.6 * A.vut(2.0, 1, 60, 1500), 'trong': lambda d: A.trong(90, 45, 1.2, 1), 'trong-nho': lambda d: A.trong(330, 180, 0.25, 1), 'gio-manh': lambda d: A.gio(d or 2, 1), 'nuoc': lambda d: 0.7 * A.vut(0.6, 1, 900, 4000)[:int(0.6 * A.SR)] + 0.3 * A.tach(1)[:int(0.6 * A.SR)] if len(A.tach(1)) >= int(0.6 * A.SR) else 0.7 * A.vut(0.6, 1, 900, 4000)[:int(0.6 * A.SR)],
 }
 NEN = {'suoi': lambda d: 0.6 * A.vut(d, 1, 1500, 6000)[:int(d * A.SR)] if d > 0.2 else np.zeros(int(d * A.SR)), 'gio': lambda d: A.gio(d, 1), 'chim': lambda d: A.chim(d, 1), 'de': lambda d: A.de(d, 1), 'dam-dong': lambda d: A.dam_dong(d, 1), 'lua': lambda d: np.concatenate([A.tach(1) * (i % 7 == 0) for i in range(int(d * 12.5))])[:int(d * SR)] if d > 0.2 else np.zeros(int(d * SR))}
 
@@ -113,6 +113,7 @@ def main(tap):
     V = np.zeros(int(tong * SR) + SR); N = np.zeros_like(V); M = np.zeros_like(V); X = np.zeros_like(V)
     off = 0.0; nh = []  # các đoạn nhạc
     LG = []  # khoảng lặng (am.lang)
+    NGAN_CUOI = [-1e9]
     for ma, d in zip(T['shots'], dais):
         S = json.load(open(os.path.join(sd, ma + '.json'), encoding='utf8')); am = S.get('am', {})
         for l in G[ma]['thoai']:
@@ -136,7 +137,10 @@ def main(tap):
         for a_, b_ in am.get('lang', []): LG.append((off + a_, off + b_))  # khoảng lặng trước đòn quyết định: nhạc + nền gần tắt
         for s in am.get('sfx', []):
             ten, at, to = s[0], s[1], s[2] if len(s) > 2 else 0.5; dd = s[3] if len(s) > 3 else None
-            if ten in SFX: mix_into(X, to * SFX[ten](dd), off + at)
+            if ten in ('chuong', 'chuong-cao', 'keng', 'huyen-ao', 'kiem-rung'):  # tiết chế tiếng ngân: ≤ 1 lần / 20 s (am-thanh.md)
+                if off + at - NGAN_CUOI[0] < 20: continue
+                NGAN_CUOI[0] = off + at
+            if ten in SFX: mix_into(X, min(to, 0.35) * SFX[ten](dd) if ten in ('chuong', 'chuong-cao', 'huyen-ao') else to * SFX[ten](dd), off + at)
         k = am.get('nhac', nh[-1][2] if nh else 'im'); to = am.get('nhac_to', 0.5)
         if nh and nh[-1][2] == k and abs(nh[-1][3] - to) < 1e-6: nh[-1][1] = off + d
         else: nh.append([off, off + d, k, to])

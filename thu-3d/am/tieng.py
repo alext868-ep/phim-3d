@@ -145,9 +145,9 @@ def kiem_ra_vo(to=0.5, seed=0):  # rút kiếm khỏi vỏ: cạ kim loại → 
 
 
 def keng(to=0.6, seed=0):  # kiếm chạm kiếm
-    r = R(3800 + seed); s = modal(r.uniform(1500, 2100), [(1, 1), (1.47, .8), (2.76, .6), (4.1, .4), (5.4, .3)], 4, 1.6, r, 0.03)
-    n = len(s); s += 0.8 * dinh(hp(nz(n, r), 2500)) * bao_mu(n, 0.0003, 0.012)
-    return to * dinh(s)
+    r = R(3800 + seed); s = modal(r.uniform(900, 1300), [(1, 1), (1.47, .8), (2.76, .5), (4.1, .3)], 8, 0.9, r, 0.03)  # 02/01: trầm hơn, tắt nhanh — chạm kiếm, không 'ting'
+    n = len(s); s += 0.8 * dinh(bp(nz(n, r), 1500, 6000)) * bao_mu(n, 0.0003, 0.012)
+    return to * dinh(lp(s, 6000))
 
 
 def chem(d=0.35, to=0.5, seed=0, cao=1.0):  # vút chém: nhiễu dải, tâm dải quét lên rồi xuống theo cú vung
@@ -170,14 +170,15 @@ def phi_kiem_rit(d=1.4, to=0.45, seed=0, gan=0.55):
 
 
 def linh_khi(d=3.0, to=0.22, seed=0, cao=0):
-    """linh khí ngân: chùm hoà âm cao lung linh + hạt lấp lánh; cao = nửa cung dịch."""
-    r = R(4100 + seed); n = int(d * SR); t = np.arange(n) / SR; s = np.zeros(n); b0 = 880 * 2 ** (cao / 12)
-    for k, m in enumerate((1, 1.5, 2, 3, 4.5)):
-        f = b0 * m * (1 + 0.003 * np.sin(2 * np.pi * (0.2 + 0.13 * k) * t)); s += np.sin(2 * np.pi * np.cumsum(f) / SR + k) * (0.6 ** k)
-    hat = (r.random(n) < 0.0009).astype(float); ling = np.zeros(n)
-    for i in np.nonzero(hat)[0][:400]: mix(ling, np.sin(2 * np.pi * r.uniform(3000, 7000) * t_(0.15)) * np.exp(-t_(0.15) * 30), i / SR)
-    e = np.clip(np.minimum(t / min(0.8, d / 3), (d - t) / min(1.0, d / 3)), 0, 1)
-    return to * dinh(0.7 * dinh(s) + 0.5 * ling) * e
+    """linh khí (02/01 bỏ 'ting'): luồng khí ấm dâng lên rồi lặng — nhiễu dải trung lọc chậm + nền trầm, KHÔNG sóng sin cao, KHÔNG hạt lấp lánh."""
+    r = R(4100 + seed); n = int(d * SR); t = np.arange(n) / SR
+    x = nz(n, r); k = 6; out = np.zeros(n)
+    for j in range(k):  # tâm dải trôi chậm 500→1400 Hz
+        tam = 500 * 2 ** (1.5 * (0.5 + 0.5 * np.sin(2 * np.pi * (j + 0.5) / k))); w = np.clip(1 - np.abs(t / d * k - j - 0.5), 0, 1)
+        out += bp(x, tam * 0.7, tam * 1.4) * w
+    than = np.sin(2 * np.pi * 110 * 2 ** (cao / 12) * t) * 0.15 + np.sin(2 * np.pi * 165 * 2 ** (cao / 12) * t) * 0.08
+    e = np.clip(np.minimum(t / min(0.9, d / 2.5), (d - t) / min(1.2, d / 2.5)), 0, 1) ** 1.5
+    return to * dinh(lp(dinh(out) * 0.8 + than, 3000)) * e
 
 
 def phap_tran(d=4.0, to=0.35, seed=0):  # pháp trận ù: trầm đập phách + vòng quay
@@ -192,10 +193,11 @@ def bua_chay(to=0.4, seed=0):  # bùa giấy bốc cháy
     return to * dinh(out)
 
 
-def loe(to=0.3, seed=0):  # loé sáng / tụ khí: 'ting' trong + hút gió
-    r = R(4400 + seed); out = np.zeros(int(1.5 * SR))
-    mix(out, 0.6 * modal(r.uniform(2600, 3400), [(1, 1), (2.0, .4), (3.01, .25)], 3, 1.4, r), 0.0)
-    mix(out, 0.4 * chem(0.4, 1, seed + 1, 2.0), 0); return to * dinh(out)
+def loe(to=0.3, seed=0):  # loé sáng lớn (02/01 bỏ 'ting'): phồng khí trầm + gió quét ngắn, không tiếng kim loại
+    r = R(4400 + seed); n = int(0.9 * SR); t = np.arange(n) / SR; out = np.zeros(n)
+    mix(out, 0.5 * lp(chem(0.5, 1, seed + 1, 0.6), 2500), 0.0)
+    mix(out, 0.5 * np.sin(2 * np.pi * (60 + 30 * np.exp(-t * 6)) * t) * np.exp(-t * 4), 0.05)
+    return to * dinh(out)
 
 
 def tu_khi(d=1.2, to=0.4, seed=0):  # tụ linh lực trước khi ra chiêu: hút vào, cao dần
@@ -322,7 +324,7 @@ def tieu_vat(ten, to=0.4, seed=0, d=None):
         'vai': lambda: vai(d or 0.45, 1, seed), 'phat-ao': lambda: phat_ao(1, seed), 'nga': lambda: than_do(1, seed), 'quy-goi': lambda: quy_goi(1, seed), 'ngoi': lambda: ngoi_xuong(1, seed),
         'keo-ket': lambda: keo_ket(d or 0.6, 1, seed), 'cua': lambda: keo_ket(d or 1.1, 1, seed), 'chen': lambda: go_vat('su', 1, seed), 'bat': lambda: go_vat('su', 1, seed), 'kim-loai': lambda: go_vat('kim', 1, seed),
         'go-ban': lambda: go_vat('go', 1, seed), 'da-lan': lambda: go_vat('da', 1, seed), 'rot-nuoc': lambda: rot_nuoc(d or 1.5, 1, seed), 'giay': lambda: giay(d or 0.5, 1, seed), 'sach': lambda: giay(d or 0.5, 1, seed),
-        'kiem-ra-vo': lambda: kiem_ra_vo(1, seed), 'keng2': lambda: keng(1, seed), 'chem': lambda: chem(d or 0.35, 1, seed), 'phi-kiem': lambda: phi_kiem_rit(d or 1.4, 1, seed),
+        'kiem-ra-vo': lambda: kiem_ra_vo(1, seed), 'keng2': lambda: keng(1, seed), 'keng-va': lambda: keng(1, seed), 'chem': lambda: chem(d or 0.35, 1, seed), 'phi-kiem': lambda: phi_kiem_rit(d or 1.4, 1, seed),
         'linh-khi': lambda: linh_khi(d or 3, 1, seed), 'phap-tran': lambda: phap_tran(d or 4, 1, seed), 'bua-chay': lambda: bua_chay(1, seed), 'loe': lambda: loe(1, seed), 'tu-khi': lambda: tu_khi(d or 1.2, 1, seed),
         'no-lon': lambda: no_lon(1, seed), 'va-dap': lambda: va_dap(1, seed), 'sam': lambda: sam_set(1, seed), 'tim-dap': lambda: tim_dap(d or 3, 1),
         'lua-bung': lambda: lua(d or 2, 1, seed),

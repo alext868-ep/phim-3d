@@ -124,3 +124,11 @@ Kiểm TỪNG giọng tiếng Việt (MODEL_CARD, trích nguyên văn):
 | `vi_VN-25hours_single-low` | "Name: InfoRe Technology 1 … License: Unknown" | LOẠI (không rõ giấy phép) |
 | `vi_VN-vivos-x_low` | "URL: https://ailab.hcmus.edu.vn/vivos/ · License: CC BY-NC-SA 4.0" | LOẠI (NC) |
 - Ghi công cuối tập khi có vai dùng Piper: `Giọng nữ: Piper vi_VN-vais1000 (dữ liệu VAIS-1000, CC BY 4.0; nền Hi-Fi TTS, CC BY 4.0)`.
+
+## Nhạc tự sáng tác (phim-am-thanh 02/01/2027)
+- Giai điệu, hoà âm, tiết tấu: **do dự án tự soạn bằng code** (`thu-3d/am/soan.py`), bản quyền của dự án.
+- SoundFont phối âm: **GeneralUser GS v2.0.3** (S. Christian Collins) — https://github.com/mrbumpy409/GeneralUser-GS — không commit (Mac/ máy chủ giữ ở `~/tts-giong/sf2/`). Trích nguyên văn `documentation/LICENSE.txt` (License v2.0):
+  > You may use GeneralUser GS without restriction for your own music creation, private or commercial. This SoundFont bank is provided to the community free of charge.
+  > GeneralUser GS inherits the usage rights of the samples contained within, all of which allow full use in music production, including the ability to make profit from musical recordings created with GeneralUser GS.
+- Chương trình phối: **FluidSynth 2.6.4** (LGPL-2.1). Chỉ chạy công cụ, không phân phối lại; âm thanh tạo ra không bị ràng buộc.
+- Ghi công (không bắt buộc, nên có): `Nhạc: tự sáng tác · phối bằng GeneralUser GS (S. Christian Collins) + FluidSynth`.

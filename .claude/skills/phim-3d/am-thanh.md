@@ -42,3 +42,21 @@ Tài liệu phụ của skill `phim-3d`. Chẩn đoán gốc: `xuat/CHAN-DOAN-AM
 Thang v2 trong SKILL.md (mặt 12) dùng chung mốc này; bảng trên là chi tiết để chấm.
 
 Cách chấm nhanh: nghe 3 đoạn 20 s (đối thoại, di chuyển, đánh) bằng tai nghe. Đo `ebur128` và `astats` (kênh L−R phải khác −∞).
+
+## NHẠC TỰ SÁNG TÁC + TIẾT CHẾ TIẾNG (chủ dự án 02/01/2027: "nhiều âm thanh rác, ting ting… tự sáng tác cho phù hợp, sống động")
+**Dọn rác — luật:**
+- Mỗi tiếng phải có lý do trên hình. Hạt linh khí, quả cầu trôi, loé nhỏ (`loe-diem` co < 1), kiếm quang lướt qua: **im lặng**. Tu luyện (`toa-thien`) không thêm tiếng ngân, để nhạc drone lo.
+- Tiếng CHÍNH (va chạm, nổ, phi kiếm, chém, ngã: `tu_dong.CHINH`) đặt RMS −24 dB, tức dưới thoại 4 dB. Tiếng PHỤ (vải, bước chân, khí, loé…) đặt −32/−33 dB, tức **dưới thoại ≥ 12 dB**. Mọi tiếng động nhường thoại thêm 4 dB.
+- Tiếng NGÂN (`tu_dong.NGAN`: loe, linh-khi, chuông, keng…) **tối đa 1 lần / 20 s**. Shot pháp thuật (`tu_dong.PHAP`) cho 1 lần / 4 s. Chạm kiếm thật (`keng-va` từ `va_shot`) không bị giới hạn.
+- Cấm sóng sin chói ở dải cao: `linh_khi` là luồng khí (nhiễu dải trung + nền trầm); `loe` là phồng khí trầm; `keng` trầm, tắt nhanh, lọc dưới 6 kHz. am_tap.py (v1) cũng đã tiết chế `chuong/chuong-cao/keng/huyen-ao`. Nhạc cũ bỏ chuông.
+
+**Nhạc tự soạn — `am/soan.py`** (bản quyền của dự án):
+- Viết MIDI bằng code, không cần thư viện; 480 tick = 1 giây phim, nên nốt ăn đúng cắt cảnh và cú va. Thang ngũ cung cung–thương–giốc–chuỷ–vũ (điệu Cung/ Thương/ Chuỷ/ Vũ).
+- Phối bằng **FluidSynth + GeneralUser GS** (giấy phép ở GIAY-PHEP.md). Nhạc cụ GM: Koto = cổ tranh, Harp trầm = cổ cầm, Fiddle = nhị, Shakuhachi = tiêu, Flute = sáo trúc, Shamisen = tỳ bà, Taiko = trống lớn, Timpani, chũm choẹ Trung Hoa = chiêng nhỏ, String Ens/ Tremolo/ Cello = dây nền, Choir Aahs = hợp xướng, French Horn = kèn đồng.
+- Chủ đề (leitmotif, `CHU_DE`): `vuong-lam` (tiêu trầm, cô độc, kiên định) · `tu-do-nam` (kèn đồng + trống lớn, ngạo nghễ) · `gia-dinh` (cổ tranh ấm) · `tu-luyen` (drone dây trầm + cổ cầm thưa) · `chien` (trống dồn **tăng tốc dần**, nhị, tỳ bà, dây tremolo) · `bi` (nhị độc tấu) · `hung` (dàn dây + hợp xướng + định âm).
+- Biến tấu mỗi lần nhắc lại: dịch bậc, nén nhịp, láy (hoa âm), chừa hơi thở, khoảng lặng giữa các câu. Seed theo tập và đoạn, nên **không lặp một vòng cả tập**.
+- Cảm xúc từng đoạn (`am_tap2`): ưu tiên `am.nhac` của shot. Nếu không có: cảnh đánh → `chien`; có Tư Đồ Nam (`tdn`) nói → `tu-do-nam`; đa số câu buồn/ nghẹn → `buon`; Vương Lâm độc thoại nội tâm → `vuong-lam`; còn lại → theo bối cảnh (`tu_dong.NHAC_BC`).
+- Đoạn vào sớm 0,3 s, đuôi 1,2 s chồng sang đoạn sau. Mỗi cú va: trống lớn + chũm choẹ đúng giây đó. `im` = tắt hẳn (khoảng lặng có chủ đích). `am.lang` = gần tắt trước đòn quyết định.
+- Máy không có FluidSynth/ SoundFont thì lùi về nhạc tổng hợp cũ (`NHAC_CU=1` để ép dùng nhạc cũ).
+
+**Nền sống động:** thêm lớp `la` (lá xào theo gió: rừng, vườn, đường làng) và `nguoi` (người qua lại xa: làng, Vương gia, khu Hằng Nhạc). Cùng với gió, chim ngày, côn trùng đêm, nước, lửa, hang, đám đông.
