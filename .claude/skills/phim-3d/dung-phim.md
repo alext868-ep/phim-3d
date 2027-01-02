@@ -75,6 +75,10 @@ mở móc câu (15% đầu: dồn) → kể (thường) → lắng (các cảnh 
 - **Ghi công cuối** (K16, lượt 12):
   - Dòng đầu chỉ ghi "Giọng: Microsoft Edge TTS" khi có câu thật sự đọc bằng Edge. VieNeu/ Piper có dòng riêng, dò theo `may` trong giong.json.
   - Ở dựng v2, thẻ dài 3 + 0,35 s mỗi dòng, trong khoảng 4–6 s. Thẻ 3 s từng lọt qua khi review lấy khung mỗi 10 s.
+  - Lượt 13: T55 lượt 2 vẫn không thấy khung ghi công sau thẻ "Tập sau". Nay thẻ ghi công được dựng NGAY trong luồng ghép, không dùng `credit.mp4` dựng riêng nữa:
+    - chữ lấy từ `credit.txt`, nền là khung cuối nhoè tối;
+    - dòng đầu màu vàng nhạt, chữ tự co để dòng dài nhất vừa 92% bề ngang;
+    - số khung được kiểm như các đoạn khác.
 - **Kết**: cú cuối giữ lâu → **thẻ "Tập sau · <tên tập sau>"** riêng 3,2 s (chữ "Tập sau" trong shot cuối tự bỏ, hết đè mặt B13) → ghi công.
 
 ## 5. Công cụ

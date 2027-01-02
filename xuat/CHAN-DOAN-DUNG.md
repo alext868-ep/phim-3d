@@ -123,4 +123,8 @@ Tệp T52 review chấm được render lúc 13:07Z, **trước** khi dựng v2 
   - Nay chỉ ghi Edge khi có câu thật sự dùng Edge.
   - Thẻ ghi công ở dựng v2 dài 4–6 s theo số dòng.
 
+## Lượt 13 (03/01/2027) — review T55 lượt 2
+- K15, K18 đạt; K6 giữ đạt. **K16 vẫn mở**: 4 s cuối là thẻ "Tập sau: Tế kiếm", không thấy khung ghi công.
+- Thẻ ghi công trước đây là `credit.mp4` dựng ngoài luồng ghép, khác phông/ định dạng, và Docker thiếu phông thường. Nay dựng ngay trong luồng ghép: chữ tự co, dài 4–6 s, kiểm số khung. Đã thử trên đoạn giả: 7 dòng hiện đủ, 473/473 khung.
+
 Lưu ý khi chấm: phim-review đếm T51 được 87 cắt trong 10'33" bằng máy dò cảnh trên video, còn số mốc máy trong shot là 163. Chênh nhau có thể vì máy dò không bắt được các cú OTS/ cận cùng tông màu. Vì vậy chấm mặt 10 phải xem cả video lẫn số đo của `dungphim.mjs`.

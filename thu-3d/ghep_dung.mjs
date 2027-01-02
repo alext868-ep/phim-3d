@@ -54,7 +54,14 @@ export function ghepDung({ FF, FONT, W, H, KD, T, DP, am, card, dst, crf }) {
     ds.push(s.dau === 0 && s.cuoi === s.n ? s.f : doan('cat-' + s.ma, ['-i', s.f], `${N},trim=start_frame=${s.dau}:end_frame=${s.cuoi},setpts=PTS-STARTPTS`, s.cuoi - s.dau)); }
   tieng.push(['than', 0, L]);
   if (DP.tap_sau) the('ts', 3.25, nen(DP.nen_ts, shots[shots.length - 1]), [['TẬP SAU', 0.042, 0.4, '0xf0d890', 1], [DP.tap_sau, 0.085, 0.55, 'white', 1]]);
-  ds.push(card); tieng.push(['im', 0, daiVideo(FF, card) ?? 3]);
+  // ghi công (K16): dựng NGAY trong luồng ghép (cùng định dạng/ phông với thẻ khác, kiểm số khung) thay vì credit.mp4 dựng ngoài — T55 lượt 2 không thấy khung ghi công sau thẻ "Tập sau"
+  const cgTxt = path.join(KD, 'credit.txt'); const dongCG = fs.existsSync(cgTxt) ? fs.readFileSync(cgTxt, 'utf8').split('\n').map(x => x.trim()).filter(Boolean) : [];
+  if (dongCG.length) { const dai = Math.min(6, Math.max(4, 3 + 0.35 * dongCG.length)), n = Math.round(dai * 24); const dm = Math.max(...dongCG.map(x => x.length));
+    const co = Math.min(0.036, 0.92 * W / H / (dm * 0.52)); const buoc = co * 1.55, y0 = 0.5 - buoc * (dongCG.length - 1) / 2; const tenF = (i, txt) => { const f = path.join(KD, `cg-${i}.txt`); fs.writeFileSync(f, txt); return esc(f); };
+    ds.push(doan('cg', nen(null, shots[shots.length - 1]), `fps=24,scale=${W}:${H},setsar=1,trim=end_frame=1,loop=loop=${n + 2}:size=1:start=0,setpts=N/24/TB,format=yuv420p,gblur=sigma=${Math.max(8, Math.round(H / 30))},eq=brightness=-0.42:saturation=0.3,`
+      + dongCG.map((txt, i) => `drawtext=fontfile='${i === 0 ? FB : FONT}':textfile='${tenF(i, txt)}':fontsize=${Math.round(H * co * (i === 0 ? 1.25 : 1))}:fontcolor=${i === 0 ? '0xf0d890' : 'white'}:borderw=1:bordercolor=black@0.5:x=(w-tw)/2:y=h*${(y0 + i * buoc).toFixed(4)}-th/2:alpha='min(1,min(t/0.4,(${dai.toFixed(2)}-t)/0.4))'`).join(','), n));
+    tieng.push(['im', 0, n / 24]); }
+  else { ds.push(card); tieng.push(['im', 0, daiVideo(FF, card) ?? 3]); }
   if (loi) return false;
   const lf = path.join(KD, 'dung-list.txt'); fs.writeFileSync(lf, ds.map(f => `file '${p(f)}'`).join('\n'));
   const A0 = 'aformat=sample_rates=48000:channel_layouts=stereo'; const so2 = x => x.toFixed(5);

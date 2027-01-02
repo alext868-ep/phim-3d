@@ -344,6 +344,7 @@ Luật + công thức: `.claude/skills/phim-3d/dung-phim.md`. Chẩn đoán: `xu
 - **Lượt 10 (K13)**: bảng kiểm `dan-dai` — đoạn chỉ có lời dẫn > 60 s mà < 3 kiểu hình/ một kiểu > 60%/ > 30% tối; mờ chéo 0,7 s giữa các shot minh hoạ lời dẫn (`laDan`, `laToi` trong dungphim.js).
 - **Lượt 11**: K14 chuỗi cận/ đặc tả > 14 s (kể cả qua shot, `ctx.can_lien`) → chèn cú giãn `_dung: gian` (toàn thân/ góc cao/ đặc tả tay/ đan điền), bảng kiểm `can-lien`; K6 `ghep_dung` đo YAVG đoạn móc câu, < 45 thì thử `moc_ung`.
 - **Lượt 12 (K16)**: ghi công — chỉ ghi "Microsoft Edge TTS" khi có câu `may` = edge; dựng v2 thẻ ghi công 3 + 0,35 s/dòng (4–6 s).
+- **Lượt 13 (K16)**: thẻ ghi công dựng trong `ghep_dung` (đọc `credit.txt`, nền khung cuối nhoè tối, chữ tự co, 4–6 s, kiểm số khung); `credit.mp4` chỉ còn làm dự phòng.
 - Trong shot: `"dung": false` (tắt cả shot) · mốc `"giu": true` hoặc `"ly_do": "…"` (cố ý giữ lâu) · `"loai_canh": "thoai-lang"` (ép loại) · `"chuyen": "den" | "mo-cheo" | "trang" | "lia" | {"kieu", "dai"}` (chuyển vào shot này).
 - Đo (máy chủ, không render): `node dungphim.mjs tap-NN` · `--truoc` (dựng cũ) · `--ghi`. `engine/package.json` `{"type":"module"}` để node import được engine.
 

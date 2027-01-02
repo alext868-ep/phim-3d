@@ -1,5 +1,9 @@
 ⚠️ **02/01/2027 — Chủ dự án xem tập 52 nháp: TIẾNG MÉO, NHIỀU TẠP ÂM, XOÁ PHÔNG QUÁ ĐÀ.** phim-am-thanh + phim-my-thuat đang sửa tầng chung. Mac: tập đang dựng dở cứ xong; TẬP KẾ TIẾP chỉ dựng nháp SAU khi thấy dòng 'ĐÃ SỬA (âm méo/ xoá phông)' ở tệp này.
 
+## DỰNG v2 — LƯỢT 13 (phim-dung-phim 03/01/2027) — K16 thẻ ghi công dựng trong luồng ghép · RENDER LẠI: chỉ GHÉP lại T53, T54, T55
+- Review T55 lượt 2: K16 còn mở (4 s cuối là thẻ "Tập sau", không thấy ghi công). Nay thẻ ghi công được dựng ngay trong `ghep_dung` như thẻ tiêu đề/ "Tập sau" (chữ từ `credit.txt`, nền khung cuối nhoè tối, chữ tự co cho vừa dòng dài, 4–6 s, kiểm số khung). Không còn dựa vào `credit.mp4` dựng riêng.
+1. **Mac**: với mỗi tập 53, 54, 55: `git pull && cd thu-3d && node dung_tap.mjs tap-NN --w 854 --h 480 --chi-ghep` (vài phút, không render hình) → Releases --clobber. Lệnh này thay cho dòng ghép lại ở lượt 12. Soát: sau thẻ "Tập sau" có thẻ ghi công 4–6 s, ghi đúng bộ đọc (VieNeu/ Piper).
+
 ## DỰNG v2 — LƯỢT 12 (phim-dung-phim 03/01/2027) — K16 ghi công · RENDER LẠI: chỉ GHÉP lại T53, T54, T55
 - Review T55: mặt 10 = 3; **K6 đạt** (mở tập sáng).
 - **K16**: thẻ ghi công cuối trước đây dài 3 s và ghi cứng "Giọng: Microsoft Edge TTS". Nay chỉ ghi Edge khi có câu thật sự đọc bằng Edge (VieNeu/ Piper có dòng riêng), và thẻ dài 4–6 s theo số dòng.
