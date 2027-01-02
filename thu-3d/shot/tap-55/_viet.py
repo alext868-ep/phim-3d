@@ -148,7 +148,7 @@ shot('s36', dai=3.6, **QM, hu=[LB_DAT], nv=BAI(hh=HHn(bieucam_co=dict(sad=0.9, s
 LB4 = [dict(loai='vat', ten='lenh-bai', vi=[VL1[0] + 0.25 + 0.08 * i, 1.45 + 0.02 * i, VL1[1] + 0.35], co=0.9, tu=0.6 + i * 0.25, den=4.0) for i in range(4)]
 shot('s37', dai=12.0, **QM, hu=LB4, nv=BAI(vl=VLd(dung(VL1, 80), bieucam_co=dict(relaxed=0.3, angry=0.3))), may=[cam(goc=-20, xa=0.8, fov=30)], chu=[dict(text='4 / 7', kieu='goc', tu=1.0, den=4.0)],
      thoai=[dan(0.3, 'Tính cả của Hợp Hoan Tông — trong tay cậu đã có bốn. Thiếu ba nữa là đủ.'), dan(None, 'Trước khi tới cốc, Dạ Tự Tại từng nói: tranh ở đây là cướp lệnh bài của nhau. Lại thêm lúc Tư Đồ Nam tỉnh, đã giới thiệu sơ cách vào vực ngoại — Vương Lâm mơ hồ có đáp án.')])
-S.append(dict(ma='s37a', dai=1.4, boicanh='dai-dien', gio='dem', bc={}, nv=dict(d=dict(ma='da-tu-tai', hd=[dung([0, 0], 20)], bieucam_co=dict(happy=0.3))), may=[cam('d', goc=20, xa=0.8, fov=30)], hk=MO))
+S.append(dict(ma='s37a', dai=1.4, boicanh='hang-thi-am', gio='dem', bc={'kieu': 'sau'}, nv=dict(d=dict(ma='da-tu-tai', hd=[dung([0, 0], 20)], bieucam_co=dict(happy=0.3))), may=[cam('d', goc=20, xa=0.8, fov=30)], hk=MO))
 shot('s38', dai=3.6, **QM, hu=[LB_DAT], nv=BAI(), may=[cam(goc=30, xa=1.1, fov=30)], thoai=[vl4(0.4, 'Tư cách vào vực ngoại — có mấy?', to=0.85)])
 shot('s39', dai=5.0, **QM, hu=[LB_DAT], nv=BAI(hh=HHn(bieucam=[[0, dict(surprised=0.5)], [1.4, dict(sad=1, surprised=0.8)]])), may=[cam('hh', goc=20, xa=0.7, fov=28)], hk=dict(va=[[1.4, 0.04]]),
      thoai=[noi('hh', 'hh', 2.0, 'Ba — chỉ có ba suất.')])
@@ -164,12 +164,12 @@ shot('s44', dai=4.0, **QM, hu=[LB_DAT], nv=BAI(ls=LSd(dung(LS1, 80, 'om'), nhin=
 shot('s45', dai=6.0, **QM, hu=[LB_DAT], nv=BAI(ls=LSd(dung(LS1, 80, 'om'), tt(LS1, 80, t0=1.0, spine=[0.15, 0, 0]), nhin=[[0, 'nv:vl']], bieucam=[[0, dict(sad=0.7)], [0.9, dict(surprised=1, sad=0.8)]])), may=[cam('ls', goc=-25, xa=0.75, fov=28)], hk=dict(va=[[0.9, 0.04]]),
      thoai=[noi('lson', 'ls', 1.2, 'Ở trong tay… Liễu Mi trưởng lão……'), dan(None, 'Lý Sơn định nói dối. Nhưng không hiểu sao — nhìn vào mắt Vương Lâm là lạnh từ đáy lòng. Ngay khi gặp lão tổ Phác Nam Tử — y cũng chưa từng như thế.')])
 shot('s46', dai=5.0, **QM, hu=[LB_DAT], nv=BAI(vl=VLd(dung(VL1, 80), bieucam_co=dict(relaxed=0.2, sad=0.3))), may=[cam(goc=-20, xa=0.75, fov=28)], thoai=[vl4(0.4, 'Liễu Mi trưởng lão?', to=0.8)])
-S.append(dict(ma='s46a', dai=1.4, boicanh='quang-truong', gio='sang', bc={}, nv=dict(m=dict(ma='lieu-mi', hd=[dung([0, 0], 20)], bieucam_co=dict(happy=0.5))), may=[cam('m', goc=15, xa=0.6, fov=26)], hk=MO))
+S.append(dict(ma='s46a', dai=1.4, boicanh='chinh-vien', gio='sang', bc={}, nv=dict(m=dict(ma='lieu-mi', hd=[dung([0, 0], 20)], bieucam_co=dict(happy=0.5))), may=[cam('m', goc=15, xa=0.6, fov=26)], hk=MO))
 shot('s47', dai=3.6, **QM, hu=[LB_DAT], nv=BAI(vl=VLd(dung(VL1, 80), nhin=[[0, 'nv:ls']])), may=[dict(t=0, vi=[VL1[0] - 1.6, 1.5, VL1[1] + 2.6], nhin=[VL1[0] - 0.3, 1.3, VL1[1] + 0.3], fov=44)], thoai=[vl4(0.4, 'Nàng — đã Trúc Cơ rồi?', to=0.8)])
 shot('s48', dai=4.6, **QM, hu=[LB_DAT], nv=BAI(ls=LSd(dung(LS1, 80, 'om'), tt(LS1, 80, t0=0.4, head=[0.3, 0, 0]), dung(LS1, 80, 'om', t0=1.0), bieucam_co=dict(happy=0.4, relaxed=0.4))), may=[cam('ls', goc=25, xa=0.7, fov=28)],
      thoai=[noi('lson', 'ls', 0.8, 'Nàng được Phác Nam Tử lão tổ đích thân thi pháp, giúp Trúc Cơ.')])
 shot('s49', dai=3.0, **QM, hu=[LB_DAT], nv=BAI(vl=VLd(dung(VL1, 80), bieucam_co=dict(sad=0.6))), may=[dict(cam(goc=-20, xa=0.7, fov=28), den=dict(fov=26))], am=dict(nhac='tram'))
-S.append(dict(ma='s49a', dai=2.0, boicanh='quang-truong', gio='sang', bc={}, nv=dict(v=dict(ma='vuong-lam-20t-ao-do', hd=[dung([0, 0], 20)]), **{f'd{i}': dict(ma='de-tu-huyen-dao-nam', hd=[dung([2 + i * 0.8, -1], -30)]) for i in range(3)}), may=[dict(t=0, vi=[1.5, 1.6, 4], nhin=[0.8, 1.2, 0], fov=48)], hk=MO))
+S.append(dict(ma='s49a', dai=2.0, boicanh='chinh-vien', gio='sang', bc={}, nv=dict(v=dict(ma='vuong-lam-20t-ao-do', hd=[dung([0, 0], 20)]), **{f'd{i}': dict(ma='de-tu-huyen-dao-nam', hd=[dung([2 + i * 0.8, -1], -30)]) for i in range(3)}), may=[dict(t=0, vi=[1.5, 1.6, 4], nhin=[0.8, 1.2, 0], fov=48)], hk=MO))
 S.append(dict(ma='s49b', dai=2.0, boicanh='nha-vuong', gio='sang', bc={}, nv=dict(c=dict(ma='cha-gia', hd=[dung([-0.35, 0], 10)], bieucam_co=dict(happy=0.6)), m=dict(ma='me-gia', hd=[dung([0.35, 0], -10)], bieucam_co=dict(happy=0.7))), may=[dict(t=0, vi=[0, 1.5, 2.6], nhin=[0, 1.45, 0], fov=36)], hk=MO, am=dict(nhac='tram')))
 shot('s49c', dai=2.0, **QM, hu=[LB_DAT], nv=BAI(vl=VLd(dung(VL1, 80), tt(VL1, 80, t0=0.3, handR=[0.05, 1.3, 0.18], fingR='om'), bieucam_co=dict(sad=1))), may=[cam(goc=-20, xa=0.7, fov=28)])
 # ĐOẠN H — BAY TỚI (trái → phải)

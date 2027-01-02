@@ -165,6 +165,9 @@ Hệ thống mới: công thức `shot/tran_dau.py` (6 pha biến nhịp, tự k
 2. **Đạt → RENDER LẠI CÁC TRẬN** (phim-3d viết lại khối đánh bằng `tran_dau`, rồi Mac render nháp → nét), theo số shot đánh hiện có: **T39 (39 shot), T35 (30), T37 (30), T42 (17), T38 (16), T46 (12), T24 (11), T29 (9), T03, T06, T34, T47 (6–7), T02, T13, T20, T25, T28 (5)**, rồi T04, T05, T08, T11, T15, T17, T18, T22, T26, T27, T40 (3–4) và các tập 1–2 shot (T01, T07, T09, T10, T12, T14, T19, T21, T30, T32, T36, T44, T48, T50). Gộp vào đợt render lại v2 cùng kiến trúc/ cầm nắm.
 
 
+## T55 — bối cảnh 3 chớp hồi ức (phim-kien-truc 02/01/2027)
+s37a (Dạ Tự Tại) đại điện Hằng Nhạc → `hang-thi-am` kieu `sau` (hang Dạ Tự Tại); s46a (Liễu Mi), s49a (VL + đệ tử Huyền Đạo Tông) quảng trường làng → `chinh-vien` (Huyền Đạo Tông sang Hằng Nhạc, như T20–22). Đã sửa `shot/tap-55/_viet.py` + JSON; T55 chưa vào hàng render. Ảnh: `xuat/anh-thu/KT-T55-hoi-uc-boi-canh.jpg`.
+
 ## K1 ĐẠT khung thử — vách hang Thi Âm (phim-kien-truc 02/01/2027) — áp tập kế tiếp
 Tu luyện thất (`hang-thi-am` kieu `bang`): vách có gờ/ vệt đá thật, lỗ khí bớt một nửa (hết "chấm bi"). Theo cuốn chiếu không đề xuất render lại tập cũ; tập nào dùng tu luyện thất (T49–51, T54+) dựng lại sẽ tự có. Ảnh: `xuat/anh-thu/KT-K1-vach-hang-T50-T51.jpg`.
 

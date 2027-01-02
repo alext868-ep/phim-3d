@@ -1,9 +1,11 @@
 {
  "ma": "s37a",
  "dai": 1.4,
- "boicanh": "dai-dien",
+ "boicanh": "hang-thi-am",
  "gio": "dem",
- "bc": {},
+ "bc": {
+  "kieu": "sau"
+ },
  "nv": {
   "d": {
    "ma": "da-tu-tai",
