@@ -734,7 +734,7 @@ export const BOICANH = {
     const m = M(); const s = k.scene;
     biaRung(s, 0, 360, 46, 30, 51, [0, 0]);
     mesh(new THREE.PlaneGeometry(160, 160), m.dat, s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
-    mesh(new THREE.PlaneGeometry(60, 2.4), m.da, s, [4, 0.01, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
+    { const t = KT.texLat('#c4bcaa', 1).clone(); t.needsUpdate = true; t.repeat.set(20, 0.8); mesh(new THREE.PlaneGeometry(60, 2.4), new THREE.MeshStandardMaterial({ color: 0xa8a090, map: t, roughness: 0.95 }), s, [4, 0.01, 0], { rot: [-Math.PI / 2, 0, 0], cast: false }).receiveShadow = true; for (const z of [-1.27, 1.27]) box(s, 60, 0.08, 0.16, KT.mT(0x8a8478, 'da'), [4, 0.04, z], { outline: false, cast: false }); } // lối đá phiến lát thật + viền đá bó vỉa (trước: dải vân canvas)
     KT.phong(s, { vi: [-6, 0, -4.2], w: 6, d: 4, h: 2.8, mo: true, cuaSo: [-2, 2], ngoi: 'xam', cu: 0.25, nen: 0.2 }); KT.bienHieu(s, '雜務處', [-6, 2.75, -2.1], { w: 1.7, h: 0.55 });
     if (o.chum !== false) for (let i = 0; i < 10; i++) { const x = -8.2 + i * 0.75; mesh(new THREE.CylinderGeometry(0.32, 0.26, 0.75, 14), toon(0x6a4a34), s, [x, 0.375, -1.7], { outline: true }); } // o.chum=false: dọn dãy chum trước hiên Tạp Vụ Xứ (cảnh VL ngồi ghế trên hiên)
     if (o.don_ganh) { box(s, 1.6, 0.05, 0.05, m.goSang, [-0.2, 0.75, -1.6], { rot: [0, 0, -0.45] }); for (const x of [-0.7, 0.3]) mesh(new THREE.CylinderGeometry(0.16, 0.14, 0.3, 12), m.go, s, [x, 0.15, -1.5], { outline: 0.008 }); }
