@@ -40,14 +40,14 @@ import { raiDat, nenRai } from './engine/moitruong.js';
 import { capNhatCam } from './engine/camnam.js';
 import { moRongDau, danDoanBay, tachNga } from './engine/congthuc.js';
 import { bangThoiGian, mauKhung, nangTran, chenMayDanh, laDanhThat } from './engine/trandau.js';
-import { apAn, chongCuongThi, theoDoiGiu, kiemCuongThi, anQuyetFx } from './engine/anquyet.js';
+import { apAn, chongCuongThi, theoDoiGiu, kiemCuongThi, anQuyetFx, tuAnQuyet } from './engine/anquyet.js';
 import { kiemDienXuat } from './engine/dienxuat.js'; // diễn xuất tự động + kiểm đứng đơ/ trượt chân/ mắt (phim-dien-xuat)
 
 const P = new URLSearchParams(location.search);
 const W = +(P.get('w') || 1920), H = +(P.get('h') || 1080), FPS = +(P.get('fps') || 24);
 const shotUrl = '/' + P.get('shot');
 const S = await (await fetch(shotUrl)).json();
-danDoanBay(S); tachNga(S); moRongDau(S); // đoàn bay tự dàn đội hình (B14), người ngã không chồng nhau (B10); công thức đấu pháp 4 nhịp: S.dau → tư thế + hiệu ứng + khung va chạm (backlog B5)
+danDoanBay(S); tachNga(S); moRongDau(S); tuAnQuyet(S); // đoàn bay tự dàn đội hình (B14), người ngã không chồng nhau (B10); công thức đấu pháp 4 nhịp: S.dau → tư thế + hiệu ứng + khung va chạm (backlog B5)
 const tapDir = shotUrl.replace(/\/[^/]+$/, '');
 let G = {}; try { const r = await fetch(tapDir + '/giong.json'); if (r.ok) G = (await r.json())[S.ma] || {}; } catch { }
 let DP = null; try { const r = await fetch(tapDir + '/dung.json'); if (r.ok) DP = await r.json(); } catch { } // kế hoạch dựng của tập (dungphim.mjs, tap.json "dung_v2")

@@ -33,6 +33,12 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## CẢNH ĐÁNH LƯỢT 10 (phim-canh-danh 03/01/2027) — theo review v20
+- Review v20: mẫu ấn quyết **đạt mốc 4 tay kết ấn** → "nên thành mặc định mọi cảnh tu luyện/ ra chiêu"; mẫu cảnh đánh lượt 7 mặt 11 = 3 gần 4 (2 lỗi còn lại — tay áo che khung 13,5–14,5 s, dang tay 11 s — đã sửa ở lượt 9, chờ Mac render lại).
+- **Tầng chung mới**: tự gán ấn quyết cho shot cũ (`tuAnQuyet`, anquyet.js): toạ thiền không đè tay/ không cầm đồ → **thiền định ấn** (892 chỗ, 37 tập); bão quyền `om-quyen` → chắp tay thi lễ (33 chỗ, 12 tập). Đã thử khung cận toạ thiền: tay chụm trong lòng tự nhiên. RENDER LẠI: gộp đợt render lại v4 (không sửa shot). Tắt: `"tu_an": false`.
+- Tập mới (T51: 17 shot đánh, T52: 14) vẫn viết tay → phim-3d: trận tay đôi dùng `tran_kich_ban` (mẫu `shot/tran-t24/`), cảnh tu luyện/ ra chiêu dùng `quyet` (ENGINE.md mục ẤN QUYẾT). Engine tự nâng phần còn lại.
+- Hàng render Mac (chưa chạy): `tran-t24` → `mau-canh-danh` → `mau-an-quyet`.
+
 ## CẢNH ĐÁNH LƯỢT 9 — tự soát nháp Mac 12:23Z (phim-canh-danh 03/01/2027)
 - `mau-canh-danh-nhap` (lượt 7): **được** — nhịp thưa, đòn khựng có bay lùi + bụi, cận tay kiếm quyết linh khí xanh, nổ không còn trắng xoá. **Còn**: tay ra đòn trông duỗi thẳng ngang vai (mỗi tư thế giữ < 0,6 s nên chống cương thi không bật) · cú phản ứng người xem bị **quần chúng đứng chen che kín khung** (áo cam/ hồng, ~22–24 s).
 - `mau-an-quyet-nhap`: **được** — liên hoa ấn ngón xoè, kiếm quyết có vòng xung sáng, tụ linh khối cầu sáng, kiếm chỉ ngự kiếm. **Còn**: đứng dậy từ toạ thiền lơ lửng rồi bật thẳng.

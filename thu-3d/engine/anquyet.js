@@ -149,3 +149,16 @@ export function anQuyetFx(k, ctx, S) {
     }
   });
 }
+
+// ---------- TỰ GÁN ẤN QUYẾT cho shot cũ (phim-canh-danh lượt 10; review v20: "mẫu ấn quyết nên thành mặc định mọi cảnh tu luyện/ ra chiêu") ----------
+// Nhân vật không có `quyet`: hd 'toa-thien' không đè tay (p.handR/ handL) và không cầm đồ → 'dinh-an' (thiền định ấn); tay 'om-quyen' → 'chap-le'; tay 'ket-an' → 'ket-an';
+// tay 'ket-an-1' → 'kiem-chi'. Tắt cả shot: "tu_an": false; một nhân vật: "tu_an": false.
+const TU_AN = h => h.hd === 'toa-thien' && !(h.p?.handR || h.p?.handL) ? 'dinh-an' : ({ 'om-quyen': 'chap-le', 'ket-an': 'ket-an', 'ket-an-1': 'kiem-chi' })[h.tay] || null;
+export function tuAnQuyet(S) {
+  if (S.tu_an === false) return 0; let n = 0;
+  for (const d of Object.values(S.nv || {})) { if (d.quyet || d.tu_an === false || d.nen || !Array.isArray(d.hd)) continue;
+    const camTay = (d.cam || []).some(c => /Hand$/.test(c[1] || '')); const L = []; let cu = null;
+    for (const h of d.hd) { let a = TU_AN(h); if (a === 'dinh-an' && camTay) a = null; if (a !== cu) { L.push([h.t0 ?? 0, a, { chuyen: h.tron ?? 0.35 }]); cu = a; } }
+    if (L.some(x => x[1])) { d.quyet = L; n++; } }
+  return n;
+}
