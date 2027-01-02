@@ -66,7 +66,7 @@ export function nuiXa(k, o = {}) {
       const gr = c.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#' + c0.clone().offsetHSL(0, 0, 0.06).getHexString()); gr.addColorStop(1, '#' + c0.clone().lerp(fogC, 0.5).getHexString());
       c.fillStyle = gr; c.beginPath(); c.moveTo(0, h); for (const [x, yy] of pts) c.lineTo(x, yy); c.lineTo(w, h); c.closePath(); c.fill();
       // vệt sườn núi
-      c.strokeStyle = 'rgba(255,255,255,0.06)'; c.lineWidth = 3; for (let q = 0; q < 60; q++) { const x = r() * w; c.beginPath(); c.moveTo(x, h * 0.4 + r() * h * 0.3); c.lineTo(x + 30 + r() * 40, h); c.stroke(); }
+      c.globalCompositeOperation = 'source-atop'; /* chỉ vẽ trong thân núi, không quệt vệt chéo lên trời */ c.strokeStyle = 'rgba(255,255,255,0.022)'; c.lineWidth = 7; for (let q = 0; q < 60; q++) { const x = r() * w; c.beginPath(); c.moveTo(x, h * 0.4 + r() * h * 0.3); c.lineTo(x + (q % 2 ? 1 : -1) * (30 + r() * 60), h); c.stroke(); }
     });
     tex.wrapS = THREE.RepeatWrapping; tex.repeat.set(1, 1);
     const m = new THREE.Mesh(new THREE.CylinderGeometry(R, R, Hh, 64, 1, true), new THREE.MeshBasicMaterial({ map: tex, transparent: true, side: THREE.BackSide, fog: false, depthWrite: false }));

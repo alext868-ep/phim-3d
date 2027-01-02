@@ -5,7 +5,7 @@
  "bc": {
   "r": 22,
   "sau": 6,
-  "han": 1.0
+  "han": 0.45
  },
  "nv": {
   "vl": {
@@ -14,7 +14,7 @@
     {
      "hd": "dung",
      "vi": [
-      -23.5,
+      -23.6,
       0
      ],
      "huong": 90,
@@ -35,31 +35,20 @@
      }
     ]
    ],
-   "khong_chop": true,
+   "khong_chop": false,
    "bieucam_co": {
-    "surprised": 0.4,
-    "angry": 0.3
-   },
-   "nhin": [
-    [
-     0,
-     [
-      -10,
-      -6,
-      0
-     ]
-    ]
-   ]
+    "surprised": 0.2,
+    "sad": 0.1
+   }
   }
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "vl",
     "bo": "dau",
-    "goc": -40,
-    "xa": 0.75,
+    "goc": -25,
+    "xa": 1.05,
     "cao": 0
    },
    "nhin": {
@@ -67,15 +56,62 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 28
+   "fov": 30,
+   "t": 0,
+   "den": {
+    "vi": {
+     "nv": "vl",
+     "bo": "dau",
+     "goc": -25,
+     "xa": 0.987,
+     "cao": 0
+    },
+    "nhin": {
+     "nv": "vl",
+     "bo": "dau",
+     "lech": [
+      0,
+      -0.06,
+      0
+     ]
+    },
+    "fov": 30
+   }
+  },
+  {
+   "vi": [
+    -25.4,
+    1.9,
+    -1.1
+   ],
+   "nhin": [
+    -12,
+    -5.0,
+    1.5
+   ],
+   "fov": 50,
+   "den": {
+    "vi": [
+     -25.1,
+     1.9,
+     -0.95
+    ],
+    "nhin": [
+     -12,
+     -5.0,
+     1.5
+    ],
+    "fov": 50
+   },
+   "t": 3.2
   }
  ],
  "hk": {
-  "loc": "brightness(1.2) saturate(0.8) hue-rotate(-12deg)"
+  "loc": "saturate(0.95) brightness(1.3)"
  },
  "thoai": [
   {
@@ -86,5 +122,8 @@
    "nv": "vl"
   }
  ],
- "ma": "s39"
+ "ma": "s39",
+ "hu": [],
+ "cham": null,
+ "cuu_khung": false
 }

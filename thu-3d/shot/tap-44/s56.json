@@ -5,7 +5,7 @@
  "bc": {
   "r": 22,
   "sau": 6,
-  "han": 1.0,
+  "han": 0.45,
   "khi": [
    [
     0,
@@ -38,22 +38,35 @@
  "nv": {},
  "may": [
   {
-   "t": 0,
    "vi": [
-    0,
-    90,
-    80
+    8,
+    34,
+    52
    ],
    "nhin": [
-    -14,
-    0,
+    -8,
+    -2,
     0
    ],
-   "fov": 60
+   "fov": 54,
+   "den": {
+    "vi": [
+     14,
+     58,
+     78
+    ],
+    "nhin": [
+     -8,
+     -2,
+     0
+    ],
+    "fov": 54
+   },
+   "t": 0
   }
  ],
  "hk": {
-  "loc": "brightness(1.2) saturate(0.8) hue-rotate(-12deg)"
+  "loc": "saturate(0.95) brightness(1.3)"
  },
  "chu": [
   {
@@ -74,5 +87,7 @@
   ],
   "nhac": "tram"
  },
- "ma": "s56"
+ "ma": "s56",
+ "cham": null,
+ "cuu_khung": false
 }

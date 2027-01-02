@@ -147,3 +147,8 @@ s43: đèn quá mạnh ở mặt → đã hạ đèn còn 32%
 s43: đèn quá mạnh ở mặt → đã hạ đèn còn 33%
 s44: đèn quá mạnh ở mặt → đã hạ đèn còn 32%
 s44: đèn quá mạnh ở mặt → đã hạ đèn còn 33%
+s36: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s21: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s37: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s42: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s40: đèn quá mạnh ở mặt → đã hạ đèn còn 15%

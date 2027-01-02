@@ -5,7 +5,7 @@
  "bc": {
   "r": 22,
   "sau": 6,
-  "han": 0.1
+  "han": 0.12
  },
  "dienanh": {
   "preset": "may-xam"
@@ -14,16 +14,6 @@
   "vl": {
    "ma": "vuong-lam-27t-truc-co",
    "hd": [
-    {
-     "hd": "dung",
-     "vi": [
-      -14,
-      0
-     ],
-     "huong": 90,
-     "tay": "buong",
-     "cao": -6
-    },
     {
      "hd": "tu-the",
      "vi": [
@@ -37,9 +27,18 @@
        0,
        0
       ],
-      "cao": -6
+      "handR": [
+       -0.2,
+       0.84,
+       0.02
+      ],
+      "handL": [
+       0.2,
+       0.84,
+       0.02
+      ]
      },
-     "t0": 0.1
+     "cao": -6.0
     },
     {
      "hd": "ngoi-xom",
@@ -48,8 +47,8 @@
       0
      ],
      "huong": 90,
-     "cao": -6,
-     "t0": 2.0
+     "cao": -6.0,
+     "t0": 2.1
     }
    ],
    "cam": [
@@ -66,29 +65,103 @@
      }
     ]
    ],
-   "khong_chop": true
+   "khong_chop": false
   }
  },
  "may": [
   {
-   "t": 0,
+   "vi": [
+    -12.5,
+    -5.55,
+    -0.9
+   ],
+   "nhin": [
+    -14.0,
+    -4.65,
+    0.0
+   ],
+   "fov": 44,
+   "t": 0
+  },
+  {
+   "vi": [
+    -12.0,
+    -5.25,
+    1.7
+   ],
+   "nhin": [
+    -13.8,
+    -5.4,
+    0.0
+   ],
+   "fov": 42,
+   "den": {
+    "vi": [
+     -12.15,
+     -5.28,
+     1.55
+    ],
+    "nhin": [
+     -13.8,
+     -5.4,
+     0.0
+    ],
+    "fov": 42
+   },
+   "t": 2.1
+  },
+  {
+   "vi": [
+    -14.9,
+    -4.5,
+    -0.75
+   ],
+   "nhin": [
+    -12.7,
+    -5.95,
+    0.1
+   ],
+   "fov": 46,
+   "t": 5.4
+  },
+  {
    "vi": {
     "nv": "vl",
-    "bo": "nguc",
-    "goc": -30,
-    "xa": 1.6,
+    "bo": "dau",
+    "goc": -24,
+    "xa": 1.05,
     "cao": 0
    },
    "nhin": {
     "nv": "vl",
-    "bo": "nguc",
+    "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 34
+   "fov": 30,
+   "t": 8.2,
+   "den": {
+    "vi": {
+     "nv": "vl",
+     "bo": "dau",
+     "goc": -24,
+     "xa": 0.987,
+     "cao": 0
+    },
+    "nhin": {
+     "nv": "vl",
+     "bo": "dau",
+     "lech": [
+      0,
+      -0.06,
+      0
+     ]
+    },
+    "fov": 30
+   }
   }
  ],
  "thoai": [
@@ -104,5 +177,11 @@
    "text": "Không biết hang sâu bao nhiêu — nhưng rõ ràng nước mưa đã chảy hết vào đó. Cậu càng chắc phán đoán của mình."
   }
  ],
- "ma": "s45"
+ "ma": "s45",
+ "hk": {
+  "loc": "brightness(1.02) saturate(0.95) contrast(1.05)"
+ },
+ "hu": [],
+ "cham": null,
+ "cuu_khung": false
 }

@@ -7,5 +7,6 @@ def luot(S):
         for a, b in zip(M, M[1:]):
             if 'den' in a or 'kieu' in a or 'kieu' in b or 'vi' not in b or b['t'] - a.get('t', 0) <= 0.3: continue
             if type(a['vi']) != type(b['vi']): continue
+            if isinstance(a['vi'], dict) and a['vi'].get('nv') != b['vi'].get('nv'): continue  # hai người khác nhau: cắt, không bay máy từ người này sang người kia
             a['den'] = {k: b[k] for k in ('vi', 'nhin', 'fov') if k in b}
             if isinstance(a['vi'], list) and sum((p - q) ** 2 for p, q in zip(a['vi'], b['vi'])) > 0.6: a['tuyen'] = True
