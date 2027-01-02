@@ -142,12 +142,15 @@ export function datMay(cam, list, t, ctx, dai) {
     // cận mặt viết tay bằng ống rộng đặt sát mặt → méo phình (mũi, trán to): lùi máy + thu góc, giữ nguyên cỡ khung (như ống 50–85 mm từ xa)
     if (c.ong_tu_dong !== false && ctx.ongTuDong !== false && !c.den && !c.duong) { const D = p.clone().sub(n); const dd = D.length(); const fMuc = dd < 0.8 ? 16 : 20;
       if (dd < 1.35 && f > fMuc + 3) { const k2 = Math.tan(deg(f) / 2) / Math.tan(deg(fMuc) / 2); p = n.clone().addScaledVector(D.normalize(), dd * k2); f = fMuc; } }
+    // máy thở (lượt 30): mốc đứng yên > 3,5 s → đẩy máy cực chậm về chủ thể (≤ 6% khoảng cách, nhịp mềm) — cận thoại dài không thành ảnh tĩnh
+    if (!c.den && !c.duong && c.tho !== false && ctx.mayTho !== false && (t1 - t0) > 3.5) { const D = n.clone().sub(p); p = p.clone().addScaledVector(D, (c.tho ?? 0.06) * sm(x)); }
     cam.fov = f; cam.position.copy(p); cam.lookAt(n);
     if (c.dof) { const nvF = ctx.nv[c.dof.nv]; const tieu = nvF ? nvF.diem('dau').distanceTo(p) : (c.dof.tieu ?? n.distanceTo(p)); cam.userData.dof = { tieu, mo: c.dof.mo ?? 1 }; }
     if (c.khung !== 'giua' && c.khung !== false && ctx.khungTuDong !== false) khungTuDong(cam, c, ctx);
   }
-  if (c.tay) { // rung tay máy: nhiều tần số, rất nhỏ (giống máy vác vai)
-    const a = c.tay; const s = (f, k) => Math.sin(t * f + k) * 0.6 + Math.sin(t * f * 2.3 + k * 1.7) * 0.3 + Math.sin(t * f * 5.1 + k * 0.3) * 0.1;
+  const tayM = c.tay ?? (!c.kieu && !c.den && !c.duong && (t1 - t0) > 3.5 && ctx.mayTho !== false ? 0.12 : 0); // tay máy rất nhẹ cho mốc tay đứng yên lâu
+  if (tayM) { // rung tay máy: nhiều tần số, rất nhỏ (giống máy vác vai)
+    const a = tayM; const s = (f, k) => Math.sin(t * f + k) * 0.6 + Math.sin(t * f * 2.3 + k * 1.7) * 0.3 + Math.sin(t * f * 5.1 + k * 0.3) * 0.1;
     cam.rotateY(s(0.9, 1) * 0.004 * a); cam.rotateX(s(1.1, 2) * 0.003 * a); cam.rotateZ(s(0.7, 3) * 0.002 * a);
   }
   if (c.nghieng) cam.rotateZ(deg(c.nghieng));

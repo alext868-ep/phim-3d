@@ -101,6 +101,7 @@ Tham số chung: `nv`, `doi`, `ong` (mm), `co` (toan/trung/can/dac-ta), `goc` (�
 `"may": {"tu_dong": "doi-thoai", "nv": ["vl", "th"], "mo": "hai-nguoi" | "toan-canh" | "can", "ong": 60, "ben": 1, "tien_canh": "la"}`
 → cú mở thiết lập; mỗi câu cắt sang OTS người nói qua vai người nghe (câu thứ 3, 6… là cận người nói); câu > 3,2 s cắt giữa sang cận phản ứng người nghe; cuối là phản ứng. Cùng trục 180°. Cảnh đặc biệt (hành động, cảm xúc đinh) vẫn viết tay.
 **Chống méo cận mặt** (lượt 23): mốc viết tay nhìn điểm cách máy < 1,35 m bằng góc rộng (fov > 23) → máy tự lùi + thu góc về fov 20 (~57 mm; < 0,8 m: fov 16), cỡ khung giữ nguyên → mặt hết phình méo, nền dồn nhoè như ống tele. Bỏ qua mốc có `den`/`duong`. Tắt một mốc `"ong_tu_dong": false`, cả shot `"ong_tu_dong": false`.
+**Máy thở** (lượt 30): mốc viết tay đứng yên > 3,5 s → máy đẩy cực chậm về điểm nhìn (6% khoảng cách, nhịp mềm) + rung tay máy rất nhẹ (0,12) → cận thoại dài không thành ảnh tĩnh. Chỉnh một mốc `"tho": 0.1` / tắt `"tho": false`, `"tay": 0`; cả shot `"may_tho": false`. Mốc có `den`/`duong`/`kieu` giữ nguyên.
 **Cứu khung** (lượt 10): mỗi khung, nếu vật đặc (tường, cột, nhà, đá) chắn giữa máy và chủ thể → máy tự tiến tới trước vật chắn (không gần hơn 0,6 m); nếu đầu chủ thể bị cắt mép trên (ngực còn trong khung) → ngóc máy lên. In `KIEM … máy mốc N bị vật chắn/ cắt đầu` để sửa gốc trong shot. Tắt: cả shot `"cuu_khung": false`, một mốc `"cuu": false`. Tiền cảnh `tien_canh`, hiệu ứng trong suốt không tính là vật chắn.
 **Tự đóng khung mốc viết tay** (lượt 9): mốc máy kiểu cũ (vi/nhin) có đúng một nhân vật chính gần tâm, cận/ trung (≤ 4,2 m) → engine xoay máy (không dời) đặt chủ thể theo 1/3 chừa khoảng nhìn, mắt ở 1/3 trên, xoá phông nhẹ. Giữ nguyên khi có ≥ 2 người giữa khung, toàn cảnh, hoặc người viết đã để lệch. Tắt một mốc: `"khung": "giua"` (hoặc `false`); cả shot: `"khung_tu_dong": false`.
 Mốc kiểu cũ (`vi`/`nhin`/`fov`) vẫn chạy; thêm được `ong`, `dof`, `tay`, `em`, `tien_canh`.
@@ -129,7 +130,7 @@ Màu: `lam` `tim` `vang` `do` `luc` `trang` `bac` `lua` `den` hoặc [r,g,b].
 - `mong-canh` (lượt 24): mặt nước soi không ghi độ sâu → quầng/ hiệu ứng lớn hạ qua mặt nước không bị cắt vạch ngang.
 - Trời: mây tích fbm trên vòm (sáng theo hướng nắng, đáy xám xanh; đêm mờ tối) thay dải mây sin.
 
-- **Bụi lơ lửng trong nhà** (lượt 28): trong-nha/ đại điện/ hang/ kho/ phòng tự có ~140 hạt bụi li ti trôi chậm, lấp lánh ấm, neo lưới thế giới (không trượt theo máy). Chỉnh `"bui_bay": {"n": 200, "mau": [r,g,b]}`, tắt `false`; bật ngoài trời: `"bui_bay": {}`.
+- **Bụi lơ lửng trong nhà** (lượt 28): trong-nha/ đại điện/ hang/ kho/ phòng tự có ~100 hạt bụi li ti (đêm 60, mờ hơn) trôi chậm, lấp lánh ấm, neo lưới thế giới (không trượt theo máy). Chỉnh `"bui_bay": {"n": 200, "mau": [r,g,b]}`, tắt `false`; bật ngoài trời: `"bui_bay": {}`.
 - **Rải chi tiết mặt đất** (lượt 12, `engine/moitruong.js`): cảnh ngoài trời (hnp-khu, chinh-vien, vườn thuốc, làng, bãi khảo hạch, chợ, đường núi…) tự rải đám cỏ lún phún, sỏi, lá khô, mảng đất loang quanh nhân vật (bán kính 14 m); chỉ trên mặt đất trống (tránh lối đá, đồ vật, chân người). Chỉnh `"rai_dat": {"r": 14, "co": 1, "soi": 1, "la": 1, "loang": 1, "mau_co": [r,g,b], "tam": [x,z]}`; tắt `"rai_dat": false`; bật cho bối cảnh khác: `"rai_dat": {}`.
 
 ### Shot mẫu chuẩn — `shot/mau-chuan/` (MỐC CHẤT LƯỢNG MỚI)

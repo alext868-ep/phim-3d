@@ -139,7 +139,7 @@ await Promise.all(Object.entries(defs).map(async ([id, d]) => {
   if (d.toi) nv.vrm.scene.traverse(m => { if (m.isMesh) { const ms = Array.isArray(m.material) ? m.material : [m.material]; ms.forEach(x => { x.color?.multiplyScalar(d.toi); x.shadeColorFactor?.multiplyScalar(d.toi); }); } });
   for (const c of d.cam || []) camDo(k, nv, c[0], c[1] || 'rightHand', c[2] || {});
 }));
-const ctx = { nv: NV, camera: k.camera, seed: (S.ma || 'x').length }; k._ctx = ctx; ctx.defs = defs; ctx.khungTuDong = S.khung_tu_dong; ctx.ongTuDong = S.ong_tu_dong;
+const ctx = { nv: NV, camera: k.camera, seed: (S.ma || 'x').length }; k._ctx = ctx; ctx.defs = defs; ctx.khungTuDong = S.khung_tu_dong; ctx.ongTuDong = S.ong_tu_dong; ctx.mayTho = S.may_tho;
 // ---- quần chúng VRM: chọn ít chỗ trong khung hình (ít mà thật), nhuộm áo khác nhau, nhịp sống nhẹ ----
 {
   const chinh = Object.values(defs).map(d => { const a = (d.hd || [])[0] || {}; const v = a.vi || a.tu; if (a.ghe) return [a.ghe[0], a.ghe[2]]; return v ? [v[0], v.length > 2 && a.hd !== 'dung' ? v[2] : v[1]] : null; }).filter(Boolean);
@@ -167,11 +167,11 @@ const BU = kiemTra.bu(KT, defs, S);  // {id: {dy, dx, dz}} + console.warn('KIEM 
 // ---- gió: gió nền ngoài trời (có cơn) + gió giật theo hiệu ứng (nổ, sóng khí, lốc, kiếm quang đáp xuống) → vạt áo/ tóc bay
 const GIO_NHA = /trong-nha|trong-xe|hang|dai-dien|lo-ren/.test(S.boicanh || '');
 // bụi lơ lửng trong không gian kín (phim-my-thuat lượt 28): hạt li ti trôi chậm quanh tầm nhìn, lấp lánh ấm → không khí sống (tiêu chí 7)
-if (S.bui_bay !== false && (S.bui_bay || /trong-nha|trong-xe|hang|dai-dien|lo-ren|dan-phong|phong|kho-/.test(S.boicanh || ''))) { const nB = (S.bui_bay && S.bui_bay.n) || 140, mauB = (S.bui_bay && S.bui_bay.mau) || [1, 0.88, 0.7];
+if (S.bui_bay !== false && (S.bui_bay || /trong-nha|trong-xe|hang|dai-dien|lo-ren|dan-phong|phong|kho-/.test(S.boicanh || ''))) { const nB = (S.bui_bay && S.bui_bay.n) || (/dem/.test(k.gio) ? 60 : 100), mauB = (S.bui_bay && S.bui_bay.mau) || [1, 0.88, 0.7];
   k.capNhat.push(t => { const c = k.camera, f = V(0, 0, -1).applyQuaternion(c.quaternion); const C = c.position.clone().addScaledVector(f, 2.2);
     for (let i = 0; i < nB; i++) { const bx = (hash(i, 61) - 0.5) * 4, by = (hash(i, 62) - 0.5) * 2.4, bz = (hash(i, 63) - 0.5) * 3.2; // ô 4×2,4×3,2 m trước máy, toạ độ thế giới cố định theo ô lưới → không trượt theo máy
       const gx = Math.floor((C.x - bx) / 4) * 4 + bx + 2 + Math.sin(t * 0.13 + i) * 0.15, gy = Math.floor((C.y - by) / 2.4) * 2.4 + by + 1.2 + ((t * 0.02 * (0.5 + hash(i, 64))) % 0.6), gz = Math.floor((C.z - bz) / 3.2) * 3.2 + bz + 1.6 + Math.cos(t * 0.11 + i * 1.7) * 0.15;
-      const a = 0.45 + 0.4 * Math.sin(t * (0.8 + hash(i, 65) * 1.5) + i); k.FX.emit(V(gx, gy, gz), 0.016 + 0.018 * hash(i, 66), mauB, a); } }); }
+      const a = (/dem/.test(k.gio) ? 0.5 : 1) * (0.3 + 0.3 * Math.sin(t * (0.8 + hash(i, 65) * 1.5) + i)); k.FX.emit(V(gx, gy, gz), 0.016 + 0.018 * hash(i, 66), mauB, a); } }); }
 const gioTai = (pos, t) => { const w = GIO_NHA ? V(0, 0, 0) : V(-0.35, 0, 0.22).multiplyScalar((S.gio_nen ?? 1) * (0.55 + 0.35 * Math.sin(t * 1.1 + pos.x) + 0.2 * Math.sin(t * 2.9 + pos.z)));
   for (const h of S.hu || []) {
     let c = null, t0 = h.tu ?? 0, m = 0, xoay = false;

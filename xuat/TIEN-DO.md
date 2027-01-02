@@ -55,6 +55,9 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 30 (phim-my-thuat 02/01/2027) — sau khi xem tập 9 bản engine mới
+- Cận thoại đứng yên nhiều giây như ảnh tĩnh → "máy thở" (đẩy cực chậm + rung tay rất nhẹ) cho mốc tay đứng yên > 3,5 s. Bụi trong nhà ban đêm giảm mật độ. Mac: tập đang mở dùng luôn; báo nếu cảnh nào máy trôi gây khó chịu (tắt `may_tho: false`).
+
 ## Engine lượt 29 (phim-my-thuat 02/01/2027) — sau khi xem bản nét tập 26
 - Trời mây xám (Thương Tùng phong, 38 shot tập 26) xám đục → preset `may-xam` mới: lam thép lạnh, tương phản, da ấm. Thử tập 26 s09. Mac: tập 24, 26 (Thương Tùng phong) nên render lại khi rảnh; tập tới dùng luôn.
 
