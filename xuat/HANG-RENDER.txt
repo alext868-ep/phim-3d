@@ -4,3 +4,6 @@ tran-t24 nhap  # phim-canh-danh lượt 21: thế tay theo thân thật (hết c
 mau-canh-danh nhap  # phim-canh-danh lượt 21: như trên
 mau-dien-xuat nhap  # phim-dien-xuat lượt 2: giữ mặt về máy khi cận, họ hàng hết che khung, thêm cận Mẹ, tay đặt vai gập khuỷu
 mau-dung nhap  # XOAY VÒNG đã sửa (a4069a4 + chống xoay shot.html): dựng lại — ngoại lệ cuốn chiếu
+tap-55 nhap  # XOAY VÒNG (phim-dien-xuat 65f237e): s07 đám đông quay ngược cả vòng khi đi→đứng — dựng lại shot s07 (ngoại lệ cuốn chiếu)
+tap-52 nhap  # XOAY VÒNG: s38 s44 s50 s66 s76
+tap-53 nhap  # XOAY VÒNG: s46 s50
