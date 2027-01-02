@@ -1,0 +1,36 @@
+# Kinh nghiệm từ Tập 55 (nháp 15:23Z) → áp cho TẬP KẾ TIẾP (T56 trở đi)
+*phim-review, 02/01/2027 ~22:50 — cuốn chiếu, thang v2 (15 mặt + mặt 16). Các mẫu lên cùng đợt (triệu hồi, cảnh đánh, ấn quyết, diễn xuất, dựng) không chấm lượt này.*
+
+**Nguồn:** `tap-55-nhap.mp4` (8'14", khung 10 s toàn bộ). −14.2 LUFS, LRA 6.0, stereo (L−R −21 dB), 138 cắt ≈ **3.6 s/shot**. Độ sáng TB 5 s đầu 118/255.
+
+## Điểm thang v2
+| # | Mặt | Điểm | Ghi chú |
+|---|---|---|---|
+| 1 | Nguyên tác | 4 | "Tập trước" + chú thích "7 lệnh bài — 3 suất"; mạch tranh lệnh bài rõ. |
+| 2 | Nhân vật | 3 | **Nữ đệ tử áo hồng/ trắng như nhân bản một mẫu** (0:40, 2:50). |
+| 3 | Cầm nắm | 3 | Lão giả cầm nón/ pháp bảo (1:30). |
+| 4 | Diễn | 3 | |
+| 5 | Vải/ tóc | 3 | |
+| 6 | Bối cảnh | 3 | Rừng vực ngoại, vòm trận tổ ong (5:30), hồi ức Chính Viện (4:40). |
+| 7 | Ánh sáng | 3 | |
+| 8 | Màu | 3 | |
+| 9 | Máy | 3 | Tay áo tím mờ chiếm nửa trái khung (5:20), cánh tay tiền cảnh (7:10). |
+| 10 | Nhịp | 3 | 3.6 s/shot — nhanh, đổi cỡ đều. |
+| 11 | FX | 3 | **Hoá băng** (2:20–3:00) ý tốt: cột băng, người hoá tượng trắng; nhưng **bùng sáng phủ trắng cả khung ~10 s** (2:10, 2:40). |
+| 12 | Âm | 3 | Stereo. |
+| 13 | Phụ đề | 4 | |
+| 14 | Lỗi | 3 | Khung cháy trắng khi hoá băng; **chưa thấy khung ghi công cuối** (tập kết ở 8:00 cảnh hang) — kiểm. |
+| 15 | Đồ đeo | 3 | Túi trữ vật hông VL (7:00). |
+| 16 | Chất lượng hình | 2 | |
+**TB 15 mặt: 3.13** (T54: 3.13). **K6 đạt** (mở tập sáng).
+
+## Việc của tầng chung đã sửa SAU khi T55 render (sẽ đo ở T56)
+K8 chi sát máy (7a60db6: cẳng tay < 0.45 m → lùi máy), K15 hàn khí ≤ 0.94 (2993c52), giọng VieNeu chạy thật trên Mac (59efd32), K13 bảng kiểm đoạn dẫn (7b050a7).
+
+## SỬA cho tập kế tiếp
+| # | Việc | Chủ | Kiểm |
+|---|---|---|---|
+| **K17** | **Quần chúng cùng phái**: đệ tử một tông môn vẫn khác mặt/ kiểu tóc/ chiều cao (áo giống nhau là đúng đồng phục, mặt thì không) | phim-my-thuat (+ Mac mẫu mặt) | khung đám đông: không 2 mặt giống hệt đứng cạnh |
+| **K18** | **Bùng sáng/ hoá băng**: đỉnh sáng ≤ 0.5 s, sau đó hạ về cảnh đọc được; không phủ trắng khung > 1 s | phim-canh-danh + phim-my-thuat | khung trắng toàn phần ≤ 1 s mỗi lần |
+| K16 | Khung ghi công cuối tập có đúng bộ đọc (VieNeu/ Piper/ edge) | phim-dung-phim + Mac | 5 s cuối có ghi công |
+| K8/ K15 | Xác nhận trên T56 (engine đã sửa) | — | |

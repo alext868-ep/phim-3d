@@ -11,17 +11,19 @@ Chỉ review tập mới nhất vừa render; kết quả ở `xuat/KINH-NGHIEM-
 | K3 | Trời dị tượng chỉ nửa trên, chừa trời thật chân trời | phim-my-thuat | 1/3 dưới thấy trời xanh/ mây | MỚI |
 | K4 | Bia đá quảng trường có vân CC0 + bậc/ lan can (nếu dùng lại) | phim-kien-truc | bia không khối trơn | MỚI · T52: **ĐẠT** — kiến trúc đại trạch/ trấn lên 4 |
 | K5 | Thoại hang đổi cỡ mỗi ~20 s + hành động nhỏ | phim-3d | kiem_nhip không báo > 20 s | MỚI · T52: mau-dien-xuat 10–15 s đứng im khi nói · **XONG engine** (2719586 diễn xuất lượt 3: đổi dáng theo cụm câu, tay nhấn nhịp) — chờ nháp |
-| K6 | Tiêu đề: giữ kiểm độ sáng khung 0–8 s (T33v4 đen, T51 tối; T49 mới đã ổn) | phim-3d + Mac | khung tiêu đề đọc được | ĐANG THEO DÕI · **XONG engine** (3c535ec: móc câu mở tập chỉ lấy cảnh sáng có người) — chờ nháp · T53: **ĐẠT** (thẻ "Tập 53 · Cực cảnh giáng thế" rõ) · T54: **tái phát** — mở tập 0:00 gần đen → kiểm độ sáng sau ghép |
+| K6 | Tiêu đề: giữ kiểm độ sáng khung 0–8 s (T33v4 đen, T51 tối; T49 mới đã ổn) | phim-3d + Mac | khung tiêu đề đọc được | ĐANG THEO DÕI · **XONG engine** (3c535ec: móc câu mở tập chỉ lấy cảnh sáng có người) — chờ nháp · T53: **ĐẠT** (thẻ "Tập 53 · Cực cảnh giáng thế" rõ) · T54: **tái phát** — mở tập 0:00 gần đen → kiểm độ sáng sau ghép · T55: **ĐẠT** (độ sáng TB 5 s đầu 118/255) |
 | K7 | Trận: chấm sáng linh khí + bloom quá dày làm khung trắng đục (tran-t24 13.5–27 s, 51–52 s) → giới hạn hạt quanh tay/ kiếm | phim-canh-danh | khung đỉnh đòn thấy rõ hai người | MỚI (mẫu 12:46Z) · T54 nội thị bớt loá (hạt linh thay vệt sáng, 19dda00); vệt sáng cỡ hạt theo độ dài (b07bd0a) · T54: hạt linh nội thị không loá — tiến bộ |
-| K8 | Trận: tiền cảnh mờ che nửa khung còn (tran-t24 46.5 s, 1:09) → cấm vật/ người < 1 m trước máy trừ khi có cờ cố ý | phim-canh-danh + phim-my-thuat | không khung nào che > 30% | MỚI · T52: còn: sư tử đá mờ tiền cảnh (3:00, 3:50), vai OTS quá to ở mau-dien-xuat (6–9 s) · T54: tay/ vai mờ nửa khung ở cận thiền (3:20, 3:40, 8:30) |
+| K8 | Trận: tiền cảnh mờ che nửa khung còn (tran-t24 46.5 s, 1:09) → cấm vật/ người < 1 m trước máy trừ khi có cờ cố ý | phim-canh-danh + phim-my-thuat | không khung nào che > 30% | MỚI · T52: còn: sư tử đá mờ tiền cảnh (3:00, 3:50), vai OTS quá to ở mau-dien-xuat (6–9 s) · T54: tay/ vai mờ nửa khung ở cận thiền (3:20, 3:40, 8:30) · engine sửa 7a60db6 (chi sát máy → lùi máy) sau T55; T55 còn 5:20, 7:10 |
 | K9 | Trận: tay duỗi thẳng ngang vai nhiều giây (51–57 s) → gập/ xoay cổ tay sau 0.5 s | phim-canh-danh | không tay duỗi thẳng > 1 s | MỚI |
 | K10 | Dựng: thẻ tiêu đề chữ xám mờ trên nền đen (mau-dung 4.5 s) → chữ sáng hơn/ nền mờ | phim-dung-phim | tiêu đề đọc rõ ở 480p | MỚI · dựng v2 lượt 4 (43bc618) mặc định mọi tập; T52 lỗi nhịp 41 → 0 — kiểm thẻ tiêu đề ở nháp T53 |
 | K11 | Chân trời sau tường trấn/ thành có lớp cảnh (mái xa, cây, núi, khói) — T52 2:10, 2:50, 3:40 đồng trống trơn | phim-kien-truc | khung trung/ toàn không thấy nền trơn sau tường | MỚI (T52) · **XONG engine** (2c9fa4d KT.phoXa: mái xa, lầu, tháp, cây, khói bếp) — chờ nháp T53+ để chấm |
 | K12 | Tóc bị gió không quất qua mặt ở cận/ trung — T52 4:50 | phim-my-thuat | cận có gió: mắt luôn thấy | MỚI (T52) |
 | K13 | **Minh hoạ lời dẫn/ giảng lịch sử** không dùng khoảng không đen + bokeh (T53 0:20–2:10, 7:30–10:30 → mặt 6/7/8 = 2): tranh cuộn/ bản đồ, cảnh thật có sáng, chữ số liệu; mỗi cụm ≤ 20 s cùng kiểu | phim-3d + phim-dung-phim | đoạn dẫn > 60 s: ≤ 30% khung gần đen, ≥ 3 kiểu hình | MỚI (T53) — LÊN ĐẦU |
 | K14 | Cảnh tu luyện dài một người: xen cận tay/ hạt/ đan điền, toàn hang, đổi giờ; không quá 3 cận mặt liền cùng cỡ (T54 3:00–5:10) | phim-3d + phim-dung-phim | ≥ 4 cỡ cảnh trong đoạn 2 phút | MỚI (T54) |
-| K15 | Hàn khí/ băng: trần phơi sáng mặt, da nhạt lam không trắng xám (T54 2:20–2:40) | phim-my-thuat | cận hàn khí đọc được mắt/ môi | MỚI (T54) |
-| K16 | Giọng mới vào tập thật + ghi công đúng (T54 cuối vẫn ghi "Microsoft Edge TTS") | phim-am-thanh + Mac | ghi công khớp bộ đọc | MỚI (T54) |
+| K15 | Hàn khí/ băng: trần phơi sáng mặt, da nhạt lam không trắng xám (T54 2:20–2:40) | phim-my-thuat | cận hàn khí đọc được mắt/ môi | MỚI (T54) · engine sửa 2993c52 (≤ 0.94) sau T55 |
+| K16 | Giọng mới vào tập thật + ghi công đúng (T54 cuối vẫn ghi "Microsoft Edge TTS") | phim-am-thanh + Mac | ghi công khớp bộ đọc | MỚI (T54) · T55 không thấy khung ghi công cuối — kiểm |
+| K17 | Quần chúng cùng phái khác mặt/ tóc/ chiều cao (T55 nữ đệ tử áo hồng như nhân bản 0:40, 2:50) | phim-my-thuat + Mac | không 2 mặt giống hệt đứng cạnh | MỚI (T55) |
+| K18 | Bùng sáng/ hoá băng: đỉnh ≤ 0.5 s, không phủ trắng khung > 1 s (T55 2:10–2:40) | phim-canh-danh + phim-my-thuat | khung trắng toàn phần ≤ 1 s | MỚI (T55) |
 
 Luật: mỗi phiên đầu lượt đọc tệp này, nhận mục của mình bằng cách ghi **ĐANG LÀM (tên phiên, ngày)** rồi **XONG (ngày, commit)**. Ưu tiên sửa TẦNG CHUNG (engine/ mẫu/ công thức), không vá lẻ shot.
 Xếp theo: tác động × số tập ảnh hưởng. Mặt theo bảng 14 mặt (`REVIEW-VONG-NN.md`).
@@ -128,3 +130,4 @@ Chủ dự án: "nâng tiêu chuẩn để mọi người vào xem và theo dõi
 - 21:45 (không video mới): K1, K2, K6 xong engine; K7 tiến (T54); âm thanh dọn tiếng ting + nhạc tự sáng tác (c489a47). Tập kế để chấm: T53/ T54 nháp khi Mac ra. Còn mở: K3, K8, K9, K12.
 - 22:15 (cuốn chiếu): T53 nháp 2.87 → `KINH-NGHIEM-TAP-53.md`; K1, K6 đạt trên video; thêm K13 (minh hoạ lời dẫn) lên đầu. Mốc Releases **14:54:21Z**.
 - 22:35 (cuốn chiếu): T54 nháp 3.13 → `KINH-NGHIEM-TAP-54.md`; K6 tái phát, K7 tiến bộ; thêm K14–K16. Mốc Releases **15:10:18Z**.
+- 22:50 (cuốn chiếu): T55 nháp 3.13 → `KINH-NGHIEM-TAP-55.md`; K6 đạt; thêm K17–K18. Mốc Releases **15:29:08Z** (mẫu cùng đợt không chấm).
