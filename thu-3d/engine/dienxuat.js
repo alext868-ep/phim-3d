@@ -284,7 +284,7 @@ const KD = { im: {}, truot: {}, mat: {}, bao: new Set() };
 export function kiemDienXuat(NV, defs, ctx, tt, frame, fps, S) {
   if (S.dien_xuat === false || S.kiem_dien_xuat === false) return;
   const bao = (key, s) => { if (KD.bao.has(key)) return; KD.bao.add(key); const m = 'KIEM ' + (S.ma || '') + ': diễn xuất — ' + s; console.warn(m); (window._kiemDX ||= []).push(m); };
-  const coThoai = (ctx.thoai || []).some(l => tt >= l.at - 0.2 && tt < l.at + (l.dur || 0) + 0.5);
+  const coThoai = (ctx.thoai || []).some(l => !l.nghi && tt >= l.at - 0.2 && tt < l.at + (l.dur || 0) + 0.5); // độc thoại nội tâm không tính (không ai nghe)
   for (const [id, d] of Object.entries(defs)) { const nv = NV[id]; if (!nv || d.nen || d.da || !nv.vrm?.scene?.visible) continue;
     // 1) đứng đơ: lấy mẫu 4 lần/ s, cửa sổ 3 s, đầu xoay < 0,03 rad và hai tay nhích < 2 cm trong lúc có thoại
     if (frame % Math.max(1, Math.round(fps / 4)) === 0) { const q = nv.B('head')?.getWorldQuaternion(new THREE.Quaternion()); const hR = nv.B('rightHand')?.getWorldPosition(V()), hL = nv.B('leftHand')?.getWorldPosition(V());
