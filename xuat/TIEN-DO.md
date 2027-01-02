@@ -18,6 +18,11 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## CẢNH ĐÁNH LƯỢT 7 — TRẬN THẬT ĐẦU TIÊN VIẾT BẰNG CÔNG THỨC (phim-canh-danh 03/01/2027)
+- Tầng chung: `tran_kich_ban` (trận theo nhịp đúng nguyên tác + thoại bình luận đè lên hình + lấp cú dài) — luật `.claude/skills/phim-3d/canh-danh.md` mục 10.
+- **Tập 24 khối đánh viết lại** `shot/tran-t24/` (Triệu Long vs Liễu Phong, 11 nhịp, 81 s, 54 cú, TB 1,5 s, đủ 9 câu thoại + giọng đã tạo). **Mac**: `node dung_tap.mjs tran-t24 --w 854 --h 480` → Releases `tran-t24-nhap.mp4` → phim-review so với T24 cũ (khoảng 1:50–3:20) chấm mặt 11.
+- **Đạt → phim-3d**: thay s26–s43 của `shot/tap-24` bằng `S` của `shot/tran-t24/_viet.py` (import), sửa `_mac.py` (các dòng s43, s45, s46: Triệu Long nằm (-6.0, 0.3) — khối mới đã đáp đúng chỗ này), tạo giọng lại, RENDER LẠI T24. Sau đó viết các trận lớn khác theo cùng cách: **T39, T35, T37, T42, T38, T46, T29** (đã có trong danh sách render lại).
+
 ## CẢNH ĐÁNH LƯỢT 6 (phim-canh-danh, theo review v17: mẫu mặt 11 = 3)
 - Sửa: **tiền cảnh mờ che nửa khung** (engine tự xoay máy khi người khác sát máy lọt khung/ máy trong khối — áp MỌI shot dùng `kieu`), **khoảnh khắc trúng người rõ** (đòn khựng: bay lùi + khựng 8 khung + zoom giật + méo đúng điểm trúng; shot đánh cũ: đòn mạnh nhất có méo + loé), tay ra đòn bớt duỗi thẳng (cộng với chống cương thi lượt 5).
 - **Mac**: render lại nháp `mau-canh-danh` (26,4 s, 23 cú, TB 1,15 s) → phim-review chấm lại mặt 11; xem `kd` (đòn khựng ~0,75–2,1 s) và dòng `KIEM … xoay về góc` trong `kiem/mau-canh-danh.txt`. RENDER LẠI: các tập ở mục 1b/1c/cương thi — engine mới tự áp, không sửa shot.

@@ -86,3 +86,19 @@ Soát nhịp một tập (review mặt 11, số đo trước khi engine tự nâ
 - **Đòn khựng (pha 4) trúng người rõ**: người thắng đánh → người thua BAY lùi 2,2 m (vệt bụi, nứt, đá vụn); khựng 8 khung; cú ngang trục ±88° thấy cả nắm tay lẫn thân → **zoom giật** cận mặt người trúng ngay sau khựng → toàn cảnh thấy bay trên đài; méo không gian đúng điểm trúng + loé + rung khi hết khựng.
 - Tư thế dự phòng ra đòn/ chưởng rút tầm (z 0,56) — duỗi hết chỉ lúc đòn, không thẳng cứng.
 - Shot đánh cũ: đòn mạnh nhất tự có méo không gian tại ngực người nhận + loé nhẹ.
+
+## 10. Kịch bản trận theo nhịp — `tran_kich_ban` (lượt 7) — DÙNG CHO TRẬN TRONG TRUYỆN
+`tran_dau` (6 pha chung) hợp trận cận chiến tự do; trận trong truyện có diễn biến riêng (đấu pháp, phản xạ, ném bùa, bình luận của người xem) → viết **danh sách nhịp** đúng thứ tự nguyên tác, không bịa đòn:
+```python
+from tran_dau import tran_kich_ban
+S += tran_kich_ban('s26', a=dict(id='tl', ma=TL, vi=[-1.6, 0], mau='luc'), b=dict(id='lp', ma=LP, vi=[1.6, 0], mau='lam'), cao=0.6, nen=NEN, xem=XEM, nhip=[
+    dict(loai='dao-dau', dai=3.6),
+    dict(loai='tu-luc', ai='a', quyet='kiem-quyet', hu=[SEN(tu=0.6)], thoai=[dict(vai='gia', nv='cm', text='…')]),
+    dict(loai='ban', ai='a', so_don=4, dap='do'|'trung'|'hut', khong_kiem_khi=True, hu=[SEN(ban=[0.4, 3.4], dich='lp')]),
+    dict(loai='phong', ai='b', quyet='ket-an', lui=1.2, hu=[TM(tu=0.2)], thoai=[dict(vai='tsh', nv='lp', text='Thuỷ mạc!')]),
+    dict(loai='khung', ai='b', den=[-6.0, 0.3], san=0),  # văng khỏi đài, đáp xuống sân
+    dict(loai='du-am', ai='b', thoai=[dict(vai='dan', text='…')], khong_cat_noi=True)])
+```
+- Thoại trong nhịp = lồng tiếng đè lên hình đánh (J/L-cut), nhịp tự dài ra vừa câu (~0,07 s/ký tự); người nói có mặt → một cú phản ứng ≤ 2 s (sau ít nhất 1,2 s hình đánh) rồi trở lại hình đánh; cú nào > 3,2 s (đặc tả/ cận > 2,2 s) tự chia thêm cú (toàn thân/ góc thấp/ cận phản ứng/ toàn cảnh/ Vương Lâm đứng xem).
+- `hu` của nhịp: hiệu ứng riêng của truyện (thuỷ mạc, sen kiếm, bùa, sương đen…), khoá thời gian theo giây thật trong nhịp. Người bị hất rơi khỏi đài: `den` + `san` → các nhịp sau đứng/ nằm trên sàn đó.
+- Mẫu thật: `shot/tran-t24/` (khối đánh Tập 24 viết lại: 11 nhịp, 81 s, 54 cú, đủ 9 câu thoại nguyên tác, giọng đã tạo).

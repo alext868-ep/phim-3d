@@ -1,0 +1,493 @@
+{
+ "ma": "kd",
+ "dai": 14.04,
+ "boicanh": "thuong-tung",
+ "gio": "sang",
+ "bc": {},
+ "quan_chung": 10,
+ "quan_chung_mau": [
+  [
+   0.1,
+   0.1,
+   0.12
+  ],
+  [
+   0.95,
+   0.95,
+   0.97
+  ],
+  [
+   0.75,
+   0.18,
+   0.14
+  ],
+  [
+   0.5,
+   0.2,
+   0.62
+  ]
+ ],
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.22,
+  "bh": 1.3,
+  "fill": 1.2,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.45
+  }
+ },
+ "hk": {
+  "va": []
+ },
+ "nv": {
+  "tl": {
+   "ma": "trieu-long",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.6,
+      0.0
+     ],
+     "huong": "nv:lp",
+     "cao": 0.6,
+     "p": {
+      "handR": [
+       -0.24,
+       1.18,
+       0.34
+      ],
+      "handL": [
+       0.2,
+       1.02,
+       0.22
+      ],
+      "fingR": "sword",
+      "fingL": "palm",
+      "spine": [
+       0.12,
+       0.15,
+       0
+      ],
+      "drop": 0.1
+     },
+     "tron": 0.12,
+     "clip": {
+      "id": "cho-chien"
+     },
+     "t0": 0
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:lp"
+    ]
+   ]
+  },
+  "lp": {
+   "ma": "nam-thuy-linh-can",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.6,
+      0.0
+     ],
+     "huong": "nv:tl",
+     "cao": 0.6,
+     "p": {
+      "handR": [
+       -0.24,
+       1.18,
+       0.34
+      ],
+      "handL": [
+       0.2,
+       1.02,
+       0.22
+      ],
+      "fingR": "sword",
+      "fingL": "palm",
+      "spine": [
+       0.12,
+       0.15,
+       0
+      ],
+      "drop": 0.1
+     },
+     "tron": 0.12,
+     "clip": {
+      "id": "cho-chien"
+     },
+     "t0": 0
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:tl"
+    ]
+   ]
+  },
+  "cm": {
+   "ma": "chuong-mon",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.2,
+      -1.6
+     ],
+     "huong": 80,
+     "tay": "sau"
+    }
+   ]
+  },
+  "ma": {
+   "ma": "ma-truong-lao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.4,
+      -0.8
+     ],
+     "huong": 80,
+     "tay": "sau"
+    }
+   ]
+  },
+  "dh": {
+   "ma": "dao-hu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.6,
+      -2.4
+     ],
+     "huong": 80,
+     "tay": "sau"
+    }
+   ]
+  },
+  "vt": {
+   "ma": "vuong-trac-21t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.2,
+      -1.8
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ]
+  },
+  "th2": {
+   "ma": "ton-hao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.6,
+      -1.2
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ]
+  },
+  "ad": {
+   "ma": "au-duong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.2,
+      -1.6
+     ],
+     "huong": -90,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3
+   }
+  },
+  "tnb": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.8,
+      3.0
+     ],
+     "huong": -100,
+     "tay": "sau"
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.2,
+      3.2
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ]
+   ]
+  },
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.0,
+      2.4
+     ],
+     "huong": 80,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -6.2,
+    1.0
+   ],
+   "n": 36,
+   "r": 2.2,
+   "dx": 0.8,
+   "dz": 1.6,
+   "huong": 90
+  },
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    6.2,
+    1.0
+   ],
+   "n": 30,
+   "r": 2.2,
+   "dx": 0.8,
+   "dz": 1.6,
+   "huong": -90
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "tl",
+   "mau": "luc",
+   "manh": 0.7,
+   "xung": 64,
+   "tu": 0.2,
+   "den": 15.04
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "lp",
+   "mau": "lam",
+   "manh": 0.7,
+   "xung": 70,
+   "tu": 0.2,
+   "den": 15.04
+  },
+  {
+   "loai": "sen-kiem",
+   "nv": "tl",
+   "n": 9,
+   "tu": -5.0
+  }
+ ],
+ "may": [
+  {
+   "kieu": "toan-canh",
+   "nv": "tl",
+   "tam": [
+    0.0,
+    1.4,
+    0.0
+   ],
+   "goc": 205.0,
+   "xa": 9,
+   "cao": 2.6,
+   "den": {
+    "xa": 8
+   },
+   "em": "mem",
+   "ben": 1,
+   "t": 0.0
+  },
+  {
+   "kieu": "can",
+   "nv": "dh",
+   "ong": 80,
+   "goc": -30,
+   "tay": 0.15,
+   "ben": 1,
+   "t": 1.2
+  },
+  {
+   "kieu": "toan-canh",
+   "nv": "tl",
+   "tam": [
+    0.0,
+    1.4,
+    0.0
+   ],
+   "goc": 205.0,
+   "xa": 9,
+   "cao": 2.6,
+   "den": {
+    "xa": 8
+   },
+   "em": "mem",
+   "ben": 1,
+   "t": 3.2
+  },
+  {
+   "kieu": "dac-ta",
+   "nv": "tl",
+   "doi": "lp",
+   "tay": 0.15,
+   "ben": 1,
+   "t": 6.32
+  },
+  {
+   "kieu": "can",
+   "nv": "vt",
+   "ong": 80,
+   "goc": -30,
+   "tay": 0.15,
+   "ben": 1,
+   "t": 6.99
+  },
+  {
+   "kieu": "dac-ta",
+   "nv": "tl",
+   "doi": "lp",
+   "tay": 0.15,
+   "ben": 1,
+   "t": 8.99
+  },
+  {
+   "kieu": "can",
+   "nv": "lp",
+   "doi": "tl",
+   "ong": 95,
+   "ben": 1,
+   "t": 10.18
+  },
+  {
+   "kieu": "goc-thap",
+   "nv": "tl",
+   "ong": 26,
+   "tay": 0.3,
+   "ben": 1,
+   "t": 11.86
+  }
+ ],
+ "_cat_that": [
+  [
+   0,
+   "toan-canh"
+  ],
+  [
+   1.2,
+   "can"
+  ],
+  [
+   3.2,
+   "toan-canh"
+  ],
+  [
+   6.32,
+   "dac-ta"
+  ],
+  [
+   6.99,
+   "can"
+  ],
+  [
+   8.99,
+   "dac-ta"
+  ],
+  [
+   10.18,
+   "can"
+  ],
+  [
+   11.86,
+   "goc-thap"
+  ]
+ ],
+ "thoai": [
+  {
+   "vai": "gia",
+   "at": 0.4,
+   "text": "Liên hoa kiếm khí vốn nổi tiếng về công kích — các ngươi xem cho kỹ, học hỏi nhiều vào.",
+   "nv": "dh"
+  },
+  {
+   "vai": "vt",
+   "at": 7.04,
+   "text": "Liên hoa kiếm khí? Hừ — tiểu gia cũng biết. Đợi ta luyện năm năm — nhất định hơn hắn.",
+   "nv": "vt"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "tim",
+    0.2,
+    0.5,
+    14.04
+   ]
+  ],
+  "nhac": "tran-dao",
+  "nhac_to": 0.45,
+  "nen": [
+   [
+    "gio",
+    0.3
+   ]
+  ],
+  "lang": [
+   [
+    0.0,
+    2.0
+   ]
+  ]
+ }
+}
