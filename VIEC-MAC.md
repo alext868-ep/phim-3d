@@ -209,6 +209,7 @@ Mô tả: `truyen/tom-tat-chuong-81-90.md`.
 - [ ] ao-anh-lao-gia — lão giả ảo ảnh trong hạt châu: **áo trắng**, tuổi cổ lai hy, **tóc hạc da gà, mỏ diều mắt cắt**, chắp tay sau lưng
 - Phim-3d lo: cự kiếm Nguyên Anh + lôi cầu tím, thuấn di (tinh thể lam lan khắp người), Man Hoang tùng lâm sương tím đen, **lam tuyến đằng** (dây leo có chỉ lam), **thi mị** (xác thối lộ xương đen + lục đan), chuông nhỏ hoá bán trong suốt úp người, tượng băng lam, huyết/ nhục/ cốt/ hồn cầu, nguyên anh tím + trận nguyền rủa hình thoi, mãng xà + vượn khổng lồ, **phế tích thành chết** (tháp gãy, hai tượng cầm kiếm, thạch châu 2 trượng, cột sáng chữa thương), tiểu mê tung trận, hàn khí cuộn như thuỷ triều, **cỗ quan tài + bàn tay khô tím đen**.
 - Tập 38 cần: **dang-le**, **dang-giap-at**, **chu-sap-sach** (làm trước).
+- Tập 39 cần: **dang-le-tham-hai** (biến thể, đã ghi ở dang-le). Phim-3d lo: thi mị + lục đan tự bạo, nguyên bảo, chuông nhỏ, tượng băng lam.
 
 ## Ghi chú từ phim-3d (01/01/2027)
 - [x] (Mac đã xuất lại, giấy phép mới: thương mại doanh nghiệp + cho sửa/phân phối lại + ai cũng dùng được) vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.
