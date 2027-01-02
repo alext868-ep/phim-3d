@@ -86,7 +86,7 @@ Thạch phủ: VL ngồi **giữa hơi trái**, kiếm/ châu lơ lửng **phả
 
 #### S56-15 · 5.0s · CẬN HLO · MÁY: YÊN
 - Diễn: VL27A vỗ túi — **hồ lô** hiện trong tay; **cắn răng**, mở nút, rót ra **khoảng một phần ba** dịch lạnh.
-- DẪN: "Huyết luyện pháp bảo — giờ Vương Lâm đã **có chút kinh nghiệm**. Với thanh kiếm của mình, cậu chịu **bỏ vốn**."
+- DẪN: "Với pháp bảo **huyết luyện** của chính mình — Vương Lâm chịu **bỏ vốn**."
 
 #### S56-16 · 5.0s · CẬN giọt nước · MÁY: YÊN — KHỐI (CHẬM 0.6–4.0s)
 - Diễn: VL27A phất tay — dịch lơ lửng giữa không, **hoà thành một giọt nước cỡ nắm tay**; **hàn khí** từng tia toả ra.
@@ -357,3 +357,4 @@ Thạch phủ: VL ngồi **giữa hơi trái**, kiếm/ châu lơ lửng **phả
 - Đầu chương 113 (chỉ câu đầu, phần còn lại sang Tập 57): VL ngồi, lấy hồ lô uống một ngụm lớn, thổ nạp xung kích trung kỳ; tu ở đây vì TDN nói có lợi cho hồi phục.
 - Lệch truyện: ch111 ghi "2 khối của Lý Sơn" và "trong tay 5 khối" (trái ch108 là 3 khối, ch110 đã bóp 4 giữ 1) → phim nói **"đã qua tay năm khối"**, không nêu số từng người, không mâu thuẫn Tập 54–55. Hình minh hoạ S56-36/ 52/ 53/ 56/ 57/ 70 chỉ minh hoạ lời DẪN, không thêm tình tiết. S56-73…77 là cảnh thở (không thêm sự kiện).
 - Đối chiếu bản dịch Việt (02/01/2027): không thiếu tình tiết, không thêm shot; sửa DẪN S56-15 (VL đã có chút kinh nghiệm huyết luyện), sửa thoại S56-54 ("thi cốt thành tro, hồn phi phách tán").
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-111.md, chuong-112.md, chuong-113.md): kịch bản đã theo bản Trung ở các chỗ bản Việt dịch sai (cất kỹ ba hạt — Việt "xuất ra"; lột xác: một phương diện tới cực — Việt "ngoài thuộc tính thì mọi mặt"; ngoài nghịch chuyển thời gian TDN không phân tích ra — Việt ngược nghĩa; "giết sạch Đằng gia thành" — Việt thiếu; tơ băng lam — Việt "ánh lam"). **Sửa DẪN S56-15**: bỏ "đã có chút kinh nghiệm" (chữ bản Việt, bản Trung là "chịu bỏ vốn cho pháp bảo huyết luyện của mình"). Không thêm/ bớt shot.

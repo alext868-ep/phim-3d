@@ -1,6 +1,6 @@
 # Tập 52 — "Điệu kiếp" (Chương 103–104)
 
-~8'30" · 91 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật mục "Chương 101–110" trong `VIEC-MAC.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (B82, B55, B81) · tóm tắt `truyen/tom-tat-chuong-101-110.md` (chương 103, 104).
+~8'20" · 89 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật mục "Chương 101–110" trong `VIEC-MAC.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (B82, B55, B81) · tóm tắt `truyen/tom-tat-chuong-101-110.md` (chương 103, 104).
 Mã: DHN = dang-hoa-nguyen · KM = khai-minh · VD = **vuong-dao** · EVD = em gái Vương Đào (tì nữ) · VT24 = **vuong-trac-24t** · VHTT = **vuong-hao-truong-thanh** · TTH = Tam thúc (cha Vương Hạo) · TTM = Tam thẩm (mẹ Vương Hạo) · TTT = **Tam thúc tổ** · TTU = **Tứ thúc** · CVT = cha Vương Trác · TN = tộc nhân Vương gia ×~40 · GN = gia nhân (1 mẫu) · VL27A = vuong-lam-27t-ao-den · 3TD = ba người Thiên Đạo Môn (đuổi) · CK = **gương cổ** · HK = **hồn kỳ** (cờ đen thu hồn — phim-3d).
 
 ## ⚠ LUẬT DÀN DỰNG TẬP NÀY (bắt buộc)
@@ -14,8 +14,8 @@ Truyện có cảnh tàn sát. Phim **giữ đủ tình tiết** nhưng **không
 - **Mở (0–12s):** nhắc: Đằng Hoá Nguyên + Khải Minh. → tiêu đề.
 - **Gương cổ (12–70s):** "**Lệ nhi, thái gia gia tới báo thù**" — bi thương (đệ tử đời thứ tư xuất sắc nhất); đã điều tra, **hận mọi kẻ liên quan**; KM: "đã tính ra — hắn ở **Quyết Minh cốc**; sao còn tìm chí thân? **giận lây phàm nhân** khó nghe"; im; gương cổ lượn **không tìm ra**; **cắn ngón vẽ phù**, kính lớn, gợn — hút **khí nguyền rủa** từ trán DHN; hiện **một toà đại trạch**; KM do dự, thở dài, **bước vào kính** — DHN theo; kính thu nhỏ biến mất.
 - **Vương gia (70–140s):** trấn cách trăm dặm — **Vương gia** vọng tộc, nghề **mộc**, xưởng tiệm, **đại trạch tổ**; trời **như lò lửa**; **Vương Đào** gác cổng; em gái mang **nước mơ chua ướp lạnh**; "chưa để **Hạo thiếu gia** thấy chứ?" — "Hạo thiếu gia tốt lắm"; "thể hiện đi, được **nạp làm thiếp**… cho anh làm **chấp sự**"; "ba thiếu gia tiên nhân, sao chỉ thấy Hạo, Trác?" — "người thứ ba tên **Vương Lâm**… nghe nói là……" — **im bặt**.
-- **Vương Trác về (140–210s):** trường hồng — **áo kình đen**, kiếm sau lưng, tuấn mà **tang thương**; "**Trác thiếu gia!**"; "ngươi là **Vương Đào**?"; "chuyện Vương Lâm ai nói?" — "quản gia — **không mặt mũi về, phế vật, tranh với ngài**"; Vương Trác: "**so với y, ta mới là phế vật… y có dũng khí rời môn phái — ta không có……**"; **Vương Hạo** lưng hổ eo gấu: "Vương Trác — lâu không gặp"; "ba năm — ngươi đổi nhiều"; "**có tin Vương Lâm?**" — "không"; "tu vi?" — "**tầng 11**, năm ngoái may thắng vào hậu sơn"; "**y chắc đã tầng 15**" — Vương Hạo "**mới tầng 7**"; Vương Đào hiểu Vương Lâm **không như lời quản gia**.
-- **Gương giáng (210–250s):** trời **tối sầm**, nóng tan; **gương khổng lồ** — hai người bước ra; uy áp; "vãn bối Vương Trác **Huyền Đạo Tông**"; "có bằng chứng?" — ngọc giản; "ngươi cũng vậy?" — Vương Hạo **gật**; DHN vung tay áo — **Vương Đào và em gái** (cắt) — hai làn hồn vào **hồn kỳ**, hai gương mặt đau đớn trên cờ; "**Hôm nay nơi này — gà chó không tha!**"
+- **Vương Trác về (140–210s):** trường hồng — **áo kình đen**, kiếm sau lưng, tuấn mà **tang thương**; "**Trác thiếu gia!**"; "ngươi là **Vương Đào**?"; "chuyện Vương Lâm ai nói?" — "quản gia — **không mặt mũi về, phế vật, tranh với ngài**"; Vương Trác: "**y có dũng khí rời môn phái — ta không có……**"; **Vương Hạo** lưng hổ eo gấu: "Vương Trác — lâu không gặp"; "ba năm — ngươi đổi nhiều"; "**có tin Vương Lâm?**" — "không"; "tu vi?" — "**tầng 11**, năm ngoái may thắng vào hậu sơn".
+- **Gương giáng (210–250s):** trời **tối sầm**, nóng tan; **gương khổng lồ** — hai người bước ra; uy áp; "vãn bối Vương Trác **Huyền Đạo Tông**"; "có bằng chứng?" — ngọc giản; "ngươi cũng vậy?" — Vương Hạo **gật**; DHN vung tay áo — **Vương Đào và em gái** (cắt) — hai làn hồn vào **hồn kỳ**, hai gương mặt đau đớn trên cờ; "**Hôm nay — mọi kẻ ở đây phải chết hết!**"
 - **VL đau (250–265s):** VL đang chạy trong cốc — **ngực nhói** như dùi vô hình — **đau linh hồn**; sợ hãi bồn chồn.
 - **Tàn sát (265–400s) — khối (dựng tiết chế):** VL **đau xé**, đổi hướng về chỗ Thi Âm Tông; Vương Trác, Vương Hạo **không dám động**; KM **quay đi**; **vòng tím** bao trạch; gian gia nhân — tiếng rên, khói vàng, **bảy tám gương mặt** trên cờ; cả nhà **bị nhốt trong phòng**, nghe tiếng thét; "Lệ nhi — **giết cả tộc hắn**"; Vương Hạo hét "**Không……**" — gian **hoá tro** — **Tam thúc, Tam thẩm**; chộp cha Vương Hạo — Vương Trác **ôm chặt** Vương Hạo: "đối phương là **lão quái Nguyên Anh**" — (cắt) — "**Không!!**" khản giọng, phun máu, "vì sao…"; mẹ (cắt) — Vương Hạo **gục**, ôm áo mẹ, "**Vì sao!!!!**"; trạch **hoá tro**, còn **hơn bốn mươi tộc nhân**; **Tam thúc tổ** bị rút hồn; Vương Trác **không dám nhìn cha mẹ mình**, tay đè **cào rách** tay Vương Hạo.
 - **Tứ thúc (400–470s):** **Tứ thúc** (giang hồ, vợ mất, con gửi đi) liều: "**phàm nhân như sâu kiến — cũng phải cho hiểu vì sao!**"; KM "ồ"; DHN giết thêm — "**Vương gia sinh ra một nhân vật — dám giết huyền tôn ta — diệt cả tộc**"; mười mấy người nữa; Vương Trác: "**phải sống — sống mới báo thù**"; Tứ thúc: "mấy trăm năm chỉ **ba người tu tiên**……" — khựng; **cha Vương Trác quỳ**: "**có phải tên Vương Lâm?**" — "**hoá ra hắn tên Vương Lâm**"; kể hết, cả **chỗ ở cha mẹ VL** — lòng độc: "**cha mẹ mày cũng chôn theo**"; **lôi cầu — vòng sóng** — mọi người tan (cha Vương Trác đầu tiên); sắp tới Tứ thúc — **bạch quang** của KM che: "**để người này lại — ta có việc dùng**"; "hai đứa kia?" — "giết trước mặt ta thì ta không quản — **Phác Nam Tử** hỏi thì ta nói thật"; DHN giậm chân — trạch thành **phế tích**; bay về **nhà VL**.
@@ -95,27 +95,27 @@ Trạch: cổng **giữa**, DHN tiến **trái → phải** vào trong; Vương 
 
 #### S52-14 · 5.0s · TOÀN sân trong · MÁY: YÊN
 - Diễn: một gian phụ trong trạch mở cửa — **một thiếu nữ ăn mặc tì nữ** cầm **một bát sứ xanh** đi ra, quanh co trong trạch, chẳng mấy chốc tới cổng; thấy gia nhân, **phì cười**.
-- EVD: "Anh — uống bát **nước mơ chua** giải nhiệt đi."
+- EVD: "Huynh à — uống bát **nước mơ chua** giải nhiệt đi."
 
 #### S52-15 · 5.0s · TRUNG VD · MÁY: YÊN
 - Diễn: y quay lại, **mặt mày hớn hở**, nhận bát, **uống cạn một hơi** — người mát rượi.
-- VD: "Các ông chủ **biết hưởng** thật — nước mơ chua **ướp lạnh** ngon quá! Em — lúc ra, **không để Hạo thiếu gia thấy** chứ?"
+- VD: "Các ông chủ **biết hưởng** thật — nước mơ chua **ướp lạnh** ngon quá! Tiểu muội — lúc ra, **không để Hạo thiếu gia thấy** chứ?"
 
 #### S52-16 · 5.0s · TRUNG EVD · MÁY: YÊN
 - Diễn: cô cầm quạt, vừa quạt cho anh vừa cười.
-- EVD: "Anh yên tâm — thiếu gia không thấy em đâu, em nhân lúc thiếu gia không để ý mới chạy ra. Mà **Hạo thiếu gia tốt lắm** — có thấy cũng chẳng sao."
+- EVD: "Huynh yên tâm — thiếu gia không thấy muội đâu, muội nhân lúc thiếu gia không để ý mới chạy ra. Mà **Hạo thiếu gia tốt lắm** — có thấy cũng chẳng sao."
 
 #### S52-17 · 6.0s · TRUNG VD · MÁY: YÊN
 - Diễn: y tận hưởng gió quạt, gật gù.
-- VD: "Đúng đấy — Hạo thiếu gia là **tiên nhân** mà, sao chấp nhặt bọn mình. Em à — phải **thể hiện nhiều vào**; mà được Hạo thiếu gia **ưng nạp làm thiếp** — thì anh mày coi như **ngóc đầu lên được**; cho anh làm cái **chấp sự** là anh **mãn nguyện** rồi."
+- VD: "Đúng đấy — Hạo thiếu gia là **tiên nhân** mà, sao chấp nhặt bọn mình. Muội à — phải **thể hiện nhiều vào**; mà được Hạo thiếu gia **ưng nạp làm thiếp** — thì huynh coi như **ngóc đầu lên được**; cho huynh làm cái **chấp sự** là huynh **mãn nguyện** rồi."
 
 #### S52-18 · 6.0s · TRUNG EVD · MÁY: YÊN
 - Diễn: mặt cô **đỏ bừng**, lườm anh một cái.
-- EVD: "Anh — anh ở Vương gia lâu hơn em. Nghe nói có **ba vị thiếu gia** được chọn làm tiên nhân — mà em tới đây **ba năm** rồi, ngoài Hạo thiếu gia ra, chỉ thấy **Trác thiếu gia** về **một lần** — sao không thấy người thứ ba?"
+- EVD: "Huynh ở Vương gia lâu hơn muội. Nghe nói có **ba vị thiếu gia** được chọn làm tiên nhân — mà muội tới đây **ba năm** rồi, ngoài Hạo thiếu gia ra, chỉ thấy **Trác thiếu gia** về **một lần** — sao không thấy người thứ ba?"
 
 #### S52-19 · 5.0s · CẬN VD · MÁY: YÊN
 - Diễn: y **đắc ý**.
-- VD: "Chuyện này anh biết thật. Vị thiếu gia thứ ba tên là **Vương Lâm** — không sánh được với Hạo thiếu gia họ đâu, nghe nói là……"
+- VD: "Chuyện này huynh biết thật. Vị thiếu gia thứ ba tên là **Vương Lâm** — không sánh được với Hạo thiếu gia họ đâu, nghe nói là……"
 - Diễn: y bỗng **im bặt**, **ngây ra nhìn trời**.
 
 ## ĐOẠN D — VƯƠNG TRÁC VỀ
@@ -136,7 +136,7 @@ Trạch: cổng **giữa**, DHN tiến **trái → phải** vào trong; Vương 
 - Diễn: VT24 **nhíu mày**, nhìn gia nhân.
 - VT24: "Ngươi tên là **Vương Đào** phải không?"
 - Diễn: y không ngờ được nhớ tên — **phấn chấn hẳn**.
-- VD: "Trác thiếu gia — tiểu nhân **chính là Vương Đào**!"
+- VD: "Trác thiếu gia — nô tài **chính là Vương Đào**!"
 
 #### S52-24 · 4.0s · CẬN VT24 · MÁY: YÊN
 - Diễn: VT24 **do dự một chút**, chậm rãi.
@@ -146,10 +146,9 @@ Trạch: cổng **giữa**, DHN tiến **trái → phải** vào trong; Vương 
 - Diễn: tim y **run lên**, vội nói.
 - VD: "Là… là **quản gia** họ nói ạ — nói **Lâm thiếu gia** chắc là **không còn mặt mũi về**; còn nói năm xưa cậu ta là **đồ phế vật**, dám **tranh tư cách tu tiên** với ngài."
 
-#### S52-26 · 7.6s · CẬN VT24 · MÁY: YÊN — ĐIỂM NHẤN
+#### S52-26 · 5.6s · CẬN VT24 · MÁY: YÊN — ĐIỂM NHẤN
 - Diễn: VT24 **im lặng rất lâu**, rồi **thở dài u uẩn** — như tự nói, lại như nói với Vương Đào.
-- VT24 (khẽ): "**Phế vật**…… e rằng so với y — **ta mới là phế vật**."
-- VT24: "**Y có dũng khí rời khỏi môn phái**… điểm này — **ta không có**……"
+- VT24 (khẽ): "**Y có dũng khí rời khỏi môn phái**… điểm này — **ta không có**……"
 - Hình mờ 1.0s: Tập 30 — Vương Trác nhấc chân rồi hạ xuống, không dám theo.
 - Diễn: Vương Đào ngẩn ra — **không hiểu**.
 
@@ -169,15 +168,6 @@ Trạch: cổng **giữa**, DHN tiến **trái → phải** vào trong; Vương 
 #### S52-30 · 5.0s · TRUNG · MÁY: YÊN
 - VHTT (thở dài): "Giờ ngươi **tu vi gì**? Ở Huyền Đạo Tông — với tư chất của ngươi, chắc được **không ít trưởng bối** để mắt?"
 - VT24 (cười đắng): "**Một lời khó nói hết**. Giờ ta **Ngưng Khí tầng mười một** — mà đó còn là năm ngoái **may thắng tỉ thí**, được vào **hậu sơn** mới đột phá được."
-
-#### S52-30a · 6.0s · TRUNG hai người · MÁY: YÊN
-- VT24 (chua xót): "Không biết giờ y **mạnh tới đâu**…… chắc cũng phải tới **tầng mười lăm** rồi."
-- Diễn: VHTT trầm ngâm một lúc, **cười tự giễu**.
-- VHTT: "Ta giờ mới **tầng bảy**. Không ngờ mới vài năm — đã **cách xa nhau đến thế**."
-
-#### S52-30b · 4.0s · CẬN VD · MÁY: YÊN
-- Diễn: VD **càng nghe càng kinh** — không hiểu Ngưng Khí, Trúc Cơ là gì, chỉ ngẩn người nhìn hai vị thiếu gia.
-- NGHĨ VD: "Lâm thiếu gia…… hoá ra **chẳng giống lời quản gia** chút nào."
 
 ## ĐOẠN E — GƯƠNG GIÁNG
 
@@ -213,7 +203,7 @@ Trạch: cổng **giữa**, DHN tiến **trái → phải** vào trong; Vương 
 - CHÚ THÍCH: "**Hồn kỳ**".
 
 #### S52-38 · 4.0s · CẬN DHN · MÁY: YÊN
-- DHN (âm u): "**Hôm nay nơi này — gà chó không tha!**"
+- DHN (âm u): "**Hôm nay — mọi kẻ ở đây phải chết hết, không một ai sống sót!**"
 - Diễn: lão **một bước** vượt qua VT24 và VHTT, **đi vào trong trạch**.
 
 ## ĐOẠN F — VL ĐAU
@@ -314,7 +304,7 @@ Trạch: cổng **giữa**, DHN tiến **trái → phải** vào trong; Vương 
 #### S52-60 · 8.0s · TRUNG TTU · MÁY: YÊN — ĐIỂM NHẤN
 - Diễn: trong đám khóc — **Tứ thúc** của VL (nửa đời **thảo mãng giang hồ**, gan hơn người mấy lần) **cười thảm** — như đã nghĩ thông.
 - DẪN: "Ông một thân một mình — vợ **bệnh mất** một năm trước, con trai nhiều năm trước **gửi tới môn phái giang hồ** rèn luyện. Giờ — ông **liều rồi**."
-- TTU (cao giọng): "**Thượng tiên** — Vương gia ta rốt cuộc **đắc tội ngài ở đâu**? Phàm nhân chúng ta trong mắt các ngài như **sâu kiến** — nhưng dù là sâu kiến — ngài cũng phải cho chúng ta **hiểu rõ**: tất cả chuyện này **rốt cuộc là vì sao**!"
+- TTU (cao giọng): "**Thượng tiên** — nhà họ Vương chúng tôi rốt cuộc **đắc tội ngài ở đâu**? Phàm nhân chúng tôi trong mắt các ngài như **sâu kiến** — nhưng dù là sâu kiến — ngài cũng phải cho chúng tôi **hiểu rõ**: tất cả chuyện này **rốt cuộc là vì sao**!"
 
 #### S52-61 · 3.0s · CẬN KM · MÁY: YÊN
 - Diễn: KM **"ồ" khẽ**, mắt loé, **đánh giá** hán tử trung niên này.
@@ -331,7 +321,7 @@ Trạch: cổng **giữa**, DHN tiến **trái → phải** vào trong; Vương 
 - VT24: "Vương Hạo — bất kể trước kia thế nào — **giờ chúng ta phải sống**! **Chỉ có sống — mới báo thù được!**"
 
 #### S52-64 · 5.0s · TRUNG TTU · MÁY: YÊN
-- TTU (cười thảm): "Thượng tiên — Vương gia ta **sao có người** giết được huyền tôn ngài? Mấy trăm năm nay — Vương gia chỉ có **ba người tu tiên**……"
+- TTU (cười thảm): "Thượng tiên — Vương gia chúng tôi **sao có người** giết được huyền tôn ngài? Mấy trăm năm nay — Vương gia chúng tôi chỉ có **ba người tu tiên**……"
 - Diễn: nói tới đây ông **bỗng khựng lại** — như **nghĩ ra điều gì**.
 
 #### S52-65 · 5.0s · TRUNG CVT quỳ · MÁY: YÊN — ĐIỂM NHẤN
@@ -442,10 +432,11 @@ Trạch: cổng **giữa**, DHN tiến **trái → phải** vào trong; Vương 
 - ÂT: một nốt trầm kéo dài → đen. Chữ: "Tập sau: **Cực cảnh giáng thế**".
 
 ---
-**Tổng ≈ 411 s hình + khoảng thở giọng → ~8'30"** (91 shot). Máy chuyển động: S52-08, S52-11, S52-12, S52-31, S52-39, S52-41, S52-44, S52-57, S52-66, S52-75, S52-82, S52-88, S52-89 → **78/91 shot máy yên**.
-**Khối đặc sắc:** S52-03…10 (**bi thương Đằng Hoá Nguyên — "oan có đầu nợ có chủ" — gương cổ hút khí nguyền rủa — đại trạch hiện — bước vào gương**), S52-13…19 (**trưa như lò — nước mơ chua ướp lạnh — "được nạp làm thiếp" — "thiếu gia thứ ba tên Vương Lâm…"**), S52-21…30 (**Vương Trác tang thương — "y có dũng khí rời môn phái, ta không có" — Vương Hạo — tầng 11 — "chắc y đã tầng 15", Vương Hạo tầng 7 — Vương Đào hiểu lời quản gia sai**), S52-31…38 (**trời tối sầm — gương khổng lồ — "Huyền Đạo Tông?" — hai tiếng bụp — hồn kỳ — "gà chó không tha"**), S52-40 (VL đau linh hồn), S52-44…59 (**tàn sát dựng tiết chế: vòm tím, tiếng rên, khói vàng vào cờ; Vương Hạo hét "Không", cha mẹ y, "Vì sao!!!!"; trạch hoá tro**), S52-60…72 (**Tứ thúc: "sâu kiến cũng phải hiểu vì sao" — "dám giết huyền tôn ta" — "phải sống mới báo thù" — cha Vương Trác khai "Vương Lâm" — lôi cầu vòng sóng — Khải Minh giữ Tứ thúc — nhắc Phác Nam Tử**), S52-73…76 (Vương Trác dập đầu, bế Vương Hạo đi; Khải Minh "tạo nghiệt"), S52-77…82 (**làng VL: cổng khép — đen — "một khắc sau" — phun anh huyết, hồn kỳ hiện hình VL**), S52-83…89 (**huyết lệ — "Không!!!" — băng lam lan — cực cảnh leo thang**).
+**Tổng ≈ 399 s hình + khoảng thở giọng → ~8'20"** (89 shot). Máy chuyển động: S52-08, S52-11, S52-12, S52-31, S52-39, S52-41, S52-44, S52-57, S52-66, S52-75, S52-82, S52-88, S52-89 → **76/89 shot máy yên**.
+**Khối đặc sắc:** S52-03…10 (**bi thương Đằng Hoá Nguyên — "oan có đầu nợ có chủ" — gương cổ hút khí nguyền rủa — đại trạch hiện — bước vào gương**), S52-13…19 (**trưa như lò — nước mơ chua ướp lạnh — "được nạp làm thiếp" — "thiếu gia thứ ba tên Vương Lâm…"**), S52-21…30 (**Vương Trác tang thương — "y có dũng khí rời môn phái, ta không có" — Vương Hạo — tầng 11**), S52-31…38 (**trời tối sầm — gương khổng lồ — "Huyền Đạo Tông?" — hai tiếng bụp — hồn kỳ — "mọi kẻ ở đây phải chết hết"**), S52-40 (VL đau linh hồn), S52-44…59 (**tàn sát dựng tiết chế: vòm tím, tiếng rên, khói vàng vào cờ; Vương Hạo hét "Không", cha mẹ y, "Vì sao!!!!"; trạch hoá tro**), S52-60…72 (**Tứ thúc: "sâu kiến cũng phải hiểu vì sao" — "dám giết huyền tôn ta" — "phải sống mới báo thù" — cha Vương Trác khai "Vương Lâm" — lôi cầu vòng sóng — Khải Minh giữ Tứ thúc — nhắc Phác Nam Tử**), S52-73…76 (Vương Trác dập đầu, bế Vương Hạo đi; Khải Minh "tạo nghiệt"), S52-77…82 (**làng VL: cổng khép — đen — "một khắc sau" — phun anh huyết, hồn kỳ hiện hình VL**), S52-83…89 (**huyết lệ — "Không!!!" — băng lam lan — cực cảnh leo thang**).
 **Nhân vật cần:** DHN, KM, **VD + EVD (mới)**, **VT24 (mới)**, **VHTT (mới)**, **TTH, TTM, TTT, TTU, CVT (mới — tộc nhân có tên)**, TN ×~40 + GN ×~8 (1 mẫu), VL27A, 3TD (xa); hồi ức: Đằng Lệ, cha mẹ VL (ấm, Tập 31). **Bối cảnh:** trấn biên thuỳ, **B82 đại trạch tổ Vương gia + trấn (mới)**, B81 (rừng Quyết Minh cốc), B55 (làng VL từ trên cao, cổng chữ Phúc). **Đạo cụ:** CK gương cổ, **bát sứ xanh**, quạt, ngọc giản thân phận, **HK hồn kỳ (mới)**. **Hiệu ứng mới:** phù vẽ lên kính, **khí đen từ trán vào kính**, người bước vào gương, **gương khổng lồ giữa trời**, **vòm tím bao trạch**, **khói vàng (hồn) bay vào cờ**, **gương mặt đau đớn trên cờ**, nhà **hoá tro** thành bụi, **vòng sóng lôi cầu hoá người thành tro như tàn giấy (không máu)**, bạch quang che người, cờ lớn + anh huyết + hình hiện trên cờ, **thị kiến trắng loá**, **huyết lệ đông băng**, băng lam lan theo vòng.
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Viết thẳng từ chữ gốc chương 103–104 (bản Khởi Điểm hiện hành); **mọi tình tiết giữ đủ**, chỉ **cách hiển thị** cái chết được tiết chế (cắt sang người chứng kiến, khói vàng, tiếng) — **không bỏ, không gộp sự kiện nào**: Đằng Hoá Nguyên cười âm "Lệ nhi… báo thù", bi thương (đời thứ tư xuất sắc), đã điều tra, hận mọi kẻ liên quan; Khải Minh "đã tính ra ở Quyết Minh cốc, sao tìm chí thân, oan có đầu nợ có chủ, giận lây phàm nhân khó nghe"; im; gương cổ lượn không tìm ra (manh mối ít); cắn ngón vẽ phù, kính lớn, gợn, nghiêng chiếu "cần hút khí nguyền rủa"; khí đen từ trán vào kính, đại trạch hiện; nhìn chằm; do dự thở dài, kính lớn, bước vào, theo vào, kính biến mất; trấn trăm dặm, Vương gia vọng tộc (có người tu tiên, nghề mộc, xưởng tiệm, đại trạch tổ); trời như lò, gia nhân gác cổng quạt, áo vải xanh ướt, than nóng; tì nữ bát sứ xanh nước mơ chua; "ông chủ biết hưởng, ướp lạnh; không để Hạo thiếu gia thấy?" — "không thấy, thiếu gia tốt"; "tiên nhân không chấp, thể hiện đi, nạp làm thiếp, cho anh làm chấp sự"; đỏ mặt, "ba thiếu gia, ba năm chỉ thấy Hạo và Trác một lần, người thứ ba?"; "tên Vương Lâm, không sánh được, nghe nói là…" — im bặt nhìn trời; trường hồng, thanh niên áo kình đen tuấn tú kiếm sau lưng thoát tục, nhìn kỹ không còn trẻ, vết nhăn, ngạo khí tan, tang thương; "Trác thiếu gia"; em nấp; "ngươi là Vương Đào?" — phấn chấn; "chuyện Vương Lâm ai nói, nói thế nào?" — "quản gia: không mặt mũi về, phế vật, tranh tư cách"; im lâu, thở dài "y có dũng khí rời môn phái, ta không có"; Vương Đào ngơ; Vương Hạo lưng hổ eo gấu "lâu không gặp"; "ba năm, đổi nhiều"; u hoài, im; hai anh em không dám thở (thiên chi kiêu tử); "có tin Vương Lâm?" — "từ khi rời Hằng Nhạc không có"; "tu vi? chắc được trưởng bối để mắt" — "một lời khó nói, tầng 11, năm ngoái may thắng vào hậu sơn"; trời tối sầm, nóng tan, gương khổng lồ, hai người bước ra, uy áp; biến sắc; "Vương Trác Huyền Đạo Tông bái kiến"; "Huyền Đạo Tông? bằng chứng?" — ngọc giản (dự cảm xấu); "ngươi cũng vậy?" — Vương Hạo tinh, gật; Đằng Hoá Nguyên hừ, vung tay áo — hai anh em chết (tiết chế), hai làn khói vàng, cờ đen thu, hai mặt đau đớn trên cờ; "hôm nay gà chó không tha", bước vào trạch; VL chạy, ba người đuổi; ngực nhói như dùi vô hình, đau linh hồn, sợ hãi bồn chồn; (ch104) đau xé như máu bị rút, choáng, đổi hướng về chỗ Thi Âm Tông, bốn trường hồng; Vương Hạo Vương Trác sợ, bất lực, không dám động; Khải Minh thở dài quay đi; hai tay hợp tách, vòng tím bao trạch; gian gia nhân, rên thảm, khói vàng, bảy tám mặt trên cờ; gian kế, thét; Vương Hạo run không nói nổi; gia nhân chết hết; người Vương gia bị ánh tím nhốt, nghe thét, hoảng; "Lệ nhi, giết cả tộc nó"; Vương Hạo lao lên hét "Không"; gian hoá tro, lộ Tam thúc Tam thẩm (cha mẹ Vương Hạo); chộp cha Vương Hạo lên, ôm cổ; Vương Hạo lao, Vương Trác ôm đè "đừng xúc động, lão quái Nguyên Anh"; thu tay (tiết chế), hồn vào cờ; "Không!!" khản, phun máu, "vì sao"; chộp mẹ, ném trước mặt (tiết chế: ôm vạt áo); phun máu, gục, ôm khóc, "Vì sao!!!!"; vung tay áo, trạch hoá tro, hơn 40 tộc nhân, nữ quyến khóc, còn lại là người chết (che bụi); chộp Tam thúc tổ rút hồn; Vương Hạo không thấy tay bị cào rách; Vương Trác không dám nhìn cha mẹ, run, mắt đỏ; Tứ thúc (giang hồ, vợ mất năm ngoái, con gửi môn phái) cười thảm, liều, "thượng tiên đắc tội gì, sâu kiến cũng phải hiểu vì sao"; Khải Minh "ồ", đánh giá; "vì sao?" điểm mấy người; "Vương gia sinh ra một nhân vật, dám giết huyền tôn ta, diệt cả tộc"; vỗ tay, đất rung, mười mấy người; Vương Hạo vùng ra, Vương Trác đè "phải sống, sống mới báo thù"; Tứ thúc "sao có người giết được, mấy trăm năm chỉ ba người tu tiên…" khựng; cha Vương Trác quỳ "có phải tên Vương Lâm?"; "hoá ra hắn tên Vương Lâm", chộp tới "kể ta nghe"; kể hết cả chỗ ở cha mẹ VL; lòng độc "chết hết đi, cha mẹ mày chôn theo"; cười dài, lôi cầu, vòng sóng, cha Vương Trác gần nhất tan cùng áo, ai chạm đều tan, hồn vào cờ; sắp tới Tứ thúc (đã nhắm mắt), bạch quang che; quay lại nhìn Khải Minh; "để người này lại, có việc dùng"; cười lạnh "hai đứa kia ngươi không nhúng tay?" — "giết trước mặt ta không quản, Phác Nam Tử hỏi thì nói thật"; nhìn lâu, giậm chân, trạch thành phế tích; không nhìn Vương Trác, bay về nhà VL; Vương Trác run, quỳ dập đầu, trán vỡ máu, mặt dữ tợn; Vương Hạo cắn răng cười thảm ngã; Vương Trác bế, cúi người với Khải Minh, bay về Huyền Đạo Tông, hiềm khích xưa quét sạch; Khải Minh "tạo nghiệt, đúng hay sai, hán tử gan, cứu được một người thì cứu", cùng Tứ thúc biến mất; Đằng Hoá Nguyên gần như tức khắc tới làng, cờ hơn trăm hồn, mặt đau đớn, rên thảm, gió âm; thần thức tìm nhà, cười dữ lao xuống… **một khắc sau** bước ra (không lộ bên trong — đúng như truyện); vỗ cờ lớn, anh huyết, quỷ khóc, gợn, hình VL trong rừng, điểm vào; VL tim loạn, ngực đau chưa từng có như hơi thở bị rút, rên, quỳ một gối, phun máu; "đau không tưởng, không tả", như thuỷ triều; cảm giác nhạy, hoảng loạn; gương mặt hiền từ cha mẹ; cảnh ghi nhớ suốt đời (thị kiến — không tả); "Không!!!", huyết lệ, run, linh lực bạo tẩu, mười trượng thành tinh thể lam, lan rộng; cực cảnh leo thang "vô sở bất dụng kỳ cực".
 - Đối chiếu bản dịch Việt (02/01/2027): thêm S52-30a (Vương Trác đoán Vương Lâm đã tầng 15; Vương Hạo tự giễu mới tầng 7), S52-30b (Vương Đào nhận ra Vương Lâm không như lời quản gia); sửa thoại S52-26 (thêm câu "so với y, ta mới là phế vật" trước câu "dũng khí rời môn phái").
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-103.md, chuong-104.md): Trung 103–104 ↔ Việt 87 (truyenhoan = metruyenchu, chữ trùng nhau). **Bỏ S52-30a, S52-30b** và câu "so với y, ta mới là phế vật" ở S52-26 — chỉ bản Việt có (đoạn Vương Trác đoán tầng 15, Vương Hạo tầng 7, Vương Đào hiểu lời quản gia sai), bản Trung không có → theo luật không giữ (89 shot). Câu chữ/ xưng hô theo bản Việt: Vương Đào ↔ em gái "huynh – muội/ tiểu muội" (S52-14…19), Vương Đào xưng "nô tài" (S52-23), Tứ thúc xưng "chúng tôi" (S52-60, S52-64), câu Đằng Hoá Nguyên S52-38 "mọi kẻ ở đây phải chết hết, không một ai sống sót". Giữ theo Trung các chỗ bản Việt lệch tình tiết: trong tộc có "mấy người" tu tiên (Việt: hơn trăm), nước mơ chua (Việt: canh dâu tây), "Hạo thiếu gia", chấp sự, gương hiện đại trạch, "thái gia gia/ huyền tôn" (Việt: "cháu"), lôi cầu (Việt: quả cầu tuyết), bảy tám gương mặt, huyết lệ (Việt: nước mắt), mười trượng tinh thể lam + cực cảnh (Việt: mấy chục thước tan thành khói), anh huyết, hiềm khích xưa quét sạch (Việt: Vương gia biến mất).

@@ -77,7 +77,7 @@
 | Trần Hoan, Trần Nghiên (lão tổ Hợp Hoan) | — | = (Vn 83) | Tập 49 |
 | Đỗ Trần | 杜尘 | = (Vn 86) | Tập 51 |
 | Khải Minh | 启明 | = "Khải Minh đạo hữu" (Vn 87) | Tập 51 |
-| Chu Quyền (tu sĩ thượng cổ, truyền thuyết cực cảnh) | — | = (Vn 88) | Tập 53 |
+| Chu Quyền | — | = (Vn 88) | Tập 53 — thanh niên áo trắng, đệ tử Nguyên Thiên phái (không phải tu sĩ thượng cổ) |
 | Mã sư huynh (Huyền Đạo Tông) | 马 | = (Vn 93) | Tập 55 |
 | Tân Hải (lão tổ Phiêu Miểu Tông) | 辛海 | = (Vn 96) | Chưa có |
 | Thượng Quan Vân | 上官云 | = (Vn 96) | Chưa có |

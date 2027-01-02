@@ -1,6 +1,6 @@
 # Tập 57 — "Cốc mở" (Chương 113–114)
 
-~8'00" · 73 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · tên gọi theo `kich-ban/TU-DIEN-TEN.md` · nhân vật mục "Chương 111–116" trong `VIEC-MAC.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (**B86 mới** — ngoài Quyết Minh cốc) · tóm tắt `truyen/tom-tat-chuong-111-116.md` (chương 113 từ "thời gian trôi", chương 114) · đối chiếu bản dịch Việt (truyenhoan, Việt 96–97).
+~8'00" · 72 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · tên gọi theo `kich-ban/TU-DIEN-TEN.md` · nhân vật mục "Chương 111–116" trong `VIEC-MAC.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (**B86 mới** — ngoài Quyết Minh cốc) · tóm tắt `truyen/tom-tat-chuong-111-116.md` (chương 113 từ "thời gian trôi", chương 114) · đối chiếu bản dịch Việt (truyenhoan, Việt 96–97).
 Mã: DHN = dang-hoa-nguyen · HK = **hon-ky** (cờ đen nhỏ thu hồn — Tập 52) · TH = **tan-hai** (lão tổ Phiêu Miểu Tông — mới) · TQV = **thuong-quan-van** (lão tổ Nguyên Thiên phái — mới) · HM = dao-nhan-phieu-mieu (Hư Mi chân nhân — đạo nhân tóc trắng, Tập 49) · PMD = đệ tử Phiêu Miểu ×8 (áo trắng, nhân bản; người quỳ đầu = PMD1) · CD = Chu Du (một trong tám — chỉ được gọi tên) · TRH = tran-hoan · TRN = tran-nghien (lão tổ Hợp Hoan — Tập 49) · VD2 = nu-de-tu-hop-hoan (**Vương Dĩnh** — Tập 55) · HHQ = đệ tử Hợp Hoan ×12 · LD = lam-dich (Tập 49) · PNT = phac-nam-tu · LGTD = lão gầy Thiên Đạo Môn (Tập 49) · LMD = **lao-mat-den-vo-phong** (Nguyên Anh Vô Phong Cốc — mới) · NK = **nhân khôi** Thi Âm Tông ×5 (mắt đỏ rực — mới, biến thể de-tu-thi-am) · NA = các Nguyên Anh khác (quần chúng ×8) · TT = tán tu/ tiểu phái (quần chúng ×30, nhân bản; TT1 = người đáp lời "Trương huynh", TT2 = "Trương huynh" (người Phúc Điền phái), TT3–TT6 người bàn tán) · VL27A (chỉ mở tập — trong mộng cảnh).
 **Lưu ý dàn dựng:** mỗi lần DHN **bóp một hồn** trong hồn kỳ = trên lá cờ đen có **một đốm sáng vàng nhỏ**, ngón tay khép lại — đốm **tan thành khói mỏng** (không mặt người, không tiếng kêu; chỉ một nốt "tích" lạnh). Ba lần trong tập → **người xem hiểu đó là hồn người nhà Vương Lâm** (DẪN nói rõ một lần). Đám đông ngoài cốc rất đông → nhân bản + chia khu (chính đạo trái, ma đạo phải, tán tu nền).
 
@@ -58,7 +58,7 @@ Miệng cốc (trận bát giác) ở **giữa nền**, hai núi hai bên. **Ch�
 
 #### S57-08 · 6.0s · TRUNG tán tu · MÁY: YÊN
 - Diễn: một nhóm tán tu áo vải kiễng chân nhìn; một người hít thử không khí, nhắm mắt.
-- DẪN: "Tiểu phái, gia tộc, tán tu — **không có tư cách** vào vực ngoại. Họ tới để **xem cho biết**. Nghe nói, lúc vực ngoại mở, từ thông đạo sẽ **toả ra rất nhiều linh khí** — hít được một hơi, bằng **mấy ngày** tu luyện thường."
+- DẪN: "Tiểu phái, gia tộc, tán tu — **không có tư cách** vào vực ngoại. Họ tới để **xem cho biết**. Nghe nói, lúc vực ngoại mở, từ thông đạo sẽ **toả ra rất nhiều linh khí** — hít được một hơi, bằng **mấy lần** ngày thường."
 
 #### S57-09 · 4.0s · TOÀN · MÁY: YÊN
 - Diễn: người trong phường thị **dồn ra**, tìm chỗ đứng trên đồi.
@@ -203,10 +203,6 @@ Miệng cốc (trận bát giác) ở **giữa nền**, hai núi hai bên. **Ch�
 #### S57-46 · 5.0s · CẬN TT5 · MÁY: YÊN
 - TT5 (cười khẩy): "**Hợp Hoan Tông**! Ta biết con bé **Vương Dĩnh** lẳng lơ kia — nó mà xuất hiện, cách mười mấy dặm ta cũng **ngửi thấy mùi**……"
 
-#### S57-46a · 2.4s · CẬN TT4 · MÁY: YÊN
-- Diễn: TT4 nhìn kỹ đoàn áo hồng, gật gù.
-- TT4: "Đúng thế — là **Hợp Hoan Tông**!"
-
 #### S57-47 · 5.0s · TRUNG TRH + TRN · MÁY: YÊN
 - Diễn: hai Nguyên Anh Hợp Hoan Tông — **Trần Hoan** và **Trần Nghiên** — mặt lập tức **âm trầm**; hai người nhìn nhau, **thở dài** thầm, rồi lấy lại vẻ thường.
 
@@ -313,7 +309,7 @@ Miệng cốc (trận bát giác) ở **giữa nền**, hai núi hai bên. **Ch�
 - ÂT: tim đập → cắt đen. Chữ: "Tập sau: **Thiên Huyễn Biến**".
 
 ---
-**Tổng ≈ 357 s hình + giọng tự giãn (giong.py) → ~8'00"** (73 shot). Máy chuyển động: S57-04, 06, 07, 10, 12, 14, 22, 28, 39, 56, 57, 59, 67, 72 → **59/73 shot máy yên**.
+**Tổng ≈ 355 s hình + giọng tự giãn (giong.py) → ~8'00"** (72 shot). Máy chuyển động: S57-04, 06, 07, 10, 12, 14, 22, 28, 39, 56, 57, 59, 67, 72 → **58/72 shot máy yên**.
 **Khối đặc sắc:** S57-03…12 (**trước ngày mở: phường thị trăm năm — chính ngọ — cốc hình hồ lô, trận bát giác**), S57-13…36 (**lần sáng 1: DHN bóp hồn — bàn tán — Tân Hải 25 còn 8 — Thượng Quan Vân châm chọc — "chết hết" — màn sáng truyền âm — "thần thánh phương nào"**), S57-37…53 (**lần sáng 2: Hợp Hoan — NGHĨ DHN "lên trời xuống đất" — Vương Dĩnh ngọc giản — Trần Nghiên bóp nát — Tân Hải gật**), S57-54…56 (bất an), S57-57…62 (**Lâm Dịch tới — Nguyên Anh khom lưng — Hư Mi**), S57-63…70 (**nhân khôi — Thi Âm huỷ tư cách, "đoạt xá thành công" — Vô Phong Cốc huỷ, giữ được hai khối — khách khanh lão tổ**), S57-71…72 (**tia nguyền rủa tới gần**).
 **Nhân vật cần:** DHN + HK, **TH (mới)**, **TQV (mới)**, HM, PMD ×8, TRH, TRN, VD2, HHQ ×12, LD, PNT, LGTD, **LMD (mới)**, **NK ×5 (mới)**, NA ×8, TT ×30. **Bối cảnh:** **B86 mới** (ngoài Quyết Minh cốc: đồi thấp, rừng thưa, phường thị lều vải, miệng hồ lô hai núi, lối nhỏ, **trận bát giác** khắc đá). **Đạo cụ:** **hồn kỳ** (cờ đen nhỏ, đốm hồn vàng), ngọc giản truyền âm, cờ hiệu các phái. **Hiệu ứng mới:** **đốm hồn bị bóp tan thành khói**, **trận bát giác sáng**, **vòm sáng chặn thần thức**, **vòng sáng truyền tống dựng đứng 10 trượng**, **âm hàn khí sát đất** (nhân khôi), méo nhiệt trưa.
 
@@ -323,3 +319,4 @@ Miệng cốc (trận bát giác) ở **giữa nền**, hai núi hai bên. **Ch�
 - Đối chiếu bản dịch Việt (Việt 96–97): nội dung trùng khớp bản Trung; tên/ xưng hô theo bản Việt: **lão tổ**, **Tân huynh / Thượng Quan lão đệ / Hư Mi đạo hữu**, **nhân khôi**, **khách khanh lão tổ**, **Phúc Điền phái**, **Tịch Diệt Tông**. Bản Việt viết "Phiêu Miễu" — giữ "Phiêu Miểu" theo từ điển.
 - Thêm: S57-16 DẪN nói rõ hồn bị bóp là **hồn tộc nhân Vương gia** (truyện ngầm hiểu — hồn kỳ đã thu hồn tộc nhân ở ch104); S57-05 cảnh kẻ thù đánh nhau và S57-17…21 giọng quần chúng là lời truyện; không thêm tình tiết.
 - Đối chiếu bản dịch Việt (02/01/2027): thêm S57-46a (một tu sĩ xác nhận "Đúng thế — là Hợp Hoan Tông!", câu bản Việt có mà bản rút gọn thiếu); sửa thoại: không. Giữ theo bản Trung chỗ lệch: Vương Dĩnh "cách mười mấy dặm" (Việt: mười trượng), vòng sáng "mười trượng" (Việt: mười thước), Lâm Dịch liếc "tây bắc" (Việt: liếc đám người đó), DHN "khát máu" (Việt: mặt hơi hồng), "không ăn vạ", "sát ý" (Việt không có).
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-113.md, chuong-114.md): **bỏ S57-46a** ("Đúng thế — là Hợp Hoan Tông!" chỉ bản Việt có, bản Trung không — không thêm khi bản gốc không xác nhận); **sửa DẪN S57-08**: hít một hơi linh khí bằng "mấy lần ngày thường" (Trung) thay "mấy ngày tu luyện" (Việt). Thượng Quan Vân = lão tổ Nguyên Thiên phái (Trung có, Việt bỏ tên phái) — giữ. Còn 72 shot.

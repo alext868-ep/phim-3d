@@ -1,6 +1,6 @@
 # Tập 55 — "Liễu Mi" (Chương 109–110)
 
-~8'40" · 85 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật mục "Chương 101–110" trong `VIEC-MAC.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (B81, B83; **B84 mới** — chỗ tập hợp Huyền Đạo Tông) · tóm tắt `truyen/tom-tat-chuong-101-110.md` (chương 109, 110).
+~8'35" · 84 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật mục "Chương 101–110" trong `VIEC-MAC.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (B81, B83; **B84 mới** — chỗ tập hợp Huyền Đạo Tông) · tóm tắt `truyen/tom-tat-chuong-101-110.md` (chương 109, 110).
 Mã: VL27A = vuong-lam-27t-ao-den · LS = ly-son · PM = dao-nhan-phieu-mieu-truc-co (thanh niên áo trắng — Tập 54 S54-82) · HH = nu-de-tu-hop-hoan (nữ dẫn đầu Hợp Hoan Tông, áo hồng) · HHQ = đệ tử Hợp Hoan quần chúng ×~12 · LGD = lao-gia-dan-vo-phong · VPQ = de-tu-vo-phong ×17 (nhân bản) · NGU = quần chúng các phái khác · LM = lieu-mi-truc-co (+ **phất trần** sợi như tóc trắng, cán như ngọc đen) · LP = lieu-phong-30t · MSH = ma-su-huynh · HDQ = đệ tử Huyền Đạo Tông quần chúng ×7 · PNT = phac-nam-tu (chỉ nhắc) · hồi tưởng: cha-me VL (gương mặt hiền — Tập 52 S52-79 trở về trước), Liễu Mi ~18 ở Hằng Nhạc (Tập 20).
 **Lưu ý dàn dựng:** người chết = **hoá tượng băng**, không máu (MSH: vết thương ngực **chỉ là vòng băng lam**, không lộ thịt). Hạt gạo nổ: **đốm xanh → chói → vòng sóng lam thẫm** như thuỷ triều (như Tập 54 S54-25 nhưng dữ hơn). Đoạn cô gái Hợp Hoan sợ quá **ướt quần** → dựng kín: chỉ **mặt đỏ bừng**, hai tay **che vạt váy**, VL nhíu mày đẩy cô xa ra — không cận chỗ ướt.
 
@@ -311,7 +311,7 @@ Thung: VL + LS **trái**, lão + Vô Phong Cốc **phải**, Hợp Hoan **phải
 
 #### S55-70 · 5.0s · CẬN MSH · MÁY: YÊN
 - Diễn: lão **ngẩn** — rồi **cười lạnh**.
-- MSH: "**Thì ra là ngươi!** Dư nghiệt Hằng Nhạc — dù đã Trúc Cơ, cũng **không đủ tư cách** tới trước mặt lão phu mà nói ngông. **Cút!**"
+- MSH: "**Dư nghiệt Hằng Nhạc** — dù đã Trúc Cơ, cũng **không đủ tư cách** tới trước mặt lão phu mà nói ngông. **Cút!**"
 
 #### S55-71 · 4.0s · TOÀN · MÁY: YÊN + VA
 - Diễn: MSH **phất tay áo** — **một trận bão** nổi lên (xoáy gió cuốn đá, lá), chớp mắt thổi tới trước VL27A.
@@ -336,10 +336,6 @@ Thung: VL + LS **trái**, lão + Vô Phong Cốc **phải**, Hợp Hoan **phải
 
 #### S55-77 · 4.0s · TOÀN HDQ · MÁY: YÊN
 - Diễn: đệ tử Huyền Đạo Tông **mặt đại biến**, lùi sát vào nhau.
-
-#### S55-77a · 6.0s · CẬN LP + hình mờ · MÁY: YÊN
-- Hình mờ 1.5s (ấm vàng): LP ngồi giữa trận, PNT (bóng, lưng) đặt tay trên đỉnh đầu y — linh quang bừng lên; chữ nhảy góc "hơn một năm trước".
-- DẪN: "Bao năm nay — Liễu Phong vẫn lặng lẽ lấy Vương Lâm làm **mục tiêu phải vượt qua**. Hơn một năm trước, nhờ **Phác Nam Tử** giúp, y Trúc Cơ thành công — cứ ngỡ mình **đã vượt được** Vương Lâm."
 
 #### S55-78 · 6.0s · CẬN LP · MÁY: YÊN
 - Diễn: LP **đứng sững**, tim lạnh, trán **mồ hôi**.
@@ -375,7 +371,7 @@ Thung: VL + LS **trái**, lão + Vô Phong Cốc **phải**, Hợp Hoan **phải
 - ÂT: đá khép → đen. Chữ: "Tập sau: **…**" (tên điền khi viết Tập 56).
 
 ---
-**Tổng ≈ 427 s hình + khoảng thở giọng → ~8'40"** (85 shot). Máy chuyển động: S55-09, 16, 20, 24, 25, 26, 29, 41, 49, 51, 52, 53, 59, 60, 63, 74, 84 → **68/85 shot máy yên**.
+**Tổng ≈ 421 s hình + khoảng thở giọng → ~8'35"** (84 shot). Máy chuyển động: S55-09, 16, 20, 24, 25, 26, 29, 41, 49, 51, 52, 53, 59, 60, 63, 74, 84 → **67/84 shot máy yên**.
 **Khối đặc sắc:** S55-03…08 (Phiêu Miểu Tông bỏ tư cách, các phái mở túi rời đi), S55-09…17 (**lão giả đan — Thiên Lôi Phong Hoả Tán**), S55-18…30 (**hạt gạo bị lửa vàng bọc — "Nổ!" — sóng thuỷ triều 300 trượng: gió hoá tinh thể, lửa vàng đông trong băng vẫn như cháy, lão giữ vẻ khinh thường, 17 đệ tử thành băng — vùng cấm sự sống**), S55-34…41 (**bảy lệnh bài — ba suất — quá ba chưa huỷ thì huỷ tư cách**), S55-42…49 (**"Liễu Mi trưởng lão" — Phác Nam Tử giúp Trúc Cơ — nhớ cha mẹ, tim quặn**), S55-58…66 (**cột sáng — Liễu Mi nâng bình báu, phất trần — Liễu Phong "Vương sư huynh"**), S55-67…73 (**Mã sư huynh — bão hoá băng — một kiếm**), S55-74…78 (sát ý không giữ nữa, kiếm khựng), S55-79…82 (**Liễu Mi ném lệnh bài, không nói một câu — thở dài u uẩn**), S55-83…84 (**bóp nát bốn lệnh bài** — bế quan).
 **Nhân vật cần:** VL27A, LS, PM, HH, HHQ ×~12, LGD, VPQ ×17, NGU, **LM** (Trúc Cơ) + **phất trần** (đạo cụ — VIEC-MAC ghi còn thiếu, phim-3d dựng bằng code), LP, MSH, HDQ ×7; hồi tưởng: cha mẹ VL, Liễu Mi ~18. **Bối cảnh:** B81 (thung), B83 (thạch phủ), **B84 mới** (chỗ tập hợp Huyền Đạo Tông — bãi đá giữa rừng, đất cày xới sau ác đấu). **Đạo cụ:** lệnh bài ×7 (4 bị bóp), túi trữ vật (lộn ngược), hạt gạo xanh, **Thiên Lôi Phong Hoả Tán** (ô ba tấc hoạ tiết lửa vàng), ngọc giản truyền tin, **phất trần**. **Hiệu ứng mới:** **ô bung — gió xoáy + lửa vàng tách khỏi ô**, **sóng xung kích băng kiểu thuỷ triều**, **gió hoá tinh thể rơi**, **lửa đông trong băng vẫn sáng**, **cột sáng tròn trận pháp** + người ngồi bắt ấn, **bão hoá băng cách 5 trượng**, lệnh bài bóp vỡ thành bụi sáng.
 
@@ -385,3 +381,4 @@ Thung: VL + LS **trái**, lão + Vô Phong Cốc **phải**, Hợp Hoan **phải
 - Dàn dựng: vết thương MSH thể hiện bằng **vòng băng lam cỡ miệng bát** (không lộ thịt); chi tiết "quần ướt" giữ bằng **DẪN** + diễn che vạt váy, không cận. Hình mờ S55-37 (Dạ Tự Tại/ TDN) chỉ minh hoạ điều truyện nhắc lại, không thêm tình tiết.
 - Tên tập sau để "(chương 111)" — sẽ đặt khi đọc lô chương 111–120.
 - Đối chiếu bản dịch Việt (02/01/2027): thêm S55-77a (Liễu Phong vẫn lấy VL làm mục tiêu vượt qua; hơn một năm trước nhờ Phác Nam Tử Trúc Cơ, tưởng đã vượt — làm nền cho nỗi sợ S55-78); sửa thoại S55-47, S55-48 (gọi Liễu Mi là "nàng"), S55-70 ("Thì ra là ngươi!", lão Mã tự xưng "lão phu").
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-109.md, chuong-110.md): bản Trung khớp kịch bản ở mọi chỗ lệch Trung–Việt (trượng chứ không "thước", đặt lệnh bài chứ không ném, ô mở nửa, vùng cấm sự sống, Lý Sơn cười khổ, chuỗi cột sáng, tay như nâng bình báu, "dư nghiệt Hằng Nhạc", "không giữ nữa"). **Bỏ S55-77a** (Liễu Phong lấy VL làm mục tiêu, hơn một năm trước Trúc Cơ — chỉ bản Việt có, bản Trung không có); **sửa S55-70** bỏ câu "Thì ra là ngươi!" (chữ riêng bản Việt, thay cho ý "dư nghiệt Hằng Nhạc" đã có). Còn 84 shot.

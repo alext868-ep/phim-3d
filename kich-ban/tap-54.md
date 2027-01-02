@@ -268,7 +268,7 @@ Hang: VL ngồi **giữa**, quả cầu/ hạt gạo trước mặt **phải khu
 
 #### S54-58 · 6.0s · TRUNG TNVP · MÁY: YÊN
 - Diễn: một trung niên bước ra **ôm quyền**.
-- TNVP: "**Lý Sơn** sư đệ — lệnh bài tư cách, Huyền Đạo Tông các ngươi **chỉ cần một** là đủ; ngươi lấy nhiều thế làm gì? Sao không giao ra — chúng ta tự nhiên **không làm khó**."
+- TNVP: "**Lý Sơn** sư đệ — lệnh bài tư cách, Huyền Đạo Tông các ngươi **chỉ cần một** là đủ; ngươi lấy nhiều thế làm gì? Ngươi cứ đưa ra đây — chúng ta **cũng sẽ không làm khó** ngươi."
 
 #### S54-59 · 3.6s · CẬN TVP · MÁY: YÊN
 - Diễn: trong đệ tử **Vô Phong Cốc**, một thanh niên **hừ lạnh**.
@@ -372,11 +372,9 @@ Hang: VL ngồi **giữa**, quả cầu/ hạt gạo trước mặt **phải khu
 - Diễn: VL27A **liếc** một cái — y **run bắn**, im bặt.
 - DẪN: "Trong lòng y — **sóng to gió lớn**."
 
-#### S54-81a · 7.0s · CẬN LS + hình mờ · MÁY: YÊN
-- Hình mờ 2.0s (màu ấm, viền mờ): Tập 20 — ngày Huyền Đạo Tông giao đấu ở Hằng Nhạc, VL trẻ bất ngờ nổi lên; đệ tử Huyền Đạo Tông chỉ trỏ; Lý Sơn đứng sau nghiến răng.
-- DẪN: "Cái tên Vương Lâm — ở Huyền Đạo Tông **rất nổi tiếng**. Năm ấy đấu với Hằng Nhạc, cậu bất ngờ nổi lên, khiến mấy đệ tử quan trọng của Huyền Đạo Tông lấy cậu làm **mục tiêu phấn đấu**. Người Lý Sơn muốn vượt nhất — cũng là cậu; y từng **nguyền rủa** cái tên ấy không biết bao nhiêu lần."
-- NGHĨ LS: "Lên tới **Ngưng Khí tầng mười bốn** — ta cứ tin mình sắp vượt được hắn……"
-- DẪN: "Giờ y mới hiểu: khoảng cách giữa y và Vương Lâm — **trời với đất**. Mới mấy năm — đối phương đã tuỳ ý chém Trúc Cơ — **tiến bộ quá kinh người**."
+#### S54-81a · 4.0s · CẬN LS · MÁY: YÊN
+- Diễn: Lý Sơn ngây người nhìn VL27A, môi run, mặt trắng bệch.
+- DẪN: "Giờ y mới **ngẩn ra** nhận thấy: khoảng cách giữa y và Vương Lâm — **trời với đất**. Mới mấy năm — đối phương đã **nhẹ nhàng** chém liền Trúc Cơ — **tiến bộ quá kinh người**."
 
 #### S54-82 · 8.0s · TOÀN → CẬN · MÁY: đẩy vào 8% — kết tập
 - Diễn: mọi người xung quanh **lặng**, nhìn nhau — lòng lạnh; lâu sau, **một thanh niên áo trắng** (phải) **thở dài**, nhìn sâu VL27A.
@@ -387,7 +385,7 @@ Hang: VL ngồi **giữa**, quả cầu/ hạt gạo trước mặt **phải khu
 - ÂT: gió → đen. Chữ: "Tập sau: **Liễu Mi**".
 
 ---
-**Tổng ≈ 407 s hình + khoảng thở giọng → ~8'25"** (83 shot). Máy chuyển động: S54-04, 10, 11, 12, 19, 25, 30, 36, 39, 45, 56, 69, 74, 79, 81, 82 → **67/83 shot máy yên**.
+**Tổng ≈ 404 s hình + khoảng thở giọng → ~8'25"** (83 shot). Máy chuyển động: S54-04, 10, 11, 12, 19, 25, 30, 36, 39, 45, 56, 69, 74, 79, 81, 82 → **67/83 shot máy yên**.
 **Khối đặc sắc:** S54-03…06 (ba tháng — thấy VL là nhường đường, khoét hang), S54-07…12 (**nội thị: tơ lam thẫm — nguyên nhân biến dị**), S54-13…20 (**nén cầu băng thành hạt gạo xanh**), S54-21…30 (**thử: ba trăm trượng thành thế giới lam, chính VL cứng đờ — "pháp bảo tốt nhất"**), S54-31…36 (ba hạt là cực hạn, định gộp), S54-37…47 (**gộp hai hạt — thời gian như ngừng; hạt thứ ba → thuấn di, nghìn trượng băng tuyết**), S54-48…51 (thạch phủ mới, ba hạt hai hạt đậm), S54-52…56 (kiếm mang thuộc tính cực — "Là hắn?"), S54-57…72 (**Lý Sơn bị vây — chuyện trộm lệnh bài — quỳ đặt ba lệnh bài**), S54-73…79 (**năm bước**), S54-80…82 (**"Ngươi… Vương Lâm!!" — "Trúc Cơ."**).
 **Nhân vật cần:** VL27A, **LS** (đã có Tập 22 — giờ lớn hơn vài năm, vẫn Ngưng Khí), TNVP, TVP, TAT, PNT (bóng), NGU ×~20 (năm màu áo), ĐTHĐ ×4. **Bối cảnh:** B81 (rừng, thung), **B83 mới** (hang vách cốc + thạch phủ lớn hơn), hồi tưởng Tập 22 (Hằng Nhạc). **Đạo cụ:** CHAU, tiểu kiếm xanh, bình sương âm hàn, đá trận + ngọc phù phòng ngự, lệnh bài tư cách ×3, pháp bảo ẩn thân (vòng ngọc), chuông vàng. **Hiệu ứng mới:** **nội thị phóng sát thấy tơ lam thẫm**, **cầu băng có tơ co dần**, **hạt gạo xanh** (hạt nhỏ + quầng lớn), **sóng băng tròn lan mặt đất** (300 trượng / nghìn trượng), **hai hạt hoà làm một**, **bụi đứng yên giữa không** (thời gian như ngừng), **người ẩn thân mờ nửa** (Lý Sơn).
 
@@ -396,3 +394,4 @@ Hang: VL ngồi **giữa**, quả cầu/ hạt gạo trước mặt **phải khu
 - Đủ theo thứ tự chương 108: ra cửa hang, hơn trăm người năm nhóm vây thanh niên; trung niên ôm quyền (Lý Sơn sư đệ, chỉ cần một, giao ra không làm khó); thanh niên Vô Phong Cốc hừ lạnh (giao lệnh bài không thì chết chắc); là Lý Sơn, từng dính dáng ở Hằng Nhạc; đại diện Huyền Đạo Tông, chỉ y Ngưng Khí (cốc chỉ giới hạn trên, hầu như không phái nào cử Ngưng Khí); theo vì làm pháp bảo, đan giả, ngón trộm; Phác Nam Tử phá lệ, cho pháp bảo ẩn thân, dùng nhiều mất hiệu lực; có bản lĩnh, đồng môn yểm hộ, mò nhiều thứ, ba lệnh bài, cộng của tông là bốn; phái mất đánh điên cuồng phái khác → vô số trận; quá tham, thấy người là trộm, hiệu lực giảm, lệnh bài thứ năm mất hẳn, bị phát hiện; tông cứu, giữ mạng; chuyện lan, thôi đánh, cùng kéo tới chỗ tập hợp HĐT; bị vây, lẻn qua địa đạo đào sẵn; ra bị phát hiện, chạy, ngoái lại suýt quỵ, hơn trăm Trúc Cơ ngự kiếm đuổi → cảnh vừa rồi; phịch quỳ, dứt khoát đặt ba lệnh bài; im bặt; ba phái mất mỗi phái xông mấy người nhặt, phái khác cùng ngăn; VL mắt loé lao tới; người chặn bị dẫn lực chộp ném ra sau; mấy cú gần tới; nhiều người từng thấy VL kinh hãi kêu khổ dừng; kẻ chỉ nghe chưa thấy xông lên, tiểu kiếm hiện hơi dừng một nhịp rồi lập loè quanh người, mỗi loé một tượng băng; thầm thở dài kiếm có vấn đề, không thuận tay, may nhẹ, tăng khống chế bỏ qua được; không Trúc Cơ nào cản; pháp bảo trưởng bối tặng thành cục băng — pháp bảo tốt nhất là linh lực; năm bước mỗi bước mấy người chết; người ít dần, lui xa; đứng trước LS, y sợ không ngẩng; chộp ba lệnh bài, trầm ngâm, cất; "giao hết mọi lệnh bài, không thì chết"; giọng quen, ngẩng, "ong", "Ngươi… Vương Lâm!!"; VL liếc, run, im; sóng to gió lớn, trời với đất, mấy năm mà chém liên tiếp Trúc Cơ; mọi người nhớ lời đồn, lòng lạnh; lâu sau thanh niên áo trắng thở dài hỏi tu vi; "Trúc Cơ."
 - Câu NGU "Là hắn… ác ma đó!" (S54-75) là lời quần chúng minh hoạ cho "kinh hãi kêu khổ" (truyện không ghi lời) — giữ ngắn, không thêm tình tiết.
 - Đối chiếu bản dịch Việt (02/01/2027): thêm S54-81a (vì sao Lý Sơn chấn động — Vương Lâm nổi danh ở Huyền Đạo Tông từ trận với Hằng Nhạc, là người y muốn vượt nhất, từng nguyền rủa; tưởng lên Ngưng Khí tầng 14 sẽ vượt; nay cách trời với đất — phần "trời với đất" dời từ S54-81 sang); sửa thoại S54-80 ("Đem hết lệnh bài ngươi có ra đây — không thì, chết!").
+- Đối chiếu 3 nguồn (02/01/2027, kich-ban/DOI-CHIEU/chuong-107.md, chuong-108.md): Trung 107–108 ↔ Việt 90–91 (truyenhoan = metruyenchu). **Rút gọn S54-81a** (7.0s → 4.0s): bỏ hình mờ + DẪN "Vương Lâm nổi danh ở Huyền Đạo Tông, Lý Sơn nguyền rủa, tưởng tầng 14 sẽ vượt" — chỉ bản Việt có, bản Trung không; giữ phần Trung xác nhận ("trời với đất", mấy năm mà chém liền Trúc Cơ). Câu chữ theo bản Việt: S54-58 ("Ngươi cứ đưa ra đây…"). Kịch bản vốn đã theo Trung ở các chỗ bản Việt lệch: 300 trượng/ nghìn trượng (Việt: 300 thước/ một dặm), "mấy chục hạt" (Việt: mười mấy), hạt gạo "không cùng hạng" (Việt ngược nghĩa), tối (Việt: nửa đêm), mấy ngọc phù lấy từ túi người khác, thuộc tính "cực" (Việt: cực hàn), cốc chỉ giới hạn tu vi trên (Việt: mỗi phái một Ngưng Khí), đan **giả**, **ba** lệnh bài trộm/ **bốn** tổng/ lộ ở cái **thứ năm**/ đặt **ba** lệnh bài/ **ba** phái mất (Việt: 2/3/4/2/2), **địa đạo đào sẵn** (Việt: lấy cớ), kiếm khựng một nhịp rồi lập loè. Số shot không đổi (83).
