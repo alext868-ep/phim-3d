@@ -239,6 +239,15 @@ export class DienAnh {
       // vải (lượt 27): ánh lụa mềm theo hướng nhìn (matcap MToon, cộng như viền, nhuốm màu áo) → áo có độ bóng + khối theo nếp, không còn nhựa phẳng
       // VẢI (phim-my-thuat 02/01/2027, chủ dự án: "bóng như giấy bóng"): bỏ ánh lụa matcap lượt 27. Theo loại vải (VAI_LOAI): thô/ đay MỜ hẳn (không matcap, viền sáng rất nhẹ, chuyển bóng mềm),
       // lụa/ gấm ánh rất nhẹ CHỈ ở viền (sheen vải). Mọi loại: vân dệt mịn + biến thiên màu nhẹ + nếp tối (bóng đổ trong nếp sâu hơn). Loại: nv.loaiVai (shot "vai": "lua"|"tho"|"day") hoặc đoán theo vai.
+      // BƯỚC NHẢY 1b: tóc — chuyển bóng mềm hơn + dải ánh sợi (anisotropic giả) vòng quanh đầu, bẻ theo sợi dọc, nhuốm màu tóc, theo ánh sáng. Chỉnh/ tắt: "dienanh": {"toc_anh": 1 | 0}
+      if (/HAIR/i.test(x.name || '') && !x.userData._toc && (p.toc_anh ?? 1) > 0 && x.isShaderMaterial) { x.userData._toc = 1; const ta = p.toc_anh ?? 1; if (x.shadingToonyFactor != null) x.shadingToonyFactor = Math.min(x.shadingToonyFactor, 0.6);
+        const cu = x.onBeforeCompile, ck = x.customProgramCacheKey?.bind(x);
+        x.onBeforeCompile = (sh, r) => { cu?.call(x, sh, r); if (!sh.fragmentShader.includes('// #include <envmap_fragment>')) return;
+          sh.fragmentShader = sh.fragmentShader.replace('// #include <envmap_fragment>', `{ vec3 nV = normalize(normal); float band = exp(-pow((nV.y - 0.42) / 0.13, 2.0)) * (1.0 - 0.6 * abs(nV.x)) * step(0.0, nV.z);
+            float soi = 0.55 + 0.45 * sin(uv.x * 420.0 + sin(uv.y * 37.0) * 3.0) * sin(uv.x * 157.0 + 1.3); float L = dot(col, vec3(0.3, 0.59, 0.11));
+            col += (col * 3.0 + vec3(0.32, 0.32, 0.36)) * band * soi * ${ta.toFixed(3)} * clamp(L * 8.0, 0.45, 1.0); } // ánh sợi tóc
+  // #include <envmap_fragment>`); };
+        x.customProgramCacheKey = () => (ck ? ck() : '') + 'toc' + ta; x.needsUpdate = true; }
       if (/CLOTH|Tops|Bottoms|huku/i.test(x.name || '') && !x.userData._vai) { x.userData._vai = 1; const L = VAI_LOAI[nv.loaiVai || doanVai(nv.ma)] || VAI_LOAI.tho;
         if (x.matcapFactor) { if (L.anh > 0) { x.matcapTexture = matcapVien(); const c0 = (x.color || new THREE.Color(1, 1, 1)).clone(); const mx = Math.max(c0.r, c0.g, c0.b, 0.05); x.matcapFactor.setRGB(0.5 + 0.5 * c0.r / mx, 0.5 + 0.5 * c0.g / mx, 0.5 + 0.5 * c0.b / mx).multiplyScalar(L.anh); } else x.matcapFactor.setRGB(0, 0, 0); }
         if (x.parametricRimColorFactor) { const cv = (x.color || new THREE.Color(1, 1, 1)).clone(); const sang = Math.max(cv.r, cv.g, cv.b); x.parametricRimColorFactor.copy(cv.lerp(new THREE.Color(1, 1, 1), sang < 0.15 ? 0.55 : 0.3)).multiplyScalar(L.vien * (sang < 0.15 ? 1.6 : 1)); x.parametricRimFresnelPowerFactor = L.vienMu; if (x.parametricRimLiftFactor != null) x.parametricRimLiftFactor = 0; } // sheen vải: fresnel RỘNG + yếu + màu vải pha sáng (vải đen được sheen xám mềm → hiện nếp, khối)
@@ -256,6 +265,8 @@ export class DienAnh {
       if (x.shadeColorFactor && !x.userData._daBong) { x.userData._daBong = 1;
         if (da) { x.shadeColorFactor.lerp(new THREE.Color(0.95, 0.72, 0.68).multiply(x.color || new THREE.Color(1, 1, 1)), 0.35); if (x.emissive) { x.emissive.add(new THREE.Color(1, 0.72, 0.6).multiplyScalar(p.da_am ?? 0.03)); } if (x.parametricRimColorFactor) x.parametricRimColorFactor.multiplyScalar(0.6); if (x.color) x.color.multiply(new THREE.Color(...(p.da_mau || [1, 0.95, 0.9]))); }
         else x.shadeColorFactor.multiply(new THREE.Color(...p.bong));
+        // BƯỚC NHẢY 1a (phim-my-thuat 02/01/2027): da bán tả thực — chuyển sáng-tối mềm (toony thấp), bóng da đỏ ấm (tán xạ dưới da giả). Chỉnh: "dienanh": {"da_mem": 0.42} (1 = toon gắt cũ)
+        if (da && x.shadingToonyFactor != null) { x.shadingToonyFactor = Math.min(x.shadingToonyFactor, p.da_mem ?? 0.42); x.shadeColorFactor.lerp(new THREE.Color(0.9, 0.55, 0.5).multiply(x.color || new THREE.Color(1, 1, 1)), 0.25); }
         if (x.shadingShiftFactor != null) x.shadingShiftFactor = Math.min(x.shadingShiftFactor, -0.05); }
     } });
   }

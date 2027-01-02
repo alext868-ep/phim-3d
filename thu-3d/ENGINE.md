@@ -297,3 +297,7 @@ Luật + công thức đầy đủ: `.claude/skills/phim-3d/canh-danh.md`. Trậ
   | `lua` lụa/ gấm | 0,10 chỉ ở mép | 0,32 | 3,2 | 0,70 | 0,86 | 1600 | 0,03 | 0,04 |
   Sheen = fresnel rộng, yếu, màu vải pha sáng (vải đen ×1,6 pha 55% trắng → nếp xám mềm), trộn theo ánh sáng (chỗ tối không tự sáng). Vân dệt + sợi không đều + loang màu chèn vào shader MToon (trước alphamap).
 - Loại vải: shot `"vai": "lua"|"tho"|"day"` trong nv; không ghi → đoán theo tên mẫu (tiên nhân/ trưởng lão/ chưởng môn/ công chúa/ Tư Đồ Nam… = lụa; rách/ ăn mày/ dân làng/ tạp dịch = đay; còn lại thô).
+
+### Bước nhảy 1a/1b: da + tóc bán tả thực (phim-my-thuat 02/01/2027) — ảnh `xuat/anh-thu/da-toc-truoc-sau.jpg`; kế hoạch `xuat/BUOC-NHAY-LON.md`
+- Da (vật liệu SKIN/ FACE): `shadingToony` ≤ 0,42 (chuyển sáng-tối mềm), màu bóng pha 25% đỏ ấm (tán xạ dưới da giả). Chỉnh `"dienanh": {"da_mem": 0.42}` (1 = toon gắt cũ).
+- Tóc (vật liệu HAIR): toony ≤ 0,6 + **dải ánh sợi** (anisotropic giả) quanh đầu theo pháp tuyến nhìn, bẻ vụn theo sợi dọc UV, nhuốm màu tóc, theo độ sáng cảnh. Chỉnh/ tắt `"dienanh": {"toc_anh": 1 | 0}`.
