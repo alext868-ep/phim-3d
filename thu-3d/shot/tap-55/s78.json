@@ -1,0 +1,283 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [],
+ "nv": {
+  "h2": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.17,
+      -0.52
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.7,
+    "sad": 0.6
+   }
+  },
+  "h3": {
+   "ma": "de-tu-huyen-dao-nu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.4000000000000004,
+      -0.96
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.7,
+    "sad": 0.6
+   }
+  },
+  "h4": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.1,
+      -1.7999999999999998
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.7,
+    "sad": 0.6
+   }
+  },
+  "h5": {
+   "ma": "de-tu-huyen-dao-nu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.4000000000000004,
+      -2.64
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.7,
+    "sad": 0.6
+   }
+  },
+  "h6": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.17,
+      -3.08
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.7,
+    "sad": 0.6
+   }
+  },
+  "h7": {
+   "ma": "de-tu-huyen-dao-nu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.05,
+      -2.93
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.7,
+    "sad": 0.6
+   }
+  },
+  "h8": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.62,
+      -2.2399999999999998
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.7,
+    "sad": 0.6
+   }
+  },
+  "h0": {
+   "ma": "lieu-phong-30t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.82,
+      -0.75
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.8,
+    "sad": 0.8
+   },
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ],
+    [
+     2.6,
+     "nv:h1"
+    ],
+    [
+     4.2,
+     "nv:vl"
+    ]
+   ]
+  },
+  "h1": {
+   "ma": "ma-su-huynh",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      3.25,
+      -0.07
+     ],
+     "huong": -110,
+     "p": {
+      "spine": [
+       -0.1,
+       0,
+       0
+      ],
+      "head": [
+       -0.2,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 1,
+    "aa": 0.6
+   },
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ],
+   "khong_chop": true,
+   "cam": [
+    [
+     "bat",
+     "chest",
+     {
+      "scale": 0.5
+     }
+    ]
+   ]
+  },
+  "lm": {
+   "ma": "lieu-mi-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      2.6,
+      -1.2
+     ],
+     "huong": -100,
+     "cao": 0,
+     "mo_mat": true,
+     "p": {
+      "handR": [
+       -0.1,
+       1.05,
+       0.3
+      ],
+      "handL": [
+       0.1,
+       1.05,
+       0.3
+      ],
+      "fingR": "palm",
+      "fingL": "palm"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1,
+    "relaxed": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "h0",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "h0",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "lp",
+   "text": "Vương Lâm này quá lợi hại… Chẳng lẽ năm xưa hắn giấu thực lực? Tu vi quỷ dị khó lường — ngay Mã sư huynh Trúc Cơ trung kỳ cũng chết dưới một kiếm… Rốt cuộc hắn tu vi gì……",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "h0"
+  },
+  {
+   "vai": "dan",
+   "text": "Càng nghĩ — càng kinh."
+  }
+ ],
+ "ma": "s78"
+}

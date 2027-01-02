@@ -1,0 +1,147 @@
+{
+ "dai": 4.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "p": {
+   "ma": "dao-nhan-phieu-mieu-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.4,
+      2.6
+     ],
+     "huong": -120,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.4,
+      2.6
+     ],
+     "huong": -120,
+     "p": {
+      "head": [
+       0,
+       0.25,
+       0
+      ]
+     },
+     "t0": 1.6
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.4,
+      2.6
+     ],
+     "huong": -120,
+     "p": {
+      "head": [
+       0,
+       -0.25,
+       0
+      ]
+     },
+     "t0": 2.2
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0.4,
+      2.6
+     ],
+     "huong": -120,
+     "tay": "buong",
+     "t0": 2.8
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.3
+   },
+   "bieucam": [
+    [
+     0,
+     {
+      "surprised": 0.6
+     }
+    ],
+    [
+     1.4,
+     {
+      "happy": 0.4,
+      "sad": 0.5
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.0,
+      0.4
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "p",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "p",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Người ấy ngẩn ra — rõ ràng cho rằng Vương Lâm không muốn nói thật.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s03"
+}

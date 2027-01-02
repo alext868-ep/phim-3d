@@ -1,0 +1,53 @@
+{
+ "ma": "s46a",
+ "dai": 1.4,
+ "boicanh": "quang-truong",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "m": {
+   "ma": "lieu-mi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 20,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "m",
+    "bo": "dau",
+    "goc": 15,
+    "xa": 0.6,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "m",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.3,
+  "fade_ra": 0.3,
+  "loc": "sepia(0.55) saturate(1.2) brightness(1.05) blur(0.6px)"
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    -5.4,
+    0.02,
+    0.1
+   ],
+   "rot": [
+    -1.5708,
+    0,
+    0
+   ],
+   "co": 1.2
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.5,
+      0.4
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   }
+  },
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -7.1,
+      1.0
+     ],
+     "huong": 80,
+     "tay": "om"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.6,
+    "sad": 0.5
+   }
+  },
+  "hh": {
+   "ma": "nu-de-tu-hop-hoan",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -4.9,
+      0.0
+     ],
+     "huong": -100,
+     "p": {
+      "handR": [
+       -0.3,
+       1.3,
+       0.6
+      ],
+      "fingR": "chi"
+     },
+     "t0": 2.0
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -4.9,
+      0.0
+     ],
+     "huong": -100,
+     "tay": "buong",
+     "t0": 4.0
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.7,
+    "angry": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "hh",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "hh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "hh",
+   "text": "Ở chỗ tập hợp của Huyền Đạo Tông — giờ chắc còn vài người vây đánh. Lúc nãy chúng tôi vội bắt Lý Sơn, không để ý chỗ ấy — nhưng tôi chắc họ có lệnh bài.",
+   "at": 0.3,
+   "nv": "hh"
+  }
+ ],
+ "ma": "s43"
+}

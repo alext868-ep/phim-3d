@@ -1,0 +1,124 @@
+{
+ "dai": 3.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    -5.4,
+    0.02,
+    0.1
+   ],
+   "rot": [
+    -1.5708,
+    0,
+    0
+   ],
+   "co": 1.2
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.5,
+      0.4
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.6
+   }
+  },
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -7.1,
+      1.0
+     ],
+     "huong": 80,
+     "tay": "om"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.6,
+    "sad": 0.5
+   }
+  },
+  "hh": {
+   "ma": "nu-de-tu-hop-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.9,
+      0.0
+     ],
+     "huong": -100,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "surprised": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28,
+   "den": {
+    "fov": 26
+   }
+  }
+ ],
+ "am": {
+  "nhac": "tram"
+ },
+ "ma": "s49"
+}

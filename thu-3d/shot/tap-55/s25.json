@@ -1,0 +1,72 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0,
+    4,
+    0
+   ],
+   "r": 6,
+   "cao": 8,
+   "n": 240,
+   "mau": "lam2"
+  },
+  {
+   "loai": "la-bay",
+   "vi": [
+    0,
+    6,
+    0
+   ],
+   "tu": 0,
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ]
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.6,
+    6
+   ],
+   "nhin": [
+    0,
+    4,
+    0
+   ],
+   "fov": 60,
+   "den": {
+    "nhin": [
+     0,
+     6,
+     0
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "loc": "grayscale(0.6) sepia(0.5) hue-rotate(170deg) saturate(1.8) brightness(1.2)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Gió — vốn vô hình — dưới uy lực cực cảnh, hoá thành từng mảnh tinh thể lam, rơi từ trời xuống.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s25"
+}

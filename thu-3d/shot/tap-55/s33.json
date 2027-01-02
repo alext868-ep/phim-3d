@@ -1,0 +1,77 @@
+{
+ "dai": 3.6,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.5,
+      0.4
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.5,
+    "relaxed": 0.4
+   },
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.4,
+    "cao": -0.03
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     0.02,
+     0
+    ]
+   },
+   "fov": 24
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.5) contrast(1.2)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vì — ánh mắt lạnh của Vương Lâm — đã nhìn sang.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s33"
+}

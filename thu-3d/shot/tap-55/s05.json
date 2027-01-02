@@ -1,0 +1,156 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "p": {
+   "ma": "dao-nhan-phieu-mieu-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.4,
+      2.6
+     ],
+     "huong": -120,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0.4,
+      2.6
+     ],
+     "huong": 60,
+     "tay": "buong",
+     "t0": 0.6,
+     "tu_huong": -120,
+     "xoay": 0.5
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.2
+   }
+  },
+  "d0": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      4.0
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "d1": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.4000000000000004,
+      4.0
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "d2": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.2,
+      4.0
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "d3": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      4.9
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "d4": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.4000000000000004,
+      4.9
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "d5": {
+   "ma": "de-tu-phieu-mieu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.2,
+      4.9
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "p",
+    "bo": "dau",
+    "goc": -150,
+    "xa": 1.3,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "p",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tat",
+   "text": "Phiêu Miểu Tông từ bỏ tư cách vực ngoại — ngày mở cốc, chúng ta rời đi.",
+   "to": 1.05,
+   "at": 0.8,
+   "nv": "p"
+  }
+ ],
+ "ma": "s05"
+}

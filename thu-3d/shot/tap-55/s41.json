@@ -1,0 +1,144 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    -5.4,
+    0.02,
+    0.1
+   ],
+   "rot": [
+    -1.5708,
+    0,
+    0
+   ],
+   "co": 1.2
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.5,
+      0.4
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.15,
+    "relaxed": 0.3
+   }
+  },
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -7.1,
+      1.0
+     ],
+     "huong": 80,
+     "tay": "om"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.6,
+    "sad": 0.5
+   }
+  },
+  "hh": {
+   "ma": "nu-de-tu-hop-hoan",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -4.9,
+      0.0
+     ],
+     "huong": -100,
+     "p": {
+      "handR": [
+       -0.05,
+       1.2,
+       0.3
+      ],
+      "handL": [
+       0.05,
+       1.2,
+       0.3
+      ],
+      "fingR": "om",
+      "fingL": "om"
+     },
+     "t0": 0.6
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "surprised": 0.7
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "hh",
+    "bo": "dau",
+    "goc": 15,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "hh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28,
+   "den": {
+    "fov": 26
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "hh",
+   "text": "Đạo hữu — ba lệnh bài còn lại, ta biết chỗ một cái! Ngươi tha ta — ta nói hết.",
+   "at": 0.4,
+   "nv": "hh"
+  }
+ ],
+ "ma": "s41"
+}

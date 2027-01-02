@@ -1,0 +1,81 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3,
+      0.6
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.7,
+    "relaxed": 0.3
+   },
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.45,
+    "cao": -0.03
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     0.02,
+     0
+    ]
+   },
+   "fov": 26,
+   "den": {
+    "fov": 22
+   }
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.5) contrast(1.2) brightness(0.85)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Lâm có một cảm giác mãnh liệt: từ khi linh lực biến dị — trong lòng như luôn có một luồng sát ý; nhiều lần suýt không giữ nổi. Lần này — cậu dứt khoát không giữ nữa.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s74"
+}

@@ -1,0 +1,771 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "man-sang",
+   "vi": [
+    1.6500000000000001,
+    0,
+    0.30000000000000004
+   ],
+   "r": 45,
+   "tu": -1,
+   "mau": 8433904
+  }
+ ],
+ "nv": {
+  "v0": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      6.2,
+      -1.6
+     ],
+     "huong": 90,
+     "p": {
+      "spine": [
+       0.0,
+       0,
+       0
+      ],
+      "handR": [
+       -0.2,
+       1.5,
+       0.4
+      ],
+      "handL": [
+       -0.2,
+       0.8,
+       0.1
+      ]
+     }
+    }
+   ],
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   }
+  },
+  "v1": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      8.1,
+      -1.6
+     ],
+     "huong": -90,
+     "p": {
+      "spine": [
+       0.2,
+       0,
+       0
+      ],
+      "handR": [
+       0.2,
+       0.8,
+       0.1
+      ],
+      "handL": [
+       0.1,
+       1.6,
+       0.2
+      ]
+     }
+    }
+   ],
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   }
+  },
+  "v2": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      10.0,
+      -1.6
+     ],
+     "huong": 60,
+     "p": {
+      "spine": [
+       0.0,
+       0,
+       0
+      ],
+      "handR": [
+       0.2,
+       0.8,
+       0.1
+      ],
+      "handL": [
+       -0.2,
+       0.8,
+       0.1
+      ]
+     }
+    }
+   ],
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   }
+  },
+  "v3": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      11.9,
+      -1.6
+     ],
+     "huong": -60,
+     "p": {
+      "spine": [
+       0.2,
+       0,
+       0
+      ],
+      "handR": [
+       -0.2,
+       1.5,
+       0.4
+      ],
+      "handL": [
+       0.1,
+       1.6,
+       0.2
+      ]
+     }
+    }
+   ],
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   }
+  },
+  "v4": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      9.8,
+      -1.6
+     ],
+     "huong": 90,
+     "p": {
+      "spine": [
+       0.0,
+       0,
+       0
+      ],
+      "handR": [
+       0.2,
+       0.8,
+       0.1
+      ],
+      "handL": [
+       -0.2,
+       0.8,
+       0.1
+      ]
+     }
+    }
+   ],
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   }
+  },
+  "v5": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      11.7,
+      -1.6
+     ],
+     "huong": -90,
+     "p": {
+      "spine": [
+       0.2,
+       0,
+       0
+      ],
+      "handR": [
+       0.2,
+       0.8,
+       0.1
+      ],
+      "handL": [
+       0.1,
+       1.6,
+       0.2
+      ]
+     }
+    }
+   ],
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   }
+  },
+  "v6": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      8.2,
+      -0.1
+     ],
+     "huong": 60,
+     "p": {
+      "spine": [
+       0.0,
+       0,
+       0
+      ],
+      "handR": [
+       -0.2,
+       1.5,
+       0.4
+      ],
+      "handL": [
+       -0.2,
+       0.8,
+       0.1
+      ]
+     }
+    }
+   ],
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   }
+  },
+  "v7": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      10.1,
+      -0.1
+     ],
+     "huong": -60,
+     "p": {
+      "spine": [
+       0.2,
+       0,
+       0
+      ],
+      "handR": [
+       0.2,
+       0.8,
+       0.1
+      ],
+      "handL": [
+       0.1,
+       1.6,
+       0.2
+      ]
+     }
+    }
+   ],
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   }
+  },
+  "v8": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      8.0,
+      -0.1
+     ],
+     "huong": 90,
+     "p": {
+      "spine": [
+       0.0,
+       0,
+       0
+      ],
+      "handR": [
+       0.2,
+       0.8,
+       0.1
+      ],
+      "handL": [
+       -0.2,
+       0.8,
+       0.1
+      ]
+     }
+    }
+   ],
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   }
+  },
+  "v9": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      9.9,
+      -0.1
+     ],
+     "huong": -90,
+     "p": {
+      "spine": [
+       0.2,
+       0,
+       0
+      ],
+      "handR": [
+       -0.2,
+       1.5,
+       0.4
+      ],
+      "handL": [
+       0.1,
+       1.6,
+       0.2
+      ]
+     }
+    }
+   ],
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   }
+  },
+  "v10": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      11.8,
+      -0.1
+     ],
+     "huong": 60,
+     "p": {
+      "spine": [
+       0.0,
+       0,
+       0
+      ],
+      "handR": [
+       0.2,
+       0.8,
+       0.1
+      ],
+      "handL": [
+       -0.2,
+       0.8,
+       0.1
+      ]
+     }
+    }
+   ],
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   }
+  },
+  "v11": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      13.7,
+      -0.1
+     ],
+     "huong": -60,
+     "p": {
+      "spine": [
+       0.2,
+       0,
+       0
+      ],
+      "handR": [
+       0.2,
+       0.8,
+       0.1
+      ],
+      "handL": [
+       0.1,
+       1.6,
+       0.2
+      ]
+     }
+    }
+   ],
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   }
+  },
+  "v12": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      6.2,
+      1.4
+     ],
+     "huong": 90,
+     "p": {
+      "spine": [
+       0.0,
+       0,
+       0
+      ],
+      "handR": [
+       -0.2,
+       1.5,
+       0.4
+      ],
+      "handL": [
+       -0.2,
+       0.8,
+       0.1
+      ]
+     }
+    }
+   ],
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   }
+  },
+  "v13": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      8.1,
+      1.4
+     ],
+     "huong": -90,
+     "p": {
+      "spine": [
+       0.2,
+       0,
+       0
+      ],
+      "handR": [
+       0.2,
+       0.8,
+       0.1
+      ],
+      "handL": [
+       0.1,
+       1.6,
+       0.2
+      ]
+     }
+    }
+   ],
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   }
+  },
+  "v14": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      10.0,
+      1.4
+     ],
+     "huong": 60,
+     "p": {
+      "spine": [
+       0.0,
+       0,
+       0
+      ],
+      "handR": [
+       0.2,
+       0.8,
+       0.1
+      ],
+      "handL": [
+       -0.2,
+       0.8,
+       0.1
+      ]
+     }
+    }
+   ],
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   }
+  },
+  "v15": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      11.9,
+      1.4
+     ],
+     "huong": -60,
+     "p": {
+      "spine": [
+       0.2,
+       0,
+       0
+      ],
+      "handR": [
+       -0.2,
+       1.5,
+       0.4
+      ],
+      "handL": [
+       0.1,
+       1.6,
+       0.2
+      ]
+     }
+    }
+   ],
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   }
+  },
+  "v16": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      9.8,
+      1.4
+     ],
+     "huong": 90,
+     "p": {
+      "spine": [
+       0.0,
+       0,
+       0
+      ],
+      "handR": [
+       0.2,
+       0.8,
+       0.1
+      ],
+      "handL": [
+       -0.2,
+       0.8,
+       0.1
+      ]
+     }
+    }
+   ],
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   }
+  },
+  "lg": {
+   "ma": "lao-gia-dan-vo-phong",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      3.2,
+      0.2
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       0.05,
+       1.05,
+       0.35
+      ],
+      "handL": [
+       0.1,
+       1.2,
+       0.35
+      ],
+      "fingR": "palm",
+      "fingL": "palm"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5,
+    "angry": 0.5
+   },
+   "mau": [
+    0.62,
+    0.8,
+    1.0
+   ],
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -10,
+    26,
+    30
+   ],
+   "nhin": [
+    3,
+    0,
+    0
+   ],
+   "fov": 60
+  }
+ ],
+ "hk": {
+  "loc": "grayscale(0.6) sepia(0.5) hue-rotate(170deg) saturate(1.8) brightness(1.2)"
+ },
+ "am": {
+  "nhac": "im"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ba trăm trượng quanh đó — không một người sống. Mọi sinh mệnh tịch diệt — thành vùng cấm của sự sống.",
+   "at": 0.6
+  }
+ ],
+ "ma": "s30"
+}

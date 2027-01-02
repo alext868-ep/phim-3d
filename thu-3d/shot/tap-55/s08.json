@@ -1,0 +1,327 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [],
+ "nv": {
+  "h0": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.9999999999999996,
+      -3.5999999999999996
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "surprised": 0.5
+   },
+   "co": 0.97
+  },
+  "h1": {
+   "ma": "nu-de-tu-hop-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.2999999999999998,
+      -3.5999999999999996
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "surprised": 0.5
+   },
+   "co": 0.97
+  },
+  "h2": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.40000000000000036,
+      -3.5999999999999996
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "surprised": 0.5
+   },
+   "co": 0.97
+  },
+  "h3": {
+   "ma": "nu-de-tu-hop-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.1000000000000005,
+      -3.5999999999999996
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "surprised": 0.5
+   },
+   "co": 0.97
+  },
+  "h4": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.9999999999999996,
+      -4.3999999999999995
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "surprised": 0.5
+   },
+   "co": 0.97
+  },
+  "h5": {
+   "ma": "nu-de-tu-hop-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.2999999999999998,
+      -4.3999999999999995
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "surprised": 0.5
+   },
+   "co": 0.97
+  },
+  "h6": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.40000000000000036,
+      -4.3999999999999995
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "surprised": 0.5
+   },
+   "co": 0.97
+  },
+  "h7": {
+   "ma": "nu-de-tu-hop-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.1000000000000005,
+      -4.3999999999999995
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "surprised": 0.5
+   },
+   "co": 0.97
+  },
+  "h8": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.9999999999999996,
+      -5.2
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "surprised": 0.5
+   },
+   "co": 0.97
+  },
+  "h9": {
+   "ma": "nu-de-tu-hop-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.2999999999999998,
+      -5.2
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "surprised": 0.5
+   },
+   "co": 0.97
+  },
+  "h10": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.40000000000000036,
+      -5.2
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "surprised": 0.5
+   },
+   "co": 0.97
+  },
+  "h11": {
+   "ma": "nu-de-tu-hop-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.1000000000000005,
+      -5.2
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "surprised": 0.5
+   },
+   "co": 0.97
+  },
+  "hh": {
+   "ma": "nu-de-tu-hop-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.4,
+      -3.0
+     ],
+     "huong": -150,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -0.4,
+      -3.0
+     ],
+     "huong": -150,
+     "p": {
+      "handR": [
+       0.05,
+       1.05,
+       0.3
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.5,
+    "surprised": 0.3
+   },
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ],
+    [
+     2.4,
+     [
+      5,
+      1.5,
+      0
+     ]
+    ]
+   ],
+   "cam": [
+    [
+     "lenh-bai",
+     "rightHand",
+     {
+      "scale": 1.2
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "hh",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "hh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Hợp Hoan Tông — là phái cuối cùng còn giữ lệnh bài. Nữ đệ tử dẫn đầu do dự — không giao, mà nhìn sang một phái cũng còn ở lại: Vô Phong Cốc.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s08"
+}

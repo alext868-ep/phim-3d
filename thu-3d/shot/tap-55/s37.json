@@ -1,0 +1,171 @@
+{
+ "dai": 12.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    -6.25,
+    1.45,
+    0.75
+   ],
+   "co": 0.9,
+   "tu": 0.6,
+   "den": 4.0
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    -6.17,
+    1.47,
+    0.75
+   ],
+   "co": 0.9,
+   "tu": 0.85,
+   "den": 4.0
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    -6.09,
+    1.49,
+    0.75
+   ],
+   "co": 0.9,
+   "tu": 1.1,
+   "den": 4.0
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    -6.01,
+    1.51,
+    0.75
+   ],
+   "co": 0.9,
+   "tu": 1.35,
+   "den": 4.0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.5,
+      0.4
+     ],
+     "huong": 80,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "relaxed": 0.3,
+    "angry": 0.3
+   }
+  },
+  "ls": {
+   "ma": "ly-son",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -7.1,
+      1.0
+     ],
+     "huong": 80,
+     "tay": "om"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.6,
+    "sad": 0.5
+   }
+  },
+  "hh": {
+   "ma": "nu-de-tu-hop-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.9,
+      0.0
+     ],
+     "huong": -100,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "surprised": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "chu": [
+  {
+   "text": "4 / 7",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 4.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Tính cả của Hợp Hoan Tông — trong tay cậu đã có bốn. Thiếu ba nữa là đủ.",
+   "at": 0.3
+  },
+  {
+   "vai": "dan",
+   "text": "Trước khi tới cốc, Dạ Tự Tại từng nói: tranh ở đây là cướp lệnh bài của nhau. Lại thêm lúc Tư Đồ Nam tỉnh, đã giới thiệu sơ cách vào vực ngoại — Vương Lâm mơ hồ có đáp án."
+  }
+ ],
+ "ma": "s37"
+}

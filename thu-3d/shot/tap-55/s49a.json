@@ -1,0 +1,86 @@
+{
+ "ma": "s49a",
+ "dai": 2.0,
+ "boicanh": "quang-truong",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "v": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 20,
+     "tay": "buong"
+    }
+   ]
+  },
+  "d0": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.0,
+      -1
+     ],
+     "huong": -30,
+     "tay": "buong"
+    }
+   ]
+  },
+  "d1": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.8,
+      -1
+     ],
+     "huong": -30,
+     "tay": "buong"
+    }
+   ]
+  },
+  "d2": {
+   "ma": "de-tu-huyen-dao-nam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.6,
+      -1
+     ],
+     "huong": -30,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.5,
+    1.6,
+    4
+   ],
+   "nhin": [
+    0.8,
+    1.2,
+    0
+   ],
+   "fov": 48
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.3,
+  "fade_ra": 0.3,
+  "loc": "sepia(0.55) saturate(1.2) brightness(1.05) blur(0.6px)"
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "h0": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.6,
+      -21.8
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   },
+   "co": 0.97
+  },
+  "h1": {
+   "ma": "nu-de-tu-hop-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.3,
+      -21.8
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   },
+   "co": 0.97
+  },
+  "h2": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.0,
+      -21.8
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   },
+   "co": 0.97
+  },
+  "h3": {
+   "ma": "nu-de-tu-hop-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.7,
+      -21.8
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   },
+   "co": 0.97
+  },
+  "h4": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.6,
+      -22.6
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   },
+   "co": 0.97
+  },
+  "h5": {
+   "ma": "nu-de-tu-hop-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.3,
+      -22.6
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   },
+   "co": 0.97
+  },
+  "h6": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.0,
+      -22.6
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   },
+   "co": 0.97
+  },
+  "h7": {
+   "ma": "nu-de-tu-hop-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.7,
+      -22.6
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   },
+   "co": 0.97
+  },
+  "h8": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.6,
+      -23.4
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   },
+   "co": 0.97
+  },
+  "h9": {
+   "ma": "nu-de-tu-hop-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.3,
+      -23.4
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   },
+   "co": 0.97
+  },
+  "h10": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.0,
+      -23.4
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   },
+   "co": 0.97
+  },
+  "h11": {
+   "ma": "nu-de-tu-hop-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.7,
+      -23.4
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   },
+   "co": 0.97
+  },
+  "hh": {
+   "ma": "nu-de-tu-hop-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.6,
+      -21.0
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.7
+   },
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    8.6,
+    1.8,
+    -15.0
+   ],
+   "nhin": [
+    4.6,
+    1.2,
+    -22.0
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.7)"
+ },
+ "ma": "s32"
+}
