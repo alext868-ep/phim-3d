@@ -34,6 +34,13 @@ export const GRIP = {
   'phu-do': { kieu: 'ngon', y: 'ngon', z: 'long', diem: [0, -0.06, 0] }, 'bua-vang': { kieu: 'ngon', y: 'ngon', z: 'long', diem: [0, -0.06, 0] },
   'tay-nai': { kieu: 'xach', y: '-ngon', z: 'cai', diem: [0, 0.15, 0] },
   tui: { kieu: 'xach', y: '-ngon', z: 'cai', diem: [0, 0.12, 0] },
+  // bổ sung (các đạo cụ còn lại trong shot tập 1–43)
+  'kiem-bac': { kieu: 'nam', y: 'cai', z: 'long', diem: [0, 0.0, 0] }, riu: { kieu: 'nam', y: 'cai', z: 'long', diem: [0, -0.05, 0] },
+  'vo-kiem': { kieu: 'nam', y: 'long', z: 'cai', diem: [0, 0, 0.1] },
+  thung: { kieu: 'xach', y: '-ngon', z: 'cai', diem: [0, 0.4, 0] }, 'bao-tai': { kieu: 'xach', y: '-ngon', z: 'cai', diem: [0, 0.12, 0] },
+  'lenh-bai': { kieu: 'ngon', y: 'ngon', z: 'long', diem: [0, -0.04, 0] }, 'the-go': { kieu: 'ngon', y: 'ngon', z: 'long', diem: [0, -0.035, 0] }, 'ngoc-phu': { kieu: 'ngon', y: 'ngon', z: 'long', diem: [0, -0.03, 0] }, 'ngoc-gian': { kieu: 'ngon', y: 'ngon', z: 'long', diem: [0, -0.04, 0] },
+  'boc-phu': { kieu: 'do', y: '-long', z: 'ngon', diem: [0, 0, 0], thang: true }, 'ao-khau': { kieu: 'do', y: '-long', z: 'ngon', diem: [0, 0, 0] },
+  'tinh-thiet': { kieu: 'om', diem: [0, 0, 0] }, 'hon-da': { kieu: 'om', diem: [0, 0, 0] }, 'dan-xanh': { kieu: 'om', diem: [0, 0, 0] }, 'nhan-sam': { kieu: 'kep', y: 'cai', z: 'long', diem: [0, 0, 0] },
 };
 for (let n = 0; n <= 12; n++) GRIP['hat-chau-' + n] = GRIP['hat-chau'];
 
@@ -76,7 +83,8 @@ export function ganCam(nv, ten, tay, obj, o = {}) {
   const P = h.P[g.kieu].clone(); if (o.lech) P.add(V(...o.lech));
   const sc = o.scale || 1; obj.quaternion.copy(q); obj.position.copy(P).sub(V(...g.diem).multiplyScalar(sc).applyQuaternion(q));
   b.add(obj); nv.props[ten + tay] = obj;
-  (nv.camTay ||= {})[h.sd] = { obj, kieu: g.kieu, g, P, diem: V(...g.diem).multiplyScalar(sc), q0: q.clone() };
+  const bb = new THREE.Box3().setFromObject(obj, true); const inv = obj.matrixWorld.clone().invert(); bb.applyMatrix4(inv); // hộp bao trong hệ đạo cụ (trước khi gắn vào tay: obj chưa có cha → bb đã là toạ độ riêng)
+  (nv.camTay ||= {})[h.sd] = { obj, kieu: g.kieu, g, P, diem: V(...g.diem).multiplyScalar(sc), vanh: V(0, bb.max.y * sc, 0), q0: q.clone(), long: h.long.clone() };
   if (g.hai && o.hai !== false) (nv.tay2 ||= {})[h.sd === 'left' ? 'right' : 'left'] = { obj, diem: V(...g.hai).multiplyScalar(sc) };
   return true;
 }
@@ -94,6 +102,8 @@ export function capNhatCam(nv) {
       c.obj.quaternion.copy(c.q0); c.obj.position.copy(c.P).sub(c.diem.clone().applyQuaternion(c.q0)); continue; }
     if (!c.g.thang) continue;
     c.obj.parent.updateMatrixWorld(true); c.obj.parent.getWorldQuaternion(_qP);
-    _qY.setFromAxisAngle(_Y, nv.root.rotation.y + (c.g.yaw || 0)); const loc = _qP.invert().multiply(_qY);
-    c.obj.quaternion.copy(loc); c.obj.position.copy(c.P).sub(c.diem.clone().applyQuaternion(loc)); c.obj.updateMatrixWorld(true); }
+    const up = c.long.clone().applyQuaternion(_qP); // pháp tuyến lòng bàn tay trong thế giới
+    _qY.setFromAxisAngle(_Y, nv.root.rotation.y + (c.g.yaw || 0)); const loc = _qP.clone().invert().multiply(_qY);
+    const diem = (c.kieu === 'do' && up.y < -0.2) ? c.vanh : c.diem; // lòng tay úp: cầm miệng/ vành, đồ treo dưới tay; lòng tay ngửa: đáy đặt lên lòng tay
+    c.obj.quaternion.copy(loc); c.obj.position.copy(c.P).sub(diem.clone().applyQuaternion(loc)); c.obj.updateMatrixWorld(true); }
 }

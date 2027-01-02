@@ -9,6 +9,12 @@ node dung_tap.mjs tap-NN --song 3     # render mọi shot + am_tap.py + ghép �
 node ghep_tong.mjs                     # khi đủ 6 tập → xuat/tien-nghich-chuong-1-10.mp4 (+ bản nén 720p)
 ```
 
+## RENDER LẠI VÌ CẦM NẮM (phim-my-thuat 02/01/2027) — ƯU TIÊN
+Hệ cầm nắm mới (`engine/camnam.js`, `xuat/LOI-CAM-NAM.md`) đổi cách cầm MỌI đạo cụ trong tay → các tập có cảnh cầm đồ đều phải render lại.
+1. **Trước hết** nháp shot mẫu: `node dung_tap.mjs mau-chuan --w 854 --h 480 --chi m05` → soát theo `xuat/LOI-CAM-NAM.md` (mục Cách soát). Đạt mới làm bước 2.
+2. RENDER LẠI VÌ CẦM NẮM (nháp 480p trước, soát, rồi bản nét), theo số cảnh cầm đồ: **tập 1 (68 cảnh), 36 (49), 10 (30), 8 (26), 9 (24), 13 (24), 5 (21), 2 (20), 42 (20), 12 (22), 34 (19), 4 (17), 6 (15), 37 (13), 7 (10), 22 (10), 30 (10)**, rồi các tập còn lại có cầm đồ: 3, 11, 14–21, 23–29, 31, 32, 38–41. Tập 1–24 đã có bản nét trên Releases cũng phải làm lại.
+3. Ghi `KIEM cầm nắm` (đạo cụ chưa có điểm cầm/ lẫn vào thân) → báo máy chủ.
+
 ## Rà soát 01/01/2027 (dễ hiểu + hành động đặc sắc)
 Engine mới: quay chậm theo đoạn (`cham`), khung va chạm (`hk.va` → chớp + rung + tiếng va tự động), hiệu ứng `bui-no`, `tia-lua`, `vet-chem`, `hao-quang`; chú thích tên nhân vật góc màn hình. Vì engine đổi, `dung_tap.mjs` sẽ tự render lại mọi shot của các tập chưa render (đúng ý). Riêng tập đã render xong bản cũ mà chỉ sửa ít shot: dùng `--chi ... --lai --ghep` như ghi ở từng dòng (tránh render lại cả tập).
 

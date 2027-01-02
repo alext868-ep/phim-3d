@@ -157,3 +157,11 @@ Sinh lại: `python shot/mau-chuan/_viet.py && python giong.py mau-chuan`; Mac: 
 - **Rừng đêm (Mac 02/01/2027)**: `man-hoang` + gio `trang-dem`/`dem` tự hắt trăng xanh lên đất và thân cây; đừng đẩy `brightness` > 1,25 (cháy mặt). `qua-cau` giờ là viên ngọc khí cuộn, `roi: 2` = rọi sáng quanh nó. `kim-giao` nhận `mau:[r,g,b]`.
 - **Người xoay giữa góc máy (Mac 02/01/2027)**: máy `vi:{nv,goc,xa}` không còn quét vòng theo mặt khi người quay lưng/ lùi; nó giữ hướng người đứng lâu nhất (`theo_mat:true` = bám mặt như cũ). Bước giật lùi: `hd:'di', lui:true`.
 - **Hốc cây + hồn phách (Mac 02/01/2027, tập 40)**: bối cảnh `hoc-cay` (lòng cổ thụ, cửa trăng ở +x, nấm sáng; máy quay đứng phía −x). `man-hoang` thêm `bc:{co_thu:[x,z,r], hoc:giây, hoc_huong:độ}` = cây khổng lồ có cửa hốc. Nhân vật `hon:[r,g,b]` (+ `hon_mo` 0..1) = hồn/ nguyên anh trong mờ tự sáng, dùng kèm `co`. `phap-tran` có `sang` (trận to > 8 m để 0.3, không thì cháy trắng). `bui-no` có `gio` (người đứng giữa bụi: 0.1).
+
+### CẦM NẮM — `engine/camnam.js` (phim-my-thuat, 02/01/2027)
+- `"cam": [["dua", "rightHand"], ["bat", "leftHand"]]` là đủ: mỗi đạo cụ có điểm cầm + hướng chuẩn (bảng `GRIP`), ngón tay tự ôm theo kiểu cầm (`NGON`: nam/ kep/ do/ sach/ om/ ngon/ xach). **Không ghi `pos`/`rot`** cho tay (bị bỏ qua); chỉnh nhỏ `{"lech": [x,y,z], "xoay": độ}`; giữ cách cũ `{"cu": true}`. Gắn vào ngực/ hông/ vai vẫn theo `pos/rot` như cũ.
+- Đồ `thang` (bát, chén, bình, hộp, gậy…) luôn thẳng đứng; lòng tay úp → cầm vành. Tẩu: tay gần mặt thì đầu ngậm vào miệng.
+- Hai tay: đạo cụ có `hai` (thư, quà, hai-sach, hop-ngoc) → tay kia tự IK tới điểm đó (tắt `{"hai": false}`).
+- **`tay_toi`** (IK đưa tay tới đích): trong nhân vật `"tay_toi": [[t0, t1, đích, "R"|"L", cao]]`, đích `[x,y,z]` | `"nv:id:bo"` | `"vat:id:ten"` (đạo cụ người khác đang cầm, vd `"vat:vl:bat"`). Vào/ ra mềm 0,4 s. `nhin` cũng nhận `"vat:id:ten"`.
+- Đạo cụ mới: thêm một dòng vào `GRIP` (kiểu, trục y/z theo 'ngon'/'cai'/'long', điểm cầm trong hệ đạo cụ). Thiếu → `KIEM cầm nắm: ... chưa có điểm cầm`.
+- Mẫu: `shot/mau-chuan/m05` (bữa cơm: gắp vào bát con, hút tẩu). Lỗi đã soát: `xuat/LOI-CAM-NAM.md`.
