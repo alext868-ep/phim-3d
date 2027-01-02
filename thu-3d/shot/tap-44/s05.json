@@ -6,37 +6,15 @@
  "hu": [
   {
    "loai": "la-bay",
-<<<<<<< Updated upstream
    "tam": [
-=======
-   "vi": [
-    2,
-    1.5,
-    0
-   ],
-   "r": 3,
-   "tu": 0.2,
-   "n": 40
-  },
-  {
-   "loai": "cuon-gio",
-   "tam": [
-    2,
->>>>>>> Stashed changes
     0.5,
     0.2,
     0.4
    ],
-<<<<<<< Updated upstream
    "r": 5,
    "n": 70,
    "toc": 5,
    "cao": 3
-=======
-   "r": 2.5,
-   "tu": 0.2,
-   "den": 3.4
->>>>>>> Stashed changes
   }
  ],
  "nv": {

@@ -216,6 +216,8 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 
 ## Mac
 (Mac ghi 1 dòng mỗi tập render xong ở đây.)
+- **Nhân vật nâng cấp (02/01/2027)**: 118 mẫu .vrm có xương xoay cánh/cẳng tay, lò xo tay áo (mẫu tay rộng), 11 biểu cảm riêng (`nhiu-may`, `nghien-rang`, `cuoi-khay`, `lanh-lung`, `dau-don`, `tro-mat`, `tho-doc`, `ha-mieng-rong`, `mim-cuoi-nhe`, `nhin-xeo`, `nhin-xeo-phai`; xem DANH-MUC-MAU.md mục 5) — máy chủ dùng được ngay trong shot. Thêm 12 mẫu thật: Vương Lâm 20t, Vương Trác 21t, Trương Cuồng, Lữ Tung, Đạo Hư, Tống sư thúc, béo Kiếm Linh Các, Lý Sơn, nam thuỷ linh căn, Liễu Mi, Âu Dương sư muội, Tư Đồ Nam. Tập cần render lại: mọi tập có các vai này (16–32) → gộp vào đợt v3.
+- **Đợt v3**: thứ tự Mac làm: nét 33→44 (đang chạy, engine mới) → nháp 30 + 28 → nháp 45 → nháp 01→29, 31, 32 → nét. Bỏ các shot vá lẻ của 11–22 vì v3 làm lại cả tập.
 - tap-04: xong 01/01/2027 20:56, 6'04", 58MB, 1080p. Đã gồm 7 shot rà soát.
 - tap-06: xong 01/01/2027 21:03, 5'30", 69MB, 1080p. Cần máy chủ xem lại (không phải lỗi render, CPU và GPU ra giống nhau): da mặt cháy trắng do đèn ở s05–s09, s31–s33, s45–s47; s52 tay áo hở, cổ tay rời; s12, s25, s48 giữa shot gần như trống hình. → **ĐÃ SỬA (máy chủ 01/01/2027)**, xem "Render lại sau sửa lỗi Mac".
 - tap-01: xong 01/01/2027 21:09, 5'13", 88MB, 1080p. Xem lại nếu rảnh: s05b đuôi tóc xuyên qua cổ; s10c quá cận, chỉ thấy má. → **ĐÃ SỬA (máy chủ 01/01/2027)**, xem "Render lại sau sửa lỗi Mac".
