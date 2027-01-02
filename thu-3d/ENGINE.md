@@ -239,3 +239,23 @@ Quy tắc tỉ lệ/ màu: `.claude/skills/phim-3d/kien-truc.md`. Import: `impor
 | `KT.nenDai` `KT.lanCan(p, [[x,y,z]…])` `KT.bacDa(p, a, b, {rong, nguDao})` `KT.luHuong` `KT.denDa` `KT.coPhuon` `KT.bienHieu(p, '雜務處', pos, {w, h, rot})` `KT.texLat(mau, rep)` | nền, lan can, bậc, đồ sân, biển chữ Hán, đá lát |
 | `KT.quanTheNui(k, {vi, huong, cao, tang, ten, sonMon, ngoi, ngoiDinh, suong})` | hậu cảnh hùng vĩ: núi + 5 tầng đài (điện/ lầu, nhà hai bên, bậc), điện vàng đỉnh, tháp, đình, sơn môn, thác, mây quấn. Mặt tiền nhìn +z local; đặt 150–200 m; `suong` 0..1 tự pha màu trời (không phụ thuộc sương cảnh, `KT.phoiCanhXa`) |
 Đã lắp: `hnp-khu` (phòng tông môn + biển 雜務處 + núi chính phía bắc +x), `chinh-vien` (tường trắng mũ lưu ly xanh, môn lâu, chính điện 5 gian mái kép 正殿, núi sau), `thuong-tung` (Hằng Nhạc phong ở −x qua biển mây), `bai-khao-hach` (điện vàng đỉnh + tháp, lầu/ đình dọc bậc xoắn, sơn môn 恒岳派 chân bậc), `bac-da` (cổng đá + điện sân đỉnh + lan can + núi), `kiem-linh-cac` (nhà thường ngói xám + biển 劍靈閣), `cong-nui` (sơn môn), `vuon-thuoc` (gian nhà Tôn trưởng lão). Bàn thử: bối cảnh `kt-mau` (`shot/_kt/kt1.json`).
+## HỆ ĐỒ ĐEO + cầm nắm mốc 4 (phim-my-thuat 02/01/2027, chuẩn khán giả v2) — `engine/deo.js`
+- **Điểm gắn chuẩn** (`DIEM`): `hong-trai/ hong-phai` (hông, hơi ra sau — không trùng bàn tay buông), `truoc`, `truoc-trai/ truoc-phai` (thắt lưng trước), `sau`, `sau-trai/ sau-phai`, `lung` (lưng giữa), `nguc`, `nguc-trai/ nguc-phai`, `co` (mặt dây chuyền), `vai-trai/ vai-phai`, `co-tay-trai/ co-tay-phai`, `bui-toc`.
+  Vị trí **đo trên mặt áo/ tóc thật của từng nhân vật** (bắn tia từ ngoài vào lúc nạp) → đồ áp sát áo đúng bề dày, không xuyên, tự theo tỉ lệ người (thiếu niên, người to…).
+- **Đồ** (`DO_DEO`: chỗ mặc định theo thứ tự ưu tiên, chỗ trùng thì sang chỗ kế): vỏ kiếm hông trái (xiên: miệng vỏ ra trước chếch lên, đuôi chúc sau), hồ lô hông phải, túi trữ vật thắt lưng trước phải, ngọc bội trước trái, lệnh bài/ thẻ bài trước phải, dao găm sau phải, hạt châu (mọi loại) mặt dây trước ngực, bùa vàng giắt ngực trái.
+- **Chuyển động**: đồ treo rủ theo trọng lực + con lắc theo gia tốc người (lò xo tắt dần); kiếm hông lắc ít; ngồi/ quỳ (đùi gập > 0,9 rad) → đồ hông xoay theo đùi (kiếm nằm dọc đùi, không đâm vào ghế).
+- **Shot**: nv `"deo": ["vo-kiem", "ho-lo", ["tui", "truoc-trai"], ["ngoc-boi", {"diem": "truoc", "scale": 0.9, "lech": [0.02, -0.01]}]]`. Cách cũ `"cam": [[ten, "hips"|"upperChest"|"spine", {pos}]]` tự chuyển sang hệ mới nếu đồ có trong DO_DEO (giữ đúng pos cũ: `"cu": true`). Vỏ kiếm/ Cự Phú đeo lưng (gắn upperChest) vẫn theo DEO lưng cũ.
+- **Rút/ lấy – tra/ cất**: nv `"rut": [[t, "vo-kiem", "R", "kiem-bac"]]` — tay với tới đồ (t − 0,45 s → t, mắt nhìn theo), tới t đồ thứ 4 hiện trong tay (kiếm rút, vỏ ở lại); bỏ ô 4 = chính món đó sang tay (lấy túi, lấy hồ lô uống). `"tra": [[t, ten, "R", khac]]` ngược lại. Cần tay với tới vật bất kỳ: `"tay_toi": [[t0, t1, "deo:ho-lo", "R"]]`.
+- **Cầm nắm mốc 4**: tay với tới đồ → **mắt tự nhìn theo đồ** (shot không ghi `nhin`); **đồ nặng** (`NANG` trong camnam.js: thùng 3, bao tải 2,6, đá 4, quan tài nhỏ 3, ghế 2,2, Cự Phú 2,5…) → tay chùng xuống, thân nghiêng đối trọng; ≥ 2,5 và tay kia rảnh → **tay kia đỡ dưới đồ** (tắt: `"do_ho": false`).
+- **Kiểm tra tự động**: đồ đeo chạm đất/ chìm ghế, tuột xa điểm gắn > 0,7 m → `KIEM đồ đeo: …`; đồ cầm tay chưa có điểm cầm chuẩn → `KIEM cầm nắm: …` (như cũ). Rà cả loạt: `python thu-3d/ra_do_deo.py 1-36 47` → `xuat/RENDER-LAI-DO-DEO.md`.
+- **Danh mục đồ đeo theo truyện** (phim-3d ghi vào `"deo"` của từng shot; không tự thêm để giữ đúng mạch truyện):
+  | nhân vật | đồ đeo | từ khi |
+  |---|---|---|
+  | Vương Lâm | `hat-chau-la` (Thiên Nghịch Châu, mặt dây ngực) | ch.1 (nhặt hạt châu) |
+  | Vương Lâm | `tui` túi trữ vật (trước phải); `the-bai` thẻ đệ tử (trước trái) | vào Hằng Nhạc phái (tạp dịch → đệ tử); túi của Tôn Đại Trụ sau ch.30 |
+  | Vương Lâm 20t+ | `tui`, `hat-chau-la`; `ho-lo` (hồ lô đựng linh dịch) khi truyện có | — |
+  | Trương Hổ, đệ tử Hằng Nhạc | `the-bai` (trước phải), `tui` | khi là đệ tử |
+  | Tôn Đại Trụ, lão nhân/ thầy thuốc | `ho-lo` (hông phải), `tui` | — |
+  | kiếm tu (Bạch Triển, Lữ Tùng, đệ tử Kiếm Linh Các…) | `vo-kiem` hông trái (hoặc lưng: cam upperChest) | — |
+  | nhà giàu/ trưởng bối (Vương Trác, Vương Hạo…) | `ngoc-boi` (trước trái) | — |
+  | người mang bùa (đạo sĩ, Thi Âm Tông) | `bua-vang` (ngực trái), `lenh-bai` | — |

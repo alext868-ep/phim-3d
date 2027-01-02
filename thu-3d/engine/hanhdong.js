@@ -3,6 +3,7 @@
 import { THREE, V, V3, clamp, sm, seg, lin, lerp, eOut, deg, hash } from './core.js';
 import { coDongTac, tocTuNhien, tenClip } from './dongtac.js';
 import { tgKhop } from './trandau.js'; // cảnh đánh: clip có `khop` → đỉnh đòn rơi đúng lúc va chạm (chuẩn bị – bật – quán tính)
+import { NANG } from './camnam.js';
 
 const F = 0.076; // cổ chân khi đứng (đơn vị Seed-san)
 const W = (x, z, y = 0) => V(x, y, z);
@@ -347,13 +348,19 @@ export function tuThe(nv, d, t, ctx) {
   const br = Math.sin((t + hash(ctx.seed || 1, nv.ma.length) * 3) * 2 * Math.PI / (d.tho || 3.4));
   p.spine[0] += 0.014 * br; p.chest = [...(p.chest || [0, 0, 0])]; p.chest[0] += 0.008 * br;
   // đưa tay tới vật/ người (IK cánh tay): d.tay_toi = [[t0, t1, đích, 'R'|'L', cao]] — đích: [x,y,z] | "nv:id:bo" | "vat:id:ten" (đạo cụ người khác đang cầm, vd "vat:vl:bat")
+  let nhinDo = null; // tay với tới đồ → mắt nhìn theo đồ (khi shot không ghi nhin)
   for (const q of d.tay_toi || []) { const [a0, a1, dich, ben = 'R', cao = 0.06] = q; if (t < a0 - 0.4 || t > a1 + 0.4) continue; const k2 = sm((t - a0 + 0.4) / 0.4) * (1 - sm((t - a1) / 0.4));
     let W = null; if (Array.isArray(dich)) W = V3(dich); else if (typeof dich === 'string' && dich.startsWith('vat:')) { const [, id2, ten2] = dich.split(':'); const o2 = ctx.nv?.[id2]; const pr = o2 && (o2.props[ten2 + 'rightHand'] || o2.props[ten2 + 'leftHand']); if (pr) { W = pr.getWorldPosition(V()); } }
+    else if (typeof dich === 'string' && dich.startsWith('deo:')) { const g = (nv._deo || []).find(x => x.userData.ten === dich.slice(4)); if (g) { g.updateMatrixWorld(true); W = g.localToWorld(V(0, 0.02, 0)); } } // đồ đang đeo (deo.js): với tới để rút/ lấy
     else W = diemNhin(dich, ctx, nv);
     if (W && k2 > 0) { W = W.clone().add(V(0, cao, 0)); const key = ben === 'L' ? 'handL' : 'handR'; nv.root.updateMatrixWorld(true); const cur = p[key]?.isWorld ? p[key].clone() : nv.root.localToWorld((p[key] || V(0, 0.9, 0.2)).clone().multiplyScalar(nv.s));
-      const M = cur.lerp(W, k2); M.isWorld = true; p[key] = M; p[ben === 'L' ? 'elbowL' : 'elbowR'] = V(ben === 'L' ? 0.7 : -0.7, -0.5, 0); } }
+      const M = cur.lerp(W, k2); M.isWorld = true; p[key] = M; p[ben === 'L' ? 'elbowL' : 'elbowR'] = V(ben === 'L' ? 0.7 : -0.7, -0.5, 0); if (k2 > 0.3) nhinDo = W; } }
+  // cầm đồ nặng (camnam NANG): tay chùng + khuỷu thẳng, thân nghiêng đối trọng; ≥ 2,5 và tay kia rảnh → tay kia đỡ dưới đồ
+  for (const [sd, key, ok, sg] of [['right', 'handR', 'handL', -1], ['left', 'handL', 'handR', 1]]) { const c = nv.camTay?.[sd]; if (!c || !c.obj.visible || !p[key] || p[key].isWorld) continue; const n = NANG[c.ten] || 0; if (!n) continue;
+    p[key] = p[key].clone(); p[key].y -= 0.025 * Math.min(n, 4); p.spine[2] = (p.spine[2] || 0) - sg * 0.022 * Math.min(n, 4); p.chest[2] = (p.chest[2] || 0) - sg * 0.012 * Math.min(n, 4);
+    const kia = sd === 'right' ? 'left' : 'right'; if (n >= 2.5 && !nv.camTay?.[kia]?.obj.visible && !(p[ok]?.isWorld) && d.do_ho !== false) { c.obj.updateMatrixWorld(true); const W2 = c.obj.localToWorld(V(0, 0, 0)).add(V(0, -0.04, 0)); W2.isWorld = true; p[ok] = W2; p[ok === 'handL' ? 'elbowL' : 'elbowR'] = V(ok === 'handL' ? 0.7 : -0.7, -0.6, 0); p[ok === 'handL' ? 'fingL' : 'fingR'] = 'om'; } }
   // quay đầu nhìn
-  let look = giaTri(d.nhin, t);
+  let look = giaTri(d.nhin, t); if (!d.nhin && nhinDo) look = [nhinDo.x, nhinDo.y, nhinDo.z];
   if (!d.nhin && !d.nen && d.tu_nhin !== false && ctx.defs) { // không ghi nhin: người nghe nhìn người đang nói; người nói nhìn người gần nhất
     const chinh = Object.keys(ctx.defs).filter(id => id !== nv.id && !ctx.defs[id].nen && ctx.nv[id]);
     const noi = chinh.find(id => LINE_ON(ctx, id, t)); if (noi) look = 'nv:' + noi;

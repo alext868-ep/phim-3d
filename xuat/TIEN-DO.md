@@ -376,3 +376,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 45: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-45.md, chương 92 "Kình")
 - Tập 44: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-44.md, chương 91 "Cực âm linh lực") · bắt đầu lô chương 91–100 (tóm tắt: truyen/tom-tat-chuong-91-100.md)
 - Tập 58: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-58.md, chương 115–116 "Thiên Huyễn Biến") · hết phần miễn phí Khởi Điểm; từ Tập 59 đọc bản dịch Việt (truyenhoan)
+- 02/01/2027 (phim-my-thuat): **HỆ ĐỒ ĐEO** (deo.js: điểm gắn đo trên mặt áo từng người, đồ treo lắc + rủ trọng lực, ngồi theo đùi, rút/ tra, kiểm tra tự động) + **cầm nắm mốc 4** (mắt nhìn theo đồ, đồ nặng tay chùng + tay kia đỡ). Ảnh `xuat/anh-thu/do-deo.jpg`. **Mac: RENDER LẠI 391 shot** theo `xuat/RENDER-LAI-DO-DEO.md` (Tập 2, 4, 7, 8, 9, 10, 11, 12, 13, 16, 17, 19, 20, 21, 22, 27–36, 47) — gộp vào đợt render lại toàn bộ.

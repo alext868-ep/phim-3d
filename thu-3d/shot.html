@@ -17,6 +17,7 @@
 import { THREE, V, V3, clamp, seg, lin, lerp, deg, hash, taoKhung, makePoints, HauKy } from './engine/core.js';
 import { NhanVat, datTuThe, daDungTam, ngoiVai } from './engine/nhanvat.js';
 import { napDongTac } from './engine/dongtac.js';
+import { capNhatDeo } from './engine/deo.js';
 import { taoQuai } from './engine/quaivat.js';
 import { tuThe, giaTri } from './engine/hanhdong.js';
 import { BOICANH, anhSang, ghe, banGhe, denDau, khoi, xeNgua, denLong, nguoiDon, bachHo, CHO_NGUOI, chum, coPhuon, dongCui, chauCay, denCot } from './engine/boicanh.js';
@@ -154,6 +155,10 @@ await Promise.all(Object.entries(defs).map(async ([id, d]) => {
     k.capNhat.push(t => { const q = nv.root.position, y1 = nv.diem('dau').y, hh = Math.max(0.1, y1 - q.y); k.FX.emit(V(q.x, q.y + hh * 0.6, q.z), hh * 1.5, H, 0.16); for (let i = 0; i < 26; i++) { const ph = (t * 0.35 + i / 26) % 1, a = i * 2.4 + t * 0.8; k.FX.emit(V(q.x + Math.cos(a) * hh * 0.28 * (1 - ph * 0.5), q.y + (ph - 0.15) * hh, q.z + Math.sin(a) * hh * 0.28 * (1 - ph * 0.5)), hh * 0.03, H, 0.6 * (1 - ph)); } }); }
   if (d.da) { thanhDa(nv, d.da); if (d.gan === 'tuong' && k.tuongDa) { k.tuongDa.add(nv.root); k.tayTuong = () => { const a = nv.B('leftHand').getWorldPosition(V()), b = nv.B('leftMiddleProximal')?.getWorldPosition(V()); return b ? a.lerp(b, 1.1) : a; }; k.matTuong = sx => { const b = nv.vrm.humanoid.getRawBoneNode(sx < 0 ? 'rightEye' : 'leftEye') || nv.B('head'); return b.getWorldPosition(V()).add(V(-0.045 * nv.s, 0, 0)); }; } } // tượng đá từ nhân vật (Mac)
   for (const c of d.cam || []) camDo(k, nv, c[0], c[1] || 'rightHand', c[2] || {});
+  // rút/ lấy đồ đeo: "rut": [[t, "vo-kiem", "R", "kiem-bac"]] — tay với tới đồ (t−0,45…t) rồi đồ sang tay; ô 4 = đồ khác hiện trong tay (kiếm rút khỏi vỏ, vỏ ở lại), bỏ trống = chính món đó chuyển sang tay. "tra": ngược lại (đồ trong tay tới t rồi về chỗ đeo)
+  for (const [t0, ten, ben = 'R', khac] of d.rut || []) { d.tay_toi = (d.tay_toi || []).concat([[t0 - 0.45, t0 - 0.02, 'deo:' + ten, ben, 0]]); camDo(k, nv, khac || ten, ben === 'L' ? 'leftHand' : 'rightHand', { tu: t0 }); if (!khac) { const g0 = () => (nv._deo || []).find(x => x.userData.ten === ten); k.capNhat.push(t => { const g = g0(); if (g) g.visible = t < t0; }); } }
+  for (const [t0, ten, ben = 'R', khac] of d.tra || []) { d.tay_toi = (d.tay_toi || []).concat([[t0 - 0.45, t0 - 0.02, 'deo:' + ten, ben, 0]]); camDo(k, nv, khac || ten, ben === 'L' ? 'leftHand' : 'rightHand', { den: t0 }); if (!khac) { const g0 = () => (nv._deo || []).find(x => x.userData.ten === ten); k.capNhat.push(t => { const g = g0(); if (g) g.visible = t >= t0; }); } }
+  for (const c of d.deo || []) { const [ten, o] = Array.isArray(c) ? c : [c, {}]; camDo(k, nv, ten, 'hips', typeof o === 'string' ? { diem: o } : o); } // đồ đeo (deo.js): "deo": ["vo-kiem", ["tui", "truoc-phai"]]
 }));
 if (S.phu_thoai !== false && Array.isArray(S.may)) S.may = phuThoai(S, LINES, DAI, defs); // phủ thoại tự động: không giữ một góc > 8 s khi có thoại (backlog B4)
 // backlog B6: tối đa 1 người chống nạnh mỗi shot — người thứ 2 trở đi đổi sang chắp tay sau lưng/ một tay sau lưng/ khoanh trong tay áo/ buông (theo tên, ổn định giữa các shot)
@@ -338,7 +343,7 @@ window.renderFrame = (frame) => {
       if (sua) { datTuThe(nv, p); if (!window._daCanhChe?.[id]) { (window._daCanhChe ||= {})[id] = 1; console.warn('KIEM ' + S.ma + ': tay ' + id + ' che mặt t=' + tt.toFixed(1) + ' → engine hạ tay (sửa shot cho gọn)'); } } } }
   for (const [id, d] of Object.entries(defs)) {
     const nv = NV[id]; if (!nv) continue; if (d.da) { if (lastFrame < 0) for (let i = 0; i < 40; i++) nv.vrm.update(1 / 24); else { nv.vrm.humanoid.update(); nv.vrm.nodeConstraintManager?.update?.(); } continue; } if (nv.vrm.lookAt) { const lk = giaTri(d.mat, t) ?? giaTri(d.nhin, t); if (lk === 'may') { nv.vrm.lookAt.target = k.camera; nv.vrm.lookAt.autoUpdate = true; } else if (nv._lookTgt && d.mat_theo !== false) { nv._mt = nv._mt || new THREE.Object3D(); nv._mt.position.copy(nv._lookTgt); nv._mt.updateMatrixWorld(true); nv.vrm.lookAt.target = nv._mt; nv.vrm.lookAt.autoUpdate = true; } else { nv.vrm.lookAt.target = null; nv.vrm.lookAt.autoUpdate = false; } } // mắt nhìn theo mục tiêu
-    if (lastFrame < 0) { for (let i = 0; i < 72; i++) nv.vrm.update(1 / FPS / 2); } else { nv.vrm.update(dt / 2); nv.vrm.update(dt / 2); }
+    if (lastFrame < 0) { for (let i = 0; i < 72; i++) nv.vrm.update(1 / FPS / 2); } else { nv.vrm.update(dt / 2); nv.vrm.update(dt / 2); } capNhatDeo(nv, lastFrame < 0 ? 0 : dt);
   }
   k.FX.begin(); k.DUST.begin();
   for (const f of k.capNhat) f(t, frame);

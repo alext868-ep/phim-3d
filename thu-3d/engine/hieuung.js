@@ -1,3 +1,4 @@
+import { ganDeo, DO_DEO } from './deo.js';
 import { ganCam } from './camnam.js';
 // HieuUng + đạo cụ: phi kiếm, vệt sáng, lá bay, bụi nắng, khói tẩu; sách, tẩu tre, bát, đũa, tay nải, chén
 import { THREE, V, V3, clamp, lerp, sm, lin, eIn, eOut, hash, toon, addOutline, mesh, box, woodTex, deg, canvasTex } from './core.js';
@@ -177,6 +178,8 @@ export function camDo(k, nv, ten, tay = 'rightHand', o = {}) {
   // đeo lưng (phim-my-thuat, backlog B2): đồ dài (Cự Phú, vỏ kiếm…) gắn ngực/ lưng → cỡ vừa người, chuôi sau vai phải, thân chéo xuống dọc lưng — không vượt đầu, không thò ngang khung cận
   const DEO = { 'cu-phu': { pos: [-0.04, 0.2, -0.15], rot: [0.08, 0, Math.PI + 0.42], scale: 0.52 }, 'vo-kiem': { pos: [-0.02, 0.12, -0.14], rot: [Math.PI / 2 + 0.08, 0, 0.5], scale: 1 } };
   if (DEO[ten] && /Chest|spine|chest/.test(tay) && !o.cu) { const d0 = DEO[ten]; o = { ...o, pos: d0.pos, rot: d0.rot, scale: (o.scale ?? 1) * d0.scale }; }
+  // hệ đồ đeo (deo.js): đồ đeo gắn thân (không phải tay) → điểm chuẩn đo theo mặt áo từng người (pos/rot cũ của shot bỏ qua; giữ cách cũ: "cu": true)
+  if (!/Hand$/.test(tay) && !o.cu && DO_DEO[ten] && ganDeo(nv, ten, obj, o)) { if (o.tu != null || o.den != null) k.capNhat.push(t => { obj.visible = t >= (o.tu ?? -1) && t < (o.den ?? 1e9); }); return obj; }
   if (!ganCam(nv, ten, tay, obj, o)) { // chưa có điểm cầm chuẩn (hoặc gắn vào ngực/ hông/ vai, hoặc o.cu): cách cũ theo pos/rot của shot
     nv.gan(ten + tay, obj, tay, o.pos || [tay.startsWith('right') ? -0.06 : 0.06, -0.01, 0.02], o.rot || [0, 0, 0]);
     if (/Hand$/.test(tay) && !o.cu) console.warn('KIEM cầm nắm: đạo cụ "' + ten + '" chưa có điểm cầm chuẩn (engine/camnam.js GRIP) → đặt theo pos/rot cũ'); }

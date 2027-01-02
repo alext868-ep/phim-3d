@@ -84,7 +84,7 @@ export function ganCam(nv, ten, tay, obj, o = {}) {
   const sc = o.scale || 1; obj.quaternion.copy(q); obj.position.copy(P).sub(V(...g.diem).multiplyScalar(sc).applyQuaternion(q));
   b.add(obj); nv.props[ten + tay] = obj;
   const bb = new THREE.Box3().setFromObject(obj, true); const inv = obj.matrixWorld.clone().invert(); bb.applyMatrix4(inv); // hộp bao trong hệ đạo cụ (trước khi gắn vào tay: obj chưa có cha → bb đã là toạ độ riêng)
-  (nv.camTay ||= {})[h.sd] = { obj, kieu: g.kieu, g, P, diem: V(...g.diem).multiplyScalar(sc), vanh: V(0, bb.max.y * sc, 0), q0: q.clone(), long: h.long.clone() };
+  (nv.camTay ||= {})[h.sd] = { obj, ten, kieu: g.kieu, g, P, diem: V(...g.diem).multiplyScalar(sc), vanh: V(0, bb.max.y * sc, 0), q0: q.clone(), long: h.long.clone() };
   if (g.hai && o.hai !== false) (nv.tay2 ||= {})[h.sd === 'left' ? 'right' : 'left'] = { obj, diem: V(...g.hai).multiplyScalar(sc) };
   return true;
 }
@@ -108,3 +108,5 @@ export function capNhatCam(nv) {
     const diem = (c.kieu === 'do' && up.y < -0.2) ? c.vanh : c.diem; // lòng tay úp: cầm miệng/ vành, đồ treo dưới tay; lòng tay ngửa: đáy đặt lên lòng tay
     c.obj.quaternion.copy(loc); c.obj.position.copy(c.P).sub(diem.clone().applyQuaternion(loc)); c.obj.updateMatrixWorld(true); }
 }
+// trọng lượng (kg-tương đối) đồ cầm tay: tay chùng, khuỷu thẳng, thân nghiêng đối trọng; ≥ 2,5 tay kia đỡ (hanhdong.js tuThe)
+export const NANG = { thung: 3, 'xach-thung': 3, 'bao-tai': 2.6, 'tang-da': 4, 'quan-tai-nho': 3, 'ghe-bang': 2.2, 'binh-hoa': 1, 'cu-phu': 2.5, 'hop-sam': 0.6, 'hop-dan': 0.6, 'binh-su': 0.8, riu: 1.5, 'dan-xanh': 1.2, 'ho-lo': 0.8, 'hon-da': 2.5 };
