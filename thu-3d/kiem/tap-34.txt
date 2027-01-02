@@ -167,3 +167,7 @@ s33: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
 s34: lln lọt vào đồ vật → đẩy ra 0.16m
 s34: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
 s34: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
+s35: lln lọt vào đồ vật → đẩy ra 0.16m
+s35: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
+s35: đèn quá mạnh ở mặt → đã hạ đèn còn 37%
+s37: máy mốc 0 cắt đầu → ngóc máy (hz, t=4.9)
