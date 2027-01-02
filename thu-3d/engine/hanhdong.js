@@ -359,16 +359,21 @@ export const BIEUCAM = {
 function moBieuCam(e) { let o = null; for (const k of Object.keys(e)) { const r = BIEUCAM[k]; if (!r) continue; o = o || { ...e }; delete o[k]; for (const [b, v] of Object.entries(r)) o[b] = Math.max(o[b] || 0, v * e[k]); } return o || e; }
 // ---------- đánh giá một nhân vật tại thời điểm t ----------
 const LINE_ON = (ctx, id, t) => !!(ctx.dangNoi && ctx.dangNoi(id, t));
+// bước ngắn (< 1,6 m) ngược hướng đang đứng (> 125°) → bước lùi, mặt giữ nguyên (T53 s33: quay 180° đi 1 m rồi quay lại 180° = xoay vòng). Tắt: nv "tu_lui": false hoặc mục di ghi "lui": false
+function tuLui(list, k, nv, d, ctx) { const a = giaiHuong(list[k], nv, ctx); if (!a || a.hd !== 'di' || a.lui != null || k < 1 || !a.tu || !a.den || d.tu_lui === false) return a;
+  const L = Math.hypot(a.den[0] - a.tu[0], a.den[1] - a.tu[1]); if (L < 0.05 || L > 1.6) return a; const pv = list[k - 1]; if (pv.hd === 'di') return a;
+  const hp = (HD[pv.hd] || HD.dung)(nv, (a.t0 ?? 0) - (pv.t0 ?? 0), { ...d, ...giaiHuong(pv, nv, ctx) }, ctx).heading; const hd = Math.atan2(a.den[0] - a.tu[0], a.den[1] - a.tu[1]);
+  return Math.abs(Math.atan2(Math.sin(hd - hp), Math.cos(hd - hp))) > 2.18 ? { ...a, lui: true } : a; }
 export function tuThe(nv, d, t, ctx) {
   const list = d.hd || [{ hd: 'dung' }];
   let i = 0; for (let k = 0; k < list.length; k++) if ((list[k].t0 ?? 0) <= t) i = k;
-  const cur = giaiHuong(list[i], nv, ctx); const fn = HD[cur.hd] || HD.dung;
+  const cur = tuLui(list, i, nv, d, ctx); const fn = HD[cur.hd] || HD.dung;
   let p = fn(nv, t - (cur.t0 ?? 0), { ...d, ...cur }, ctx);
   // trộn mềm 0.35 s sang hành động mới (trừ khi hành động tự lo chuyển)
   const prev = list[i - 1];
   if (prev && !cur.cat && !(cur.hd === 'ngoi' && cur.tu_dung)) {
     const bl = cur.tron ?? 0.35; const k = (t - (cur.t0 ?? 0)) / bl;
-    if (k < 1 && prev) { const pp = (HD[prev.hd] || HD.dung)(nv, (cur.t0 ?? 0) - (prev.t0 ?? 0), { ...d, ...giaiHuong(prev, nv, ctx) }, ctx); p = tron(pp, p, sm(k)); }
+    if (k < 1 && prev) { const pp = (HD[prev.hd] || HD.dung)(nv, (cur.t0 ?? 0) - (prev.t0 ?? 0), { ...d, ...tuLui(list, i - 1, nv, d, ctx) }, ctx); p = tron(pp, p, sm(k)); }
   }
   p.spine = [...(p.spine || [0, 0, 0])]; p.neck = [...(p.neck || [0, 0, 0])]; p.head = [...(p.head || [0, 0, 0])];
   // đứng: dồn trọng tâm một chân (contrapposto) — tắt bằng "trong_tam": 0
@@ -444,7 +449,7 @@ export function tuThe(nv, d, t, ctx) {
   if (d.gio_toc) { const g = giaTri(d.gio_toc, t); if (g) p.wind = V3(g); }
   // động tác clip (dongtac.js): hành động hiện tại + hành động trước để trộn mềm (tính từ dòng thời gian → render chia đoạn không giật)
   if (d.dong_tac !== false && ctx.dongTac !== false) { p.clip = chonClip({ ...d, ...cur }, t - (cur.t0 ?? 0), nv, p);
-    if (prev && !cur.cat) { const bl = cur.tron ?? 0.35, kk = (t - (cur.t0 ?? 0)) / bl; if (kk < 1) { const pv = { ...d, ...giaiHuong(prev, nv, ctx) }; p.clip0 = chonClip(pv, t - (prev.t0 ?? 0), nv, null); p.clipK = sm(kk); if (!p.clip0 && !p.clip) delete p.clip0; } } }
+    if (prev && !cur.cat) { const bl = cur.tron ?? 0.35, kk = (t - (cur.t0 ?? 0)) / bl; if (kk < 1) { const pv = { ...d, ...tuLui(list, i - 1, nv, d, ctx) }; p.clip0 = chonClip(pv, t - (prev.t0 ?? 0), nv, null); p.clipK = sm(kk); if (!p.clip0 && !p.clip) delete p.clip0; } } }
   // V2 DIỄN HỘI THOẠI (phim-my-thuat 03/01/2027): người nói đổi cử chỉ theo câu, người nghe gật/ nghiêng đầu — chồng nửa trên, trộn mượt theo dòng thời gian. Tắt: nv/ shot "dien_thoai": false
   if (d.dong_tac !== false && ctx.dongTac !== false && d.dien_thoai !== false && ctx.dienThoai !== false && !cur.clip && ['dung', 'ngoi', 'ngoi-bet', 'tu-the', undefined].includes(cur.hd)) {
     const cau = ctx.cauNoi?.(nv.id, t), tay = !cur.tay || cur.tay === 'buong' || cur.tay === 'dui';

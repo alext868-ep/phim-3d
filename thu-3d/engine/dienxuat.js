@@ -148,7 +148,7 @@ export function nhinDX(nv, d, t, ctx) {
       const S = dau(ctx, L.nv); const pv = nguoiTruoc(ctx, L, L.nv); const Pv = (pv && pv !== id && ds.includes(pv) ? dau(ctx, pv) : null) || S;
       P = Pv.clone().lerp(S, seg(u, tre, tre + 0.45 / hs.toc)); M = Pv.clone().lerp(S, seg(u, tre - 0.14, tre + 0.04));
     } else if (dangDi(d, T)) { // ĐANG ĐI/ CHẠY (im lặng): nhìn đường phía trước về đích, 0,8 s cuối chuyển sang người/ điểm gần đích; thỉnh thoảng liếc sang bên
-      const a = dangDi(d, T), dich = V(a.den[0], me.y, a.den[1]), huongDi = dich.clone().sub(V(a.tu[0], me.y, a.tu[1])); if (huongDi.lengthSq() < 1e-4) huongDi.copy(truoc); huongDi.normalize();
+      const a = dangDi(d, T), dich = V(a.den[0], me.y, a.den[1]), huongDi = dich.clone().sub(V(a.tu[0], me.y, a.tu[1])); if (huongDi.lengthSq() < 1e-4) huongDi.copy(truoc); huongDi.normalize(); if (huongDi.dot(truoc) < -0.3) huongDi.copy(truoc); // đang bước lùi: nhìn phía trước mặt
       const xa = me.clone().addScaledVector(huongDi, 6).add(V(0, -0.35, 0)); const conLai = (a.t1 ?? 3) - T; let toi = null;
       if (conLai < 0.9) { const gd = ds.map(k => [k, ctx.nv[k].root.position.distanceTo(dich)]).sort((x, y) => x[1] - y[1])[0]; toi = gd && gd[1] < 3 ? dau(ctx, gd[0]) : dich.clone().addScaledVector(huongDi, 2); }
       const per = 2.6 + hash(id.length, 85), n = Math.floor(T / per), x = T - n * per; const liec = hash(n + id.length, 87) < 0.3 * hs.liec ? xung(x - 0.4, 0.9) : 0;
