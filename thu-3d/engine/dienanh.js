@@ -17,7 +17,7 @@ export const PRESET = {
   'hoang-hon': { troi: [0.5, 0.5, 0.95], phoi: 1.0, tm: 'agx', tp: 1.25, bh: 1.05, keyNv: 0.7, key: 1.3, fill: 0.8, rim: [0xff8a5a, 1.8], vien: [0.6, 0.3, 0.2, 3.0], bong: [0.55, 0.55, 0.85],
     suong: { mau: [0.45, 0.42, 0.7], dac: 0.02, tu: 8, max: 0.6 }, nen: { lanh: 0.4, nhat: 0.2, toi: 0.12 }, tach: { bong: [0.018, 0.012, 0.072], sang: [0.072, 0.024, -0.018], can: 0.45 },
     bloom: { manh: 0.65, nguong: 1.3, rong: 0.6 }, tia: 0.45, gian: 0.03, vignette: 0.48 },
-  'dem-trang': { da_mau: [1, 0.86, 0.78], mat_max: 0.5, da_am: 0.06, do_max: 1.0, vet: 0.35, ao: 3.0, troi: [0.35, 0.45, 0.95], keyNv: 0.7, keyNvMau: 0xffc890, den: 0.045, troi_toi: 0.2, phoi: 0.92, tm: 'agx', tp: 1.35, bh: 1.0, key: 1.25, fill: 0.6, rim: [0x9ab8ff, 2.0], vien: [0.25, 0.35, 0.62, 3.5], bong: [0.5, 0.58, 0.95],
+  'dem-trang': { bh_sang: 1.4, da_mau: [1, 0.86, 0.78], mat_max: 0.5, da_am: 0.06, do_max: 1.0, vet: 0.35, ao: 3.0, troi: [0.35, 0.45, 0.95], keyNv: 0.7, keyNvMau: 0xffc890, den: 0.045, troi_toi: 0.2, phoi: 0.92, tm: 'agx', tp: 1.35, bh: 1.0, key: 1.25, fill: 0.6, rim: [0x9ab8ff, 2.0], vien: [0.25, 0.35, 0.62, 3.5], bong: [0.5, 0.58, 0.95],
     suong: { mau: [0.12, 0.17, 0.32], dac: 0.03, tu: 6, max: 0.6 }, nen: { lanh: 0.3, nhat: 0.25, toi: 0.2 }, tach: { bong: [0, 0.018, 0.06], sang: [0.048, 0.03, 0], can: 0.6 },
     bloom: { manh: 0.9, nguong: 1.3, rong: 0.6 }, tia: 0.25, gian: 0.035, vignette: 0.55 },
   'hang': { da_mau: [1, 0.86, 0.78], mat_max: 0.45, da_am: 0.08, do_max: 1.0, vet: 0.25, ao: 4.5, phoi: 1.15, tm: 'agx', tp: 1.35, bh: 0.95, key: 1.5, fill: 0.5, rim: [0x9fd0ff, 1.5], vien: [0.3, 0.45, 0.55, 3.0], bong: [0.45, 0.55, 0.7],
@@ -26,7 +26,7 @@ export const PRESET = {
   'trong-nha': { mat_max: 0.62, da_am: 0.04, do_max: 1.0, vet: 0.2, ao: 4.0, phoi: 1.1, tm: 'agx', tp: 1.2, bh: 1.05, key: 1.2, fill: 0.7, rim: [0xbcd4ff, 1.3], vien: [0.35, 0.4, 0.55, 3.2], bong: [0.6, 0.62, 0.85],
     suong: { mau: [0.35, 0.3, 0.28], dac: 0.03, tu: 4, max: 0.35 }, nen: { lanh: 0.25, nhat: 0.2, toi: 0.2 }, tach: { bong: [0, 0.018, 0.048], sang: [0.06, 0.03, -0.006], can: 0.5 },
     bloom: { manh: 0.7, nguong: 1.3, rong: 0.55 }, tia: 0.55, gian: 0.03, vignette: 0.5 },
-  'le-hoi': { mat_max: 0.6, da_am: 0.05, do_max: 1.0, vet: 0.45, ao: 3.0, phoi: 1.1, tm: 'agx', tp: 1.2, bh: 1.2, key: 1.15, fill: 0.7, rim: [0x88aaff, 1.6], vien: [0.3, 0.38, 0.65, 3.2], bong: [0.55, 0.55, 0.9],
+  'le-hoi': { bh_sang: 1.4, mat_max: 0.6, da_am: 0.05, do_max: 1.0, vet: 0.45, ao: 3.0, phoi: 1.1, tm: 'agx', tp: 1.2, bh: 1.2, key: 1.15, fill: 0.7, rim: [0x88aaff, 1.6], vien: [0.3, 0.38, 0.65, 3.2], bong: [0.55, 0.55, 0.9],
     suong: { mau: [0.2, 0.2, 0.38], dac: 0.022, tu: 8, max: 0.5 }, nen: { lanh: 0.3, nhat: 0.15, toi: 0.12 }, tach: { bong: [0, 0.012, 0.06], sang: [0.072, 0.03, -0.012], can: 0.5 },
     bloom: { manh: 1.0, nguong: 1.3, rong: 0.65 }, tia: 0.2, gian: 0.03, vignette: 0.5 },
   'nui-tien': { may_bong: 0.5, troi: [0.6, 0.72, 1.0], phoi: 1.05, troi_toi: 0.3, tm: 'aces', tp: 1.2, den: 0.03, bh: 1.25, key: 1.3, fill: 0.75, rim: [0xfff0d8, 1.5], vien: [0.45, 0.45, 0.4, 3.4], bong: [0.6, 0.7, 0.95],
@@ -97,7 +97,7 @@ uniform sampler2D tMau; varying vec2 vUv; void main(){ vec3 c = vec3(0.); for (i
 const FS_CHAM = `// chấm màu cuối
 uniform sampler2D tMau, tSau, tTia, tVet; uniform float vetManh; uniform vec3 vetMau; uniform vec2 res; uniform float near, far, phoi, tp, bh, tmKieu, gian, khung, tiaManh;
 uniform vec3 tachBong, tachSang, suongMau, tiaMau; uniform float tachCan, suongDac, suongTu, suongMax, nenLanh, nenNhat, nenToi, nenTu;
-uniform float denDiem, troiToi; uniform mat4 invProj, invView; uniform float mayBong, mayT; uniform float dofTieu, dofMo, dofBat; uniform vec4 song[4]; uniform float songN; varying vec2 vUv;
+uniform float denDiem, troiToi, bhSang; uniform mat4 invProj, invView; uniform float mayBong, mayT; uniform float dofTieu, dofMo, dofBat; uniform vec4 song[4]; uniform float songN; varying vec2 vUv;
 float sauTuyen(float z){ float n = z*2.-1.; return 2.*near*far/(far+near-n*(far-near)); }
 float h12(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)))*43758.5453); }
 float vn(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.-2.*f); return mix(mix(h12(i), h12(i+vec2(1.,0.)), f.x), mix(h12(i+vec2(0.,1.)), h12(i+vec2(1.,1.)), f.x), f.y); }
@@ -140,7 +140,9 @@ void main(){
     float b = smoothstep(nenTu*1.15, nenTu*2.6 + 2., d); float L0 = dot(c, vec3(.2126,.7152,.0722));
     c = mix(c, vec3(L0), b*nenNhat); c *= 1. - b*nenToi; c = mix(c, c*vec3(.86,.95,1.18), b*nenLanh); }
   c *= phoi * (1. - troiToi*smoothstep(.45, 1., vUv.y)*(troi ? 1. : .55));
+  float mxP = max(c.r, max(c.g, c.b)), chP = (mxP - min(c.r, min(c.g, c.b)))/max(mxP, 1e-4); // độ bão hoà trước tone mapping
   c = tmKieu < .5 ? agx(c) : aces(c);
+  { float Lt = dot(c, vec3(.2126,.7152,.0722)); c = max(mix(vec3(Lt), c, 1. + bhSang*chP*chP*smoothstep(.25, .85, Lt)), 0.); } // giữ màu đèn/ lửa/ phép: AgX làm nhạt điểm sáng bão hoà thành trắng
   c = toSRGB(c);
   // tách màu: bóng lạnh, sáng ấm
   float L = dot(c, vec3(.2126,.7152,.0722)); float wb = 1. - smoothstep(0., tachCan, L), wh = smoothstep(tachCan, 1., L);
@@ -182,7 +184,7 @@ export class DienAnh {
     const s = p.suong, n = p.nen, t = p.tach;
     this.mCham = new THREE.ShaderMaterial({ vertexShader: VS, fragmentShader: FS_CHAM, depthTest: false, depthWrite: false,
       uniforms: { tMau: { value: null }, tSau: { value: dt }, tTia: { value: this.rtTia.texture }, tVet: { value: null }, vetManh: { value: 0 }, vetMau: { value: new THREE.Vector3(0.55, 0.7, 1.0) }, res: { value: new THREE.Vector2(W, H) }, near: { value: 0.05 }, far: { value: 400 },
-        phoi: { value: p.phoi }, tp: { value: p.tp }, bh: { value: p.bh }, tmKieu: { value: p.tm === 'aces' ? 1 : 0 }, gian: { value: p.gian ?? 0.03 }, denDiem: { value: p.den ?? 0.025 }, troiToi: { value: p.troi_toi ?? 0.12 }, invProj: { value: new THREE.Matrix4() }, invView: { value: new THREE.Matrix4() }, mayBong: { value: p.may_bong ?? 0 }, mayT: { value: 0 }, khung: { value: 0 },
+        phoi: { value: p.phoi }, tp: { value: p.tp }, bh: { value: p.bh }, tmKieu: { value: p.tm === 'aces' ? 1 : 0 }, gian: { value: p.gian ?? 0.03 }, denDiem: { value: p.den ?? 0.025 }, troiToi: { value: p.troi_toi ?? 0.12 }, bhSang: { value: p.bh_sang ?? 0.9 }, invProj: { value: new THREE.Matrix4() }, invView: { value: new THREE.Matrix4() }, mayBong: { value: p.may_bong ?? 0 }, mayT: { value: 0 }, khung: { value: 0 },
         tiaManh: { value: 0 }, tiaMau: { value: new THREE.Vector3(1, 0.85, 0.65) },
         tachBong: { value: new THREE.Vector3(...t.bong) }, tachSang: { value: new THREE.Vector3(...t.sang) }, tachCan: { value: t.can },
         suongMau: { value: new THREE.Vector3(...s.mau) }, suongDac: { value: s.dac }, suongTu: { value: s.tu }, suongMax: { value: s.max },

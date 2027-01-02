@@ -83,7 +83,7 @@ export function makePoints(scene, camera, H, n, additive) {
         float d = min(size*projectionMatrix[1][1], 2.13*p.w); // trần ~1.06 chiều cao khung, mọi độ phân giải như nhau
         p.xy += position.xy*d*vec2(projectionMatrix[0][0]/projectionMatrix[1][1], 1.); gl_Position = p; }`,
     fragmentShader: additive
-      ? `varying vec4 vc; varying vec2 uvh; void main(){ float d = length(uvh)*2.; float a = exp(-d*d*3.5)*(1.-smoothstep(.85,1.,d)); float core = exp(-d*d*28.); gl_FragColor = vec4(vc.rgb*a + vec3(core)*.6*vc.a, 1.)*vc.a; }`
+      ? `varying vec4 vc; varying vec2 uvh; void main(){ float d = length(uvh)*2.; float a = exp(-d*d*3.5)*(1.-smoothstep(.85,1.,d)); float core = exp(-d*d*28.); gl_FragColor = vec4(vc.rgb*a + mix(vec3(1.), vc.rgb, .6)*core*.6*vc.a, 1.)*vc.a; }`
       : `varying vec4 vc; varying vec2 uvh; void main(){ float d = length(uvh)*2.; float a = (1.-smoothstep(.3,1.,d)); gl_FragColor = vec4(vc.rgb, vc.a*a); }`
   });
   const p = new THREE.Mesh(g, m); p.frustumCulled = false; p.renderOrder = additive ? 10 : 9; scene.add(p);

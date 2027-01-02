@@ -248,11 +248,13 @@ function ruongBacThang(parent, tam, o = {}) { // bậc thang vòng cung trên s�
 export const CHO_NGUOI = [];
 function nguoiDon(parent, pos, c, s = 1, rot = 0, o = {}) { CHO_NGUOI.push({ vi: [pos[0], pos[1] || 0, pos[2]], mau: c, co: s, huong: rot, ...o }); return null; }
 let _denK = 0;
+let _giayDen = null;
 function denLong(k, parent, pos, s = 1, glow = 1) {
   const id = _denK++;
-  const l = mesh(new THREE.SphereGeometry(0.2 * s, 14, 10), new THREE.MeshBasicMaterial({ color: 0xff4a28 }), parent, pos, { scale: [1, 1.25, 1], cast: false });
+  _giayDen = _giayDen || canvasTex(64, 64, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#5a2a18'); gr.addColorStop(0.18, '#ffffff'); gr.addColorStop(0.82, '#ffffff'); gr.addColorStop(1, '#5a2a18'); g.fillStyle = gr; g.fillRect(0, 0, w, h); g.fillStyle = 'rgba(90,40,20,0.55)'; for (let x = 0; x < w; x += 8) g.fillRect(x, 0, 2, h); }); // giấy đèn: gân tre dọc, hai đầu sẫm
+  const l = mesh(new THREE.SphereGeometry(0.2 * s, 14, 10), new THREE.MeshBasicMaterial({ color: 0xff4a28, map: _giayDen }), parent, pos, { scale: [1, 1.25, 1], cast: false });
   box(parent, 0.18 * s, 0.05 * s, 0.18 * s, toon(0x2a1a10), [pos[0], pos[1] + 0.26 * s, pos[2]], { outline: false, cast: false });
-  const w = l.getWorldPosition(V()); k.capNhat.push(t => { let on = 1; if (k.tatDen) { const [a, b] = k.tatDen; const tt = a + (b - a) * hash(id, 77); on = 1 - clamp((t - tt) / 0.25); } l.material.color.setRGB(0.15 + 0.85 * on, 0.05 + 0.24 * on, 0.03 + 0.13 * on); if (on <= 0) return; k.FX.emit(w, 1.1 * s * glow, [1, 0.32, 0.12], (0.3 + 0.04 * Math.sin(t * 7 + pos[0])) * on); k.FX.emit(w, 0.35 * s, [1, 0.8, 0.5], 0.45 * glow * on); });
+  const w = l.getWorldPosition(V()); k.capNhat.push(t => { let on = 1; if (k.tatDen) { const [a, b] = k.tatDen; const tt = a + (b - a) * hash(id, 77); on = 1 - clamp((t - tt) / 0.25); } l.material.color.setRGB(0.15 + 1.65 * on, 0.05 + 0.4 * on, 0.03 + 0.07 * on); /* HDR → bloom toả quầng */ if (on <= 0) return; k.FX.emit(w, 1.1 * s * glow, [1, 0.32, 0.12], (0.3 + 0.04 * Math.sin(t * 7 + pos[0])) * on); k.FX.emit(w, 0.35 * s, [1, 0.8, 0.5], 0.45 * glow * on); });
   return l;
 }
 function dayDenLong(k, parent, a, b, n = 8, sag = 0.6) {
@@ -315,7 +317,7 @@ function dongCui(parent, pos, rot = 0) { const g = new THREE.Group(); g.position
 function chauCay(parent, pos, s = 1) { const g = new THREE.Group(); g.position.set(...pos); g.scale.setScalar(s); parent.add(g); const m = M();
   mesh(new THREE.CylinderGeometry(0.28, 0.2, 0.36, 12), toon(0x7a5a44), g, [0, 0.18, 0], { outline: 0.008 }); for (let i = 0; i < 4; i++) mesh(new THREE.IcosahedronGeometry(0.22 + hash(i, pos[0] | 0) * 0.1, 1), i % 2 ? m.la : m.laToi, g, [(hash(i, 3) - 0.5) * 0.3, 0.55 + i * 0.1, (hash(i, 4) - 0.5) * 0.3], { outline: 0.01 }); return g; }
 function denCot(k, parent, pos, cao = 2.2) { box(parent, 0.1, cao, 0.1, M().goToi, [pos[0], cao / 2, pos[2]]); box(parent, 0.5, 0.06, 0.06, M().goToi, [pos[0] + 0.2, cao - 0.05, pos[2]]); denLong(k, parent, [pos[0] + 0.4, cao - 0.35, pos[2]], 0.9, 1.2);
-  const pl = new THREE.PointLight(0xff9a5a, 1.6, 7, 1.6); pl.position.set(pos[0] + 0.4, cao - 0.4, pos[2]); parent.add(pl); }
+  const pl = new THREE.PointLight(0xff9a5a, /dem|chang-vang/.test(k.gio) ? 3.2 : 1.6, 9, 1.5); pl.position.set(pos[0] + 0.4, cao - 0.4, pos[2]); pl.userData.khongTinh = 1; parent.add(pl); }
 // mặt đất bớt phẳng: mảng màu loang + bụi cỏ/ sỏi quanh chỗ diễn (bán kính r)
 function matDat(k, parent, loai = 'co', r = 14, seed = 1) { const m = M(); const c = loai === 'co' ? [0x5f7a30, 0x7a8e3c, 0x4f6a2a] : loai === 'dat' ? [0x9a7650, 0x8a6a48, 0xb08a60] : [0x6a6660, 0x7a756e, 0x58544e];
   for (let i = 0; i < 14; i++) { const a = hash(i, seed) * 6.283, d = Math.sqrt(hash(i, seed + 1)) * r; const me = mesh(new THREE.CircleGeometry(1 + hash(i, seed + 2) * 2.5, 10), toon(c[i % 3], null, { transparent: true, opacity: 0.45, depthWrite: false }), parent, [Math.cos(a) * d, 0.006 + i * 0.0004, Math.sin(a) * d], { rot: [-Math.PI / 2, 0, 0], scale: [1, 0.6 + hash(i, 9), 1], cast: false, outline: false }); me.receiveShadow = true; }
