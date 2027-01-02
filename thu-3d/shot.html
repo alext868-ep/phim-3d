@@ -198,7 +198,7 @@ if (DP && Array.isArray(S.may) && S.may.some(m => m._dung && m._dung !== 've')) 
         : [{ goc: -g }, { ben: -(m.ben ?? 1) }, { goc: g * 0.5, xa: m.xa != null ? m.xa * 0.7 : undefined }, { ong: 45, xa: 1.0 }, { ong: 35, xa: 0.75, goc: -g }]; // 2 phương án cuối: lại gần, ống ngắn (không gian hẹp — T54 hang-da)
       for (const bt of thu) { S.may[i] = { ...m, ...bt }; if (!loiCu(i)) { console.warn(`KIEM ${S.ma}: dựng — cú tự chèn ${m._dung} ${m.kieu} ${m.nv} t=${m.t} ${ly} → đổi ${JSON.stringify(bt)}`); ly = null; break; } }
       if (ly) { S.may[i] = m; bo.push([i, ly]); } } catch { } });
-  for (const [i, ly] of bo.reverse()) { console.warn(`KIEM ${S.ma}: dựng — bỏ cú tự chèn ${S.may[i]._dung} ${S.may[i].kieu} ${S.may[i].nv} t=${S.may[i].t} (${ly}, đã thử góc khác)`); S.may.splice(i, 1); }
+  for (const [i, ly] of bo.reverse()) { console.warn(`KIEM ${S.ma}: dựng — bỏ cú tự chèn ${S.may[i]._dung} ${S.may[i].kieu} ${S.may[i].nv} t=${S.may[i].t} (${ly}, đã thử góc khác)`); if (S.may[i]._thay) S.may[i] = { ...S.may[i]._thay, t: S.may[i].t }; /* toàn cảnh đã thay cú người viết → trả lại cú đó */ else S.may.splice(i, 1); }
   if (!S.may.length && _mayGoc?.length) { S.may = _mayGoc; console.warn(`KIEM ${S.ma}: dựng — mọi cú tự chèn đều hỏng → dùng máy gốc của shot`); } // T54 s40 (cận hạt gạo): hết máy → shot không render được
   ctx.tt = undefined; }
 // ---- quần chúng VRM: chọn ít chỗ trong khung hình (ít mà thật), nhuộm áo khác nhau, nhịp sống nhẹ ----

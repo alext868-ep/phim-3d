@@ -118,7 +118,7 @@ export function dungPhim(S, LINES, DAI, defs, ctx = {}) {
     out.push(trong ? { t: 0, kieu: 'toan-than', nv: a, ...(b ? { doi: b } : {}), ong: 24, goc: 40, xa: 4.6, cao: 0.9, ben, _dung: 'thiet-lap' }
       : { t: 0, kieu: 'toan-canh', nv: a, ...(b ? { doi: b } : {}), goc: 40, xa: 10, cao: 3.2, ong: 24, den: { xa: 9 }, em: 'mem', ben, _dung: 'thiet-lap' });
     if (t1 >= 4.2) M[0] = { ...dau0, t: +(Math.min(2.6, t1 - 1.6)).toFixed(2) }; // cú gốc lùi ra sau toàn cảnh
-    else M.shift(); // cú đầu ngắn: toàn cảnh thay luôn cú đó (giữ nguyên các điểm cắt)
+    else { out[out.length - 1]._thay = { ...M.shift() }; } // cú đầu ngắn: toàn cảnh thay luôn cú đó (giữ nguyên các điểm cắt); _thay = cú người viết, shot.html trả lại nếu toàn cảnh bị bỏ (T54 s40 từng hết máy)
   }
   // (2) cú tĩnh quá dài theo loại cảnh → tách tại chỗ có nghĩa (J-cut: vào người nói sau khi tiếng đã vang 0,4–0,6 s; L-cut: sang người nghe 0,4 s trước hết câu)
   const all = out.concat(M);
@@ -194,9 +194,9 @@ export function dungPhim(S, LINES, DAI, defs, ctx = {}) {
   // (5) J-cut cho cú tự chia thoại (phuMay/ phuThoai cắt đúng lúc câu bắt đầu → đều như máy): cú thứ 2, 4… vào người nói trễ 0,45 s (tiếng đi trước hình)
   let j = 0; for (let i = 1; i < res.length; i++) { const m = res[i]; if (!m._tu || m._dung) continue; const l = (LINES || []).find(x => x.text && Math.abs(x.at - 0.12 - (m.t ?? 0)) < 0.05 && x.nv === m.nv);
     if (l && j++ % 2 === 1) { const nt = (m.t ?? 0) + 0.55, nx = res[i + 1]?.t ?? DAI; if (nx - nt > mn && nt - (res[i - 1].t ?? 0) > mn) { m.t = +nt.toFixed(2); m._dung = 'J-cut'; } } }
-  // (6) xoá phông vừa phải cho cú do dựng tự chèn/ tự chia (chủ dự án xem T52: "xoá phông quá đà"): ống ≤ 70 mm cận, ≤ 100 mm đặc tả, độ nhoè ~½ mặc định — người xem còn thấy bối cảnh quanh nhân vật; cú người viết giữ nguyên
+  // (6) cú do dựng tự chèn/ tự chia: ống ≤ 70 mm cận, ≤ 100 mm đặc tả (máy gần hơn, nền ít nhoè). KHÔNG ghi dof — theo mặc định kiểu máy của phim-my-thuat (0f26d40 hạ xoá phông: cận 0,35, trung/ toàn 0, trần 0,45)
   const NHOE = { can: [70, 0.45], 'dac-ta': [100, 0.6], ots: [null, 0.45], trung: [null, 0.3], 'hai-nguoi': [null, 0.25], 'toan-than': [null, 0.15], 'theo-lung': [null, 0.25], 'goc-thap': [null, 0.3] };
-  for (const m of res) { if (!(m._dung || m._tu) || m._dung === 've' || !NHOE[m.kieu] || m.dof != null) continue; const [o, d] = NHOE[m.kieu]; if (o && (m.ong ?? 999) > o) m.ong = o; m.dof = d; }
+  for (const m of res) { if (!(m._dung || m._tu) || m._dung === 've' || !NHOE[m.kieu]) continue; const [o] = NHOE[m.kieu]; if (o && (m.ong ?? 999) > o) m.ong = o; }
   return res.filter((m, i) => i === 0 || (m.t ?? 0) - (res[i - 1].t ?? 0) > 0.3 || m.t === res[i - 1].t + 0.001);
 }
 

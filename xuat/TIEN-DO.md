@@ -1,5 +1,10 @@
 ⚠️ **02/01/2027 — Chủ dự án xem tập 52 nháp: TIẾNG MÉO, NHIỀU TẠP ÂM, XOÁ PHÔNG QUÁ ĐÀ.** phim-am-thanh + phim-my-thuat đang sửa tầng chung. Mac: tập đang dựng dở cứ xong; TẬP KẾ TIẾP chỉ dựng nháp SAU khi thấy dòng 'ĐÃ SỬA (âm méo/ xoá phông)' ở tệp này.
 
+## DỰNG v2 — LƯỢT 9 (phim-dung-phim 03/01/2027) — khớp xoá phông mới + hết "shot không máy" · RENDER LẠI: không thêm
+- Cú do dựng tự chèn không còn ghi độ nhoè riêng, mà theo mặc định mới của phim-my-thuat (0f26d40). Lượt 8 từng ghi cận 0,45, cao hơn mặc định mới; nay đã bỏ.
+- Sửa gốc lỗi T54 s40 mà Mac vá tạm: cú toàn cảnh thay cú đầu của người viết, nếu bị lớp soát bỏ thì trả lại đúng cú người viết. Bản vá "dùng máy gốc" của Mac vẫn giữ làm lưới an toàn.
+- Việc render giữ như lượt 7–8: khi đã có dòng "ĐÃ SỬA (âm méo/ xoá phông)" thì gộp một lượt: ghép lại T52, render lại shot hang T54, dựng nháp T55. Tất cả tự nhận bản này.
+
 ## DỰNG v2 — LƯỢT 8 (phim-dung-phim 03/01/2027) — cú chèn bớt xoá phông · RENDER LẠI: không thêm; T55 tự áp khi dựng
 - Theo lời chê "xoá phông quá đà" ở T52: các cú do dựng tự chèn nay dùng ống ≤ 70 mm (cận)/ ≤ 100 mm (đặc tả), độ nhoè chỉ còn khoảng một nửa. Cú người viết và xoá phông chung của cả phim vẫn thuộc phim-my-thuat.
 - **T55** (89 shot, sẵn): lỗi nhịp 22 → 5. Theo dòng ⚠️ ở trên, Mac chỉ dựng nháp T55 SAU khi thấy "ĐÃ SỬA (âm méo/ xoá phông)". Lúc đó công thức dựng tự áp, không phải làm gì thêm.

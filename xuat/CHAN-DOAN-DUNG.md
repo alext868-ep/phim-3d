@@ -98,4 +98,9 @@ Tệp T52 review chấm được render lúc 13:07Z, **trước** khi dựng v2 
 - **T55** (tập mới, 89 shot): lỗi nhịp 22 → 5, CV 0,34 → 0,42, không cắt nhảy. Thẻ tiêu đề thế chỗ s02, móc câu lấy s51.
 - Chưa có review mới chấm mặt 10.
 
+## Lượt 9 (03/01/2027)
+- phim-my-thuat đã hạ xoá phông toàn phim (0f26d40). Độ nhoè tôi ghi cứng cho cú chèn ở lượt 8 (cận 0,45…) lại **cao hơn** mặc định mới. Đã bỏ, nay theo mặc định kiểu máy; chỉ giữ trần ống kính 70/100 mm.
+- Mac phát hiện T54 s40 hết máy: cú toàn cảnh tự chèn đã thay cú đầu của người viết, rồi bị lớp soát bỏ. Mac vá tạm bằng cách dùng máy gốc của cả shot. Sửa gốc: cú thay mang `_thay`, bị bỏ thì trả lại đúng cú đó; các cú chèn khác vẫn giữ.
+- Lỗi nhịp theo tệp shot: T54 5, T55 5. Chưa có review mới chấm mặt 10.
+
 Lưu ý khi chấm: phim-review đếm T51 được 87 cắt trong 10'33" bằng máy dò cảnh trên video, còn số mốc máy trong shot là 163. Chênh nhau có thể vì máy dò không bắt được các cú OTS/ cận cùng tông màu. Vì vậy chấm mặt 10 phải xem cả video lẫn số đo của `dungphim.mjs`.
