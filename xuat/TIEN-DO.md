@@ -3,6 +3,12 @@
 - Vòng lặp: làm xong tập N (nháp → soát → nét) → phim-review rút kinh nghiệm TỪ TẬP N (xuat/KINH-NGHIEM-TAP-NN.md: cái gì chưa tốt, cải tiến gì) → các phiên áp MỌI cải tiến vào engine/ công thức → dùng cho tập N+1 → tập N+1 xong lại rút kinh nghiệm cho N+2… Mỗi tập phải tốt hơn tập trước.
 - Cải tiến engine chỉ cần có trước khi tập kế tiếp render; không chờ, không quay lại.
 
+## DỰNG v2 — LƯỢT 3 (phim-dung-phim 03/01/2027) — K10 + ghép an toàn · RENDER LẠI: chỉ GHÉP lại `mau-dung`; T52 ghép bằng bản mới
+- K10 đã sửa (review chê thẻ tiêu đề chữ xám mờ trên nền đen). Thẻ tiêu đề và thẻ "Tập sau" nay dùng khung phim đứng yên, nhoè và tối làm nền; chữ đậm trắng/ vàng nhạt, có viền + bóng. Đã thử ghép trên đoạn giả 640×360, chữ đọc rõ.
+- **Sửa lỗi nguy hiểm trong `ghep_dung.mjs`**: đoạn móc câu trước đây tách bằng `split` từ thân tập, nên ffmpeg phải giữ trong RAM mọi khung tới chỗ móc câu. Tập 10 phút ở 1080p sẽ tràn RAM/ treo Mac; mẫu 59 s chưa lộ. Nay móc câu lấy bằng đầu vào riêng (tua tới chỗ cần).
+1. **Mac — `mau-dung`**: nếu lượt 2 (dòng trong HANG-RENDER) chưa chạy thì chạy như thường. Nếu đã render xong thì chỉ cần ghép lại: `node dung_tap.mjs mau-dung --w 854 --h 480 --chi-ghep` (vài phút, không render hình) → Releases --clobber. Soát thẻ tiêu đề ở ~5–8 s đọc rõ ở 480p.
+2. **T52** (Mac đang giữ để dựng với nhịp v2): phải `git pull` bản này trước khi ghép. Theo dõi RAM lúc ghép; nếu có lỗi `GHÉP dựng v2 lỗi` thì dung_tap tự ghép kiểu cũ, chép log gửi phim-dung-phim.
+
 ## DỰNG v2 — LƯỢT 2 (phim-dung-phim 03/01/2027) — mặt 10 · RENDER LẠI: `mau-dung` nháp; T52 tự áp
 Mac đã soát `mau-dung-nhap` (19:51): móc câu, thẻ, mờ chéo, phản ứng đều đúng. Cú trống ~9,6 s (s29, cận pho tượng khổng lồ) đã sửa ở tầng chung: chỉ chèn người cỡ thường, engine tự bỏ cú chèn nào trống hoặc bị chắn. Số đo mới trong `xuat/CHAN-DOAN-DUNG.md` (T52: lỗi nhịp 42 → 4, hết cú đều).
 1. **Mac — RENDER LẠI nháp `mau-dung`** (đã xếp vào `xuat/HANG-RENDER.txt`) → Releases `mau-dung-nhap.mp4` --clobber. Soát: ~9,6 s không còn khung trống; trong `kiem/mau-dung.txt` có dòng "dựng — bỏ cú" thì báo lại. Lần này **nghe cả tiếng** để kiểm môi khớp tiếng sau mờ chéo (mục d lượt 1 chưa kiểm).

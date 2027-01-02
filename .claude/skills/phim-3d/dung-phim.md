@@ -41,7 +41,8 @@ Ghi tay trong shot: `"chuyen": "den"` hoặc `{"kieu": "khop", "dai": 0.6}` (kh�
 
 ## 4. Đường cong cả tập (engine tự gán nhịp cho từng CẢNH; cảnh dài > 100 s được chia thành ĐOẠN 50–70 s để có dồn/ lắng ngay trong cảnh thoại dài)
 mở móc câu (15% đầu: dồn) → kể (thường) → lắng (các cảnh êm nhất, 1/3 dưới) → cao trào (cảnh căng nhất ở 50–92%: dồn) → dư âm (cảnh ngay sau cao trào: lắng) → kết treo.
-- **Móc câu**: 3–5 s căng nhất ở 25–85% tập (đòn, câu hỏi, câu thét) chiếu lên trước, mờ ra → **thẻ tiêu đề** (TIÊN NGHỊCH · Tập N · tên tập, 3 s) → "Tập trước" → tập.
+- **Móc câu**: 3–5 s căng nhất ở 25–85% tập (đòn, câu hỏi, câu thét) chiếu lên trước, mờ ra → **thẻ tiêu đề** (TIÊN NGHỊCH · Tập N · tên tập, 3,2 s) → "Tập trước" → tập.
+- **Thẻ chữ** (lượt 3, K10): nền là khung đầu tập (thẻ "Tập sau" thì khung cuối tập) đứng yên, nhoè và tối đi, có viền tối quanh mép. Chữ đậm màu trắng/ vàng nhạt, có viền + bóng, hiện trong 0,35 s rồi tắt trong 0,45 s. Không dùng chữ mảnh trên nền đen.
 - **Kết**: cú cuối giữ lâu → **thẻ "Tập sau · <tên tập sau>"** riêng 3,2 s (chữ "Tập sau" trong shot cuối tự bỏ, hết đè mặt B13) → ghi công.
 
 ## 5. Công cụ

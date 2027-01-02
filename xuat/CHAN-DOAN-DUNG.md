@@ -58,4 +58,8 @@ Sửa ở tầng chung:
 | 48 | đều 41 · lỗi 49 | đều 8 · lỗi 12 |
 | 50 | đều 47 · lỗi 64 | đều 18 · lỗi 23 |
 
+## Lượt 3 (03/01/2027, theo `KINH-NGHIEM-MAU-DANH-DUNG.md`)
+phim-review chấm mẫu dựng v2. **Giữ**: móc câu rồi thẻ tiêu đề, lời nối qua cú cắt (J/L-cut), phản ứng người nghe chèn giữa câu. **Sửa K10**: thẻ tiêu đề chữ xám mờ trên nền gần đen. Đã làm lại: nền là khung phim nhoè tối, chữ đậm có viền.
+Sửa thêm một lỗi tự phát hiện trong `ghep_dung.mjs`: đoạn móc câu trước đây tách ra từ thân tập bằng `split`. Cách đó bắt ffmpeg giữ trong RAM mọi khung từ đầu tập tới chỗ móc câu, tập 10 phút 1080p cần hàng chục GB. Mẫu 59 s không lộ lỗi này. Nay móc câu và nền thẻ đều lấy bằng đầu vào riêng (tua tới đúng chỗ).
+
 Lưu ý khi chấm: phim-review đếm T51 được 87 cắt trong 10'33" bằng máy dò cảnh trên video, còn số mốc máy trong shot là 163. Chênh nhau có thể vì máy dò không bắt được các cú OTS/ cận cùng tông màu. Vì vậy chấm mặt 10 phải xem cả video lẫn số đo của `dungphim.mjs`.

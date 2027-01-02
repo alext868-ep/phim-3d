@@ -2,4 +2,4 @@
 tran-t24 nhap  # phim-canh-danh lượt 12: dư âm cẩu máy qua đám đông, cận tay tụ lực thấy tay
 mau-an-quyet nhap  # phim-canh-danh lượt 9: đứng dậy qua ngồi xổm
 mau-dien-xuat nhap  # phim-dien-xuat: 35 s Vương Lâm về nhà (3 người, cảm xúc đổi chiều) — diễn xuất tự động, so với nháp tập 8 168–204 s
-mau-dung nhap  # phim-dung-phim lượt 2: hết cú trống s29 (~9,6 s), tự bỏ cú chèn trống; nghe cả tiếng
+mau-dung nhap  # phim-dung-phim lượt 2+3: hết cú trống s29, thẻ tiêu đề sáng (K10), ghép không tràn RAM; đã render lượt 2 thì chỉ --chi-ghep; nghe cả tiếng
