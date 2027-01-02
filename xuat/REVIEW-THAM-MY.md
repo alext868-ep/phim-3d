@@ -71,6 +71,7 @@ Thêm: T5 s02 hổ rình nên quay góc nghiêng qua bụi (mặt thẳng mẫu 
 | 34 Gặp lại cố nhân | 3 | 3 | 3 | 4 | 3 | 3 | 4 | 3 | 4 | Đạt sau 2 vòng. Thêm: 10 tương phản 3 · 11 chiều sâu 3 · 12 máy quay 3 · 13 tư thế 3. |
 | 35 Tức Mặc lão nhân | 3 | 3 | 3 | 4 | 3 | 3 | 4 | 3 | 4 | Đạt sau 2 vòng. Thêm: 10 tương phản 3 · 11 chiều sâu 3 · 12 máy quay 3 · 13 tư thế 3. |
 | 36 Khoai nướng | 3 | 3 | 3 | 4 | 3 | 3 | 4 | 3 | 4 | Đạt sau 3 vòng (lều, xe tiêu mới). Thêm: 10 tương phản 3 · 11 chiều sâu 3 · 12 máy quay 3 · 13 tư thế 3. |
+| 47 Thi Âm Tông | 3 | 3 | 3 | 4 | 3 | 3 | 4 | 3 | 4 | Thang cũ: đạt sau 2 vòng (10–13 đều 3). Thang v2: chưa đạt ở 12 giọng, 15 đồ đeo → v4. |
 
 (Mac chấm 02/01/2027 trên nháp 480p; mọi mục ≥ 3 → cho render 1080p.)
 
