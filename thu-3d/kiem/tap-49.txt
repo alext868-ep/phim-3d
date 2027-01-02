@@ -297,3 +297,4 @@ s45: người đang nói (p) mất đầu khỏi khung t=5.5
 s45: người đang nói (p) mất đầu khỏi khung t=6.0
 s45: người đang nói (p) mất đầu khỏi khung t=6.5
 s45: người đang nói (p) mất đầu khỏi khung t=7.0
+s47: tay sg che mặt t=24.1 → engine hạ tay (sửa shot cho gọn)
