@@ -71,7 +71,8 @@ P = {
     'ne': dict(handR=[-0.18, 1.08, 0.26], handL=[0.18, 1.02, 0.2], fingR='palm', fingL='palm', spine=[0.1, 0.5, 0.25], drop=0.25),
 }
 CLIP = {'chi': 'chem-ra', 'chuong': 'chuong', 'can': ['dam-thang', 'chem-vao', 'cui-cho', 'da-vong', 'lien-quyen'], 'phi-kiem': 'chieu-len',
-        'do': 'do-don', 'ne': 'ne-xoay', 'trung': 'trung-don', 'bay': 'nga-ngua', 'cho': 'cho-chien', 'ket_an': 'phap-the', 'tho': 'tho', 'dai-kiem-khi': 'quet-chieu', 'dai-chuong': 'song-chuong'}
+        'do': 'do-don', 'ne': 'ne-xoay', 'trung': 'trung-don', 'bay': 'nga-ngua', 'cho': None,  # thế chờ: tư thế thủ của engine (tay thấp, kiếm chỉ) — clip fight_idle là thủ thế quyền Anh tay ngang mặt, nhìn xa như gãi đầu, không hợp tiên hiệp (tự soát tran-t24 15:24Z)
+        'ket_an': 'phap-the', 'tho': 'tho', 'dai-kiem-khi': 'quet-chieu', 'dai-chuong': 'song-chuong'}
 
 
 class Pha:

@@ -55,7 +55,7 @@ DHP = [DH[0] + 1.6, DH[1] - 0.4]; CO = [DHP[0] - 0.6, 2.4, DHP[1]]
 HEAD4 = [[-3.0, -12.0, 8.5, -4.5], [-1.8, -5.0, 4.0, -1.2], [0.0, DH[0] - 3.4, 2.5, DH[1] + 0.2], [3.2, DH[0] - 2.6, 2.5, DH[1]], [4.4, DHP[0] - 1.2, 2.3, DHP[1]]]  # có lịch sử bay → thân nằm ngang sau đầu
 shot('r4', dai=5.6, **NEN, nv=dict(vlg=VLGD(), dhn=DHND(hd=[dict(hd='dung', vi=DHP, huong=-80, tay='chi')], bieucam=[[3.8, dict(surprised=1.0)]]), **XEM()),
      hu=[RONG(tu=-1, hien=0.01, duong=HEAD4, xuyen=[0.6, 4.0], tan=4.45, tan_dai=1.0), dict(loai='dam-hon', tu=0.4, den=3.6, tu_vi=CO, dich=[DH[0] - 6, 3.5, DH[1] + 0.5], n=320, toc=1.1, xuyen=True, r=2.2)],
-     may=[dict(t=0, vi=[DHP[0] + 3.5, 1.6, DHP[1] + 4.5], nhin=[DH[0] - 3, 2.4, DH[1]], fov=52, tay=0.3), dict(t=1.8, vi=[DH[0] - 4.5, 2.4, DH[1] + 3.2], nhin=[DH[0] - 5.5, 3.2, DH[1]], fov=40),  # cận thân rồng: hồn chui vào — đầu này vào, đầu kia ra
+     may=[dict(t=0, vi=[DHP[0] + 3.5, 1.6, DHP[1] + 4.5], nhin=[DH[0] - 3, 2.4, DH[1]], fov=52, tay=0.3), dict(t=1.8, vi=[DH[0] - 5.0, 2.6, DH[1] + 10.5], nhin=[DH[0] - 5.0, 3.0, DH[1]], fov=34),  # cận thân rồng: hồn chui vào — đầu này vào, đầu kia ra
           dict(t=3.9, vi=[DHP[0] - 1.0, 1.7, DHP[1] + 9.5], nhin=[DHP[0] - 1.6, 1.9, DHP[1]], fov=42, tay=0.4)],
      hk=dict(loe=[[4.45, 0.4]], rung=[[4.45, 0.3]], fade_ra=0.6),
      am=dict(nen=[['gio', 0.5]], nhac='tran-du', nhac_to=0.45, sfx=[['whoosh', 0.4, 0.5, 2.5], ['linh-ngan', 4.45, 0.4, 2.0]]))

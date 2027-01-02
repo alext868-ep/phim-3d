@@ -127,7 +127,7 @@
      },
      "tron": 0.12,
      "clip": {
-      "id": "cho-chien"
+      "id": null
      },
      "t0": 0
     },
@@ -223,7 +223,7 @@
      },
      "tron": 0.12,
      "clip": {
-      "id": "cho-chien"
+      "id": null
      },
      "t0": 0
     },
@@ -386,7 +386,7 @@
      },
      "tron": 0.35,
      "clip": {
-      "id": "cho-chien"
+      "id": null
      },
      "t0": 0.831
     }

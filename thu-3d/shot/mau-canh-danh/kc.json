@@ -202,7 +202,7 @@
      },
      "tron": 0.12,
      "clip": {
-      "id": "cho-chien"
+      "id": null
      },
      "t0": 0
     },
@@ -510,7 +510,7 @@
      },
      "tron": 0.35,
      "clip": {
-      "id": "cho-chien"
+      "id": null
      },
      "t0": 1.404
     },
@@ -650,7 +650,7 @@
      },
      "tron": 0.35,
      "clip": {
-      "id": "cho-chien"
+      "id": null
      },
      "t0": 1.954
     },
@@ -684,7 +684,7 @@
      },
      "tron": 0.3,
      "clip": {
-      "id": "cho-chien"
+      "id": null
      },
      "t0": 2.138
     },
@@ -933,7 +933,7 @@
      },
      "tron": 0.35,
      "clip": {
-      "id": "cho-chien"
+      "id": null
      },
      "t0": 3.123
     },
@@ -1010,7 +1010,7 @@
      },
      "tron": 0.35,
      "clip": {
-      "id": "cho-chien"
+      "id": null
      },
      "t0": 3.619
     },
@@ -1106,7 +1106,7 @@
      },
      "tron": 0.35,
      "clip": {
-      "id": "cho-chien"
+      "id": null
      },
      "t0": 3.885
     }
@@ -1181,7 +1181,7 @@
      },
      "tron": 0.12,
      "clip": {
-      "id": "cho-chien"
+      "id": null
      },
      "t0": 0
     },
@@ -1278,7 +1278,7 @@
      },
      "tron": 0.3,
      "clip": {
-      "id": "cho-chien"
+      "id": null
      },
      "t0": 1.109
     },
@@ -1418,7 +1418,7 @@
      },
      "tron": 0.3,
      "clip": {
-      "id": "cho-chien"
+      "id": null
      },
      "t0": 1.724
     },
@@ -1579,7 +1579,7 @@
      },
      "tron": 0.35,
      "clip": {
-      "id": "cho-chien"
+      "id": null
      },
      "t0": 2.479
     },
@@ -1676,7 +1676,7 @@
      },
      "tron": 0.3,
      "clip": {
-      "id": "cho-chien"
+      "id": null
      },
      "t0": 2.915
     },
@@ -1732,7 +1732,7 @@
      },
      "tron": 0.3,
      "clip": {
-      "id": "cho-chien"
+      "id": null
      },
      "t0": 3.299
     },
@@ -1895,7 +1895,7 @@
      },
      "tron": 0.35,
      "clip": {
-      "id": "cho-chien"
+      "id": null
      },
      "t0": 3.989
     }

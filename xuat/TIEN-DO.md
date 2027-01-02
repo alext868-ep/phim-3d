@@ -115,6 +115,12 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## CẢNH ĐÁNH LƯỢT 18 — tự soát 5 nháp Mac 15:23–15:28Z (phim-canh-danh 03/01/2027)
+- `mau-trieu-hoi`: **rồng tím đẹp** (phiên khác dựng lại đầu có răng/ sừng/ râu/ vây lưng trên thân năng lượng) — thành hình từ thân Vương Lâm giả, gầm, lao, tan bụi. Lỗi: cú "cận thân rồng — hồn chui qua" máy nằm trong thân + đàn hồn (khung đầy đốm mờ) → đặt máy xa 10 m ngang thân.
+- `tran-t24`: Triệu Long vẫn "đưa tay lên đầu" — nguyên nhân thật: **clip thế chờ `cho-chien` (fight_idle) là thủ thế quyền Anh tay ngang mặt** (Mac đã có clip OpenGame). Công thức bỏ clip này, dùng tư thế thủ engine (tay thấp, kiếm chỉ). Các tập không dùng clip này.
+- `tap-55-nhap` khối Nổ: **đạt** — lão giả đan + ô + mười mấy đệ tử thành tượng băng trắng lam (vỏ băng ăn mọi nhân vật), mưa tinh thể. Lỗi: s24 máy quá cao nhìn xuống rừng — sóng băng trên đất bị thân cây che → `_danh.py` đặt máy thấp gần tâm nổ rồi lùi lên (chỉ sửa s24.json; không chạy lại bộ sinh vì sẽ đè sửa tay trên JSON của người khác — s64, tap.json).
+- **Mac**: render lại nháp `mau-trieu-hoi`, `tran-t24`, `mau-canh-danh`; T55 nếu dựng lại thì s24 mới. (Đã xếp `xuat/HANG-RENDER.txt`.)
+
 ## CẢNH ĐÁNH LƯỢT 17 — theo log kiểm T55 (phim-canh-danh 03/01/2027)
 - Log Mac T55: s18/ s19 vẫn "cương thi" (Vương Lâm hai ngón điều hạt gạo, lão giả vỗ ô — tay chìa thẳng giữ > 1 s) vì diễn xuất tự động làm tay nhích > 6 cm → bộ đếm giữ tay đặt lại liên tục, chống cương thi không bật; s25 máy (toạ độ tay) nằm trong khối đá suốt shot.
 - **Sửa tầng chung**: bộ đếm giữ tay chỉ đặt lại khi tay rời điểm neo > 15 cm; **mọi mốc máy** (cả toạ độ tay) nằm trong khối lớn → tự tiến theo hướng nhìn ra khỏi khối (≤ 8 m), không được thì nâng lên (`"ra_khoi": false` để tắt). Áp tập kế tiếp (cuốn chiếu); T55 nếu Mac dựng lại nháp thì tự có.

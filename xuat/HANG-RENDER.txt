@@ -1,7 +1,6 @@
 # Hàng render cho Mac (máy chủ ghi, thu-3d/mac_tu_chay.sh đọc). Mỗi dòng: tap-NN nhap|net. Ưu tiên từ trên xuống.
-mau-trieu-hoi nhap  # phim-canh-danh: thú triệu hồi năng lượng (rồng tím T58) — chủ dự án yêu cầu
-tran-t24 nhap  # phim-canh-danh lượt 15: võ sĩ hết cử chỉ hội thoại (gãi đầu), ấn chưởng gập
-mau-canh-danh nhap  # phim-canh-danh lượt 15: như trên + cẩu máy, né quần chúng
-mau-an-quyet nhap  # phim-canh-danh lượt 9: đứng dậy qua ngồi xổm
+mau-trieu-hoi nhap  # phim-canh-danh lượt 18: máy không chui vào thân rồng/ đàn hồn
+tran-t24 nhap  # phim-canh-danh lượt 18: bỏ thế chờ quyền Anh (tay lên mặt)
+mau-canh-danh nhap  # phim-canh-danh lượt 18: như trên
 mau-dien-xuat nhap  # phim-dien-xuat lượt 2: giữ mặt về máy khi cận, họ hàng hết che khung, thêm cận Mẹ, tay đặt vai gập khuỷu
 mau-dung nhap  # phim-dung-phim lượt 2+3: hết cú trống s29, thẻ tiêu đề sáng (K10), ghép không tràn RAM; đã render lượt 2 thì chỉ --chi-ghep; nghe cả tiếng
