@@ -60,10 +60,10 @@ def that(T, t):  # nghịch: thời gian cảnh → giây thật (gần đúng)
 P = {
     'cho': dict(handR=[-0.24, 1.18, 0.34], handL=[0.2, 1.02, 0.22], fingR='sword', fingL='palm', spine=[0.12, 0.15, 0], drop=0.1),
     'chuan_bi': dict(handR=[-0.46, 1.22, -0.22], handL=[0.24, 1.1, 0.42], fingR='sword', fingL='sword', spine=[0.05, 0.42, 0.06], head=[0, -0.25, 0], drop=0.16),
-    'ra': dict(handR=[-0.1, 1.24, 0.72], handL=[0.17, 0.96, 0.08], fingR='sword', fingL='palm', spine=[0.2, -0.38, 0], head=[0, 0.2, 0], drop=0.13),
+    'ra': dict(handR=[-0.1, 1.18, 0.56], handL=[0.17, 0.96, 0.08], fingR='sword', fingL='palm', spine=[0.2, -0.38, 0], head=[0, 0.2, 0], drop=0.13),
     'quan_tinh': dict(handR=[0.12, 1.14, 0.56], handL=[0.18, 0.95, 0.02], fingR='sword', fingL='palm', spine=[0.24, -0.5, -0.04], head=[0, 0.3, 0], drop=0.18),
     'chuong_bi': dict(handR=[-0.2, 0.98, 0.02], handL=[0.2, 0.98, 0.02], fingR='palm', fingL='palm', spine=[-0.05, 0.3, 0], drop=0.2),
-    'chuong_ra': dict(handR=[-0.14, 1.18, 0.75], handL=[0.14, 1.18, 0.75], fingR='palm', fingL='palm', spine=[0.22, 0, 0], drop=0.15),
+    'chuong_ra': dict(handR=[-0.14, 1.12, 0.56], handL=[0.14, 1.12, 0.56], fingR='palm', fingL='palm', spine=[0.22, 0, 0], drop=0.15),
     'do': dict(handR=[-0.16, 1.24, 0.42], handL=[0.16, 1.18, 0.42], fingR='palm', fingL='palm', spine=[-0.12, 0, 0], head=[0.15, 0, 0], drop=0.14),
     'trung': dict(handR=[-0.2, 1.08, 0.26], handL=[0.19, 1.02, 0.22], fingR='palm', fingL='palm', spine=[-0.42, 0.1, 0.08], head=[-0.32, 0, 0], drop=0.1),
     'ket_an': dict(handR=[-0.03, 1.18, 0.3], handL=[0.03, 1.18, 0.3], fingR='sword', fingL='sword', spine=[0.02, 0, 0], drop=0.05),
@@ -359,7 +359,7 @@ def _chia(R, tong, n, lo, hi):  # chia `tong` thành n khoảng trong [lo, hi], 
 def tran_dau(ma, a, b, chieu_thuc=None, cuong_do=2, thoi_luong=25.0, nen=None, cao=0.0, thang='b', xem=None, xem_phan_ung=None, seed=1, ben=1, ti_le=None):
     """Sinh danh sách shot (6 pha) cho một trận. Xem đầu tệp."""
     tr = Tran(a, b, chieu_thuc, cuong_do, nen, cao, thang, xem, xem_phan_ung, seed, ben); R = tr.R; A, B = tr.A, tr.B
-    W = ti_le or [0.17, 0.16, 0.19, 0.12, 0.22, 0.14]; L = max(19.0, thoi_luong); d = [round(max(L * w, m), 2) for w, m in zip(W, [3.6, 3.0, 3.2, 2.8, 4.5, 3.0])]
+    W = ti_le or [0.17, 0.16, 0.19, 0.12, 0.22, 0.14]; L = max(19.0, thoi_luong); d = [round(max(L * w, m), 2) for w, m in zip(W, [3.6, 3.0, 3.2, 3.5, 4.5, 3.0])]
     ctA = (tr.ct.get('a') or ['chi', 'can']); ctB = (tr.ct.get('b') or ['chuong', 'can']); dai = tr.ct.get('dai') or dict(ai=tr.thang, loai='kiem-khi', dap='trung')
     mA, mB = a.get('mau', 'lam'), b.get('mau', 'lam'); phas = []
     xa0 = math.dist(a['vi'], b['vi'])
@@ -421,11 +421,14 @@ def tran_dau(ma, a, b, chieu_thuc=None, cuong_do=2, thoi_luong=25.0, nen=None, c
     ti = round(min(0.75, d[3] * 0.32), 2)
     tr.dat(p4, 0, dict(kieu='dac-ta', nv=W_, doi=L_, goc=R.choice([-70, 70]), tay=0.1))
     p4.lang.append([0.0, ti]); p4.tieng('hut', max(0, ti - 0.5), 0.7, 0.5)
-    tr.don(p4, W_, ti, 'can', 'trung', manh=1.5, chuan_bi=0.42, lui=1.5)
-    p4.toc += [[ti - 0.01, 1.0], [ti + 0.02, 0.15], [ti + 1.2, 0.17], [ti + 1.5, 1.0]]; p4.va = [[v[0], v[1], 6, v[3]] if abs(v[0] - ti) < 1e-3 else v for v in p4.va]  # khoảnh khắc đinh: đứng hình 6 khung rồi quay chậm rõ
-    tr.dat(p4, ti, dict(kieu='toan-than', nv=L_, goc=88, ong=32, tay=0.3), True)
-    tr.dat(p4, ti + 1.25, dict(kieu='goc-thap', nv=W_, ong=26, tay=0.4), True)
-    p4.hk['loe'].append([round(ti, 3), 0.35]); p4.hk['song'].append([round(ti + 0.05, 3), 'nv:' + L_, 0.6])
+    tr.don(p4, W_, ti, 'can', 'bay', manh=1.4, chuan_bi=0.42, lui=2.2)  # trúng người rõ: bay lùi + vệt bụi + nứt (review v17)
+    p4.toc += [[ti - 0.01, 1.0], [ti + 0.02, 0.15], [ti + 1.2, 0.17], [ti + 1.5, 1.0]]; p4.va = [[v[0], v[1], 8, v[3]] if abs(v[0] - ti) < 1e-3 else v for v in p4.va]  # khoảnh khắc đinh: đứng hình 6 khung rồi quay chậm rõ
+    g4 = R.choice([-88, 88])  # góc ngang trục: thấy cả nắm tay lẫn thân người trúng
+    tr.dat(p4, ti, dict(kieu='toan-than', nv=L_, goc=g4, ong=32, tay=0.3), True)
+    tr.dat(p4, ti + 0.46, dict(kieu='can', nv=L_, goc=g4, ong=62, tay=0.6), True)  # zoom giật (snap zoom) ngay sau khựng 8 khung: mặt đau, tóc giật
+    tr.dat(p4, ti + 1.05, dict(kieu='toan-canh', nv=L_, tam=tr.giua(0.7), goc=tr.goc_truc() + (90 if g4 > 0 else -90), xa=7, cao=1.4, ong=28, tay=0.5), True)  # bay lùi trên đài
+    if ti + 1.95 < d[3] - 0.9: tr.dat(p4, ti + 1.95, dict(kieu='goc-thap', nv=W_, ong=26, tay=0.4), True)
+    p4.hk['loe'].append([round(ti, 3), 0.5]); p4.hk['song'].append([round(ti, 3), tr.diem(L_, 1.2), 0.9]); p4.hk['rung'].append([round(ti + 8 / 24, 3), 0.5])  # méo không gian đúng điểm trúng; rung khi hết khựng
     phas.append(p4)
 
     # 5 ── ĐẠI CHIÊU: tụ lực dài có âm dâng → bùng nổ, sóng xung kích, toàn cảnh quy mô

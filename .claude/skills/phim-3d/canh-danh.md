@@ -80,3 +80,9 @@ Soát nhịp một tập (review mặt 11, số đo trước khi engine tự nâ
 ## 8. Ấn quyết & tay (lượt 5, 03/01/2027) — `engine/anquyet.js`, xem ENGINE.md mục ẤN QUYẾT
 - Tay nhân vật không bao giờ đưa thẳng ra trước ngang vai quá 0,6 s (engine tự gập, kiểm `KIEM "cương thi"`). Chỉ/ ra chiêu giữ lâu → dùng ấn (`kiem-chi-chi`, `chuong`: khuỷu hơi gập, tay dưới vai).
 - Tu luyện/ toạ thiền: `quyet` `dinh-an` → `tu-linh` (khối cầu lớn dần) → `thu-cong`. Trước đại chiêu: cận tay `kiem-quyet`/ `ket-an` (xung sáng khi ấn thành). Ngự kiếm: `kiem-chi-chi` + `vach` theo đường phi kiếm, mắt `nhin` theo kiếm.
+
+## 9. Lượt 6 (review v17: tiền cảnh mờ che nửa khung, chưa thấy trúng người rõ)
+- **Cú máy xấu tự sửa (mọi shot, shot.html `neVach`)**: cú kiểu (toàn cảnh, góc cao/ thấp, toàn thân, hai người, trung, cận, đặc tả, theo lưng) bị khối che, máy nằm trong khối, hoặc **người khác gần máy hơn 0,75 lần chủ thể trong 1,6 m mà lọt khung** (chân/ tay áo mờ che nửa khung) → xoay quanh chủ thể ±20…130° tìm góc sạch; kiểm lại mỗi 0,4 s (người bị hất kéo máy theo vào bia đá). OTS/ hai người giữ vai tiền cảnh (cố ý). In `KIEM … người che khung → xoay`. Tắt một mốc: `"ne_khoi": false`.
+- **Đòn khựng (pha 4) trúng người rõ**: người thắng đánh → người thua BAY lùi 2,2 m (vệt bụi, nứt, đá vụn); khựng 8 khung; cú ngang trục ±88° thấy cả nắm tay lẫn thân → **zoom giật** cận mặt người trúng ngay sau khựng → toàn cảnh thấy bay trên đài; méo không gian đúng điểm trúng + loé + rung khi hết khựng.
+- Tư thế dự phòng ra đòn/ chưởng rút tầm (z 0,56) — duỗi hết chỉ lúc đòn, không thẳng cứng.
+- Shot đánh cũ: đòn mạnh nhất tự có méo không gian tại ngực người nhận + loé nhẹ.

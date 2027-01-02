@@ -115,6 +115,8 @@ export function chenMayDanh(S, TG, DAI, vaMax) {
   // 4) người nhận: tóc áo giật + bụi chân (nếu shot chưa có)
   if (!d.gio_toc && pb) { const pa = a ? viNV(A[1]) : [pb[0] - 1, pb[1]]; const dx = pb[0] - pa[0], dz = pb[1] - pa[1], L = Math.hypot(dx, dz) || 1; d.gio_toc = [[tva, [dx / L * 2.4, 0.6, dz / L * 2.4]], [tva + 0.9, [0, 0.2, 0]]]; }
   if (pb && !(S.hu || []).some(h => h.loai === 'bui-no' && Math.abs((h.tu ?? 0) - tva) < 0.6)) (S.hu ||= []).push({ loai: 'bui-no', vi: [pb[0], (((d.hd || [])[0] || {}).cao || 0) + 0.03, pb[1]], tu: tva + 0.03, co: 0.5 });
+  // 4b) trúng người rõ (review v17): đòn mạnh nhất có méo không gian tại ngực người nhận + loé nhẹ (nếu shot chưa có)
+  if (pb && vaMax[1] >= 0.4 && !(S.hk.song || []).some(x => Math.abs(x[0] - vaMax[0]) < 0.5)) { const cao = ((d.hd || [])[0] || {}).cao || 0; (S.hk.song ||= []).push([vaMax[0], [pb[0], cao + 1.2, pb[1]], Math.min(1, 0.4 + 0.5 * vaMax[1])]); (S.hk.loe ||= []).push([vaMax[0], 0.3]); }
   // 3) máy: chỉ shot một góc tĩnh, không đẩy/ lia, đủ dài
   const M = S.may; if (!Array.isArray(M) || M.length !== 1 || M[0].den || M[0].duong || M[0].kieu === 'quay-vong') return;
   const tEnd = tc(DAI); if (tEnd < 2.2) return;

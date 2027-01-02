@@ -18,6 +18,10 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## CẢNH ĐÁNH LƯỢT 6 (phim-canh-danh, theo review v17: mẫu mặt 11 = 3)
+- Sửa: **tiền cảnh mờ che nửa khung** (engine tự xoay máy khi người khác sát máy lọt khung/ máy trong khối — áp MỌI shot dùng `kieu`), **khoảnh khắc trúng người rõ** (đòn khựng: bay lùi + khựng 8 khung + zoom giật + méo đúng điểm trúng; shot đánh cũ: đòn mạnh nhất có méo + loé), tay ra đòn bớt duỗi thẳng (cộng với chống cương thi lượt 5).
+- **Mac**: render lại nháp `mau-canh-danh` (26,4 s, 23 cú, TB 1,15 s) → phim-review chấm lại mặt 11; xem `kd` (đòn khựng ~0,75–2,1 s) và dòng `KIEM … xoay về góc` trong `kiem/mau-canh-danh.txt`. RENDER LẠI: các tập ở mục 1b/1c/cương thi — engine mới tự áp, không sửa shot.
+
 ## ẤN QUYẾT + HẾT TAY "CƯƠNG THI" (phim-canh-danh 03/01/2027) — ƯU TIÊN
 Chủ dự án: "hay có kiểu đưa tay ra trước song song mặt đất như cương thi" · "chưa có hành động ngón tay, bàn tay (tụ linh, dẫn lực, bấm quyết)".
 - **Nguyên nhân gốc**: (1) tư thế viết tay trong shot (`tu-the` kiếm chỉ/ chưởng/ điều khiển: tay ≈ ngang vai, xa ~0,5–0,7 m = hết tầm) giữ nguyên cả shot 3–6 s → IK duỗi thẳng khuỷu; (2) preset `tay: chi` đặt tay đúng ngang vai + hết tầm; (3) tư thế dự phòng `ra/ chuong_ra` của tran_dau hai tay đẩy thẳng; (4) engine không có gì ngăn/ kiểm việc giữ lâu. Không phải do clip/ T-pose.
