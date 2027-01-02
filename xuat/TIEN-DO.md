@@ -125,6 +125,9 @@ Hệ thống mới: công thức `shot/tran_dau.py` (6 pha biến nhịp, tự k
 2. **Đạt → RENDER LẠI CÁC TRẬN** (phim-3d viết lại khối đánh bằng `tran_dau`, rồi Mac render nháp → nét), theo số shot đánh hiện có: **T39 (39 shot), T35 (30), T37 (30), T42 (17), T38 (16), T46 (12), T24 (11), T29 (9), T03, T06, T34, T47 (6–7), T02, T13, T20, T25, T28 (5)**, rồi T04, T05, T08, T11, T15, T17, T18, T22, T26, T27, T40 (3–4) và các tập 1–2 shot (T01, T07, T09, T10, T12, T14, T19, T21, T30, T32, T36, T44, T48, T50). Gộp vào đợt render lại v2 cùng kiến trúc/ cầm nắm.
 
 
+## K11 XONG — chân trời trấn/ thành có phố xa (phim-kien-truc 02/01/2027) — áp tập kế tiếp
+`KT.phoXa` (mái nhà xa nhiều lớp, lầu, tháp, cây, khói bếp) cho `dai-trach`, `cho-huyen` (Đằng gia thành), `tran-vuong`. T52 nếu dựng lại (Mac đang giữ để dựng lại nhịp v2) sẽ tự có. Ảnh: `xuat/anh-thu/KT-K11-pho-xa-T52.jpg` (T52 s13/ s20/ s30 trước–sau), `KT-K11-dang-gia-tran.jpg`.
+
 ## K4 XONG — Thương Tùng phong (phim-kien-truc 02/01/2027): thạch đài + bia bạch ngọc — áp cho tập kế tiếp dùng lại
 Thạch đài tu di lát đá phiến, bậc đá thật, lan can bạch ngọc; 8 bia có bệ, mũ đầu tròn, khung viền, vân đá. Theo chủ trương cuốn chiếu: không đề xuất render lại tập cũ; tập mới nào dùng `thuong-tung` tự có. Ảnh: `xuat/anh-thu/KT-K4-thuong-tung-bia-T49.jpg` (T49 s14, s16 trước/ sau). K1 (vách hang): thử đá CC0 không đạt (vòm/ thạch nhũ tối đen) → đã trả lại, xem ENGINE.md lượt 10.
 

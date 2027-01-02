@@ -533,3 +533,21 @@ export function nuiDa(parent, pos, o = {}) {
   }
   return g;
 }
+
+// ---------- PHỐ XA (K11): chân trời sau tường trấn/ thành có lớp cảnh ----------
+// vành nhà ngói (xa) nhiều lớp quanh tâm, xen lầu hai tầng, một tháp, cây (o.cay(parent, x, z, cỡ, seed) do bối cảnh truyền vào), khói bếp bốc từ vài mái.
+// o { tam [x,z], r0 (bán kính trong, ngoài tường), r1 (ngoài), n (số nhà), ngoi, boQua [[gócTừ, gócĐến] độ] (chừa hướng có núi/ đường lớn), thap (true), khoi (số cột khói), seed }
+export function phoXa(k, o = {}) {
+  const s = k.scene, [cx, cz] = o.tam || [0, 0], r0 = o.r0 || 22, r1 = o.r1 || 60, n = o.n || 48, R = rnd(o.seed || 7), boQua = o.boQua || [];
+  const g = new THREE.Group(); s.add(g); const khoi = [];
+  const bo = a => boQua.some(([a0, a1]) => { const d = ((a * 180 / Math.PI) % 360 + 360) % 360; return a0 <= a1 ? d >= a0 && d <= a1 : d >= a0 || d <= a1; });
+  for (let i = 0; i < n; i++) { const a = R() * Math.PI * 2; if (bo(a)) continue; const r = r0 + Math.pow(R(), 0.8) * (r1 - r0), x = cx + Math.cos(a) * r, z = cz + Math.sin(a) * r, huong = Math.atan2(cx - x, cz - z) * 180 / Math.PI + (R() - 0.5) * 30;
+    const w = 6 + R() * 5, lau = R() < 0.22;
+    (lau ? lauCac : phong)(g, { vi: [x, 0, z], huong, w, d: 4 + R() * 1.5, h: 2.8 + R() * 0.6, tang: 2, hT: 3, ngoi: o.ngoi || (R() < 0.85 ? 'xam' : 'den'), xa: true, nen: lau ? 0.3 : 0.3, hien: false });
+    if (o.cay && R() < 0.55) { const b = a + (R() - 0.5) * 0.12, rr = r + (R() < 0.5 ? -1 : 1) * (3 + R() * 3); o.cay(g, cx + Math.cos(b) * rr, cz + Math.sin(b) * rr, 1.2 + R() * 0.9, i + 700); }
+    if (khoi.length < (o.khoi ?? 6) && R() < 0.2) khoi.push(V(x, 4.6 + (lau ? 3 : 0), z)); }
+  if (o.thap !== false) { let a = 0; for (let t = 0; t < 20; t++) { a = R() * Math.PI * 2; if (!bo(a)) break; } const r = (r0 + r1) * 0.55; thap(g, { vi: [cx + Math.cos(a) * r, 0, cz + Math.sin(a) * r], r: 2.4, tang: 7, ngoi: o.ngoiThap || 'xam', xa: true }); }
+  if (khoi.length && k.DUST) { const mau = /dem/.test(k.gio || '') ? [0.35, 0.38, 0.46] : [0.82, 0.8, 0.78]; k.capNhat.push(t => { for (const [j, p] of khoi.entries()) for (let q = 0; q < 6; q++) { const ph = (t * 0.12 + q / 6 + hash(j, 3)) % 1; k.DUST.emit(V(p.x + Math.sin(t * 0.3 + q + j) * 0.6 * ph + ph * 1.5, p.y + ph * 7, p.z), 0.8 + ph * 2.4, mau, 0.35 * (1 - ph)); } }); }
+  phoiCanhXa(k, g, o.suong ?? 0.22);
+  return g;
+}

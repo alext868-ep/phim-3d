@@ -536,7 +536,9 @@ export const BOICANH = {
     KT.bienHieu(cg, '王府', [0, 3.75, 0.62], { w: 1.9, h: 0.6 });
     for (const x of [-3.0, 3.0]) KT.suTuDa(s, [x, 0, 8.8], { cai: x < 0 }); // sư tử đá đực (phải, tú cầu)/ cái (trái, sư tử con)
     for (const x of [-12, -8, 8, 12]) cay(s, [x, 0, 12], 1.2, x + 30);
-    for (const [x, z] of [[-6.6, -5.6], [-6.6, -4.8], [6.6, -5.4], [-6.8, 4.6], [-6.2, 4.9]]) chum(s, [x, 0, z], 0.9 + hash(x | 0, z | 0) * 0.3); for (const x of [-4.5, 4.5]) chauCay(s, [x, 0.54, -6.4], 1.1); for (const x of [-6.9, 6.9]) coPhuon(k, s, [x, 0, 5.5], 0xb02a1a, 4.2); denCot(k, s, [-6.6, 0, 2.2]); denCot(k, s, [6.6, 0, 2.6]); gio(s, [6.4, 0, 4.4]); dongCui(s, [-7, 0, 0.5], Math.PI / 2); matDat(k, s, 'da', 8, 4); mayTroi(k); nuiXa(k); return {};
+    for (const [x, z] of [[-6.6, -5.6], [-6.6, -4.8], [6.6, -5.4], [-6.8, 4.6], [-6.2, 4.9]]) chum(s, [x, 0, z], 0.9 + hash(x | 0, z | 0) * 0.3); for (const x of [-4.5, 4.5]) chauCay(s, [x, 0.54, -6.4], 1.1); for (const x of [-6.9, 6.9]) coPhuon(k, s, [x, 0, 5.5], 0xb02a1a, 4.2); denCot(k, s, [-6.6, 0, 2.2]); denCot(k, s, [6.6, 0, 2.6]); gio(s, [6.4, 0, 4.4]); dongCui(s, [-7, 0, 0.5], Math.PI / 2); matDat(k, s, 'da', 8, 4); mayTroi(k);
+    KT.phoXa(k, { r0: 20, r1: 60, n: 56, seed: 11, cay: (g, x, z, c, sd) => sd % 2 ? tungDep(g, x, z, c, sd) : cay(g, [x, 0, z], c, sd) }); // K11: phố huyện thành quanh đại trạch (trước: đồng trống tới chân trời)
+    nuiXa(k); return {};
   },
   'tren-may'(k, o) { // B13 trên mây, nắng chói: biển mây trắng trôi nhanh về sau
     const s = k.scene; const r = rnd(5); const cl = []; for (let i = 0; i < 320; i++) cl.push([(r() - 0.5) * 200, -6 - r() * 5, (r() - 0.5) * 200, 8 + r() * 14]);

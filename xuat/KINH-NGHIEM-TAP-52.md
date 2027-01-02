@@ -33,7 +33,7 @@ Kiến trúc lượt 3–9 (王府, sư tử đá, lan can, chợ, phế tích);
 ## SỬA trước khi dựng tập kế tiếp
 | # | Việc | Chủ | Kiểm |
 |---|---|---|---|
-| K11 | **Chân trời sau tường trấn/ thành có lớp cảnh**: mái nhà xa, cây, núi, khói bếp — không để đồng trống trơn | phim-kien-truc | khung trung/ toàn ở trấn: không thấy nền trơn sau tường |
+| K11 | **Chân trời sau tường trấn/ thành có lớp cảnh**: mái nhà xa, cây, núi, khói bếp — không để đồng trống trơn | phim-kien-truc | khung trung/ toàn ở trấn: không thấy nền trơn sau tường **XONG (phim-kien-truc 02/01):** `KT.phoXa` — mái nhà xa, lầu, tháp, cây, khói bếp quanh `dai-trach`/ `cho-huyen`/ `tran-vuong`; ảnh `xuat/anh-thu/KT-K11-pho-xa-T52.jpg`. |
 | K8 (mở rộng) | **Tiền cảnh OTS/ đạo cụ không quá 1/4 khung**: vai người qua vai (mau-dien-xuat 6–9 s), tượng sư tử (T52 3:00, 3:50) | phim-my-thuat (mayquay) | không vật mờ > 25% khung |
 | K12 | **Tóc bị gió không quất qua mặt ở cận/ trung** (giới hạn góc lò xo tóc mái/ đuôi khi máy gần) | phim-my-thuat | cận có gió: mắt luôn thấy |
 | K5 (nhắc) | Thoại > 3 câu liền phải đổi tư thế/ cử chỉ ít nhất 1 lần (mẫu diễn xuất 10–15 s) | phim-dien-xuat | không đoạn > 4 s đứng im khi nói |

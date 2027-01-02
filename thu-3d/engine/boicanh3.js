@@ -2,7 +2,7 @@
 import { THREE, V, hash, toon, mesh, box, deg, canvasTex } from './core.js';
 import { tiaSang, daMat, nhieu } from './chatlieu.js';
 import { BOICANH, nuiXa, tungDep, manSuong, khoi, cay } from './boicanh.js';
-import { dien, phong, lauCac, thap, dinh, baiLau, hanhLang, cauVom, bacDa, nenDai, lanCan, luHuong, denDa, coPhuon, quanTheNui, texLat, bienHieu, texTaoTinh, texBichHoa, tuongTienHien, cotDien, gheTL, denDong, maiCong, suTuDa, nhaDo } from './kientruc.js';
+import { dien, phong, lauCac, thap, dinh, baiLau, hanhLang, cauVom, bacDa, nenDai, lanCan, luHuong, denDa, coPhuon, quanTheNui, texLat, bienHieu, texTaoTinh, texBichHoa, tuongTienHien, cotDien, gheTL, denDong, maiCong, suTuDa, nhaDo, phoXa as KT_phoXa } from './kientruc.js';
 const _c = {}; const giaM2 = (k, f) => _c[k] || (_c[k] = f());
 
 // bàn thử thư viện (không dùng trong phim): hàng mẫu điện/ lầu/ tháp/ đình/ bài lâu/ cầu trên sân lát đá
@@ -96,6 +96,7 @@ BOICANH['tran-vuong'] = (k, o) => {
   } else { for (let i = 0; i < 6; i++) { const x = -30 + i * 12; coPhuon(s, [x, 0, (i % 2 ? 3.6 : -3.6)], { cao: 5, mau: '#5a4a3a', chu: '邊' }); } } // trấn biên: cờ bạc màu
   for (let i = 0; i < 24; i++) { const a = hash(i, 11) * 6.283, R = 48 + hash(i, 12) * 30; if (hash(i, 13) < 0.5) cay(s, [Math.cos(a) * R, 0, Math.sin(a) * R], 1.6 + hash(i, 14), i + 300); else tungDep(s, Math.cos(a) * R, Math.sin(a) * R, 1.4 + hash(i, 14), i + 310); }
   for (let i = 0; i < 16; i++) { const x = -60 + i * 8, z = (i % 2 ? 1 : -1) * (20 + hash(i, 21) * 10); phong(s, { vi: [x, 0, z], huong: z > 0 ? 180 : 0, w: 7, d: 4, h: 2.8, ngoi: o.bien ? 'den' : 'xam', xa: true, nen: 0.3 }); } // mái nhà trấn phía sau
+  KT_phoXa(k, { r0: 48, r1: 85, n: 50, seed: 17, ngoi: o.bien ? 'den' : undefined, cay: (g, x, z, c, sd) => sd % 2 ? tungDep(g, x, z, c, sd) : cay(g, [x, 0, z], c, sd) }); // K11
   nuiXa(k, { lop: [[120, 30, o.bien ? '#6a707a' : '#7a8aa0', 3], [170, 50, o.bien ? '#8a9098' : '#98a8bc', 5]] });
   return { cong: [0, 0, -6], duong: [0, 0, 0], san: [0, 0, -12] };
 };

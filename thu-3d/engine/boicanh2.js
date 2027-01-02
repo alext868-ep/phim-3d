@@ -188,6 +188,7 @@ BOICANH['cho-huyen'] = (k, o) => {
     const bc = new THREE.Mesh(new THREE.BoxGeometry(0.2, 1.8, 1.1), [toon(0xb8b4ac), toon(0xb8b4ac), toon(0xb8b4ac), toon(0xb8b4ac), toon(0xffffff, cam), toon(0xb8b4ac)]); bc.position.set(22.5, 0.9, -3.4); bc.rotation.y = Math.PI / 2; s.add(bc);
     for (const z of [-6, 6]) { box(s, 0.08, 4.2, 0.08, toon(0x5a4a30), [21, 2.1, z], { outline: false }); const f = mesh(new THREE.PlaneGeometry(0.9, 1.6), toon(0xe0d080, null, { side: THREE.DoubleSide }), s, [21, 3.2, z + 0.5], { rot: [0, Math.PI / 2, 0], outline: 0.004 }); f.receiveShadow = false; k.capNhat.push(t => { f.rotation.x = Math.sin(t * 2 + z) * 0.15; }); }
     mesh(new THREE.PlaneGeometry(60, 5), toon(0xa89068), s, [50, 0.012, 0], { rot: [-Math.PI / 2, 0, 0], cast: false }); }
+  KT.phoXa(k, { r0: 30, r1: 72, n: 60, seed: 13, boQua: o.cong ? [[300, 60]] : [], cay: (g, x, z, c, sd) => sd % 2 ? tungDep(g, x, z, c, sd) : cay(g, [x, 0, z], c, sd) }); // K11: phố xa nhiều lớp (Đằng gia thành: không đặt nhà ngoài tường phía +x)
   nuiXa(k); return {};
 };
 import { CHO_NGUOI } from './boicanh.js';
