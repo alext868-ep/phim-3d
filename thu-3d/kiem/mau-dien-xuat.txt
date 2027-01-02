@@ -32,3 +32,5 @@ d3: diễn xuất — vl quay đầu khỏi máy cận (154°) → engine xoay m
 d2: diễn xuất — vl (vuong-lam-15t-ao-xam) đứng đơ > 3 s lúc có thoại (t≈6.0) — thêm hành động/ bỏ "khong_dien"
 d4: máy mốc 0 bị vật chắn → tiến qua  (vl, t=0.0)
 d4: tay me phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.1 — dùng ấn/ tay tự nhiên, khuỷu gập
+d4: máy mốc 0 bị vật chắn → tiến qua  (vl, t=0.0)
+d4: tay me phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.1 — dùng ấn/ tay tự nhiên, khuỷu gập

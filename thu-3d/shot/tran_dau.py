@@ -492,7 +492,7 @@ def tran_dau(ma, a, b, chieu_thuc=None, cuong_do=2, thoi_luong=25.0, nen=None, c
 
     # 6 ── DƯ ÂM: bụi lắng, người ngã, người thắng thở dốc, người xem phản ứng
     p6 = Pha(tr, f'{ma}f', d[5]); p6.nhac = ('tran-du', 0.45); W_ = tr.doi(nguoi_trung) if nguoi_trung else tr.thang; L_ = tr.doi(W_)
-    p6.the(W_, 0, 'tho', clip=dict(id=CLIP['tho'])); tr.bieu(p6, W_, 0, dict(relaxed=0.3)); tr.an(p6, W_, round(d[5] * 0.5, 2), 'thu-cong', mau=tr.nv[W_].get('mau', 'lam'), chuyen=0.5)
+    p6.the(W_, 0, 'tho', clip=dict(id=CLIP['tho'])); tr.bieu(p6, W_, 0, dict(relaxed=0.3))  # không dùng ấn 'thu-cong': hai tay nâng quá đầu rồi ép xuống, cận mặt nhìn như ôm đầu (Mac)
     if nguoi_trung: p6.hd[L_].append(dict(hd='nam', vi=list(tr.nv[L_]['pos']), huong='nv:' + W_, cao=tr.san_nv.get(L_, cao), _tt=0))
     else: p6.the(L_, 0, 'tho', clip=dict(id=CLIP['tho']))
     p6.hieu(dict(loai='bui-no', vi=[tr.nv[L_]['pos'][0], tr.san_nv.get(L_, cao) + 0.02, tr.nv[L_]['pos'][1]], co=1.2, mau=[0.55, 0.5, 0.45]), tu=-1.4)

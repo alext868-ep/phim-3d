@@ -240,3 +240,5 @@ kk: tay lp phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.
 kk: diễn xuất — tl quay đầu khỏi máy cận (100°) → engine xoay mặt về máy 9°
 kk: tay lp che mặt t=3.9 → engine hạ tay (sửa shot cho gọn)
 kk: diễn xuất — vl quay đầu khỏi máy cận (106°) → engine xoay mặt về máy 21°
+kg: tay lp phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+kg: diễn xuất — ma (ma-truong-lao) đứng đơ > 3 s lúc có thoại (t≈11.0) — thêm hành động/ bỏ "khong_dien"
