@@ -79,3 +79,13 @@ s08b: máy mốc 0 cắt đầu → ngóc máy (me, t=0.1)
 s08c: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
 s09: cha lọt vào đồ vật → đẩy ra 0.20m
 s09: máy mốc 0 bị vật chắn → tiến qua  (me, t=0.0)
+s11: cha lọt vào đồ vật → đẩy ra 0.20m
+s11: máy mốc 0 bị vật chắn → tiến qua  (vl, t=0.0)
+s14: tay vl che mặt t=0.9 → engine hạ tay (sửa shot cho gọn)
+s15: khung trống (không thấy nhân vật nào) t=0.0
+s15: khung trống (không thấy nhân vật nào) t=0.5
+s15: khung trống (không thấy nhân vật nào) t=1.0
+s15: máy mốc 0 cắt đầu → ngóc máy (vl, t=1.1)
+s16: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s16: đèn quá mạnh ở mặt → đã hạ đèn còn 33%
+s16: đèn quá mạnh ở mặt → đã hạ đèn còn 58%
