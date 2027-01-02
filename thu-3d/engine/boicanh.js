@@ -34,12 +34,12 @@ function troi(k, g) {
     fragmentShader: `varying vec3 vpTho; uniform vec3 top, mid, hor, sd; uniform float moon;
       float h2(vec2 p){ return fract(sin(dot(p, vec2(127.1,311.7)))*43758.5453); }
       float n2(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.-2.*f); return mix(mix(h2(i), h2(i+vec2(1.,0.)), f.x), mix(h2(i+vec2(0.,1.)), h2(i+vec2(1.,1.)), f.x), f.y); }
-      void main(){ vec3 vp = normalize(vpTho); /* chuẩn hoá từng điểm ảnh: quầng trăng/nắng không gãy thành ô vuông theo lưới vòm */ float h = vp.y; vec3 c = mix(hor, mid, smoothstep(-0.02, .18, h)); c = mix(c, top, smoothstep(.15, .65, h));
+      void main(){ vec3 vp = normalize(vpTho); /* chuẩn hoá từng điểm ảnh: quầng trăng/nắng không gãy thành ô vuông theo lưới vòm */ float h = vp.y; vec3 hor2 = moon > .5 ? hor : mix(hor, mid, .32); /* dải chân trời bớt trắng bệch: nền cận mặt máy ngang mắt không còn là tường trắng */ vec3 c = mix(hor2, mid, smoothstep(-0.02, .18, h)); c = mix(c, top, smoothstep(.15, .65, h));
         float s = max(0., dot(vp, sd)); c += (moon > .5 ? vec3(.5,.6,.9)*pow(s, 60.)*.6 : vec3(1.,.65,.35)*pow(s, 18.)*.7);
         if (moon > .5) { vec2 q = floor(vp.xz/(vp.y+1.2)*380.); float st = step(.9965, h2(q)); c += vec3(st)*smoothstep(.1,.4,h)*.9; }
         // mây tích (fbm) trên vòm: mặt trên sáng theo nắng, đáy xám xanh; gần chân trời mỏng dần (phim-my-thuat)
         vec2 q = vp.xz/(vp.y + .18)*1.6; float f = 0., a = .5; for (int i = 0; i < 5; i++) { f += a*n2(q); q = q*2.03 + vec2(1.7, 9.2); a *= .5; }
-        float cl = smoothstep(.5, .78, f)*smoothstep(.02, .2, h)*(1. - smoothstep(.55, .9, h));
+        float cl = smoothstep(.5, .78, f)*mix(.55, 1., smoothstep(.0, .2, h))*smoothstep(-.005, .03, h)*(1. - smoothstep(.55, .9, h)); /* mây xuống tận chân trời (lớp xa dày dần theo phối cảnh) — trước tắt dưới 0,2 rad */
         float sang = smoothstep(.5, .95, f + .15*dot(normalize(vec3(vp.x, 0., vp.z)), normalize(vec3(sd.x, 0., sd.z))));
         vec3 mayC = mix(mix(mid, vec3(.55,.6,.72), .5)*.9, mix(vec3(1.), hor*1.1, .35), sang); if (moon > .5) mayC = mix(vec3(.05,.06,.12), vec3(.35,.4,.55), sang);
         c = mix(c, mayC, cl*(moon>.5?.55:.85));
@@ -217,7 +217,7 @@ function cay(parent, pos, s = 1, seed = 1) {
 }
 const NUI_XA_DINH = [[0, 100, 17, 62, -14], [22, 118, 20, 70, -18], [48, 95, 14, 50, -14], [72, 112, 20, 66, -18], [95, 98, 15, 52, -14], [120, 116, 19, 64, -16], [-24, 110, 16, 58, -14]]; // góc (độ), xa, bán kính, cao, đáy
 export function manSuong(k, s, mau, y) { // màn sương tròn bán kính 140 m, mờ dần ở ngang tầm mắt → che dải chân trời phẳng khi đứng trên cao (y ≈ độ cao máy − 20)
-  const hx = '#' + new THREE.Color(...mau).multiplyScalar(k.gio === 'dem' ? 1 : 0.93).getHexString(); const tx = canvasTex(8, 256, (c, w, h) => { const g = c.createLinearGradient(0, 0, 0, h); g.addColorStop(0, hx + '00'); g.addColorStop(0.28, hx + 'd0'); g.addColorStop(0.5, hx); g.addColorStop(1, hx); c.clearRect(0, 0, w, h); c.fillStyle = g; c.fillRect(0, 0, w, h); });
+  const hx = '#' + new THREE.Color(...mau).multiplyScalar(k.gio === 'dem' ? 1 : 0.93).getHexString(); const tx = canvasTex(8, 256, (c, w, h) => { const g = c.createLinearGradient(0, 0, 0, h); g.addColorStop(0, hx + '00'); g.addColorStop(0.16, hx + '00'); g.addColorStop(0.2, hx + '48'); g.addColorStop(0.3, hx + 'd8'); g.addColorStop(0.5, hx); g.addColorStop(1, hx); /* dải mờ hẹp quanh chân trời: ngang tầm mắt còn ~28% (trước ~55% → tường trắng sau lưng cận mặt trên cao), trên chân trời ~1° trong hẳn */ c.clearRect(0, 0, w, h); c.fillStyle = g; c.fillRect(0, 0, w, h); });
   const sm = mesh(new THREE.CylinderGeometry(140, 140, 64, 48, 1, true), new THREE.MeshBasicMaterial({ map: tx, transparent: true, side: THREE.BackSide, fog: false, depthWrite: false }), s, [0, y, 0], { cast: false }); sm.renderOrder = -1;
 }
 // cây tùng (phim-my-thuat): 5–6 tầng tán rủ, mép răng cưa lởm chởm, tầng dưới rộng sẫm → ngọn nhọn sáng; thân lộ dưới tán

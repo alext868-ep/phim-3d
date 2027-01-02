@@ -353,3 +353,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 45: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-45.md, chương 92 "Kình")
 - Tập 44: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-44.md, chương 91 "Cực âm linh lực") · bắt đầu lô chương 91–100 (tóm tắt: truyen/tom-tat-chuong-91-100.md)
 - Tập 56: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-56.md, chương 111–112 "Tế kiếm") · bối cảnh mới B85 mộng cảnh; nhân vật mới nguyên anh TDN
+- 02/01/2027 (phim-my-thuat): trời ban ngày giữ màu xanh + mây xuống tận chân trời, màn sương trên cao hẹp lại (ảnh `xuat/anh-thu/troi-ngay-T30-T36.jpg`). **Mac render nháp lại: mọi tập cảnh ngoài trời ban ngày** (tự nhận engine đổi); ưu tiên T36 (đối thoại đỉnh núi s37–s49) và các tập đang chờ bản nét.

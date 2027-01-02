@@ -198,3 +198,8 @@ Sinh lại: `python shot/mau-chuan/_viet.py && python giong.py mau-chuan`; Mac: 
 - `cay()` (boicanh.js) — dùng ở mọi bối cảnh ngoài trời: cụm lá `cumLa` trước bị vỡ thành mảnh tam giác vụn (lưới icosa của three không chia sẻ đỉnh + nhiễu theo chỉ số đỉnh → mỗi tam giác lệch riêng). Nay gộp đỉnh (`mergeVertices`) rồi nhiễu theo vị trí → cụm lá liền, pháp tuyến mượt, viền mực liền nét. Cùng số tam giác như cũ.
 - Luật chung: **muốn làm méo khối đa diện (Icosahedron/Dodecahedron/Octahedron) thì nhiễu theo vị trí, không theo chỉ số đỉnh**; cần mượt thì `mergeVertices` trước.
 - `vo-kiem` (hieuung.js doVat, phim-my-thuat 02/01/2027): vỏ kiếm dẹt thật — mặt cắt thoi 5,4×2,4 cm thon 28% về mũi, sơn mài đen đỏ, miệng vỏ đồng (−z), 2 đai + khoen treo (cạnh +y), đầu bịt đồng tròn; dài 0,7 m, trục/ gốc như cũ nên vị trí đeo lưng (DEO) và cầm tay không đổi.
+
+### Trời ban ngày giữ màu (phim-my-thuat 02/01/2027)
+- Hậu kỳ `"troi_giu"` (dienanh): pixel trời (độ sâu vô cực) được nén điểm sáng + trả lại độ bão hoà trước tone mapping → phơi sáng theo mặt không còn làm trời cháy xám trắng. Mặc định 0,6 ban ngày/ chiều; 0 cho đêm, hang, trong nhà. Shot chỉnh: `"dienanh": {"troi_giu": 0.3}` (nhạt hơn) … `1.2` (xanh đậm).
+- Shader trời (`troi`, boicanh.js): dải chân trời pha 32% màu giữa (bớt trắng), mây tích xuống tận chân trời.
+- `manSuong` (màn sương 140 m khi đứng trên cao): dải mờ hẹp lại — ngang tầm mắt ~28% (trước ~55%), trên chân trời ~1° trong hẳn.
