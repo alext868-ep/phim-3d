@@ -114,7 +114,7 @@ Thung: VL + LS **trái**, lão + Vô Phong Cốc **phải**, Hợp Hoan **phải
 
 #### S55-22 · 4.0s · CẬN VL27A · MÁY: YÊN
 - Diễn: VL27A **mặt như thường**, chân **không dừng lùi**; môi khẽ mấp máy.
-- VL27A (thầm niệm): "**Nổ!**"
+- NGHĨ VL27A: "**Nổ!**"
 
 #### S55-23 · 4.0s · CẬN · MÁY: YÊN — KHỐI (CHẬM toàn shot) — ĐIỂM NHẤN
 - Diễn: giữa gió quái và lửa vàng — **một đốm xanh** sáng lên; chớp mắt **chói toả bốn phía**; sáng tới cực điểm — "**bụp**".
@@ -172,10 +172,10 @@ Thung: VL + LS **trái**, lão + Vô Phong Cốc **phải**, Hợp Hoan **phải
 - Diễn: cô **run**, gắng nén sợ.
 - HH: "**Tất cả… bảy cái.**"
 
-#### S55-37 · 6.0s · CẬN VL27A · MÁY: YÊN
+#### S55-37 · 12.0s · CẬN VL27A · MÁY: YÊN
 - Diễn: VL27A **thầm tính**; lệnh bài trong túi hiện mờ — **4 cái**.
 - DẪN: "Tính cả của Hợp Hoan Tông — trong tay cậu đã có **bốn**. Thiếu **ba** nữa là đủ."
-- Hình mờ 1.2s: Dạ Tự Tại (Tập 49) nói về "**cướp lệnh bài của nhau**"; châu sáng (Tập 53 S53-72) — Tư Đồ Nam giới thiệu vực ngoại.
+- Hình mờ 1.2s: Dạ Tự Tại (Tập 51) nói về "**cướp lệnh bài của nhau**"; châu sáng (Tập 53 S53-72) — Tư Đồ Nam giới thiệu vực ngoại.
 - DẪN: "Trước khi tới cốc, Dạ Tự Tại từng nói: tranh ở đây là **cướp lệnh bài của nhau**. Lại thêm lúc Tư Đồ Nam tỉnh, đã giới thiệu sơ cách vào vực ngoại — Vương Lâm mơ hồ có đáp án."
 
 #### S55-38 · 3.6s · TRUNG VL27A · MÁY: YÊN
@@ -225,7 +225,7 @@ Thung: VL + LS **trái**, lão + Vô Phong Cốc **phải**, Hợp Hoan **phải
 
 #### S55-49 · 7.0s · CẬN VL27A + hồi tưởng · MÁY: đẩy vào 6% — ĐIỂM NHẤN
 - Diễn: VL27A **lặng đi**.
-- Hình mờ (chuỗi, ấm vàng): Hằng Nhạc — quảng trường đo linh căn (Tập 20), VL trẻ đứng cuối hàng; rồi **gương mặt hiền từ của cha mẹ** (Tập 3/ Tập 31) mỉm cười.
+- Hình mờ (chuỗi, ấm vàng): Hằng Nhạc — quảng trường ngày giao lưu Huyền Đạo Tông (Tập 20 S20-28), VL trẻ đeo Cự Phú; rồi **gương mặt hiền từ của cha mẹ** (Tập 3/ Tập 31) mỉm cười.
 - Diễn: tim VL27A **quặn thắt** — tay khẽ nắm vạt áo ngực.
 - ÂT: một nốt sáo trúc quê (như Tập 53 S53-68) — rất khẽ.
 
@@ -368,10 +368,10 @@ Thung: VL + LS **trái**, lão + Vô Phong Cốc **phải**, Hợp Hoan **phải
 #### S55-84 · 7.0s · TOÀN cửa hang · MÁY: lùi 8% — kết tập
 - Diễn: dẫn lực điều đá **bịt kín cửa hang**; VL27A vẽ mấy **trận cảnh báo** (vạch sáng mảnh trên đá rồi chìm); ngồi xuống **bế quan**; ánh cuối cùng tắt.
 - DẪN: "Vương Lâm bế quan — chuẩn bị đầy đủ cho **trận lớn hai tháng sau**."
-- ÂT: đá khép → đen. Chữ: "Tập sau: (chương 111)".
+- ÂT: đá khép → đen. Chữ: "Tập sau: **…**" (tên điền khi viết Tập 56).
 
 ---
-**Tổng ≈ 415 s hình + khoảng thở giọng → ~8'30"** (84 shot). Máy chuyển động: S55-09, 16, 20, 24, 25, 26, 29, 41, 49, 51, 52, 53, 59, 60, 63, 74, 84 → **67/84 shot máy yên**.
+**Tổng ≈ 421 s hình + khoảng thở giọng → ~8'35"** (84 shot). Máy chuyển động: S55-09, 16, 20, 24, 25, 26, 29, 41, 49, 51, 52, 53, 59, 60, 63, 74, 84 → **67/84 shot máy yên**.
 **Khối đặc sắc:** S55-03…08 (Phiêu Miểu Tông bỏ tư cách, các phái mở túi rời đi), S55-09…17 (**lão giả đan — Thiên Lôi Phong Hoả Tán**), S55-18…30 (**hạt gạo bị lửa vàng bọc — "Nổ!" — sóng thuỷ triều 300 trượng: gió hoá tinh thể, lửa vàng đông trong băng vẫn như cháy, lão giữ vẻ khinh thường, 17 đệ tử thành băng — vùng cấm sự sống**), S55-34…41 (**bảy lệnh bài — ba suất — quá ba chưa huỷ thì huỷ tư cách**), S55-42…49 (**"Liễu Mi trưởng lão" — Phác Nam Tử giúp Trúc Cơ — nhớ cha mẹ, tim quặn**), S55-58…66 (**cột sáng — Liễu Mi nâng bình báu, phất trần — Liễu Phong "Vương sư huynh"**), S55-67…73 (**Mã sư huynh — bão hoá băng — một kiếm**), S55-74…78 (sát ý không giữ nữa, kiếm khựng), S55-79…82 (**Liễu Mi ném lệnh bài, không nói một câu — thở dài u uẩn**), S55-83…84 (**bóp nát bốn lệnh bài** — bế quan).
 **Nhân vật cần:** VL27A, LS, PM, HH, HHQ ×~12, LGD, VPQ ×17, NGU, **LM** (Trúc Cơ) + **phất trần** (đạo cụ — VIEC-MAC ghi còn thiếu, phim-3d dựng bằng code), LP, MSH, HDQ ×7; hồi tưởng: cha mẹ VL, Liễu Mi ~18. **Bối cảnh:** B81 (thung), B83 (thạch phủ), **B84 mới** (chỗ tập hợp Huyền Đạo Tông — bãi đá giữa rừng, đất cày xới sau ác đấu). **Đạo cụ:** lệnh bài ×7 (4 bị bóp), túi trữ vật (lộn ngược), hạt gạo xanh, **Thiên Lôi Phong Hoả Tán** (ô ba tấc hoạ tiết lửa vàng), ngọc giản truyền tin, **phất trần**. **Hiệu ứng mới:** **ô bung — gió xoáy + lửa vàng tách khỏi ô**, **sóng xung kích băng kiểu thuỷ triều**, **gió hoá tinh thể rơi**, **lửa đông trong băng vẫn sáng**, **cột sáng tròn trận pháp** + người ngồi bắt ấn, **bão hoá băng cách 5 trượng**, lệnh bài bóp vỡ thành bụi sáng.
 

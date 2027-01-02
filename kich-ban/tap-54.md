@@ -250,7 +250,7 @@ Hang: VL ngồi **giữa**, quả cầu/ hạt gạo trước mặt **phải khu
 
 #### S54-53 · 5.0s · CẬN tay · MÁY: YÊN
 - Diễn: VL27A đưa tay — kiếm rơi vào lòng bàn tay; ngón tay sờ thân kiếm — hơi trắng **lạnh buốt** bốc lên.
-- DẪN: "Kiếm là vật **huyết luyện** — linh lực biến dị cũng khiến nó mang **thuộc tính \"cực\"**."
+- DẪN: "Kiếm là vật **huyết luyện** — linh lực biến dị cũng khiến nó mang **thuộc tính "cực"**."
 
 #### S54-54 · 4.0s · CẬN VL27A · MÁY: YÊN
 - Diễn: VL27A định vận linh lực **luyện lại kiếm** — bỗng **thần sắc động**, quay đầu nhìn ra cửa thạch phủ.
@@ -370,10 +370,11 @@ Hang: VL ngồi **giữa**, quả cầu/ hạt gạo trước mặt **phải khu
 - Diễn: Lý Sơn nghe giọng **quen quen**, lấy gan ngẩng lên — mắt trợn, "**ong**" một tiếng trong đầu.
 - LS: "**Ngươi… Vương Lâm!!**"
 - Diễn: VL27A **liếc** một cái — y **run bắn**, im bặt.
-- DẪN: "Trong lòng y — sóng to gió lớn. Khoảng cách giữa y và Vương Lâm — **trời với đất**. Mới mấy năm — đối phương đã tu vi thế này, nhẹ nhàng chém liên tiếp Trúc Cơ…"
+- DẪN: "Trong lòng y — sóng to gió lớn. Khoảng cách giữa y và Vương Lâm — **trời với đất**. Mới mấy năm — đối phương đã tu vi thế này, nhẹ nhàng chém liên tiếp Trúc Cơ — **tiến bộ quá kinh người**."
 
 #### S54-82 · 8.0s · TOÀN → CẬN · MÁY: đẩy vào 8% — kết tập
 - Diễn: mọi người xung quanh **lặng**, nhìn nhau — lòng lạnh; lâu sau, **một thanh niên áo trắng** (phải) **thở dài**, nhìn sâu VL27A.
+- DẪN: "Nghe cậu nói — nhớ cảnh cậu chém Trúc Cơ **tuỳ ý**, lại nhớ **lời đồn** trong cốc — ai nấy **lạnh lòng**."
 - TAT: "Đạo hữu — có thể cho ta biết… ngươi **tu vi gì**?"
 - Diễn: (CẬN VL27A) — nhạt nhẽo.
 - VL27A: "**Trúc Cơ.**"
