@@ -69,3 +69,4 @@ s10: người đang nói (dt) mất đầu khỏi khung t=5.0
 s10: người đang nói (dt) mất đầu khỏi khung t=5.5
 s10: người đang nói (dt) mất đầu khỏi khung t=6.0
 s12: tay mn phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=3.8 — dùng ấn/ tay tự nhiên, khuỷu gập
+s20: máy mốc 0 bị vật chắn → tiến qua  (vl, t=1.8)
