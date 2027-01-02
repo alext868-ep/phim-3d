@@ -275,3 +275,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 42: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-42.md, chương 88 – giữa 89 "Quái nhân da lam")
 - Tập 43: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-43.md, cuối chương 89 – 90 "Hàn đan") · **hết lô chương 81–90**
 - Tập 44: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-44.md, chương 91 "Cực âm linh lực") · bắt đầu lô chương 91–100 (tóm tắt: truyen/tom-tat-chuong-91-100.md)
+- Tập 45: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-45.md, chương 92 "Kình")
