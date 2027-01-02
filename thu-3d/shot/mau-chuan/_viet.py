@@ -98,6 +98,30 @@ SHOTS['m04'] = {
   "am": {"sfx": [["huyen-ao", 0.7, 0.5, 2.5], ["vut-nhanh", 3.25, 0.9], ["keng", 3.3, 0.5], ["no", 4.14, 1.0]], "nhac": "cang", "nhac_to": 0.5}
 }
 
+# m05 — MẪU CẦM NẮM (bữa cơm tập 1): mẹ cầm bát + đũa, gắp thức ăn bỏ vào bát Vương Lâm (IK tay tới bát con), cha cầm tẩu đưa lên miệng hút;
+#        đồ gắn theo điểm cầm chuẩn (engine/camnam.js), bát luôn ngửa, ngón tay ôm theo kiểu cầm — KHÔNG ghi pos/rot tay
+SHOTS['m05'] = {
+  "dai": 7.5, "boicanh": "nha-vuong", "gio": "dem", "quan_chung": 0,
+  "hu": [{"loai": "vat", "ten": "bat", "vi": [0.05, 0.775, 0.42]}, {"loai": "vat", "ten": "bat", "vi": [-0.15, 0.775, 0.5]}],
+  "nv": {
+    "cha": {"ma": "cha", "hd": [{"hd": "ngoi", "ghe": [-0.95, 0.42, 0.6], "huong": 90, "tay": "tau-nghi"}, {"hd": "ngoi", "ghe": [-0.95, 0.42, 0.6], "huong": 90, "tay": "tau", "t0": 4.6}],
+            "cam": [["tau", "rightHand", {"khoi": 0.3}]], "nhin": [[0, "nv:vl"]]},
+    "me": {"ma": "me", "hd": [{"hd": "ngoi", "ghe": [-0.32, 0.42, -0.05], "huong": 0, "tay": "an"}],
+           "cam": [["dua", "rightHand"], ["bat", "leftHand"]], "tay_toi": [[1.4, 3.0, "vat:vl:bat", "R", 0.07]],
+           "nhin": [[0, "nv:vl"], [1.2, "vat:vl:bat"], [3.2, "nv:vl"]], "bieucam": [[0, {"happy": 0.45}]]},
+    "vl": {"ma": "vuong-lam-15t", "hd": [{"hd": "ngoi", "ghe": [0.32, 0.42, -0.05], "huong": 0, "tay": "an"}],
+           "cam": [["dua", "rightHand"], ["bat", "leftHand"]], "tay_toi": [[1.0, 3.2, [0.02, 0.86, 0.22], "L", 0]], "nhin": [[0, [0.3, 0.8, 0.5]], [1.0, "nv:me"]], "bieucam": [[3.0, {"happy": 0.6}]]}
+  },
+  "may": [
+    {"t": 0, "vi": [0.1, 1.2, 3.0], "nhin": [0, 0.85, 0.35], "fov": 36, "khung": "giua"},
+    {"t": 1.2, "vi": [0.35, 1.35, 1.35], "nhin": [0.1, 0.9, 0.1], "fov": 34, "khung": "giua", "ong_tu_dong": False, "tho": False},
+    {"t": 3.3, "kieu": "can", "nv": "vl", "ong": 70, "goc": 15},
+    {"t": 4.5, "kieu": "trung", "nv": "cha", "ong": 50, "goc": 40}
+  ],
+  "thoai": [{"vai": "me", "nv": "me", "at": 0.5, "text": "Ăn đi con. Thêm miếng thịt này."}],
+  "am": {"nen": [["de", 0.12], ["lua", 0.1]], "sfx": [["bat-dua", 0.0, 0.35, 6.0]], "nhac": "em", "nhac_to": 0.4}
+}
+
 for ma, s in SHOTS.items():
     s["ma"] = ma
     json.dump(s, open(os.path.join(D, ma + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

@@ -1,3 +1,4 @@
+import { ganCam } from './camnam.js';
 // HieuUng + đạo cụ: phi kiếm, vệt sáng, lá bay, bụi nắng, khói tẩu; sách, tẩu tre, bát, đũa, tay nải, chén
 import { THREE, V, V3, clamp, lerp, sm, lin, eIn, eOut, hash, toon, addOutline, mesh, box, woodTex, deg, canvasTex } from './core.js';
 import { laThu } from './chatlieu.js';
@@ -70,7 +71,11 @@ export function doVat(ten) {
     for (const y of [0.12, 0.3, 0.45]) mesh(new THREE.CylinderGeometry(0.011, 0.011, 0.012, 8), toon(0x8a7a40), g, [0, y, 0]);
     mesh(new THREE.CylinderGeometry(0.02, 0.014, 0.05, 10), toon(0x3a2a1a), g, [0, 0.56, 0.015], { rot: [0.5, 0, 0], outline: 0.003 });
     g.userData.dau = V(0, 0.58, 0.03);
-  } else if (ten === 'bat') { mesh(new THREE.SphereGeometry(0.06, 14, 8, 0, 6.3, Math.PI / 2, Math.PI / 2), toon(0xd8ccb4), g, [0, 0, 0], { rot: [Math.PI, 0, 0], outline: 0.004 }); mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.005, 12), toon(0xf4f0e8), g, [0, 0.045, 0]); }
+  } else if (ten === 'bat') { // bát men: thành bát tiện (lathe) có chân đế + cơm vun bên trong; gốc toạ độ = đáy bát (điểm đỡ lòng bàn tay)
+    const pr = [[0, 0], [0.024, 0], [0.026, 0.006], [0.03, 0.008], [0.046, 0.022], [0.056, 0.038], [0.06, 0.05], [0.057, 0.051], [0.052, 0.04], [0.04, 0.02], [0.02, 0.012], [0, 0.011]].map(([x, y]) => new THREE.Vector2(x, y));
+    mesh(new THREE.LatheGeometry(pr, 20), toon(0xdcd2bc, null, { side: THREE.DoubleSide }), g, [0, 0, 0], { outline: 0.003 });
+    mesh(new THREE.TorusGeometry(0.057, 0.002, 4, 24), toon(0x3a5a8a), g, [0, 0.046, 0], { rot: [Math.PI / 2, 0, 0], outline: false }); // viền lam
+    mesh(new THREE.SphereGeometry(0.05, 14, 8, 0, 6.3, 0, Math.PI / 2), toon(0xf6f2ea), g, [0, 0.036, 0], { scale: [1, 0.45, 1], outline: false }); } // cơm vun
   else if (ten === 'dua') { for (const x of [-0.006, 0.006]) mesh(new THREE.CylinderGeometry(0.003, 0.002, 0.22, 5), toon(0x7a5a30), g, [x, 0.11, 0]); }
   else if (ten === 'tay-nai') { mesh(new THREE.SphereGeometry(0.16, 14, 10), toon(0xa08a62), g, [0, 0, 0], { scale: [1.2, 0.85, 0.9], outline: 0.008 }); mesh(new THREE.TorusGeometry(0.06, 0.015, 6, 12), toon(0xa08a62), g, [0, 0.14, 0]); }
   else if (ten === 'gay') { mesh(new THREE.CylinderGeometry(0.013, 0.016, 1.0, 8), toon(0x6a4a2a), g, [0, -0.45, 0], { outline: 0.003 }); }
@@ -154,7 +159,10 @@ export function doVat(ten) {
 }
 // cầm đồ: gắn vào xương tay + khói tẩu nếu là tẩu
 export function camDo(k, nv, ten, tay = 'rightHand', o = {}) {
-  const obj = doVat(ten); nv.gan(ten + tay, obj, tay, o.pos || [tay.startsWith('right') ? -0.06 : 0.06, -0.01, 0.02], o.rot || [0, 0, 0]);
+  const obj = doVat(ten);
+  if (!ganCam(nv, ten, tay, obj, o)) { // chưa có điểm cầm chuẩn (hoặc gắn vào ngực/ hông/ vai, hoặc o.cu): cách cũ theo pos/rot của shot
+    nv.gan(ten + tay, obj, tay, o.pos || [tay.startsWith('right') ? -0.06 : 0.06, -0.01, 0.02], o.rot || [0, 0, 0]);
+    if (/Hand$/.test(tay) && !o.cu) console.warn('KIEM cầm nắm: đạo cụ "' + ten + '" chưa có điểm cầm chuẩn (engine/camnam.js GRIP) → đặt theo pos/rot cũ'); }
   if (o.tu != null || o.den != null) k.capNhat.push(t => { obj.visible = t >= (o.tu ?? -1) && t < (o.den ?? 1e9); });
   if (o.scale) obj.scale.setScalar(o.scale);
   if (ten === 'tau') { const P = () => obj.localToWorld(obj.userData.dau.clone()); khoiDong(k, P, { a: o.khoi ?? 0.35, dung: o.khoi_dung }); k.FX && k.capNhat.push(t => k.FX.emit(P(), 0.03, [1, 0.35, 0.1], o.lua ?? 0.8)); }

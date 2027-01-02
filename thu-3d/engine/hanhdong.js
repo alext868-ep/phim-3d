@@ -18,7 +18,7 @@ const TAY = {
   'trao': () => ({ handL: V(0.08, 1.0, 0.32), handR: V(-0.08, 1.0, 0.32), elbowL: V(0.6, -0.5, 0), elbowR: V(-0.6, -0.5, 0), fingL: 'cam', fingR: 'cam', wristL: [0, 0, 0.3], wristR: [0, 0, 0.3] }),
   'vay': (u) => ({ handL: V(0.2, 0.82, 0.02), handR: V(-0.3 - 0.05 * Math.sin(u * 12), 1.55, 0.12), elbowR: V(-0.6, -0.4, 0), fingR: 'palm', wristR: [0, 0, -1.2] }),
   'chong-hong': () => ({ handL: V(0.17, 0.92, 0.0), handR: V(-0.17, 0.92, 0.0), elbowL: V(1, 0, -0.2), elbowR: V(-1, 0, -0.2), fingL: 'fist', fingR: 'fist' }),
-  'tau': () => ({ handL: V(0.2, 0.82, 0.02), handR: V(-0.06, 1.2, 0.2), elbowR: V(-0.6, -0.6, 0), fingR: 'cam' }),
+  'tau': () => ({ handL: V(0.2, 0.82, 0.02), handR: V(-0.07, 1.1, 0.3), elbowR: V(-0.6, -0.6, 0), fingR: 'cam' }), // tay cầm tẩu thấp trước cằm → thân tẩu chúc xuống từ miệng
   'tay-nai': () => ({ handL: V(0.14, 1.32, -0.02), handR: V(-0.2, 0.82, 0.02), elbowL: V(0.5, -0.5, 0.2), fingL: 'fist' }),
   ganh: () => ({ handR: V(-0.15, 1.12, 0.27), elbowR: V(-0.35, -1, 0.1), fingR: 'fist', handL: V(0.2, 0.86, 0.08), fingL: 'relax' }), // gánh đòn trên vai phải, tay phải giữ đòn
   'xach-thung': () => ({ handR: V(-0.24, 0.74, 0.04), elbowR: V(-0.3, 0, -0.2), fingR: 'fist', handL: V(0.2, 0.86, 0.06), fingL: 'relax' }),
@@ -107,7 +107,7 @@ export const HD = {
     const sitP = { ...p, drop: sitDrop, footL: V(0.11, F, fz), footR: V(-0.11, F, fz - 0.02), kneeL: V(0.3, 0.3, 1), kneeR: V(-0.3, 0.3, 1), spine: [0.08, 0, 0],
       handL: V(0.1, seat / k + 0.1 + 0.085, 0.2), handR: V(-0.1, seat / k + 0.1 + 0.085, 0.2), elbowL: V(0.5, 0, -0.5), elbowR: V(-0.5, 0, -0.5), fingL: 'om', fingR: 'om', wristL: [0, 0, 0.4], wristR: [0, 0, 0.4] };
     const hy = seat / k + 0.085; // chiều cao khớp háng khi ngồi
-    if (a.tay === 'tau') { sitP.handR = V(-0.06, hy + 0.46, 0.22); sitP.elbowR = V(-0.7, -0.6, 0); sitP.fingR = 'cam'; sitP.wristR = [0, 0, 0]; }
+    if (a.tay === 'tau') { sitP.handR = V(-0.07, hy + 0.32, 0.32); /* thấp + trước cằm: thân tẩu chúc xuống từ miệng */ sitP.elbowR = V(-0.7, -0.6, 0); sitP.fingR = 'cam'; sitP.wristR = [0, 0, 0]; }
     if (a.tay === 'tau-nghi') { sitP.handR = V(-0.13, hy + 0.2, 0.26); sitP.fingR = 'cam'; sitP.wristR = [0, 0, 0]; }
     if (a.tay === 'an') { sitP.handR = V(-0.1, hy + 0.27, 0.27); sitP.handL = V(0.06, hy + 0.21, 0.24); sitP.fingR = 'cam'; sitP.fingL = 'om'; sitP.spine = [0.18, 0, 0]; sitP.wristL = [0, 0, 1.2]; }
     if (a.tay === 'gap') { const g = 0.5 + 0.5 * Math.sin(u * 2.2); sitP.handR = V(-0.12 - 0.15 * g, hy + 0.34, 0.3 + 0.12 * g); sitP.fingR = 'cam'; sitP.spine = [0.2, 0, 0]; }
@@ -330,6 +330,12 @@ export function tuThe(nv, d, t, ctx) {
   // thở
   const br = Math.sin((t + hash(ctx.seed || 1, nv.ma.length) * 3) * 2 * Math.PI / (d.tho || 3.4));
   p.spine[0] += 0.014 * br; p.chest = [...(p.chest || [0, 0, 0])]; p.chest[0] += 0.008 * br;
+  // đưa tay tới vật/ người (IK cánh tay): d.tay_toi = [[t0, t1, đích, 'R'|'L', cao]] — đích: [x,y,z] | "nv:id:bo" | "vat:id:ten" (đạo cụ người khác đang cầm, vd "vat:vl:bat")
+  for (const q of d.tay_toi || []) { const [a0, a1, dich, ben = 'R', cao = 0.06] = q; if (t < a0 - 0.4 || t > a1 + 0.4) continue; const k2 = sm((t - a0 + 0.4) / 0.4) * (1 - sm((t - a1) / 0.4));
+    let W = null; if (Array.isArray(dich)) W = V3(dich); else if (typeof dich === 'string' && dich.startsWith('vat:')) { const [, id2, ten2] = dich.split(':'); const o2 = ctx.nv?.[id2]; const pr = o2 && (o2.props[ten2 + 'rightHand'] || o2.props[ten2 + 'leftHand']); if (pr) { W = pr.getWorldPosition(V()); } }
+    else W = diemNhin(dich, ctx, nv);
+    if (W && k2 > 0) { W = W.clone().add(V(0, cao, 0)); const key = ben === 'L' ? 'handL' : 'handR'; nv.root.updateMatrixWorld(true); const cur = p[key]?.isWorld ? p[key].clone() : nv.root.localToWorld((p[key] || V(0, 0.9, 0.2)).clone().multiplyScalar(nv.s));
+      const M = cur.lerp(W, k2); M.isWorld = true; p[key] = M; p[ben === 'L' ? 'elbowL' : 'elbowR'] = V(ben === 'L' ? 0.7 : -0.7, -0.5, 0); } }
   // quay đầu nhìn
   let look = giaTri(d.nhin, t);
   if (!d.nhin && !d.nen && d.tu_nhin !== false && ctx.defs) { // không ghi nhin: người nghe nhìn người đang nói; người nói nhìn người gần nhất
@@ -380,5 +386,6 @@ export function diemNhin(look, ctx, nv) {
   if (Array.isArray(look)) return V3(look);
   if (look === 'may') return ctx.camera.position.clone();
   if (typeof look === 'string' && look.startsWith('nv:')) { const [, ma, bo] = look.split(':'); const o = ctx.nv[ma]; return o ? o.diem(bo || 'dau') : null; }
+  if (typeof look === 'string' && look.startsWith('vat:')) { const [, ma, ten] = look.split(':'); const o = ctx.nv[ma]; const pr = o && (o.props[ten + 'rightHand'] || o.props[ten + 'leftHand']); return pr ? pr.getWorldPosition(new THREE.Vector3()) : null; }
   return null;
 }

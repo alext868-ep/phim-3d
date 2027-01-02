@@ -1,3 +1,4 @@
+import { ngonCam } from './camnam.js';
 // NhanVat: nạp .vrm theo mã (thiếu thì dùng tạm Seed-san/Twist đổi màu), tư thế bằng IK, biểu cảm, nhép miệng, cầm đồ
 import { THREE, V, clamp, lerp, hash } from './core.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
@@ -149,6 +150,9 @@ function ik2(up, lo, end, T, Pole) {
 }
 const FING = ['Index', 'Middle', 'Ring', 'Little'];
 const CURL = { relax: [0.35, 0.35, 0.35, 0.4], fist: [1.4, 1.5, 1.5, 1.5], sword: [0, 0, 1.5, 1.5], palm: [0.05, 0.05, 0.08, 0.1], seal: [0, 0, 1.4, 1.4], cam: [0.9, 1.0, 1.05, 1.1], om: [0.5, 0.5, 0.55, 0.6] };
+function ngonTheoCam(nv, side, g) { const s = side === 'left' ? -1 : 1;
+  FING.forEach((f, i) => { for (const k of ['Proximal', 'Intermediate', 'Distal']) { const b = nv.B(side + f + k); if (b) b.rotation.set(0, 0, s * g.f[i] * (k === 'Proximal' ? 1 : 0.9)); } });
+  for (const k of ['Metacarpal', 'Proximal', 'Distal']) { const b = nv.B(side + 'Thumb' + k); if (b) b.rotation.set(0, -s * g.cai[0] * 0.6, k === 'Metacarpal' ? 0 : -s * g.cai[1]); } }
 function fingers(nv, side, kind) {
   const s = side === 'left' ? -1 : 1; const curl = CURL[kind] || CURL.relax;
   FING.forEach((f, i) => { for (const k of ['Proximal', 'Intermediate', 'Distal']) { const b = nv.B(side + f + k); if (b) b.rotation.set(0, 0, s * curl[i] * (k === 'Proximal' ? 1 : 0.9)); } });
@@ -194,7 +198,7 @@ export function datTuThe(nv, p) {
     else { up.rotation.set(0.05, 0, -k * 1.3); lo.rotation.set(0, -k * 0.25, 0); }
     const wr = p[sd === 'left' ? 'wristL' : 'wristR'];
     if (wr) hd.rotation.set(wr[0], wr[1] * k, wr[2] * k); else hd.rotation.set(0, 0, 0);
-    fingers(nv, sd, p[sd === 'left' ? 'fingL' : 'fingR'] || 'relax');
+    const gc = ngonCam(nv, sd); if (gc) ngonTheoCam(nv, sd, gc); else fingers(nv, sd, p[sd === 'left' ? 'fingL' : 'fingR'] || 'relax'); // đang cầm đồ: ngón ôm theo kiểu cầm
   }
   const em = nv.vrm.expressionManager; if (em) for (const k of EXPR) em.setValue(k, clamp((p.expr || {})[k] || 0));
   const wind = p.wind || V(0, 0, 0);

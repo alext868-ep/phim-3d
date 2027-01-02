@@ -30,6 +30,7 @@ import { chiaPhuDe } from './engine/phude.js';
 import * as kiemTra from './engine/kiemtra.js';
 import { tiaSang } from './engine/chatlieu.js';
 import { raiDat, nenRai } from './engine/moitruong.js';
+import { capNhatCam } from './engine/camnam.js';
 
 const P = new URLSearchParams(location.search);
 const W = +(P.get('w') || 1920), H = +(P.get('h') || 1080), FPS = +(P.get('fps') || 24);
@@ -262,6 +263,8 @@ const kiemKhung = (tt, t) => {
   if (!thay) canh(`khung trống (không thấy nhân vật nào) t=${tt.toFixed(1)}${noi ? ' — đang có thoại' : ''}`);
   // phụ đề: đoạn > 14 từ có thể quá 2 dòng
   if (noi) for (const x of chiaPhuDe(noi.text)) if (x.split(/\s+/).length > 14) canh(`phụ đề dài ${x.split(/\s+/).length} từ`);
+  // cầm nắm: đạo cụ đang cầm lẫn vào thân người (xuyên bụng/ ngực) → báo
+  for (const [id, d] of Object.entries(defs)) { const nv = NV[id]; if (!nv?.camTay || d.nen) continue; for (const c of Object.values(nv.camTay)) { if (!c.obj.visible) continue; const O = c.obj.getWorldPosition(V()); const A = nv.diem('hong'), B2 = nv.diem('nguc'); const AB = B2.clone().sub(A); const u = clamp(O.clone().sub(A).dot(AB) / AB.lengthSq()); const dd = O.distanceTo(A.clone().addScaledVector(AB, u)); if (dd < 0.07 * nv.root.scale.x) canh('cầm nắm: đạo cụ của ' + id + ' lẫn vào thân (cách trục người ' + dd.toFixed(2) + ' m) t=' + tt.toFixed(1)); } }
   const sm = sangMat(); if (sm.kk < 0.6) canh(`đèn quá mạnh ở mặt → đã hạ đèn còn ${(sm.kk * 100) | 0}%`);
 };
 const hk = new HauKy(k);
@@ -287,7 +290,8 @@ window.renderFrame = (frame) => {
     const b = BU[id]; if (b) { p.pos.x += b.dx; p.pos.z += b.dz; if (kiemTra.DAT.has(((d.hd || [])[kiemTra.hdIdx(d, t)] || {}).hd)) p.pos.y += b.dy; }
     p.wind = (p.wind ? p.wind.clone() : V(0, 0, 0)).add(gioTai(p.pos, t));
     ngoiVai(nv, ((d.hd || [])[kiemTra.hdIdx(d, t)] || {}).hd === 'ngoi');
-    datTuThe(nv, p); (window._tuThe ||= {})[id] = p;
+    datTuThe(nv, p); capNhatCam(nv); (window._tuThe ||= {})[id] = p;
+    if (nv.tay2) for (const [sd2, t2] of Object.entries(nv.tay2)) if (t2.obj.visible) { t2.obj.updateMatrixWorld(true); const W2 = t2.obj.localToWorld(t2.diem.clone()); W2.isWorld = true; p[sd2 === 'left' ? 'handL' : 'handR'] = W2; p[sd2 === 'left' ? 'elbowL' : 'elbowR'] = V(sd2 === 'left' ? 0.7 : -0.7, -0.5, 0); datTuThe(nv, p); capNhatCam(nv); } // đồ cầm hai tay: tay kia IK tới điểm cầm thứ hai
     nv.vrm.scene.visible = !(d.an && giaTri(d.an, t));
     if (d.tay_sung) { const sc = giaTri(d.tay_sung, t) ?? 1; for (const b of ['rightHand', 'rightLowerArm']) nv.vrm.humanoid.getRawBoneNode(b)?.scale.setScalar(b === 'rightHand' ? sc : 1 + (sc - 1) * 0.3); }
   }
