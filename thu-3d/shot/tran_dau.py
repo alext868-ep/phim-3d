@@ -58,7 +58,7 @@ def that(T, t):  # nghịch: thời gian cảnh → giây thật (gần đúng)
 
 # ---------- tư thế dự phòng (khi máy không có clip OpenGame) — hệ nhân vật: x = trái nhân vật, z = trước mặt ----------
 P = {
-    'cho': dict(handR=[-0.24, 1.18, 0.34], handL=[0.2, 1.02, 0.22], fingR='sword', fingL='palm', spine=[0.12, 0.15, 0], drop=0.1),
+    'cho': dict(handR=[-0.2, 0.92, 0.38], handL=[0.16, 0.8, 0.2], elbowR=[-0.5, -0.6, -0.3], elbowL=[0.5, -0.6, -0.3], fingR='sword', fingL='palm', spine=[0.12, 0.15, 0], drop=0.1),
     'chuan_bi': dict(handR=[-0.46, 1.22, -0.22], handL=[0.24, 1.1, 0.42], fingR='sword', fingL='sword', spine=[0.05, 0.42, 0.06], head=[0, -0.25, 0], drop=0.16),
     'ra': dict(handR=[-0.12, 1.1, 0.44], handL=[0.17, 0.96, 0.08], fingR='sword', fingL='palm', spine=[0.2, -0.38, 0], head=[0, 0.2, 0], drop=0.13),
     'quan_tinh': dict(handR=[0.08, 1.05, 0.42], handL=[0.18, 0.95, 0.02], fingR='sword', fingL='palm', spine=[0.24, -0.5, -0.04], head=[0, 0.3, 0], drop=0.18),

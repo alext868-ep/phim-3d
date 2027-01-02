@@ -62,7 +62,7 @@ export function ghepDung({ FF, FONT, W, H, KD, T, DP, am, card, dst, crf }) {
     : k === 'moc' ? `[2:a]${A0},apad,atrim=0:${so2(d)},asetpts=PTS-STARTPTS,afade=t=out:st=${(d - 0.6).toFixed(2)}:d=0.6[t${i}]` : `[1:a]${A0},apad,atrim=0:${so2(d)},asetpts=PTS-STARTPTS[t${i}]`),
     tieng.map((_, i) => `[t${i}]`).join('') + `concat=n=${tieng.length}:v=0:a=1[ao]`];
   const mt = tieng.find(x => x[0] === 'moc');
-  const ok = run(['-f', 'concat', '-safe', '0', '-i', lf, '-i', am, ...(mt ? ['-ss', so2(mt[1]), '-i', am] : []), '-filter_complex', fl.join(';'), '-map', '[vo]', '-map', '[ao]', '-c:v', 'libx264', '-preset', 'medium', '-crf', String(crf), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ac', '2', '-movflags', '+faststart', '-y', dst], 'nối cuối');
+  const ok = run(['-f', 'concat', '-safe', '0', '-i', lf, '-i', am, ...(mt ? ['-ss', so2(mt[1]), '-i', am] : []), '-filter_complex', fl.join(';'), '-map', '[vo]', '-map', '[ao]', '-c:v', 'libx264', '-preset', 'medium', '-crf', String(crf), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-ac', '2', '-movflags', '+faststart', '-y', dst], 'nối cuối');
   const can = Math.round(tieng.reduce((a, x) => a + x[2], 0) * 24), co = ok ? Math.round((daiVideo(FF, dst) ?? 0) * 24) : 0;
   console.log('GHÉP dựng v2:', soCh, 'chuyển cảnh', M ? `· móc câu ${M.shot} ${M.dai}s` : '', DP.tap_sau ? '· thẻ Tập sau' : '', `· ${co}/${can} khung`);
   return ok && Math.abs(co - can) <= 2;
