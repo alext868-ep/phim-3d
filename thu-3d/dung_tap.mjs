@@ -36,6 +36,7 @@ spawnSync(process.platform === 'win32' ? 'python' : 'python3', [path.join(ROOT, 
 // thẻ ghi công cuối
 const tam = new Set(T.shots.flatMap(m => (fs.existsSync(path.join(KD, m + '.tam')) ? fs.readFileSync(path.join(KD, m + '.tam'), 'utf8') : '').split(',').map(s => s.replace(/"/g, '')).filter(Boolean)));
 const credit = [T.tieu_de || tap, 'Dựng 3D: three.js + @pixiv/three-vrm · Giọng: Microsoft Edge TTS · Nhạc, tiếng động tự tạo'];
+{ const may = new Set(Object.values(G).flatMap(v => (v.thoai || []).map(l => l.may || 'edge'))); if (may.has('vieneu')) credit.push('Giọng: VieNeu-TTS (Pham Nguyen Ngoc Bao, Apache-2.0)'); if (may.has('piper')) credit.push('Giọng nữ: Piper vi_VN-vais1000 (dữ liệu VAIS-1000, CC BY 4.0; nền Hi-Fi TTS, CC BY 4.0)'); } // giọng mới (phim-am-thanh)
 credit.push('Nhân vật Vương Lâm: VRoid Studio (phim-3d)');
 { const hu = T.shots.flatMap(m => { try { return JSON.parse(fs.readFileSync(path.join(SD, m + '.json'), 'utf8')).hu || []; } catch { return []; } });
   if (hu.some(h => ['bach-ho', 'xe-ngua'].includes(h.loai) || (h.loai === 'thu' && h.ten !== 'chim'))) credit.push('Thú: Quaternius (CC0)');

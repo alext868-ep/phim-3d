@@ -2,6 +2,7 @@
 # Mỗi vai: giọng gốc edge-tts, tốc độ, cao độ, âm lượng, FORMANT (âm sắc: <1 dày/ già/ to con, >1 mỏng/ trẻ), MAU (màu EQ ở hậu kỳ).
 # Chỉ có 2 giọng Việt gốc (NamMinh, HoaiMy) → phân vai bằng formant + cao độ + nhịp + màu EQ; khi Mac có TTS mới (VieNeu-TTS v3,
 # xem VIEC-MAC.md "Giọng mới") thì cột `vieneu` là giọng có sẵn/ mẫu nhân bản tương ứng.
+import os as _os
 NM, HM = 'vi-VN-NamMinhNeural', 'vi-VN-HoaiMyNeural'
 
 # vai: (giọng, tốc độ %, cao độ Hz, âm lượng %, formant, màu, mô tả)
@@ -54,8 +55,45 @@ MAU = {
 }
 
 
+# GIỌNG MỚI (02/01/2027, chủ dự án cho dùng mọi bộ đọc miễn phí có giấy phép thương mại): vai → (bộ đọc:giọng, Δcao độ Hz, formant)
+# VieNeu-TTS v3 Turbo (Apache-2.0, 23 giọng có sẵn, thẻ mô hình cho phép nội dung kiếm tiền) · Piper vi_VN-vais1000-medium (dữ liệu CC BY 4.0)
+# Máy không có bộ đọc (venv chưa cài) thì tự lùi về edge-tts ở bảng GV. Giữ nguyên tốc độ/ màu EQ/ cảm xúc của GV.
+NGOAI = {
+    'dan': ('vieneu:Anh Khôi', 0, 1.0),        # dẫn truyện: giọng kể chuyện Bắc
+    'vl': ('vieneu:Xuân Vĩnh', +6, 1.04),     # Vương Lâm thiếu niên
+    'vl4': ('vieneu:Minh Quân', 0, 1.0),       # Vương Lâm trưởng thành
+    'cha': ('vieneu:Mạnh Dũng', -6, 0.95),
+    'me': ('vieneu:Ngọc Huyền', 0, 1.0),
+    'ct': ('vieneu:Quang Sơn', 0, 1.0),        # chú Tư: giọng Trung sang sảng
+    'bc': ('vieneu:Thanh Bình', -4, 0.95),
+    'vt': ('vieneu:Adam', +4, 1.02),
+    'vh': ('vieneu:Minh Triết', +10, 1.06),
+    'tsh': ('vieneu:Minh Đức', -2, 0.98),      # lạnh, giọng đọc tin
+    'tam': ('vieneu:Minh Đức', -10, 0.94),
+    'gia': ('vieneu:Phạm Tuyên', -12, 0.9),    # trưởng lão Hằng Nhạc
+    'ton': ('vieneu:Thái Sơn', -10, 0.9),      # Tôn trưởng lão
+    'tc': ('vieneu:Đức Trí', -6, 0.94),        # trưởng lão Huyền Đạo Tông
+    'tdn': ('vieneu:Đức Trí', -16, 0.88),
+    'th': ('vieneu:Adam', +2, 1.0), 'th28': ('vieneu:Thái Sơn', 0, 0.97), 'tgh': ('vieneu:Minh Triết', +6, 1.04),
+    'luu': ('vieneu:Quang Sơn', +6, 1.02), 'tl': ('vieneu:Xuân Vĩnh', +10, 1.06),
+    'nu': ('piper:vi_VN-vais1000-medium', 0, 1.0), 'tp': ('vieneu:Đoan Trang', 0, 1.0), 'lpn': ('vieneu:Mai Anh', -10, 0.95),
+    'nkd': ('vieneu:Quỳnh Anh', 0, 1.0), 'dl1': ('vieneu:Thùy Dung', 0, 1.0), 'tsd': ('vieneu:Ngọc Linh', +30, 1.1),
+    'alg': ('vieneu:Thanh Bình', -20, 0.86),
+}
+
+
 def lay(vai, VAI_CU=None):
-    """trả về (giọng, tốc độ str, cao độ str, âm lượng str, formant, màu). Vai không có trong GV: suy từ bảng cũ."""
+    """trả về (giọng, tốc độ, cao độ Hz, âm lượng, formant, màu). Vai không có trong GV: suy từ bảng cũ.
+    Vai có trong NGOAI và máy có bộ đọc đó → giọng = 'vieneu:...'/'piper:...' (cao độ/ formant theo NGOAI)."""
+    g, r, p, v, k, m = _lay_edge(vai, VAI_CU)
+    if vai in NGOAI and not _os.environ.get('CHI_EDGE'):
+        from . import tts_ngoai as TN
+        gn, pn, kn = NGOAI[vai]
+        if TN.co_san(TN.tach(gn)[0]): return gn, r, pn, v, kn, m
+    return g, r, p, v, k, m
+
+
+def _lay_edge(vai, VAI_CU=None):
     if vai in GV:
         g, r, p, v, k, m, _ = GV[vai]
     elif VAI_CU and vai in VAI_CU:

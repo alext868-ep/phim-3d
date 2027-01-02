@@ -1,68 +1,67 @@
-# Bảng vai → giọng (GIONG-VAI) — đạo diễn âm thanh, 02/01/2027
+# Bảng vai → giọng (GIONG-VAI) — đạo diễn âm thanh, cập nhật 02/01/2027 (giọng mới VieNeu + Piper)
 
-Nguồn máy đọc: `thu-3d/am/giong_vai.py` (bảng `GV`). Sửa ở đó rồi chạy lại đoạn in bảng này. Vai không có trong bảng thì suy từ bảng cũ `VAI` trong `giong.py` (formant theo cao độ).
-Bật cho một tập: `"am_v2": true` trong `shot/tap-NN/tap.json` → `python giong.py tap-NN` (máy chủ, edge-tts), sau đó Mac trộn bằng `am_tap.py` (tự chuyển sang `am_tap2.py`).
+Nguồn máy đọc: `thu-3d/am/giong_vai.py` (bảng `NGOAI` = giọng mới, `GV` = edge-tts dự phòng + tốc độ/ màu EQ). Giấy phép: `thu-3d/GIAY-PHEP.md` mục "Giọng đọc mới".
+Bật cho một tập: `"am_v2": true` trong `shot/tap-NN/tap.json` → `python giong.py tap-NN` (máy có venv bộ đọc — xem VIEC-MAC "Giọng mới"). Máy chưa cài bộ đọc thì tự lùi về edge-tts cột dự phòng.
 
-**Cách phân vai khi chỉ có 2 giọng Việt gốc:** formant (âm sắc, độ "to con": < 1 là dày, già; > 1 là mỏng, trẻ), cao độ, nhịp và màu EQ. Bốn thứ đổi cùng lúc thì hai vai cạnh nhau nghe ra hai người. Dẫn truyện khô, trầm ấm, luôn đứng giữa, không vang. Nhân vật có vang theo không gian và pan theo chỗ đứng.
+**Chọn giọng:** mỗi vai chính một giọng THẬT khác người (VieNeu có 23 giọng có sẵn: 12 nam, 11 nữ, Bắc/Trung/Nam). Vai phụ dùng chung giọng thì tách bằng cao độ + formant + màu EQ. Dẫn truyện dùng giọng kể chuyện, khô, đứng giữa.
 
-| Vai | Giọng gốc | Tốc độ | Cao độ | Âm lượng | Formant | Màu | Nhân vật — chất giọng |
-|---|---|---|---|---|---|---|---|
-| `dan` | NamMinh | +2% | -10 Hz | +0% | 0.93 | am | Dẫn truyện: trầm ấm, chậm, kể chuyện cổ — đứng ngoài, không cảm xúc gắt |
-| `vl` | NamMinh | +14% | +16 Hz | +0% | 1.08 | trong | Vương Lâm 15 tuổi: thiếu niên, trong, nói ít, nội tâm; giận thì nén |
-| `vl4` | NamMinh | +2% | +2 Hz | +0% | 1.02 | lanh | Vương Lâm trưởng thành: trầm lạnh, chậm, dứt khoát |
-| `cha` | NamMinh | +6% | -16 Hz | +0% | 0.90 | day | Cha (Vương Thiên Thuỷ): nông dân, dày, thật, hơi khàn |
-| `me` | HoaiMy | +4% | -6 Hz | +0% | 0.97 | am | Mẹ: hiền, ấm, hơi run khi lo |
-| `ct` | NamMinh | +18% | -2 Hz | +10% | 0.96 | sang | Chú Tư: sang sảng, nhanh, cởi mở |
-| `bc` | NamMinh | +2% | -12 Hz | +0% | 0.92 | mui | Bác Cả: kẻ cả, chậm, giọng mũi |
-| `vt` | NamMinh | +12% | +8 Hz | +0% | 1.05 | mong | Vương Trác: thiếu niên kiêu, mỏng, hơi mũi |
-| `vh` | NamMinh | +22% | +22 Hz | +0% | 1.12 | mong | Vương Hạo: trẻ, nhanh, lanh lảnh |
-| `tsh` | NamMinh | +10% | -4 Hz | +0% | 0.98 | lanh | Trương sư huynh: lạnh, ngắn |
-| `tam` | NamMinh | +0% | -10 Hz | +0% | 0.95 | lanh | Tam sư huynh áo đen: vô cảm, đều |
-| `nu` | HoaiMy | +8% | +2 Hz | +0% | 1.02 | lanh | Nữ đệ tử: lạnh |
-| `gia` | NamMinh | -4% | -20 Hz | +0% | 0.88 | khan | Trưởng lão già: khàn, chậm |
-| `ton` | NamMinh | +0% | -18 Hz | +5% | 0.89 | khan | Tôn trưởng lão: già, gắt |
-| `tdn` | NamMinh | -6% | -28 Hz | +5% | 0.86 | day | Trưởng lão/ nhân vật uy: trầm, uy |
-| `th` | NamMinh | +16% | +10 Hz | +0% | 1.06 | trong | Trương Hổ: thật thà, nhanh |
-| `tgh` | NamMinh | +4% | +12 Hz | +0% | 1.07 | mui | Tống Hành: the thé, khinh người (tập 34 đang ghi nhầm vai "th" — đổi sang "tgh") |
-| `th28` | NamMinh | +0% | -16 Hz | +0% | 0.94 | am | Trương Hổ 28 tuổi: trầm hơn, từng trải |
-| `luu` | NamMinh | +8% | +6 Hz | +0% | 1.03 | mui | Lưu sư huynh "Hoàng Thử Lang": âm dương quái khí |
-| `by` | NamMinh | +6% | +0 Hz | -5% | 1.00 | mui | Đệ tử áo trắng: lười, kiêu |
-| `tl` | NamMinh | +14% | +10 Hz | +0% | 1.06 | sang | Tiểu Lục: trai làng vui vẻ |
-| `tp` | HoaiMy | +4% | +6 Hz | +0% | 1.00 | trong | Từ Phi |
-| `tsd` | HoaiMy | +10% | +28 Hz | +0% | 1.12 | trong | Tiểu sư đệ: trẻ con |
-| `lpn` | HoaiMy | -6% | -20 Hz | +5% | 0.92 | lanh | Nữ uy nghiêm |
-| `nkd` | HoaiMy | +2% | +12 Hz | +0% | 1.04 | trong | Nữ (kẻ địch) |
-| `dl1` | HoaiMy | +18% | +6 Hz | +0% | 1.00 | am | Dân làng nữ |
-| `tm` | NamMinh | -25% | -44 Hz | +0% | 0.82 | ma | Thi mị: mờ đục |
-| `qn` | NamMinh | -28% | -28 Hz | +0% | 0.88 | ma | Quái nhân da lam: tiếng lạ, ngập ngừng |
-| `alg` | NamMinh | -14% | -34 Hz | +5% | 0.86 | huyen | Ảo ảnh lão giả: trầm, uy, vang |
-| `qt` | NamMinh | -22% | -56 Hz | +0% | 0.80 | ma | Giọng trong quan tài: khàn đục, lạnh |
-| `bd` | NamMinh | -6% | -36 Hz | +0% | 0.84 | khan | Giọng khàn méo sau hoá hình |
+| Vai | Nhân vật — chất giọng | Giọng mới | Δ cao độ | Formant | Màu EQ | Dự phòng edge-tts |
+|---|---|---|---|---|---|---|
+| `dan` | Dẫn truyện: trầm ấm, chậm, kể chuyện cổ — đứng ngoài, không cảm xúc gắt | `vieneu:Anh Khôi` | +0 Hz | 1.00 | am | NamMinh +2% -10 Hz, formant 0.93 |
+| `vl` | Vương Lâm 15 tuổi: thiếu niên, trong, nói ít, nội tâm; giận thì nén | `vieneu:Xuân Vĩnh` | +6 Hz | 1.04 | trong | NamMinh +14% +16 Hz, formant 1.08 |
+| `vl4` | Vương Lâm trưởng thành: trầm lạnh, chậm, dứt khoát | `vieneu:Minh Quân` | +0 Hz | 1.00 | lanh | NamMinh +2% +2 Hz, formant 1.02 |
+| `cha` | Cha (Vương Thiên Thuỷ): nông dân, dày, thật, hơi khàn | `vieneu:Mạnh Dũng` | -6 Hz | 0.95 | day | NamMinh +6% -16 Hz, formant 0.90 |
+| `me` | Mẹ: hiền, ấm, hơi run khi lo | `vieneu:Ngọc Huyền` | +0 Hz | 1.00 | am | HoaiMy +4% -6 Hz, formant 0.97 |
+| `ct` | Chú Tư: sang sảng, nhanh, cởi mở | `vieneu:Quang Sơn` | +0 Hz | 1.00 | sang | NamMinh +18% -2 Hz, formant 0.96 |
+| `bc` | Bác Cả: kẻ cả, chậm, giọng mũi | `vieneu:Thanh Bình` | -4 Hz | 0.95 | mui | NamMinh +2% -12 Hz, formant 0.92 |
+| `vt` | Vương Trác: thiếu niên kiêu, mỏng, hơi mũi | `vieneu:Adam` | +4 Hz | 1.02 | mong | NamMinh +12% +8 Hz, formant 1.05 |
+| `vh` | Vương Hạo: trẻ, nhanh, lanh lảnh | `vieneu:Minh Triết` | +10 Hz | 1.06 | mong | NamMinh +22% +22 Hz, formant 1.12 |
+| `tsh` | Trương sư huynh: lạnh, ngắn | `vieneu:Minh Đức` | -2 Hz | 0.98 | lanh | NamMinh +10% -4 Hz, formant 0.98 |
+| `tam` | Tam sư huynh áo đen: vô cảm, đều | `vieneu:Minh Đức` | -10 Hz | 0.94 | lanh | NamMinh +0% -10 Hz, formant 0.95 |
+| `nu` | Nữ đệ tử: lạnh | `piper:vi_VN-vais1000-medium` | +0 Hz | 1.00 | lanh | HoaiMy +8% +2 Hz, formant 1.02 |
+| `gia` | Trưởng lão già: khàn, chậm | `vieneu:Phạm Tuyên` | -12 Hz | 0.90 | khan | NamMinh -4% -20 Hz, formant 0.88 |
+| `ton` | Tôn trưởng lão: già, gắt | `vieneu:Thái Sơn` | -10 Hz | 0.90 | khan | NamMinh +0% -18 Hz, formant 0.89 |
+| `tdn` | Trưởng lão/ nhân vật uy: trầm, uy | `vieneu:Đức Trí` | -16 Hz | 0.88 | day | NamMinh -6% -28 Hz, formant 0.86 |
+| `th` | Trương Hổ: thật thà, nhanh | `vieneu:Adam` | +2 Hz | 1.00 | trong | NamMinh +16% +10 Hz, formant 1.06 |
+| `tgh` | Tống Hành: the thé, khinh người (tập 34 đang ghi nhầm vai "th" — đổi sang "tgh") | `vieneu:Minh Triết` | +6 Hz | 1.04 | mui | NamMinh +4% +12 Hz, formant 1.07 |
+| `th28` | Trương Hổ 28 tuổi: trầm hơn, từng trải | `vieneu:Thái Sơn` | +0 Hz | 0.97 | am | NamMinh +0% -16 Hz, formant 0.94 |
+| `luu` | Lưu sư huynh "Hoàng Thử Lang": âm dương quái khí | `vieneu:Quang Sơn` | +6 Hz | 1.02 | mui | NamMinh +8% +6 Hz, formant 1.03 |
+| `by` | Đệ tử áo trắng: lười, kiêu | — |  |  | mui | NamMinh +6% +0 Hz, formant 1.00 |
+| `tl` | Tiểu Lục: trai làng vui vẻ | `vieneu:Xuân Vĩnh` | +10 Hz | 1.06 | sang | NamMinh +14% +10 Hz, formant 1.06 |
+| `tp` | Từ Phi | `vieneu:Đoan Trang` | +0 Hz | 1.00 | trong | HoaiMy +4% +6 Hz, formant 1.00 |
+| `tsd` | Tiểu sư đệ: trẻ con | `vieneu:Ngọc Linh` | +30 Hz | 1.10 | trong | HoaiMy +10% +28 Hz, formant 1.12 |
+| `lpn` | Nữ uy nghiêm | `vieneu:Mai Anh` | -10 Hz | 0.95 | lanh | HoaiMy -6% -20 Hz, formant 0.92 |
+| `nkd` | Nữ (kẻ địch) | `vieneu:Quỳnh Anh` | +0 Hz | 1.00 | trong | HoaiMy +2% +12 Hz, formant 1.04 |
+| `dl1` | Dân làng nữ | `vieneu:Thùy Dung` | +0 Hz | 1.00 | am | HoaiMy +18% +6 Hz, formant 1.00 |
+| `tm` | Thi mị: mờ đục | — |  |  | ma | NamMinh -25% -44 Hz, formant 0.82 |
+| `qn` | Quái nhân da lam: tiếng lạ, ngập ngừng | — |  |  | ma | NamMinh -28% -28 Hz, formant 0.88 |
+| `alg` | Ảo ảnh lão giả: trầm, uy, vang | `vieneu:Thanh Bình` | -20 Hz | 0.86 | huyen | NamMinh -14% -34 Hz, formant 0.86 |
+| `qt` | Giọng trong quan tài: khàn đục, lạnh | — |  |  | ma | NamMinh -22% -56 Hz, formant 0.80 |
+| `bd` | Giọng khàn méo sau hoá hình | — |  |  | khan | NamMinh -6% -36 Hz, formant 0.84 |
+| `tc` | (bảng cũ) | `vieneu:Đức Trí` | -6 Hz | 0.94 | | bảng VAI cũ |
 
 ## Cảm xúc câu thoại (`cam` trong từng câu của shot; không ghi thì tự đoán từ chữ)
 
-| cam | Δ tốc độ | Δ cao độ | Δ âm lượng | nghỉ sau dấu phẩy / dấu câu | hậu kỳ |
-|---|---|---|---|---|---|
-| `thuong` | +0% | +0 Hz | +0% | 0.00 s / 0.00 s |  |
-| `gian` | +8% | +6 Hz | +15% | 0.00 s / 0.05 s |  |
-| `het` | +4% | +14 Hz | +30% | 0.00 s / 0.05 s | bão hoà nhẹ + nhấn 2,5 kHz, hơi thở trước câu |
-| `buon` | -12% | -6 Hz | -10% | 0.18 s / 0.35 s |  |
-| `nghen` | -16% | -4 Hz | -15% | 0.25 s / 0.45 s | run nhẹ, ngắt dài |
-| `thi-tham` | -6% | -2 Hz | -25% | 0.08 s / 0.20 s | đổi sang tiếng hơi (LPC, kích nhiễu) |
-| `so` | +6% | +8 Hz | -5% | 0.05 s / 0.12 s | run 6,5 Hz, hơi thở trước |
-| `tho-doc` | -4% | +2 Hz | +0% | 0.22 s / 0.30 s | hơi thở vào trước, thở ra sau câu |
-| `lanh` | -6% | -6 Hz | -5% | 0.05 s / 0.15 s |  |
-| `kieu` | -2% | +4 Hz | +5% | 0.05 s / 0.15 s |  |
-| `vui` | +6% | +8 Hz | +5% | 0.00 s / 0.08 s |  |
-| `ngac` | +4% | +12 Hz | +10% | 0.00 s / 0.10 s |  |
-| `tram-tu` | -10% | -4 Hz | -8% | 0.15 s / 0.30 s |  |
-| `uy` | -8% | -8 Hz | +10% | 0.10 s / 0.25 s |  |
+| cam | Δ tốc độ | Δ cao độ | Δ âm lượng | nghỉ sau dấu phẩy / dấu câu |
+|---|---|---|---|---|
+| `thuong` | +0% | +0 Hz | +0% | 0.00 s / 0.00 s |
+| `gian` | +8% | +6 Hz | +15% | 0.00 s / 0.05 s |
+| `het` | +4% | +14 Hz | +30% | 0.00 s / 0.05 s |
+| `buon` | -12% | -6 Hz | -10% | 0.18 s / 0.35 s |
+| `nghen` | -16% | -4 Hz | -15% | 0.25 s / 0.45 s |
+| `thi-tham` | -6% | -2 Hz | -25% | 0.08 s / 0.20 s |
+| `so` | +6% | +8 Hz | -5% | 0.05 s / 0.12 s |
+| `tho-doc` | -4% | +2 Hz | +0% | 0.22 s / 0.30 s |
+| `lanh` | -6% | -6 Hz | -5% | 0.05 s / 0.15 s |
+| `kieu` | -2% | +4 Hz | +5% | 0.05 s / 0.15 s |
+| `vui` | +6% | +8 Hz | +5% | 0.00 s / 0.08 s |
+| `ngac` | +4% | +12 Hz | +10% | 0.00 s / 0.10 s |
+| `tram-tu` | -10% | -4 Hz | -8% | 0.15 s / 0.30 s |
+| `uy` | -8% | -8 Hz | +10% | 0.10 s / 0.25 s |
 
-Ví dụ trong shot: `{"vai": "vl", "text": "Cha… con đi đây.", "cam": "nghen"}`. Câu nội tâm vẫn dùng `nghi: true` (tự là `tram-tu`, nghe "trong đầu").
+Hậu kỳ lúc trộn (`am_tap2.py`): thì thầm đổi sang tiếng hơi (LPC), hét thì bão hoà nhẹ và có hơi thở trước, sợ/ nghẹn thì run, nội tâm nghe "trong đầu". Vang theo không gian, EQ theo màu.
+Tốc độ % chỉ áp cho edge-tts và Piper (length_scale). VieNeu đọc theo nhịp tự nhiên của giọng; cảm xúc vẫn có ngắt nghỉ theo mệnh.
 
 ## Việc cho phim-3d
 - Tập 34: vai Tống Hành đang ghi `th`, trùng khoá với Trương Hổ. Đổi thành `tgh`.
-- Shot mới: ghi `cam` cho câu có cảm xúc rõ (giận, khóc, hét, thì thầm). Cách tự đoán chỉ bắt được dấu `!` và một số từ khoá.
-
-## Giọng mới (Mac, dài hạn)
-VieNeu-TTS v3 Turbo (Apache-2.0 cả code lẫn trọng số, có sẵn khoảng 20 giọng Việt Bắc/Trung/Nam, nhân bản từ mẫu 3–8 s, chạy CPU/ONNX trên Mac). Khi Mac chạy xong bộ thử `VIEC-MAC.md` mục "Giọng mới", thêm cột giọng VieNeu cho từng vai ở bảng trên.
+- Shot mới: ghi `cam` cho câu có cảm xúc rõ.

@@ -102,3 +102,25 @@ Tệp trong `thu-3d/tai-ve/tex/` (bản 1K-JPG, nén lại 1024 px; chỉ giữ 
 | `bricks105_*` | https://ambientcg.com/view?id=Bricks105 | chân tường gạch, gạch phế tích |
 | `wood098_*` | https://ambientcg.com/view?id=Wood098 | thớ gỗ (normal) cột son |
 | `rock063_*` | https://ambientcg.com/view?id=Rock063 | vân đá (normal) `KT.nuiDa` |
+
+## Giọng đọc mới (phim-am-thanh 02/01/2027; chủ dự án đồng ý dùng mọi bộ đọc miễn phí có giấy phép thương mại)
+Chỉ dùng CHƯƠNG TRÌNH và MÔ HÌNH để tạo âm thanh. Mô hình không commit (để trong venv/ thư mục ngoài repo).
+
+**VieNeu-TTS v3 Turbo** — https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo · https://github.com/pnnbao97/VieNeu-TTS · gói pip `vieneu`
+- Giấy phép: `license: apache-2.0` (thẻ HF). NOTICE: "VieNeu-TTS Copyright 2025-2026 Pham Nguyen Ngoc Bao".
+- Trích nguyên văn thẻ mô hình (mục Usage Rights & Licensing FAQ):
+  > The license applies to **all** artifacts shipped here — `model.safetensors`, the ONNX exports, configs and tokenizers, and the bundled **preset-voice assets** (speaker embeddings + reference codes in `voices_v3_turbo.json`).
+  > The bundled preset voices are distributed under the same Apache-2.0 license as the rest of the repository, and audio generated with them **may be used in commercial and monetized content** (voice-over, videos, products, services) — no additional license or fee.
+  > The speakers (or rightsholders) behind the shipped preset-voice assets granted appropriate rights and consent for their voice data to be used in **AI training and synthetic speech generation**
+- Thành phần kèm: MOSS-Audio-Tokenizer-Nano (OpenMOSS-Team, Apache-2.0); sea-g2p (cùng tác giả).
+- Chỉ dùng **giọng có sẵn**. KHÔNG nhân bản giọng người thật (thẻ mô hình: "Do not clone real people without their permission").
+- Ghi công cuối tập: `Giọng: VieNeu-TTS (Pham Nguyen Ngoc Bao, Apache-2.0)`.
+
+**Piper** — chương trình `piper-tts` 1.9.3 (OHF-Voice/piper1-gpl, **GPL-3.0-or-later**: chỉ chạy công cụ, không phân phối/ sửa mã, âm thanh tạo ra không thuộc phạm vi GPL) · kho giọng https://huggingface.co/rhasspy/piper-voices (`license: mit`).
+Kiểm TỪNG giọng tiếng Việt (MODEL_CARD, trích nguyên văn):
+| Giọng | Dữ liệu (nguyên văn) | Kết luận |
+|---|---|---|
+| `vi_VN-vais1000-medium` | "Dataset · URL: https://ieee-dataport.org/documents/vais-1000-vietnamese-speech-synthesis-corpus · License: https://creativecommons.org/licenses/by/4.0/" · "Finetuned from the U.S. English hifi_tts_92 base model (medium quality; the voice of Cori Samuel, Hi-Fi TTS reader 92)" (Hi-Fi TTS: CC BY 4.0) | **DÙNG** (CC BY 4.0 → ghi công) — giọng nữ |
+| `vi_VN-25hours_single-low` | "Name: InfoRe Technology 1 … License: Unknown" | LOẠI (không rõ giấy phép) |
+| `vi_VN-vivos-x_low` | "URL: https://ailab.hcmus.edu.vn/vivos/ · License: CC BY-NC-SA 4.0" | LOẠI (NC) |
+- Ghi công cuối tập khi có vai dùng Piper: `Giọng nữ: Piper vi_VN-vais1000 (dữ liệu VAIS-1000, CC BY 4.0; nền Hi-Fi TTS, CC BY 4.0)`.

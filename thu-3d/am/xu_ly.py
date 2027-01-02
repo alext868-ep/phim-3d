@@ -176,3 +176,11 @@ def vang_uot(x, khong='phong', sr=SR):
     ks = (khong, sr)
     if ks not in _IR: _IR[ks] = (xung_vang(rt, tre, lc, mat, sr, 3), xung_vang(rt, tre * 1.13, lc, mat, sr, 5))
     hL, hR = _IR[ks]; return chap(x, hL), chap(x, hR)
+
+
+def doi_cao_do(x, ti, sr=SR):
+    """đổi cao độ theo tỉ lệ ti, giữ âm sắc: đọc lại nhanh/chậm (cao độ + formant + độ dài cùng đổi) rồi trả formant về.
+    Độ dài thành len/ti — bộ đọc ngoài đã bù bằng length_scale (giong.toc_ngoai)."""
+    if abs(ti - 1) < 1e-3: return x
+    n = int(len(x) / ti); y = np.interp(np.arange(n) * ti, np.arange(len(x)), x)
+    return doi_formant(y, 1 / ti, sr)
