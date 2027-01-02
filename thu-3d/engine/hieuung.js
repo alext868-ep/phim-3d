@@ -38,6 +38,7 @@ export function phiKiem(k, o) {
 }
 export function vetSang(k, o) { // vệt sáng lam vút qua trời (xa)
   o = { ...o, den: o.den ?? (o.tu ?? 0) + 1.6, tu: o.tu ?? 0 }; // thiếu den thì vệt không hiện
+  o.co ??= Math.max(0.02, Math.min(1.2, V3(o.a).distanceTo(V3(o.b)) * 0.06)); // vệt ngắn (kinh mạch, tơ sáng) → hạt nhỏ theo độ dài; 1,2 m chỉ hợp vệt ngang trời (T54 s11/ s12 cháy trắng cả khung)
   k.capNhat.push(t => {
     if (t < o.tu || t > o.den + 0.6) return; const u = lin(t, o.tu, o.den);
     const A = V3(o.a), B = V3(o.b); const head = A.clone().lerp(B, u);
