@@ -9,6 +9,36 @@
   "preset": "may-xam"
  },
  "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.6,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": false,
+   "bieucam_co": {}
+  },
   "qn": {
    "ma": "lam-phu-quai-nhan",
    "hd": [
@@ -29,9 +59,9 @@
      ],
      "huong": 90,
      "tay": "buong",
-     "t0": 1.6,
+     "t0": 2.5,
      "tu_huong": -90,
-     "xoay": 0.4
+     "xoay": 0.5
     },
     {
      "hd": "di",
@@ -40,11 +70,11 @@
       0
      ],
      "den": [
-      9,
-      0.5
+      7,
+      0.8
      ],
-     "t0": 2.0,
-     "t1": 3.6
+     "t0": 3.0,
+     "t1": 5.4
     }
    ],
    "cam": [
@@ -127,48 +157,13 @@
     ]
    ],
    "bieucam_co": {
-    "angry": 0.3
+    "angry": 0.25
    },
    "bieucam": [
     [
-     0.2,
+     0.1,
      {
-      "angry": 0.9,
-      "aa": 0.8
-     }
-    ]
-   ],
-   "nhin": [
-    [
-     0,
-     "nv:vl"
-    ]
-   ]
-  },
-  "vl": {
-   "ma": "vuong-lam-27t-truc-co",
-   "hd": [
-    {
-     "hd": "dung",
-     "vi": [
-      -4.6,
-      0
-     ],
-     "huong": 90,
-     "tay": "buong"
-    }
-   ],
-   "cam": [
-    [
-     "hat-chau-la",
-     "upperChest",
-     {
-      "pos": [
-       0,
-       0.02,
-       0.1
-      ],
-      "scale": 0.6
+      "angry": 0.9
      }
     ]
    ]
@@ -176,18 +171,51 @@
  },
  "may": [
   {
-   "t": 0,
+   "vi": {
+    "nv": "qn",
+    "bo": "dau",
+    "goc": 24,
+    "xa": 1.05,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "qn",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.06,
+     0
+    ]
+   },
+   "fov": 31,
+   "t": 0
+  },
+  {
    "vi": [
-    -1.5,
-    1.6,
-    5.5
+    -5.7,
+    1.65,
+    1.15
    ],
    "nhin": [
-    1,
+    1.5,
     1.1,
-    0
+    0.1
    ],
-   "fov": 54
+   "fov": 46,
+   "den": {
+    "vi": [
+     -5.6,
+     1.65,
+     1.1
+    ],
+    "nhin": [
+     1.5,
+     1.1,
+     0.1
+    ],
+    "fov": 46
+   },
+   "t": 2.4
   }
  ],
  "thoai": [
@@ -199,5 +227,11 @@
    "nv": "qn"
   }
  ],
- "ma": "s20"
+ "ma": "s20",
+ "hk": {
+  "loc": "brightness(1.04) saturate(1.12) contrast(1.06)"
+ },
+ "hu": [],
+ "cham": null,
+ "cuu_khung": false
 }

@@ -16,6 +16,7 @@
       0
      ],
      "huong": 90,
+     "mo_mat": false,
      "p": null
     }
    ],
@@ -33,19 +34,17 @@
      }
     ]
    ],
-   "bieucam_co": {
-    "blink": 1
-   }
+   "khong_chop": false,
+   "bieucam_co": {}
   }
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "vl",
     "bo": "dau",
-    "goc": -30,
-    "xa": 0.75,
+    "goc": -26,
+    "xa": 1.05,
     "cao": 0
    },
    "nhin": {
@@ -53,11 +52,59 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 28
+   "fov": 31,
+   "t": 0
+  },
+  {
+   "vi": [
+    -8.6,
+    1.9,
+    4.6
+   ],
+   "nhin": [
+    -3.4,
+    0.9,
+    0
+   ],
+   "fov": 46,
+   "den": {
+    "vi": [
+     -8.2,
+     1.8,
+     4.3
+    ],
+    "nhin": [
+     -3.4,
+     0.9,
+     0
+    ],
+    "fov": 46
+   },
+   "t": 3.6
+  },
+  {
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -50,
+    "xa": 1.15,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.06,
+     0
+    ]
+   },
+   "fov": 32,
+   "t": 6.9
   }
  ],
  "thoai": [
@@ -73,5 +120,11 @@
    "text": "Chữ mà dã nhân nói ra trước khi tung quyền."
   }
  ],
- "ma": "s22"
+ "ma": "s22",
+ "hk": {
+  "loc": "brightness(1.0) saturate(0.92)"
+ },
+ "hu": [],
+ "cham": null,
+ "cuu_khung": false
 }

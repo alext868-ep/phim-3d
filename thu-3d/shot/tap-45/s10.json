@@ -8,26 +8,32 @@
  "dienanh": {
   "preset": "may-xam"
  },
- "hu": [
-  {
-   "loai": "hao-quang",
-   "nv": "vl",
-   "tu": -2,
-   "mau": "lam"
-  }
- ],
+ "hu": [],
  "nv": {
   "qn": {
    "ma": "lam-phu-quai-nhan",
    "hd": [
     {
-     "hd": "dung",
+     "hd": "tu-the",
      "vi": [
       1.6,
       0
      ],
      "huong": -90,
-     "tay": "buong"
+     "p": {
+      "handR": [
+       -0.26,
+       0.86,
+       0.06
+      ],
+      "handL": [
+       0.26,
+       0.86,
+       0.06
+      ],
+      "fingR": "fist",
+      "fingL": "fist"
+     }
     }
    ],
    "cam": [
@@ -121,15 +127,20 @@
     ]
    ],
    "bieucam_co": {
-    "angry": 0.3
+    "angry": 0.25
    },
-   "khong_chop": true,
    "bieucam": [
     [
-     0.4,
+     0.3,
      {
-      "surprised": 0.5,
-      "angry": 0.6
+      "surprised": 0.55
+     }
+    ],
+    [
+     0.9,
+     {
+      "surprised": 0,
+      "angry": 0.8
      }
     ]
    ]
@@ -137,13 +148,12 @@
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "qn",
     "bo": "dau",
-    "goc": -20,
-    "xa": 0.7,
-    "cao": 0
+    "goc": 20,
+    "xa": 0.95,
+    "cao": -0.12
    },
    "nhin": {
     "nv": "qn",
@@ -154,7 +164,8 @@
      0
     ]
    },
-   "fov": 26
+   "fov": 30,
+   "t": 0
   }
  ],
  "chu": [
@@ -174,5 +185,10 @@
    "nv": "qn"
   }
  ],
- "ma": "s10"
+ "ma": "s10",
+ "hk": {
+  "loc": "brightness(1.04) saturate(1.12) contrast(1.06)"
+ },
+ "cham": null,
+ "cuu_khung": false
 }

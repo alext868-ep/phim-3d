@@ -14,52 +14,37 @@
    "nv": "qn",
    "tu": 0,
    "mau": [
-    0.4,
-    0.7,
+    0.8,
+    0.92,
     1.0
    ]
   },
   {
-   "loai": "suong-gia",
+   "loai": "tay-bang",
    "nv": "qn",
-   "tu": 0.6
-  },
-  {
-   "loai": "hao-quang",
-   "nv": "qn",
+   "tay": "right",
    "tu": 0.3,
-   "mau": "lam"
+   "lan": 2.6
   },
   {
    "loai": "loe-diem",
    "vi": [
-    0.6,
-    1.3,
-    0.2
+    0.3,
+    1.25,
+    0.15
    ],
-   "tu": 1.0,
+   "tu": 2.9,
    "mau": "trang",
-   "co": 0.3
+   "co": 0.35
   },
   {
    "loai": "loe-diem",
    "vi": [
-    0.6,
-    1.5,
-    0.1
+    0.35,
+    1.05,
+    0.18
    ],
-   "tu": 2.0,
-   "mau": "trang",
-   "co": 0.3
-  },
-  {
-   "loai": "loe-diem",
-   "vi": [
-    0.6,
-    1.1,
-    0.2
-   ],
-   "tu": 3.0,
+   "tu": 3.6,
    "mau": "trang",
    "co": 0.3
   }
@@ -77,11 +62,22 @@
      "huong": -90,
      "p": {
       "handR": [
-       -0.25,
-       1.05,
-       0.35
+       -0.12,
+       1.04,
+       0.38
       ],
-      "fingR": "palm"
+      "fingR": "palm",
+      "handL": [
+       0.22,
+       0.86,
+       0.05
+      ],
+      "fingL": "relax",
+      "head": [
+       0.25,
+       0,
+       0
+      ]
      }
     }
    ],
@@ -176,43 +172,57 @@
     ]
    ],
    "bieucam_co": {
-    "surprised": 0.8,
-    "sad": 0.7
+    "surprised": 0.5,
+    "sad": 0.35
    },
    "khong_chop": true
   }
  },
- "cham": [
-  [
-   0,
-   5,
-   0.6
-  ]
- ],
+ "cham": null,
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "qn",
-    "bo": "tayP",
-    "goc": -40,
-    "xa": 0.9,
-    "cao": 0
+    "bo": "nguc",
+    "goc": 30,
+    "xa": 1.5,
+    "cao": 0.1
    },
    "nhin": {
     "nv": "qn",
-    "bo": "tayP",
+    "bo": "nguc",
     "lech": [
      0,
-     -0.04,
+     -0.05,
      0
     ]
    },
-   "fov": 32
+   "fov": 40,
+   "t": 0
+  },
+  {
+   "vi": {
+    "nv": "qn",
+    "bo": "nguc",
+    "goc": 48,
+    "xa": 1.25,
+    "cao": 0.15
+   },
+   "nhin": {
+    "nv": "qn",
+    "bo": "nguc",
+    "lech": [
+     0,
+     0.0,
+     0
+    ]
+   },
+   "fov": 38,
+   "t": 2.9
   }
  ],
  "hk": {
-  "loc": "brightness(0.85) saturate(0.7)"
+  "loc": "brightness(1.04) saturate(1.12) contrast(1.06)"
  },
  "thoai": [
   {
@@ -221,5 +231,6 @@
    "at": 1.8
   }
  ],
- "ma": "s15"
+ "ma": "s15",
+ "cuu_khung": false
 }

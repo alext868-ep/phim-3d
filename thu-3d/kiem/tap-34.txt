@@ -92,3 +92,78 @@ s64: người đang nói (bt) mất đầu khỏi khung t=6.0
 s64: người đang nói (bt) mất đầu khỏi khung t=7.0
 s64: người đang nói (bt) mất đầu khỏi khung t=7.5
 s64: người đang nói (bt) mất đầu khỏi khung t=8.0
+s01: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s03: đèn quá mạnh ở mặt → đã hạ đèn còn 37%
+s04: đèn quá mạnh ở mặt → đã hạ đèn còn 37%
+s05: đèn quá mạnh ở mặt → đã hạ đèn còn 37%
+s05: đèn quá mạnh ở mặt → đã hạ đèn còn 36%
+s06b: đèn quá mạnh ở mặt → đã hạ đèn còn 37%
+s07: đèn quá mạnh ở mặt → đã hạ đèn còn 37%
+s07: đèn quá mạnh ở mặt → đã hạ đèn còn 32%
+s07: đèn quá mạnh ở mặt → đã hạ đèn còn 34%
+s07: đèn quá mạnh ở mặt → đã hạ đèn còn 33%
+s08: đèn quá mạnh ở mặt → đã hạ đèn còn 37%
+s08: đèn quá mạnh ở mặt → đã hạ đèn còn 36%
+s09: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s10: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s11: đèn quá mạnh ở mặt → đã hạ đèn còn 34%
+s12: đèn quá mạnh ở mặt → đã hạ đèn còn 22%
+s12: đèn quá mạnh ở mặt → đã hạ đèn còn 18%
+s13: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s14: đèn quá mạnh ở mặt → đã hạ đèn còn 36%
+s14: đèn quá mạnh ở mặt → đã hạ đèn còn 37%
+s15: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s17: đèn quá mạnh ở mặt → đã hạ đèn còn 36%
+s17: đèn quá mạnh ở mặt → đã hạ đèn còn 35%
+s16: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s16: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
+s16: đèn quá mạnh ở mặt → đã hạ đèn còn 35%
+s16: đèn quá mạnh ở mặt → đã hạ đèn còn 36%
+s16: đèn quá mạnh ở mặt → đã hạ đèn còn 37%
+s18: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
+s18: đèn quá mạnh ở mặt → đã hạ đèn còn 37%
+s18: người đang nói (th) mất đầu khỏi khung t=11.5
+s18: người đang nói (th) mất đầu khỏi khung t=12.0
+s18: người đang nói (th) mất đầu khỏi khung t=12.5
+s18: người đang nói (th) mất đầu khỏi khung t=13.0
+s18: người đang nói (th) mất đầu khỏi khung t=13.5
+s18: người đang nói (th) mất đầu khỏi khung t=14.0
+s18: người đang nói (th) mất đầu khỏi khung t=14.5
+s19: đèn quá mạnh ở mặt → đã hạ đèn còn 36%
+s19: đèn quá mạnh ở mặt → đã hạ đèn còn 35%
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 37%
+s21: đèn quá mạnh ở mặt → đã hạ đèn còn 37%
+s21: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s22: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
+s22: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s23: lln lọt vào đồ vật → đẩy ra 0.26m
+s23: đèn quá mạnh ở mặt → đã hạ đèn còn 36%
+s23: đèn quá mạnh ở mặt → đã hạ đèn còn 35%
+s24: lln lọt vào đồ vật → đẩy ra 0.16m
+s24: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s25: lln lọt vào đồ vật → đẩy ra 0.16m
+s25: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s26: lln lọt vào đồ vật → đẩy ra 0.16m
+s26: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s26: đèn quá mạnh ở mặt → đã hạ đèn còn 40%
+s27: lln lọt vào đồ vật → đẩy ra 0.16m
+s27: tay s1 che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s27: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
+s28: lln lọt vào đồ vật → đẩy ra 0.16m
+s28: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
+s29: lln lọt vào đồ vật → đẩy ra 0.16m
+s29: đèn quá mạnh ở mặt → đã hạ đèn còn 37%
+s30: lln lọt vào đồ vật → đẩy ra 0.16m
+s30: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s31: lln lọt vào đồ vật → đẩy ra 0.16m
+s31: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
+s31: đèn quá mạnh ở mặt → đã hạ đèn còn 37%
+s31: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s32: lln lọt vào đồ vật → đẩy ra 0.16m
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s33: lln lọt vào đồ vật → đẩy ra 0.16m
+s33: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s33: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
+s34: lln lọt vào đồ vật → đẩy ra 0.16m
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 38%

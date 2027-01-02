@@ -35,7 +35,9 @@
       "scale": 0.6
      }
     ]
-   ]
+   ],
+   "khong_chop": false,
+   "bieucam_co": {}
   },
   "qn": {
    "ma": "lam-phu-quai-nhan",
@@ -43,8 +45,8 @@
     {
      "hd": "dung",
      "vi": [
-      -3.2,
-      1.4
+      -3.4,
+      1.2
      ],
      "huong": -130,
      "tay": "buong"
@@ -130,24 +132,37 @@
     ]
    ],
    "bieucam_co": {
-    "angry": 0.3
+    "angry": 0.25
    }
   }
  },
  "may": [
   {
-   "t": 0,
    "vi": [
-    2,
-    1.6,
-    6
+    0.2,
+    1.1,
+    4.6
    ],
    "nhin": [
-    -10,
-    7,
-    -12
+    -6.5,
+    4.0,
+    -7
    ],
-   "fov": 56
+   "fov": 54,
+   "den": {
+    "vi": [
+     -0.1,
+     1.05,
+     4.3
+    ],
+    "nhin": [
+     -6.5,
+     4.0,
+     -7
+    ],
+    "fov": 54
+   },
+   "t": 0
   }
  ],
  "chu": [
@@ -158,5 +173,11 @@
    "den": 3.6
   }
  ],
- "ma": "s31"
+ "ma": "s31",
+ "hk": {
+  "loc": "brightness(1.0) saturate(1.1) contrast(1.05)"
+ },
+ "hu": [],
+ "cham": null,
+ "cuu_khung": false
 }

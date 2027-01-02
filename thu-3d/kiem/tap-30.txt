@@ -66,3 +66,5 @@ s47: vl chìm 0.04m → bù
 s49: vl chìm 0.04m → bù
 s50: khung trống (không thấy nhân vật nào) t=0.0
 s50: khung trống (không thấy nhân vật nào) t=0.5
+s07: lvc chìm 0.60m → bù; lpn chìm 0.60m → bù
+s08: lpn chìm 0.60m → bù; lvc chìm 0.60m → bù

@@ -25,7 +25,7 @@
   }
  ],
  "hk": {
-  "loc": "brightness(0)"
+  "loc": "brightness(1.04) saturate(1.12) contrast(1.06)"
  },
  "chu": [
   {
@@ -52,5 +52,7 @@
   ],
   "nhac": "im"
  },
- "ma": "s02"
+ "ma": "s02",
+ "hu": [],
+ "cham": null
 }

@@ -3,7 +3,6 @@
  "boicanh": "trung-tam",
  "gio": "dem",
  "bc": {
-  "cot8": -3,
   "quan_troi": -9
  },
  "nv": {
@@ -16,7 +15,7 @@
       -20.5,
       -10.5
      ],
-     "huong": 110,
+     "huong": 108,
      "tay": "buong"
     }
    ],
@@ -100,15 +99,16 @@
     ]
    ],
    "bieucam_co": {
-    "angry": 0.3
+    "angry": 0.25
    },
    "khong_chop": true,
    "bieucam": [
     [
-     0.3,
+     0.25,
      {
-      "surprised": 1,
-      "angry": 0.6
+      "surprised": 0.8,
+      "tro-mat": 0.3,
+      "sad": 0.2
      }
     ]
    ],
@@ -116,9 +116,9 @@
     [
      0,
      [
-      16,
-      30,
-      -20
+      -12,
+      7,
+      -12
      ]
     ]
    ]
@@ -126,12 +126,11 @@
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "qn",
     "bo": "dau",
-    "goc": -30,
-    "xa": 0.75,
+    "goc": -24,
+    "xa": 1.05,
     "cao": 0
    },
    "nhin": {
@@ -139,22 +138,17 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 26
+   "fov": 32,
+   "t": 0
   }
  ],
  "hk": {
-  "loc": "brightness(0.75) saturate(0.6)",
-  "va": [
-   [
-    0.3,
-    0.15
-   ]
-  ],
-  "fade_ra": 0.5
+  "fade_ra": 0.5,
+  "loc": "brightness(1.35) saturate(0.8)"
  },
  "chu": [
   {
@@ -164,5 +158,8 @@
    "den": 3.0
   }
  ],
- "ma": "s58"
+ "ma": "s58",
+ "hu": [],
+ "cham": null,
+ "cuu_khung": false
 }

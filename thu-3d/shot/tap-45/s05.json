@@ -9,6 +9,36 @@
   "preset": "may-xam"
  },
  "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": false,
+   "bieucam_co": {}
+  },
   "qn": {
    "ma": "lam-phu-quai-nhan",
    "hd": [
@@ -124,48 +154,14 @@
     ]
    ],
    "bieucam_co": {
-    "angry": 0.3
+    "angry": 0.25
    },
    "bieucam": [
     [
-     0.4,
+     0.3,
      {
-      "happy": 0.7,
-      "angry": 0.4
-     }
-    ]
-   ],
-   "nhin": [
-    [
-     0,
-     "nv:vl"
-    ]
-   ]
-  },
-  "vl": {
-   "ma": "vuong-lam-27t-truc-co",
-   "hd": [
-    {
-     "hd": "dung",
-     "vi": [
-      -1.6,
-      0
-     ],
-     "huong": 90,
-     "tay": "buong"
-    }
-   ],
-   "cam": [
-    [
-     "hat-chau-la",
-     "upperChest",
-     {
-      "pos": [
-       0,
-       0.02,
-       0.1
-      ],
-      "scale": 0.6
+      "angry": 0.35,
+      "cuoi-khay": 0.8
      }
     ]
    ]
@@ -173,24 +169,51 @@
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "qn",
-    "bo": "nguc",
-    "goc": -30,
-    "xa": 1.6,
+    "bo": "dau",
+    "goc": 26,
+    "xa": 1.1,
     "cao": 0
    },
    "nhin": {
     "nv": "qn",
-    "bo": "nguc",
+    "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 34
+   "fov": 31,
+   "t": 0
+  },
+  {
+   "vi": [
+    -2.7,
+    1.72,
+    0.95
+   ],
+   "nhin": [
+    1.5,
+    1.3,
+    -0.1
+   ],
+   "fov": 38,
+   "den": {
+    "vi": [
+     -2.6,
+     1.7,
+     0.9
+    ],
+    "nhin": [
+     1.5,
+     1.3,
+     -0.1
+    ],
+    "fov": 38
+   },
+   "t": 2.2
   }
  ],
  "thoai": [
@@ -202,5 +225,11 @@
    "nv": "qn"
   }
  ],
- "ma": "s05"
+ "ma": "s05",
+ "hk": {
+  "loc": "brightness(1.04) saturate(1.12) contrast(1.06)"
+ },
+ "hu": [],
+ "cham": null,
+ "cuu_khung": false
 }

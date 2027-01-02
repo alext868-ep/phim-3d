@@ -3,8 +3,7 @@
  "boicanh": "trung-tam",
  "gio": "dem",
  "bc": {
-  "cot8": -3,
-  "quan_troi": -0.2
+  "quan_troi": 1.4
  },
  "hu": [
   {
@@ -19,17 +18,58 @@
   }
  ],
  "nv": {
+  "tuong": {
+   "ma": "thanh-nien-ao-hoa",
+   "da": [
+    0.6,
+    0.59,
+    0.55
+   ],
+   "gan": "tuong",
+   "co": 24,
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": {
+      "handL": [
+       0.42,
+       1.1,
+       0.26
+      ],
+      "fingL": "cam",
+      "handR": [
+       -0.24,
+       0.86,
+       0.06
+      ],
+      "fingR": "relax",
+      "head": [
+       0.12,
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  },
   "vl": {
    "ma": "vuong-lam-27t-truc-co",
    "hd": [
     {
      "hd": "toa-thien",
      "vi": [
-      -5.5,
-      -13.5
+      -8.9,
+      -14.62
      ],
-     "huong": 90,
-     "cao": 17.5
+     "huong": -90,
+     "cao": 15.66,
+     "mo_mat": true,
+     "p": null
     }
    ],
    "cam": [
@@ -45,40 +85,71 @@
       "scale": 0.6
      }
     ]
+   ],
+   "khong_chop": false,
+   "bieucam_co": {},
+   "bieucam": [
+    [
+     0.5,
+     {
+      "surprised": 0.5
+     }
+    ]
    ]
   }
  },
- "cham": [
-  [
-   0.6,
-   3.0,
-   0.5
-  ]
- ],
+ "cham": null,
  "may": [
   {
-   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.15,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.06,
+     0
+    ]
+   },
+   "fov": 31,
+   "t": 0
+  },
+  {
    "vi": [
-    -30,
-    6,
-    4
+    -26,
+    7,
+    2
    ],
    "nhin": [
-    10,
-    30,
-    -16
+    8,
+    27,
+    -18
    ],
-   "fov": 62
+   "fov": 60,
+   "den": {
+    "vi": [
+     -25,
+     7,
+     1
+    ],
+    "nhin": [
+     8,
+     27,
+     -18
+    ],
+    "fov": 60
+   },
+   "t": 1.6
   }
  ],
  "hk": {
-  "loc": "brightness(0.7) saturate(0.6)",
-  "va": [
-   [
-    0.6,
-    0.1
-   ]
-  ]
+  "loc": "brightness(1.1) saturate(0.75)"
  },
  "am": {
   "sfx": [
@@ -95,5 +166,6 @@
    ]
   ]
  },
- "ma": "s54"
+ "ma": "s54",
+ "cuu_khung": false
 }

@@ -13,13 +13,26 @@
    "ma": "vuong-lam-27t-truc-co",
    "hd": [
     {
-     "hd": "dung",
+     "hd": "tu-the",
      "vi": [
       -1.6,
       0
      ],
      "huong": 90,
-     "tay": "buong"
+     "p": {
+      "handR": [
+       -0.24,
+       0.84,
+       0.05
+      ],
+      "handL": [
+       0.24,
+       0.84,
+       0.05
+      ],
+      "fingR": "relax",
+      "fingL": "relax"
+     }
     }
    ],
    "cam": [
@@ -36,25 +49,152 @@
      }
     ]
    ],
-   "bieucam_co": {
-    "angry": 0.3
-   },
-   "nhin": [
+   "khong_chop": false,
+   "bieucam_co": {},
+   "bieucam": [
     [
      0,
-     "nv:qn"
+     {
+      "nhiu-may": 0.6
+     }
+    ],
+    [
+     10.5,
+     {
+      "nhiu-may": 0.2,
+      "mim-cuoi-nhe": 0.6
+     }
     ]
    ]
+  },
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.6,
+      0
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.24,
+       0.84,
+       0.05
+      ],
+      "handL": [
+       0.24,
+       0.84,
+       0.05
+      ],
+      "fingR": "relax",
+      "fingL": "relax"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.0,
+       0.05,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.25
+   }
   }
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "vl",
     "bo": "dau",
-    "goc": -30,
-    "xa": 0.75,
+    "goc": -26,
+    "xa": 1.05,
     "cao": 0
    },
    "nhin": {
@@ -62,11 +202,79 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 28
+   "fov": 31,
+   "t": 0
+  },
+  {
+   "vi": {
+    "nv": "qn",
+    "bo": "nguc",
+    "goc": 18,
+    "xa": 1.35,
+    "cao": 0.12
+   },
+   "nhin": {
+    "nv": "qn",
+    "bo": "nguc",
+    "lech": [
+     0,
+     0.08,
+     0
+    ]
+   },
+   "fov": 36,
+   "t": 3.4
+  },
+  {
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -48,
+    "xa": 1.15,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.06,
+     0
+    ]
+   },
+   "fov": 32,
+   "t": 6.8
+  },
+  {
+   "vi": [
+    -2.75,
+    1.7,
+    0.95
+   ],
+   "nhin": [
+    1.5,
+    1.25,
+    -0.1
+   ],
+   "fov": 42,
+   "den": {
+    "vi": [
+     -2.6,
+     1.68,
+     0.9
+    ],
+    "nhin": [
+     1.5,
+     1.25,
+     -0.1
+    ],
+    "fov": 42
+   },
+   "t": 10.4
   }
  ],
  "thoai": [
@@ -82,5 +290,11 @@
    "text": "Từ lần ấy, Vương Lâm đã rất tò mò về chín lá bùa."
   }
  ],
- "ma": "s08"
+ "ma": "s08",
+ "hk": {
+  "loc": "brightness(1.04) saturate(1.12) contrast(1.06)"
+ },
+ "hu": [],
+ "cham": null,
+ "cuu_khung": false
 }
