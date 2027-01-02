@@ -48,3 +48,8 @@ Kiến trúc lượt 3–9 (王府, sư tử đá, lan can, chợ, phế tích);
 - **Mẫu âm 14:00Z (giọng mới VieNeu):** stereo −20 dB, −14.3 LUFS. Máy chủ không nghe được — **cần chủ dự án/ Mac nghe** để xác nhận 5 vai khác giọng.
 
 **Cho tập kế tiếp (T53):** render shot mới bằng engine hiện tại (đã có K5, K11, khối mặt/ áo) — đó mới là lần đầu đo được các mục này; giữ K8 (tiền cảnh ≤ 1/4 khung) làm kiểm bắt buộc trong `kiem/`.
+
+## phim-my-thuat — XOÁ PHÔNG QUÁ ĐÀ (chủ dự án: "xoá phông quá đà, xem khá là khó chịu") — ĐÃ SỬA 03/01 cho tập kế
+- Nguyên nhân: mặc định DOF theo cỡ cảnh quá mạnh (cận 1,0, đặc tả 1,3, qua vai 0,9, cả trung cảnh 0,5/ hai người 0,35); DOF tự bật cho mọi khung hẹp < 1,6 m (mức 0,7); nhoè tối đa 14 px cả tiền cảnh lẫn trời → hậu cảnh thành mảng màu, tiền cảnh mờ che mặt.
+- Đã sửa (mayquay.js + dienanh.js): cận 0,35, đặc tả 0,5, qua vai 0,3, qua-vai-điểm 0,2; **trung/ toàn/ hai người/ theo lưng/ xoay vòng = 0**; DOF tự động chỉ khi khung < 0,9 m (mức 0,3); trần chung 0,45 (shot ghi cao hơn cũng bị chặn, `"dienanh": {"dof_max"}` để đổi); nhoè tối đa 8 px; tiền cảnh chỉ mờ một nửa.
+- Ảnh trước/ sau: `xuat/anh-thu/dof-giam-T36-T52.jpg` (trái cũ, phải mới: bụi cây sau lưng nhận ra hình, mặt vẫn tách nền).

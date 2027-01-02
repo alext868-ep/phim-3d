@@ -14,18 +14,18 @@ export const ongSangFov = mm => 2 * Math.atan(10.125 / mm) * 180 / Math.PI; // k
 const EM = { sm: x => sm(x), lin: x => clamp(x), vao: x => { x = clamp(x); return x * x * x; }, ra: x => { x = clamp(x); return 1 - Math.pow(1 - x, 3); }, mem: x => { x = clamp(x); return x * x * x * (x * (6 * x - 15) + 10); } };
 const CO = { toan: [2.3, 'hong', 0.05], 'toan-than': [2.3, 'hong', 0.05], trung: [1.15, 'nguc', 0.12], can: [0.62, 'dau', 0.0], 'dac-ta': [0.32, 'dau', -0.02] }; // [cao khung (m), bộ phận nhìn, nâng điểm nhìn]
 const MAC = { // mặc định theo kiểu
-  'qua-vai-diem': { ong: 35, co: 'trung', dof: 0.6 },
+  'qua-vai-diem': { ong: 35, co: 'trung', dof: 0.2 },
   'toan-canh': { ong: 24, co: 'toan', goc: 35, xa: 14, cao: 4.5, khung: 'giua', y: -0.18 },
   'toan-than': { ong: 35, co: 'toan', goc: 30, cao: 0.2 },
-  trung: { ong: 50, co: 'trung', goc: 30, cao: 0.0, dof: 0.5 },
-  can: { ong: 85, co: 'can', goc: 28, cao: -0.03, dof: 1.0 },
-  'dac-ta': { ong: 135, co: 'dac-ta', goc: 20, cao: 0.0, dof: 1.3 },
-  ots: { ong: 60, co: 'trung', dof: 0.9 },
-  'hai-nguoi': { ong: 35, co: 'toan', dof: 0.35 },
+  trung: { ong: 50, co: 'trung', goc: 30, cao: 0.0, dof: 0 },
+  can: { ong: 85, co: 'can', goc: 28, cao: -0.03, dof: 0.35 },
+  'dac-ta': { ong: 135, co: 'dac-ta', goc: 20, cao: 0.0, dof: 0.5 },
+  ots: { ong: 60, co: 'trung', dof: 0.3 },
+  'hai-nguoi': { ong: 35, co: 'toan', dof: 0 },
   'goc-thap': { ong: 28, co: 'trung', goc: 22, xa: 2.6, cao: null },
   'goc-cao': { ong: 35, co: 'trung', goc: 20, xa: 3.0, cao: 3.2 },
-  'theo-lung': { ong: 35, co: 'trung', goc: 165, xa: 2.6, cao: 0.15, dof: 0.3 },
-  'quay-vong': { ong: 35, co: 'toan', goc: 0, xa: 4.5, cao: 0.4, dof: 0.2 },
+  'theo-lung': { ong: 35, co: 'trung', goc: 165, xa: 2.6, cao: 0.15, dof: 0 },
+  'quay-vong': { ong: 35, co: 'toan', goc: 0, xa: 4.5, cao: 0.4, dof: 0 },
 };
 const heading = nv => nv.root.rotation.y;
 const truoc = h => V(Math.sin(h), 0, Math.cos(h));
@@ -94,7 +94,7 @@ function khungTuDong(cam, c, ctx) {
   const dx = xs - g.q.x, dy = muc - g.q.y;
   if (Math.abs(dx) > 0.02) cam.rotateOnWorldAxis(V(0, 1, 0), Math.atan(dx * ht) * 0.9);
   if (Math.abs(dy) > 0.02) cam.rotateX(-Math.atan(dy * vt) * 0.9);
-  if (!cam.userData.dof && caoKhung < 1.6) cam.userData.dof = { tieu: g.d, mo: caoKhung < 0.9 ? 0.7 : 0.35 };
+  if (!cam.userData.dof && caoKhung < 0.9) cam.userData.dof = { tieu: g.d, mo: 0.3 }; // 03/01 chủ dự án 'xoá phông quá đà': chỉ cận (khung < 0,9 m), nhẹ
   cam.userData.chuThe = cam.userData.chuThe || g.id;
 }
 function dauKhung(x) { return x === 'trai' ? -0.33 : x === 'phai' ? 0.33 : x === 'giua' ? 0 : x; }

@@ -121,10 +121,10 @@ void main(){
   float Lc = dot(c, vec3(.2126,.7152,.0722)); float daMask = troi ? 0. : smoothstep(.015, .07, c.r - c.b) * smoothstep(-.01, .03, c.g - c.b) * (1. - smoothstep(1.0, 1.12, c.g / max(c.r, 1e-4))) * smoothstep(.02, .1, Lc) * (1. - smoothstep(nenTu * 1.3, nenTu * 2.6 + 2., d)) * daGiu;
   // bokeh theo độ sâu (gom mẫu đĩa vàng, trọng số theo CoC từng mẫu để chủ thể không lem ra nền)
   if (dofBat > .5) {
-    float coc = clamp(abs(d - dofTieu)/max(d, .1) * dofMo * 18., 0., 14.); if (troi) coc = 14.*min(dofMo, 1.2);
+    float coc = clamp(abs(d - dofTieu)/max(d, .1) * dofMo * 18., 0., 8.) * (d < dofTieu ? .5 : 1.); if (troi) coc = 8.*min(dofMo, 1.); /* 03/01 'xoá phông quá đà': nhoè tối đa 8 px (trước 14), tiền cảnh mờ một nửa — hậu cảnh vẫn nhận ra */
     if (coc > .6) { vec3 s = c; float ws = 1.; float ga = 2.39996; vec2 px = 1./res;
       for (int i=1;i<40;i++){ float fi = float(i); float rr = sqrt(fi/40.)*coc; vec2 o = vec2(cos(fi*ga), sin(fi*ga))*rr*px; vec2 u2 = uv + o;
-        float z2 = texture2D(tSau, u2).r; float d2 = sauTuyen(z2); float c2 = clamp(abs(d2 - dofTieu)/max(d2,.1)*dofMo*18., 0., 14.); if (z2 > .9999) c2 = 14.;
+        float z2 = texture2D(tSau, u2).r; float d2 = sauTuyen(z2); float c2 = clamp(abs(d2 - dofTieu)/max(d2,.1)*dofMo*18., 0., 8.); if (z2 > .9999) c2 = 8.;
         float w = smoothstep(rr - 1., rr + .5, c2); vec3 m = texture2D(tMau, u2).rgb; float L = dot(m, vec3(.3,.6,.1)); w *= 1. + smoothstep(1., 3., L)*2.; s += m*w; ws += w; }
       c = s/ws; }
   }
@@ -297,7 +297,7 @@ export class DienAnh {
         this.keyNv.intensity = kn * (dd * dd + 1.96) * 1.1; } }
     const u = this.mCham.uniforms; u.khung.value = frame; u.invProj.value.copy(cam.projectionMatrixInverse); u.invView.value.copy(cam.matrixWorld); u.mayT.value = t; u.near.value = cam.near; u.far.value = cam.far;
     u.nenTu.value = o.xaMay ?? 6;
-    const dof = o.dof; if (dof && dof.mo > 0) { u.dofBat.value = 1; u.dofTieu.value = dof.tieu; u.dofMo.value = dof.mo; } else u.dofBat.value = 0;
+    const dof = o.dof; if (dof && dof.mo > 0) { u.dofBat.value = 1; u.dofTieu.value = dof.tieu; u.dofMo.value = Math.min(dof.mo, this.p.dof_max ?? 0.45); } /* trần chung: shot ghi dof cao cũng chỉ tới 0,45 ("dienanh": {"dof_max"}) */ else u.dofBat.value = 0;
   }
 
   // chuẩn hoá vật liệu ShaderMaterial tự viết (trời, hạt, vệt): trước đây ghi thẳng giá trị màn hình sRGB → nay dựng HDR tuyến tính nên đổi về tuyến tính
