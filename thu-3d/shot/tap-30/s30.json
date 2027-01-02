@@ -80,7 +80,7 @@
       -3
      ],
      "huong": 80,
-     "tay": "sau",
+     "tay": "khoanh",
      "cao": 9.6
     }
    ],
@@ -98,7 +98,7 @@
       -4
      ],
      "huong": 80,
-     "tay": "sau",
+     "tay": "buong",
      "cao": 9.4
     }
    ]
@@ -113,7 +113,7 @@
       -2.6
      ],
      "huong": 80,
-     "tay": "sau",
+     "tay": "mot-tay-sau",
      "cao": 9.4
     }
    ]
@@ -128,7 +128,7 @@
       -4.8
      ],
      "huong": 80,
-     "tay": "sau",
+     "tay": "buong",
      "cao": 9.2
     }
    ]

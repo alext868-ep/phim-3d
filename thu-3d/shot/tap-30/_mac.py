@@ -30,3 +30,20 @@ def mac(S):
     for h in s['s41']['hu']: h['co'] = 2.0
     for ma in ('s32', 's33a', 's41'):
         for h in s[ma]['hu']: h['mau'] = 'lam2'
+    # v3 vòng 2 (02/01/2027): hàng trưởng lão mỗi người một dáng, một cỡ; cận mặt không bị tóc che; quỳ sẵn từ khung đầu
+    TAYS = ['sau', 'buong', 'khoanh', 'mot-tay-sau', 'buong', 'sau', 'chap', 'mot-tay-sau', 'khoanh', 'buong']; MAS = ['cam-bao-lao', 'ao-anh-lao-gia', 'cam-bao-lao', 'lao-gia-dan-vo-phong', 'cam-bao-lao']
+    for ma in ('s11', 's12'):
+        for i, (k, d) in enumerate((k, d) for k, d in s[ma]['nv'].items() if k.startswith('tc')):
+            d['ma'] = MAS[i % 5]; d['co'] = [1, 0.96, 1.03, 0.98, 1.05][i * 3 % 5]
+            for h in d['hd']:
+                if h['hd'] == 'dung': h['tay'] = TAYS[i % 10]; h['vi'] = [h['vi'][0] + [0, -0.5, 0.25, -0.3][i % 4], h['vi'][1]]
+    for ma in ('s15', 's16', 's30'):
+        for (k, d), y in zip(s[ma]['nv'].items(), ['sau', 'khoanh', 'buong', 'mot-tay-sau', 'buong', 'sau', 'khoanh']):
+            for h in d['hd']:
+                if h['hd'] == 'dung': h['tay'] = y
+    for d in s['s07']['nv'].values(): d['hd'][0]['t0'] = -3
+    s['s18']['nv']['vt']['nhin'] = [[0, [0, 1.2, -1.2]], [2.2, [-3, 6, -1.2]], [2.9, [0, 0.9, -1.2]]]; v, n = theo('vt', 24, 1.05, 0, -0.05); may('s18', (0, v, n, 31))
+    s['s20']['nv']['dh']['nhin'] = [[0, [0, 8, -2]]]; s['s20']['nv']['dh']['hd'] = s['s20']['nv']['dh']['hd'][:1]; v, n = theo('dh', 24, 1.1, 0, -0.05); may('s20', (0, v, n, 31))
+    s['s21']['nv']['chu']['nhin'] = [[0, [1, 5, 1]], [1.6, [1, 0.9, 1.4]]]; v, n = theo('chu', -24, 1.05, 0, -0.05); may('s21', (0, v, n, 31))
+    s['s13']['nv']['lvc']['nhin'] = [[0, [2, 8.5, -2]]]; v, n = theo('lvc', 24, 1.05, 0, -0.05); may('s13', (0, v, n, 31))
+    s['s42']['nv']['vl']['nhin'] = [[0, [-8, 3.5, 1.5]]]

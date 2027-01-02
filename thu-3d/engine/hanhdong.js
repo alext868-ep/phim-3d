@@ -9,7 +9,7 @@ const unitK = nv => nv.s * nv.root.scale.x; // đổi đơn vị Seed-san -> mé
 // tư thế tay dựng sẵn (toạ độ hệ nhân vật)
 const TAY = {
   buong: () => ({ handL: V(0.2, 0.82, 0.02), handR: V(-0.2, 0.82, 0.02), elbowL: V(0.5, 0, -0.5), elbowR: V(-0.5, 0, -0.5) }),
-  sau: () => ({ handL: V(0.04, 0.86, -0.16), handR: V(-0.04, 0.88, -0.17), elbowL: V(0.6, 0, -0.3), elbowR: V(-0.6, 0, -0.3), fingL: 'om', fingR: 'om' }),
+  sau: () => ({ handL: V(0.04, 0.86, -0.16), handR: V(-0.04, 0.88, -0.17), elbowL: V(0.3, -0.35, -1), elbowR: V(-0.3, -0.35, -1), fingL: 'om', fingR: 'om' }),
   khoanh: () => ({ handL: V(-0.1, 1.05, 0.2), handR: V(0.11, 1.07, 0.18), elbowL: V(0.6, -0.5, 0.3), elbowR: V(-0.6, -0.5, 0.3), fingL: 'om', fingR: 'om' }),
   'om-sach': () => ({ handL: V(0.07, 1.04, 0.16), handR: V(-0.07, 1.02, 0.16), elbowL: V(0.6, -0.5, 0), elbowR: V(-0.6, -0.5, 0), fingL: 'om', fingR: 'om', wristL: [0, 0, 0.6], wristR: [0, 0, 0.6] }),
   chap: () => ({ handL: V(0.02, 1.04, 0.2), handR: V(-0.02, 1.05, 0.2), elbowL: V(0.6, -0.4, 0), elbowR: V(-0.6, -0.4, 0), fingL: 'om', fingR: 'fist', wristL: [0, 0, 1.0], wristR: [0, 0, 1.0] }),
@@ -183,7 +183,7 @@ export const HD = {
     const [t0, ...p0] = pts[i], [t1, ...p1] = pts[i + 1]; const x = clamp((u - t0) / (t1 - t0));
     const pos = V3(p0).lerp(V3(p1), x); const dir = V3(p1).sub(V3(p0)); const p = coBan(a);
     p.pos = pos; p.heading = Math.atan2(dir.x, dir.z) + deg(a.lech ?? 60);
-    p.footL = V(0.13, F, 0.12); p.footR = V(-0.12, F, -0.14); p.drop = 0.06; p.handL = V(0.2, 0.9, -0.12); p.handR = V(-0.05, 1.12, 0.2); p.fingR = 'sword'; p.elbowR = V(-0.6, -0.5, 0);
+    p.footL = V(0.13, F, 0.12); p.footR = V(-0.12, F, -0.14); p.drop = 0.06; p.handL = V(0.15, 0.84, -0.12); p.elbowL = V(0.3, -0.35, -1); p.handR = V(-0.07, 1.0, 0.27); p.fingR = 'sword'; p.elbowR = V(-0.5, -0.8, 0);
     p.wind = V(-dir.x, 0.2, -dir.z).normalize().multiplyScalar(2.2); if (dir.lengthSq() < 1e-6) p.wind = V(0, 0.1, 0);
     for (const [key, v] of Object.entries(a.p || {})) p[key] = (Array.isArray(v) && /^(hand|foot|elbow|knee)/.test(key)) ? V(...v) : v; // a.p: đè tay/đầu khi đang bay
     return p;
