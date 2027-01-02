@@ -44,3 +44,43 @@ s57: người đang nói (lln) mất đầu khỏi khung t=14.5
 s57: người đang nói (lln) mất đầu khỏi khung t=15.0
 s57: người đang nói (lln) mất đầu khỏi khung t=15.5
 s60: tay vts che mặt t=1.6 → engine hạ tay (sửa shot cho gọn)
+s08: tay lt che mặt t=4.1 → engine hạ tay (sửa shot cho gọn)
+s08: tay ds che mặt t=4.1 → engine hạ tay (sửa shot cho gọn)
+s09: máy mốc 0 bị vật chắn → tiến qua  (k0, t=1.2)
+s10: tay lt che mặt t=4.1 → engine hạ tay (sửa shot cho gọn)
+s10: tay ds che mặt t=4.1 → engine hạ tay (sửa shot cho gọn)
+s20: khung trống (không thấy nhân vật nào) t=1.5
+s27: máy mốc 0 cắt đầu → ngóc máy (ds, t=5.3)
+s31: máy mốc 1 bị vật chắn → tiến qua  (vl, t=4.1)
+s34: tay lt che mặt t=4.1 → engine hạ tay (sửa shot cho gọn)
+s40: người đang nói (vl) mất đầu khỏi khung t=3.0
+s40: người đang nói (vl) mất đầu khỏi khung t=3.5
+s40: người đang nói (vl) mất đầu khỏi khung t=4.0
+s40: người đang nói (vl) mất đầu khỏi khung t=4.5
+s45: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s45: đèn quá mạnh ở mặt → đã hạ đèn còn 43%
+s46: đèn quá mạnh ở mặt → đã hạ đèn còn 45%
+s46: đèn quá mạnh ở mặt → đã hạ đèn còn 44%
+s47: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s49: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s48: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s48: người đang nói (lt) mất đầu khỏi khung t=11.5
+s48: người đang nói (lt) mất đầu khỏi khung t=12.0
+s48: người đang nói (lt) mất đầu khỏi khung t=12.5
+s48: người đang nói (lt) mất đầu khỏi khung t=13.0
+s48: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s48: người đang nói (lt) mất đầu khỏi khung t=13.5
+s48: người đang nói (lt) mất đầu khỏi khung t=14.0
+s48: người đang nói (lt) mất đầu khỏi khung t=14.5
+s48: người đang nói (lt) mất đầu khỏi khung t=15.0
+s48: người đang nói (lt) mất đầu khỏi khung t=15.5
+s50: đèn quá mạnh ở mặt → đã hạ đèn còn 23%
+s50: đèn quá mạnh ở mặt → đã hạ đèn còn 22%
+s50: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s50: người đang nói (lt) mất đầu khỏi khung t=11.5
+s50: người đang nói (lt) mất đầu khỏi khung t=12.0
+s50: người đang nói (lt) mất đầu khỏi khung t=12.5
+s50: người đang nói (lt) mất đầu khỏi khung t=13.0
+s50: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s51: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s53: đèn quá mạnh ở mặt → đã hạ đèn còn 24%

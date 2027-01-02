@@ -134,7 +134,7 @@ def mac(S):
     nv('s38', vl=VL(D_(B0, 90))); cat('s38', (0, canh([-26.2, 2.3, 1.7], [-4, -4.2, -2], 56, [-28.5, 8.5, 3.2])))
     nv('s39', vl=VL(D_(B0, 90), bieucam_co=dict(surprised=0.2, sad=0.1))); cat('s39', (0, mat(-25, 1.05, 30)), (3.2, canh([-25.4, 1.9, -1.1], [-12, -5.0, 1.5], 50, [-25.1, 1.9, -0.95])))
     nv('s40', vl=VL(D_(B0, 90))); s['s40']['bc'] = dict(HO, khi=[[0, 9, 0.9]]); cat('s40', (0, canh([-21.8, 1.2, 1.2], [-10, -6, -1], 50, [-21.0, 0.2, 1.0])))
-    nv('s41', vl=VL(tt(B0, 90, spine=[0.22, 0, 0], head=[0.1, 0, 0], handR=[-0.2, 0.86, 0.06], handL=[0.2, 0.86, 0.06]), bieucam=[[0, {}], [1.5, dict(surprised=0.55)]])); hu('s41', *CD(-22.75, 1.52, 0.2, 2, den=1.4), *CD(-22.75, 1.52, 0.2, 3, tu=1.4), loe([-22.75, 1.56, 0.2], 1.3, 'do', 0.6)); cat('s41', (0, canh([-21.8, 1.45, 1.35], [-23.1, 1.42, 0.1], 42, [-21.95, 1.45, 1.25])), (3.1, mat(-24, 1.1, 31)))
+    nv('s41', vl=VL(tt(B0, 90, spine=[0.22, 0, 0], head=[0.1, 0, 0], handR=[-0.2, 0.86, 0.06], handL=[0.2, 0.86, 0.06]), bieucam=[[0, {}], [1.5, dict(surprised=0.55)]])); hu('s41', *CD(-22.75, 1.52, 0.2, 2, den=1.4), *CD(-22.75, 1.52, 0.2, 3, tu=1.4), loe([-22.75, 1.56, 0.2], 1.3, 'do', 0.6)); cat('s41', (0, canh([-21.8, 1.45, 1.35], [-23.1, 1.42, 0.1], 42, [-21.95, 1.45, 1.25])), (3.1, mat(58, 1.1, 31)))
     V_ = lambda a, r=23.6: [round(-math.cos(math.radians(a)) * r, 2), round(math.sin(math.radians(a)) * r, 2)]
     VG = [(i * 30, i * 0.8) for i in range(7)]; CU = V_(180)
     nv('s42', vl=VL(*[di(V_(a), V_(b), t, t2) for (a, t), (b, t2) in zip(VG, VG[1:])], D_(CU, -90, t0=4.8), bieucam=[[4.6, dict(surprised=0.25)], [5.6, dict(happy=0.3)]])); BAQ = lambda d, den: dict(CAU(), duong=[[t, V_(a + 2, 23.5)[0] + d, 1.78, V_(a + 2, 23.5)[1]] for a, t in VG], den=den); CX = [CU[0] - 0.75, CU[1] + 0.2]
@@ -180,7 +180,7 @@ def mac(S):
     # ---------- K: cực · đạo · thuỷ (tranh cổ) ----------
     TC = 'sepia(0.35) brightness(0.9) contrast(1.04)'
     for m in ('s67', 's68', 's69'): loc(m, TC)
-    loc('s70', 'sepia(0.6) brightness(0.95) saturate(0.7)'); G = 'ao-anh-lao-gia'; LG = lambda *h, **k: dict(dict(ma=G, hd=list(h), mau=[0.5, 0.46, 0.38]), **k); CU3 = lambda **k: [dict(loai='qua-cau', vi=v, r=r, mau=m, **k) for v, r, m in (([-2.2, 3.2, -4], 0.5, [0.4, 0.75, 1.0]), ([0, 3.6, -4], 0.55, [1.0, 0.82, 0.35]), ([2.2, 3.2, -4], 0.5, [0.4, 1.0, 0.5]))]
+    loc('s70', 'sepia(0.6) brightness(0.95) saturate(0.7)'); G = 'ao-anh-lao-gia'; LG = lambda *h, **k: dict(dict(ma=G, hd=list(h), mau=[0.3, 0.27, 0.22]), **k); CU3 = lambda **k: [dict(loai='qua-cau', vi=v, r=r, mau=m, **k) for v, r, m in (([-2.2, 3.2, -4], 0.5, [0.4, 0.75, 1.0]), ([0, 3.6, -4], 0.55, [1.0, 0.82, 0.35]), ([2.2, 3.2, -4], 0.5, [0.4, 1.0, 0.5]))]
     nv('s67', a=LG(D_([-1.5, -1], 20, cao=0.6)), b=LG(D_([1.6, -1.5], -20, cao=1.0))); cat('s67', (0, canh([0, 1.9, 6.4], [0, 2.3, -3], 52, [0, 2.0, 5.8])), (4.6, canh([-0.9, 1.5, 1.6], [-0.4, 2.9, -4], 50, [-0.7, 1.5, 1.2])), (8.6, M('a', 24, 1.3, 33)), (12.0, canh([3.6, 2.6, 2.6], [-0.6, 2.4, -3], 48, [3.2, 2.6, 2.3])), (15.6, canh([0, 1.2, 4.4], [0, 2.6, -3], 54, [0, 1.3, 5.6])))
     a68 = tt([0, -1], 0, handR=[-0.34, 1.12, 0.42], handL=[0.2, 0.84, 0.03], fingR='chi'); s['s68']['nv']['a'] = LG(a68)
     s['s68']['hu'] = [h for h in s['s68']['hu'] if h['loai'] != 'va-cham'] + [loe([1.1, 1.3, -0.9], 5.2, 'do', 0.5), loe([0.3, 1.9, -0.6], 6.0, 'luc', 0.5), loe([-0.9, 1.4, -0.9], 6.8, 'vang', 0.5)]
@@ -196,7 +196,7 @@ def mac(S):
     nv('s71', vl=VL(NT, bieucam_co=dict(surprised=0.15))); hu('s71', *DOM()); cat('s71', (0, CC((0.5, 1.4, 1.35), (-0.12, 1.33, 0.3), 32, (0.42, 1.38, 1.2))), (4.0, mat(24, 1.1, 31)), (8.0, CC((-1.5, 1.25, 2.3), (0, 1.15, 0.1), 42, (-1.35, 1.24, 2.1))), (12.0, CC((0.5, 1.36, 1.3), (0, 1.3, 0.1), 34, (0.42, 1.35, 1.15))), (15.8, mat(-24, 1.05, 30)))
     nv('s72', vl=VL(NT, DD(t0=1.3), bieucam=[[0.2, {}], [1.2, dict(surprised=0.45)]])); hu('s72', *[dict(h, den=1.3) for h in DOM()]); cat('s72', (0, mat(-24, 1.05, 30)))
     nv('s73', vl=VL(DD(), dict(hd='dung-kiem', duong=[[0.3, -14, DY, 0], [1.0, -20, 0.6, 0], [1.3, -23.6, 0, 0]], lech=180, t0=0.3, p=dict(handR=[-0.3, 1.1, 0.0], handL=[0.3, 1.1, 0.0])), D_(B0, 90, t0=1.3), bieucam=[[1.4, dict(angry=0.5, surprised=0.25)]]), qn=QNd(dict(hd='dung-kiem', duong=[[1.5, 26, 1.2, 5], [3.7, -15, 0.9, 0.6]], lech=0, p=dict(spine=[0.5, 0, 0], handR=[-0.25, 1.2, 0.45], handL=[0.25, 1.2, 0.45], fingR='claw', fingL='claw'))))
-    hu('s73', dict(loai='vet-sang', a=[26, 2.2, 5], b=[-15, 1.9, 0.6], tu=1.5, mau='lam'), dict(loai='hao-quang', nv='qn', tu=1.5, mau='lam')); cat('s73', (0, canh([-18.2, -4.6, 2.6], [-17, -2.6, 0], 52)), (1.3, canh([-26.0, 1.75, 1.3], [-12, 0.9, 0.4], 48, [-25.7, 1.7, 1.15])))
+    hu('s73', dict(loai='vet-sang', a=[26, 2.2, 5], b=[-15, 1.9, 0.6], tu=1.5, mau='lam'), dict(loai='hao-quang', nv='qn', tu=1.5, mau='lam')); cat('s73', (0, canh(C_(-1.6, 1.0, 3.4), C_(0, 1.1, 0), 50, C_(-1.6, 1.6, 2.6), [-19, 0.2, 0])), (1.3, canh([-26.0, 1.75, 1.3], [-12, 0.9, 0.4], 48, [-25.7, 1.7, 1.15])))
     for x in S:  # mọi mốc là cú cắt; góc đứng yên được đẩy vào rất nhẹ cho khỏi chết hình
         for c in x['may']:
             if 'den' in c or 'kieu' in c or not isinstance(c.get('vi'), dict) or 'xa' not in c['vi']: continue

@@ -44,7 +44,7 @@ export const TAM = {
   'thay-do': { goc: 'seed', cloth: [0.3, 0.32, 0.4], hair: [0.6, 0.58, 0.55], scale: 1.02, trim: [0.2, 0.2, 0.25] },
   'ton-dai-tru': { goc: 'seed', cloth: [0.12, 0.15, 0.12], hair: [0.82, 0.8, 0.78], scale: 1.0, trim: [0.25, 0.35, 0.25] },
   'bach-y-de-tu': { goc: 'seed', cloth: [0.96, 0.96, 0.98], hair: [0.1, 0.1, 0.12], scale: 1.1, trim: [0.35, 0.5, 0.8] },
-  'vuong-lam-20t-ao-do': { goc: 'seed', cloth: [0.78, 0.16, 0.12], hair: [0.08, 0.08, 0.1], scale: 1.06 }, // VL ~20 tuổi (tạm: mẫu 15t phóng to, chờ .vrm của Mac)
+  'vuong-lam-20t-ao-do': { goc: 'seed', cloth: [0.78, 0.16, 0.12], hair: [0.08, 0.08, 0.1], scale: 1.06 },
   'vuong-trac-21t': { goc: 'seed', cloth: [0.8, 0.2, 0.14], hair: [0.3, 0.2, 0.13], scale: 1.07 },
   'beo-kiem-linh-cac': { goc: 'seed', cloth: [0.95, 0.95, 0.96], hair: [0.1, 0.1, 0.1], scale: 1.08 }, // tạm, chờ .vrm của Mac
   'dao-hu': { goc: 'seed', cloth: [0.3, 0.32, 0.4], hair: [0.85, 0.85, 0.85], scale: 1.1 },
@@ -65,7 +65,7 @@ export const TAM = {
   'dan-lang-4': { goc: 'twist', cloth: [0.62, 0.42, 0.38], bottom: [0.28, 0.24, 0.24], hair: [0.1, 0.09, 0.09], scale: 0.98 },
 };
 // vai quần chúng chưa có .vrm riêng: mượn mẫu VRoid cùng loại của Mac (theo thứ tự ưu tiên)
-const MUON = { 'lu-tung': ['thanh-nien-kiem-linh-cac', 'de-tu-hnp'], 'trieu-long': ['truong-su-huynh-ao-den', 'de-tu-hnp'], 'ly-son': ['de-tu-huyen-dao-nam', 'de-tu-hnp'], 'au-duong-su-muoi': ['de-tu-huyen-dao-nu', 'nu-de-tu'], 'beo-kiem-linh-cac': ['truong-ho'], 'dao-hu': ['ly-truong-lao'], 'tong-su-thuc': ['tam-to'], 'lieu-mi': ['de-tu-huyen-dao-nu'], 'nam-thuy-linh-can': ['de-tu-huyen-dao-nam'], 'vuong-lam-20t-ao-do': ['vuong-lam-15t-ao-do'], 'vuong-trac-21t': ['vuong-trac-ao-do', 'vuong-trac'], 'truong-cuong': ['thanh-nien-kiem-linh-cac', 'de-tu-hnp'], 'ton-dai-tru': ['ly-truong-lao', 'tam-to'], 'bach-y-de-tu': ['thanh-nien-kiem-linh-cac', 'de-tu-hnp'], 'tu-su-muoi': ['thieu-nu-linh-can', 'nu-de-tu'], 'chu-su-ty': ['nu-de-tu', 'thieu-nu-linh-can'], 'mat-ngua': ['de-tu-hnp'], 'thay-do': ['ngu-thuc'], 'dan-lang-3': ['dan-lang-1'], 'dan-lang-4': ['dan-lang-2'], 'thi-sinh-1': ['dan-lang-1'], 'thi-sinh-2': ['dan-lang-2'], 'thi-sinh-3': ['dan-lang-2'], 'thi-sinh-4': ['dan-lang-1'],
+const MUON = { 'trieu-long': ['truong-su-huynh-ao-den', 'de-tu-hnp'], 'ton-dai-tru': ['ly-truong-lao', 'tam-to'], 'bach-y-de-tu': ['thanh-nien-kiem-linh-cac', 'de-tu-hnp'], 'tu-su-muoi': ['thieu-nu-linh-can', 'nu-de-tu'], 'chu-su-ty': ['nu-de-tu', 'thieu-nu-linh-can'], 'mat-ngua': ['de-tu-hnp'], 'thay-do': ['ngu-thuc'], 'dan-lang-3': ['dan-lang-1'], 'dan-lang-4': ['dan-lang-2'], 'thi-sinh-1': ['dan-lang-1'], 'thi-sinh-2': ['dan-lang-2'], 'thi-sinh-3': ['dan-lang-2'], 'thi-sinh-4': ['dan-lang-1'],
   'ky-danh-de-tu': ['truong-ho', 'dan-lang-1'], 'nu-quyen-1': ['nu-quyen', 'dan-lang-2'], 'nu-quyen-2': ['nu-quyen', 'dan-lang-2'], 'nu-quyen-3': ['nu-quyen', 'dan-lang-2'], 'tam-thuc': ['dan-lang-1'], 'chu-sau': ['dan-lang-1'], 'nu-de-tu': ['de-tu-hnp'], 'thanh-nien-kiem-linh-cac': ['de-tu-hnp'], 'hoang-y-de-tu': ['hoang-thu-lang', 'dan-lang-1'] };
 const GOC = { seed: '/tai-ve/Seed-san.vrm', twist: '/tai-ve/VRM1_Constraint_Twist_Sample.vrm' };
 const HIDE = /arm_mat|arm_plastic|armgear|backpack|robo_face|green_emit|anim_logo|glass/;
@@ -159,6 +159,7 @@ function fingers(nv, side, kind) {
   const th = ['fist', 'sword', 'seal', 'cam'].includes(kind) ? 0.8 : 0.2;
   for (const k of ['Metacarpal', 'Proximal', 'Distal']) { const b = nv.B(side + 'Thumb' + k); if (b) b.rotation.set(0, -s * th * 0.6, 0); }
 }
+export const BC_RIENG = ['nhiu-may', 'nghien-rang', 'cuoi-khay', 'lanh-lung', 'dau-don', 'tro-mat', 'tho-doc', 'ha-mieng-rong', 'mim-cuoi-nhe', 'nhin-xeo', 'nhin-xeo-phai']; // có trong .vrm đã chạy nang_vrm.py; tệp chưa nâng thì bỏ qua
 const EXPR = ['blink', 'angry', 'happy', 'surprised', 'aa', 'oh', 'ih', 'ou', 'ee', 'sad', 'relaxed'];
 
 // p: tư thế (toạ độ hệ nhân vật kiểu Seed-san: x = bên trái nhân vật, z = phía trước, y lên)
@@ -200,10 +201,10 @@ export function datTuThe(nv, p) {
     if (wr) hd.rotation.set(wr[0], wr[1] * k, wr[2] * k); else hd.rotation.set(0, 0, 0);
     const gc = ngonCam(nv, sd); if (gc) ngonTheoCam(nv, sd, gc); else fingers(nv, sd, p[sd === 'left' ? 'fingL' : 'fingR'] || 'relax'); // đang cầm đồ: ngón ôm theo kiểu cầm
   }
-  const em = nv.vrm.expressionManager; if (em) for (const k of EXPR) em.setValue(k, clamp((p.expr || {})[k] || 0));
+  const em = nv.vrm.expressionManager; if (em) for (const k of [...EXPR, ...BC_RIENG]) em.setValue(k, clamp((p.expr || {})[k] || 0));
   const wind = p.wind || V(0, 0, 0);
   const wdir = wind.clone().add(V(0, -0.35, 0)); const wpow = wdir.length(); wdir.normalize();
-  for (const j of nv.joints) { j.settings.gravityDir.copy(wdir); j.settings.gravityPower = Math.min(j._g0 + wpow * (j.mai ? 0.12 : j.vai ? 0.7 : 0.9), 2.6); }
+  for (const j of nv.joints) { j.settings.gravityDir.copy(wdir); j.settings.gravityPower = Math.min(j._g0 + wpow * (j.mai ? 0.12 : j.tayAo ? 0.35 : j.vai ? 0.7 : 0.9), 2.6); }
 }
 
 // ---------- vải áo ----------
@@ -225,7 +226,8 @@ function datVai(vrm) {
   const nhomToc = { name: 'co-lung-toc', colliders: [cqua('neck', [0, 0.03, -0.01], 0.065), cqua('upperChest', [0, 0.06, -0.07], 0.11), cqua('chest', [0, 0.02, -0.08], 0.1)].filter(Boolean) }; // đuôi tóc không xuyên cổ/ lưng
   for (const j of sbm.joints) {
     const nm = j.bone?.name || '';
-    if (/CoatSkirt|Sleeve/.test(nm)) { Object.assign(j.settings, /end/.test(nm) ? VAI.duoi : VAI.goc); j.colliderGroups = [...j.colliderGroups, nhomChan]; j.vai = true; }
+    if (/Sleeve/.test(nm)) { j.tayAo = true; continue; } // tay áo: giữ số trong .vrm (gân hơn vạt áo để không đổ trùm bàn tay)
+    if (/CoatSkirt/.test(nm)) { Object.assign(j.settings, /end/.test(nm) ? VAI.duoi : VAI.goc); j.colliderGroups = [...j.colliderGroups, nhomChan]; j.vai = true; }
     else if (/Hair/.test(nm)) { j.settings.dragForce = Math.max(j.settings.dragForce, 0.4); j.settings.gravityPower = Math.max(j.settings.gravityPower, 0.06); j.settings.hitRadius = Math.max(j.settings.hitRadius, 0.03); j.colliderGroups = [...j.colliderGroups, nhomToc]; 
       let g = j.bone; while (g && !/Hair1_/.test(g.name) && /Hair/.test(g.parent?.name || '')) g = g.parent; // gốc lọn tóc
       if (g && g.position.z > 0.02 && /Hair/.test(g.name)) { j.mai = true; j.settings.stiffness = Math.max(j.settings.stiffness * 2.4, 1.6); j.settings.dragForce = Math.max(j.settings.dragForce, 0.65); j.settings.gravityPower = Math.min(j.settings.gravityPower, 0.06); } } // tóc mái/ tóc bên trán: giữ dáng mẫu (B12), chỉ đuôi tóc sau mới bay

@@ -50,3 +50,19 @@ Màu da: bảng `DA` (trang, lanh, ngam, sam, vang, do, hong, nhot, gia). Tuổi
 
 ## 4. Không nằm trong .vrm
 Đồ cầm tay hay cần tháo ra (gậy đầu rồng, kiếm, chén trà, hạt châu) làm bằng đạo cụ three.js gắn vào xương, để còn rút/đặt xuống được.
+
+## 5. Biểu cảm riêng + xương thêm (`thu-3d/nang_vrm.py`, chạy SAU `gon_vrm.py`)
+Mọi .vrm của Mac đã có. Dùng trong shot như biểu cảm thường: `bieucam: [[0, {"cuoi-khay": 1}]]` hoặc `bieucam_co`. Đổi sang mặt khác thì ghi mặt cũ = 0.
+| Tên | Dùng khi | Tên | Dùng khi |
+|---|---|---|---|
+| `nhiu-may` | nghi ngờ, suy tính | `tho-doc` | mệt lả, miệng hé |
+| `nghien-rang` | căm giận, gồng sức | `ha-mieng-rong` | gầm, hét |
+| `cuoi-khay` | khinh bỉ, mưu mô (nhếch 1 bên) | `mim-cuoi-nhe` | hài lòng kín đáo |
+| `lanh-lung` | lạnh nhạt, sát khí | `nhin-xeo` | liếc sang trái nhân vật |
+| `dau-don` | đau, chịu đòn | `nhin-xeo-phai` | liếc sang phải nhân vật |
+| `tro-mat` | kinh hãi | | |
+
+- Xương xoay: `J_Aim/J_Roll_*_UpperArm`, `J_Roll_*_LowerArm`, `J_Roll_*_Wrist` (tự chạy, vặn cổ tay không thắt).
+- Xương lắc tay áo: `J_Sec_*_Sleeve*` (chỉ mẫu tay áo rộng; tay áo bó không có gì để lắc nên bỏ qua).
+## 6. Pha mặt mới không cần VRoid (`thu-3d/pha_mat.py`)
+`pha(tệp, {'mã mẫu': tỉ lệ}, ham=…, ma=…, ti_le=…, toc=…)`: trộn hình mặt nhiều mẫu, chỉnh hàm/má, phóng người, làm đậm tóc bạc.
