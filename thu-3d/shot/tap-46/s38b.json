@@ -1,36 +1,29 @@
 {
  "dai": 2.6,
- "boicanh": "trung-tam",
+ "boicanh": "phe-tich",
  "gio": "dem",
- "bc": {
-  "len": [
-   90,
-   99
-  ]
- },
+ "bc": {},
  "hu": [
-  {
-   "loai": "ban-tay-khi",
-   "nv": "tk",
-   "dich": "a",
-   "tu": 0.2,
-   "chop": 1.0,
-   "lon": 2.5
-  },
   {
    "loai": "qua-cau",
    "duong": [
     [
-     1.0,
-     -9,
-     1.2,
-     -8
+     0.9,
+     0.6,
+     0.5,
+     0.3
     ],
     [
-     2.4,
-     0,
-     2,
-     -12
+     1.5,
+     1.2,
+     1.6,
+     0.1
+    ],
+    [
+     2.6,
+     4.6,
+     3.4,
+     -1.6
     ]
    ],
    "mau": [
@@ -38,8 +31,19 @@
     0.9,
     0.6
    ],
-   "r": 0.12,
-   "tu": 1.0
+   "r": 0.1,
+   "tu": 0.9
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.6,
+    0.5,
+    0.3
+   ],
+   "tu": 0.9,
+   "mau": "vang2",
+   "co": 0.35
   }
  ],
  "nv": {
@@ -47,56 +51,75 @@
    "ma": "thi-mi",
    "hd": [
     {
-     "hd": "dung",
+     "hd": "nga",
      "vi": [
-      -9,
-      -8
+      0.6,
+      0.3
      ],
-     "huong": 60,
-     "tay": "buong"
+     "huong": -60,
+     "day": 0.6,
+     "t0": 0.2
     }
    ],
    "mau": [
-    0.7,
-    0.6,
-    0.85
+    0.72,
+    0.64,
+    0.86
    ]
   },
   "tk": {
    "ma": "thi-khoi-a-moc",
    "hd": [
     {
-     "hd": "dung",
+     "hd": "tu-the",
      "vi": [
-      -14,
-      -4
+      -1.3,
+      -0.3
      ],
-     "huong": 120,
-     "tay": "buong"
+     "huong": 75,
+     "p": {
+      "handR": [
+       -0.16,
+       1.24,
+       0.5
+      ],
+      "fingR": "cam",
+      "handL": [
+       0.24,
+       0.86,
+       0.05
+      ]
+     }
     }
-   ]
+   ],
+   "bieucam_co": {
+    "cuoi-khay": 0.7
+   }
   }
  },
  "may": [
   {
-   "t": 0,
    "vi": [
-    -18,
-    3,
-    2
+    -0.4,
+    1.3,
+    3.6
    ],
    "nhin": [
-    -6,
-    2,
-    -10
+    0.3,
+    1.0,
+    0
    ],
-   "fov": 56
+   "fov": 48,
+   "t": 0
   }
  ],
  "hk": {
-  "loc": "sepia(0.35) hue-rotate(190deg) saturate(0.6) brightness(0.85)",
+  "loc": "brightness(1.14) saturate(0.88) contrast(1.03)",
   "fade_vao": 0.25,
   "fade_ra": 0.25
  },
- "ma": "s38b"
+ "ma": "s38b",
+ "cham": null,
+ "cuu_khung": false,
+ "phu_thoai": false
 }

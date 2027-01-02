@@ -25,3 +25,5 @@ s48: máy quay nằm trong khối (14.6,-5.5)…(17.8,-2.5) t=1.0
 s51: tay tc3 che mặt t=1.8 → engine hạ tay (sửa shot cho gọn)
 s27: máy mốc 0 cắt đầu → ngóc máy (pnt, t=2.4)
 s51: tay tc3 che mặt t=1.8 → engine hạ tay (sửa shot cho gọn)
+s27: máy mốc 0 cắt đầu → ngóc máy (pnt, t=2.4)
+s51: tay tc3 che mặt t=1.8 → engine hạ tay (sửa shot cho gọn)

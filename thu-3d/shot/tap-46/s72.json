@@ -3,33 +3,24 @@
  "boicanh": "trung-tam",
  "gio": "dem",
  "bc": {
-  "cot8": -3,
   "quan_troi": -9
  },
  "hu": [
   {
-   "loai": "bui-no",
+   "loai": "khoi",
    "vi": [
-    -6,
-    2,
+    -2,
+    0,
     -12
    ],
-   "tu": 0,
-   "co": 3
-  },
-  {
-   "loai": "quang-do",
-   "vi": [
-    -6,
-    1,
-    -12
-   ],
-   "r": 3,
-   "tu": 1.4,
+   "cao": 16,
+   "n": 50,
+   "co": 6,
+   "a": 0.5,
    "mau": [
-    0.8,
-    0.6,
-    1.0
+    0.4,
+    0.37,
+    0.45
    ]
   }
  ],
@@ -43,54 +34,86 @@
       20,
       -22
      ],
-     "huong": -120,
-     "tay": "sau",
-     "cao": 35.8
+     "huong": -62,
+     "tay": "buong",
+     "cao": 37.6
     }
    ],
-   "bieucam": [
-    [
-     0,
-     {
-      "happy": 0.4,
-      "angry": 0.4
-     }
-    ],
-    [
-     1.6,
-     {
-      "surprised": 0.6,
-      "angry": 0.8
-     }
-    ],
-    [
-     3.0,
-     {
-      "sad": 0.4,
-      "angry": 0.9
-     }
-    ]
-   ],
+   "bieucam_co": {
+    "angry": 0.35
+   },
+   "khong_chop": true,
    "nhin": [
     [
      0,
      [
       -6,
-      1,
+      2,
       -12
      ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "cuoi-khay": 0.7
+     }
+    ],
+    [
+     1.7,
+     {
+      "cuoi-khay": 0,
+      "tro-mat": 0.6,
+      "surprised": 0.3
+     }
+    ],
+    [
+     3.2,
+     {
+      "tro-mat": 0.1,
+      "surprised": 0,
+      "nghien-rang": 0.7,
+      "angry": 0.5
+     }
     ]
    ]
   }
  },
  "may": [
   {
-   "t": 0,
+   "vi": [
+    27,
+    42,
+    -30
+   ],
+   "nhin": [
+    4,
+    6,
+    -12
+   ],
+   "fov": 52,
+   "den": {
+    "vi": [
+     26.5,
+     41.6,
+     -29.6
+    ],
+    "nhin": [
+     4,
+     6,
+     -12
+    ],
+    "fov": 52
+   },
+   "t": 0
+  },
+  {
    "vi": {
     "nv": "tk",
     "bo": "dau",
-    "goc": -20,
-    "xa": 0.7,
+    "goc": 22,
+    "xa": 0.95,
     "cao": 0
    },
    "nhin": {
@@ -98,15 +121,25 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 26
+   "fov": 31,
+   "t": 1.6
   }
  ],
  "hk": {
-  "loc": "brightness(0.75) saturate(0.6)"
+  "loc": "brightness(1.2) saturate(0.85)",
+  "rung": [
+   [
+    0.2,
+    3.2
+   ]
+  ]
  },
- "ma": "s72"
+ "ma": "s72",
+ "cham": null,
+ "cuu_khung": false,
+ "phu_thoai": false
 }

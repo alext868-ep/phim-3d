@@ -2,7 +2,9 @@
  "dai": 2.6,
  "boicanh": "trong-tuong",
  "gio": "dem",
- "bc": {},
+ "bc": {
+  "tn": 1
+ },
  "may": [
   {
    "t": 0,
@@ -20,7 +22,7 @@
   }
  ],
  "hk": {
-  "loc": "brightness(0)"
+  "loc": "brightness(1.14) saturate(0.88) contrast(1.03)"
  },
  "chu": [
   {
@@ -47,5 +49,7 @@
   ],
   "nhac": "im"
  },
- "ma": "s02"
+ "ma": "s02",
+ "hu": [],
+ "cham": null
 }

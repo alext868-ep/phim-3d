@@ -6,126 +6,143 @@
   "man": [
    -3,
    99
-  ]
+  ],
+  "tn": 1,
+  "song": 1
  },
  "nv": {
   "qn": {
    "ma": "lam-phu-quai-nhan",
    "hd": [
     {
-     "hd": "dung",
+     "hd": "tu-the",
      "vi": [
-      1.3,
-      0.5
+      1.15,
+      0.45
      ],
-     "huong": -60,
-     "tay": "buong"
+     "huong": 60,
+     "p": {
+      "handR": [
+       -0.1,
+       1.0,
+       0.24
+      ],
+      "handL": [
+       0.1,
+       1.0,
+       0.24
+      ],
+      "fingR": "fist",
+      "fingL": "fist",
+      "spine": [
+       0.12,
+       0,
+       0
+      ]
+     }
     }
    ],
-   "cam": [
-    [
-     "bua-vang",
-     "upperChest",
-     {
-      "pos": [
-       -0.18,
-       -0.03,
-       0.13
-      ]
-     }
-    ],
-    [
-     "bua-vang",
-     "upperChest",
-     {
-      "pos": [
-       -0.135,
-       -0.009999999999999995,
-       0.13
-      ]
-     }
-    ],
-    [
-     "bua-vang",
-     "upperChest",
-     {
-      "pos": [
-       -0.09,
-       0.010000000000000002,
-       0.13
-      ]
-     }
-    ],
-    [
-     "bua-vang",
-     "upperChest",
-     {
-      "pos": [
-       -0.045,
-       0.030000000000000002,
-       0.13
-      ]
-     }
-    ],
-    [
-     "bua-vang",
-     "upperChest",
-     {
-      "pos": [
-       0.0,
-       0.05,
-       0.13
-      ]
-     }
-    ],
-    [
-     "bua-vang",
-     "upperChest",
-     {
-      "pos": [
-       0.045,
-       0.030000000000000002,
-       0.13
-      ]
-     }
-    ],
-    [
-     "bua-vang",
-     "upperChest",
-     {
-      "pos": [
-       0.09,
-       0.010000000000000002,
-       0.13
-      ]
-     }
-    ]
-   ],
+   "cam": [],
    "khong_chop": true,
    "bieucam_co": {
-    "sad": 0.6,
-    "angry": 1
+    "nghien-rang": 0.7,
+    "angry": 0.6,
+    "sad": 0.3
    },
    "nhin": [
     [
      0,
      [
-      3.2,
-      1.9,
-      -3.4
+      4.0,
+      1.7,
+      1.6
      ]
     ]
    ]
+  },
+  "tn": {
+   "ma": "thanh-nien-ao-hoa",
+   "da": [
+    0.27,
+    0.25,
+    0.33
+   ],
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      -2
+     ],
+     "huong": 0,
+     "cao": 2.34
+    }
+   ],
+   "khong_chop": true
+  },
+  "tk": {
+   "ma": "thi-khoi-a-moc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      60,
+      0.1
+     ],
+     "huong": -28,
+     "tay": "buong",
+     "cao": 3.6
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.35
+   }
+  },
+  "tm": {
+   "ma": "thi-mi",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      61.2,
+      0.5
+     ],
+     "huong": -35,
+     "p": {
+      "handR": [
+       -0.1,
+       1.0,
+       0.3
+      ],
+      "handL": [
+       0.1,
+       1.02,
+       0.3
+      ],
+      "fingR": "cam",
+      "fingL": "cam",
+      "spine": [
+       0.25,
+       0,
+       0
+      ]
+     },
+     "cao": 3.6
+    }
+   ],
+   "bieucam_co": {
+    "cuoi-khay": 0.8,
+    "angry": 0.2
+   }
   }
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "qn",
     "bo": "dau",
-    "goc": -50,
-    "xa": 0.8,
+    "goc": -26,
+    "xa": 1.05,
     "cao": 0
    },
    "nhin": {
@@ -133,20 +150,27 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 28
+   "fov": 31,
+   "t": 0
   }
  ],
  "hk": {
+  "loc": "brightness(1.14) saturate(0.88) contrast(1.03)",
   "rung": [
    [
-    0,
-    3.6
+    0.2,
+    3.2
    ]
-  ]
+  ],
+  "rung_manh": 0.3
  },
- "ma": "s13"
+ "ma": "s13",
+ "hu": [],
+ "cham": null,
+ "cuu_khung": false,
+ "phu_thoai": false
 }

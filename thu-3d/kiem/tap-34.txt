@@ -192,3 +192,5 @@ s46: tay th che mặt t=2.9 → engine hạ tay (sửa shot cho gọn)
 s47: lln lọt vào đồ vật → đẩy ra 0.16m
 s48: lln lọt vào đồ vật → đẩy ra 0.16m
 s58: tay bt che mặt t=0.3 → engine hạ tay (sửa shot cho gọn)
+s33: lln lọt vào đồ vật → đẩy ra 0.16m
+s31: lln lọt vào đồ vật → đẩy ra 0.16m

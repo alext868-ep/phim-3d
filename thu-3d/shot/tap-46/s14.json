@@ -3,7 +3,6 @@
  "boicanh": "trung-tam",
  "gio": "dem",
  "bc": {
-  "cot8": -3,
   "quan_troi": -9
  },
  "nv": {
@@ -16,31 +15,97 @@
       20,
       -22
      ],
-     "huong": -120,
-     "tay": "sau",
-     "cao": 35.8
+     "huong": -62,
+     "tay": "buong",
+     "cao": 37.6
     }
    ],
+   "bieucam_co": {
+    "lanh-lung": 0.6
+   },
    "nhin": [
     [
      0,
      [
-      0,
-      22,
-      -12
+      -6,
+      14,
+      -6
      ]
     ]
    ]
+  },
+  "tm": {
+   "ma": "thi-mi",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      21.3,
+      -20.9
+     ],
+     "huong": -75,
+     "p": {
+      "handR": [
+       -0.1,
+       1.0,
+       0.3
+      ],
+      "handL": [
+       0.1,
+       1.02,
+       0.3
+      ],
+      "fingR": "cam",
+      "fingL": "cam",
+      "spine": [
+       0.25,
+       0,
+       0
+      ]
+     },
+     "cao": 37.6
+    }
+   ],
+   "bieucam_co": {
+    "cuoi-khay": 0.8,
+    "angry": 0.2
+   }
   }
  },
  "may": [
   {
-   "t": 0,
+   "vi": [
+    17.9,
+    40.8,
+    -17.6
+   ],
+   "nhin": [
+    20.5,
+    38.2,
+    -21.6
+   ],
+   "fov": 40,
+   "den": {
+    "vi": [
+     18.1,
+     40.6,
+     -17.9
+    ],
+    "nhin": [
+     20.5,
+     38.2,
+     -21.6
+    ],
+    "fov": 40
+   },
+   "t": 0
+  },
+  {
    "vi": {
     "nv": "tk",
     "bo": "dau",
-    "goc": -40,
-    "xa": 1.2,
+    "goc": 24,
+    "xa": 1.05,
     "cao": 0
    },
    "nhin": {
@@ -48,15 +113,16 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 30
+   "fov": 31,
+   "t": 2.7
   }
  ],
  "hk": {
-  "loc": "brightness(0.8) saturate(0.5) hue-rotate(20deg) contrast(1.1)"
+  "loc": "brightness(2.0) saturate(0.5) contrast(0.98)"
  },
  "thoai": [
   {
@@ -66,5 +132,9 @@
    "nv": "tk"
   }
  ],
- "ma": "s14"
+ "ma": "s14",
+ "hu": [],
+ "cham": null,
+ "cuu_khung": false,
+ "phu_thoai": false
 }

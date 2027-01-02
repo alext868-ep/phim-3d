@@ -3,7 +3,6 @@
  "boicanh": "trung-tam",
  "gio": "dem",
  "bc": {
-  "cot8": -3,
   "quan_troi": -9
  },
  "hu": [
@@ -11,14 +10,53 @@
    "loai": "than-thuc",
    "vi": [
     20,
-    35.8,
+    1,
     -22
    ],
    "r": 90,
-   "tu": 0.6
+   "tu": 1.9
   }
  ],
  "nv": {
+  "tuong": {
+   "ma": "thanh-nien-ao-hoa",
+   "da": [
+    0.6,
+    0.59,
+    0.55
+   ],
+   "gan": "tuong",
+   "co": 24,
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": {
+      "handL": [
+       0.42,
+       1.1,
+       0.26
+      ],
+      "fingL": "cam",
+      "handR": [
+       -0.24,
+       0.86,
+       0.06
+      ],
+      "fingR": "relax",
+      "head": [
+       0.12,
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  },
   "tk": {
    "ma": "thi-khoi-a-moc",
    "hd": [
@@ -28,48 +66,87 @@
       20,
       -22
      ],
-     "huong": -120,
-     "tay": "sau",
-     "cao": 35.8
+     "huong": -62,
+     "tay": "buong",
+     "cao": 37.6
     }
    ],
+   "bieucam_co": {
+    "lanh-lung": 0.8
+   },
    "nhin": [
     [
-     2.6,
+     0,
      [
-      0,
-      10,
-      -12
+      -14,
+      8,
+      0
      ]
     ]
-   ]
+   ],
+   "khong_chop": true
   }
  },
- "cham": [
-  [
-   0.6,
-   3.0,
-   0.5
-  ]
- ],
+ "cham": null,
  "may": [
   {
-   "t": 0,
+   "vi": {
+    "nv": "tk",
+    "bo": "dau",
+    "goc": 24,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tk",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.06,
+     0
+    ]
+   },
+   "fov": 32,
+   "t": 0
+  },
+  {
    "vi": [
-    40,
-    60,
-    30
+    34,
+    52,
+    26
    ],
    "nhin": [
     0,
-    0,
+    6,
     -12
    ],
-   "fov": 60
+   "fov": 56,
+   "den": {
+    "vi": [
+     30,
+     50,
+     24
+    ],
+    "nhin": [
+     0,
+     6,
+     -12
+    ],
+    "fov": 56
+   },
+   "t": 1.8
   }
  ],
  "hk": {
-  "loc": "brightness(0.75) saturate(0.6)"
+  "loc": "brightness(1.2) saturate(0.85)",
+  "rung": [
+   [
+    0.2,
+    3.2
+   ]
+  ]
  },
- "ma": "s09"
+ "ma": "s09",
+ "cuu_khung": false,
+ "phu_thoai": false
 }
