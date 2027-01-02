@@ -9,7 +9,8 @@
    "nhip": "don",
    "truoc": null,
    "sua_dau": true,
-   "d_truoc": []
+   "d_truoc": [],
+   "can_lien": 0
   },
   "s02": {
    "loai": "lang",
@@ -25,7 +26,8 @@
    "d_truoc": [
     2.55,
     1.85
-   ]
+   ],
+   "can_lien": 1.85
   },
   "s03": {
    "loai": "thoai-lang",
@@ -37,7 +39,8 @@
    "d_truoc": [
     1.85,
     2.63
-   ]
+   ],
+   "can_lien": 0
   },
   "s04": {
    "loai": "thoai",
@@ -53,7 +56,8 @@
    "d_truoc": [
     2.63,
     14.38
-   ]
+   ],
+   "can_lien": 0
   },
   "s05": {
    "loai": "thoai-cang",
@@ -69,7 +73,8 @@
    "d_truoc": [
     2.8,
     5.22
-   ]
+   ],
+   "can_lien": 12.62
   },
   "s06": {
    "loai": "danh",
@@ -85,7 +90,8 @@
    "d_truoc": [
     3.5,
     2.28
-   ]
+   ],
+   "can_lien": 2.28
   },
   "s07": {
    "loai": "thoai-cang",
@@ -101,7 +107,8 @@
    "d_truoc": [
     3.5,
     4.77
-   ]
+   ],
+   "can_lien": 4.77
   },
   "s08": {
    "loai": "thoai",
@@ -113,7 +120,8 @@
    "d_truoc": [
     3.5,
     4.32
-   ]
+   ],
+   "can_lien": 0
   },
   "s09": {
    "loai": "thoai",
@@ -125,7 +133,8 @@
    "d_truoc": [
     3.72,
     3.99
-   ]
+   ],
+   "can_lien": 0
   },
   "s10": {
    "loai": "thoai",
@@ -141,7 +150,8 @@
    "d_truoc": [
     6.2,
     4.8
-   ]
+   ],
+   "can_lien": 0
   },
   "s11": {
    "loai": "thoai-cang",
@@ -153,7 +163,8 @@
    "d_truoc": [
     4.31,
     3.61
-   ]
+   ],
+   "can_lien": 3.61
   },
   "s12": {
    "loai": "thoai",
@@ -165,7 +176,8 @@
    "d_truoc": [
     3,
     1.89
-   ]
+   ],
+   "can_lien": 1.89
   },
   "s13": {
    "loai": "thoai-cang",
@@ -177,7 +189,8 @@
    "d_truoc": [
     1.89,
     11.58
-   ]
+   ],
+   "can_lien": 0
   },
   "s14": {
    "loai": "thoai-cang",
@@ -189,7 +202,8 @@
    "d_truoc": [
     1.8,
     3.7
-   ]
+   ],
+   "can_lien": 3.7
   },
   "s15": {
    "loai": "thoai",
@@ -201,7 +215,8 @@
    "d_truoc": [
     1.8,
     4.02
-   ]
+   ],
+   "can_lien": 0
   },
   "s16": {
    "loai": "thoai-cang",
@@ -213,7 +228,8 @@
    "d_truoc": [
     5.4,
     6.43
-   ]
+   ],
+   "can_lien": 11.83
   },
   "s17": {
    "loai": "lang",
@@ -229,7 +245,8 @@
    "d_truoc": [
     5.4,
     5.54
-   ]
+   ],
+   "can_lien": 5.54
   },
   "s18": {
    "loai": "lang",
@@ -245,7 +262,8 @@
    "d_truoc": [
     3.4,
     1.6
-   ]
+   ],
+   "can_lien": 1.6
   },
   "s19": {
    "loai": "thoai-cang",
@@ -261,7 +279,8 @@
    "d_truoc": [
     1.6,
     5
-   ]
+   ],
+   "can_lien": 0
   },
   "s20": {
    "loai": "hanh-dong",
@@ -277,7 +296,8 @@
    "d_truoc": [
     3.5,
     6.03
-   ]
+   ],
+   "can_lien": 6.03
   },
   "s21": {
    "loai": "thoai",
@@ -293,7 +313,8 @@
    "d_truoc": [
     6.03,
     4.63
-   ]
+   ],
+   "can_lien": 0
   },
   "s22": {
    "loai": "thoai-lang",
@@ -309,7 +330,8 @@
    "d_truoc": [
     4.63,
     4
-   ]
+   ],
+   "can_lien": 4
   },
   "s23": {
    "loai": "thoai-lang",
@@ -325,7 +347,8 @@
    "d_truoc": [
     4,
     4
-   ]
+   ],
+   "can_lien": 8
   },
   "s24": {
    "loai": "canh",
@@ -333,15 +356,16 @@
    "cuoi_canh": true,
    "nhip": "lang",
    "truoc": {
-    "_co": "dac-ta",
-    "kieu": "dac-ta",
+    "_co": "trung",
+    "kieu": "goc-cao",
     "nv": "t1"
    },
    "sua_dau": true,
    "d_truoc": [
-    1.6,
-    3.56
-   ]
+    6.23,
+    1.6
+   ],
+   "can_lien": 0
   },
   "s24b": {
    "loai": "canh",
@@ -351,9 +375,10 @@
    "truoc": null,
    "sua_dau": true,
    "d_truoc": [
-    3.56,
+    1.6,
     6
-   ]
+   ],
+   "can_lien": 6
   },
   "s24a": {
    "loai": "thoai-lang",
@@ -365,7 +390,8 @@
    "d_truoc": [
     6,
     1.63
-   ]
+   ],
+   "can_lien": 0
   },
   "s25": {
    "loai": "thoai-cang",
@@ -381,7 +407,8 @@
    "d_truoc": [
     3.98,
     3.21
-   ]
+   ],
+   "can_lien": 3.21
   },
   "s26": {
    "loai": "thoai",
@@ -397,7 +424,8 @@
    "d_truoc": [
     5.4,
     7.22
-   ]
+   ],
+   "can_lien": 7.22
   },
   "s27": {
    "loai": "lang",
@@ -405,15 +433,16 @@
    "cuoi_canh": false,
    "nhip": "lang",
    "truoc": {
-    "_co": "dac-ta",
-    "kieu": "tay",
+    "_co": "trung",
+    "kieu": "goc-cao",
     "nv": "vl"
    },
    "sua_dau": true,
    "d_truoc": [
-    7.22,
-    6.92
-   ]
+    2.6,
+    4.32
+   ],
+   "can_lien": 0
   },
   "s28": {
    "loai": "canh",
@@ -427,9 +456,10 @@
    },
    "sua_dau": true,
    "d_truoc": [
-    6.92,
+    4.32,
     4.63
-   ]
+   ],
+   "can_lien": 0
   },
   "s29": {
    "loai": "canh",
@@ -445,7 +475,8 @@
    "d_truoc": [
     4.63,
     4
-   ]
+   ],
+   "can_lien": 0
   },
   "s30": {
    "loai": "danh",
@@ -461,7 +492,8 @@
    "d_truoc": [
     4,
     4
-   ]
+   ],
+   "can_lien": 0
   },
   "s31": {
    "loai": "hanh-dong",
@@ -477,7 +509,8 @@
    "d_truoc": [
     0.8,
     1.83
-   ]
+   ],
+   "can_lien": 1.83
   },
   "s32": {
    "loai": "hanh-dong",
@@ -493,7 +526,8 @@
    "d_truoc": [
     1.83,
     4
-   ]
+   ],
+   "can_lien": 0
   },
   "s33": {
    "loai": "thoai-cang",
@@ -509,7 +543,8 @@
    "d_truoc": [
     4,
     4
-   ]
+   ],
+   "can_lien": 0
   },
   "s34": {
    "loai": "danh",
@@ -525,7 +560,8 @@
    "d_truoc": [
     3.5,
     2.69
-   ]
+   ],
+   "can_lien": 2.69
   },
   "s35": {
    "loai": "canh",
@@ -541,7 +577,8 @@
    "d_truoc": [
     0.8,
     1.98
-   ]
+   ],
+   "can_lien": 1.98
   },
   "s36": {
    "loai": "hanh-dong",
@@ -557,7 +594,8 @@
    "d_truoc": [
     1.98,
     5
-   ]
+   ],
+   "can_lien": 0
   },
   "s37": {
    "loai": "hanh-dong",
@@ -573,7 +611,8 @@
    "d_truoc": [
     5,
     4
-   ]
+   ],
+   "can_lien": 0
   },
   "s38": {
    "loai": "lang",
@@ -589,7 +628,8 @@
    "d_truoc": [
     4,
     4
-   ]
+   ],
+   "can_lien": 4
   },
   "s39": {
    "loai": "hanh-dong",
@@ -605,7 +645,8 @@
    "d_truoc": [
     4,
     5
-   ]
+   ],
+   "can_lien": 0
   },
   "s40": {
    "loai": "danh",
@@ -621,7 +662,8 @@
    "d_truoc": [
     5,
     3.63
-   ]
+   ],
+   "can_lien": 3.63
   },
   "s41": {
    "loai": "danh",
@@ -637,7 +679,8 @@
    "d_truoc": [
     0.8,
     2.08
-   ]
+   ],
+   "can_lien": 2.08
   },
   "s42": {
    "loai": "hanh-dong",
@@ -653,7 +696,8 @@
    "d_truoc": [
     0.8,
     2.25
-   ]
+   ],
+   "can_lien": 2.25
   },
   "s43": {
    "loai": "thoai-cang",
@@ -669,7 +713,8 @@
    "d_truoc": [
     2.25,
     4
-   ]
+   ],
+   "can_lien": 0
   },
   "s44": {
    "loai": "hanh-dong",
@@ -685,7 +730,8 @@
    "d_truoc": [
     2.38,
     3.7
-   ]
+   ],
+   "can_lien": 6.08
   },
   "s45": {
    "loai": "thoai-cang",
@@ -701,7 +747,8 @@
    "d_truoc": [
     3.7,
     5
-   ]
+   ],
+   "can_lien": 0
   },
   "s46": {
    "loai": "hanh-dong",
@@ -717,7 +764,8 @@
    "d_truoc": [
     2.35,
     1.65
-   ]
+   ],
+   "can_lien": 4
   },
   "s47": {
    "loai": "thoai",
@@ -733,7 +781,8 @@
    "d_truoc": [
     1.65,
     4
-   ]
+   ],
+   "can_lien": 8
   },
   "s48": {
    "loai": "canh",
@@ -749,7 +798,8 @@
    "d_truoc": [
     3.05,
     1.1
-   ]
+   ],
+   "can_lien": 1.1
   },
   "s49": {
    "loai": "danh",
@@ -765,7 +815,8 @@
    "d_truoc": [
     1.1,
     4
-   ]
+   ],
+   "can_lien": 5.1
   },
   "s50": {
    "loai": "hanh-dong",
@@ -781,7 +832,8 @@
    "d_truoc": [
     0.8,
     2.98
-   ]
+   ],
+   "can_lien": 2.98
   },
   "s51": {
    "loai": "danh",
@@ -797,7 +849,8 @@
    "d_truoc": [
     2.98,
     4
-   ]
+   ],
+   "can_lien": 0
   },
   "s52": {
    "loai": "thoai-cang",
@@ -809,7 +862,8 @@
    "d_truoc": [
     3.5,
     2.93
-   ]
+   ],
+   "can_lien": 0
   },
   "s53": {
    "loai": "thoai-lang",
@@ -825,7 +879,8 @@
    "d_truoc": [
     1.4,
     3.49
-   ]
+   ],
+   "can_lien": 0
   },
   "s54": {
    "loai": "thoai-cang",
@@ -841,7 +896,8 @@
    "d_truoc": [
     2.6,
     7.12
-   ]
+   ],
+   "can_lien": 7.12
   },
   "s55": {
    "loai": "thoai",
@@ -853,7 +909,8 @@
    "d_truoc": [
     1.4,
     2.86
-   ]
+   ],
+   "can_lien": 6.46
   },
   "s56": {
    "loai": "thoai-cang",
@@ -869,7 +926,8 @@
    "d_truoc": [
     5.36,
     4.39
-   ]
+   ],
+   "can_lien": 0
   },
   "s57": {
    "loai": "thoai",
@@ -881,7 +939,8 @@
    "d_truoc": [
     4.38,
     4.69
-   ]
+   ],
+   "can_lien": 0
   },
   "s58": {
    "loai": "thoai",
@@ -897,7 +956,8 @@
    "d_truoc": [
     5.4,
     5.23
-   ]
+   ],
+   "can_lien": 5.23
   },
   "s59": {
    "loai": "thoai",
@@ -913,7 +973,8 @@
    "d_truoc": [
     4.4,
     4.13
-   ]
+   ],
+   "can_lien": 0
   },
   "s60": {
    "loai": "thoai-cang",
@@ -929,7 +990,8 @@
    "d_truoc": [
     4.07,
     4.36
-   ]
+   ],
+   "can_lien": 0
   },
   "s61": {
    "loai": "thoai",
@@ -945,7 +1007,8 @@
    "d_truoc": [
     3.5,
     2.11
-   ]
+   ],
+   "can_lien": 0
   },
   "s62": {
    "loai": "thoai-cang",
@@ -957,7 +1020,8 @@
    "d_truoc": [
     1.8,
     5.93
-   ]
+   ],
+   "can_lien": 5.93
   },
   "s63": {
    "loai": "thoai-cang",
@@ -973,7 +1037,8 @@
    "d_truoc": [
     1.75,
     1.85
-   ]
+   ],
+   "can_lien": 1.85
   },
   "s64": {
    "loai": "thoai-cang",
@@ -985,7 +1050,8 @@
    "d_truoc": [
     1.8,
     1.77
-   ]
+   ],
+   "can_lien": 0
   },
   "s65": {
    "loai": "thoai-cang",
@@ -997,7 +1063,8 @@
    "d_truoc": [
     4.1,
     4.78
-   ]
+   ],
+   "can_lien": 0
   },
   "s66": {
    "loai": "thoai",
@@ -1009,7 +1076,8 @@
    "d_truoc": [
     2.59,
     1.89
-   ]
+   ],
+   "can_lien": 1.89
   },
   "s67": {
    "loai": "thoai-lang",
@@ -1025,7 +1093,8 @@
    "d_truoc": [
     4.29,
     3.58
-   ]
+   ],
+   "can_lien": 3.58
   },
   "s68": {
    "loai": "thoai-lang",
@@ -1041,7 +1110,8 @@
    "d_truoc": [
     3.39,
     1.1
-   ]
+   ],
+   "can_lien": 0
   },
   "s69": {
    "loai": "thoai-lang",
@@ -1057,7 +1127,8 @@
    "d_truoc": [
     1.1,
     6
-   ]
+   ],
+   "can_lien": 0
   },
   "s70": {
    "loai": "thoai",
@@ -1073,7 +1144,8 @@
    "d_truoc": [
     6,
     3.63
-   ]
+   ],
+   "can_lien": 3.63
   },
   "s71": {
    "loai": "thoai-cang",
@@ -1089,7 +1161,8 @@
    "d_truoc": [
     3.63,
     4.04
-   ]
+   ],
+   "can_lien": 7.67
   },
   "s72": {
    "loai": "thoai-cang",
@@ -1105,7 +1178,8 @@
    "d_truoc": [
     4.4,
     8.13
-   ]
+   ],
+   "can_lien": 8.13
   },
   "s73": {
    "loai": "thoai-lang",
@@ -1121,7 +1195,8 @@
    "d_truoc": [
     5.4,
     3.52
-   ]
+   ],
+   "can_lien": 3.52
   }
  },
  "chuyen": {
@@ -1134,6 +1209,16 @@
    "kieu": "mo-cheo",
    "dai": 0.8,
    "ly_do": "thời gian trôi"
+  },
+  "s67": {
+   "kieu": "mo-cheo",
+   "dai": 0.7,
+   "ly_do": "minh hoạ lời dẫn (K13)"
+  },
+  "s72": {
+   "kieu": "mo-cheo",
+   "dai": 0.7,
+   "ly_do": "minh hoạ lời dẫn (K13)"
   }
  },
  "moc": {
@@ -1141,6 +1226,7 @@
   "tu": 333.71,
   "dai": 4.63
  },
+ "moc_ung": [],
  "the_td": "s02",
  "nen_td": {
   "shot": "s16",

@@ -509,3 +509,5 @@ s60: diễn xuất — x (hac-y-nhan) đứng đơ > 3 s lúc có thoại (t≈1
 s53: diễn xuất — q1 (ly-truong-lao) đứng đơ > 3 s lúc có thoại (t≈6.0) — thêm hành động/ bỏ "khong_dien"
 s53: diễn xuất — q5 (ly-truong-lao) đứng đơ > 3 s lúc có thoại (t≈11.0) — thêm hành động/ bỏ "khong_dien"
 s53: diễn xuất — q0 (trung-nien-huyen-dao) đứng đơ > 3 s lúc có thoại (t≈11.8) — thêm hành động/ bỏ "khong_dien"
+s01: vl lọt sâu vào đồ vật (cần sửa shot)
+s01: máy mốc 0 bị vật chắn → tiến qua  (vl, t=0.0)

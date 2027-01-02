@@ -74,6 +74,7 @@ for (const h of (S.hu || [])) if (!h.vi && h.nv && (h.loai === 'hoi-nuoc' || h.l
 // hiệu ứng / vật dựng thêm
 const xe = {}; const THU = [];
 let _choChinh = null; const CHO_CHINH = () => _choChinh ||= Object.values(S.nv || {}).filter(d => !d.nen).flatMap(d => (d.hd || []).flatMap(h => [h.vi, h.den, h.tu].filter(v => Array.isArray(v) && v.length >= 2).map(v => [v[0], v.length > 2 ? v[2] : v[1], 0.9]))); // đám đông chừa chỗ nhân vật chính (phim-canh-danh)
+const KHAC_MAT_MAU = new Set(['de-tu-huyen-dao-nam', 'de-tu-vo-phong', 'de-tu-phieu-mieu']), _demPhai = {};
 for (const [i, h] of (S.hu || []).entries()) {
   if (h.loai === 'phi-kiem') phiKiem(k, h);
   else if (h.loai === 'vet-sang') vetSang(k, h);
@@ -164,6 +165,7 @@ const NV = {}; const defs = S.nv || {};
 if (S.dong_tac !== false) { const ids = new Set([...((G.thoai || S.thoai || []).length ? ['acknowledging', 'head_nod_yes', 'shrugging', 'dismissing_gesture', 'pointing_forward', 'thankful', 'angry_gesture', 'yelling'] : []), 'breathing_idle', 'neutral_idle', 'standing_idle', 'sad_idle', ...(S.dau ? ['magic_1h_forward', 'magic_2h_blast'] : [])]); for (const d of Object.values(S.nv || {})) for (const h of d.hd || []) { if (h.hd === 'di') ['standard_walk', 'standard_run', 'fast_run', 'jogging', 'walk_backward', 'injured_walk', 'sad_walk', 'sneak_walk'].forEach(x => ids.add(x)); if (h.clip) ids.add(typeof h.clip === 'string' ? h.clip : h.clip.id); if (h.cho) ids.add(h.cho); }
   window._dongTac = await napDongTac([...ids]); }
 await Promise.all(Object.entries(defs).map(async ([id, d]) => {
+  if (KHAC_MAT_MAU.has(d.ma) && S.khac_mat !== false && d.khac_mat !== false) { const i = _demPhai[d.ma] = (_demPhai[d.ma] ?? -1) + 1; if (i % 3) d.ma += ['', '-b', '-c'][i % 3]; } // người thứ 2, 3… cùng phái: mẫu mặt/ tóc khác, cùng đồng phục (Mac, K17)
   const nv = await NhanVat.nap(k.scene, d.ma || id, { tam: d.tam || (d.mau ? { cloth: d.mau } : undefined), batTam: d.batTam, nhuom: !!d.mau, scale: d.co, khoiMat: d.khoi_mat ?? S.khoi_mat }); NV[id] = nv; nv.id = id; if (d.vai) nv.loaiVai = d.vai; // d.vai: loại vải 'tho'|'day'|'lua' (dienanh VAI_LOAI); d.mau = nhuộm áo riêng (vd bảng màu áo môn phái)
   if (/^(hac-y-nhan|chu-bang-hac-bao)$/.test(d.ma)) nv.vrm.scene.traverse(m => { if (m.isMesh) [].concat(m.material).forEach(x => { if (/FaceMouth/.test(x.name || '')) x.visible = false; }); }); // khăn che nửa mặt: miệng vẽ đè lên khăn (T53)
   if (d.toi) nv.vrm.scene.traverse(m => { if (m.isMesh) { const ms = Array.isArray(m.material) ? m.material : [m.material]; ms.forEach(x => { x.color?.multiplyScalar(d.toi); x.shadeColorFactor?.multiplyScalar(d.toi); }); } });
