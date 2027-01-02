@@ -59,14 +59,16 @@ export function nuiXa(k, o = {}) {
   const g = GIO[k.gio] || GIO.chieu; const fogC = new THREE.Color(g.fog[0]);
   lop.forEach(([R, Hh, col, seed], i) => {
     const c0 = new THREE.Color(col).lerp(fogC, Math.min(0.75, 0.1 + i * 0.22)); // tầng gần rõ khối, xa hoà sương
+    const DEMN = /dem/.test(k.gio) && o.dem !== false; if (DEMN) c0.multiplyScalar(0.34 + i * 0.1); // N13: đêm núi là bóng sẫm (trước: màu ngày pha sương → dải xám nhạt che trời), tầng xa nhạt dần
     const tex = canvasTex(2048, 256, (c, w, h) => {
       const r = rnd(seed * 13); c.clearRect(0, 0, w, h); const pts = []; let y = h * 0.5;
       for (let x = 0; x <= w; x += 8) { y += (r() - 0.5) * 22; y = Math.max(h * 0.08, Math.min(h * 0.85, y)); pts.push([x, y + Math.sin(x / w * Math.PI * (6 + seed)) * h * 0.18]); }
       const y0 = pts[0][1]; for (const q of pts) { const u = Math.max(0, (q[0] / w - 0.82) / 0.18); q[1] += (y0 - q[1]) * u * u * (3 - 2 * u); } // khép đầu-cuối để không lộ đường nối dựng đứng
       const gr = c.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#' + c0.clone().offsetHSL(0, 0, 0.06).getHexString()); gr.addColorStop(1, '#' + c0.clone().lerp(fogC, 0.5).getHexString());
       c.fillStyle = gr; c.beginPath(); c.moveTo(0, h); for (const [x, yy] of pts) c.lineTo(x, yy); c.lineTo(w, h); c.closePath(); c.fill();
+      if (DEMN) { c.strokeStyle = `rgba(150,170,225,${0.2 - i * 0.05})`; c.lineWidth = 2; c.beginPath(); pts.forEach(([x, yy], j) => j ? c.lineTo(x, yy + 1.5) : c.moveTo(x, yy + 1.5)); c.stroke(); } // viền trăng lạnh trên sống núi
       // vệt sườn núi
-      c.globalCompositeOperation = 'source-atop'; /* chỉ vẽ trong thân núi, không quệt vệt chéo lên trời */ c.strokeStyle = 'rgba(255,255,255,0.022)'; c.lineWidth = 7; for (let q = 0; q < 60; q++) { const x = r() * w; c.beginPath(); c.moveTo(x, h * 0.4 + r() * h * 0.3); c.lineTo(x + (q % 2 ? 1 : -1) * (30 + r() * 60), h); c.stroke(); }
+      c.globalCompositeOperation = 'source-atop'; /* chỉ vẽ trong thân núi, không quệt vệt chéo lên trời */ c.strokeStyle = 'rgba(255,255,255,0.022)'; c.lineWidth = 7; for (let q = 0; q < (DEMN ? 0 : 60); q++) { const x = r() * w; c.beginPath(); c.moveTo(x, h * 0.4 + r() * h * 0.3); c.lineTo(x + (q % 2 ? 1 : -1) * (30 + r() * 60), h); c.stroke(); }
     });
     tex.wrapS = THREE.RepeatWrapping; tex.repeat.set(1, 1);
     const m = new THREE.Mesh(new THREE.CylinderGeometry(R, R, Hh, 64, 1, true), new THREE.MeshBasicMaterial({ map: tex, transparent: true, side: THREE.BackSide, fog: false, depthWrite: false }));

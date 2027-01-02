@@ -64,6 +64,9 @@ export async function taoThu(k, h) {
   const thu = await ThuVat.nap(k, h.ten, { vi: h.vi || (h.duong ? h.duong[0].slice(1) : [0, 0, 0]), huong: h.huong ?? 0, dai: h.dai, long: h.long, yen: h.yen, chan_yen: h.chan_yen });
   if (h.lich) thu.phat(h.lich); thu.nhin = h.nhin || null; thu.khi = false;
   const D = h.duong; const xo = h.xoay;
+  // N12: ngựa đi theo đường → chọn clip + nhịp theo tốc độ thật (hết trượt chân: trước lịch 'di' nhịp 1 cho mọi tốc độ). Tắt: "tu_dong": false
+  if (h.ten === 'ngua' && D && D.length >= 2 && h.tu_dong !== false) { const tocAt = t => { for (let i = 0; i < D.length - 1; i++) if (t >= D[i][0] && t < D[i + 1][0]) return Math.hypot(D[i + 1][1] - D[i][1], D[i + 1][3] - D[i][3]) / Math.max(1e-3, D[i + 1][0] - D[i][0]); return 0; };
+    thu.tuDong = t => { const sp = tocAt(t); if (sp > 3.2) return { clip: 'chay', toc: clamp(sp / 6, 0.7, 1.4), lap: true, tron: 0.3 }; if (sp > 0.05) return { clip: 'di', toc: clamp(sp / 1.5, 0.45, 1.6), lap: true, tron: 0.3 }; return { clip: ((t + 3) % 9) < 6 ? 'dung' : 'dung2', toc: 1, lap: true, tron: 0.5 }; }; }
   chay(k, thu, (t) => {
     if (D) { let a = D[0], b = D[D.length - 1]; for (let i = 0; i < D.length - 1; i++) if (t >= D[i][0] && t <= D[i + 1][0]) { a = D[i]; b = D[i + 1]; }
       const u = t <= D[0][0] ? 0 : t >= D[D.length - 1][0] ? 1 : clamp((t - a[0]) / Math.max(1e-3, b[0] - a[0])); if (t <= D[0][0]) b = a; if (t >= D[D.length - 1][0]) a = b;

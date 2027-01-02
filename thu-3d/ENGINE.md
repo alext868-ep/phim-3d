@@ -187,3 +187,9 @@ Sinh lại: `python shot/mau-chuan/_viet.py && python giong.py mau-chuan`; Mac: 
   Tuỳ chọn trong mục `hu`: `"long": 0..5` hoặc `[[lông],[cẳng],[bụng],[bờm],[mõm]]` (sRGB), `"chan_yen": [r,g,b]`, `"yen": false` (ngựa trần). Ngựa kéo xe (`xe-ngua`) tự trần, màu theo tên xe; `"long"` trong mục xe cũng dùng được.
 - **Cưỡi** (`cuoi-ngua`): yên mặc định 1,47 m (= lưng ngựa 1,42 m; trước 1,12 làm người lún 30 cm vào mình ngựa, chân chạm đất), hông lùi `"lui": 0.3` vào giữa yên, chân xỏ bàn đạp, tay cầm cương thấp, khuỷu gập. Cương tự nối vào đúng bàn tay người cưỡi đứng gần gốc ngựa nhất.
 - **Máy** (`mayquay.js`): trung/ cận/ đặc tả người đang cưỡi ngựa tự xoay ra ≥ 62° so với hướng ngựa + nâng 0,12 m → đầu cổ ngựa không che nửa khung. Tắt: `"ne_ngua": false` trong mốc máy.
+
+### Trại + đêm ngoài trời (phim-my-thuat 02/01/2027, backlog N12/N13)
+- `engine/trai.js`: `leuVai(s, [x,0,z], gocY, {mau, dai, rong, cao, hat})` lều vải mái chữ A (cột, xà nóc, mái võng, vách sau, cửa vén hai vạt, dây néo + cọc; cửa theo +x cục bộ) · `xeTieu(s, [x,0,z], gocY, {bat, co, hat, cang, cang_dai})` xe tiêu gỗ 2 bánh nan (thành ván, càng chống đất, hàng phủ bạt buộc dây, cờ tiêu tam giác). Bối cảnh `quan-dao` + `"bc": {"trai": true}` tự dùng.
+- Tấm vải mỏng hai mặt: **không bật viền mực** (`outline: false`) — vỏ ngược dẫm độ sâu với mặt → mảng đen loang.
+- Đêm (`gio` chứa "dem"): `nuiXa` tự tối núi thành bóng + viền trăng sống núi (tắt `nuiXa(k, {dem: false})`); hậu kỳ thêm **viền trăng** fresnel lạnh cho vật tĩnh mặt đứng — chỉnh `"dienanh": {"vien_trang": 0.5}` (0 = tắt; ban ngày cũng bật được nếu cần viền).
+- Ngựa đi theo `duong`: clip + nhịp tự theo tốc độ (đứng < 0,05 m/s, đi ≤ 3,2 m/s nhịp = tốc/1,5, trên đó phi). Giữ lịch tay: `"tu_dong": false`.

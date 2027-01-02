@@ -260,7 +260,7 @@ export class DienAnh {
 
   // chuẩn hoá vật liệu ShaderMaterial tự viết (trời, hạt, vệt): trước đây ghi thẳng giá trị màn hình sRGB → nay dựng HDR tuyến tính nên đổi về tuyến tính
   _tuyenTinh() {
-    const van = this.p.van ?? 1;
+    const van = this.p.van ?? 1; const vt = /dem/.test(this.k.gio || '') ? (this.p.vien_trang ?? 0.5) : (this.p.vien_trang || 0);
     this.k.scene.traverse(o => { const ms = o.material ? [].concat(o.material) : []; for (const m of ms) {
       // vân chi tiết theo vị trí thế giới cho bề mặt bối cảnh (toon): loang lớn ~4 m + vân nhỏ ~0,5 m → hết mặt phẳng nhựa, hết nhoè texture kéo dãn
       if (van > 0 && m && m.isMeshToonMaterial && !m.userData._van && !o.isSkinnedMesh && !o.isInstancedMesh && !m.transparent) { m.userData._van = 1; const cu = m.onBeforeCompile;
@@ -274,6 +274,12 @@ float nV(vec3 x){ vec3 i = floor(x), f = fract(x); f = f*f*(3.-2.*f); return mix
             .replace('#include <map_fragment>', `#include <map_fragment>
 { float vl = nV(vWpV*.25)*.6 + nV(vWpV*.6)*.4; float vn = nV(vWpV*2.1)*.6 + nV(vWpV*5.3)*.4; diffuseColor.rgb *= 1. + ${(0.3 * van).toFixed(3)}*(vl - .5) + ${(0.16 * van).toFixed(3)}*(vn - .5); }`); };
         m.customProgramCacheKey = () => 'van' + van + (cu ? cu.toString() : ''); /* kèm mã riêng (sọc hổ…), không thì dùng nhầm chương trình của vật khác */ m.needsUpdate = true; }
+      // N13 viền trăng đêm: fresnel lạnh trên mặt đứng của vật tĩnh (cây, xe, lều, nhà) → tán cây đêm có khối thay vì mảng đen; mặt ngang (đất, mái bằng) không sáng. "vien_trang": 0 tắt
+      if (vt > 0 && m && m.isMeshToonMaterial && !m.userData._vt && !o.isSkinnedMesh && !m.transparent) { m.userData._vt = 1; const cu2 = m.onBeforeCompile, ck = m.customProgramCacheKey;
+        m.onBeforeCompile = (sh, r) => { cu2?.call(m, sh, r); sh.fragmentShader = sh.fragmentShader.replace('#include <opaque_fragment>', `{ vec3 nW = normalize((vec4(normal, 0.) * viewMatrix).xyz); float fr = pow(1. - clamp(abs(dot(normal, normalize(vViewPosition))), 0., 1.), 2.5);
+  outgoingLight += vec3(.42, .52, .82) * fr * smoothstep(.8, .25, abs(nW.y)) * ${vt.toFixed(3)}; }
+#include <opaque_fragment>`); };
+        m.customProgramCacheKey = () => (ck ? ck.call(m) : '') + 'vt' + vt; m.needsUpdate = true; }
       if (!m || m.userData._tt || !(m.isShaderMaterial) || m.isRawShaderMaterial || m.isMToonMaterial || /MToon/.test(m.type || '') || m.uniforms?.litFactor) continue;
       m.userData._tt = 1; const sang = m.blending === THREE.AdditiveBlending ? (this.p.hat_sang ?? 1.5) : 1.0;
       m.onBeforeCompile = (sh) => { sh.fragmentShader = sh.fragmentShader.replace(/}\s*$/, `  gl_FragColor.rgb = pow(max(gl_FragColor.rgb, 0.), vec3(2.2)) * ${sang.toFixed(2)};\n}`); };
