@@ -2,7 +2,7 @@
 # Cùng công thức nguyCo() ở engine/anquyet.js. Chạy: python shot/soat_tay.py [tap-24 tap-39 …]  (không ghi = mọi tập)
 import json, os, sys, glob, math
 D = os.path.dirname(os.path.abspath(__file__))
-VAI = {'R': (-0.17, 1.32, 0.0), 'L': (0.17, 1.32, 0.0)}; TAM = 0.5
+VAI = {'R': (-0.12, 1.12, 0.0), 'L': (0.12, 1.12, 0.0)}; TAM = 0.37  # đo trên mẫu thật (như engine/anquyet.js)
 TAY = {'chi_cu': None}  # preset engine đã sửa ('chi'); tư thế trong shot mới là nguồn chính
 cl = lambda x: max(0.0, min(1.0, x))
 def nguy(h, s, p=None):  # p: tư thế — drop/ spine hạ vai (như vaiThat() ở engine)

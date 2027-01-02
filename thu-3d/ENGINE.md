@@ -37,7 +37,7 @@ node dung_tap.mjs tap-01 --song 3    # render mọi shot đã đổi -> khung-ta
   "hk": { "fade_vao": 0.3, "rung": [[1.6, 0.15]], "loc": "saturate(0.6)" },
   "am": { "nen": [["de", 0.12]], "sfx": [["bat-dua", 0, 0.35, 4]], "nhac": "em", "nhac_to": 0.4 } }
 ```
-Hướng (`huong`, độ): 0 = nhìn +z (nam), 90 = +x (đông), -90 = tây, 180 = bắc. Toạ độ tay/chân trong `tu-the` là hệ nhân vật kiểu Seed-san (x = bên trái nhân vật, z = trước mặt), engine tự co theo cỡ người.
+Hướng (`huong`, độ): 0 = nhìn +z (nam), 90 = +x (đông), -90 = tây, 180 = bắc. Toạ độ tay/chân trong `tu-the` là hệ nhân vật kiểu Seed-san (x = bên trái nhân vật, z = trước mặt), engine tự co theo cỡ người. **Số đo thật của mọi mẫu hiện dùng (03/01/2027, render dò):** vai ở y ≈ 1,12, cách giữa ±0,12; tầm cả cánh tay ≈ 0,37; đầu (xương head) ≈ 1,23 — KHÔNG phải vai 1,32/ tầm 0,5 của Seed-san cũ (co theo hông ≈ ×1,2 nên tay viết theo số cũ bị đẩy lên ngang vai/ mặt, duỗi thẳng). Viết tay giữ lâu: cách vai ≤ 0,3 (khuỷu gập), cao ≤ 1,05 − drop nếu không cố ý che mặt. Công thức trận (`tran_dau.py` `_than`) đã đổi hết thế sang số thật.
 
 ## Đề xuất chờ tích hợp (phim-nghien-cuu → phim-my-thuat quyết)
 `de-xuat/README.md`: (1) nhép miệng theo âm tiết tiếng Việt `de-xuat/viseme_vi.py` (thêm `vis` vào giong.json); (2) che khuất môi trường N8AO (gói `n8ao` + `postprocessing` đã cài, thử ở `de-xuat/thu-n8ao.html`); (3) nhịp anime `nhip: 2`; (4) động tác `.vrma` từ mocap CMU.

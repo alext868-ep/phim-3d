@@ -47,6 +47,11 @@ NHIP = [
 ]
 S = tran_kich_ban('k', a=dict(id='tl', ma=TL, vi=[-1.6, 0.0], mau='luc'), b=dict(id='lp', ma=LP, vi=[1.6, 0.0], mau='lam'), nhip=NHIP, nen=NEN, cao=0.6, xem=XEM, seed=48, ben=1)
 
+for _s in S:  # Mac 02/01 23:24: cận Âu Dương ở kg bị lan can che mặt → góc bên kia (giữ khi dựng lại)
+    if _s['ma'] == 'kg':
+        for _m in _s.get('may', []):
+            if _m.get('kieu') == 'can' and _m.get('nv') == 'ad' and _m.get('goc') == -30: _m.update(ong=70, goc=35)
+
 if __name__ == '__main__':
     for s in S: json.dump(s, open(os.path.join(D, s['ma'] + '.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     json.dump(dict(ma='tran-t24', tieu_de='Tiên Nghịch — Tập 24: khối đánh viết lại (tran_kich_ban)', shots=[s['ma'] for s in S]), open(os.path.join(D, 'tap.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)

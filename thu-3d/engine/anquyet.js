@@ -92,7 +92,7 @@ export function apAn(p, d, t, hdCur) {
 }
 
 // ---------- CHỐNG CƯƠNG THI ----------
-const VAI = { R: V(-0.17, 1.32, 0.0), L: V(0.17, 1.32, 0.0) }, TAM = 0.5; // vai + tầm với cánh tay (hệ Seed-san)
+const VAI = { R: V(-0.12, 1.12, 0.0), L: V(0.12, 1.12, 0.0) }, TAM = 0.37; // vai + tầm với cánh tay (hệ số tư thế; đo trên mẫu thật 03/01/2027 — số cũ 1,32/0,5 của Seed-san làm bộ chống bỏ sót thế thủ duỗi thẳng)
 export function vaiThat(s, p) { // vai sau khi hạ người (drop) + cúi/ ngửa lưng — thủ thế hạ 0,1–0,25 m làm vai thấp ngang tay (mau-canh-danh kb/kd/ke)
   const sp = (p?.spine || [])[0] || 0, dr = p?.drop || 0; return VAI[s].clone().add(V(0, -dr - 0.45 * (1 - Math.cos(sp)), 0));
 }

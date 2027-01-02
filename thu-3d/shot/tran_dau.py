@@ -70,6 +70,17 @@ P = {
     'tho': dict(handR=[-0.18, 0.92, 0.2], handL=[0.2, 0.95, 0.16], fingR='palm', fingL='palm', spine=[0.3, 0, 0], head=[0.15, 0, 0], drop=0.14),
     'ne': dict(handR=[-0.18, 1.08, 0.26], handL=[0.18, 1.02, 0.2], fingR='palm', fingL='palm', spine=[0.1, 0.5, 0.25], drop=0.25),
 }
+# Các số tay ở trên viết theo thân Seed-san cũ (vai 1,32, tầm tay 0,5). Mẫu nhân vật hiện dùng đo được vai ~1,12, tầm tay ~0,37 (hệ số tư thế,
+# render dò 03/01/2027: au-duong, trieu-long, nam-thuy-linh-can, vuong-lam…) → giữ nguyên GÓC tay như thiết kế, đổi toạ độ quanh vai thật.
+# Trước đây: thế thủ thành tay duỗi ngang vai ("cương thi"), thế đỡ/ né tay cao hơn đầu ("tay che mặt" 56 lần/ mẫu).
+VAI_GOC, VAI_THAT, K_TAY = 1.32, 1.12, 0.74
+def _than(h, s):
+    x0, x1 = (-0.17, -0.12) if s == 'R' else (0.17, 0.12)
+    return [round(x1 + (h[0] - x0) * K_TAY, 3), round(VAI_THAT + (h[1] - VAI_GOC) * K_TAY, 3), round(h[2] * K_TAY, 3)]
+for _p in P.values():
+    for _s in 'RL': _p['hand' + _s] = _than(_p['hand' + _s], _s)
+P['cho']['handR'] = [-0.15, 0.82, 0.22]  # thủ: khuỷu gập rõ (tầm 0,8), kiếm chỉ trước bụng — không duỗi thẳng khi giữ lâu
+
 CLIP = {'chi': 'chem-ra', 'chuong': 'chuong', 'can': ['dam-thang', 'chem-vao', 'cui-cho', 'da-vong', 'lien-quyen'], 'phi-kiem': 'chieu-len',
         'do': 'do-don', 'ne': 'ne-xoay', 'trung': 'trung-don', 'bay': 'nga-ngua', 'cho': None,  # thế chờ: tư thế thủ của engine (tay thấp, kiếm chỉ) — clip fight_idle là thủ thế quyền Anh tay ngang mặt, nhìn xa như gãi đầu, không hợp tiên hiệp (tự soát tran-t24 15:24Z)
         'ket_an': 'phap-the', 'tho': None, 'dai-kiem-khi': 'quet-chieu', 'dai-chuong': 'song-chuong'}

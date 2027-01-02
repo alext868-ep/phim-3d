@@ -149,6 +149,12 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## CẢNH ĐÁNH LƯỢT 21 — gốc chung của "cương thi" + "tay che mặt" trong trận (phim-canh-danh 03/01/2027)
+- Nháp Mac 23:26 (sau bản sửa lượt 20) vẫn báo cương thi ở đầu shot. Render dò 2 khung nhỏ (Idle) đo xương thật: **mọi mẫu nhân vật hiện dùng có vai ở 1,12 và tầm tay 0,37 (hệ số tư thế), không phải 1,32/ 0,5 của Seed-san cũ**. Engine co đích tay theo hông (×~1,2) nên thế viết theo số cũ bị đẩy lên: thế thủ thành tay duỗi ngang vai, thế đỡ/ né/ kết ấn tay cao ngang hoặc quá đầu (56 lần "tay che mặt"/ mẫu).
+- Sửa: (1) `tran_dau.py` đổi mọi thế `P` sang thân thật, giữ góc tay như thiết kế (`_than`); thế thủ gập khuỷu rõ. (2) Bộ chống cương thi (`anquyet.js`) + `soat_tay.py` dùng số đo thật. (3) Góc máy Mac sửa tay ở tran-t24/kg đưa vào `_viet.py` (dựng lại không mất). Thử 60 khung mau-canh-danh ka/kb: **0 cảnh báo** cương thi/ che mặt (trước: có ở 1,0 s và 1,8 s).
+- Ghi số đo vào ENGINE.md cho mọi phiên viết tư thế.
+- RENDER LẠI: tran-t24, mau-canh-danh (nháp, đã trong HANG-RENDER). Tập khác: cuốn chiếu — trận viết bằng `tran_dau`/`tran_kich_ban` từ nay tự đúng; bộ chống cương thi mới áp mọi tập khi dựng.
+
 ## CẢNH ĐÁNH LƯỢT 20 — theo log kiểm nháp Mac 23:01 (mau-canh-danh, tran-t24, mau-trieu-hoi) + K9 (phim-canh-danh 03/01/2027)
 - **Gốc của tay "cương thi" còn sót (K9)**: bộ chống lấy vai ở tư thế đứng thẳng, nhưng thế thủ hạ người 0,1–0,25 m + cúi lưng → vai thật thấp ngang tay, tay đẩy chưởng/ kiếm chỉ thành duỗi ngang vai mà không bị bắt. Nay `vaiThat()` (anquyet.js) tính vai sau `drop` + cúi lưng; cả bộ chống lẫn `shot/soat_tay.py` dùng chung. Thử trên các tư thế bị báo (mau-canh-danh kb/kd/ke): mức nguy 0 → 0,86–1 → engine gập khuỷu sau 0,6–1 s giữ. Áp mọi tập, mọi người, không cần sửa shot.
 - **Đấu thủ "đứng đơ > 3 s lúc có thoại"** (tran-t24 kb/kc/kd/kg): `tran_dau.py` chỉ tắt diễn xuất tự động ở nhịp đánh thuần; nhịp có thoại đè lên thì đấu thủ vẫn quay đầu/ liếc/ đổi mặt/ thở theo câu (cử chỉ tay không chạy vì đang ở thế đánh `tu-the`). Đã dựng lại JSON tran-t24 + mau-canh-danh.
