@@ -1,0 +1,125 @@
+{
+ "dai": 3.6,
+ "boicanh": "thuong-tung",
+ "gio": "dem",
+ "bc": {
+  "cau": true,
+  "ngoc_sang": -5
+ },
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "nui-den",
+   "duong": [
+    [
+     0,
+     8,
+     300,
+     0,
+     260
+    ]
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo-tia",
+   "vi": [
+    24.8,
+    26.4,
+    0.3
+   ],
+   "co": 6
+  }
+ ],
+ "nv": {
+  "pnt": {
+   "ma": "phac-nam-tu",
+   "co": 1.35,
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      26,
+      0
+     ],
+     "huong": -90,
+     "p": {
+      "cao": 24,
+      "handR": [
+       -0.3,
+       1.5,
+       0.5
+      ],
+      "fingR": "palm"
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      26,
+      0
+     ],
+     "huong": -90,
+     "p": {
+      "cao": 24,
+      "handR": [
+       -0.05,
+       1.35,
+       0.3
+      ],
+      "fingR": "chi",
+      "handL": [
+       0.05,
+       1.35,
+       0.3
+      ],
+      "fingL": "chi"
+     },
+     "t0": 1.4
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.6,
+    "aa": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    22,
+    26.2,
+    2.2
+   ],
+   "nhin": [
+    25,
+    26.2,
+    0.2
+   ],
+   "fov": 40
+  }
+ ],
+ "chu": [
+  {
+   "text": "Hồ lô đỏ tía",
+   "kieu": "goc",
+   "tu": 0.6,
+   "den": 3.2
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.75)"
+ },
+ "ma": "s09"
+}

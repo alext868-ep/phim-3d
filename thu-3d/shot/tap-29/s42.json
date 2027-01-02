@@ -1,0 +1,116 @@
+{
+ "dai": 3.0,
+ "boicanh": "thuong-tung",
+ "gio": "may-xam",
+ "bc": {
+  "cau": true,
+  "ngoc_sang": -5,
+  "ngoc_vo": [
+   [
+    -9,
+    3
+   ],
+   [
+    -9,
+    5
+   ],
+   [
+    -9,
+    1
+   ],
+   [
+    -9,
+    6
+   ],
+   [
+    -9,
+    2
+   ],
+   [
+    -9,
+    4
+   ],
+   [
+    0.4,
+    0
+   ],
+   [
+    0.5,
+    7
+   ]
+  ],
+  "cau_gay": -9
+ },
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "lvc": {
+   "ma": "luu-van-cu",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      -1.6,
+      -0.8
+     ],
+     "huong": 90
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      -1.6,
+      -0.8
+     ],
+     "huong": 90,
+     "t0": 0.8
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "lvc",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "lvc",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.72)"
+ },
+ "thoai": [
+  {
+   "vai": "lvc",
+   "text": "Tiền bối — xin nể tình hai phái…",
+   "at": 0.6,
+   "nv": "lvc"
+  }
+ ],
+ "ma": "s42"
+}

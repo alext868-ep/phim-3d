@@ -1,0 +1,153 @@
+{
+ "dai": 3.6,
+ "boicanh": "thuong-tung",
+ "gio": "dem",
+ "bc": {
+  "cau": true,
+  "ngoc_sang": -5,
+  "ngoc_vo": [
+   [
+    -9,
+    3
+   ],
+   [
+    -9,
+    5
+   ],
+   [
+    -9,
+    1
+   ],
+   [
+    -9,
+    6
+   ]
+  ]
+ },
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "cot-sang",
+   "a": [
+    9.25,
+    6.6,
+    3.8
+   ],
+   "b": [
+    2.3125,
+    29,
+    0.95
+   ],
+   "r0": 0.35,
+   "r1": 0.7
+  },
+  {
+   "loai": "cot-sang",
+   "a": [
+    9.23,
+    6.6,
+    -3.85
+   ],
+   "b": [
+    2.3075,
+    29,
+    -0.9625
+   ],
+   "r0": 0.35,
+   "r1": 0.7
+  }
+ ],
+ "nv": {
+  "lpn": {
+   "ma": "lao-phu-nhan-ket-dan",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      9.23,
+      -3.85
+     ],
+     "cao": 6.5,
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.05,
+       1.15,
+       0.3
+      ],
+      "handL": [
+       0.05,
+       1.15,
+       0.3
+      ],
+      "fingR": "chi",
+      "fingL": "chi"
+     },
+     "dao": {
+      "handR": [
+       0.012,
+       0.01,
+       0,
+       11
+      ],
+      "handL": [
+       -0.012,
+       0.01,
+       0,
+       11
+      ]
+     }
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 1.0
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "lpn",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.6,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "lpn",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7) sepia(0.35) saturate(1.5) hue-rotate(-15deg)"
+ },
+ "thoai": [
+  {
+   "vai": "lpn",
+   "text": "Phác Nam Tử tiền bối — thứ khó tuân lệnh!",
+   "to": 1.2,
+   "at": 0.3,
+   "nv": "lpn"
+  }
+ ],
+ "ma": "s24"
+}

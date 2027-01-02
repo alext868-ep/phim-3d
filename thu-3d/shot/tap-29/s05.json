@@ -1,0 +1,141 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#3a2020",
+  "den": false,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.4,
+    0,
+    -0.2
+   ],
+   "w": 1.2,
+   "d": 0.7,
+   "h": 0.72
+  }
+ ],
+ "nv": {
+  "b": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      0.2,
+      -0.2
+     ],
+     "huong": 20
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.7,
+    "sad": 0.5
+   }
+  },
+  "m": {
+   "ma": "dan-lang-2",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      0.75,
+      -0.1
+     ],
+     "huong": -20
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.8
+   }
+  },
+  "c": {
+   "ma": "dan-lang-4",
+   "co": 0.6,
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.5,
+      0.2
+     ],
+     "huong": 0,
+     "p": {
+      "drop": 0.45,
+      "handL": [
+       0.1,
+       0.95,
+       0.0
+      ],
+      "handR": [
+       -0.1,
+       0.95,
+       0.0
+      ],
+      "fingL": "palm",
+      "fingR": "palm"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "blink": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.9,
+    0.6,
+    1.6
+   ],
+   "nhin": [
+    0.45,
+    0.45,
+    -0.1
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    0.6,
+    0.3
+   ],
+   [
+    2.2,
+    0.3
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Dân các làng, trấn, huyện quanh đó — ai nấy sợ hãi nấp trong nhà.",
+   "at": 0.3
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "no",
+    0.6,
+    0.3
+   ],
+   [
+    "no",
+    2.2,
+    0.3
+   ]
+  ]
+ },
+ "ma": "s05"
+}

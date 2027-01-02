@@ -1,0 +1,60 @@
+{
+ "dai": 4.0,
+ "boicanh": "nha-vuong",
+ "gio": "trang-dem",
+ "bc": {
+  "tam_hop": true
+ },
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    13,
+    2.2,
+    3.0
+   ],
+   "nhin": [
+    8.2,
+    2.2,
+    1.5
+   ],
+   "fov": 44,
+   "den": {
+    "vi": [
+     16,
+     3.0,
+     4.2
+    ]
+   }
+  }
+ ],
+ "chu": [
+  {
+   "text": "Hết phần Hằng Nhạc",
+   "kieu": "giua",
+   "tu": 1.2,
+   "den": 2.6
+  },
+  {
+   "text": "Tập sau: Bốn năm",
+   "kieu": "giua",
+   "tu": 2.8,
+   "den": 4.0
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.6
+ },
+ "am": {
+  "nen": [
+   [
+    "de",
+    0.4
+   ]
+  ],
+  "nhac": "lang",
+  "nhac_to": 0.35
+ },
+ "ma": "s46"
+}

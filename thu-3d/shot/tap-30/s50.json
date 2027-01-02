@@ -1,0 +1,104 @@
+{
+ "dai": 4.6,
+ "boicanh": "nha-vuong",
+ "gio": "sang-suong",
+ "bc": {
+  "tam_hop": true
+ },
+ "hu": [
+  {
+   "loai": "khoi",
+   "vi": [
+    -6.3,
+    3.0,
+    -1.0
+   ],
+   "cao": 2.0,
+   "n": 10,
+   "co": 0.25,
+   "a": 0.35
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      20,
+      1.6
+     ],
+     "den": [
+      12,
+      1.5
+     ],
+     "t0": 0,
+     "t1": 4.6
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ],
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    22,
+    1.8,
+    4.5
+   ],
+   "nhin": [
+    10,
+    1.6,
+    1.2
+   ],
+   "fov": 46
+  }
+ ],
+ "chu": [
+  {
+   "text": "Tập sau: Về nhà",
+   "kieu": "giua",
+   "tu": 3.2,
+   "den": 4.6
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.6
+ },
+ "am": {
+  "nhac": "lang",
+  "nhac_to": 0.35
+ },
+ "ma": "s50"
+}

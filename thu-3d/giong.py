@@ -28,6 +28,7 @@ VAI = {
     'by': ('vi-VN-NamMinhNeural', '+10%', '+0Hz', '-5%'),    # đệ tử áo trắng: lười, kiêu
     'kd': ('vi-VN-NamMinhNeural', '+18%', '-4Hz', '-10%'),
     'kd2': ('vi-VN-NamMinhNeural', '+24%', '+2Hz', '-5%'), 'kd3': ('vi-VN-NamMinhNeural', '+10%', '-12Hz', '+5%'), 'nkd': ('vi-VN-HoaiMyNeural', '+4%', '+12Hz', '+0%'),
+    'th': ('vi-VN-NamMinhNeural', '-2%', '-4Hz', '-5%'), 'th28': ('vi-VN-NamMinhNeural', '+0%', '-18Hz', '+0%'), 'bt': ('vi-VN-NamMinhNeural', '-6%', '-24Hz', '+5%'),  # Tống Hành (the thé), Trương Hổ 28t, Bạch Triển
     'lt': ('vi-VN-NamMinhNeural', '+2%', '-20Hz', '+5%'), 'ds': ('vi-VN-NamMinhNeural', '+14%', '+4Hz', '+0%'), 'lln': ('vi-VN-NamMinhNeural', '+6%', '-26Hz', '+0%'), 'vts': ('vi-VN-NamMinhNeural', '-4%', '-10Hz', '+0%'),  # Liễu Tam, Dương Sâm, Lưu Lão Ngũ, Vương tiên sinh
     'vl4': ('vi-VN-NamMinhNeural', '-4%', '-6Hz', '+0%'), 'lh': ('vi-VN-NamMinhNeural', '+0%', '-14Hz', '+0%'), 'tp': ('vi-VN-HoaiMyNeural', '+6%', '+6Hz', '+0%'), 'tsd': ('vi-VN-HoaiMyNeural', '+12%', '+30Hz', '+0%'),  # Vương Lâm 24t, Lịch Hải, Từ Phi, tiểu sư đệ
     'tl': ('vi-VN-NamMinhNeural', '+18%', '+10Hz', '+0%'),  # Tiểu Lục: trai làng vui vẻ

@@ -1,0 +1,165 @@
+{
+ "dai": 3.0,
+ "boicanh": "thuong-tung",
+ "gio": "dem",
+ "bc": {
+  "cau": true,
+  "ngoc_sang": -5
+ },
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "dam-nguoi",
+   "tam": [
+    -6.0,
+    1.0
+   ],
+   "n": 40,
+   "r": 2.4,
+   "dx": 0.9,
+   "dz": 1.8,
+   "huong": 90
+  }
+ ],
+ "quan_chung": 10,
+ "quan_chung_mau": [
+  [
+   0.75,
+   0.18,
+   0.14
+  ],
+  [
+   0.95,
+   0.95,
+   0.97
+  ],
+  [
+   0.55,
+   0.42,
+   0.3
+  ],
+  [
+   0.8,
+   0.3,
+   0.3
+  ]
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -5.0,
+      3.0
+     ],
+     "huong": 70,
+     "p": {
+      "handR": [
+       -0.2,
+       0.95,
+       0.1
+      ],
+      "fingR": "fist",
+      "head": [
+       -0.45,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ],
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      26,
+      26,
+      0
+     ]
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.7,
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7) sepia(0.35) saturate(1.5) hue-rotate(-15deg)"
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Đây… là Nguyên Anh…",
+   "nghi": true,
+   "at": 0.4,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s16"
+}

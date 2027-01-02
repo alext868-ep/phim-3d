@@ -1,0 +1,41 @@
+{
+ "dai": 3.0,
+ "boicanh": "nha-vuong",
+ "gio": "trang-dem",
+ "bc": {
+  "tam_hop": true
+ },
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    10,
+    3.5,
+    9
+   ],
+   "nhin": [
+    1,
+    1.4,
+    -2
+   ],
+   "fov": 52
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Cha mẹ hỏi han tới tận khuya — mới chịu đi ngủ.",
+   "at": 0.3
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "de",
+    0.3
+   ]
+  ]
+ },
+ "ma": "s45"
+}

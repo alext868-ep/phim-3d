@@ -1,0 +1,112 @@
+{
+ "dai": 4.0,
+ "boicanh": "thuong-tung",
+ "gio": "dem",
+ "bc": {
+  "cau": true,
+  "ngoc_sang": -5
+ },
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "nui-den",
+   "duong": [
+    [
+     0,
+     8,
+     1100,
+     0,
+     910
+    ]
+   ],
+   "lua": -5
+  }
+ ],
+ "nv": {
+  "pnt": {
+   "ma": "phac-nam-tu",
+   "co": 1.35,
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      26,
+      0
+     ],
+     "huong": -90,
+     "p": {
+      "cao": 24,
+      "handR": [
+       -0.1,
+       1.75,
+       0.5
+      ],
+      "fingR": "chi",
+      "handL": [
+       0.1,
+       1.75,
+       0.5
+      ],
+      "fingL": "chi"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.9
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "pnt",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "pnt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.5) sepia(0.35) saturate(1.5) hue-rotate(-15deg)"
+ },
+ "chu": [
+  {
+   "text": "Lạc — rơi xuống",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 3.8
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "pnt",
+   "text": "Lạc!",
+   "to": 1.3,
+   "at": 0.4,
+   "nv": "pnt"
+  }
+ ],
+ "ma": "s29"
+}

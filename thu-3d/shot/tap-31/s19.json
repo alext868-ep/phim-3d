@@ -1,0 +1,112 @@
+{
+ "dai": 3.6,
+ "boicanh": "nha-vuong",
+ "gio": "sang",
+ "bc": {
+  "tam_hop": true
+ },
+ "nv": {
+  "me": {
+   "ma": "me-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.0,
+      -2.3
+     ],
+     "huong": 110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      5.4,
+      0.6
+     ],
+     "den": [
+      0.8,
+      -2.05
+     ],
+     "t0": 0,
+     "t1": 1.6
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      0.8,
+      -2.05
+     ],
+     "huong": -70,
+     "t0": 1.7
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ],
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.7
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.8,
+    1.4,
+    0.6
+   ],
+   "nhin": [
+    0.4,
+    1.0,
+    -2.2
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Mẹ — Thiết Trụ về thăm mẹ.",
+   "at": 2.2,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s19"
+}

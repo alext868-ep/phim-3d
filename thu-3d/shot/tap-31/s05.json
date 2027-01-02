@@ -1,0 +1,90 @@
+{
+ "dai": 4.6,
+ "boicanh": "nha-vuong",
+ "gio": "sang",
+ "bc": {
+  "tam_hop": true
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    2.8,
+    0,
+    -0.1
+   ],
+   "cao": 0.42
+  }
+ ],
+ "nv": {
+  "tl": {
+   "ma": "tieu-luc",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      2.8,
+      0.42,
+      -0.1
+     ],
+     "huong": 150,
+     "tay": "dui"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:cha"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.8
+   }
+  },
+  "cha": {
+   "ma": "cha-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.9,
+      -0.3
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tl",
+   "text": "Sư phụ — anh Thiết Trụ là tiên nhân, con sao so được. Bằng một nửa thôi là con mãn nguyện rồi.",
+   "at": 0.3,
+   "nv": "tl"
+  }
+ ],
+ "ma": "s05"
+}

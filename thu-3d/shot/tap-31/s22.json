@@ -1,0 +1,105 @@
+{
+ "dai": 4.0,
+ "boicanh": "nha-vuong",
+ "gio": "sang",
+ "bc": {
+  "tam_hop": true
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    2.8,
+    0,
+    -0.1
+   ],
+   "cao": 0.42
+  }
+ ],
+ "nv": {
+  "cha": {
+   "ma": "cha-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.0,
+      0.0
+     ],
+     "huong": -110,
+     "tay": "sau"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      4.0,
+      0.0
+     ],
+     "huong": -80,
+     "tay": "sau",
+     "t0": 0.4,
+     "tu_huong": -110,
+     "xoay": 0.5
+    }
+   ],
+   "nhin": [
+    [
+     0.4,
+     "nv:tl"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  },
+  "tl": {
+   "ma": "tieu-luc",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      2.8,
+      0.42,
+      -0.1
+     ],
+     "huong": 150,
+     "tay": "dui"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "cha",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "cha",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "cha",
+   "text": "Tiểu Lục — về đi. Mấy hôm nay khỏi tới; anh Thiết Trụ đi rồi ta gọi.",
+   "at": 0.5,
+   "nv": "cha"
+  }
+ ],
+ "ma": "s22"
+}

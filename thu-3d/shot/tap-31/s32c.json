@@ -1,0 +1,115 @@
+{
+ "dai": 2.0,
+ "boicanh": "nha-vuong",
+ "gio": "sang",
+ "bc": {
+  "tam_hop": true
+ },
+ "hu": [
+  {
+   "loai": "hat-linh",
+   "tam": [
+    3.6,
+    0.6,
+    -0.6
+   ],
+   "r": 1.0,
+   "cao": 1.4,
+   "n": 30,
+   "mau": "vang2"
+  }
+ ],
+ "nv": {
+  "cha": {
+   "ma": "cha-gia",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      4.2,
+      0.2
+     ],
+     "huong": 200,
+     "p": {
+      "handR": [
+       -0.1,
+       1.0,
+       0.45
+      ],
+      "fingR": "chi"
+     }
+    }
+   ]
+  },
+  "tl": {
+   "ma": "tieu-luc",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      3.4,
+      -0.35
+     ],
+     "huong": 180,
+     "p": {
+      "spine": [
+       0.3,
+       0,
+       0
+      ],
+      "handR": [
+       -0.1,
+       0.9,
+       0.3
+      ],
+      "fingR": "cam"
+     }
+    }
+   ]
+  },
+  "h": {
+   "ma": "dan-lang-3",
+   "co": 0.9,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.8,
+      0.3
+     ],
+     "huong": 150,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    5.2,
+    1.6,
+    3.0
+   ],
+   "nhin": [
+    3.6,
+    1.0,
+    -0.3
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.25) brightness(0.95)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Cha giờ ít khắc gỗ, nhận mấy học trò truyền nghề — giỏi nhất là Tiểu Lục, học được năm sáu phần.",
+   "at": 0.1
+  }
+ ],
+ "ma": "s32c"
+}

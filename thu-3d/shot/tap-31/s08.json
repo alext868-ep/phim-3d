@@ -1,0 +1,120 @@
+{
+ "dai": 3.6,
+ "boicanh": "nha-vuong",
+ "gio": "sang",
+ "bc": {
+  "tam_hop": true
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    2.8,
+    0,
+    -0.1
+   ],
+   "cao": 0.42
+  }
+ ],
+ "nv": {
+  "cha": {
+   "ma": "cha-gia",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      3.9,
+      -0.3
+     ],
+     "huong": 180,
+     "p": {
+      "spine": [
+       0.25,
+       0,
+       0
+      ],
+      "handR": [
+       -0.1,
+       1.1,
+       0.35
+      ],
+      "fingR": "cam"
+     }
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7.4,
+      1.5
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ],
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    7.9,
+    1.55,
+    2.0
+   ],
+   "nhin": [
+    3.9,
+    1.2,
+    -0.3
+   ],
+   "fov": 36
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Cha. Thiết Trụ về rồi.",
+   "to": 0.85,
+   "at": 0.5,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s08"
+}

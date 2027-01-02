@@ -1,0 +1,66 @@
+{
+ "dai": 5.0,
+ "boicanh": "nha-vuong",
+ "gio": "sang",
+ "bc": {
+  "tam_hop": true
+ },
+ "nv": {
+  "cha": {
+   "ma": "cha-gia",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      4.0,
+      0.0
+     ],
+     "huong": -110,
+     "p": {
+      "tay": "sau",
+      "head": [
+       0.1,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.6,
+    "sad": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "cha",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "cha",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "cha",
+   "text": "Đàn bà! Con là tiên nhân — tất phải lấy việc lớn làm trọng. Khóc lóc thế này — ra thể thống gì!",
+   "at": 0.3,
+   "nv": "cha"
+  }
+ ],
+ "ma": "s21"
+}

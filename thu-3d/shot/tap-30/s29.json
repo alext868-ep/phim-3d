@@ -1,0 +1,190 @@
+{
+ "dai": 5.0,
+ "boicanh": "thuong-tung",
+ "gio": "may-xam",
+ "bc": {
+  "cau": true,
+  "ngoc_vo": [
+   [
+    -9,
+    0
+   ],
+   [
+    -9,
+    1
+   ],
+   [
+    -9,
+    2
+   ],
+   [
+    -9,
+    3
+   ],
+   [
+    -9,
+    4
+   ],
+   [
+    -9,
+    5
+   ],
+   [
+    -9,
+    6
+   ],
+   [
+    -9,
+    7
+   ]
+  ],
+  "cau_gay": -20
+ },
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.0,
+      3.0
+     ],
+     "huong": -90,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -5.0,
+      3.0
+     ],
+     "huong": 80,
+     "tay": "buong",
+     "t0": 1.0,
+     "tu_huong": -90,
+     "xoay": 0.8
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ],
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     1.2,
+     "nv:pnt"
+    ]
+   ],
+   "bieucam": [
+    [
+     3.4,
+     {
+      "angry": 0.3
+     }
+    ]
+   ]
+  },
+  "pnt": {
+   "ma": "phac-nam-tu",
+   "co": 1.35,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.6,
+      0.0
+     ],
+     "huong": -90,
+     "tay": "sau",
+     "cao": 0.6
+    }
+   ],
+   "cam": [
+    [
+     "kiem-tien",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0,
+       0.05
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Trên người ta quá nhiều bí mật. Vào Huyền Đạo Tông — nguy hiểm khó lường.",
+   "nghi": true,
+   "at": 0.4,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s29"
+}

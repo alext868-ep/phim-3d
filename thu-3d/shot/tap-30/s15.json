@@ -1,0 +1,188 @@
+{
+ "dai": 3.6,
+ "boicanh": "thuong-tung",
+ "gio": "may-xam",
+ "bc": {
+  "cau": true,
+  "ngoc_vo": [
+   [
+    -9,
+    0
+   ],
+   [
+    -9,
+    1
+   ],
+   [
+    -9,
+    2
+   ],
+   [
+    -9,
+    3
+   ],
+   [
+    -9,
+    4
+   ],
+   [
+    -9,
+    5
+   ],
+   [
+    -9,
+    6
+   ],
+   [
+    -9,
+    7
+   ]
+  ],
+  "cau_gay": -20
+ },
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "cm": {
+   "ma": "chuong-mon",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.2,
+      -1.2
+     ],
+     "huong": 80,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.5
+   },
+   "nhin": [
+    [
+     0,
+     "nv:dh"
+    ]
+   ]
+  },
+  "dh": {
+   "ma": "dao-hu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.4,
+      -2.0
+     ],
+     "huong": 80,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.5
+   },
+   "nhin": [
+    [
+     0,
+     "nv:cm"
+    ]
+   ]
+  },
+  "ma": {
+   "ma": "ma-truong-lao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.0,
+      -0.4
+     ],
+     "huong": 80,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.5
+   },
+   "nhin": [
+    [
+     0,
+     "nv:cm"
+    ]
+   ]
+  },
+  "l1": {
+   "ma": "ly-truong-lao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.6,
+      0.4
+     ],
+     "huong": 80,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.5
+   },
+   "nhin": [
+    [
+     0,
+     "nv:cm"
+    ]
+   ]
+  },
+  "l2": {
+   "ma": "tam-to",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.8,
+      -2.8
+     ],
+     "huong": 80,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.5
+   },
+   "nhin": [
+    [
+     0,
+     "nv:cm"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.4,
+    1.8,
+    -1.0
+   ],
+   "nhin": [
+    -4.4,
+    1.5,
+    -1.2
+   ],
+   "fov": 50
+  }
+ ],
+ "ma": "s15"
+}

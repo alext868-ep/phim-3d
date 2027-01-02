@@ -1,0 +1,47 @@
+{
+ "dai": 4.0,
+ "boicanh": "nha-vuong",
+ "gio": "sang-suong",
+ "bc": {
+  "tam_hop": true
+ },
+ "hu": [
+  {
+   "loai": "khoi",
+   "vi": [
+    -6.3,
+    3.0,
+    -1.0
+   ],
+   "cao": 2.0,
+   "n": 10,
+   "co": 0.25,
+   "a": 0.35
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    12,
+    7.5,
+    15
+   ],
+   "nhin": [
+    3,
+    1.2,
+    0
+   ],
+   "fov": 50
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Làng vẫn như xưa — chỉ có nhà mình, từ mấy gian nhà ngói nhỏ đã thành một tam hợp viện.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s44"
+}

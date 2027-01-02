@@ -1,0 +1,81 @@
+{
+ "dai": 3.0,
+ "boicanh": "thuong-tung",
+ "gio": "dem",
+ "bc": {
+  "cau": true,
+  "ngoc_sang": -5
+ },
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "pnt": {
+   "ma": "phac-nam-tu",
+   "co": 1.35,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      26,
+      0
+     ],
+     "huong": -90,
+     "tay": "sau",
+     "cao": 24
+    }
+   ],
+   "bieucam_co": {
+    "angry": 1.0,
+    "aa": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "pnt",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "pnt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.75)"
+ },
+ "thoai": [
+  {
+   "vai": "pnt",
+   "text": "Phá! Phá! Phá!",
+   "to": 1.3,
+   "at": 0.2,
+   "nv": "pnt"
+  }
+ ],
+ "am": {
+  "nhac": "cang",
+  "nhac_to": 0.4
+ },
+ "ma": "s03"
+}

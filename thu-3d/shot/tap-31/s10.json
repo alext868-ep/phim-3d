@@ -1,0 +1,122 @@
+{
+ "dai": 4.0,
+ "boicanh": "nha-vuong",
+ "gio": "sang",
+ "bc": {
+  "tam_hop": true
+ },
+ "nv": {
+  "cha": {
+   "ma": "cha-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.9,
+      -0.3
+     ],
+     "huong": 180,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      3.9,
+      -0.3
+     ],
+     "huong": 60,
+     "tay": "buong",
+     "t0": 0.4,
+     "tu_huong": 180,
+     "xoay": 1.6
+    }
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     1.8,
+     {
+      "surprised": 0.8,
+      "sad": 0.4
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7.4,
+      1.5
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ],
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "cha",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "cha",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "cha",
+   "text": "Thiết… Trụ?",
+   "to": 0.85,
+   "at": 2.2,
+   "nv": "cha"
+  }
+ ],
+ "ma": "s10"
+}

@@ -1,0 +1,130 @@
+{
+ "dai": 7.0,
+ "boicanh": "nha-vuong",
+ "gio": "sang",
+ "bc": {
+  "tam_hop": true
+ },
+ "nv": {
+  "me": {
+   "ma": "me-gia",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.0,
+      -2.3
+     ],
+     "huong": 110,
+     "p": {
+      "spine": [
+       0.35,
+       0,
+       0
+      ],
+      "handL": [
+       0.25,
+       1.0,
+       0.4
+      ],
+      "handR": [
+       -0.1,
+       1.05,
+       0.45
+      ],
+      "fingL": "palm",
+      "fingR": "palm"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "blink": 0.5
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      0.8,
+      -2.05
+     ],
+     "huong": -70,
+     "p": {
+      "head": [
+       0.3,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ],
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.9
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "me",
+    "bo": "dau",
+    "goc": -35,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "me",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "me",
+   "text": "Con… sao con nhẫn tâm thế — năm năm không về lấy một lần… Trong lòng con còn cha mẹ không? Năm năm nay… ngày nào cha mẹ cũng nhớ con…",
+   "at": 0.3,
+   "nv": "me"
+  }
+ ],
+ "ma": "s20"
+}

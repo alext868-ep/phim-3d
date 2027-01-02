@@ -1,0 +1,119 @@
+{
+ "dai": 5.0,
+ "boicanh": "nha-vuong",
+ "gio": "sang",
+ "bc": {
+  "tam_hop": true
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    2.8,
+    0,
+    -0.1
+   ],
+   "cao": 0.42
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    3.6,
+    0.6,
+    -0.6
+   ],
+   "r": 1.0,
+   "cao": 1.4,
+   "n": 30,
+   "mau": "vang2"
+  }
+ ],
+ "nv": {
+  "cha": {
+   "ma": "cha-gia",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      3.9,
+      -0.3
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.1,
+       1.45,
+       0.3
+      ],
+      "fingR": "cam",
+      "head": [
+       -0.2,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "the-go",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.04,
+       0.03
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  },
+  "tl": {
+   "ma": "tieu-luc",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      2.8,
+      0.42,
+      -0.1
+     ],
+     "huong": 150,
+     "tay": "dui"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4,
+    "sad": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    9.0,
+    1.7,
+    3.4
+   ],
+   "nhin": [
+    3.4,
+    1.1,
+    -0.4
+   ],
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "cha",
+   "text": "Thằng ranh — làm mộc đâu có kiểu như mày! Xem cái thứ mày làm… còn chưa bằng một nửa con trai tao!",
+   "at": 0.3,
+   "nv": "cha"
+  }
+ ],
+ "ma": "s04"
+}

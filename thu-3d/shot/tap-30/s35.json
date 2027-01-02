@@ -1,0 +1,62 @@
+{
+ "dai": 5.0,
+ "boicanh": "duong-nui",
+ "gio": "chang-vang",
+ "nv": {
+  "vh": {
+   "ma": "vuong-hao-mat-tu-vi",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      0,
+      0
+     ],
+     "den": [
+      4,
+      6
+     ],
+     "t0": 0,
+     "t1": 5.0,
+     "p": {
+      "spine": [
+       0.25,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4,
+    2.4,
+    -2
+   ],
+   "nhin": [
+    2,
+    1.0,
+    3
+   ],
+   "fov": 48
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.3) brightness(0.85)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Hạo không đi cùng Vương Lâm — một mình lặng lẽ xuống núi.",
+   "at": 0.5
+  }
+ ],
+ "ma": "s35"
+}
