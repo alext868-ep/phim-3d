@@ -283,7 +283,7 @@ export function keHoachTap(shots, cuts, tong) {
     const L = (s.LINES || []).filter(l => l.text); let d = (s.loai === 'danh' ? 3 : /cang/.test(s.loai) ? 2 : 0) + L.filter(l => /[!?]/.test(l.text)).length + ((s.S.hk?.va || []).length ? 1 : 0) + (s.S.hk?.loe ? 0.5 : 0);
     // móc câu là 5 s đầu tiên khán giả thấy: phải SÁNG và có người (review T52 v2: mở tập khung gần đen, K6) — cảnh đêm/ hang/ lọc tối bị trừ, không người thì bỏ
     const toi = /dem|toi|chang-vang/.test(s.S.gio || '') || /^hang|hang-/.test(s.S.boicanh || '') || /brightness\(0(\.[0-7]\d*)?\)/.test(s.S.hk?.loc || '') || /may-xam|hang|dem/.test(JSON.stringify(s.S.dienanh || '')) || (s.S.hu || []).filter(h => /khoi|bui-no|suong/.test(h.loai)).length >= 4; // khói/ bụi dày cũng làm khung đục tối (T52 s62)
-    if (!Object.values(s.S.nv || {}).some(x => !x.nen) || s.S.hk?.fade_vao || s.S.hk?.fade_ra) continue; if (/sepia|grayscale/.test(s.S.hk?.loc || '')) d -= 1.5; // hồi tưởng không làm móc câu nếu có cảnh hiện tại
+    if (s.S.khong_moc) continue; /* shot tự xin không làm móc câu */ if (!Object.values(s.S.nv || {}).some(x => !x.nen) || s.S.hk?.fade_vao || s.S.hk?.fade_ra) continue; if (/sepia|grayscale/.test(s.S.hk?.loc || '')) d -= 1.5; // hồi tưởng không làm móc câu nếu có cảnh hiện tại
     if (toi) d -= 5; else if (/sang|trua|chieu/.test(s.S.gio || '')) d += 0.5;
     if (d > 0 && (!tot || d > tot.d)) tot = { d, s }; if (toi && d + 5 > 1 && (!toiNhat || d > toiNhat.d)) toiNhat = { d, s }; }
   if (!tot) tot = toiNhat; // cả tập toàn cảnh tối (hang): vẫn có móc câu, lấy cảnh căng nhất
