@@ -440,6 +440,7 @@ export const BOICANH = {
     box(s, 0.7, 0.42, 0.42, m.go, [-2.1, 0.21, 2.05], { outline: 0.006 }); box(s, 0.72, 0.05, 0.44, m.goToi, [-2.1, 0.44, 2.05], { outline: false });
     const chieu = canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#c8b07a'; g.fillRect(0, 0, w, h); g.strokeStyle = 'rgba(120,90,50,0.5)'; g.lineWidth = 2; for (let i = 0; i < w; i += 6) { g.beginPath(); g.moveTo(i, 0); g.lineTo(i, h); g.stroke(); } g.strokeStyle = '#7a3a2a'; g.lineWidth = 10; g.strokeRect(6, 6, w - 12, h - 12); });
     mesh(new THREE.PlaneGeometry(1.6, 1.1), toon(0xffffff, chieu), s, [0.4, 0.008, 0.6], { rot: [-Math.PI / 2, 0, 0], cast: false, outline: false });
+    if (o.khue) KT.khuePhong(k, { ban: [1.0, -2.15], cuaSo: [2.42, 1.55, -0.9], mauLua: o.khue === true ? 0xc8a8c8 : o.khue }); // bc.khue: khuê phòng nữ tu (màn lụa giường, bàn trang điểm gương đồng, đàn tranh, bình hoa, rèm cửa, đèn lồng giấy) — T60 phòng Liễu Mi
     return { giuong: [-0.9, 0.48, -1.2] };
   },
   'duong-lang'(k, o) { // đường đất ven ruộng bậc thang, có bờ đá để ngồi, đường mòn khuất vào núi

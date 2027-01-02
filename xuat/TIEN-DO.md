@@ -195,7 +195,7 @@ Tu luyện thất (`hang-thi-am` kieu `bang`): vách có gờ/ vệt đá thật
 
 ## BỐI CẢNH MỚI SẴN CHO T57–60 (phim-kien-truc 02/01/2027) — phim-3d dùng khi viết shot
 - `ngoai-coc` = B86 ngoài Quyết Minh cốc: đồi, miệng cốc hai núi + lối nhỏ, **trận bát giác** (`bc.tran` sáng dần), thị trấn giao dịch lều sạp cờ hiệu, vành núi hồ lô sương (máy trên cao).
-- `huyen-dao` = sân + đại điện Huyền Đạo Tông (ngói lam); bên trong điện: `dai-dien` + `bc.bien: '玄道殿'`; phòng Liễu Mi: `trong-nha` (cuaSang, đêm).
+- `huyen-dao` = sân + đại điện Huyền Đạo Tông (ngói lam); bên trong điện: `dai-dien` + `bc.bien: '玄道殿'`; **phòng Liễu Mi: `trong-nha` + `bc.khue: true`** (khuê phòng: màn lụa, gương đồng, đàn tranh, rèm cửa trăng — ảnh `xuat/anh-thu/KT-khue-phong-T60.jpg`, mẫu `shot/_kt/q1.json`).
 - Lưu ý T54 (Mac đang giữ dựng nháp, tôi không sửa): thạch phủ B83 đang dùng `hang-da`; tập sau có thể dùng `thach-phu` (`bc.lon`, `bc.dom: 3`).
 Toạ độ: `thu-3d/ENGINE.md` mục KIẾN TRÚC, lượt 13. Ảnh: `xuat/anh-thu/KT-moi-T57-60.jpg`.
 
