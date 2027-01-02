@@ -185,7 +185,7 @@ export function denDau(k, parent, pos) { // đèn dầu: đế + bấc + lửa +
   return g;
 }
 export function khoi(k, pos, o = {}) { // cột khói bếp/ khói tẩu
-  const P = V3(pos); const n = o.n || 40, cao = o.cao || 3, mau = o.mau || [0.85, 0.82, 0.8], co = o.co || 0.35, toc = o.toc || 0.35;
+  const P = V3(pos); const n = o.n || 40, cao = o.cao || 3, mau = Array.isArray(o.mau) ? o.mau : ({ trang: [0.92, 0.94, 0.97], den: [0.12, 0.12, 0.13], xam: [0.55, 0.56, 0.6], tim: [0.55, 0.45, 0.75], luc: [0.5, 0.8, 0.6], lam: [0.6, 0.75, 0.95], do: [0.75, 0.3, 0.22], vang: [0.9, 0.78, 0.5] }[o.mau] || [0.85, 0.82, 0.8]), co = o.co || 0.35, toc = o.toc || 0.35;
   k.capNhat.push(t => {
     const tu = o.tu || 0, d = t - tu; if (d < 0) return; // o.tu: lúc bắt đầu bốc khói; o.den: lúc thôi toả (khói cũ tan dần)
     for (let i = 0; i < n; i++) {

@@ -388,7 +388,7 @@
    "cuoi_canh": false,
    "nhip": "thuong",
    "truoc": {
-    "_co": "can",
+    "_co": "trung",
     "kieu": "tay",
     "nv": null
    },
@@ -480,7 +480,7 @@
    "cuoi_canh": false,
    "nhip": "thuong",
    "truoc": {
-    "_co": "dac-ta",
+    "_co": "can",
     "kieu": "tay",
     "nv": "vl"
    },
@@ -1299,8 +1299,8 @@
   }
  },
  "moc": {
-  "shot": "s26",
-  "tu": 138.95,
+  "shot": "s48",
+  "tu": 270.54,
   "dai": 5
  },
  "the_td": "s02",
