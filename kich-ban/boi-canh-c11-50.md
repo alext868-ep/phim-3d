@@ -80,3 +80,5 @@ Nối tiếp `kich-ban/boi-canh-c1-10.md` (B01–B29 giữ mã). Mã mới từ 
 | B60 | đỉnh núi đá (ôn chuyện) | đỉnh trọc đá xám, vài bụi cỏ, tảng đá ngồi được; dưới là biển mây; xa xa dãy núi phương bắc | rạng đông tím hồng → nắng đầu ngày | 36 |
 | B61 | **Đằng gia thành** | thị trấn tu chân: tường thấp đá xám, cổng gỗ có **cờ Đằng gia vàng nhạt**, bảng đá "cấm đấu"; trong: phố nhỏ nhà ngói thấp, sạp hàng pháp khí/ linh thảo, tu sĩ qua lại | ban ngày nắng trong | 37 → |
 | B62 | phòng khách điếm Đằng gia thành + hành lang | phòng gỗ: chiếu, bàn thấp, đèn dầu; **cửa phòng (phải)**, **cửa sổ (trái)**; hành lang gỗ ngoài cửa (Trương Hổ ngồi canh) | chiều → đêm đèn dầu → rạng sáng → sáng | 37 → |
+| B63 | hoang mạc | cát vàng, gò đá, không một bóng cây; xa về tây là dải rừng sẫm | nắng gắt, bụi | 38 |
+| B64 | **Man Hoang tùng lâm** | ngoài: rừng liên miên, **sương tím đen** lượn trên tán; trong: cổ thụ chọc trời, lá mục dày, rết rắn, kỳ hoa dị thảo, **chướng khí vàng đục**, dây leo (có **lam tuyến đằng** chỉ lam); về sau: sông nhỏ, khoảng trống cây bị nhổ gốc (thi mị) | ngày xanh tối, chùm nắng lọt lá; đêm trăng | 38 → |
