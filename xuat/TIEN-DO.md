@@ -275,6 +275,7 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - tap-35: xong 02/01/2027, 1080p (147 MB). Tự soát 59 cảnh, mọi tiêu chí ≥ 3; to nhất −2,4 dB.
 - **Nháp v3 tập 30** đã lên Releases `tap-30-nhap.mp4` (480p, 02/01/2027 ~13:05) để phim-review xác nhận. Soát 2 vòng: trưởng lão mỗi người một mặt một dáng, hết chống nạnh, cận mặt không bị tóc che, đoàn bay bắt quyết đúng. Nháp 28 đang dựng lại lần 2.
 - **Nháp v3 tập 28** đã lên Releases `tap-28-nhap.mp4` (480p, 02/01/2027 ~13:25) để phim-review xác nhận. Soát 2 vòng, 55 cảnh: mộng cảnh, ngọn núi rơi, hộ sơn đại trận đều rõ; trưởng lão mỗi người một mặt.
+- **Tóc muối tiêu hết sọc ngựa vằn** (02/01/2027): `me-gia`, `cha-gia`, `lao-phu-nhan-ket-dan`, `lao-gia-dan-vo-phong`, `luu-van-cu` — làm dịu ảnh tóc bằng `thu-3d/diu_toc.py`. Dùng cho bản v3 và các tập mới.
 - tap-01: bản nét mới 02/01/2027 06:10, 5'13", 1080p, engine lượt 13. Xem lại 74 cảnh, mọi tiêu chí ≥ 3; to nhất −0,4 dB. Thay bản cũ trên Releases.
 - tap-02: bản nét mới 02/01/2027, 1080p, engine lượt 13. Xem lại toàn bộ cảnh, mọi tiêu chí ≥ 3; to nhất −0,3 dB. Thay bản cũ trên Releases.
 - tap-03: bản nét mới 02/01/2027 07:11, 1080p, engine lượt 13–18. Xem lại toàn bộ cảnh, mọi tiêu chí ≥ 3; to nhất −0,5 dB. Sửa lỗi cây trắng (engine) và góc máy s15. Thay bản cũ trên Releases.
