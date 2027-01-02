@@ -67,3 +67,4 @@ s52: khung trống (không thấy nhân vật nào) t=11.5 — đang có thoại
 s52: khung trống (không thấy nhân vật nào) t=12.0 — đang có thoại
 s52: khung trống (không thấy nhân vật nào) t=12.5
 s54: máy mốc 0 bị vật chắn → tiến qua  (dh, t=0.0)
+s50: tay dh che mặt t=1.3 → engine hạ tay (sửa shot cho gọn)
