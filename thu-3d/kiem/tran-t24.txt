@@ -1,0 +1,26 @@
+ka: qc4 chìm 0.30m → bù; qc1 chìm 0.30m → bù; qc0 chìm 0.30m → bù
+ka: tay lp che mặt t=2.8 → engine hạ tay (sửa shot cho gọn)
+kb: qc0 chìm 0.30m → bù
+kb: tay tl che mặt t=0.2 → engine hạ tay (sửa shot cho gọn)
+kb: máy mốc 4 cắt đầu → ngóc máy (tl, t=4.0)
+kc: qc0 chìm 0.30m → bù; qc1 chìm 0.30m → bù
+kc: tay tl che mặt t=7.4 → engine hạ tay (sửa shot cho gọn)
+kc: tay lp che mặt t=9.4 → engine hạ tay (sửa shot cho gọn)
+ke: qc0 chìm 0.30m → bù
+kd: qc1 chìm 0.30m → bù; qc0 chìm 0.30m → bù
+kd: tay lp che mặt t=10.2 → engine hạ tay (sửa shot cho gọn)
+kf: tay lp che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+kg: qc2 chìm 0.30m → bù
+kg: máy mốc 2 (goc-thap) vướng khối → xoay về góc 120° t=1.1
+kg: tay tl che mặt t=8.1 → engine hạ tay (sửa shot cho gọn)
+kh: qc0 chìm 0.30m → bù
+kh: tay lp che mặt t=0.2 → engine hạ tay (sửa shot cho gọn)
+kh: khung trống (không thấy nhân vật nào) t=5.5
+kh: khung trống (không thấy nhân vật nào) t=6.0
+kh: khung trống (không thấy nhân vật nào) t=6.5
+kj: qc7 chìm 0.30m → bù; qc5 chìm 0.30m → bù
+kj: tay tl che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+kk: qc1 chìm 0.30m → bù
+kk: tay tl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+kk: tay tl trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+kk: tay lp che mặt t=3.5 → engine hạ tay (sửa shot cho gọn)
