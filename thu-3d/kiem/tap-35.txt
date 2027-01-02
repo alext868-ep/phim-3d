@@ -183,3 +183,5 @@ s58: khung trống (không thấy nhân vật nào) t=8.5 — đang có thoại
 s58: khung trống (không thấy nhân vật nào) t=9.0 — đang có thoại
 s58: khung trống (không thấy nhân vật nào) t=9.5 — đang có thoại
 s58: khung trống (không thấy nhân vật nào) t=10.0
+s04: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.4 — dùng ấn/ tay tự nhiên, khuỷu gập
+s06: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập

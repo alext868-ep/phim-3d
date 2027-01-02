@@ -204,3 +204,74 @@ s13: tay s3 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1
 s13: tay s4 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
 s15: h7 lọt vào đồ vật → đẩy ra 0.22m
 s16: h7 lọt vào đồ vật → đẩy ra 0.22m
+s23: tay vts phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.1 — dùng ấn/ tay tự nhiên, khuỷu gập
+s25: h7 lọt vào đồ vật → đẩy ra 0.22m
+s26: h7 lọt vào đồ vật → đẩy ra 0.22m
+s24: h7 lọt vào đồ vật → đẩy ra 0.22m
+s27: h7 lọt vào đồ vật → đẩy ra 0.22m
+s27: tay s1 che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s27: tay s1 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s28: h7 lọt vào đồ vật → đẩy ra 0.22m
+s29: h7 lọt vào đồ vật → đẩy ra 0.22m
+s30: h7 lọt vào đồ vật → đẩy ra 0.22m
+s31: h7 lọt vào đồ vật → đẩy ra 0.22m
+s32: h7 lọt vào đồ vật → đẩy ra 0.22m
+s33: h7 lọt vào đồ vật → đẩy ra 0.22m
+s34: h7 lọt vào đồ vật → đẩy ra 0.22m
+s35: h7 lọt vào đồ vật → đẩy ra 0.22m
+s37: máy mốc 0 cắt đầu → ngóc máy (hz, t=4.9)
+s39: h7 lọt vào đồ vật → đẩy ra 0.22m
+s40: h7 lọt vào đồ vật → đẩy ra 0.22m
+s38: h7 lọt vào đồ vật → đẩy ra 0.22m
+s41: h7 lọt vào đồ vật → đẩy ra 0.22m
+s41: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s42: h7 lọt vào đồ vật → đẩy ra 0.22m
+s42: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s43: h7 lọt vào đồ vật → đẩy ra 0.22m
+s43: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s43: tay th phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.8 — dùng ấn/ tay tự nhiên, khuỷu gập
+s43: tay th che mặt t=2.5 → engine hạ tay (sửa shot cho gọn)
+s44: h7 lọt vào đồ vật → đẩy ra 0.22m
+s44: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s45: khung trống (không thấy nhân vật nào) t=0.0
+s45: khung trống (không thấy nhân vật nào) t=0.5
+s45: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s45: tay vl trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s45: khung trống (không thấy nhân vật nào) t=1.0
+s45: khung trống (không thấy nhân vật nào) t=1.5
+s45: khung trống (không thấy nhân vật nào) t=2.0
+s45: khung trống (không thấy nhân vật nào) t=2.5
+s45: khung trống (không thấy nhân vật nào) t=3.0
+s45: khung trống (không thấy nhân vật nào) t=3.5
+s46: h7 lọt vào đồ vật → đẩy ra 0.22m
+s46: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
+s46: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s46: tay th phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s46: tay th che mặt t=2.8 → engine hạ tay (sửa shot cho gọn)
+s47: h7 lọt vào đồ vật → đẩy ra 0.22m
+s47: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s48: h7 lọt vào đồ vật → đẩy ra 0.22m
+s49: h7 lọt vào đồ vật → đẩy ra 0.22m
+s49: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s50: h7 lọt vào đồ vật → đẩy ra 0.22m
+s50: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s51: h7 lọt vào đồ vật → đẩy ra 0.22m
+s51: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s52: h7 lọt vào đồ vật → đẩy ra 0.22m
+s52: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s54: h7 lọt vào đồ vật → đẩy ra 0.22m
+s53: h7 lọt vào đồ vật → đẩy ra 0.22m
+s53: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s55: h7 lọt vào đồ vật → đẩy ra 0.22m
+s55: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s55: tay hz phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.8 — dùng ấn/ tay tự nhiên, khuỷu gập
+s58: tay bt che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s57: h7 lọt vào đồ vật → đẩy ra 0.22m
+s57: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s59: bt lọt vào đồ vật → đẩy ra 0.18m
+s59: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s60: bt lọt vào đồ vật → đẩy ra 0.18m
+s61: bt lọt vào đồ vật → đẩy ra 0.18m
+s63: bt lọt vào đồ vật → đẩy ra 0.18m
+s62: h7 lọt vào đồ vật → đẩy ra 0.22m; bt lọt vào đồ vật → đẩy ra 0.18m
+s64: bt lọt vào đồ vật → đẩy ra 0.29m
