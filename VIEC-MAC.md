@@ -215,6 +215,20 @@ Mô tả: `truyen/tom-tat-chuong-81-90.md`.
 - Tập 42 cần: **lam-phu-quai-nhan**, **ao-anh-lao-gia** (đã ghi ở trên — làm trước). Phim-3d lo: máu lam đông băng, ký hiệu da loé, khí xanh chữa lành, kiếm 3/5 đỏ, khối đất có trận nâng như núi nhỏ, hạt châu ảo thuật nứt + khói trắng hoá lão giả.
 - Tập 43 (không cần nhân vật mới). Phim-3d lo: thân trong suốt (khí đoàn, hố đen, tinh thể → hàn đan + xúc tu), hàn khí cuộn theo bán kính 10→1000 trượng, xoáy thuỷ triều nhìn từ trời, **B68 + quan tài + bàn tay khô tím đen + lôi cầu tím**.
 
+## Chương 91–100 (lô mới — Tập 44 →)
+Mô tả: `truyen/tom-tat-chuong-91-100.md`.
+- [ ] thi-khoi-a-moc — **thi khôi A Mộc** (Nguyên Anh trung kỳ): nam tử **khô như xác ướp, da bọc xương**, tóc đen rũ, áo tang đen rách, mắt đục lạnh; tay khô **ánh tím đen**
+- [ ] ngo-vu — **Ngô Vũ** (nguyên anh xuất thể): **tiểu nhân cao ~1 thước**, dáng **đồng tử**, áo bào tím nhạt, toàn thân **mờ ảm đạm** (shader trong suốt nhẹ)
+- [ ] vuong-lam-27t-ao-den — VL mặc **áo vải đen** (biến thể từ vuong-lam-27t-truc-co)
+- [ ] de-tu-thi-am — đệ tử Thi Âm Tông (1 mẫu): áo xám đen cổ đứng, mặt tái; **quan tài gỗ đen** lơ lửng sau lưng (đạo cụ phim-3d) — dùng cho tám người gác trận, thanh niên dẫn đường, người canh lối
+- [ ] moc-nhung — **Mộc Nhũng**: **tóc hạc mặt trẻ**, hồng hào, áo bào xám lam, Trúc Cơ trung kỳ
+- [ ] da-tu-tai — **Dạ Tự Tại**: ~40, tuấn tú, **mày như điểm thương, mắt như sao cuộn, mặt trắng như ngọc**, áo bào đen viền tím
+- [ ] lam-dich-su-gia — **Lâm Dịch** (giám sát sứ): lão giả **người tròn, bụng phệ**, trường sam **lụa xanh**, mặt hiền mà mắt híp
+- [ ] tran-hoan / tran-nghien — Hợp Hoan Tông: nam ~30 tuấn tú **tà dị**; thiếu phụ **quyến rũ** khoé mắt đưa tình
+- [ ] dao-nhan-toc-trang — đạo nhân tóc trắng Phiêu Miểu Tông (áo trắng) · [ ] lao-gay-thien-dao — lão gầy Thiên Đạo Môn (áo đen) · (các Nguyên Anh khác: nhân bản đổi màu áo)
+- [ ] phac-nam-tu-ao-xam — Phác Nam Tử mặc **áo vải xám** (biến thể)
+- Phim-3d lo: thi khôi đứng trên **quan tài mây đen**, lồng giam mười trượng, **hố lớn đáy tổ ong**, cầu thử phẩm 2→3→4, **pho tượng trăm trượng (tóc dài cầm trường thương, rồng quấn)** + tám tháp thạch châu chiếu tám cột sáng + không gian trong tượng (tinh thể trắng, thạch nhân đen), **trận năm góc bảy sắc**, ống truyền tống sao, **hang Thi Âm Tông** (trận tám cây gỗ tím + 49 vòng sáng; năm cột đá + **lam viêm ma hoả**), tu luyện thất băng lam có vách lỗ nhỏ, **mây bảy sắc phủ trời**, **Thông Thiên tháp bát giác**, cột sáng xoáy + hố đen + **đầu/tay khổng lồ Cự Ma tộc**, bảy lệnh bài, **xác khổng lồ mọc cây tím xanh**, phù văn năm cánh trong vỏ kiếm, hàn đan tan thành dịch lam.
+
 ## Ghi chú từ phim-3d (01/01/2027)
 - [x] (Mac đã xuất lại, giấy phép mới: thương mại doanh nghiệp + cho sửa/phân phối lại + ai cũng dùng được) vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.
 
