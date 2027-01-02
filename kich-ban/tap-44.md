@@ -56,7 +56,8 @@ rừng ban ngày xanh tối → sương đen gió âm, bàn tay khô **tím đen
 
 #### S44-08 · 3.0s · CẬN DHN · MÁY: YÊN
 - Diễn: thần thức DHN quét — **kinh hoàng thất sắc**.
-- NGHĨ DHN: "**Nguyên Anh trung kỳ**!?" — lại **lùi**.
+- NGHĨ DHN: "**Nguyên Anh trung kỳ**!?"
+- Diễn: lại **lùi**.
 
 #### S44-09 · 3.6s · TOÀN · MÁY: YÊN + VA — KHỐI (CHẬM 0.4–2.6s)
 - Diễn: cánh tay khô **khẽ lắc** — hoá **một bàn tay khổng lồ**, chụp về DHN.
@@ -141,7 +142,8 @@ rừng ban ngày xanh tối → sương đen gió âm, bàn tay khô **tím đen
 - Hình mờ 1.2s (tưởng tượng): con đường đông người, xe ngựa, đèn lồng.
 
 #### S44-30 · 3.6s · CẬN VL27 · MÁY: YÊN
-- NGHĨ VL27: "Chưa tới **một phần nghìn** diện tích thành…" — không nói hai lời **rảo bước nhanh**.
+- NGHĨ VL27: "Chưa tới **một phần nghìn** diện tích thành…"
+- Diễn: không nói hai lời **rảo bước nhanh**.
 
 #### S44-31 · 4.0s · TOÀN · MÁY: YÊN
 - Diễn: ánh đỏ của cầu **chói mắt** giữa phế tích lặng ngắt; VL27 thần thức tản, **tập trung cao độ**.
@@ -254,7 +256,7 @@ rừng ban ngày xanh tối → sương đen gió âm, bàn tay khô **tím đen
 - CHÚ THÍCH: "mười dặm".
 
 #### S44-57 · 4.0s · CẬN mặt VL27 · MÁY: YÊN
-- Diễn: xoáy trong khí hải **không ngừng lớn** — VL27 dần thấy **sắp không giữ nổi**; lập tức **nắm chừng mực** — **dốc toàn lực xung kích khí hải**: "**Xung khiếu!**"
+- Diễn: xoáy trong khí hải **không ngừng lớn** — VL27 dần thấy **sắp không giữ nổi**; lập tức **nắm chừng mực** — **dốc toàn lực xung kích khí hải**.
 
 #### S44-58 · 5.0s · CẬN ngực · MÁY: YÊN + VA ×6 (nhịp đều) — KHỐI (CHẬM toàn shot)
 - Diễn: xoáy âm hàn như **một mũi dùi đang xoay**, **đâm hết lần này tới lần khác** vào khí hải; dần dần khí hải **có dấu hiệu mở**.

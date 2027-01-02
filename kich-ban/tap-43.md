@@ -274,7 +274,7 @@ Giữ Tập 42: chỗ ở VL **trái**, sâu phế tích **phải** (quái nhân
 
 #### S43-59 · 6.0s · CẬN quan tài tối · MÁY: YÊN — kết tập
 - Diễn: từ trong quan tài, một giọng **khàn đục, lạnh lẽo** vang lên.
-- (giọng trong quan tài): "**Kỳ hạn trăm năm lại tới rồi** — chủ nhân của ta… Lần trước, ngươi **vứt bỏ nhục thân** mà trốn thoát. Lần này — **ngươi không chạy được đâu!**"
+- BTK (giọng trong quan tài, khàn): "**Kỳ hạn trăm năm lại tới rồi** — chủ nhân của ta… Lần trước, ngươi **vứt bỏ nhục thân** mà trốn thoát. Lần này — **ngươi không chạy được đâu!**"
 - ÂT: lôi cầu nổ lách tách → cắt đen. Chữ: "Tập sau: **Cực âm linh lực**".
 
 ---

@@ -112,9 +112,11 @@ Giữ Tập 44: VL **trái**, quái nhân tới từ **phải**. Hành trình t�
 
 #### S45-23 · 6.0s · CẬN tay VL27 · MÁY: YÊN
 - Diễn: đầu ngón VL27 toả lam băng.
-- NGHĨ VL27: "Bỏ qua sức mạnh kỳ lạ của nó — lần đầu dùng **linh lực biến dị** trong thực chiến, uy lực — **ta rất hài lòng**. Thứ linh lực **đổi được cấu trúc vật chất** này…" — mắt loé — "…gọi là **cực âm linh lực**!"
+- NGHĨ VL27: "Bỏ qua sức mạnh kỳ lạ của nó — lần đầu dùng **linh lực biến dị** trong thực chiến, uy lực — **ta rất hài lòng**. Thứ linh lực **đổi được cấu trúc vật chất** này… …gọi là **cực âm linh lực**!"
+- Diễn: mắt loé.
 - CHÚ THÍCH: "**Cực âm linh lực**".
-- NGHĨ VL27: "**Cực?**" — chữ thứ hai dã nhân nói ra, khi nhìn thấy linh lực của cậu.
+- NGHĨ VL27: "**Cực?**"
+- DẪN: "Chữ thứ hai dã nhân nói ra — khi nhìn thấy linh lực của cậu."
 
 #### S45-24 · 5.0s · TRUNG VL27 · MÁY: YÊN
 - VL27 (lẩm bẩm): "Đã tới lúc **rời đi** rồi. Giờ chỉ chờ tu xong **tầng năm** Hoàng Tuyền Thăng Khiếu Quyết — là rời khỏi đây!"

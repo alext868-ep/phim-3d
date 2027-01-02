@@ -204,7 +204,8 @@ Chỗ ở VL (trận) **trái**, sâu phế tích **phải** (quái nhân tới 
 - Diễn: quái nhân **gào thảm** — thân thể **bị xuyên thủng**.
 
 #### S42-46 · 3.0s · CẬN VL27 · MÁY: YÊN
-- NGHĨ VL27: "**Vẫn chưa chết!**" — lòng chùng xuống.
+- NGHĨ VL27: "**Vẫn chưa chết!**"
+- Diễn: lòng chùng xuống.
 - Diễn: nhưng — sau đòn bùa, phi kiếm dính trên người nó **loé hắc quang**, rốt cuộc **vọt ra**, **lượn về** bên VL27.
 
 #### S42-47 · 4.0s · CẬN QN · MÁY: YÊN + VA — KHỐI (CHẬM 0.4–3.0s) — ĐIỂM NHẤN
@@ -247,7 +248,7 @@ Chỗ ở VL (trận) **trái**, sâu phế tích **phải** (quái nhân tới 
 
 #### S42-57 · 5.0s · CẬN tường · MÁY: YÊN
 - Diễn: xong — ngón tay VL27 **từ từ kéo từ phải sang trái**, để lại **một vệt** trên tường; VL27 nhìn chằm quái nhân, mắt **sát cơ âm u** — ý **không cần nói**.
-- VL27 (lạnh): "Ngươi mà còn tới chỗ ta — Vương mỗ liều tốn linh lực, **cũng diệt ngươi**."
+- DẪN: "Ý rõ ràng: nếu nó còn tới chỗ cậu — Vương Lâm liều tốn linh lực, **cũng diệt nó**."
 
 #### S42-58 · 5.0s · TRUNG QN · MÁY: YÊN
 - Diễn: quái nhân mặt **vỡ lẽ**; do dự một chút, **sờ ngực** mình, mắt lộ **vẻ còn sợ**; kiêng kỵ liếc **vỏ kiếm, phi kiếm** lơ lửng trước VL27 — há miệng nói một tràng âm thanh kỳ quái.

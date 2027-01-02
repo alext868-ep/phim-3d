@@ -154,7 +154,7 @@ Rừng (ngoài) **trái**, phế tích **phải** — VL đi **trái → phải*
 
 #### S41-34 · 9.0s · TOÀN minh hoạ bốn loại · MÁY: YÊN
 - Hình mờ: quầng đỏ TDN giảng trong hang (hồi ức); bên cạnh minh hoạ bốn ô: **hoàng** (chiến trường/ thành chết) · **huyền** (băng nguyên cực lạnh) · **địa** (vực sâu toả khí đen) · **thiên** (ba cảnh chồng nhau, xoáy tím).
-- DẪN: "Tư Đồ Nam từng giảng kỹ lúc cậu bế quan: đất cực âm có bốn loại — **thiên âm, địa âm, huyền âm, hoàng âm**. Hoàng âm đơn giản nhất: nơi **chết nhiều sinh linh** — chết càng nhiều càng tốt. Huyền âm khó hơn, phần lớn ở nơi **cực lạnh**. Địa âm càng khó — là khí toả ra từ **vực sâu dưới đất**, cần cơ duyên cực lớn. Còn thiên âm — gần như không thể có: phải **đủ cả địa, huyền, hoàng** cùng lúc mới biến hoá được. Phẩm càng cao — càng có lợi cho người tu."
+- DẪN: "Tư Đồ Nam từng giảng kỹ: đất cực âm có bốn loại — **thiên âm, địa âm, huyền âm, hoàng âm**. Hoàng âm đơn giản nhất: nơi **chết nhiều sinh linh** — chết càng nhiều càng tốt. Huyền âm khó hơn, phần lớn ở nơi **cực lạnh**. Địa âm càng khó — là khí toả ra từ **vực sâu dưới đất**, cần cơ duyên cực lớn. Còn thiên âm — gần như không thể có: phải **đủ cả địa, huyền, hoàng** cùng lúc mới biến hoá được. Phẩm càng cao — càng có lợi cho người tu."
 - CHÚ THÍCH: "Thiên âm · Địa âm · Huyền âm · **Hoàng âm**".
 
 ## ĐOẠN F — THỬ PHẨM
