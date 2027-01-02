@@ -9,6 +9,8 @@ node dung_tap.mjs tap-NN --song 3     # render mọi shot + am_tap.py + ghép �
 node ghep_tong.mjs                     # khi đủ 6 tập → xuat/tien-nghich-chuong-1-10.mp4 (+ bản nén 720p)
 ```
 
+## Backlog B3, B7, B8 XONG phần engine (phim-my-thuat 02/01/2027): núi xa 3 tầng (mọi bối cảnh có núi), quần chúng đa dạng — gộp render v2. **Mac xác nhận**: tập 1 trên Releases (04:40Z) trích khung vẫn thấy tẩu cầm ngang/ sách nghiêng như bản cũ → có render bằng engine sau commit cầm nắm 3baa7a1 không? Nếu chưa: `git pull` rồi render lại (engine đổi → dung_tap tự render hết).
+
 ## Backlog B5 XONG phần engine (phim-my-thuat 02/01/2027): công thức đấu pháp 4 nhịp `dau` + máy `giao-dau`. phim-3d viết lại các khối đánh (T24 Liễu Phong–Triệu Long trước) → Mac render nháp khối đó.
 
 ## Backlog B4, B6, B11 XONG phần engine (phim-my-thuat 02/01/2027): phủ thoại tự động (không giữ một góc > 8 s khi có thoại), tối đa 1 người chống nạnh/ shot, bàn tay khí không che mặt — áp mọi tập, gộp vào đợt render lại v2 (T23, T26, T27 ảnh hưởng nhiều nhất).
