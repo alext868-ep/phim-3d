@@ -53,3 +53,22 @@ s07: người đang nói (hz) mất đầu khỏi khung t=0.5
 s07: khung trống (không thấy nhân vật nào) t=0.5 — đang có thoại
 s08: ds lọt vào đồ vật → đẩy ra 0.11m; t1 chìm 0.63m → bù
 s08: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
+s12: khung trống (không thấy nhân vật nào) t=1.5
+s12: khung trống (không thấy nhân vật nào) t=2.0 — đang có thoại
+s12: khung trống (không thấy nhân vật nào) t=2.5 — đang có thoại
+s12: khung trống (không thấy nhân vật nào) t=3.5 — đang có thoại
+s12: khung trống (không thấy nhân vật nào) t=4.0 — đang có thoại
+s12: khung trống (không thấy nhân vật nào) t=4.5
+s12: khung trống (không thấy nhân vật nào) t=5.0
+s14: ds lọt vào đồ vật → đẩy ra 0.11m; t1 chìm 0.63m → bù
+s14: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
+s17: tay hz che mặt t=4.1 → engine hạ tay (sửa shot cho gọn)
+s18: ds lọt vào đồ vật → đẩy ra 0.11m; t1 chìm 0.63m → bù
+s18: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
+s20: t1 chìm 0.63m → bù
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s22b: tc lọt vào đồ vật → đẩy ra 0.21m
