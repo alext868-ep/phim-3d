@@ -11,3 +11,5 @@ m04: tay tsh che mặt t=0.8 → engine hạ tay (sửa shot cho gọn)
 m04: tay tsh phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=4.4 — dùng ấn/ tay tự nhiên, khuỷu gập
 m05: tay vl trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.8 — dùng ấn/ tay tự nhiên, khuỷu gập
 m05: tay me phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.2 — dùng ấn/ tay tự nhiên, khuỷu gập
+m04: tay tsh che mặt t=0.8 → engine hạ tay (sửa shot cho gọn)
+m04: tay tsh phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=4.4 — dùng ấn/ tay tự nhiên, khuỷu gập
