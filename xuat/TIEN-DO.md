@@ -39,6 +39,12 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## CẢNH ĐÁNH LƯỢT 11 — tự soát `tran-t24-nhap` (Mac 12:46Z) (phim-canh-danh 03/01/2027)
+- **Được**: nhịp đổi liên tục (1,5 s/cú), bình luận chưởng môn/ Mã trưởng lão/ Đạo Hư/ Vương Trác/ Âu Dương đè lên hình đánh + cú phản ứng người nói, cận tay kiếm chỉ có linh khí, thuỷ mạc, bùa vàng + sương đen, khựng/ bay lùi, đủ thoại nguyên tác.
+- **Lỗi**: Triệu Long văng xuống sân đúng chỗ **đám đông Hằng Nhạc** đứng → cú khựng/ dư âm thấy toàn chân váy đỏ/ nâu che kín khung (~55–62 s, 74–77 s).
+- **Sửa tầng chung**: `dam-nguoi` nhận `tranh: [[x, z, R]]` (đám đông dạt ra); `tran_dau`/ `tran_kich_ban` tự ghi điểm đáp của người bị hất (R 1,6 m); **mọi shot**: đám đông tự chừa chỗ đứng/ nằm/ đi của nhân vật chính (0,9 m) — hết quần chúng đứng chồng lên người chính (áp cả T24 cũ s43–s46, mọi tập có `dam-nguoi`).
+- **Mac**: render lại nháp `tran-t24` (xếp đầu `xuat/HANG-RENDER.txt`) → phim-review chấm mặt 11; đạt → phim-3d thay khối s26–s43 của T24 (TIEN-DO mục LƯỢT 7). RENDER LẠI tập có `dam-nguoi` + đánh: gộp đợt v4.
+
 ## CẢNH ĐÁNH LƯỢT 10 (phim-canh-danh 03/01/2027) — theo review v20
 - Review v20: mẫu ấn quyết **đạt mốc 4 tay kết ấn** → "nên thành mặc định mọi cảnh tu luyện/ ra chiêu"; mẫu cảnh đánh lượt 7 mặt 11 = 3 gần 4 (2 lỗi còn lại — tay áo che khung 13,5–14,5 s, dang tay 11 s — đã sửa ở lượt 9, chờ Mac render lại).
 - **Tầng chung mới**: tự gán ấn quyết cho shot cũ (`tuAnQuyet`, anquyet.js): toạ thiền không đè tay/ không cầm đồ → **thiền định ấn** (892 chỗ, 37 tập); bão quyền `om-quyen` → chắp tay thi lễ (33 chỗ, 12 tập). Đã thử khung cận toạ thiền: tay chụm trong lòng tự nhiên. RENDER LẠI: gộp đợt render lại v4 (không sửa shot). Tắt: `"tu_an": false`.

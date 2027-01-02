@@ -68,6 +68,7 @@ if (S.bc?.tuyet) { const W = new THREE.Color(0xeef2f8); k.scene.traverse(m => { 
 
 // hiệu ứng / vật dựng thêm
 const xe = {}; const THU = [];
+let _choChinh = null; const CHO_CHINH = () => _choChinh ||= Object.values(S.nv || {}).filter(d => !d.nen).flatMap(d => (d.hd || []).flatMap(h => [h.vi, h.den, h.tu].filter(v => Array.isArray(v) && v.length >= 2).map(v => [v[0], v.length > 2 ? v[2] : v[1], 0.9]))); // đám đông chừa chỗ nhân vật chính (phim-canh-danh)
 for (const [i, h] of (S.hu || []).entries()) {
   if (h.loai === 'phi-kiem') phiKiem(k, h);
   else if (h.loai === 'vet-sang') vetSang(k, h);
@@ -87,7 +88,7 @@ for (const [i, h] of (S.hu || []).entries()) {
     THU.push(nguaXe(k, xe[h.ten || 'xe'], h).catch(e => console.warn('KIEM ' + S.ma + ': không nạp được ngựa có xương → giữ ngựa khối', e.message)));
   }
   else if (h.loai === 'nguoi') { const mau = [0x6a5a48, 0x4a5a6a, 0x7a4a3a, 0x5a6a4a, 0x8a7a5a, 0x5a5048]; (h.vi || []).forEach((q, j) => nguoiDon(k.scene, [q[0], q[3] ?? h.cao ?? 0, q[1]], mau[(j * 7 + 3) % mau.length], 1, deg(q[2] ?? h.huong ?? 0), { uuTien: 1 })); }
-  else if (h.loai === 'dam-nguoi') { const mau = [0x6a5a48, 0x4a5a6a, 0x7a4a3a, 0x5a6a4a, 0x8a7a5a, 0x5a5048]; for (let j = 0; j < h.n; j++) { const a = hash(j, 1) * 6.283, r = Math.sqrt(hash(j, 2)) * (h.r || 2); nguoiDon(k.scene, [h.tam[0] + Math.cos(a) * r * (h.dx || 1), 0, h.tam[1] + Math.sin(a) * r * (h.dz || 1)], mau[j % mau.length], 1, deg((h.huong ?? 0) + (hash(j, 4) - 0.5) * 30), { uuTien: 1, hd: h.hd, t0: h.t0 != null ? h.t0 + hash(j, 6) * (h.lech ?? 0.6) : undefined }); } }
+  else if (h.loai === 'dam-nguoi') { const mau = [0x6a5a48, 0x4a5a6a, 0x7a4a3a, 0x5a6a4a, 0x8a7a5a, 0x5a5048]; for (let j = 0; j < h.n; j++) { const a = hash(j, 1) * 6.283, r = Math.sqrt(hash(j, 2)) * (h.r || 2); const px = h.tam[0] + Math.cos(a) * r * (h.dx || 1), pz = h.tam[1] + Math.sin(a) * r * (h.dz || 1); if ((h.tranh || []).concat(CHO_CHINH()).some(([x, z, R]) => Math.hypot(px - x, pz - z) < R)) continue; /* tranh: đám đông dạt chỗ người bị hất đáp (phim-canh-danh) */ nguoiDon(k.scene, [px, 0, pz], mau[j % mau.length], 1, deg((h.huong ?? 0) + (hash(j, 4) - 0.5) * 30), { uuTien: 1, hd: h.hd, t0: h.t0 != null ? h.t0 + hash(j, 6) * (h.lech ?? 0.6) : undefined }); } }
   else if (h.loai === 'duong-dat') { const A = V3(h.a), B = V3(h.b), L = A.distanceTo(B); const m = new THREE.Mesh(new THREE.BoxGeometry(L, 0.02, h.rong || 2.8), new THREE.MeshToonMaterial({ color: h.mau || 0xb8956a })); m.position.copy(A.clone().lerp(B, 0.5)); m.position.y += 0.02; m.rotation.y = -Math.atan2(B.z - A.z, B.x - A.x); m.receiveShadow = true; k.scene.add(m); }
   else if (h.loai === 'chum') chum(k.scene, h.vi, h.co || 1);
   else if (h.loai === 'co-phuon') coPhuon(k, k.scene, h.vi, h.mau ?? 0xb02a1a, h.cao || 4, deg(h.huong || 0));

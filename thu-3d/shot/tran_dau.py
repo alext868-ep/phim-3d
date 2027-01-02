@@ -154,14 +154,15 @@ class Tran:
         self.nv = {a['id']: dict(a, pos=list(a['vi']), vai='a'), b['id']: dict(b, pos=list(b['vi']), vai='b')}
         self.A, self.B = a['id'], b['id']; self.ct = chieu_thuc or {}; self.cd = max(1, min(3, cuong_do)); self.ben = ben
         self.thang = self.B if thang in ('b', b['id']) else self.A; self.thua = self.doi(self.thang)
-        self.lastK = None; self.lastCo = None; self.lastDai = None; self.san_nv = {}  # độ cao sàn riêng (người rơi khỏi đài)
+        self.lastK = None; self.lastCo = None; self.lastDai = None; self.san_nv = {}; self.lo = []  # độ cao sàn riêng (người rơi khỏi đài); chỗ đám đông dạt ra
 
     def doi(self, id): return self.B if id == self.A else self.A
 
     def nen_shot(self):
         d = {k: v for k, v in self.nen.items() if k not in ('hu',)}; d.setdefault('dienanh', 'tran-dau'); return d
 
-    def hu_nen(self): return list(self.nen.get('hu', []))
+    def hu_nen(self):  # đám đông dạt ra chỗ người bị hất đáp (self.lo: [x, z, R])
+        return [dict(h, tranh=(h.get('tranh') or []) + self.lo) if h.get('loai') == 'dam-nguoi' and self.lo else h for h in self.nen.get('hu', [])]
 
     # hình học
     def huong_uv(self, id):  # vector đơn vị từ id tới đối thủ
@@ -254,7 +255,7 @@ class Tran:
 
     def bay(self, pha, id, tt, lui, atk, den=None, san=None):  # bị hất văng: bay lùi, rơi, trượt, vệt bụi + vết nứt nơi trúng; den/ san: điểm đáp + độ cao sàn đáp (rơi khỏi đài: san 0)
         p = self.nv[id]['pos']; ux, uz = self.huong_uv(id); moi = [round(p[0] - ux * lui, 3), round(p[1] - uz * lui, 3)] if den is None else list(den); lui = math.dist(p, moi); het = tt + 0.45 + 0.12 * lui
-        sn = self.cao if san is None else san; hh = dict(nen=round(self.cao - sn, 3)) if sn < self.cao else {}; self.san_nv[id] = sn
+        sn = self.cao if san is None else san; hh = dict(nen=round(self.cao - sn, 3)) if sn < self.cao else {}; self.san_nv[id] = sn; self.lo.append([moi[0], moi[1], 1.6])
         pha.hd[id].append(dict(hd='bi-day', vi=list(p), den=moi, huong='nv:' + atk, cao=round(0.35 + 0.15 * lui, 2), san=sn, cat=True, _tt=tt, _het=het, clip=dict(id=CLIP['bay'], lap=False, dich=False), **hh))
         n = max(3, int(lui * 2))
         for i in range(n):
