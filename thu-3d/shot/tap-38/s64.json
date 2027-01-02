@@ -1,0 +1,102 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "thu",
+   "ten": "soi",
+   "vi": [
+    12,
+    0,
+    -8
+   ],
+   "huong": -90,
+   "lich": [
+    [
+     0,
+     "chay",
+     {}
+    ]
+   ],
+   "duong": [
+    [
+     0,
+     12,
+     0,
+     -8
+    ],
+    [
+     6,
+     -6,
+     0,
+     -12
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "ho",
+   "vi": [
+    -10,
+    0,
+    10
+   ],
+   "huong": 90,
+   "lich": [
+    [
+     0,
+     "di",
+     {}
+    ]
+   ],
+   "duong": [
+    [
+     0,
+     -10,
+     0,
+     10
+    ],
+    [
+     6,
+     -2,
+     0,
+     12
+    ]
+   ]
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -6,
+    1.6,
+    6
+   ],
+   "nhin": [
+    0,
+    4,
+    -4
+   ],
+   "fov": 60,
+   "den": {
+    "nhin": [
+     6,
+     4,
+     -4
+    ]
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Lá mục và xác sinh vật toả mùi hôi thối, tích năm này tháng khác thành chướng khí giết người vô hình. Sâu trong rừng còn vô số hung thú ngang Nguyên Anh — bước nào cũng nguy.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s64"
+}

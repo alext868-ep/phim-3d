@@ -1,0 +1,91 @@
+{
+ "dai": 3.0,
+ "boicanh": "cho-huyen",
+ "gio": "sang",
+ "bc": {
+  "cong": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "ngoc-phu",
+   "vi": [
+    -6.4,
+    0.9,
+    -3.1
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "kiem-bac",
+   "vi": [
+    -6.1,
+    0.9,
+    -3.3
+   ],
+   "rot": [
+    0,
+    0.3,
+    1.57
+   ]
+  }
+ ],
+ "nv": {
+  "css": {
+   "ma": "chu-sap-sach",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      -6.2,
+      -3.9
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.5
+   },
+   "bieucam": [
+    [
+     0.4,
+     {
+      "relaxed": 0.3,
+      "angry": 0.2
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "css",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "css",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "css",
+   "text": "Mười khối trung phẩm linh thạch. Không mua thì đừng động lung tung.",
+   "at": 0.4,
+   "nv": "css"
+  }
+ ],
+ "ma": "s09"
+}

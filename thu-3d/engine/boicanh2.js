@@ -469,3 +469,33 @@ BOICANH['quan-dao'] = (k, o) => {
     for (let i = 0; i < 4; i++) box(s, 0.1, 1.1, 0.1, goT, [8 + i * 0.9, 0.55, 5.6], { outline: 0.004 }); box(s, 3.2, 0.06, 0.06, goT, [9.35, 1.0, 5.6], { outline: false }); }
   nuiXa(k); return { trai: [0, 0, 9] };
 };
+
+// ---------- B63 (ch.82): hoang mạc — cát vàng gợn sóng, đụn cát, đá lẻ, cây khô; xa phía tây (−x) bìa rừng Man Hoang phủ sương tím đen (o.rung_xa) ----------
+BOICANH['hoang-mac'] = (k, o) => {
+  const s = k.scene; const cat = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#d2b074'; g.fillRect(0, 0, w, h); const r = rnd(5); for (let i = 0; i < 1800; i++) { g.fillStyle = `rgba(${[[190, 150, 90], [230, 200, 140], [170, 130, 80]][i % 3]},${0.2 + r() * 0.3})`; g.fillRect(r() * w, r() * h, 3 + r() * 10, 1 + r() * 2); } });
+  cat.wrapS = cat.wrapT = THREE.RepeatWrapping; cat.repeat.set(30, 30);
+  const geo = new THREE.PlaneGeometry(200, 200, 80, 80); const P = geo.attributes.position; for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i); const r = Math.hypot(x, y); P.setZ(i, r < 6 ? 0 : (Math.sin(x * 0.08 + y * 0.03) * 1.2 + Math.sin(x * 0.02 - y * 0.05) * 2.5) * Math.min(1, (r - 6) / 20)); } geo.computeVertexNormals();
+  const dat = new THREE.Mesh(geo, toon(0xffffff, cat)); dat.rotation.x = -Math.PI / 2; dat.receiveShadow = true; s.add(dat);
+  for (let i = 0; i < 14; i++) daKhoi(s, [(hash(i, 1) - 0.5) * 60, 0, (hash(i, 2) - 0.5) * 60], 0.3 + hash(i, 3) * 0.9, i + 300, {});
+  const kho = toon(0x5a4632); for (let i = 0; i < 5; i++) { const g = new THREE.Group(); g.position.set((hash(i, 4) - 0.5) * 40, 0, (hash(i, 5) - 0.5) * 40); s.add(g); box(g, 0.14, 2.2, 0.14, kho, [0, 1.1, 0], { rot: [0, 0, 0.1], outline: 0.004 }); for (let j = 0; j < 3; j++) box(g, 0.06, 0.9, 0.06, kho, [0.2 * (j - 1), 1.7 + j * 0.2, 0], { rot: [0, j, 0.9 * (j - 1)], outline: false }); }
+  if (o.rung_xa) { const la = toon(0x1e2a1c); for (let i = 0; i < 60; i++) { const z = -60 + i * 2, x = -70 - hash(i, 6) * 8; const m = new THREE.Mesh(new THREE.ConeGeometry(3 + hash(i, 7) * 2, 14 + hash(i, 8) * 8, 7), la); m.position.set(x, 7, z); s.add(m); }
+    k.capNhat.push(t => { for (let i = 0; i < 50; i++) { const z = -60 + hash(i, 9) * 120; k.DUST.emit(V(-72 + Math.sin(t * 0.2 + i) * 2, 16 + hash(i, 10) * 6, z), 8, [0.3, 0.15, 0.35], 0.18); } }); }
+  nuiXa(k); return {};
+};
+// ---------- B64 (ch.82): Man Hoang tùng lâm — cổ thụ chọc trời, lá mục, dây leo, chướng khí vàng đục, tán trên phủ sương tím đen, chùm sáng lọt lá; o.ngoai: nhìn từ ngoài bìa rừng (đất cát phía +x) ----------
+BOICANH['man-hoang'] = (k, o) => {
+  const s = k.scene; const dat = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#2e2a1c'; g.fillRect(0, 0, w, h); const r = rnd(9); for (let i = 0; i < 2200; i++) { g.fillStyle = `rgba(${[[90, 70, 40], [60, 50, 30], [110, 90, 50], [50, 60, 30]][i % 4]},${0.3 + r() * 0.4})`; g.save(); g.translate(r() * w, r() * h); g.rotate(r() * 6); g.fillRect(0, 0, 4 + r() * 9, 2 + r() * 4); g.restore(); } });
+  dat.wrapS = dat.wrapT = THREE.RepeatWrapping; dat.repeat.set(20, 20); mesh(new THREE.PlaneGeometry(160, 160), toon(0xffffff, dat), s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
+  if (o.ngoai) mesh(new THREE.PlaneGeometry(80, 160), toon(0xc8a870), s, [40, 0.01, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
+  const vo = toon(0x3a2e22), reu = toon(0x2a3a1c), la = toon(0x1e3a1a, null, { side: THREE.DoubleSide });
+  for (let i = 0; i < 46; i++) { const x = (hash(i, 1) - 0.5) * 70 - (o.ngoai ? 20 : 0), z = (hash(i, 2) - 0.5) * 70; if (Math.abs(x) < 2.5 && Math.abs(z) < 6 && !o.ngoai) continue; const r = 0.6 + hash(i, 3) * 1.1, h = 26 + hash(i, 4) * 18;
+    const t = new THREE.Mesh(new THREE.CylinderGeometry(r * 0.7, r * 1.25, h, 9), i % 3 ? vo : reu); t.position.set(x, h / 2, z); t.castShadow = true; s.add(t);
+    for (let j = 0; j < 4; j++) { const rr = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.32, 2.2, 5), vo); rr.position.set(x + Math.cos(j * 1.6) * r, 0.5, z + Math.sin(j * 1.6) * r); rr.rotation.set(Math.sin(j * 1.6) * 0.9, 0, -Math.cos(j * 1.6) * 0.9); s.add(rr); }
+    const tan = new THREE.Mesh(new THREE.IcosahedronGeometry(6 + hash(i, 5) * 4, 1), la); tan.position.set(x, h, z); tan.scale.y = 0.45; s.add(tan); }
+  const day = toon(0x2e4a22); for (let i = 0; i < 30; i++) { const x = (hash(i, 11) - 0.5) * 30, z = (hash(i, 12) - 0.5) * 30; box(s, 0.05, 10 + hash(i, 13) * 10, 0.05, day, [x, 6, z], { rot: [hash(i, 14) * 0.3, 0, hash(i, 15) * 0.3], outline: false }); }
+  for (let i = 0; i < 40; i++) { const g = new THREE.Group(); g.position.set((hash(i, 21) - 0.5) * 30, 0, (hash(i, 22) - 0.5) * 30); s.add(g); for (let q = 0; q < 5; q++) { const b = mesh(new THREE.PlaneGeometry(0.3, 0.6), la, g, [0, 0.3, 0], { cast: false, outline: false }); b.rotation.set(-0.4, q * 1.25, 0); } }
+  k.capNhat.push(t => { for (let i = 0; i < 70; i++) { const x = (hash(i, 31) - 0.5) * 30 + Math.sin(t * 0.15 + i) * 1.5, z = (hash(i, 32) - 0.5) * 30; k.DUST.emit(V(x, 0.3 + hash(i, 33) * 1.2, z), 1.6 + hash(i, 34), [0.55, 0.5, 0.25], 0.06); }
+    for (let i = 0; i < 40; i++) { const x = (hash(i, 41) - 0.5) * 60, z = (hash(i, 42) - 0.5) * 60; k.DUST.emit(V(x, 24 + hash(i, 43) * 10, z), 9, [0.25, 0.12, 0.3], 0.22); } });
+  for (let i = 0; i < 6; i++) { const x = (hash(i, 51) - 0.5) * 16, z = (hash(i, 52) - 0.5) * 16; const c = new THREE.Mesh(new THREE.CylinderGeometry(0.25, 0.9, 24, 10, 1, true), new THREE.MeshBasicMaterial({ color: 0xd8e8a0, transparent: true, opacity: 0.03, depthWrite: false, side: THREE.DoubleSide })); c.position.set(x, 12, z); c.rotation.z = 0.15; s.add(c); }
+  return {};
+};

@@ -1,0 +1,61 @@
+{
+ "dai": 9.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "day-lam",
+   "diem": [
+    [
+     0.6,
+     0.05,
+     0.6
+    ],
+    [
+     1.0,
+     0.6,
+     0.4
+    ],
+    [
+     1.15,
+     1.6,
+     0.45
+    ],
+    [
+     1.1,
+     2.6,
+     0.5
+    ]
+   ]
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.9,
+    1.3,
+    1.8
+   ],
+   "nhin": [
+    1.1,
+    1.2,
+    0.5
+   ],
+   "fov": 40,
+   "den": {
+    "fov": 37.6
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Phía trước có một dây leo, trên có chỉ lam… ồ? Không đúng — không phải lam tuyến đằng… lạ thật… Vương Lâm, đây hẳn là chồi non ban đầu của nó — uy lực có lẽ không như truyền thuyết, nhưng tốt nhất đi vòng. Lam tuyến đằng trưởng thành là ác mộng của tu sĩ dưới Kết Đan — cực nhạy với máu; mỗi lần nuốt một tu sĩ là tiến hoá; tiến hoá tới cùng — Anh biến cũng không chống nổi. Nó cũng nhạy với dao động pháp thuật, linh lực — tuyệt đối không được dùng pháp thuật đánh nó.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s67"
+}

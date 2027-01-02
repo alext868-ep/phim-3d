@@ -1,0 +1,56 @@
+{
+ "dai": 3.0,
+ "boicanh": "cho-huyen",
+ "gio": "chang-vang",
+ "bc": {
+  "cong": true
+ },
+ "hu": [
+  {
+   "loai": "hoi-nuoc",
+   "vi": [
+    4,
+    0,
+    9
+   ],
+   "r": 5,
+   "tu": 0
+  },
+  {
+   "loai": "man-sang",
+   "vi": [
+    4,
+    0,
+    9
+   ],
+   "r": 5.5,
+   "tu": -5,
+   "mau": 10133680
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    4,
+    1.6,
+    4.4
+   ],
+   "nhin": [
+    4,
+    1.5,
+    7.4
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dl",
+   "text": "Ồ? Phản ứng cũng nhanh đấy.",
+   "at": 0.4
+  }
+ ],
+ "ma": "s16"
+}

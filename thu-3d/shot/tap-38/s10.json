@@ -1,0 +1,188 @@
+{
+ "dai": 4.0,
+ "boicanh": "cho-huyen",
+ "gio": "sang",
+ "bc": {
+  "cong": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "ngoc-phu",
+   "vi": [
+    -6.4,
+    0.9,
+    -3.1
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "kiem-bac",
+   "vi": [
+    -6.1,
+    0.9,
+    -3.3
+   ],
+   "rot": [
+    0,
+    0.3,
+    1.57
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "linh-thach",
+   "vi": [
+    -5.9,
+    0.03,
+    -2.6
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "vat",
+   "ten": "linh-thach",
+   "vi": [
+    -5.82,
+    0.03,
+    -2.6
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "vat",
+   "ten": "linh-thach",
+   "vi": [
+    -5.74,
+    0.03,
+    -2.6
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "vat",
+   "ten": "linh-thach",
+   "vi": [
+    -5.66,
+    0.03,
+    -2.6
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "vat",
+   "ten": "linh-thach",
+   "vi": [
+    -5.58,
+    0.03,
+    -2.6
+   ],
+   "co": 1.2
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -5.9,
+      -2.2
+     ],
+     "huong": 180,
+     "p": {
+      "spine": [
+       0.5,
+       0,
+       0
+      ],
+      "handR": [
+       -0.1,
+       0.5,
+       0.4
+      ],
+      "fingR": "palm"
+     }
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -5.9,
+      -2.2
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "t0": 2.4,
+     "tu_huong": 180,
+     "xoay": 0.5
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "sach",
+     "leftHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.04
+      ]
+     }
+    ]
+   ]
+  },
+  "css": {
+   "ma": "chu-sap-sach",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      -6.2,
+      -3.9
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4.4,
+    1.5,
+    -1.2
+   ],
+   "nhin": [
+    -5.9,
+    0.8,
+    -2.6
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Mười khối trung phẩm linh thạch — là toàn bộ gia tài của cậu lúc này.",
+   "at": 0.4
+  }
+ ],
+ "ma": "s10"
+}

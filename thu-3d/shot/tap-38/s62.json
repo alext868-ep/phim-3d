@@ -1,0 +1,62 @@
+{
+ "dai": 7.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {
+  "ngoai": true
+ },
+ "nv": {
+  "dl": {
+   "ma": "dang-le",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      8,
+      0
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.6
+   },
+   "mau": [
+    1.0,
+    0.86,
+    0.45
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dl",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ban đầu y nghĩ: đối phương chưa Trúc Cơ, bay lâu tất cạn linh lực — cứ từ từ mài chết là được. Tới ngày thứ hai, y bỏ hẳn ý ấy: đối phương không chậm đi — mà càng lúc càng nhanh. Rồi y thấy — kẻ kia thường lấy một hồ lô ra uống; mỗi lần uống xong, tốc độ lại tăng rõ.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s62"
+}

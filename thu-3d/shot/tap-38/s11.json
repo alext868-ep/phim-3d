@@ -1,0 +1,145 @@
+{
+ "dai": 4.6,
+ "boicanh": "cho-huyen",
+ "gio": "sang",
+ "bc": {
+  "cong": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    4,
+    0.9,
+    3.2
+   ],
+   "co": 0.4
+  },
+  {
+   "loai": "vat",
+   "ten": "day",
+   "vi": [
+    3.6,
+    0.92,
+    3.0
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      0,
+      1.6
+     ],
+     "den": [
+      3.6,
+      2.0
+     ],
+     "t0": 0,
+     "t1": 2.4
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      3.6,
+      2.0
+     ],
+     "huong": 0,
+     "tay": "buong",
+     "t0": 2.4
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  },
+  "b": {
+   "ma": "tieu-su",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      4.2,
+      3.9
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.1,
+       1.5,
+       0.4
+      ],
+      "fingR": "chi"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  },
+  "c": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.6,
+      2.4
+     ],
+     "huong": 40,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2.0,
+    2.0,
+    -1.0
+   ],
+   "nhin": [
+    4,
+    1.0,
+    3.0
+   ],
+   "fov": 46,
+   "den": {
+    "vi": [
+     3.0,
+     1.8,
+     -0.6
+    ]
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Có một khối thiết mộc — giá đã đẩy lên tới trời.",
+   "at": 0.5
+  }
+ ],
+ "ma": "s11"
+}

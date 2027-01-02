@@ -1,0 +1,72 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {
+  "ngoai": true
+ },
+ "nv": {
+  "dl": {
+   "ma": "dang-le",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       30,
+       14,
+       0
+      ],
+      [
+       2.0,
+       8,
+       0,
+       0
+      ],
+      [
+       5,
+       8,
+       0,
+       0
+      ]
+     ],
+     "lech": -90
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "angry": 0.5
+   },
+   "mau": [
+    1.0,
+    0.86,
+    0.45
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    14,
+    2.2,
+    6
+   ],
+   "nhin": [
+    8,
+    1.8,
+    0
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ba ngày bay đuổi liên tục — linh lực hao quá lớn. Nếu không có đan dược bổ sung trong túi, y đã quay về từ lâu.",
+   "at": 2.0
+  }
+ ],
+ "ma": "s61"
+}

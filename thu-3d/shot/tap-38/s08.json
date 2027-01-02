@@ -1,0 +1,115 @@
+{
+ "dai": 3.6,
+ "boicanh": "cho-huyen",
+ "gio": "sang",
+ "bc": {
+  "cong": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -5.9,
+      -2.2
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.1,
+       1.1,
+       0.35
+      ],
+      "handL": [
+       0.1,
+       1.1,
+       0.35
+      ],
+      "fingR": "cam",
+      "fingL": "cam",
+      "head": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "sach",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.04
+      ]
+     }
+    ]
+   ]
+  },
+  "css": {
+   "ma": "chu-sap-sach",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      -6.2,
+      -3.9
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "tayP",
+    "goc": -30,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "tayP",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Trận pháp?",
+   "to": 0.85,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s08"
+}

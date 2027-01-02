@@ -1,0 +1,80 @@
+{
+ "dai": 5.0,
+ "boicanh": "tren-may",
+ "gio": "hoang-hon",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -2,
+       4,
+       0
+      ],
+      [
+       5,
+       2,
+       4,
+       0
+      ]
+     ],
+     "lech": 90
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Đến giờ ta vẫn không hiểu trong khách điếm đã xảy ra chuyện gì… Rõ ràng có người chờ sẵn ta về. Nếu không quyết đoán chạy ngay — e là lành ít dữ nhiều. Trương Hổ… giờ ta tự thân khó giữ — mong ngươi tự cầu phúc vậy.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s28"
+}

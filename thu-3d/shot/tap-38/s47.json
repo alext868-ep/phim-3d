@@ -1,0 +1,76 @@
+{
+ "dai": 4.0,
+ "boicanh": "tren-may",
+ "gio": "hoang-hon",
+ "nv": {
+  "dl": {
+   "ma": "dang-le",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -2,
+       4,
+       0
+      ],
+      [
+       4,
+       6,
+       4,
+       0
+      ]
+     ],
+     "lech": 90
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.8
+   },
+   "cam": [
+    [
+     "kiem-tien",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0,
+       0.05
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vốn chỉ là tiện tay giúp bạn. Nhưng giờ — Đằng Lệ đã quyết: bằng mọi giá giết Vương Lâm, đoạt bảo vật thuấn di.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s47"
+}

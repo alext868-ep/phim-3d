@@ -1,0 +1,87 @@
+{
+ "dai": 3.6,
+ "boicanh": "hoang-mac",
+ "gio": "trua",
+ "bc": {
+  "rung_xa": true
+ },
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    1.18,
+    0.1
+   ],
+   "tu": 0.3,
+   "mau": "do",
+   "co": 0.04
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "mau": [
+    0.92,
+    0.85,
+    0.72
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 15,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Tiểu tử — lão phu sắp không xong rồi. Ba ngày nay thuấn di quá nhiều… nguyên anh tinh hoa hao tổn nặng.",
+   "to": 0.8,
+   "at": 0.3
+  }
+ ],
+ "ma": "s57"
+}

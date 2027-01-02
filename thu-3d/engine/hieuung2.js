@@ -658,3 +658,27 @@ export function kimGiao(k, ctx, o) {
     for (let i = 0; i < 40; i++) { const tt = t - i * 0.012; const P = viTri(tt); k.FX.emit(P, 0.07 * (1 - i / 40) + 0.015, [1, 0.82 + 0.1 * (1 - i / 40), 0.35], 0.95 * (1 - i / 44)); }
     k.FX.emit(viTri(t), 0.22, [1, 0.8, 0.3], 0.5); });
 }
+
+// ===== chương 81–82 =====
+// cự kiếm Nguyên Anh (Đằng Lệ): thanh kiếm khổng lồ gần như thực thể treo trên trời, vô số lôi cầu tím tụ quanh; o.chem t: chém xuống điểm o.dich [x,z] → đất nứt + biển sấm chớp bán kính o.bien; o {vi [x,y,z] (chuôi lúc treo), dai (m), tu, den, chem, dich, bien}
+export function cuKiem(k, o) {
+  const L = o.dai ?? 40; const g = new THREE.Group(); k.scene.add(g); const mat = new THREE.MeshBasicMaterial({ color: 0xc8b8ff, transparent: true, opacity: 0.75, depthWrite: false, blending: THREE.AdditiveBlending });
+  const luoi = new THREE.Mesh(new THREE.BoxGeometry(L * 0.07, L * 0.012, L), mat); luoi.position.z = L / 2; g.add(luoi); const mui = new THREE.Mesh(new THREE.ConeGeometry(L * 0.05, L * 0.12, 4), mat); mui.rotation.x = Math.PI / 2; mui.position.z = L * 1.05; g.add(mui);
+  const ho = new THREE.Mesh(new THREE.BoxGeometry(L * 0.22, L * 0.03, L * 0.03), new THREE.MeshBasicMaterial({ color: 0x8a70ff, transparent: true, opacity: 0.8 })); g.add(ho);
+  const H = V3(o.vi || [0, 40, 0]); const D = o.dich ? V(o.dich[0], 0, o.dich[1]) : V(H.x, 0, H.z + 20);
+  k.capNhat.push(t => { const an = t < (o.tu ?? 0) || t > (o.den ?? 1e9); g.visible = !an; if (an) return; const hien = Math.min(1, (t - (o.tu ?? 0)) / 0.8); mat.opacity = 0.75 * hien;
+    const c = o.chem != null ? clamp((t - o.chem) / 0.35, 0, 1) : 0; g.position.copy(H); const huong = D.clone().sub(H); g.lookAt(H.clone().add(V(huong.x, 0, huong.z).normalize().multiplyScalar(10)).add(V(0, L * 0.6, 0)));
+    if (c > 0) g.lookAt(H.clone().lerp(D, 1).add(V(0, (1 - c) * L, 0)));
+    for (let i = 0; i < 80; i++) { const a = hash(i, 1) * 6.283 + t * 0.4, r = L * (0.2 + hash(i, 2) * 0.5); const P = H.clone().add(V(Math.cos(a) * r, (hash(i, 3) - 0.3) * L * 0.4, Math.sin(a) * r)); if (c > 0) P.lerp(D.clone().add(V((hash(i, 4) - 0.5) * (o.bien ?? 30), 1, (hash(i, 5) - 0.5) * (o.bien ?? 30))), c); const nh = 0.5 + 0.5 * Math.sin(t * 20 + i); k.FX.emit(P, L * 0.025 * (0.6 + nh), [0.7, 0.4, 1], 0.9 * hien); if (i % 7 === 0) k.FX.emit(P, L * 0.006, [1, 1, 1], 1); }
+    if (c >= 1) { const d = t - o.chem - 0.35; if (d < 3) for (let i = 0; i < 90; i++) { const a = hash(i, 11) * 6.283, r = (o.bien ?? 30) * Math.sqrt(hash(i, 12)); const P = D.clone().add(V(Math.cos(a) * r, 0.5 + hash(i, 13) * 6 * Math.abs(Math.sin(t * 30 + i)), Math.sin(a) * r)); k.FX.emit(P, 0.6 + hash(i, 14), [0.75, 0.5, 1], 0.9 * (1 - d / 3)); } } });
+}
+// lam tuyến đằng (ch.82): dây leo trông thường, một đường chỉ lam phát sáng mờ dưới vỏ; o.diem [[x,y,z]...] (đường dây), o.keo [t0,t1, dx,dz]: đầu dây bị kéo dài thêm, o.quat t: quất lên như rắn + mọc thêm mấy sợi, rồi nằm rạp (t+2.5); o.sang t: chỉ lam sáng rực (bẫy bật)
+export function dayLam(k, o) {
+  const P0 = (o.diem || [[0, 0.05, 0], [1, 0.05, 0.3], [2, 0.05, 0]]).map(p => V3(p)); const N = 30; const mat = new THREE.MeshToonMaterial({ color: 0x3a4a2a }); const DOT = []; for (let i = 0; i < N; i++) { const m = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.035, 0.2, 6), mat); k.scene.add(m); DOT.push(m); }
+  const diem = (u, t, nhanh) => { const f = u * (P0.length - 1); const j = Math.min(P0.length - 2, Math.floor(f)); const P = P0[j].clone().lerp(P0[j + 1], f - j); if (o.keo) { const kk = clamp((t - o.keo[0]) / (o.keo[1] - o.keo[0]), 0, 1); P.add(V(o.keo[2] * kk * u * u, 0, o.keo[3] * kk * u * u)); }
+    if (o.quat != null) { const d = t - o.quat; if (d > 0) { const a = d < 2.5 ? Math.sin(Math.min(1, d / 0.3) * Math.PI / 2) * (1 - clamp((d - 1.5) / 1.0, 0, 1)) : 0; P.y += a * (0.2 + u * 1.6) * (0.6 + 0.4 * Math.sin(u * 9 + d * 12 + nhanh)); P.x += a * Math.sin(u * 7 + d * 10 + nhanh) * 0.4; } } return P; };
+  const NH = []; if (o.quat != null) for (let q = 0; q < 4; q++) { const arr = []; for (let i = 0; i < 14; i++) { const m = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.025, 0.18, 5), mat); m.visible = false; k.scene.add(m); arr.push(m); } NH.push(arr); }
+  k.capNhat.push(t => { const sang = o.sang != null && t >= o.sang ? Math.min(1, (t - o.sang) / 0.3) : 0;
+    for (let i = 0; i < N; i++) { const u = i / (N - 1), P = diem(u, t, 0), Q = diem(Math.min(1, u + 0.03), t, 0); DOT[i].position.copy(P); DOT[i].lookAt(Q); DOT[i].rotateX(Math.PI / 2); if (i % 2 === 0) k.FX.emit(P.clone().add(V(0, 0.03, 0)), 0.02 + sang * 0.05, [0.3, 0.6, 1], 0.45 + sang * 0.55); }
+    if (o.quat != null) { const d = t - o.quat; NH.forEach((arr, q) => { const mo = clamp((d - 0.2 - q * 0.15) / 0.6, 0, 1); arr.forEach((m, i) => { const u = i / 13 * mo; const goc = P0[0]; const a = d < 2.5 ? 1 - clamp((d - 1.5) / 1.0, 0, 1) : 0; const P = goc.clone().add(V(Math.cos(q * 1.6 + u * 3) * u * 1.4, a * u * 1.2 * (0.7 + 0.3 * Math.sin(d * 11 + q)) + 0.04, Math.sin(q * 1.6 + u * 3) * u * 1.4)); m.position.copy(P); m.visible = mo > 0; if (i % 3 === 0 && mo > 0) k.FX.emit(P, 0.02, [0.3, 0.6, 1], 0.5); }); }); } });
+}

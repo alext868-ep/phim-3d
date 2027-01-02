@@ -1,0 +1,98 @@
+{
+ "dai": 6.0,
+ "boicanh": "tren-may",
+ "gio": "hoang-hon",
+ "nv": {
+  "dl": {
+   "ma": "dang-le",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -2,
+       4,
+       0
+      ],
+      [
+       6,
+       2,
+       4,
+       0
+      ]
+     ],
+     "lech": 90
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "happy": 0.3
+   },
+   "cam": [
+    [
+     "kiem-tien",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0,
+       0.05
+      ]
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.5
+     }
+    ],
+    [
+     4.0,
+     {
+      "happy": 0.5,
+      "angry": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dl",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Đằng Lệ càng đuổi càng kinh. Trúc Cơ hậu kỳ như y — tốc độ đã cực nhanh; vậy mà tên kia, lần nào sắp bị bắt kịp cũng thuấn di thoát đi.",
+   "at": 0.3
+  },
+  {
+   "vai": "dl",
+   "text": "Thuấn di — là pháp thuật chỉ Nguyên Anh mới có. Tên kia chưa tới Trúc Cơ mà biết thuấn di… nhất định có một pháp bảo.",
+   "nghi": true,
+   "nv": "dl"
+  }
+ ],
+ "ma": "s44"
+}

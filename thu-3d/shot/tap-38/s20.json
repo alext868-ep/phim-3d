@@ -1,0 +1,116 @@
+{
+ "dai": 5.0,
+ "boicanh": "cho-huyen",
+ "gio": "chang-vang",
+ "bc": {
+  "cong": true
+ },
+ "hu": [
+  {
+   "loai": "hoi-nuoc",
+   "vi": [
+    4,
+    0,
+    9
+   ],
+   "r": 5,
+   "tu": 0
+  },
+  {
+   "loai": "man-sang",
+   "vi": [
+    4,
+    0,
+    9
+   ],
+   "r": 5.5,
+   "tu": -5,
+   "mau": 10133680
+  }
+ ],
+ "nv": {
+  "dl": {
+   "ma": "dang-le",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4,
+      6.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "happy": 0.3
+   }
+  },
+  "g0": {
+   "ma": "dang-giap-at",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.2,
+      5.6
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.3
+   }
+  },
+  "g1": {
+   "ma": "dang-giap-at",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.800000000000001,
+      5.6
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "g0",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "g0",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dga",
+   "text": "Thiếu chủ — hai người này dù sao đang ở trong thành Đằng gia. Làm thế vốn đã phá quy củ lão thái gia lập ra. Nếu lão thái gia hỏi tới……",
+   "at": 0.3,
+   "nv": "g0"
+  }
+ ],
+ "ma": "s20"
+}

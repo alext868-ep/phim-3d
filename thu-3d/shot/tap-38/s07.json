@@ -1,0 +1,114 @@
+{
+ "dai": 4.0,
+ "boicanh": "cho-huyen",
+ "gio": "sang",
+ "bc": {
+  "cong": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "sach",
+   "vi": [
+    -5.7,
+    0.9,
+    -3.0
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "vat",
+   "ten": "ngoc-phu",
+   "vi": [
+    -6.4,
+    0.9,
+    -3.1
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "kiem-bac",
+   "vi": [
+    -6.1,
+    0.9,
+    -3.3
+   ],
+   "rot": [
+    0,
+    0.3,
+    1.57
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.9,
+      -2.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  },
+  "css": {
+   "ma": "chu-sap-sach",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      -6.2,
+      -3.9
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -5.6,
+    1.5,
+    -1.6
+   ],
+   "nhin": [
+    -5.8,
+    0.9,
+    -3.0
+   ],
+   "fov": 36
+  }
+ ],
+ "chu": [
+  {
+   "text": "Cơ sở trận pháp nghiên cứu tâm đắc",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 3.8
+  }
+ ],
+ "ma": "s07"
+}

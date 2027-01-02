@@ -1,0 +1,99 @@
+{
+ "dai": 3.6,
+ "boicanh": "cho-huyen",
+ "gio": "sang",
+ "bc": {
+  "cong": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6,
+      1.0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  },
+  "hz": {
+   "ma": "truong-ho-28t",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -5,
+      1.0
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.1,
+       0.9,
+       0.2
+      ],
+      "fingR": "palm"
+     }
+    },
+    {
+     "hd": "di",
+     "tu": [
+      -5,
+      1.0
+     ],
+     "den": [
+      2,
+      1.6
+     ],
+     "t0": 1.6,
+     "t1": 3.6
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -5.5,
+    1.6,
+    4.0
+   ],
+   "nhin": [
+    -5.5,
+    1.4,
+    1.0
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Trương Hổ đi bán củ nhân sâm; bàn với Vương Lâm xong, một mình rời đi.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s05"
+}

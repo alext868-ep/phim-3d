@@ -1,0 +1,111 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "day-lam",
+   "diem": [
+    [
+     0.6,
+     0.05,
+     0.6
+    ],
+    [
+     1.4,
+     0.05,
+     0.2
+    ],
+    [
+     2.4,
+     0.05,
+     0.4
+    ],
+    [
+     6.4,
+     0.05,
+     0.1
+    ]
+   ]
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "dl",
+   "tu": 0,
+   "mau": "vang"
+  }
+ ],
+ "nv": {
+  "dl": {
+   "ma": "dang-le",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       14,
+       0.3,
+       0.2
+      ],
+      [
+       5,
+       7.6,
+       0.3,
+       0.2
+      ]
+     ],
+     "lech": -90
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "happy": 0.3
+   },
+   "mau": [
+    1.0,
+    0.86,
+    0.45
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    10,
+    1.4,
+    4
+   ],
+   "nhin": [
+    10,
+    0.8,
+    0
+   ],
+   "fov": 50,
+   "den": {
+    "vi": [
+     6,
+     1.4,
+     4
+    ],
+    "nhin": [
+     6,
+     0.8,
+     0
+    ]
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dl",
+   "text": "Thần thức trong rừng bị ép trong trăm trượng — nhưng ta cảm thấy rõ: đã rất gần hắn rồi.",
+   "nghi": true,
+   "at": 1.0,
+   "nv": "dl"
+  }
+ ],
+ "ma": "s72"
+}

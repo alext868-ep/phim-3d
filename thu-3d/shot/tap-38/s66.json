@@ -1,0 +1,106 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "day-lam",
+   "diem": [
+    [
+     0.6,
+     0.05,
+     0.6
+    ],
+    [
+     1.0,
+     0.6,
+     0.4
+    ],
+    [
+     1.15,
+     1.6,
+     0.45
+    ],
+    [
+     1.1,
+     2.6,
+     0.5
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.6,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "chu": [
+  {
+   "text": "Lam tuyến đằng",
+   "kieu": "goc",
+   "tu": 3.6,
+   "den": 5.8
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Đây rốt cuộc là chỗ quỷ gì — sao lại có lam tuyến đằng! Thứ này là tiểu phá diệt thực vật — từng có mấy tu chân quốc cấp hai bị nó diệt quốc!",
+   "at": 0.2
+  },
+  {
+   "vai": "vl4",
+   "text": "Lam tuyến đằng?",
+   "nv": "vl"
+  }
+ ],
+ "ma": "s66"
+}

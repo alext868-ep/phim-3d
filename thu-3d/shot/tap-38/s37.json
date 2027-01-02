@@ -1,0 +1,92 @@
+{
+ "dai": 6.0,
+ "boicanh": "tren-may",
+ "gio": "hoang-hon",
+ "nv": {
+  "dl": {
+   "ma": "dang-le",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -2,
+       4,
+       0
+      ],
+      [
+       6,
+       2,
+       4,
+       0
+      ]
+     ],
+     "lech": 90
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "happy": 0.3
+   },
+   "cam": [
+    [
+     "kiem-tien",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0,
+       0.05
+      ]
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     0.3,
+     {
+      "angry": 0.6
+     }
+    ],
+    [
+     1.6,
+     {
+      "happy": 0.7
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dl",
+   "text": "Dưới Kết Đan — tránh được kiếm của Đằng Lệ ta mà không sứt mẻ chút nào — ngươi là người đầu tiên. Không ngờ ngươi còn có một bảo vật thuấn di. Bảo vật này — là của ta!",
+   "at": 0.8,
+   "nv": "dl"
+  }
+ ],
+ "ma": "s37"
+}

@@ -1,0 +1,92 @@
+{
+ "dai": 3.6,
+ "boicanh": "cho-huyen",
+ "gio": "sang",
+ "bc": {
+  "cong": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -11,
+      -1.8
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.1,
+       1.0,
+       0.35
+      ],
+      "fingR": "cam"
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -11,
+      -1.8
+     ],
+     "huong": 180,
+     "p": {},
+     "t0": 1.8
+    },
+    {
+     "hd": "di",
+     "tu": [
+      -11,
+      -1.8
+     ],
+     "den": [
+      -7,
+      -1.8
+     ],
+     "t0": 2.2,
+     "t1": 3.6
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -9.5,
+    1.6,
+    0.8
+   ],
+   "nhin": [
+    -11,
+    1.1,
+    -2.4
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vài món khiến cậu động lòng — nhưng giá quá cao. Túi tiền eo hẹp, chỉ đành đi qua.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s06"
+}

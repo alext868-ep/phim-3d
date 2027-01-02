@@ -1,0 +1,136 @@
+{
+ "dai": 4.0,
+ "boicanh": "hoang-mac",
+ "gio": "trua",
+ "bc": {
+  "rung_xa": true
+ },
+ "hu": [
+  {
+   "loai": "phi-kiem-la",
+   "duong": [
+    [
+     0,
+     0.1,
+     1.3,
+     0.4
+    ]
+   ],
+   "mau": [
+    [
+     0,
+     "luc"
+    ]
+   ],
+   "co": 0.6
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.05,
+       1.25,
+       0.35
+      ],
+      "fingR": "chi"
+     },
+     "t0": 1.2
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      40,
+      6,
+      0
+     ]
+    ],
+    [
+     1.4,
+     [
+      0.1,
+      1.3,
+      0.4
+     ]
+    ]
+   ],
+   "mau": [
+    0.92,
+    0.85,
+    0.72
+   ],
+   "bieucam_co": {
+    "angry": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Hắn lại đuổi tới rồi.",
+   "at": 0.3,
+   "nv": "vl"
+  },
+  {
+   "vai": "dan",
+   "text": "Ba ngày — Vương Lâm mấy lần ném kiếm ra. Nhưng Đằng Lệ đã cảnh giác, đánh lén càng khó; nhất là bộ nội giáp — mũi kiếm không vào nổi nửa phân."
+  }
+ ],
+ "ma": "s58"
+}

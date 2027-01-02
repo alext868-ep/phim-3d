@@ -1,0 +1,79 @@
+{
+ "dai": 5.0,
+ "boicanh": "tren-may",
+ "gio": "hoang-hon",
+ "nv": {
+  "dl": {
+   "ma": "dang-le",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -2,
+       4,
+       0
+      ],
+      [
+       5,
+       2,
+       4,
+       0
+      ]
+     ],
+     "lech": 90,
+     "p": {
+      "handR": [
+       -0.05,
+       1.25,
+       0.2
+      ],
+      "fingR": "palm"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.5,
+    "sad": 0.4
+   },
+   "mau": [
+    1.0,
+    0.86,
+    0.45
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dl",
+   "text": "Nguy quá… Dù là Trúc Cơ hậu kỳ, bị kiếm ấy đâm trúng chắc cũng trọng thương — xem hàn mang thì không phải vật thường, có khi mất mạng tại chỗ. May có nội giáp thái gia gia cho…",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "dl"
+  }
+ ],
+ "ma": "s54"
+}

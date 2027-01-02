@@ -1,0 +1,134 @@
+{
+ "dai": 8.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "gan-xanh",
+   "nv": "hz",
+   "tu": 0.2,
+   "mau": [
+    0.15,
+    0.05,
+    0.15
+   ]
+  },
+  {
+   "loai": "phun-khi",
+   "tu_vi": [
+    0,
+    1.4,
+    0
+   ],
+   "den_vi": [
+    0,
+    9,
+    -6
+   ],
+   "tu": 1.0,
+   "mau": [
+    0.6,
+    0.6,
+    0.65
+   ],
+   "day": 0.02,
+   "xoan": 0.5
+  },
+  {
+   "loai": "suong-den",
+   "nv": "tm",
+   "tu": -5,
+   "an": 99
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    2,
+    3,
+    -5
+   ],
+   "tu": 4.2,
+   "mau": "trang",
+   "co": 0.8
+  }
+ ],
+ "nv": {
+  "hz": {
+   "ma": "truong-ho-28t",
+   "mau": [
+    0.6,
+    0.7,
+    0.9
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.4
+   }
+  },
+  "tm": {
+   "ma": "tam-to",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      2,
+      -5
+     ],
+     "huong": -20,
+     "p": {
+      "cao": 2,
+      "handR": [
+       -0.1,
+       1.2,
+       0.35
+      ],
+      "fingR": "chi"
+     }
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.0,
+    5
+   ],
+   "nhin": [
+    0.6,
+    2.4,
+    -2
+   ],
+   "fov": 58
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.5) brightness(0.9)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Trương Hổ không biết: trong người y ngoài độc dược, còn có bí thuật khống chế đệ tử của Tức Mặc lão nhân. Ngũ đệ tử vừa chết, Tức Mặc lập tức biết — qua bí thuật, nắm rõ mọi chuyện hôm ấy; giận dữ dùng bí thuật tính ra hai người đang ở Đằng gia thành — sai Trần Trung xuất sơn bắt. Trần Trung ở quá xa — nên mới nhờ Đằng Lệ.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s46"
+}

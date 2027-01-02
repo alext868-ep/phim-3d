@@ -1,0 +1,145 @@
+{
+ "dai": 4.6,
+ "boicanh": "hoang-mac",
+ "gio": "trua",
+ "bc": {
+  "rung_xa": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    0.6,
+    0.04,
+    0.4
+   ],
+   "rot": [
+    0,
+    1,
+    1.57
+   ],
+   "tu": 3.6
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.05,
+       1.5,
+       0.15
+      ],
+      "fingR": "cam",
+      "head": [
+       -0.35,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.2,
+       0.9,
+       0.3
+      ],
+      "fingR": "relax"
+     },
+     "t0": 2.0
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "ho-lo",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.03
+      ],
+      "den": 3.5
+     }
+    ]
+   ],
+   "mau": [
+    0.92,
+    0.85,
+    0.72
+   ],
+   "bieucam": [
+    [
+     2.0,
+     {
+      "sad": 0.5,
+      "angry": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ba ngày sau, trên một vùng hoang mạc.",
+   "at": 0.3
+  },
+  {
+   "vai": "vl4",
+   "text": "Linh dịch không đủ nữa rồi. Cứ thế này — sắp dùng hết. Phải mau bổ sung.",
+   "nv": "vl"
+  }
+ ],
+ "ma": "s56"
+}

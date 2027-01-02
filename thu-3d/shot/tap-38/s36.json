@@ -1,0 +1,88 @@
+{
+ "dai": 6.0,
+ "boicanh": "tren-may",
+ "gio": "hoang-hon",
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    5.2,
+    0.1
+   ],
+   "tu": 0.2,
+   "mau": "do",
+   "co": 0.06
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -2,
+       4,
+       0
+      ],
+      [
+       6,
+       2,
+       4,
+       0
+      ]
+     ],
+     "lech": 90
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Thằng ranh con trẻ măng — mà Trúc Cơ hậu kỳ! Ngươi mà tới Trúc Cơ, lão tử còn mượn thân ngươi thi triển vài đại pháp thuật. Giờ với thực lực Ngưng Khí của ngươi — lão tử giúp cách mấy cũng chỉ giết được Trúc Cơ trung kỳ.",
+   "to": 0.9,
+   "at": 0.2
+  }
+ ],
+ "ma": "s36"
+}

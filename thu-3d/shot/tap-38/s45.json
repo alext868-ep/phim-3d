@@ -1,0 +1,135 @@
+{
+ "dai": 7.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "vet-sang",
+   "a": [
+    -6,
+    2,
+    -4
+   ],
+   "b": [
+    2,
+    1.6,
+    0
+   ],
+   "tu": 0.6,
+   "mau": "lam2"
+  },
+  {
+   "loai": "suong-den",
+   "nv": "tm",
+   "tu": -5,
+   "an": 99
+  }
+ ],
+ "nv": {
+  "tt": {
+   "ma": "trung-nien-huyen-dao",
+   "mau": [
+    0.35,
+    0.35,
+    0.4
+   ],
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -2,
+      -1
+     ],
+     "huong": 60,
+     "p": {
+      "handR": [
+       -0.1,
+       1.4,
+       0.5
+      ],
+      "fingR": "chi"
+     }
+    }
+   ]
+  },
+  "dl": {
+   "ma": "dang-le",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      2,
+      0
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.1,
+       1.2,
+       0.35
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "happy": 0.3
+   }
+  },
+  "tm": {
+   "ma": "tam-to",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      -4
+     ],
+     "huong": 0
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.8,
+    5
+   ],
+   "nhin": [
+    0,
+    1.3,
+    -1
+   ],
+   "fov": 52
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.5) brightness(0.9)"
+ },
+ "chu": [
+  {
+   "text": "Trần Trung — đại đệ tử Tức Mặc lão nhân",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 4.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Đằng Lệ là bạn chí thân của Trần Trung — đại đệ tử Tức Mặc lão nhân. Mấy hôm trước, y nhận phi kiếm truyền âm nhờ chặn giết hai người — một là Trương Hổ, đệ tử của ngũ sư đệ Trần Trung.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s45"
+}

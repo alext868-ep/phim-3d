@@ -1,0 +1,91 @@
+{
+ "dai": 5.6,
+ "boicanh": "cho-huyen",
+ "gio": "chang-vang",
+ "bc": {
+  "cong": true
+ },
+ "hu": [
+  {
+   "loai": "hoi-nuoc",
+   "vi": [
+    4,
+    0,
+    9
+   ],
+   "r": 5,
+   "tu": 0
+  },
+  {
+   "loai": "man-sang",
+   "vi": [
+    4,
+    0,
+    9
+   ],
+   "r": 5.5,
+   "tu": -5,
+   "mau": 10133680
+  }
+ ],
+ "nv": {
+  "dl": {
+   "ma": "dang-le",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4,
+      6.6
+     ],
+     "huong": 110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.6
+   },
+   "nhin": [
+    [
+     0,
+     [
+      16,
+      2.5,
+      3
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dl",
+   "text": "Nếu thái gia gia ta hỏi — cứ nói thật: Trương Hổ cấu kết người ngoài giết hại ân sư, làm chuyện đại nghịch bất đạo thế này — ta há tha cho hai đứa chúng?",
+   "at": 0.3,
+   "nv": "dl"
+  }
+ ],
+ "ma": "s21"
+}

@@ -1,0 +1,90 @@
+{
+ "dai": 5.0,
+ "boicanh": "cho-huyen",
+ "gio": "chang-vang",
+ "bc": {
+  "cong": true
+ },
+ "hu": [
+  {
+   "loai": "hoi-nuoc",
+   "vi": [
+    4,
+    0,
+    9
+   ],
+   "r": 5,
+   "tu": 0
+  },
+  {
+   "loai": "man-sang",
+   "vi": [
+    4,
+    0,
+    9
+   ],
+   "r": 5.5,
+   "tu": -5,
+   "mau": 10133680
+  }
+ ],
+ "nv": {
+  "dl": {
+   "ma": "dang-le",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      4,
+      8.2
+     ],
+     "den": [
+      4,
+      6.6
+     ],
+     "t0": 0,
+     "t1": 1.6
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      4,
+      6.6
+     ],
+     "huong": 160,
+     "tay": "buong",
+     "t0": 1.6
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "happy": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    3.4,
+    1.4,
+    4.2
+   ],
+   "nhin": [
+    4,
+    1.5,
+    7.0
+   ],
+   "fov": 40
+  }
+ ],
+ "chu": [
+  {
+   "text": "Đằng Lệ — thiếu chủ Đằng gia",
+   "kieu": "goc",
+   "tu": 1.6,
+   "den": 4.6
+  }
+ ],
+ "ma": "s17"
+}

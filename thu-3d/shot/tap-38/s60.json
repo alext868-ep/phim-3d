@@ -1,0 +1,85 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {
+  "ngoai": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       30,
+       6,
+       0
+      ],
+      [
+       2.6,
+       6,
+       2,
+       0
+      ],
+      [
+       3.2,
+       4,
+       0,
+       0
+      ],
+      [
+       5,
+       -2,
+       0,
+       0
+      ]
+     ],
+     "lech": -90
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    18,
+    3,
+    14
+   ],
+   "nhin": [
+    4,
+    3,
+    0
+   ],
+   "fov": 56
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Linh dịch sắp hết, thuấn di của Tư Đồ cũng cạn. Bay tiếp trên trời, sớm muộn bị đuổi kịp. Chi bằng bỏ bay — đi bộ trong rừng. Sương kia — thần thức vào như người lội bùn, chỉ còn vài chục trượng…",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s60"
+}

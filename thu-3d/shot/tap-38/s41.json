@@ -1,0 +1,82 @@
+{
+ "dai": 2.6,
+ "boicanh": "hoang-mac",
+ "gio": "hoang-hon",
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    5,
+    0
+   ],
+   "tu": 0.1,
+   "mau": "lam2",
+   "co": 1.2
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       0,
+       5,
+       0
+      ],
+      [
+       2.6,
+       10,
+       5,
+       0
+      ]
+     ],
+     "lech": 90
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -14,
+    4,
+    12
+   ],
+   "nhin": [
+    0,
+    5,
+    0
+   ],
+   "fov": 50
+  }
+ ],
+ "chu": [
+  {
+   "text": "1000 trượng",
+   "kieu": "goc",
+   "tu": 0.4,
+   "den": 2.4
+  }
+ ],
+ "ma": "s41"
+}
