@@ -314,3 +314,9 @@ Luật + công thức đầy đủ: `.claude/skills/phim-3d/canh-danh.md`. Trậ
 - `tran_dau` dùng ấn: dạo đầu người A `kiem-chi`; đại chiêu `tu-linh` → `kiem-quyet` đúng cú cận tay → nhả lúc ra chiêu; dư âm người thắng `thu-cong`. Mẫu: `shot/mau-an-quyet/` (toạ thiền tụ linh → đứng dậy liên hoa ấn → kiếm quyết → kiếm chỉ ngự kiếm, 14,4 s).
 - **Cú máy xấu tự sửa** (phim-canh-danh lượt 6, shot.html `neVach`/`xauMay`): bị khối che/ máy trong khối/ người khác sát máy che khung → xoay góc quanh chủ thể (kiểm lại mỗi 0,4 s); OTS/ hai người bỏ qua người che. `"ne_khoi": false` tắt một mốc.
 - **Kịch bản trận theo nhịp** (`shot/tran_dau.py` `tran_kich_ban`, phim-canh-danh lượt 7): nhịp dao-dau/ tu-luc/ ban/ phong/ khung/ du-am + thoại đè hình + hiệu ứng riêng của truyện; `bi-day` nhận `nen` + `san` để văng khỏi đài đáp xuống sân. Mẫu: `shot/tran-t24/`.
+
+### V2 diễn hội thoại tự động (phim-my-thuat 03/01/2027) — ảnh `xuat/anh-thu/V2-dien-thoai-T36-s37.jpg` (trên tắt, dưới bật)
+- Người nói (hd `dung`/`ngoi`/`ngoi-bet`/`tu-the`, không có `clip` riêng): thoại tách câu theo dấu (giờ mỗi câu ước theo số chữ), đầu mỗi câu chồng clip cử chỉ nửa trên (≤ 3,2 s, trộn vào 0,35 s/ ra 0,4 s):
+  câu hỏi → nhún vai `shrugging`; có "không/ đừng/ chớ/ thôi" → xua tay `dismissing_gesture`; "đa tạ/ cảm ơn" → `thankful`; cảm thán → chỉ tay `pointing_forward`, có từ giận (giết, cút, to gan, láo, dám…) → `angry_gesture`, "!!"/ quát → `yelling`; câu thường → cử chỉ tay engine cũ. Tay đang cầm đồ giữ nguyên (chỉ tay rảnh + thân diễn).
+- Người nghe (không đang nói): khi người khác nói, 0,5 s sau đầu câu gật `head_nod_yes` (câu lẻ) hoặc nghiêng đầu `acknowledging` (câu chẵn), chỉ cổ/ đầu/ ngực trên, lực 0,55.
+- Tắt: nv hoặc shot `"dien_thoai": false`; người nghe không phản ứng: `"phan_ung": false`. Cần tệp clip (opengame_tai.mjs); thiếu → như cũ. Mặt nạ clip mới: `bo: 'dau'` (cổ/ đầu/ ngực trên); `bo: 'tren'` nay không lấy hông (ngồi/ đi vẫn giữ).

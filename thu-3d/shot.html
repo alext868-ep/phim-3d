@@ -151,7 +151,7 @@ if (S.rai_dat !== false && (S.rai_dat || (nenRai(S.boicanh, k.gio) && !S.bc?.tuy
 // nhân vật
 const NV = {}; const defs = S.nv || {};
 // động tác clip (dongtac.js, tệp tải bằng opengame_tai.mjs — không có thì engine dùng động tác tự viết): nạp clip mặc định đứng/ đi + mọi "clip" ghi trong shot
-if (S.dong_tac !== false) { const ids = new Set(['breathing_idle', 'neutral_idle', 'standing_idle', 'sad_idle', ...(S.dau ? ['magic_1h_forward', 'magic_2h_blast'] : [])]); for (const d of Object.values(S.nv || {})) for (const h of d.hd || []) { if (h.hd === 'di') ['standard_walk', 'standard_run', 'fast_run', 'jogging', 'walk_backward', 'injured_walk', 'sad_walk', 'sneak_walk'].forEach(x => ids.add(x)); if (h.clip) ids.add(typeof h.clip === 'string' ? h.clip : h.clip.id); if (h.cho) ids.add(h.cho); }
+if (S.dong_tac !== false) { const ids = new Set([...((G.thoai || S.thoai || []).length ? ['acknowledging', 'head_nod_yes', 'shrugging', 'dismissing_gesture', 'pointing_forward', 'thankful', 'angry_gesture', 'yelling'] : []), 'breathing_idle', 'neutral_idle', 'standing_idle', 'sad_idle', ...(S.dau ? ['magic_1h_forward', 'magic_2h_blast'] : [])]); for (const d of Object.values(S.nv || {})) for (const h of d.hd || []) { if (h.hd === 'di') ['standard_walk', 'standard_run', 'fast_run', 'jogging', 'walk_backward', 'injured_walk', 'sad_walk', 'sneak_walk'].forEach(x => ids.add(x)); if (h.clip) ids.add(typeof h.clip === 'string' ? h.clip : h.clip.id); if (h.cho) ids.add(h.cho); }
   window._dongTac = await napDongTac([...ids]); }
 await Promise.all(Object.entries(defs).map(async ([id, d]) => {
   const nv = await NhanVat.nap(k.scene, d.ma || id, { tam: d.tam || (d.mau ? { cloth: d.mau } : undefined), batTam: d.batTam, nhuom: !!d.mau, scale: d.co }); NV[id] = nv; nv.id = id; if (d.vai) nv.loaiVai = d.vai; // d.vai: loại vải 'tho'|'day'|'lua' (dienanh VAI_LOAI); d.mau = nhuộm áo riêng (vd bảng màu áo môn phái)
@@ -248,6 +248,10 @@ if (!DA && (DEM || k.gio === 'chang-vang')) {
     vien.position.copy(c.position).addScaledVector(f, 12).add(V(0, 5, 0)).addScaledVector(r, -3); vien.target.position.copy(c.position).addScaledVector(f, 3); });
 }
 ctx.vis = (id, t0) => { const t = ctx.tt ?? t0; for (const l of LINES) if (l.nv === id && l.vis && t >= l.at && t < l.at + (l.dur || 0)) { const f = Math.floor((t - l.at) * FPS); return [l.vis[f], l.vis[f - 1]]; } return null; }; // hình miệng theo âm tiết (giong.json 'vis', de-xuat/viseme_vi.py)
+ctx.cauNoi = (id, t0) => { const t = ctx.tt ?? t0; for (let i = 0; i < LINES.length; i++) { const l = LINES[i]; if (!(l.nv === id && t >= l.at && t < l.at + (l.dur || 0))) continue; // V2: tách câu theo dấu, ước giờ theo số chữ
+    const cs = (l._cau ||= (() => { const ps = (l.text || '').split(/(?<=[.?!…;])\s+/).filter(Boolean); const tong = ps.reduce((a, x) => a + x.length, 0) || 1; let a0 = l.at; return ps.map((x, k) => { const d = (l.dur || 0) * x.length / tong; const o = { i: i * 20 + k, at: a0, dur: d, text: x }; a0 += d; return o; }); })());
+    return cs.find(c => t >= c.at && t < c.at + c.dur) || { i: i * 20, at: l.at, dur: l.dur || 0, text: l.text || '' }; } return null; }; // V2 diễn hội thoại
+ctx.cauNguoiKhac = (id, t0) => { const t = ctx.tt ?? t0; for (let i = 0; i < LINES.length; i++) { const l = LINES[i]; if (l.nv && l.nv !== id && l.nv !== 'dan' && t >= l.at && t < l.at + (l.dur || 0)) return { i, at: l.at, dur: l.dur || 0, nv: l.nv }; } return null; };
 ctx.dangNoi = (id, t0) => { const t = ctx.tt ?? t0; return LINES.some(l => l.nv === id && t >= l.at && t < l.at + (l.dur || 0)); };
 ctx.mieng = (id, t0) => { const t = ctx.tt ?? t0;
   for (const l of LINES) if (l.nv === id && t >= l.at && t < l.at + (l.dur || 0)) { const e = l.env || []; return e[Math.floor((t - l.at) * FPS)] ?? 0.3; }

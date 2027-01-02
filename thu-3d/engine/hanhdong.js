@@ -406,6 +406,16 @@ export function tuThe(nv, d, t, ctx) {
   // động tác clip (dongtac.js): hành động hiện tại + hành động trước để trộn mềm (tính từ dòng thời gian → render chia đoạn không giật)
   if (d.dong_tac !== false && ctx.dongTac !== false) { p.clip = chonClip({ ...d, ...cur }, t - (cur.t0 ?? 0), nv, p);
     if (prev && !cur.cat) { const bl = cur.tron ?? 0.35, kk = (t - (cur.t0 ?? 0)) / bl; if (kk < 1) { const pv = { ...d, ...giaiHuong(prev, nv, ctx) }; p.clip0 = chonClip(pv, t - (prev.t0 ?? 0), nv, null); p.clipK = sm(kk); if (!p.clip0 && !p.clip) delete p.clip0; } } }
+  // V2 DIỄN HỘI THOẠI (phim-my-thuat 03/01/2027): người nói đổi cử chỉ theo câu, người nghe gật/ nghiêng đầu — chồng nửa trên, trộn mượt theo dòng thời gian. Tắt: nv/ shot "dien_thoai": false
+  if (d.dong_tac !== false && ctx.dongTac !== false && d.dien_thoai !== false && ctx.dienThoai !== false && !cur.clip && ['dung', 'ngoi', 'ngoi-bet', 'tu-the', undefined].includes(cur.hd)) {
+    const cau = ctx.cauNoi?.(nv.id, t), tay = !cur.tay || cur.tay === 'buong' || cur.tay === 'dui';
+    let g = null, t0g = 0, dai = 0, bo = 'tren', w = 0.8;
+    if (cau && tay) { const x = cau.text.toLowerCase(); const id = /đa tạ|cảm ơn|tạ ơn/.test(x) ? 'thankful' : /\?/.test(x) ? 'shrugging' : /(^|\s)(không|đừng|chớ|thôi)(\s|[,.!])/.test(x) ? 'dismissing_gesture'
+        : /!/.test(x) ? (/(giết|chết|cút|to gan|láo|hỗn|dám)/.test(x) ? 'angry_gesture' : /!!|quát|gầm/.test(x) ? 'yelling' : 'pointing_forward') : null;
+      if (id && coDongTac(id)) { g = id; t0g = cau.at; dai = Math.min(cau.dur, 3.2); } }
+    else if (!cau) { const kh = ctx.cauNguoiKhac?.(nv.id, t); if (kh && (d.phan_ung ?? true)) { const id = kh.i % 2 ? 'head_nod_yes' : 'acknowledging'; if (coDongTac(id)) { g = id; t0g = kh.at + 0.5; dai = Math.min(kh.dur - 0.5, 2.4); bo = 'dau'; w = 0.55; } } }
+    if (g && t >= t0g && t < t0g + dai) { const u = t - t0g, k = Math.min(sm(u / 0.35), sm((t0g + dai - t) / 0.4)); const cg = { id: g, t: u, w, bo, tay: bo === 'tren', lap: false };
+      if (k >= 1) { p.clip = cg; delete p.clip0; } else { if (p.clip) { p.clip0 = p.clip; } p.clip = cg; p.clipK = k; if (!p.clip0) { p.clip = { ...cg, w: w * k }; delete p.clipK; } } } }
   return p;
 }
 // chọn clip cho hành động a tại u giây (p: tư thế engine để biết đang nói/ quãng đi). null = giữ động tác tự viết

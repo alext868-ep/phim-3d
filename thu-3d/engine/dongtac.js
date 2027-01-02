@@ -64,7 +64,8 @@ export const tocTuNhien = (id, hH) => (DT[id]?.toc || 0) * hH || ({ standard_wal
 function layMau(c) { const C = DT[c.id]; if (!C) return null; let tt = c.t ?? 0; tt = (c.lap ?? C.lap) ? ((tt % C.dai) + C.dai) % C.dai : Math.min(Math.max(tt, 0), C.dai - 1e-3);
   const q = {}; for (const { bone, ip } of C.tr) q[bone] = new THREE.Quaternion().fromArray(ip.evaluate(tt)); let h = null; if (C.hip) { const a = C.hip.ip.evaluate(tt); h = [(a[0] - C.hip.x0) / C.hip.y0, a[1] / C.hip.y0, (a[2] - C.hip.z0) / C.hip.y0]; } return { q, h, C }; }
 const trongSo = (bone, c, nv, p) => { if (TAY.test(bone)) { const sd = bone.startsWith('left') ? 'L' : 'R'; if (c.tay === false) return 0; if (c.giu_tay?.includes(sd)) return 0; const hT = p['hand' + sd]; if (hT?.isWorld) return 0; if (nv._camTay?.[sd]) return 0; }
-  if (CHAN.test(bone) && c.bo === 'tren') return 0; if (!CHAN.test(bone) && bone !== 'hips' && c.bo === 'duoi') return 0; return (c.bo === 'toan' ? 1 : (DAU[bone] ?? 1)) * (c.w ?? 1); };
+  if (c.bo === 'dau') return /^(neck|head|upperChest)$/.test(bone) ? (c.w ?? 1) : 0; // gật/ nghiêng đầu của người nghe
+  if ((CHAN.test(bone) || bone === 'hips') && c.bo === 'tren') return 0; /* nửa trên: không lấy hông (đang ngồi/ đi vẫn giữ) */ if (!CHAN.test(bone) && bone !== 'hips' && c.bo === 'duoi') return 0; return (c.bo === 'toan' ? 1 : (DAU[bone] ?? 1)) * (c.w ?? 1); };
 const _q = new THREE.Quaternion();
 // gọi cuối datTuThe: p.clip {id, t, w, bo:'toan'|'than'|'tren'|'duoi', tay, dich, lap}, p.clip0 (clip hành động trước) + p.clipK (0→1 trộn sang clip hiện tại)
 export function apDongTac(nv, p) {
