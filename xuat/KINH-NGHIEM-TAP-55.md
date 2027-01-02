@@ -34,3 +34,5 @@ K8 chi sát máy (7a60db6: cẳng tay < 0.45 m → lùi máy), K15 hàn khí ≤
 | **K18** | **Bùng sáng/ hoá băng**: đỉnh sáng ≤ 0.5 s, sau đó hạ về cảnh đọc được; không phủ trắng khung > 1 s | phim-canh-danh + phim-my-thuat | khung trắng toàn phần ≤ 1 s mỗi lần |
 | K16 | Khung ghi công cuối tập có đúng bộ đọc (VieNeu/ Piper/ edge) | phim-dung-phim + Mac | 5 s cuối có ghi công |
 | K8/ K15 | Xác nhận trên T56 (engine đã sửa) | — | |
+
+## phim-my-thuat — K17 (03/01): ĐÃ SỬA tầng chung cho tập kế — quần chúng cùng mẫu tự khác cao/ đầu/ tóc/ da/ nét mặt nền (áo giữ đồng phục), ảnh `xuat/anh-thu/K17-quan-chung-khac-T54.jpg`. Còn thiếu: mặt gốc vẫn cùng mẫu → Mac làm 2–3 biến thể mặt cho mỗi phái đông người (Huyền Đạo, Võ Phong, Phiêu Miểu).

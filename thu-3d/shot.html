@@ -178,6 +178,14 @@ await Promise.all(Object.entries(defs).map(async ([id, d]) => {
   if (!d.deo && !d.hon && !d.da && /^vuong-lam-2\d/.test(d.ma || id) && !(d.cam || []).some(c => c[0] === 'tui')) d.deo = ['tui'];
   for (const c of d.deo || []) { const [ten, o] = Array.isArray(c) ? c : [c, {}]; camDo(k, nv, ten, 'hips', typeof o === 'string' ? { diem: o } : o); } // đồ đeo (deo.js): "deo": ["vo-kiem", ["tui", "truoc-phai"]]
 }));
+// K17 QUẦN CHÚNG CÙNG PHÁI KHÁC NHAU (phim-my-thuat 03/01): nhiều nv cùng một mẫu (đồng phục) → từ người thứ 2: cao ±6%, đầu ±3%, tóc (đen/ nâu sẫm/ điểm bạc), tông da, nét mặt nền khác nhau (ổn định theo id). Áo giữ nguyên (đồng phục). Tắt: "khac_mat": false
+if (S.khac_mat !== false) { const dem = {}; for (const [id, d] of Object.entries(defs)) { const nv = NV[id]; if (!nv || !d.ma) continue; const i = dem[d.ma] = (dem[d.ma] ?? -1) + 1; if (i === 0 || d.khac_mat === false) continue;
+    const h = n => hash(id.length * 31 + id.charCodeAt(0) * 7 + (id.charCodeAt(id.length - 1) || 0) * 13 + i * 17, n);
+    nv.root.scale.multiplyScalar(1 + (h(1) - 0.5) * 0.12); const dau = nv.B('head'); if (dau) dau.scale.setScalar(1 + (h(2) - 0.5) * 0.06);
+    const toc = [[1, 1, 1], [1.5, 1.15, 0.9], [1.9, 1.75, 1.6], [1.25, 1.05, 0.95]][Math.floor(h(3) * 4)], da = 0.94 + h(4) * 0.1;
+    nv.vrm.scene.traverse(m => { if (!m.isMesh) return; for (const x of [].concat(m.material)) { if (!x.color || x.userData._khacMat) continue; x.userData._khacMat = 1; const ten = x.name || '';
+      if (/HAIR/i.test(ten)) { x.color.multiply(new THREE.Color(...toc)); x.shadeColorFactor?.multiply(new THREE.Color(...toc)); } else if (/SKIN|_FACE/i.test(ten)) { x.color.multiply(new THREE.Color(da, da * (0.97 + h(5) * 0.04), da * (0.93 + h(6) * 0.08))); } } });
+    if (!d.bieucam && !d.bieucam_co) d.bieucam_co = [{ relaxed: 0.25 }, { angry: 0.14 }, { happy: 0.16 }, { sad: 0.12 }, { relaxed: 0.1, angry: 0.08 }][Math.floor(h(7) * 5)]; } }
 if (S.phu_thoai !== false && Array.isArray(S.may)) S.may = phuThoai(S, LINES, DAI, defs); // phủ thoại tự động: không giữ một góc > 8 s khi có thoại (backlog B4)
 const _mayGoc = Array.isArray(S.may) ? S.may.map(m => ({ ...m })) : null; // máy viết trong shot, phòng khi mọi cú tự chèn đều bị bỏ
 if (DP?.shots?.[S.ma] && Array.isArray(S.may)) S.may = dungPhim(S, LINES, DAI, defs, DP.shots[S.ma]); // công thức dựng: phá đều, nhịp theo đường cong tập, thiết lập, J/L-cut (engine/dungphim.js)
