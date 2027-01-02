@@ -351,3 +351,9 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - 02/01/2027 (phim-my-thuat): vỏ kiếm (`vo-kiem`) dựng lại thành vỏ dẹt sơn mài có đai đồng (ảnh `xuat/anh-thu/N12-vo-kiem-T35-s10.jpg`). **Mac render nháp lại: Tập 35** (s09, s10, s13 vỏ kiếm bay; cả tập đã cần vì trại/ đêm/ cây) và mọi tập có nhân vật đeo/ cầm `vo-kiem`.
 - Tập 56: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-56.md, chương 111–112 "Tế kiếm") · bối cảnh mới B85 mộng cảnh; nhân vật mới nguyên anh TDN
 - 02/01/2027 (phim-my-thuat): trời ban ngày giữ màu xanh + mây xuống tận chân trời, màn sương trên cao hẹp lại (ảnh `xuat/anh-thu/troi-ngay-T30-T36.jpg`). **Mac render nháp lại: mọi tập cảnh ngoài trời ban ngày** (tự nhận engine đổi); ưu tiên T36 (đối thoại đỉnh núi s37–s49) và các tập đang chờ bản nét.
+- Tập 49: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-49.md, cuối chương 97 – 98 "Biến lớn")
+- Tập 48: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-48.md, chương 96 – đầu 97 "Lô đỉnh")
+- Tập 46: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-46.md, chương 93 – đầu 94 "Ngô Vũ")
+- Tập 47: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-47.md, cuối chương 94 – 95 "Thi Âm Tông")
+- Tập 45: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-45.md, chương 92 "Kình")
+- Tập 44: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-44.md, chương 91 "Cực âm linh lực") · bắt đầu lô chương 91–100 (tóm tắt: truyen/tom-tat-chuong-91-100.md)

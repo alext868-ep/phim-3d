@@ -10,11 +10,11 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 - **Một năm trong hai tháng (15–60s):** mỗi ngày vào 3 lần (≈6 ngày); tu khô khan, khỏi ăn cơm, không bước ra khỏi cửa; không ai để ý trò cười Vương Lâm; (DẪN: cả Triệu quốc hiếm ai xa xỉ thế).
 - **Ngưng Khí tầng một (60–120s) — khối đột phá:** hai rồng khí trắng; kiến bò như thuỷ triều; **tạp chất đen** thấm ra; mở mắt — ánh sáng chưa từng có; ký ức lướt qua như xem người lạ; minh ngộ: chặt được tục trần, **không chặt được tình cha mẹ**; nhìn ra linh khí trong vật phát sáng; ngoài đời thấy linh khí bay từ hồ lô.
 - **Tắm suối, ba pháp thuật (120–175s):** giặt áo đen kịt ở hạ lưu; nằm trên đá nhớ **dẫn lực – hoả cầu – địa liệt**; (DẪN: kiếm tu, Tàng Kinh Các); hoả cầu thất bại (một đốm lửa loé tắt); địa liệt — vết nứt bằng ngón út; **dẫn lực** — nâng được hòn sỏi, chọn luyện nó.
-- **Án mạng ở Tạp Vụ Xứ (175–270s) — khối hành động chính:** tối đi ngang, tai thính nghe TH cãi Lưu; Lưu rút dao: "cả nhà ngươi ta cũng diệt"; VL **đạp cửa**; dao sắp đâm — **dẫn lực thuật: bàn tay vô hình** giữ cứng Lưu; giằng co; VL run, lơi; TH **vớ rìu**; "Trương Hổ, ngươi định làm gì!" — rìu bổ xuống.
-- **Kết (270–290s):** TH lục xác: bọc tiên phù, cuốn sách, **tờ giấy vàng trong ngăn bí mật** → dúi cho VL; "Triệu quốc rộng lớn — ta không tin cả đời là ký danh!"; TH bỏ đi vào đêm. VL đứng một mình với xác chết và tờ phù lạ. "Tập sau: Tạp Vụ Xứ".
+- **Án mạng ở phòng tạp vụ (175–270s) — khối hành động chính:** tối đi ngang, tai thính nghe TH cãi Lưu; Lưu rút dao: "cả nhà ngươi ta cũng diệt"; VL **đạp cửa**; dao sắp đâm — **dẫn lực thuật: bàn tay vô hình** giữ cứng Lưu; giằng co; VL run, lơi; TH **vớ rìu**; "Trương Hổ, ngươi định làm gì!" — rìu bổ xuống.
+- **Kết (270–290s):** TH lục xác: bọc tiên phù, cuốn sách, **tờ giấy vàng trong ngăn bí mật** → dúi cho VL; "Triệu quốc rộng lớn — ta không tin cả đời là ký danh!"; TH bỏ đi vào đêm. VL đứng một mình với xác chết và tờ phù lạ. "Tập sau: phòng tạp vụ".
 
 ## Ánh sáng
-mộng cảnh lam (viền lam) ↔ phòng đèn dầu cam (luân phiên trong montage) → khoảnh khắc đột phá: **từ trong người VL toả ánh trắng bạc**, các vật phát sáng quanh **rung lên đồng loạt** → suối hạ lưu chiều vàng, nước trong → đêm Tạp Vụ Xứ: **một ngọn đèn dầu duy nhất** trong phòng Lưu (bóng người in to lên vách — dùng bóng để kể đòn rìu), trăng lạnh ngoài sân.
+mộng cảnh lam (viền lam) ↔ phòng đèn dầu cam (luân phiên trong montage) → khoảnh khắc đột phá: **từ trong người VL toả ánh trắng bạc**, các vật phát sáng quanh **rung lên đồng loạt** → suối hạ lưu chiều vàng, nước trong → đêm phòng tạp vụ: **một ngọn đèn dầu duy nhất** trong phòng Lưu (bóng người in to lên vách — dùng bóng để kể đòn rìu), trăng lạnh ngoài sân.
 
 ## Trục
 Trong phòng Lưu: **cửa ở TRÁI** (VL đạp vào từ trái), TH dán lưng vào **vách PHẢI**, Lưu ở giữa quay lưng về cửa. Bàn tay vô hình của VL kéo **từ trái sang**: giữ Lưu lại (ngược chiều Lưu đang đâm sang phải). TH bỏ đi ra cửa → rồi ra Đông Môn **trái → phải** (ra ngoài thế giới).
@@ -147,12 +147,12 @@ Trong phòng Lưu: **cửa ở TRÁI** (VL đạp vào từ trái), TH dán lưn
 
 #### S13-30 · 4.4s · TCN VL · MÁY: YÊN
 - Diễn: VL thử lại mấy lần (sỏi lên được 2/5 lần) → gật đầu, mắt kiên định.
-- NGHĨ VL: "Dẫn lực thuật — thành công nhiều nhất. Nói trắng ra: **khống chế vật cách không**. Luyện thuần rồi, tới tầng hai thì luyện được **ngự vật thuật**; qua tầng ba, vào tầng bốn — là tới **Kiếm Linh Các chọn phi kiếm**." (ngưng) "Dồn hết vào nó."
+- NGHĨ VL: "Dẫn lực thuật — thành công nhiều nhất. Nói trắng ra: **khống chế vật cách không**. Luyện thuần rồi, tới tầng hai thì luyện được **khu vật thuật**; qua tầng ba, vào tầng bốn — là tới **Kiếm Linh Các chọn phi kiếm**." (ngưng) "Dồn hết vào nó."
 - Hình mờ chồng 0.8s: cửa Kiếm Linh Các nơi VL bị hất văng (Tập 3).
 
 ## ĐOẠN E — ÁN MẠNG Ở TẠP VỤ XỨ (khối hành động chính)
 
-#### S13-31 · 3.6s · TOÀN Tạp Vụ Xứ đêm · MÁY: YÊN
+#### S13-31 · 3.6s · TOÀN phòng tạp vụ đêm · MÁY: YÊN
 - Bối cảnh/giờ: B26 đêm, trăng; cửa phòng Lưu sáng đèn.
 - Diễn: VL đi ngang qua Đông Môn vào (trái → phải) → **khựng chân**, nghiêng đầu (tai thính hơn).
 - DẪN: "Giờ đã tới tầng một, mắt sáng tai thính."
@@ -273,10 +273,10 @@ Trong phòng Lưu: **cửa ở TRÁI** (VL đạp vào từ trái), TH dán lưn
 - TH: "Chuyện này không liên quan tới ngươi. Phái có tra cũng chỉ ra ta — lúc đó ta đã rời Hằng Nhạc rồi." (ngẩng đầu) "Hừ — **Triệu quốc rộng lớn thế — ta không tin cả đời Trương Hổ này chỉ là một ký danh!**"
 - Diễn: TH đứng nhìn VL một lúc lâu, **mắt phức tạp** — rồi quay người đi.
 
-#### S13-60 · 5.6s · TOÀN sân Tạp Vụ Xứ đêm · MÁY: kéo lùi 10% — kết tập
+#### S13-60 · 5.6s · TOÀN sân phòng tạp vụ đêm · MÁY: kéo lùi 10% — kết tập
 - Dàn cảnh: bóng TH đi **trái → phải** qua sân trăng, ra phía Đông Môn, **nhỏ dần mất hút**; VL đứng một mình trên bậc cửa phòng Lưu (ánh đèn dầu sau lưng), tay cầm tờ giấy vàng — **ánh đỏ mờ** lập loè trong tay.
 - NGHĨ VL: "Người bạn đầu tiên của ta ở Hằng Nhạc…"
-- ÂT: gió đêm, sáo buồn → trống một tiếng. Chữ: "Tập sau: **Tạp Vụ Xứ**".
+- ÂT: gió đêm, sáo buồn → trống một tiếng. Chữ: "Tập sau: **phòng tạp vụ**".
 
 ---
 **Tổng ≈ 232 s hình + khoảng thở giọng → ~4'50"** (60 shot). Máy chuyển động: S13-13 (đẩy khi mở mắt), S13-60 (kéo lùi kết) → **58/60 shot máy yên**.

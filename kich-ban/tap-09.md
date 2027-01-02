@@ -14,7 +14,7 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 - **Kết:** VL bước ra cổng trong áo đỏ, cúi đầu giấu nụ cười lạnh. "Tập sau: Hồ lô".
 
 ## Ánh sáng
-sáng mưa xám (đường giấu châu) → Tạp Vụ Xứ mưa lất phất, mái hiên nhỏ nước → Chính Viện sau mưa, trời trong, lá đẫm nước lấp lánh → phòng ký danh: nắng xiên qua cửa (bụi bay khi Tôn lục đồ) → vườn thuốc chiều vàng xanh ngọc → đêm phòng nhỏ đèn dầu → sáng sớm vườn thuốc, sương + hơi linh khí.
+sáng mưa xám (đường giấu châu) → phòng tạp vụ mưa lất phất, mái hiên nhỏ nước → Chính Viện sau mưa, trời trong, lá đẫm nước lấp lánh → phòng ký danh: nắng xiên qua cửa (bụi bay khi Tôn lục đồ) → vườn thuốc chiều vàng xanh ngọc → đêm phòng nhỏ đèn dầu → sáng sớm vườn thuốc, sương + hơi linh khí.
 
 ## Trục
 Tôn (quyền lực) luôn **phải / cao hơn**; VL **trái / thấp hơn**. Trong cảnh tra hỏi, khi VL "liều" đứng thẳng lên, VL bước **một bước sang phải** (lấn trục) — cái thay đổi quyền lực nhỏ; Tôn lùi nửa bước rồi đổi giọng.
@@ -61,7 +61,7 @@ Tôn (quyền lực) luôn **phải / cao hơn**; VL **trái / thấp hơn**. Tr
 
 ## ĐOẠN C — LƯU QUAY NGOẮT
 
-#### S09-09 · 3.4s · TRUNG Tạp Vụ Xứ · MÁY: YÊN
+#### S09-09 · 3.4s · TRUNG phòng tạp vụ · MÁY: YÊN
 - Bối cảnh: B26 sáng mưa, mái hiên nhỏ nước.
 - Diễn: VL cúi lấy thùng → cửa "**két**" mở → LUU thò mặt ra, thấy VL thì **khựng**, rồi **nở một nụ cười rạng rỡ** trên bộ mặt chồn (đổi biểu cảm tức thì + nhún 2 khung).
 
@@ -91,7 +91,7 @@ Tôn (quyền lực) luôn **phải / cao hơn**; VL **trái / thấp hơn**. Tr
 
 #### S09-16 · 3.6s · CẬN LUU · MÁY: YÊN
 - Diễn: tim LUU "thịch" — mặt tái.
-- NGHĨ LUU: "Nó kiêu thật rồi! Đúng là có chống lưng! Mười ba năm làm ký danh, sáu năm ở Tạp Vụ Xứ, chưa từng thấy trưởng lão nào đích thân đi tìm một ký danh… Không sợ vạn lần, chỉ sợ một lần!"
+- NGHĨ LUU: "Nó kiêu thật rồi! Đúng là có chống lưng! Mười ba năm làm ký danh, sáu năm ở phòng tạp vụ, chưa từng thấy trưởng lão nào đích thân đi tìm một ký danh… Không sợ vạn lần, chỉ sợ một lần!"
 
 #### S09-17 · 4.2s · TRUNG LUU dúi phù · MÁY: YÊN
 - Diễn: LUU **cắn răng**, rút từ ngực áo một **tờ phù vàng**, dúi vào tay VL; VL liếc một cái, **chộp luôn**.
@@ -131,7 +131,7 @@ Tôn (quyền lực) luôn **phải / cao hơn**; VL **trái / thấp hơn**. Tr
 - NGHĨ VL: "Như bị nhìn thấu… cả trong lẫn ngoài."
 
 #### S09-25 · 3.4s · TRUNG · MÁY: YÊN
-- TON (trầm): "Vương Lâm. Về lúc nào?" — VL (vội): "Đệ tử về đêm qua. Sáng nay nghe Lưu sư huynh ở Tạp Vụ Xứ nói lão nhân gia tìm, đệ tử tới ngay."
+- TON (trầm): "Vương Lâm. Về lúc nào?" — VL (vội): "Đệ tử về đêm qua. Sáng nay nghe Lưu sư huynh ở phòng tạp vụ nói lão nhân gia tìm, đệ tử tới ngay."
 
 #### S09-26 · 2.6s · TOÀN · MÁY: YÊN + rung 0.15s
 - Diễn: TON **không nói một lời**, túm cổ áo VL, giậm chân — **mây bảy màu nở dưới chân** → cả hai vút lên (VL chới với, tay quơ).
@@ -157,7 +157,7 @@ Tôn (quyền lực) luôn **phải / cao hơn**; VL **trái / thấp hơn**. Tr
 
 #### S09-32 · 5.6s · TRUNG VL giả ngây · MÁY: YÊN
 - Diễn: VL **mở to mắt ngây thơ**, tay khoa khoa, nói liến thoắng như đứa nhà quê.
-- VL: "Trưởng lão, trong đó là nước suối trên núi ạ! Nước suối thần lắm — mỗi lần mệt uống vào là khoẻ ngay. Hồi bé con đọc sách thấy bảo đồ của tiên nhân cái gì cũng tốt, không ngờ cả nước suối cũng thần thế! Trưởng lão muốn thì Tạp Vụ Xứ có **mười chum** to bằng cả cái phòng này, toàn con gánh về đấy!"
+- VL: "Trưởng lão, trong đó là nước suối trên núi ạ! Nước suối thần lắm — mỗi lần mệt uống vào là khoẻ ngay. Hồi bé con đọc sách thấy bảo đồ của tiên nhân cái gì cũng tốt, không ngờ cả nước suối cũng thần thế! Trưởng lão muốn thì phòng tạp vụ có **mười chum** to bằng cả cái phòng này, toàn con gánh về đấy!"
 
 #### S09-33 · 3.0s · ĐT TON mở nắp ngửi · MÁY: YÊN
 - Diễn: TON bật nắp hồ lô, đưa lên mũi hít → **một làn hơi xanh nhạt** bốc ra → mặt TON **biến sắc** (mắt trợn, râu run).
@@ -182,7 +182,7 @@ Tôn (quyền lực) luôn **phải / cao hơn**; VL **trái / thấp hơn**. Tr
 - TON: "Vương Lâm, **ngươi to gan thật** — dám lừa cả trưởng lão! Xem ra ngươi ở Hằng Nhạc chán rồi!"
 
 #### S09-39 · 2.6s · TCN VL · MÁY: YÊN
-- VL (cuống): "Trưởng lão, con không lừa ạ! Tạp Vụ Xứ thật sự có mười chum nước suối…"
+- VL (cuống): "Trưởng lão, con không lừa ạ! phòng tạp vụ thật sự có mười chum nước suối…"
 
 #### S09-40 · 4.6s · TRUNG TON · MÁY: YÊN
 - Diễn: TON **tức quá bật cười**, giơ hồ lô dí sát mặt VL.

@@ -1,4 +1,4 @@
-# Tập 14 — "Tạp Vụ Xứ" (Chương 27–28)
+# Tập 14 — "Phòng tạp vụ" (Chương 27–28)
 
 ~4'40" · 58 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` · tóm tắt `truyen/tom-tat-chuong-21-30.md`.
 Mã: VL = vuong-lam-15t-ao-do · TSH = truong-su-huynh-ao-den · KD = ký danh quần chúng (truong-ho nhuộm; nữ = nu-ky-danh) · KD-BEP = ký danh từng làm bếp (truong-ho đổi mặt, béo hơn) · PHU = tờ phù lạ (ánh đỏ).
@@ -9,15 +9,15 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 - **Xoá dấu (15–55s):** VL buồn; soi tờ phù — **linh khí vượt xa, toả khí nguy hiểm** → cất, chưa dám dùng; **nhét xác vào túi trữ vật**, lau máu, mang **ném xuống khe núi** trong đêm.
 - **Luyện "mười lần thành mười" (55–95s):** trong mộng luyện dẫn lực bằng hồ lô (3–4/10); quy tắc của VL: thành một lần là ngắt, làm lại từ đầu.
 - **Khẩu quyết tầng hai (95–150s) — khối nội công:** giải thích khẩu quyết; niệm — linh khí **sôi như nước sôi**, rồi thiếu hụt — **chua tê ngứa đau**, như nghìn lỗ thủng; thất bại; lặp lại nửa tháng (ba tháng trong mộng) — vẫn thất bại.
-- **Trương sư huynh áo đen (150–215s):** "Vương sư đệ, ra gặp ta!"; Trương sư huynh nay **áo đen** (Ngưng Khí 5, nhờ phong nhãn); chê VL "không chút linh khí — chỉ còn mình ngươi chưa tới tầng một" (người xem biết VL đang giấu); hỏi chuyện Lưu mất tích — VL tỉnh bơ; **giao VL quản Tạp Vụ Xứ**; Trương sư huynh **ngự phi kiếm trong suốt** bay đi.
+- **Trương sư huynh áo đen (150–215s):** "Vương sư đệ, ra gặp ta!"; Trương sư huynh nay **áo đen** (Ngưng Khí 5, nhờ phong nhãn); chê VL "không chút linh khí — chỉ còn mình ngươi chưa tới tầng một" (người xem biết VL đang giấu); hỏi chuyện Lưu mất tích — VL tỉnh bơ; **giao VL quản phòng tạp vụ**; Trương sư huynh **ngự phi kiếm trong suốt** bay đi.
 - **Báo thù (215–280s) — hài đen:** VL quyết làm hỏng bét để bị đổi; vứt đồ Lưu ra sân; trăm ký danh tới, kẻ từng mỉa mặt trắng bệch; "chặt củi 500 cân" → "tăng — 1000 cân!"; tám chín chục người kéo lên Chính Viện kêu oan — **VL ngả ghế mong họ thắng**; họ về ủ rũ; VL: "**tiểu gia hôm nay tới để báo thù** — ai đuổi được ta, ta cảm ơn!"
 - **Kết:** cả đám ký danh **quỳ rạp** xin tha, nhao nhao tự bào chữa — VL nhướng mày. "Tập sau: Hắc Tâm Vương".
 
 ## Ánh sáng
-đêm phòng Lưu đèn dầu (vết máu sẫm) → rừng đêm trăng lạnh, khe núi sương mù → mộng cảnh lam → đêm Hoả viện đèn dầu (khẩu quyết: **linh khí trong người đỏ sôi** rồi **tắt lụi**) → ngày trong xanh khi Trương sư huynh tới (áo đen nổi trên nền trời sáng; phi kiếm trong suốt loé cầu vồng) → Tạp Vụ Xứ trưa nắng gắt (VL ngồi ghế trong bóng râm hiên, đám ký danh dưới nắng — quyền lực đảo ngược so với Tập 7).
+đêm phòng Lưu đèn dầu (vết máu sẫm) → rừng đêm trăng lạnh, khe núi sương mù → mộng cảnh lam → đêm Hoả viện đèn dầu (khẩu quyết: **linh khí trong người đỏ sôi** rồi **tắt lụi**) → ngày trong xanh khi Trương sư huynh tới (áo đen nổi trên nền trời sáng; phi kiếm trong suốt loé cầu vồng) → phòng tạp vụ trưa nắng gắt (VL ngồi ghế trong bóng râm hiên, đám ký danh dưới nắng — quyền lực đảo ngược so với Tập 7).
 
 ## Trục
-Tạp Vụ Xứ: **VL ngồi ghế trên hiên (cao, phải)**, ký danh đứng/quỳ dưới sân (**trái**, thấp) — **đảo ngược** bố cục Tập 7 (khi đó Lưu trên, VL dưới). Kéo lên Chính Viện: đi **sang phải-trên**; thua về: **từ phải về trái**.
+phòng tạp vụ: **VL ngồi ghế trên hiên (cao, phải)**, ký danh đứng/quỳ dưới sân (**trái**, thấp) — **đảo ngược** bố cục Tập 7 (khi đó Lưu trên, VL dưới). Kéo lên Chính Viện: đi **sang phải-trên**; thua về: **từ phải về trái**.
 
 ---
 
@@ -28,7 +28,7 @@ Tạp Vụ Xứ: **VL ngồi ghế trên hiên (cao, phải)**, ký danh đứng
 - DẪN: "Vương Lâm cứu Trương Hổ bằng dẫn lực thuật. Nhưng Trương Hổ đã bổ rìu giết Lưu sư huynh, rồi bỏ trốn khỏi Hằng Nhạc — để lại cho cậu một tờ phù lạ."
 
 #### S14-02 · 2.6s · đen → chữ
-- **TIÊN NGHỊCH** — "Tập 14: Tạp Vụ Xứ".
+- **TIÊN NGHỊCH** — "Tập 14: Phòng tạp vụ".
 
 ## ĐOẠN B — XOÁ DẤU
 
@@ -152,26 +152,26 @@ Tạp Vụ Xứ: **VL ngồi ghế trên hiên (cao, phải)**, ký danh đứng
 
 #### S14-30 · 3.6s · TCN TSH · MÁY: YÊN
 - Diễn: TSH **cười nhẹ**, mắt dò xét.
-- TSH: "Cũng không có gì lớn. Ký danh ở Tạp Vụ Xứ **mất tích** — có người thấy hôm ấy ngươi từng tới đó. Ta tới hỏi một câu."
+- TSH: "Cũng không có gì lớn. Ký danh ở phòng tạp vụ **mất tích** — có người thấy hôm ấy ngươi từng tới đó. Ta tới hỏi một câu."
 - ÂT: nhạc căng một nhịp.
 
 #### S14-31 · 4.6s · TCN VL tỉnh bơ · MÁY: YÊN
 - Diễn: VL **thản nhiên**, thậm chí cười, tay gãi đầu.
-- VL: "Chuyện đó đệ có nhớ. Bình thường đệ chẳng mấy khi tới Tạp Vụ Xứ. Nửa tháng trước đi ngang, tên ký danh đó buông lời hỗn láo với đệ, bị đệ **dạy cho một trận**. Chắc là nghĩ quẩn, sợ đệ tìm tới gây sự — nên tự xuống núi rồi."
+- VL: "Chuyện đó đệ có nhớ. Bình thường đệ chẳng mấy khi tới phòng tạp vụ. Nửa tháng trước đi ngang, tên ký danh đó buông lời hỗn láo với đệ, bị đệ **dạy cho một trận**. Chắc là nghĩ quẩn, sợ đệ tìm tới gây sự — nên tự xuống núi rồi."
 
 #### S14-32 · 3.6s · CẬN TSH · MÁY: YÊN
 - Diễn: TSH gật nhẹ, **cười như không cười** nhìn VL một lúc (người xem không biết hắn tin hay không).
 - TSH: "Một ký danh đáng ghét — **chẳng đáng gì**."
 
 #### S14-33 · 5.0s · TCN TSH · MÁY: YÊN
-- TSH: "Hôm nay ta tới còn một việc. Chưởng môn với mấy vị sư thúc bàn với nhau — Tạp Vụ Xứ không nên để ký danh nắm, phải cử một nội môn đệ tử quản. Nhưng nội môn ai cũng bận tu luyện, **không ai chịu đi**."
+- TSH: "Hôm nay ta tới còn một việc. Chưởng môn với mấy vị sư thúc bàn với nhau — phòng tạp vụ không nên để ký danh nắm, phải cử một nội môn đệ tử quản. Nhưng nội môn ai cũng bận tu luyện, **không ai chịu đi**."
 - Diễn người nghe: mặt VL **từ từ chảy dài**.
 
 #### S14-34 · 2.6s · CẬN VL · MÁY: YÊN
 - VL (cười khổ): "Đệ hiểu rồi… là giao cho đệ."
 
 #### S14-35 · 3.0s · TCN TSH · MÁY: YÊN
-- TSH (mỉm cười): "Thu dọn đi, **hôm nay qua luôn**. Tạp Vụ Xứ giờ loạn lắm — tới đó chỉnh đốn cho tốt."
+- TSH (mỉm cười): "Thu dọn đi, **hôm nay qua luôn**. phòng tạp vụ giờ loạn lắm — tới đó chỉnh đốn cho tốt."
 
 #### S14-36 · 4.4s · TOÀN · MÁY: lia theo lên (theo vật đang bay) — khối tiên pháp
 - Diễn: TSH ôm quyền, **giậm chân** → dưới chân hiện **một thanh tiểu kiếm trong suốt như pha lê** (loé cầu vồng) → TSH đứng trên kiếm, **hoá trường hồng** vút lên phải-trên (CHẬM 0.6–1.6s lúc kiếm hiện).
@@ -179,22 +179,22 @@ Tạp Vụ Xứ: **VL ngồi ghế trên hiên (cao, phải)**, ký danh đứng
 
 #### S14-37 · 3.6s · CẬN VL · MÁY: YÊN
 - Diễn: VL nhìn theo vệt sáng, **mặt ngán ngẩm**, thở dài đánh thượt.
-- NGHĨ VL: "Tạp Vụ Xứ — người đông mắt nhiều, dễ lộ bí mật. Việc lại nhiều, mất hết giờ tu luyện… Mà không đi cũng không được."
+- NGHĨ VL: "phòng tạp vụ — người đông mắt nhiều, dễ lộ bí mật. Việc lại nhiều, mất hết giờ tu luyện… Mà không đi cũng không được."
 
 ## ĐOẠN F — BÁO THÙ (hài đen)
 
 #### S14-38 · 3.0s · CẬN VL · MÁY: YÊN — điểm nhấn
 - Diễn: mắt VL **đảo một vòng** → khoé miệng **nhếch lên gian xảo** (đổi biểu cảm + nhún).
-- NGHĨ VL: "Cách duy nhất — **làm Tạp Vụ Xứ hỏng bét**. Để cả đám ký danh kéo nhau đi xin chưởng môn **đổi người**!"
+- NGHĨ VL: "Cách duy nhất — **làm phòng tạp vụ hỏng bét**. Để cả đám ký danh kéo nhau đi xin chưởng môn **đổi người**!"
 
-#### S14-39 · 4.6s · TOÀN sân Tạp Vụ Xứ · MÁY: YÊN
+#### S14-39 · 4.6s · TOÀN sân phòng tạp vụ · MÁY: YÊN
 - Bối cảnh: B26 ngày nắng.
 - Diễn: từ cửa phòng Lưu, đồ đạc **bay vèo ra sân** (VL dùng dẫn lực + tay ném): ghế, rương, chăn, bình hoa, tranh treo — chất thành đống; trong phòng chỉ còn **giường + bàn**.
 - ÂT: đổ vỡ loảng xoảng, nhịp hài.
 
 #### S14-40 · 3.6s · TRUNG KD lục tục · MÁY: YÊN
 - Diễn: ký danh lục tục kéo vào sân (trái), **thì thầm** nhìn đống đồ; vài khuôn mặt **quen** (đám từng mỉa VL ở Tập 7, 10) — **mặt trắng bệch**.
-- KD (thì thầm): "Nó… nó quản Tạp Vụ Xứ thật à?"
+- KD (thì thầm): "Nó… nó quản phòng tạp vụ thật à?"
 
 #### S14-41 · 2.6s · TRUNG · MÁY: YÊN
 - Diễn: hai KD **xắn tay định giúp** dọn đồ, lấy lòng → VL **trừng mắt một cái** → hai đứa **đứng đơ**, lùi về hàng.
@@ -247,7 +247,7 @@ Tạp Vụ Xứ: **VL ngồi ghế trên hiên (cao, phải)**, ký danh đứng
 - Diễn: đám KD **quỳ rạp** dưới sân kêu gào → cửa điện vẫn **đóng im** → một đệ tử áo tím bước ra, **phất tay áo** một cái (gió thổi dạt đám đông) → quay vào.
 - ÂT: gió "vù", tiếng kêu tắt.
 
-#### S14-53 · 3.6s · TOÀN sân Tạp Vụ Xứ · MÁY: YÊN
+#### S14-53 · 3.6s · TOÀN sân phòng tạp vụ · MÁY: YÊN
 - Diễn: đám KD **lê bước quay về** (từ phải về trái), **ủ rũ**, mắt tuyệt vọng, không ai nói câu nào.
 
 #### S14-54 · 3.0s · CẬN VL · MÁY: YÊN
@@ -256,7 +256,7 @@ Tạp Vụ Xứ: **VL ngồi ghế trên hiên (cao, phải)**, ký danh đứng
 
 #### S14-55 · 5.6s · TRUNG thấp VL đứng dậy · MÁY: YÊN — điểm nhấn
 - Diễn: VL **đứng dậy** trên hiên, chắp tay sau lưng, **bĩu môi**, quét mắt cả đám.
-- VL: "Những đứa **từng lén mỉa ta** — nghe cho rõ đây. **Tiểu gia hôm nay tới đây là để báo thù.** Ai không phục — đi tìm trưởng lão! Ai mà đuổi được ta khỏi Tạp Vụ Xứ — ta còn **cảm ơn** nó!"
+- VL: "Những đứa **từng lén mỉa ta** — nghe cho rõ đây. **Tiểu gia hôm nay tới đây là để báo thù.** Ai không phục — đi tìm trưởng lão! Ai mà đuổi được ta khỏi phòng tạp vụ — ta còn **cảm ơn** nó!"
 
 #### S14-56 · 3.0s · TRUNG KD xin tha 1 · MÁY: YÊN
 - Diễn: một KD **quỳ xuống trước**, rồi cả đám **rạp xuống** lệch pha như sóng.

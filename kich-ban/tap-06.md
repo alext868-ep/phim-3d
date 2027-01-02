@@ -9,12 +9,12 @@ Mã: VL (**vuong-lam-15t-rach** mức 2 tới S06-30 → thường → **vuong-l
 - **Xuống vực (30–60s):** (nối móc câu) buộc lại dây vào cành; tụt tiếp; hết dây — nhảy; cành gãy; cuộn lăn; **đá nhọn đâm đùi phải thấy xương**; ngậm dải vải mút sương, vắt sương lên vết thương; nằm vật.
 - **Cha tìm thấy (60–95s):** "**Thiết Trụ, con ở đâu?**" — "Cha, con ở đây!" — trường hồng: TSH kẹp CHA; CHA ôm con khóc "sao con dại thế"; VL cười khổ (cha tưởng con tự tử); TSH xem hang: "phong nhãn tự nhiên… về môn phái để trưởng lão định đoạt".
 - **Hằng Nhạc (95–120s):** lên bậc đá dễ như bỡn (vần hình Tập 3); người trên đỉnh khó chịu; khách phòng — Mẹ ôm con; Cha Mẹ kể chuyện cả họ đồng ký đơn; thuốc tiên.
-- **Đại điện (120–150s):** Mã trưởng lão đập bàn; trung niên mặt lạnh, áo gấm, Lý trưởng lão — "phá lệ nhận làm ký danh đệ tử"; Hoá Thần thuật; **bí mật khối tinh thiết của Chú Tư** (cao trào "ngầm": một khối sắt đổi vận mệnh).
-- **Nhập môn (150–185s):** tiễn cha mẹ xuống núi; Tạp Vụ Xứ — gã áo vàng: "thằng nhờ tự tử"; gánh nước mười chum; áo xám + thẻ bài; đi về phía bắc, ký danh đệ tử mệt mỏi; dãy nhà thấp; phòng hai giường; sờ hạt châu — "không cho ai biết".
-- **Kết (185–195s):** Trương Hổ; khoai lang; "thằng nhờ tự tử… phế…"; "Hoàng Thử Lang… mai huynh sẽ biết — hắn chẳng coi bọn ký danh là người!" Chữ: **"Hết phần 1: Chương 1–10"**.
+- **Đại điện (120–150s):** Mã trưởng lão đập bàn; trung niên mặt lạnh, áo gấm, Lý trưởng lão — "phá lệ nhận làm ký danh đệ tử"; Hoá Thần thuật; **bí mật khối tinh thiết của Tứ thúc** (cao trào "ngầm": một khối sắt đổi vận mệnh).
+- **Nhập môn (150–185s):** tiễn cha mẹ xuống núi; phòng tạp vụ — gã áo vàng: "thằng nhờ tự tử"; gánh nước mười chum; áo xám + thẻ bài; đi về phía bắc, ký danh đệ tử mệt mỏi; dãy nhà thấp; phòng hai giường; sờ hạt châu — "không cho ai biết".
+- **Kết (185–195s):** Trương Hổ; khoai lang; "thằng nhờ tự tử… phế…"; "con chồn… mai huynh sẽ biết — hắn chẳng coi bọn ký danh là người!" Chữ: **"Hết phần 1: Chương 1–10"**.
 
 ## Ánh sáng
-vách vực chiều sáng xám → hang (hồi tưởng) vệt nắng vàng → đáy vực chiều muộn rừng tối → trường hồng lam → đỉnh Hằng Nhạc **chiều vàng** → khách phòng chiều vàng dịu → **đại điện tối, nến + lư hương đỏ trầm** (âm mưu) → tiễn cha mẹ sáng trong → Tạp Vụ Xứ trưa xám phẳng → lối đi chiều → phòng ký danh tối, **đèn dầu trên bàn** (ấm nhỏ giữa lạnh lẽo).
+vách vực chiều sáng xám → hang (hồi tưởng) vệt nắng vàng → đáy vực chiều muộn rừng tối → trường hồng lam → đỉnh Hằng Nhạc **chiều vàng** → khách phòng chiều vàng dịu → **đại điện tối, nến + lư hương đỏ trầm** (âm mưu) → tiễn cha mẹ sáng trong → phòng tạp vụ trưa xám phẳng → lối đi chiều → phòng ký danh tối, **đèn dầu trên bàn** (ấm nhỏ giữa lạnh lẽo).
 
 ---
 
@@ -152,7 +152,7 @@ vách vực chiều sáng xám → hang (hồi tưởng) vệt nắng vàng → 
 - Thoại: ME: "Cái thằng này… con làm mẹ sợ chết đi được… sao con dại thế…"
 
 #### S06-31 · 5.0s · TRUNG CHA kể (VL ngồi giường, ME bên cạnh) · MÁY: YÊN
-- Thoại: CHA: "Con bỏ nhà đi, cha mẹ quay lại đại trạch tìm chú Tư. Ba người tới gặp bác Cả. Chú Tư cứng rắn quá, bác Cả đành phải gọi cả họ **cùng ký đơn lên Hằng Nhạc Phái** xin giúp tìm con."
+- Thoại: CHA: "Con bỏ nhà đi, cha mẹ quay lại đại trạch tìm tứ thúc. Ba người tới gặp bác Cả. Tứ thúc cứng rắn quá, bác Cả đành phải gọi cả họ **cùng ký đơn lên Hằng Nhạc Phái** xin giúp tìm con."
 - Diễn: VL nghe, mắt mở to dần (cả họ — những người chế giễu — cũng phải ký).
 
 #### S06-32 · 4.0s · TCN VL · MÁY: YÊN
@@ -199,12 +199,12 @@ vách vực chiều sáng xám → hang (hồi tưởng) vệt nắng vàng → 
 
 #### S06-41 · 4.0s · CẬN ML · MÁY: đẩy vào 6% từ "khối tinh thiết" (bí mật lộ ra)
 - Diễn: ML cúi mắt, **khoé miệng cười**; ánh nến hắt một bên mặt.
-- Thoại: NGHĨ ML: "Vương Lâm à Vương Lâm… giúp được gì ta đã giúp cả rồi. **Khối tinh thiết chú Tư ngươi đưa ta** — ta xin nhận vậy. Lạ thật… một phàm nhân, sao có được thứ này?"
+- Thoại: NGHĨ ML: "Vương Lâm à Vương Lâm… giúp được gì ta đã giúp cả rồi. **Khối tinh thiết tứ thúc ngươi đưa ta** — ta xin nhận vậy. Lạ thật… một phàm nhân, sao có được thứ này?"
 
 #### S06-42 · 4.2s · hồi tưởng — TRUNG · MÁY: YÊN
 - Bối cảnh: lò rèn nhỏ ở huyện thành (dựng nhanh từ B10 + lò lửa), màu sepia ấm.
 - Diễn: CT cầm **khối kim loại đen ánh lam** từ tay một thợ rèn, nheo mắt ngắm, gật → cắt nửa khung: CT **dúi khối tinh thiết** vào tay ML (ML áo lam, ở chân núi), cúi đầu nhờ vả.
-- Thoại: DẪN: "Khối tinh thiết ấy, chú Tư tình cờ mua từ một thợ rèn. Ông nhìn ra nó không tầm thường — đem ra thử vận may cho cháu, mà chẳng biết nó dùng để làm gì."
+- Thoại: DẪN: "Khối tinh thiết ấy, tứ thúc tình cờ mua từ một thợ rèn. Ông nhìn ra nó không tầm thường — đem ra thử vận may cho cháu, mà chẳng biết nó dùng để làm gì."
 - HU: khối tinh thiết ánh lam vân nước.
 
 #### S06-43 · 3.0s · ĐT khối tinh thiết trên tay ML · MÁY: YÊN
@@ -221,7 +221,7 @@ vách vực chiều sáng xám → hang (hồi tưởng) vệt nắng vàng → 
 - Thoại: NGHĨ VL: "Ở đây… mình sẽ tu tiên cho thật tốt."
 - ÂT: nhạc ấm.
 
-#### S06-45 · 3.6s · TRUNG Tạp Vụ Xứ · MÁY: YÊN
+#### S06-45 · 3.6s · TRUNG phòng tạp vụ · MÁY: YÊN
 - Bối cảnh: B26 trưa xám.
 - Dàn cảnh: HTL ngả lưng ghế bành (62%), chân gác bàn; VL đứng trước bàn (34%); chồng áo xám, giỏ thẻ bài trên bàn.
 - Diễn: HTL **đảo mắt ti hí** nhìn VL từ đầu tới chân, nhếch mép.
@@ -237,7 +237,7 @@ vách vực chiều sáng xám → hang (hồi tưởng) vệt nắng vàng → 
 - Diễn: VL chụp thẻ bài trước khi rơi, ôm áo.
 - Thoại: VL: "Tôi ở đâu?" — HTL (mắt vẫn nhắm): "Đi về phía bắc, thấy một dãy nhà thấp, đưa thẻ cho người ở đó."
 
-#### S06-48 · 2.8s · TOÀN cửa Tạp Vụ Xứ · MÁY: YÊN
+#### S06-48 · 2.8s · TOÀN cửa phòng tạp vụ · MÁY: YÊN
 - Diễn: VL đi ra (sang phải — hướng bắc quy ước phải); ngoài cửa **dãy chum nước lớn** (nhá việc ngày mai); sau lưng HTL hé một mắt, lẩm bẩm.
 - Thoại: HTL: "Nhờ tự tử mà vào… đồ phế vật."
 
@@ -276,7 +276,7 @@ vách vực chiều sáng xám → hang (hồi tưởng) vệt nắng vàng → 
 
 #### S06-56 · 4.6s · TRUNG hai người · MÁY: YÊN
 - Diễn: TH đẩy khoai lại, hạ giọng, ngó ra cửa (sợ ai nghe).
-- Thoại: TH: "Huynh giữ lấy mà ăn. Huynh mới tới, chưa biết đâu — cái thằng **'Hoàng Thử Lang'** ở Tạp Vụ Xứ một bụng nước bẩn. Mai làm việc là huynh biết. Mẹ nó, hắn chẳng coi bọn ký danh chúng ta là người!"
+- Thoại: TH: "Huynh giữ lấy mà ăn. Huynh mới tới, chưa biết đâu — cái thằng **'con chồn'** ở phòng tạp vụ một bụng nước bẩn. Mai làm việc là huynh biết. Mẹ nó, hắn chẳng coi bọn ký danh chúng ta là người!"
 - Diễn: VL nhìn ra cửa sổ tối; ngọn đèn dầu lay.
 
 #### S06-57 · 5.0s · TOÀN dãy chum nước lúc bình minh (nhá) · MÁY: YÊN
@@ -290,7 +290,7 @@ Máy chuyển động: S06-41 (đẩy bí mật) + rung va chạm S06-02, -14, -
 **Nhân vật cần:** VL (rách mức 2, thường, áo xám), CHA, ME, CT (hồi tưởng), TSH, de-tu-hnp, ma-truong-lao, trung-nien-mat-lanh, cam-bao-lao, ly-truong-lao, hoang-thu-lang, hoang-y-de-tu, truong-ho, ky-danh-de-tu ×4, (thợ rèn = dan-lang). **Bối cảnh:** B21, B22, B23, B15, B16, B24, B25, lò rèn (phụ, dựng từ B10), B26, B27, B28, B29. **Đạo cụ:** dây áo bện, túi vải hạt châu, sọ chim, bát thuốc, khối tinh thiết, áo xám, thẻ bài, khoai lang, đèn dầu, chum nước, đòn gánh. **Hiệu ứng mới:** tàn ảnh đạp vách, hơi lạnh sương trên vết thương, khói hương đại điện, màu sepia hồi tưởng. **Hành động mới:** tụt dây, đu cành, buộc dây bằng một tay, tiếp đất cuộn lăn, ngậm mút vải, vắt vải, đập bàn, nhấp trà, ném đồ lên bàn, ngả ghế gác chân, ăn ngấu nghiến.
 
 ## RÀ SOÁT (dễ hiểu + hành động) — 01/01/2027
-- Chú thích cho người chưa đọc truyện: S01 "Vương Lâm tết dây leo, tự tụt xuống vực thoát thân", S14 "Đáy vực", S22 "Trương sư huynh dẫn cha Thiết Trụ đi tìm", S34 đại điện các trưởng lão bàn chuyện Vương Lâm, tên từng người (Mã trưởng lão, trưởng lão mặt lạnh, lão giả áo gấm, Lý trưởng lão), S42 "Chuyện cũ — Chú Tư ở lò rèn", Hoàng Thử Lang, Trương Hổ.
+- Chú thích cho người chưa đọc truyện: S01 "Vương Lâm tết dây leo, tự tụt xuống vực thoát thân", S14 "Đáy vực", S22 "Trương sư huynh dẫn cha Thiết Trụ đi tìm", S34 đại điện các trưởng lão bàn chuyện Vương Lâm, tên từng người (Mã trưởng lão, trưởng lão mặt lạnh, lão giả áo gấm, Lý trưởng lão), S42 "Chuyện cũ — Tứ thúc ở lò rèn", con chồn, Trương Hổ.
 - Khối dây đứt: S01 quay chậm + khung va chạm + tiếng đứt; S02 chộp mỏm đá va chạm + bụi.
 - Khối rơi đáy vực: S12 buông mình quay chậm + vệt tốc độ; S13 ba nhịp cành gãy; S14 đập đất quay chậm, va chạm mạnh, bụi lá.
 - Khối trường hồng: S21 vệt tốc độ; S21b mới kiếm quang cắm xuống đáy vực, bụi nổ + lá cuộn, Trương sư huynh và cha bước ra từ bụi (quay chậm). S25 bay lên hang có vệt tốc độ; S27 phất tay áo quay chậm + va chạm.

@@ -1,7 +1,7 @@
 # Tập 32 — "Bốn năm" (Chương 71–72, đầu chương 73)
 
 ~5'30" · 71 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` + mục "Chương 71–80" trong `VIEC-MAC.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (B55, B56, B57) · tóm tắt `truyen/tom-tat-chuong-71-80.md` (chương 71, 72, đầu 73 — tới lúc VL bay về tây nam).
-Mã: VL = vuong-lam-20t-ao-do → VL4 = **vuong-lam-24t-toc-dai** (mới) · TDN (giọng) · CHA = cha-gia · ME = me-gia · LH = **lich-hai** (mới) · TP = **tu-phi** (mới) · TSD = **tieu-su-de-hd** (mới) · CP = Cự Phú · dã thú + **mặc tinh thú** (phim-3d).
+Mã: VL = vuong-lam-20t-ao-do → VL4 = **vuong-lam-24t-toc-dai** (mới) · TDN (giọng) · CHA = cha-gia · ME = me-gia · LH = **lich-hai** (mới) · TP = **tu-phi** (mới) · TSD = **tieu-su-de-hd** (mới) · CP = Cự Phú · dã thú + **tinh thú** (phim-3d).
 Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
 ## Mạch (chương 71 → đầu 73 — giữ đủ, đúng thứ tự)
@@ -10,8 +10,8 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 - **Từ biệt (50–80s):** mấy ngày ở bên cha mẹ, **nửa tháng**; cha mẹ tiễn không nỡ; VL hoá trường hồng; lòng bâng khuâng — lần sau về là mấy năm, hay **cả một đời**.
 - **Chọn hang (80–120s):** bỏ hang phong nhãn (cần nguồn nước; quá gần Hằng Nhạc); hang dưới **núi trọc** có **mạch nước ngầm**, phân dã thú; lục soát không lối khác; **dẫn lực thuật điều đá bịt hang** — lần bế quan thứ hai.
 - **Bốn năm (120–140s):** một năm, hai, ba, bốn; đá phủ **dây leo**; dã thú + dị thú tụ lại **hướng hang thổ nạp**.
-- **Ba người Huyền Đạo Tông (140–200s):** hai trường hồng — LH áo đen mắt như điện, tiểu kiếm xanh; TP (= **Từ sư muội**, nay đẹp hơn xưa) xin chọn **mặc tinh thú** làm kiếm linh cho kỳ thi **vào hậu sơn**; LH ngẩn người; TSD 8–9 tuổi sợ bay nhanh, bị LH mắng "tư chất tuyệt giai mà chút khổ không chịu"; TSD khen TP bốn năm tầng 4 → 7, nhờ che chở khỏi **Lý Sơn**; TP: Liễu Phong sắp tầng 13, Liễu Mi tầng 12, họ gốc Huyền Đạo Tông nên tự vào hậu sơn, cô xuất thân Hằng Nhạc phải thi; LH hừ: nhờ hậu sơn — thuỷ tổ ưng hậu sơn Hằng Nhạc mới lấy; TP hỏi sao thú tụ nhiều.
-- **Thần thức (200–265s):** LH: hai năm trước toả linh khí, trưởng lão kết luận linh huyệt; TSD tiếc; LH chọn bảy tám mặc tinh thú; thú **cùng gầm về vách rêu**; **thần thức khổng lồ** quét — LH tầng 12 như bị nhìn thấu; TP và TSD **rơi**, LH chộp đáp đất, mồ hôi đầm đìa; xưng tên "Lịch Hải", "Từ Phi"; giọng tang thương "Huyền Đạo Tông…"; LH tính **bỏ người tự chạy**; TP rụt rè; "**ngươi họ Từ?**" — thở dài: "**các ngươi đi đi**" — bàn tay vô hình quạt bay; LH kinh, chạy thục mạng.
+- **Ba người Huyền Đạo Tông (140–200s):** hai trường hồng — LH áo đen mắt như điện, tiểu kiếm xanh; TP (= **Từ sư muội**, nay đẹp hơn xưa) xin chọn **tinh thú** làm kiếm linh cho kỳ thi **vào hậu sơn**; LH ngẩn người; TSD 8–9 tuổi sợ bay nhanh, bị LH mắng "tư chất tuyệt giai mà chút khổ không chịu"; TSD khen TP bốn năm tầng 4 → 7, nhờ che chở khỏi **Lý Sơn**; TP: Liễu Phong sắp tầng 13, Liễu Mi tầng 12, họ gốc Huyền Đạo Tông nên tự vào hậu sơn, cô xuất thân Hằng Nhạc phải thi; LH hừ: nhờ hậu sơn — lão tổ ưng hậu sơn Hằng Nhạc mới lấy; TP hỏi sao thú tụ nhiều.
+- **Thần thức (200–265s):** LH: hai năm trước toả linh khí, trưởng lão kết luận linh huyệt; TSD tiếc; LH chọn bảy tám tinh thú; thú **cùng gầm về vách rêu**; **thần thức khổng lồ** quét — LH tầng 12 như bị nhìn thấu; TP và TSD **rơi**, LH chộp đáp đất, mồ hôi đầm đìa; xưng tên "Lịch Hải", "Từ Phi"; giọng tang thương "Huyền Đạo Tông…"; LH tính **bỏ người tự chạy**; TP rụt rè; "**ngươi họ Từ?**" — thở dài: "**các ngươi đi đi**" — bàn tay vô hình quạt bay; LH kinh, chạy thục mạng.
 - **Bước ra (265–290s):** vách rêu vỡ, **nam tử tóc dài tới eo**, dã thú rên run — **VL bế quan bốn năm**, nhìn về Hằng Nhạc cảm khái.
 - **Đoạt cơ (290–340s):** Trúc Cơ thử vô số lần không thành; TDN: cách của lão đảm bảo; VL: Trúc Cơ đánh không lại nói gì bắt sống; TDN: có ta, liều thêm lần nữa, tìm kẻ **vừa Trúc Cơ**; VL: **đoạt cơ đại pháp** độc ác, người bị đoạt chắc chết — xem thêm đã; TDN: cá lớn nuốt cá bé… bao giờ tới **Anh biến**; cách khác: **mộc cực phẩm** nâng châu, hoặc **Nguyên Anh** giúp; người khác Trúc Cơ: môn phái có Nguyên Anh giúp; ở nước lão Nguyên Anh như Trúc Cơ ở đây.
 - **Lên đường (340–370s):** năm thứ hai đã **tầng 15 đại viên mãn**, hai năm xung Trúc Cơ; giờ **nhìn như tầng 8**; quyết; **Cự Phú** bay ra lượn một vòng; đạp kiếm hoá trường hồng, thú tản; ngược cương phong; **làng quê hiện — khựng, nhìn một cái, không ngoảnh lại**; mục tiêu **Thiên Thuỷ thành** (cực bắc Triệu quốc → thành lớn nhất phương bắc, mấy chục vạn quân); mơ ước xưa: đỗ thi huyện, lên kinh làm quan đón cha mẹ; mỉm cười bay về tây nam. "Tập sau: Thiên Thuỷ thành".
@@ -114,7 +114,7 @@ Hằng Nhạc (nay Huyền Đạo Tông) ở **phải** (như các tập trướ
 - DẪN: "Bốn năm — chỗ này thành nơi dã thú trong núi tụ tập."
 
 #### S32-22 · 4.0s · TRUNG dị thú · MÁY: YÊN
-- Diễn: vài **dị thú quý** (hươu sừng ngọc, cáo lông bạc) và **mặc tinh thú** (thú đen, tinh thể đen bóng trên lưng) **hướng về vách rêu**, mũi phập phồng **thổ nạp** — hơi trắng mỏng bay vào miệng chúng.
+- Diễn: vài **dị thú quý** (hươu sừng ngọc, cáo lông bạc) và **tinh thú** (thú đen, tinh thể đen bóng trên lưng) **hướng về vách rêu**, mũi phập phồng **thổ nạp** — hơi trắng mỏng bay vào miệng chúng.
 
 ## ĐOẠN F — BA NGƯỜI HUYỀN ĐẠO TÔNG
 
@@ -127,7 +127,7 @@ Hằng Nhạc (nay Huyền Đạo Tông) ở **phải** (như các tập trướ
 
 #### S32-25 · 5.0s · TRUNG TP · MÁY: YÊN
 - Diễn: bên cạnh — **một cô gái** dung mạo kiều diễm, răng trắng mắt sáng, giọng như chim sơn ca.
-- TP: "**Tam sư huynh** — lần này huynh phải giúp muội chọn một con **mặc tinh thú** linh tính cao một chút nhé. Tháng sau là kỳ thi **giành suất vào hậu sơn** — có mặc tinh thú làm **kiếm linh**, muội nhất định thắng."
+- TP: "**Tam sư huynh** — lần này huynh phải giúp muội chọn một con **tinh thú** linh tính cao một chút nhé. Tháng sau là kỳ thi **giành suất vào hậu sơn** — có tinh thú làm **kiếm linh**, muội nhất định thắng."
 
 #### S32-26 · 5.0s · CẬN TP · MÁY: YÊN — ĐIỂM NHẤN
 - Hình mờ 1.2s: (các tập trước) **Từ sư muội** bím tóc to, nhìn Vương Trác.
@@ -151,10 +151,10 @@ Hằng Nhạc (nay Huyền Đạo Tông) ở **phải** (như các tập trướ
 
 #### S32-31 · 3.0s · CẬN TP · MÁY: YÊN
 - Diễn: TP **gõ nhẹ trán** cậu bé.
-- TP: "Chờ chút là xong — bắt được mặc tinh thú là về."
+- TP: "Chờ chút là xong — bắt được tinh thú là về."
 
 #### S32-32 · 6.0s · TRUNG TSD · MÁY: YÊN
-- TSD (hạ giọng, mắt sáng): "Sư tỷ là **nhân vật thiên tài** của Huyền Đạo Tông mình — bốn năm ngắn ngủi từ **tầng bốn lên tầng bảy**! Lần này bắt được mặc tinh thú làm kiếm linh, chắc chắn thành cao thủ. Sau này **Lý Sơn** mà còn bắt nạt đệ — sư tỷ phải giúp đệ đấy!"
+- TSD (hạ giọng, mắt sáng): "Sư tỷ là **nhân vật thiên tài** của Huyền Đạo Tông mình — bốn năm ngắn ngủi từ **tầng bốn lên tầng bảy**! Lần này bắt được tinh thú làm kiếm linh, chắc chắn thành cao thủ. Sau này **Lý Sơn** mà còn bắt nạt đệ — sư tỷ phải giúp đệ đấy!"
 - Hình mờ 0.8s: Lý Sơn (Tập 20).
 
 #### S32-33 · 7.0s · TRUNG TP · MÁY: YÊN
@@ -162,7 +162,7 @@ Hằng Nhạc (nay Huyền Đạo Tông) ở **phải** (như các tập trướ
 - TP: "Nói thiên tài thật — phải là **Liễu Phong sư huynh**: sắp bằng tu vi đại sư huynh rồi, sắp đột phá **tầng mười ba**. Còn **Liễu Mi sư tỷ** — nghe nói cũng tới **tầng mười hai**. Họ là đệ tử **gốc** Huyền Đạo Tông, nên tự nhiên có tư cách vào hậu sơn. Ta thì khác — **xuất thân Hằng Nhạc**, phải đi thi giành suất… mong lần này thắng."
 
 #### S32-34 · 6.0s · CẬN LH hừ · MÁY: YÊN
-- LH (bất mãn): "Thằng Liễu Phong ấy — chẳng phải nhờ **vào hậu sơn** mới tu nhanh thế sao? Năm xưa thuỷ tổ chính vì **ưng hậu sơn Hằng Nhạc** nên mới đòi lấy. Không có thuỷ tổ — nó sao nhanh được. Tư chất có tốt đến mấy, không có linh khí dồi dào thì cũng **mất mấy năm** mới lên một tầng."
+- LH (bất mãn): "Thằng Liễu Phong ấy — chẳng phải nhờ **vào hậu sơn** mới tu nhanh thế sao? Năm xưa lão tổ chính vì **ưng hậu sơn Hằng Nhạc** nên mới đòi lấy. Không có lão tổ — nó sao nhanh được. Tư chất có tốt đến mấy, không có linh khí dồi dào thì cũng **mất mấy năm** mới lên một tầng."
 - Hình mờ 1.0s: hậu sơn B48 — vách tổ ong.
 
 #### S32-35 · 4.0s · TRUNG TP · MÁY: YÊN
@@ -182,7 +182,7 @@ Hằng Nhạc (nay Huyền Đạo Tông) ở **phải** (như các tập trướ
 - Diễn người nghe: TSD thở dài thất vọng: "Tiếc thật — có bảo bối thì hay biết mấy."
 
 #### S32-39 · 3.6s · TOÀN · MÁY: YÊN
-- Diễn: LH bật cười, **quét thần thức** (gợn trong lan xuống) — trong đám thú, **bảy tám con mặc tinh thú** sáng lên viền; y lần lượt xem xét.
+- Diễn: LH bật cười, **quét thần thức** (gợn trong lan xuống) — trong đám thú, **bảy tám con tinh thú** sáng lên viền; y lần lượt xem xét.
 - LH: "Được rồi — bắt một con linh tính cao, rồi về."
 
 #### S32-40 · 3.0s · TOÀN dã thú · MÁY: YÊN
@@ -329,4 +329,4 @@ Hằng Nhạc (nay Huyền Đạo Tông) ở **phải** (như các tập trướ
 **Nhân vật cần:** VL 20t (ĐOẠN B–D), **VL4 tóc dài (mới)**, TDN, CHA già, ME già, **LH (mới)**, **TP (mới)**, **TSD (mới)**; minh hoạ: Từ sư muội, Lý Sơn, thầy đồ + trẻ làng. **Bối cảnh:** B55 (đêm + sáng), vách phong nhãn (hồi ức), **B56 núi trọc + hang có mạch nước (mới)**, **B57 thung lũng trước hang — vách rêu phủ dây leo (mới)**, bầu trời mây, bản đồ minh hoạ. **Đạo cụ:** hồ lô, Cự Phú, tiểu kiếm xanh của LH. **Hiệu ứng mới:** đá bay bịt hang, **bốn mùa nhảy cùng khung**, dị thú thổ nạp (hơi trắng), **thần thức khổng lồ quét cả thung lũng**, bàn tay vô hình quạt, vách rêu vỡ, minh hoạ đoạt cơ, minh hoạ màng tu vi.
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
-- Viết thẳng từ chữ gốc chương 71, 72 và đoạn đầu chương 73 (bản Khởi Điểm hiện hành): đủ theo thứ tự — đêm không ngủ, uống linh dịch, câu về sương; TDN hỏi vật liệu mộc, VL trả lời; nửa tháng ở nhà, tiễn biệt, "mấy năm hay cả một đời"; bỏ hang phong nhãn (nguồn nước, gần Hằng Nhạc); hang núi trọc có mạch nước ngầm, phân thú, không lối khác, dẫn lực bịt đá; bốn năm, dây leo, thú và dị thú thổ nạp; ba người: Lịch Hải áo đen kiếm xanh, Từ Phi xin mặc tinh thú làm kiếm linh cho thi vào hậu sơn (= cô gái họ Từ thầm yêu Vương Trác), Lịch Hải ngẩn người, tiểu sư đệ sợ bay nhanh, bị mắng, khen Từ Phi tầng 4→7, nhờ che chở khỏi Lý Sơn; Liễu Phong sắp 13, Liễu Mi 12, gốc Huyền Đạo Tông tự vào hậu sơn, cô xuất thân Hằng Nhạc phải thi; Lịch Hải: nhờ hậu sơn, thuỷ tổ ưng hậu sơn mới lấy; hỏi vì sao thú tụ; linh khí hai năm trước, trưởng lão kết luận linh huyệt; tiểu sư đệ tiếc; chọn bảy tám mặc tinh thú; thú cùng gầm về vách rêu; thần thức khổng lồ, tầng 12 bị nhìn thấu; hai người rơi, Lịch Hải chộp, mồ hôi; xưng tên; "Huyền Đạo Tông…"; Lịch Hải tính chạy một mình; Từ Phi rụt rè; "ngươi họ Từ?", thở dài, "đi đi", bàn tay vô hình quạt; Lịch Hải chạy thục mạng; vách vỡ, nam tử tóc dài tới eo, thú run — VL; đối thoại đoạt cơ đầy đủ (bắt sống Trúc Cơ, TDN liều một lần, kẻ vừa Trúc Cơ, độc ác — người bị đoạt chắc chết, Anh biến kỳ, mộc cực phẩm hoặc Nguyên Anh, người khác Trúc Cơ thế nào, Nguyên Anh ở nước lão như Trúc Cơ ở đây); năm thứ hai tầng 15, nhìn như tầng 8; Cự Phú; thú tản; ngược cương phong; lướt qua làng không ngoảnh lại; Thiên Thuỷ thành, mấy chục vạn quân, mơ ước thi huyện làm quan đón cha mẹ; bay về tây nam. (Lạc đường mười ngày sau → đầu Tập 33.)
+- Viết thẳng từ chữ gốc chương 71, 72 và đoạn đầu chương 73 (bản Khởi Điểm hiện hành): đủ theo thứ tự — đêm không ngủ, uống linh dịch, câu về sương; TDN hỏi vật liệu mộc, VL trả lời; nửa tháng ở nhà, tiễn biệt, "mấy năm hay cả một đời"; bỏ hang phong nhãn (nguồn nước, gần Hằng Nhạc); hang núi trọc có mạch nước ngầm, phân thú, không lối khác, dẫn lực bịt đá; bốn năm, dây leo, thú và dị thú thổ nạp; ba người: Lịch Hải áo đen kiếm xanh, Từ Phi xin tinh thú làm kiếm linh cho thi vào hậu sơn (= cô gái họ Từ thầm yêu Vương Trác), Lịch Hải ngẩn người, tiểu sư đệ sợ bay nhanh, bị mắng, khen Từ Phi tầng 4→7, nhờ che chở khỏi Lý Sơn; Liễu Phong sắp 13, Liễu Mi 12, gốc Huyền Đạo Tông tự vào hậu sơn, cô xuất thân Hằng Nhạc phải thi; Lịch Hải: nhờ hậu sơn, lão tổ ưng hậu sơn mới lấy; hỏi vì sao thú tụ; linh khí hai năm trước, trưởng lão kết luận linh huyệt; tiểu sư đệ tiếc; chọn bảy tám tinh thú; thú cùng gầm về vách rêu; thần thức khổng lồ, tầng 12 bị nhìn thấu; hai người rơi, Lịch Hải chộp, mồ hôi; xưng tên; "Huyền Đạo Tông…"; Lịch Hải tính chạy một mình; Từ Phi rụt rè; "ngươi họ Từ?", thở dài, "đi đi", bàn tay vô hình quạt; Lịch Hải chạy thục mạng; vách vỡ, nam tử tóc dài tới eo, thú run — VL; đối thoại đoạt cơ đầy đủ (bắt sống Trúc Cơ, TDN liều một lần, kẻ vừa Trúc Cơ, độc ác — người bị đoạt chắc chết, Anh biến kỳ, mộc cực phẩm hoặc Nguyên Anh, người khác Trúc Cơ thế nào, Nguyên Anh ở nước lão như Trúc Cơ ở đây); năm thứ hai tầng 15, nhìn như tầng 8; Cự Phú; thú tản; ngược cương phong; lướt qua làng không ngoảnh lại; Thiên Thuỷ thành, mấy chục vạn quân, mơ ước thi huyện làm quan đón cha mẹ; bay về tây nam. (Lạc đường mười ngày sau → đầu Tập 33.)

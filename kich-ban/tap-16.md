@@ -5,7 +5,7 @@ Mã: VL = vuong-lam-15t-ao-do · VH = vuong-hao-ao-da · BD = "bóng đen" (ngư
 Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
 ## Mạch
-- **Mở (0–15s):** nhắc: VL quản Tạp Vụ Xứ, lên tầng hai; Vương Hạo hỏi mượn tiên phù. → tiêu đề.
+- **Mở (0–15s):** nhắc: VL quản phòng tạp vụ, lên tầng hai; Vương Hạo hỏi mượn tiên phù. → tiêu đề.
 - **Giao dịch hội (15–70s):** VH cần 200 phù; Vương Trác đã tầng một đỉnh nhờ **Tạo Hoá Đan**; giải thích **giao dịch hội bí mật** + **hoá hình hoá thanh đan** (200 phù/viên); VL muốn **khẩu quyết các tầng sau**; đưa 400 phù.
 - **Tuyết thuỷ (70–150s) — khối tiên pháp đẹp:** lo linh tuyền giảm hiệu quả; **dẫn lực cuốn tuyết thành rồng tuyết** chui vào chum; **hoả cầu** (cỡ nắm tay, hơn chục lần mới ra) làm tan tuyết; ngâm châu nửa nén nhang; nếm: hơn linh tuyền, kém sương; **cả đêm gom sạch tuyết sân**, vài trăm hồ lô.
 - **Đêm tuyết tới hội (150–200s):** VH tới gấp; đường núi trơn; viên thuốc xanh — **sương đen bọc người**, giọng khàn; bãi trống **vài chục bóng đen** im lặng.
@@ -13,7 +13,7 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 - **Kết (260–275s):** bóng đen giọng kiêu: "**Tạo Hoá Đan** — tự ra giá!"; cả bãi nhao lên; VH hét "hai mươi!"… giá vọt; "Tập sau: Khẩu quyết".
 
 ## Ánh sáng
-phòng VL chiều đông (nước nóng bốc hơi) → sân Tạp Vụ Xứ **chạng vạng tuyết** (trời chì xanh, tuyết trắng xám) → hoả cầu: **đốm lửa cam** là nguồn ấm duy nhất giữa tuyết → đêm: đèn lồng cửa + tuyết phản sáng lam → đường núi nửa đêm: **chỉ trăng mờ sau mây + tuyết phản chiếu**, bóng đen hoà vào đêm → bãi giao dịch: trống trải, **vài ngọn đèn ma trơi xanh nhạt** lơ lửng (do người chủ trì thả để thấy đường), sương đen các bóng hút sáng.
+phòng VL chiều đông (nước nóng bốc hơi) → sân phòng tạp vụ **chạng vạng tuyết** (trời chì xanh, tuyết trắng xám) → hoả cầu: **đốm lửa cam** là nguồn ấm duy nhất giữa tuyết → đêm: đèn lồng cửa + tuyết phản sáng lam → đường núi nửa đêm: **chỉ trăng mờ sau mây + tuyết phản chiếu**, bóng đen hoà vào đêm → bãi giao dịch: trống trải, **vài ngọn đèn ma trơi xanh nhạt** lơ lửng (do người chủ trì thả để thấy đường), sương đen các bóng hút sáng.
 
 ## Trục
 Tới hội: rời phái đi **trái → phải** vào sâu núi. Ở bãi giao dịch: các bóng đen đứng **thành vòng cung**, người rao hàng bước **vào giữa**; VL + VH đứng **mép trái** vòng cung.
@@ -24,7 +24,7 @@ Tới hội: rời phái đi **trái → phải** vào sâu núi. Ở bãi giao 
 
 #### S16-01 · 3.0s · TOÀN · MÁY: YÊN
 - Hình Tập 15 S15-44 (tuyết dạt quanh VL) → S15-58 (VH thì thầm). Chữ "**Tập trước**".
-- DẪN: "Vương Lâm lên Ngưng Khí tầng hai, thu gần năm trăm tờ tiên phù hối lộ ở Tạp Vụ Xứ. Vương Hạo tìm tới — hỏi mượn tiên phù."
+- DẪN: "Vương Lâm lên Ngưng Khí tầng hai, thu gần năm trăm tờ tiên phù hối lộ ở phòng tạp vụ. Vương Hạo tìm tới — hỏi mượn tiên phù."
 
 #### S16-02 · 2.6s · đen → chữ
 - **TIÊN NGHỊCH** — "Tập 16: Tuyết thuỷ".
@@ -32,7 +32,7 @@ Tới hội: rời phái đi **trái → phải** vào sâu núi. Ở bãi giao 
 ## ĐOẠN B — GIAO DỊCH HỘI
 
 #### S16-03 · 3.0s · TCN VL · MÁY: YÊN
-- Bối cảnh: phòng VL Tạp Vụ Xứ (B26), chiều đông, chén nước nóng bốc hơi.
+- Bối cảnh: phòng VL phòng tạp vụ (B26), chiều đông, chén nước nóng bốc hơi.
 - VL (mặt không đổi): "Cần bao nhiêu?"
 
 #### S16-04 · 3.0s · TCN VH · MÁY: YÊN
@@ -136,7 +136,7 @@ Tới hội: rời phái đi **trái → phải** vào sâu núi. Ở bãi giao 
 - DẪN: "Cả đêm. Đến khi tuyết trong sân sạch trơn…"
 
 #### S16-28 · 3.6s · TOÀN sân rạng sáng · MÁY: YÊN
-- Diễn: sân Tạp Vụ Xứ **sạch bóng tuyết** giữa cả núi trắng xoá (điểm lạ); VL ngồi bệt trên bậc, quanh là **mấy trăm hồ lô nhỏ** xếp hàng.
+- Diễn: sân phòng tạp vụ **sạch bóng tuyết** giữa cả núi trắng xoá (điểm lạ); VL ngồi bệt trên bậc, quanh là **mấy trăm hồ lô nhỏ** xếp hàng.
 - DẪN: "…mấy ngày sau, cậu có **vài trăm hồ lô tuyết thuỷ**. Sợ linh khí lan ra, cậu không dám dùng chum lớn."
 
 #### S16-29 · 4.0s · TRUNG VL thổ nạp · MÁY: YÊN
@@ -265,7 +265,7 @@ Tới hội: rời phái đi **trái → phải** vào sâu núi. Ở bãi giao 
 ---
 **Tổng ≈ 214 s hình + khoảng thở giọng → ~4'30"** (56 shot). Máy chuyển động: S16-38 (lộ bãi giao dịch), S16-56 (đẩy kết) → **54/56 shot máy yên**.
 **Khối đặc sắc:** S16-20 (**rồng tuyết** chui vào chum, CHẬM), S16-22/23 (hoả cầu tí hon làm tan tuyết, hơi nước), S16-27/28 (sân sạch tuyết giữa núi trắng, vài trăm hồ lô), S16-35 (**sương đen nuốt người** — hoá hình hoá thanh đan), S16-38 (bãi giao dịch rờn rợn), S16-40…52 (đấu giá: kiếm bạc, ngọc phù, tranh giá), S16-49 (ngọc giản — chữ sáng chui vào trán), S16-50 (Tạo Hoá Đan ánh vàng).
-**Nhân vật cần:** VL áo đỏ, VH áo da, ~30 bóng đen (de-tu-hnp bọc sương đen — **không cần mặt**). **Bối cảnh:** phòng VL Tạp Vụ Xứ, B26 sân tuyết + gian kho, đường núi tuyết, **B46 bãi giao dịch (mới)**. **Đạo cụ:** chén nước nóng, 4 bó tiên phù, tảng đá, chum lớn, nén nhang, gáo, vài trăm hồ lô nhỏ, viên đan xanh lục ×2, tiểu kiếm bạc, ngọc phù trong suốt, **ngọc giản** xanh nhạt, hộp gỗ + **Tạo Hoá Đan** vàng óng, lửa ma trơi. **Hiệu ứng mới:** rồng tuyết (hệ hạt tuyết theo đường cong), hoả cầu tí hon + hơi nước, **sương đen bọc người** (shader sương đặc quanh khung xương), giọng khàn méo, thần thức chìm như vào bùn, chữ sáng từ ngọc giản chui vào trán, lửa ma trơi.
+**Nhân vật cần:** VL áo đỏ, VH áo da, ~30 bóng đen (de-tu-hnp bọc sương đen — **không cần mặt**). **Bối cảnh:** phòng VL phòng tạp vụ, B26 sân tuyết + gian kho, đường núi tuyết, **B46 bãi giao dịch (mới)**. **Đạo cụ:** chén nước nóng, 4 bó tiên phù, tảng đá, chum lớn, nén nhang, gáo, vài trăm hồ lô nhỏ, viên đan xanh lục ×2, tiểu kiếm bạc, ngọc phù trong suốt, **ngọc giản** xanh nhạt, hộp gỗ + **Tạo Hoá Đan** vàng óng, lửa ma trơi. **Hiệu ứng mới:** rồng tuyết (hệ hạt tuyết theo đường cong), hoả cầu tí hon + hơi nước, **sương đen bọc người** (shader sương đặc quanh khung xương), giọng khàn méo, thần thức chìm như vào bùn, chữ sáng từ ngọc giản chui vào trán, lửa ma trơi.
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự.

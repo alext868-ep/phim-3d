@@ -14,7 +14,7 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 - **Kết (275–285s):** Tôn đạp tung cửa, xách VL bay tới đại điện, ném xuống đất; mấy chục ánh mắt dồn vào VL. "Tập sau: Hậu sơn".
 
 ## Ánh sáng
-bãi giao dịch đêm tuyết, ma trơi xanh (tiếp Tập 16) → khi TC xuất hiện: **ma trơi rung, chao lệch về phía TC** (linh áp — nguồn sáng kể chuyện) → tẩu thoát: **ánh trắng từ chân VL** chiếu loang loáng lên tuyết, rừng → phòng trống tối, rạng sáng xám, sương đen tan dần → ngày: vườn Tôn, sân tỉ thí cờ đỏ, Tạp Vụ Xứ → đại điện: ánh sáng trời qua cửa cao, tượng tiên hiền đổ bóng dài.
+bãi giao dịch đêm tuyết, ma trơi xanh (tiếp Tập 16) → khi TC xuất hiện: **ma trơi rung, chao lệch về phía TC** (linh áp — nguồn sáng kể chuyện) → tẩu thoát: **ánh trắng từ chân VL** chiếu loang loáng lên tuyết, rừng → phòng trống tối, rạng sáng xám, sương đen tan dần → ngày: vườn Tôn, sân tỉ thí cờ đỏ, phòng tạp vụ → đại điện: ánh sáng trời qua cửa cao, tượng tiên hiền đổ bóng dài.
 
 ## Trục
 Bãi giao dịch: vòng bóng đen **giữa**, VL mép **trái**; TC tới từ **đường núi bên phải** (hướng hậu sơn). Tẩu thoát: **phải → trái** về phái. Tôn xách VL bay **trái → phải-trên** tới Chính Viện.
@@ -171,7 +171,7 @@ Bãi giao dịch: vòng bóng đen **giữa**, VL mép **trái**; TC tới từ 
 #### S17-37 · 3.6s · TRUNG phòng trống · MÁY: YÊN
 - Bối cảnh: một gian phòng bỏ hoang trong phái (bụi, mạng nhện, cửa sổ vỡ).
 - Diễn: vệt sáng phanh lại ngoài cửa — khối sương VL **lách vào**, đóng cửa, **ngồi nép trong góc tối**, không động đậy.
-- NGHĨ VL: "Kẻ ta ngại nhất — là gã áo tím. Chưa được về Tạp Vụ Xứ."
+- NGHĨ VL: "Kẻ ta ngại nhất — là gã áo tím. Chưa được về phòng tạp vụ."
 
 #### S17-38 · 3.6s · TRUNG rạng sáng · MÁY: YÊN
 - Bối cảnh/giờ: rạng sáng xám qua cửa sổ vỡ.
@@ -179,7 +179,7 @@ Bãi giao dịch: vòng bóng đen **giữa**, VL mép **trái**; TC tới từ 
 - DẪN: "Tới khi trời sáng, đan hết hiệu lực, lộ mặt thật — cậu mới dám về."
 
 #### S17-39 · 3.0s · TRUNG gian kho · MÁY: YÊN
-- Diễn: VL về Tạp Vụ Xứ, **khoá trái** gian kho, ngồi xếp bằng, mở ngọc giản lần nữa — chữ sáng "4…9" lấp lánh trong mắt.
+- Diễn: VL về phòng tạp vụ, **khoá trái** gian kho, ngồi xếp bằng, mở ngọc giản lần nữa — chữ sáng "4…9" lấp lánh trong mắt.
 - NGHĨ VL: "Tới tầng chín… đủ rồi."
 
 ## ĐOẠN F — TẬP HUẤN
@@ -215,7 +215,7 @@ Bãi giao dịch: vòng bóng đen **giữa**, VL mép **trái**; TC tới từ 
 
 #### S17-46 · 3.4s · TCN VL · MÁY: YÊN
 - VL (cúi đầu): "Sư phụ, trên núi buồn quá — đệ tử muốn **xuống núi một chuyến**, qua Tết mới về, có được không ạ?"
-- NGHĨ VL: "Tạp Vụ Xứ đông người nhiều mắt — phải tìm chỗ khác tu."
+- NGHĨ VL: "phòng tạp vụ đông người nhiều mắt — phải tìm chỗ khác tu."
 
 #### S17-47 · 5.6s · TRUNG cổng (giọng TON) · MÁY: YÊN
 - TON: "Xuống núi? **Không được!** Ngươi không nói ta cũng quên: **bốn năm nữa** là đại hội giao lưu với **Huyền Đạo Tông**. Chưởng môn sư bá ngươi đã ra lệnh — qua Tết, phần lớn nội môn đệ tử **tập huấn bốn năm**. Ngươi cũng đi! Đỡ cho bốn năm sau lên giao lưu làm trò cười, bôi nhọ danh hiệu của ta!"
@@ -235,7 +235,7 @@ Bãi giao dịch: vòng bóng đen **giữa**, VL mép **trái**; TC tới từ 
 - DẪN: "Hôm sau, tỉ thí bắt đầu. Cậu không đi xem — tranh từng khắc củng cố tầng hai."
 
 #### S17-51 · 4.6s · TRUNG KD tán chuyện · MÁY: YÊN
-- Bối cảnh: sân Tạp Vụ Xứ, mấy KD gánh nước đứng tán dóc.
+- Bối cảnh: sân phòng tạp vụ, mấy KD gánh nước đứng tán dóc.
 - KD1: "Trương sư huynh **đoạt giải nhất**! Nhưng nghe nói là vì không có sư huynh áo tím nào dự." — KD2: "Còn **Vương Trác** — tân nhân vương, không ai ngờ khác! Giờ hắn vênh váo lắm, chẳng coi ai ra gì."
 - Hình mờ 0.8s: VT đứng trên đài, **ngẩng mặt** giữa tiếng reo.
 
@@ -250,8 +250,8 @@ Bãi giao dịch: vòng bóng đen **giữa**, VL mép **trái**; TC tới từ 
 #### S17-53 · 2.6s · TRUNG gian kho · MÁY: YÊN
 - Diễn: VL ngồi thiền, **mắt nhắm** (trong mộng) — chuông vang **không nghe thấy** (âm thanh bị bóp nghẹt trong shot này).
 
-#### S17-54 · 2.4s · TOÀN cổng Tạp Vụ Xứ · MÁY: YÊN + VA
-- Diễn: cổng Tạp Vụ Xứ **bị đạp tung** — TON **đùng đùng** xông vào, mặt đỏ tía.
+#### S17-54 · 2.4s · TOÀN cổng phòng tạp vụ · MÁY: YÊN + VA
+- Diễn: cổng phòng tạp vụ **bị đạp tung** — TON **đùng đùng** xông vào, mặt đỏ tía.
 - ÂT: "RẦM!"
 
 #### S17-55 · 3.6s · TRUNG gian kho · MÁY: YÊN

@@ -1,13 +1,13 @@
 # Tập 35 — "Tức Mặc lão nhân" (giữa Chương 76 – Chương 77)
 
 ~4'50" · 58 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật mục "Chương 71–80" trong `VIEC-MAC.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (B59 + B59 thêm) · tóm tắt `truyen/tom-tat-chuong-71-80.md` (chương 76 từ "VL nhướng mày", chương 77).
-Mã: VL4 = vuong-lam-24t-toc-dai · TDN (giọng) · BT = bach-trien · TH28 = truong-ho-28t · LT, DS, LLN, VTS, TS (đứng xem) · HYN · TH (nằm) · PK = **phi kiếm kỳ quái** (xanh lục → lam → đen, có hư ảnh đỏ) · VK = **vỏ kiếm đen** · TX = **tiên xà** (roi rắn que gỗ đen) · NG = **ngọc giản phòng ngự** · NP = **ngọc phù đan bảo** (chín ký hiệu vàng).
+Mã: VL4 = vuong-lam-24t-toc-dai · TDN (giọng) · BT = bach-trien · TH28 = truong-ho-28t · LT, DS, LLN, VTS, TS (đứng xem) · HYN · TH (nằm) · PK = **phi kiếm kỳ quái** (xanh lục → lam → đen, có hư ảnh đỏ) · VK = **vỏ kiếm đen** · TX = **roi rắn** (roi rắn que gỗ đen) · NG = **ngọc giản phòng ngự** · NP = **ngọc phù đan bảo** (chín ký hiệu vàng).
 Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
 ## Mạch (giữ đủ, đúng thứ tự — **trận chiến đầu tiên kể từ khi VL tu tiên**)
 - **Mở (0–12s):** nhắc: Bạch Triển hút huyết, "uống máu ngươi", chú hành Trương Hổ. → tiêu đề.
 - **Dẫn lực gặp phi kiếm (12–75s) — khối đánh:** VL nhướng mày — **dẫn lực thuật tâm tuỳ ý động** hoá bàn tay chụp BT; BT phun **lục quang → tiểu kiếm** chém; dẫn lực **một tách làm hai**: một **chộp Trương Hổ**, một **tóm phi kiếm** — kiếm run, ánh chớp tắt; BT ném **vỏ kiếm đen**, đánh hồng quang — kiếm **biến mất (thuấn di)**, thoát tay, hợp vào vỏ; VL kinh: **lần đầu dẫn lực thuật thất bại**.
-- **Tiên xà (75–130s):** VL vỗ túi — que gỗ đen nối thành **roi rắn** lao như chớp; TDN: "**phi kiếm này có điều lạ!**"; kiếm vào vỏ **một phần năm**, kêu u u — **lục → lam**, vọt ra chém tiên xà; (DẪN: tiên xà là đồ của Tôn Đại Trụ, tế luyện trong bế quan theo TDN); VL điều roi vòng qua kiếm đánh BT; BT không để ý, niệm — kiếm thuấn di trước mặt BT chém xuống; BT phun **huyết châu vàng → tơ vàng** chui vào kiếm; **hư ảnh kiếm đỏ** hiện, nhanh hơn bản thể — **tiên xà đứt đôi**, rơi thành que gỗ.
+- **Roi rắn (75–130s):** VL vỗ túi — que gỗ đen nối thành **roi rắn** lao như chớp; TDN: "**phi kiếm này có điều lạ!**"; kiếm vào vỏ **một phần năm**, kêu u u — **lục → lam**, vọt ra chém roi rắn; (DẪN: roi rắn là đồ của Tôn Đại Trụ, tế luyện trong bế quan theo TDN); VL điều roi vòng qua kiếm đánh BT; BT không để ý, niệm — kiếm thuấn di trước mặt BT chém xuống; BT phun **huyết châu vàng → tơ vàng** chui vào kiếm; **hư ảnh kiếm đỏ** hiện, nhanh hơn bản thể — **roi rắn đứt đôi**, rơi thành que gỗ.
 - **Ngọc giản (130–175s):** BT sát cơ, hồng quang, hai ngón chỉ — kiếm lao tới toả hàn khí; VL ném Trương Hổ ra sau, lùi; hư ảnh đỏ phun từ mũi kiếm như chớp; VL ném **ngọc giản** → **màn sáng lam**; chém — nứt mạng nhện; VL phun linh khí — **lam → xanh**, đục lại, liền, chặn được; ngọc giản **nứt một đường**; BT: "**ngươi không phải tầng 8** — dù ngươi Trúc Cơ cũng đừng hòng thoát"; kiếm vào vỏ **hai phần năm** — **lam → đen**.
 - **Đan bảo (175–250s) — khối lớn:** VL: trận chiến đầu tiên, cùng tu vi mà ở thế dưới, có thể chết; ngọc giản (**của Chu Bằng**) không chống nổi; vỗ túi — **ngọc phù cổ** bay lên toả khí bàng bạc (đồ mạnh nhất túi Tôn — **đan bảo**, một đòn của Kết Đan); phun linh khí, bấm quyết — ký hiệu vàng nổi; BT cắn răng phun **hai kim châu** — kiếm đen điểm vàng, xoáy đen, rít lao tới; **chín ký hiệu** xếp hàng; **ba cái** thành **chữ phẩm** — điện vàng nối thành **lồng**, kiếm như thú bị nhốt; BT: "**đan bảo?**" (DẪN: đan bảo = pháp bảo Kết Đan chế); BT chộp vỏ kiếm lùi; **sáu ký hiệu** lao tới; BT ném **mấy ngọc phù** — nổ tan; "đạo hữu — tại hạ là đệ tử dưới trướng **Tức Mặc lão nhân**…"; ký hiệu một: ngực sụp, hộc máu; hai: thất khiếu, ngực thủng; ba: **thân nổ tan**, túi trữ vật hoá tro; chỉ **vỏ kiếm** nguyên vẹn rơi.
 - **Sau trận (250–290s):** ba ký hiệu còn lại về ngọc phù; kiếm trong lồng dừng dần; thu — **hai cái tan, một cái về**; (DẪN: vốn một đòn, bốn năm chia **một thành chín**); VL mồ hôi trán — **trận ác đấu khó nhất**; dẫn lực nhặt kiếm + vỏ; TDN nghiêm: không ra tay vì nguyên anh tinh hoa có hạn, ngươi phải tự lớn lên, sinh tử chỉ có lợi; VL gật, mân mê bảo vật; TDN: kiếm kỳ lạ, **bảo vật thật là vỏ kiếm**. "Tập sau: Khoai nướng".
@@ -69,11 +69,11 @@ VL4 **trái**, BT **phải** (BT giáng từ trên-phải ở Tập 34). TH28 b�
 ## ĐOẠN C — TIÊN XÀ
 
 #### S35-12 · 3.6s · TRUNG VL4 · MÁY: YÊN — KHỐI (CHẬM 0.6–2.8s)
-- Diễn: VL4 **vỗ túi trữ vật** — bay ra **mấy que gỗ đen**; các que **nối vào nhau** — thành **một con roi rắn** (tiên xà), đầu rắn ngẩng lên.
+- Diễn: VL4 **vỗ túi trữ vật** — bay ra **mấy que gỗ đen**; các que **nối vào nhau** — thành **một con roi rắn** (roi rắn), đầu rắn ngẩng lên.
 - HU: que gỗ ghép nối (chính) · ÂT: "cạch cạch cạch".
 
 #### S35-13 · 2.6s · TOÀN · MÁY: YÊN
-- Diễn: tiên xà **lao vút như tia chớp** về phía BT (trái → phải).
+- Diễn: roi rắn **lao vút như tia chớp** về phía BT (trái → phải).
 
 #### S35-14 · 2.6s · CẬN ngực VL4 · MÁY: YÊN
 - TDN (gấp): "**Vương Lâm — phi kiếm này có điều lạ!**"
@@ -83,15 +83,15 @@ VL4 **trái**, BT **phải** (BT giáng từ trên-phải ở Tập 34). TH28 b�
 - HU: vạch đo một phần năm trên vỏ loé sáng, kiếm chuyển màu (chính).
 
 #### S35-16 · 3.0s · TOÀN · MÁY: YÊN + VA
-- Diễn: kiếm lam **vọt ra khỏi vỏ**, **chém một nhát** vào tiên xà đang lao tới.
+- Diễn: kiếm lam **vọt ra khỏi vỏ**, **chém một nhát** vào roi rắn đang lao tới.
 - ÂT: keng.
 
-#### S35-17 · 5.0s · TRUNG tiên xà · MÁY: YÊN
+#### S35-17 · 5.0s · TRUNG roi rắn · MÁY: YÊN
 - Hình mờ 1.2s: hang bế quan — VL bày que gỗ đen từ túi trữ vật của Tôn, quầng đỏ TDN chỉ dẫn.
-- DẪN: "Tiên xà — là đồ Vương Lâm lấy được từ **Tôn Đại Trụ**. Trong bốn năm bế quan, cậu nghiên cứu nó, theo chỉ dẫn của Tư Đồ Nam mà **tế luyện** thành của mình. Tôn Đại Trụ tu vi không cao — nhưng dù sao cũng là trưởng bối Hằng Nhạc, túi trữ vật có **không ít đồ**."
+- DẪN: "Roi rắn — là đồ Vương Lâm lấy được từ **Tôn Đại Trụ**. Trong bốn năm bế quan, cậu nghiên cứu nó, theo chỉ dẫn của Tư Đồ Nam mà **tế luyện** thành của mình. Tôn Đại Trụ tu vi không cao — nhưng dù sao cũng là trưởng bối Hằng Nhạc, túi trữ vật có **không ít đồ**."
 
 #### S35-18 · 3.0s · TOÀN · MÁY: YÊN
-- Diễn: VL4 **điều tiên xà ngoặt một vòng**, né nhát kiếm, **lao thẳng tới BT**.
+- Diễn: VL4 **điều roi rắn ngoặt một vòng**, né nhát kiếm, **lao thẳng tới BT**.
 
 #### S35-19 · 3.6s · TRUNG BT · MÁY: YÊN
 - Diễn: BT **cười lạnh**, không thèm để ý roi rắn — **một tay chỉ** phi kiếm, miệng lẩm nhẩm.
@@ -104,10 +104,10 @@ VL4 **trái**, BT **phải** (BT giáng từ trên-phải ở Tập 34). TH28 b�
 - HU: tơ vàng (chính).
 
 #### S35-22 · 3.6s · CẬN VL4 · MÁY: YÊN
-- Diễn: VL4 **ngầm nhíu mày**, tay bấm quyết định **thu tiên xà về**…
+- Diễn: VL4 **ngầm nhíu mày**, tay bấm quyết định **thu roi rắn về**…
 
 #### S35-23 · 3.6s · TOÀN · MÁY: YÊN + VA — KHỐI (CHẬM 0.4–2.8s) — ĐIỂM NHẤN
-- Diễn: từ tiểu kiếm **hiện ra một hư ảnh phi kiếm màu đỏ** — **nhanh hơn cả bản thể** — **chém xuống** trong chớp mắt: **tiên xà đứt làm đôi**, tan ra thành từng **que gỗ đen**, rơi lả tả xuống đất.
+- Diễn: từ tiểu kiếm **hiện ra một hư ảnh phi kiếm màu đỏ** — **nhanh hơn cả bản thể** — **chém xuống** trong chớp mắt: **roi rắn đứt làm đôi**, tan ra thành từng **que gỗ đen**, rơi lả tả xuống đất.
 - HU: hư ảnh đỏ (chính) · ÂT: rắc — lộp độp.
 
 ## ĐOẠN D — NGỌC GIẢN
@@ -247,8 +247,8 @@ VL4 **trái**, BT **phải** (BT giáng từ trên-phải ở Tập 34). TH28 b�
 
 ---
 **Tổng ≈ 218 s hình + khoảng thở giọng → ~4'50"** (58 shot). Máy chuyển động: S35-58 (đẩy kết) → **57/58 shot máy yên**.
-**Khối đặc sắc:** S35-04…11 (**dẫn lực tách đôi — tóm phi kiếm — vỏ kiếm — thuấn di thoát: dẫn lực lần đầu thất bại**), S35-12…23 (**tiên xà que gỗ — kiếm vào vỏ 1/5 đổi lam — huyết châu tơ vàng — hư ảnh đỏ chém đứt roi**), S35-26…32 (**màn sáng ngọc giản nứt mạng nhện — phun linh khí vá — kiếm 2/5 thành đen**), S35-34…41 (**ngọc phù đan bảo — chín ký hiệu vàng — lồng điện chữ phẩm nhốt kiếm**), S35-45…50 (**sáu ký hiệu — ngọc phù đối phương nổ — "đệ tử Tức Mặc lão nhân" — ba ấn: sụp, thủng, tan tro**), S35-53/54 (một đòn chia thành chín), S35-57/58 (TDN: tự lớn lên; **vỏ kiếm mới là bảo vật**).
+**Khối đặc sắc:** S35-04…11 (**dẫn lực tách đôi — tóm phi kiếm — vỏ kiếm — thuấn di thoát: dẫn lực lần đầu thất bại**), S35-12…23 (**roi rắn que gỗ — kiếm vào vỏ 1/5 đổi lam — huyết châu tơ vàng — hư ảnh đỏ chém đứt roi**), S35-26…32 (**màn sáng ngọc giản nứt mạng nhện — phun linh khí vá — kiếm 2/5 thành đen**), S35-34…41 (**ngọc phù đan bảo — chín ký hiệu vàng — lồng điện chữ phẩm nhốt kiếm**), S35-45…50 (**sáu ký hiệu — ngọc phù đối phương nổ — "đệ tử Tức Mặc lão nhân" — ba ấn: sụp, thủng, tan tro**), S35-53/54 (một đòn chia thành chín), S35-57/58 (TDN: tự lớn lên; **vỏ kiếm mới là bảo vật**).
 **Nhân vật cần:** VL4, TDN, BT, TH28 (ngất), người tiêu cục + hắc y (đứng xa). **Bối cảnh:** B59 đêm mây đen. **Đạo cụ:** **PK tiểu kiếm đổi màu lục/lam/đen + hư ảnh đỏ**, **VK vỏ kiếm đen (vạch 1/5, 2/5)**, **TX que gỗ đen nối roi rắn**, **NG ngọc giản → màn sáng lam/xanh**, **NP ngọc phù cổ + chín ký hiệu vàng**, ngọc phù của BT (nổ), huyết châu/ kim châu. **Hiệu ứng mới:** dẫn lực tách đôi, **thuấn di** (tan điểm sáng – hiện chỗ khác), kiếm vào vỏ theo vạch + đổi màu, tơ vàng chui vào kiếm, hư ảnh kiếm đỏ, màn sáng nứt/ vá, **lồng điện vàng tam giác**, ký hiệu vàng in lên người, thân nổ thành tro.
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
-- Viết theo tóm tắt nửa sau chương 76 và chương 77 (`truyen/tom-tat-chuong-71-80.md`, tóm từ chữ gốc): đủ theo thứ tự — VL nhướng mày, dẫn lực chụp; lục quang thành tiểu kiếm chém; dẫn lực tách đôi (chộp Trương Hổ, tóm kiếm); kiếm run; vỏ kiếm đen + hồng quang; kiếm thuấn di thoát vào vỏ; dẫn lực lần đầu thất bại; tiên xà; TDN cảnh báo; kiếm vào vỏ 1/5 lục→lam, chém roi; nguồn gốc tiên xà (Tôn, tế luyện theo TDN); roi vòng qua kiếm; BT chỉ kiếm thuấn di; huyết châu → tơ vàng; hư ảnh đỏ chém đứt roi; BT sát cơ, kiếm lao; ném Trương Hổ ra sau, lùi; hư ảnh phun từ mũi kiếm; ngọc giản → màn sáng lam, nứt, phun linh khí lam→xanh, liền, ngọc giản nứt; "ngươi không phải tầng 8…"; kiếm vào vỏ 2/5 lam→đen; trận đầu tiên, thế dưới, ngọc giản của Chu Bằng không chống nổi; ngọc phù cổ — đan bảo một đòn Kết Đan (của Tôn, tế luyện theo TDN); ký hiệu vàng; BT phun hai kim châu, kiếm đen điểm vàng xoáy đen; chín ký hiệu; ba cái thành chữ phẩm lồng điện; "đan bảo?"; chộp vỏ lùi; sáu ký hiệu; ngọc phù của BT nổ; "đệ tử Tức Mặc lão nhân…"; ba ấn (sụp/ thất khiếu thủng/ tan tro cùng túi), vỏ kiếm nguyên vẹn; ba ký hiệu về; kiếm dừng; hai tan một về; chia một thành chín; trận gian nan nhất; dẫn lực nhặt kiếm + vỏ; lời TDN (nguyên anh tinh hoa có hạn, tự lớn lên, sinh tử có lợi); VL gật, mân mê; kiếm kỳ lạ, vỏ mới là bảo vật.
+- Viết theo tóm tắt nửa sau chương 76 và chương 77 (`truyen/tom-tat-chuong-71-80.md`, tóm từ chữ gốc): đủ theo thứ tự — VL nhướng mày, dẫn lực chụp; lục quang thành tiểu kiếm chém; dẫn lực tách đôi (chộp Trương Hổ, tóm kiếm); kiếm run; vỏ kiếm đen + hồng quang; kiếm thuấn di thoát vào vỏ; dẫn lực lần đầu thất bại; roi rắn; TDN cảnh báo; kiếm vào vỏ 1/5 lục→lam, chém roi; nguồn gốc roi rắn (Tôn, tế luyện theo TDN); roi vòng qua kiếm; BT chỉ kiếm thuấn di; huyết châu → tơ vàng; hư ảnh đỏ chém đứt roi; BT sát cơ, kiếm lao; ném Trương Hổ ra sau, lùi; hư ảnh phun từ mũi kiếm; ngọc giản → màn sáng lam, nứt, phun linh khí lam→xanh, liền, ngọc giản nứt; "ngươi không phải tầng 8…"; kiếm vào vỏ 2/5 lam→đen; trận đầu tiên, thế dưới, ngọc giản của Chu Bằng không chống nổi; ngọc phù cổ — đan bảo một đòn Kết Đan (của Tôn, tế luyện theo TDN); ký hiệu vàng; BT phun hai kim châu, kiếm đen điểm vàng xoáy đen; chín ký hiệu; ba cái thành chữ phẩm lồng điện; "đan bảo?"; chộp vỏ lùi; sáu ký hiệu; ngọc phù của BT nổ; "đệ tử Tức Mặc lão nhân…"; ba ấn (sụp/ thất khiếu thủng/ tan tro cùng túi), vỏ kiếm nguyên vẹn; ba ký hiệu về; kiếm dừng; hai tan một về; chia một thành chín; trận gian nan nhất; dẫn lực nhặt kiếm + vỏ; lời TDN (nguyên anh tinh hoa có hạn, tự lớn lên, sinh tử có lợi); VL gật, mân mê; kiếm kỳ lạ, vỏ mới là bảo vật.

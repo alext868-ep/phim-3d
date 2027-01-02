@@ -5,26 +5,26 @@ Mã: VL = vuong-lam-15t-ao-xam · TH = truong-ho · LUU = hoang-thu-lang (Lưu s
 Ký hiệu engine: `CHẬM` = quay chậm đoạn · `VA` = khung va chạm (chớp + rung + tiếng) · `CHÚ THÍCH` = tên nhân vật hiện góc màn hình lần đầu.
 
 ## Mạch (người chưa đọc truyện phải hiểu)
-- **Mở (0–20s):** "Tập trước" 3 shot nhắc: VL thành ký danh nhờ "tự sát", hạt châu chữa lành, Trương Hổ cảnh báo "Hoàng Thử Lang". → tiêu đề.
-- **Đêm đầu (20–50s):** Trương Hổ giải thích: Hoàng Thử Lang là ai; **chum to bằng cả cái phòng**; "bốn năm ngày được một bữa là may". VL nén giận, nhớ cha mẹ.
-- **Ngày gánh nước đầu tiên (50–110s):** rạng sáng Tạp Vụ Xứ; Lưu thổ nạp — **hai luồng khí trắng cuộn như rồng** (khối tiên pháp nhỏ, VL lần đầu thấy tu luyện thật); mười chum khổng lồ; Đông Môn → mạch suối; gánh nặng, tới hoàng hôn mới đầy một chum; **bí mật: thả hạt châu vào thùng nước** (khối kỳ ảo) → hết mỏi; giả vờ mệt.
+- **Mở (0–20s):** "Tập trước" 3 shot nhắc: VL thành ký danh nhờ "tự sát", hạt châu chữa lành, Trương Hổ cảnh báo "con chồn". → tiêu đề.
+- **Đêm đầu (20–50s):** Trương Hổ giải thích: con chồn là ai; **chum to bằng cả cái phòng**; "bốn năm ngày được một bữa là may". VL nén giận, nhớ cha mẹ.
+- **Ngày gánh nước đầu tiên (50–110s):** rạng sáng phòng tạp vụ; Lưu thổ nạp — **hai luồng khí trắng cuộn như rồng** (khối tiên pháp nhỏ, VL lần đầu thấy tu luyện thật); mười chum khổng lồ; Đông Môn → mạch suối; gánh nặng, tới hoàng hôn mới đầy một chum; **bí mật: thả hạt châu vào thùng nước** (khối kỳ ảo) → hết mỏi; giả vờ mệt.
 - **Một tháng (110–160s):** nhịp ghép nhanh: Trương Hổ chặt củi; luật ký danh 10 năm, nội môn, đồng tử (DẪN + hình); VL khoẻ dần 6 ngày → 3 ngày; dậy trước mặt trời để không ai nghi; ký danh chế giễu — VL **ghi nhớ từng bộ mặt**.
 - **Nghiên cứu hạt châu (160–205s):** thử nước suối / sương / mồ hôi / máu; sương sớm tốt nhất; khoét hồ lô dại, **chôn ở chỗ hẻo lánh**; lạ: **sương trên châu biến mất chín phần** — như bị châu uống.
 - **Tiên phù (205–260s):** xin về mừng thọ cha; Chính Viện, thanh niên áo trắng kiêu; **vườn thuốc của Tôn trưởng lão** (bước qua cửa — hương thuốc ập tới); giọng già quát "vướng tục thì đừng mong vào tiên môn" — VL cãi; **tờ giấy vàng bay qua cửa sổ**; xuống núi ngay trong đêm.
 - **Móc kết (260–272s):** trong vườn, lão nhân phát hiện mấy cây **lam tuyến thảo gần cửa héo khô** — ngay chỗ VL vừa đứng. "Tập sau: Dị biến".
 
 ## Ánh sáng
-đêm phòng ký danh: đèn dầu (ấm nhỏ) → rạng sáng xám hồng ở Tạp Vụ Xứ, mặt trời mọc ngay sau Lưu (ngược sáng — khí trắng phát sáng viền cam) → suối buổi sáng xanh trong, nắng xuyên lá → hoàng hôn đỏ trên đường núi → montage một tháng: đổi giờ liên tục → chỗ giấu hồ lô: sáng sớm sương mù → Chính Viện chiều vàng, vườn thuốc xanh ngọc (ánh sáng "lọc" như có màn linh khí) → đêm sao xuống núi.
+đêm phòng ký danh: đèn dầu (ấm nhỏ) → rạng sáng xám hồng ở phòng tạp vụ, mặt trời mọc ngay sau Lưu (ngược sáng — khí trắng phát sáng viền cam) → suối buổi sáng xanh trong, nắng xuyên lá → hoàng hôn đỏ trên đường núi → montage một tháng: đổi giờ liên tục → chỗ giấu hồ lô: sáng sớm sương mù → Chính Viện chiều vàng, vườn thuốc xanh ngọc (ánh sáng "lọc" như có màn linh khí) → đêm sao xuống núi.
 
 ## Trục
-Tạp Vụ Xứ → Đông Môn → suối: đi **trái → phải** (ra ngoài), gánh nước về: **phải → trái**. Chính Viện (nơi quyền lực, "trên") luôn ở **phải-trên**. Xuống núi về nhà: **phải → trái**.
+phòng tạp vụ → Đông Môn → suối: đi **trái → phải** (ra ngoài), gánh nước về: **phải → trái**. Chính Viện (nơi quyền lực, "trên") luôn ở **phải-trên**. Xuống núi về nhà: **phải → trái**.
 
 ---
 
 ## ĐOẠN A — NHẮC TẬP TRƯỚC + TIÊU ĐỀ
 
 #### S07-01 · 3.0s · TOÀN · MÁY: YÊN
-- Bối cảnh: hình lấy lại Tập 6 S06-45 (Tạp Vụ Xứ, LUU ném áo xám). Chữ góc: "**Tập trước**".
+- Bối cảnh: hình lấy lại Tập 6 S06-45 (phòng tạp vụ, LUU ném áo xám). Chữ góc: "**Tập trước**".
 - DẪN: "Bị loại khỏi khảo hạch, Vương Lâm nhảy vực… được phá lệ nhận làm ký danh đệ tử — kẻ mà cả phái gọi là 'nhờ tự sát mới vào được'."
 
 #### S07-02 · 2.6s · ĐT · MÁY: YÊN
@@ -33,7 +33,7 @@ Tạp Vụ Xứ → Đông Môn → suối: đi **trái → phải** (ra ngoài)
 
 #### S07-03 · 2.8s · TRUNG · MÁY: YÊN
 - Hình Tập 6 S06-56: TH thì thầm trong phòng tối.
-- TH (vọng): "…'Hoàng Thử Lang' ở Tạp Vụ Xứ chẳng coi bọn ký danh là người!"
+- TH (vọng): "…'con chồn' ở phòng tạp vụ chẳng coi bọn ký danh là người!"
 
 #### S07-04 · 2.6s · đen → chữ
 - **TIÊN NGHỊCH** — "Tập 7: Tiên phù". ÂT: trống + dế đêm vào trước hình.
@@ -44,7 +44,7 @@ Tạp Vụ Xứ → Đông Môn → suối: đi **trái → phải** (ra ngoài)
 - Bối cảnh/giờ: B29 phòng ký danh, đêm, đèn dầu trên bàn (nguồn duy nhất, giữa khung).
 - Dàn cảnh: VL ngồi mép giường TRÁI (30%) cầm củ khoai; TH ngồi giường PHẢI (70%) nhai dở.
 - Diễn: VL nhíu mày hỏi; TH **nghiến răng**, gõ nắm đấm xuống đầu gối.
-- VL: "Hoàng Thử Lang?" — TH: "Cái gã coi việc ký danh đấy! Hắn cũng là ký danh thôi, nhưng được học tiên pháp rồi — **mặc áo vàng**, mặt như chó sói con. Bọn tôi sau lưng đều gọi thế."
+- VL: "con chồn?" — TH: "Cái gã coi việc ký danh đấy! Hắn cũng là ký danh thôi, nhưng được học tiên pháp rồi — **mặc áo vàng**, mặt như chó sói con. Bọn tôi sau lưng đều gọi thế."
 
 #### S07-06 · 3.0s · CẬN VL · MÁY: YÊN
 - VL: "Hôm nay gặp rồi. Hắn bảo từ mai mỗi ngày gánh đầy mười chum, không thì khỏi ăn."
@@ -70,13 +70,13 @@ Tạp Vụ Xứ → Đông Môn → suối: đi **trái → phải** (ra ngoài)
 
 ## ĐOẠN C — NGÀY GÁNH NƯỚC ĐẦU TIÊN
 
-#### S07-11 · 3.0s · TOÀN Tạp Vụ Xứ rạng sáng · MÁY: YÊN
-- Bối cảnh/giờ: B26 ngoài sân, trời xám hồng, chưa có mặt trời; chữ góc "**Hằng Nhạc Phái — Tạp Vụ Xứ**".
+#### S07-11 · 3.0s · TOÀN phòng tạp vụ rạng sáng · MÁY: YÊN
+- Bối cảnh/giờ: B26 ngoài sân, trời xám hồng, chưa có mặt trời; chữ góc "**Hằng Nhạc Phái — phòng tạp vụ**".
 - Dàn cảnh: VL **đi từ trái vào** (áo xám), đứng chờ trước cửa (40%, 85%); TH vẫn ngủ (không có trong shot).
 - ÂT: gà gáy xa, gió sớm.
 
 #### S07-12 · 3.4s · TRUNG cửa · MÁY: YÊN
-- Diễn: cửa kẹt mở — LUU bước ra, **liếc xéo** VL từ đầu tới chân, giọng âm dương quái khí. CHÚ THÍCH: "**Lưu sư huynh — 'Hoàng Thử Lang'**".
+- Diễn: cửa kẹt mở — LUU bước ra, **liếc xéo** VL từ đầu tới chân, giọng âm dương quái khí. CHÚ THÍCH: "**Lưu sư huynh — 'con chồn'**".
 - LUU: "Cũng biết đúng giờ đấy. Vào lấy thùng. Ra **Đông Môn**, trong núi có mạch suối — gánh ở đó."
 
 #### S07-13 · 5.6s · TOÀN ngược sáng · MÁY: YÊN — khối tiên pháp nhỏ
@@ -150,7 +150,7 @@ Tạp Vụ Xứ → Đông Môn → suối: đi **trái → phải** (ra ngoài)
 ## ĐOẠN D — MỘT THÁNG
 
 #### S07-27 · 2.6s · chữ trên hình · MÁY: YÊN
-- Hình: cây trước Tạp Vụ Xứ, lá đổi màu nhanh (tua). Chữ góc "**Một tháng sau**".
+- Hình: cây trước phòng tạp vụ, lá đổi màu nhanh (tua). Chữ góc "**Một tháng sau**".
 
 #### S07-28 · 4.4s · TOÀN rừng · MÁY: YÊN
 - Bối cảnh: rừng sau núi, sáng.
@@ -213,7 +213,7 @@ Tạp Vụ Xứ → Đông Môn → suối: đi **trái → phải** (ra ngoài)
 
 ## ĐOẠN F — TIÊN PHÙ
 
-#### S07-40 · 4.4s · TRUNG Tạp Vụ Xứ hoàng hôn · MÁY: YÊN
+#### S07-40 · 4.4s · TRUNG phòng tạp vụ hoàng hôn · MÁY: YÊN
 - Dàn cảnh: LUU ngồi xếp bằng tu (62%); VL đứng (30%) vừa đổ xong chum cuối (hậu cảnh chum tràn).
 - VL: "Lưu sư huynh, đệ phải về nhà một chuyến, mai không tới." — LUU (mắt trợn ngược, không mở hẳn): "Ừm."
 - DẪN: "Ký danh mỗi năm được về thăm nhà ba lần. Sắp tới ngày mừng thọ cha cậu."

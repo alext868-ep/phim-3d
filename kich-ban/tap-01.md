@@ -25,7 +25,7 @@ VL = vuong-lam-15t · CHA · ME · CT = chu-tu · BC = bac-ca · VT = vuong-trac
 | S03B | 1.6 | TOÀN POV · đẩy 8% | B02 | đường mòn vào khe núi, một cánh chim bay vào | |
 | S04A | 1.4 | TOÀN sân · YÊN | B03 chạng vạng | CHA đục gỗ ở bàn bào (25%); VL vào từ cổng PHẢI ôm sách, **đi thật** | gõ đục "cốc" ×2 |
 | S04B | 4.6 | TRUNG CHA · YÊN | B03 | CHA đứng sau bàn bào, thổi bụi tượng → gõ **tẩu tre dài** vào mép bàn → chỉ cán tẩu về VL; vai VL tiền cảnh gật | CHA: "Thiết Trụ, sang năm thi huyện, con phải đỗ cho cha." |
-| S05A | 4.2 | TRUNG bàn ăn · YÊN | B03 tối đèn dầu | CHA (đầu trái), ME, VL **ngồi ghế thật**; **ghế trống + bát úp đầu phải** (chờ CT); ME gắp thịt vào bát VL, liếc ghế trống | ME: "Ăn đi con. Chú Tư sắp tới rồi." · bát đũa, dế |
+| S05A | 4.2 | TRUNG bàn ăn · YÊN | B03 tối đèn dầu | CHA (đầu trái), ME, VL **ngồi ghế thật**; **ghế trống + bát úp đầu phải** (chờ CT); ME gắp thịt vào bát VL, liếc ghế trống | ME: "Ăn đi con. Tứ thúc sắp tới rồi." · bát đũa, dế |
 | S05B | 1.2 | CẬN VL · YÊN | B03 | VL cười với mẹ (nhìn trái) → nghe vó ngựa → quay đầu phải | vó ngựa xa (đi trước hình) |
 | S06 | 3.4 | TOÀN cổng · YÊN + rung 0.15s | B05 tối tím | xe ngựa vào từ PHẢI, khựng; CT nhún → **nhảy xuống** → tiếp đất nén → vẫy vào nhà | CT: "Nhị ca! Em tới rồi đây!" · ngựa hí |
 | S07A | 2.6 | TCN VL+CT · YÊN | B03 | CT vào từ phải, **xoa đầu** VL 3 lần, tay kia đưa 2 cuốn sách; VL nheo mắt cười, đưa 2 tay nhận | CT: "Thiết Trụ, quà của cháu đây." |
@@ -36,7 +36,7 @@ VL = vuong-lam-15t · CHA · ME · CT = chu-tu · BC = bac-ca · VT = vuong-trac
 | S10A | 2.2 | CẬN VL · YÊN | B03 | VL nghiêng đầu 4° ngây thơ, mắt to | VL: "Tiên nhân là gì ạ?" |
 | S10B | 3.5 | TOÀN tưởng tượng · ngẩng theo | biển mây vàng kim | bóng tiên nhân bay trái-dưới → phải-trên, viền khung sáng mờ | CT (ngoài khung): "Là người bay lượn trên trời, thần thông quảng đại." |
 | S10C | 1.0 | ĐT mắt VL · YÊN | — | vệt sáng nhỏ lướt trong con ngươi, đồng tử nở | âm vang huyền ảo |
-| S11 | 4.2 | TRUNG ngang thấp · YÊN | B03 khoảng sân | VL **quỳ thật** (34%) quay phải; CT đứng (78%) đưa tay định đỡ rồi khựng; tay áo CHA mép trái; VL **dập đầu** | CHA (ngoài khung): "Thiết Trụ, đời này không được quên ơn chú Tư!" · trán chạm đất "cộp" |
+| S11 | 4.2 | TRUNG ngang thấp · YÊN | B03 khoảng sân | VL **quỳ thật** (34%) quay phải; CT đứng (78%) đưa tay định đỡ rồi khựng; tay áo CHA mép trái; VL **dập đầu** | CHA (ngoài khung): "Thiết Trụ, đời này không được quên ơn tứ thúc!" · trán chạm đất "cộp" |
 | S12 | 3.6 | TCN ngang gối · YÊN | B04 đêm | VL **nằm nghiêng** nhìn cửa sổ giấy; bóng CHA + CT in giấy cụng chén, CT ngửa đầu cười | NGHĨ VL: "Thế giới bên ngoài… mình sắp được thấy rồi." · dế, cười xa |
 | S13A | 2.6 | TOÀN cổng sáng · YÊN | B05 sáng | 8–10 DL đi từ PHẢI vào cổng xách gà/trứng/rượu; ME cúi chào nhận quà | DL: "Nhà họ Vương có phúc rồi!" |
 | S13B | 2.4 | TRUNG 2 DL · YÊN | B05 vùng râm | người gầy ghé tai người béo, cả hai liếc trái | DL: "Hừ, gặp may thôi." |
@@ -78,11 +78,11 @@ Nguồn tình tiết: `00-tom-tat-chuong.md` mục Chương 1 (các ý bị lư�
 | S03c (S03b) | 6 | VL ôm sách đi về, ngoái nhìn lối vào núi | DẪN: con đường mòn nhìn suốt mười lăm năm |
 | S04c/d (S04b) | 6+5 | VL đáp cha; mẹ gọi vào ăn | VL: "Sách thầy đồ cho, con học gần thuộc hết rồi." — MẸ: "…hôm nay có thịt đấy." |
 | S05c (S05b) | 4.5 | cha đứng dậy nghe vó ngựa | CHA: "Chắc lão Tứ tới rồi. Bà nó, thêm đôi đũa!" |
-| S07c (S07b) | 6.5 | cha rót rượu mời chú Tư | CHA: "…uống chén rượu cho ấm bụng." — CT: "…có chuyện lớn." |
-| S08c (S08b) | 8 | chú Tư giải thích Hằng Nhạc Phái, 3 suất tiến cử | CT: "Hằng Nhạc Phái là môn phái tiên nhân trên núi cao…" |
+| S07c (S07b) | 6.5 | cha rót rượu mời tứ thúc | CHA: "…uống chén rượu cho ấm bụng." — CT: "…có chuyện lớn." |
+| S08c (S08b) | 8 | tứ thúc giải thích Hằng Nhạc Phái, 3 suất tiến cử | CT: "Hằng Nhạc Phái là môn phái tiên nhân trên núi cao…" |
 | S10d (S10c) | 7.5 | mẹ hỏi tiên nhân có thật | MẸ/CT: người áo trắng đạp kiếm bay qua núi |
-| S10e (S10d) | 7 | **cha mẹ định quỳ lạy, chú Tư đỡ dậy** (truyện) | CT: "Thiết Trụ cũng là cháu ruột của em mà!" |
-| S12b/c (S12) | 8+5.5 | **cha và chú Tư uống rượu đêm** | CT: trả món nợ năm cha bị đuổi khỏi đại trạch — CHA: "Cạn chén này!" |
+| S10e (S10d) | 7 | **cha mẹ định quỳ lạy, tứ thúc đỡ dậy** (truyện) | CT: "Thiết Trụ cũng là cháu ruột của em mà!" |
+| S12b/c (S12) | 8+5.5 | **cha và tứ thúc uống rượu đêm** | CT: trả món nợ năm cha bị đuổi khỏi đại trạch — CHA: "Cạn chén này!" |
 | S13c (S13b) | 6.5 | **dân mười dặm tám xã** kéo tới | DẪN |
 | S13d (S13c) | 6 | **cha mẹ đáp lễ** | CHA: "Có chút quà mọn…" |
 | S13e/f (S13d) | 7+5.5 | **thầy đồ tới nhận là thầy của VL**; mẹ trêu con | THẦY ĐỒ / MẸ |
@@ -90,11 +90,11 @@ Nguồn tình tiết: `00-tom-tat-chuong.md` mục Chương 1 (các ý bị lư�
 | S19d (S19c) | 8.5 | **cha nâng chén trước toàn tiệc** (tự xưng Vương Thiên Thuỷ) | CHA |
 | S21c (S21a) | 6.5 | **đêm trước khi đi**: mẹ thức soạn tay nải | DẪN |
 | S22d (S22c) | 7.5 | VL quỳ lạy cha mẹ trước cổng | VL: "…đợi con về." |
-| S24d/e (S24b) | 9+6.5 | **trên xe ngựa với chú Tư** | CT: "Thiết Trụ, sợ không?…" — DẪN |
+| S24d/e (S24b) | 9+6.5 | **trên xe ngựa với tứ thúc** | CT: "Thiết Trụ, sợ không?…" — DẪN |
 | S17b (S17) | 5.5 | cận CHA lặng người nghe Bác Cả khoe con (phản ứng) | — |
 | S20c (S20b) | 6.5 | VL một mình dưới chiếc đèn lồng cuối cùng | VL (nghĩ): "Số của ta… không phải do ngươi định." |
 Nhân vật thêm: thầy đồ (`thay-do`, mượn mẫu `ngu-thuc` đổi màu áo).
 
 ## RÀ SOÁT (dễ hiểu + hành động) — 01/01/2027
-- Chú thích tên/quan hệ góc trên lần đầu xuất hiện: Vương Lâm (Thiết Trụ) 15t, cha Vương Thiên Thuỷ, mẹ, Chú Tư, thầy đồ, Tam tổ phụ, Bác Cả Vương Thiên Sơn, Vương Trác.
+- Chú thích tên/quan hệ góc trên lần đầu xuất hiện: Vương Lâm (Thiết Trụ) 15t, cha Vương Thiên Thuỷ, mẹ, Tứ thúc, thầy đồ, Tam tổ phụ, Bác Cả Vương Thiên Sơn, Vương Trác.
 - Móc câu tiên nhân ngự kiếm thành khối 3 góc: S01b → S01b2 cận chân trên phi kiếm quay chậm + vệt tàn ảnh → S01b3 vệt sáng xé mây, mây nổ tung (khung va chạm + tiếng nổ).

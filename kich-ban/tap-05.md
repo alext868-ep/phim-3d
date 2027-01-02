@@ -66,7 +66,7 @@ Tập gần như **một mình VL** → diễn bằng cơ thể + lời nghĩ; d
 
 #### S05-10 · 4.6s · TCN CHA · MÁY: nảy theo xe
 - Diễn: CHA gõ nhẹ tẩu lên đầu gối, nói chậm, giọng ấm; không nhìn con (ngại).
-- Thoại: CHA: "Thiết Trụ… có gì đâu. Ngày cha bị đuổi khỏi nhà, cha còn buồn hơn con bây giờ — rồi cũng qua đấy thôi. Nghe cha, về nhà đọc sách cho tốt, sang năm thi lấy cái kết quả. Chán sách thì theo chú Tư đi đâu đó cho khuây."
+- Thoại: CHA: "Thiết Trụ… có gì đâu. Ngày cha bị đuổi khỏi nhà, cha còn buồn hơn con bây giờ — rồi cũng qua đấy thôi. Nghe cha, về nhà đọc sách cho tốt, sang năm thi lấy cái kết quả. Chán sách thì theo tứ thúc đi đâu đó cho khuây."
 
 #### S05-11 · 3.8s · TCN ME · MÁY: nảy theo xe
 - Diễn: ME vuốt tóc con, nước mắt chảy, cố nói tiếp.
@@ -265,7 +265,7 @@ Tập gần như **một mình VL** → diễn bằng cơ thể + lời nghĩ; d
 ## BẢN DÀI 5–6 PHÚT — shot bổ sung (bộ sinh `thu-3d/shot/tap-05/_them.py`)
 | Shot (sau) | s | Nội dung |
 |---|---|---|
-| S10b (S10) | 6.5 | trên xe, CHA: "Không thì theo chú Tư ra ngoài cho khuây khoả" (truyện) |
+| S10b (S10) | 6.5 | trên xe, CHA: "Không thì theo tứ thúc ra ngoài cho khuây khoả" (truyện) |
 | S17b (S17) | 8.5 | ĐT lá thư — VL (nghĩ) đọc nội dung thư để lại |
 | S19b (S19) | 6.5 | VL ngoái nhìn nhà lần cuối: "Cha… mẹ… đợi con." |
 | S21b/c (S21) | 7+6 | **đêm trong rừng** ngồi dựa gốc cây tới sáng; sáng đếm lương khô |

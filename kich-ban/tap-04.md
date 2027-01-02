@@ -8,8 +8,8 @@ Mã: VL · CHA · ME · CT · BC (Vương Thiên Sơn) · VT · VH · TSH · C3 
 - **Rời Hằng Nhạc (12–40s):** TSH chúc VT; VT khoe; VH vặc; VT: "Thiết Trụ, thấy chưa"; VL chỉ xin về; VT: "đồ nhà quê… làm thợ mộc như cha mày".
 - **Tiệc (40–75s):** cả họ tâng bốc Cha, Mẹ (bà mai ngỏ gả con gái); Bác Cả cười ngoài mặt, nghĩ thầm "chờ xem".
 - **Tiên nhân về (75–100s):** trường hồng đáp giữa sân → im phắc; TSH "đại đạo vô tình… ba ngày sau ta đến đón"; VT: "mười năm nữa đứng đầu"; BC "Vương gia có tiên nhân rồi!"; VT mỉa VH; Cha nhìn con — linh cảm xấu; Mẹ: "Thiết Trụ… con sao rồi?"
-- **Sụp đổ (100–150s):** VT vạch trần; Cha sụp ghế; VL **quỳ dập đầu** "kiếp sau báo ơn"; Mẹ, Cha ôm con "đừng làm chuyện dại"; **họ hàng trở mặt** (dạt sang phải), đòi lại quà; BC mỉa; **Cha nổ tung** (vạch tội cướp gia sản), **vớ ghế**; Chú Tư cản + doạ "một mồi lửa"; Tam tổ thúc bênh họ hàng.
-- **Lời thề (150–178s):** VT: "phế vật tiên nhân loại ra"; **VL ngẩng đầu — "Vương Trác, nghe cho rõ…"** (cao trào); Chú Tư doạ phế VT, BC kéo con sau lưng; Cha kéo Chú Tư đi.
+- **Sụp đổ (100–150s):** VT vạch trần; Cha sụp ghế; VL **quỳ dập đầu** "kiếp sau báo ơn"; Mẹ, Cha ôm con "đừng làm chuyện dại"; **họ hàng trở mặt** (dạt sang phải), đòi lại quà; BC mỉa; **Cha nổ tung** (vạch tội cướp gia sản), **vớ ghế**; Tứ thúc cản + doạ "một mồi lửa"; Tam tổ thúc bênh họ hàng.
+- **Lời thề (150–178s):** VT: "phế vật tiên nhân loại ra"; **VL ngẩng đầu — "Vương Trác, nghe cho rõ…"** (cao trào); Tứ thúc doạ phế VT, BC kéo con sau lưng; Cha kéo Tứ thúc đi.
 - **Kết (178–185s):** cả nhà rời đại trạch qua cổng (đi sang TRÁI), tiếng cười chế giễu vọng theo; nhá: đêm trăng, một lá thư trên bàn — "Tập sau: Hạt châu đá".
 
 ## Ánh sáng
@@ -146,7 +146,7 @@ Nhà VL bên **TRÁI** (bàn trái), phe BC bên **PHẢI**. Sau khi lộ tin, *
 ## ĐOẠN E — SỤP ĐỔ
 
 #### S04-26 · 3.8s · TRUNG thấp VT · MÁY: YÊN
-- Thoại: VT (to cho cả sân): "Thằng này tao nói từ lâu rồi — không có cái số. Giờ thì hay, đi cho mất mặt. Tao vòng đầu đã được nhận nên không thấy, nhưng nghe nói ba vòng trượt cả ba! Hổ Tử nhà chú Tư đi còn hơn nó."
+- Thoại: VT (to cho cả sân): "Thằng này tao nói từ lâu rồi — không có cái số. Giờ thì hay, đi cho mất mặt. Tao vòng đầu đã được nhận nên không thấy, nhưng nghe nói ba vòng trượt cả ba! Hổ Tử nhà tứ thúc đi còn hơn nó."
 - Diễn: VT vừa nói vừa chỉ cằm về VL; cả sân xì xào.
 
 #### S04-27 · 2.4s · TCN CT · MÁY: YÊN
@@ -236,7 +236,7 @@ Nhà VL bên **TRÁI** (bàn trái), phe BC bên **PHẢI**. Sau khi lộ tin, *
 ## ĐOẠN F — LỜI THỀ
 
 #### S04-47 · 3.6s · TRUNG VT · MÁY: YÊN
-- Thoại: VT (cười to, khinh): "Thiết Trụ, tao thấy chú Tư nói phải đấy — mày cứ theo chú ra giang hồ đi! Tới đó bảo người ta mày là **phế vật bị tiên nhân loại ra** — biết đâu người ta nhận ngay!"
+- Thoại: VT (cười to, khinh): "Thiết Trụ, tao thấy tứ thúc nói phải đấy — mày cứ theo chú ra giang hồ đi! Tới đó bảo người ta mày là **phế vật bị tiên nhân loại ra** — biết đâu người ta nhận ngay!"
 - Diễn: VH (sau lưng VT, 80%) định mở miệng "Anh Thiết Trụ…" → C3 **trừng mắt**, VH im, thở dài.
 
 #### S04-48 · 3.0s · TOÀN sau lưng VL · MÁY: YÊN
@@ -289,4 +289,4 @@ Máy chuyển động: S04-02 (bay), S04-10 (hạ lộ cảnh), S04-50 (điểm 
 Mac đang render bản cũ nên chỉ sửa 7 shot, không thêm/bớt shot:
 - Chú thích: S01 "Chú Sáu — họ hàng nhà Vương", S11 "Ngũ thúc · Chú Ba (cha Vương Hạo) · Bác Cả", S46 "Tam tổ phụ".
 - S16 trường hồng đáp sân: vệt tốc độ + khung va chạm; S17 bụi cuộn, lá bay quanh kiếm quang.
-- S43 cha vác ghế "Tao liều với mày!": khung va chạm + rung; S44 Chú Tư lao tới chộp ghế: quay chậm + va chạm.
+- S43 cha vác ghế "Tao liều với mày!": khung va chạm + rung; S44 Tứ thúc lao tới chộp ghế: quay chậm + va chạm.

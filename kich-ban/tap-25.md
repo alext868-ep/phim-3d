@@ -8,12 +8,12 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 - **Mở (0–12s):** nhắc: trận một Liễu Phong phản xạ kiếm khí, Triệu Long bại; Tôn Hạo xin ra trận hai. → tiêu đề.
 - **Trận hai — "Tự bạo đại pháp" (12–100s) — khối hài:** Đạo Hư can; Tôn Hạo "pháp thuật mới — làm đối phương buồn nôn"; Tôn Hạo nghĩ thầm về bom; **Lý Sơn xin lên** (cười đứt ruột); phi kiếm đỏ; Tôn Hạo rút bom "xem tiên thuật của ta!" — Lý Sơn thầm "**Nổ!**" — **bom nổ ngay trong tay Tôn Hạo**, đen thui hôi rình; "**tự bạo đại pháp**?"; chưởng môn **thổi Tôn Hạo bay về Hằng Nhạc phong**; "thua là thua!"
 - **Trận ba — Hạch tâm đệ tử (100–150s):** Âu Dương cử **Hứa Mộc**; chưởng môn **bóp vỡ ngọc giản** — **pháp trận lam**, **ba áo tím** bước ra (Lữ Tung, Trương Cuồng, một nữ); người trung niên khách **mắt loé chiến ý**; Lữ Tung "hai mươi năm trước thua — lần này không!"; nội môn reo hò "thiên tài trăm năm".
-- **Bùa của thuỷ tổ (150–205s) — khối chấn động:** Âu Dương cho Hứa Mộc **giải phong ấn**: **lá bùa vàng sẫm** dán ngực; trưởng bối Hằng Nhạc chấn kinh; Âu Dương: thắng thì **mượn Hằng Nhạc phong 500 năm** — **thuỷ tổ Huyền Đạo Tông từ vực ngoại chiến trường về**, **thuỷ tổ Hằng Nhạc đều đã chết**; Tôn hoảng loạn ("Thanh Long quốc rút hết thuỷ tổ Nguyên Anh 500 năm trước"); VL: lời Tư Đồ Nam là thật.
+- **Bùa của lão tổ (150–205s) — khối chấn động:** Âu Dương cho Hứa Mộc **giải phong ấn**: **lá bùa vàng sẫm** dán ngực; trưởng bối Hằng Nhạc chấn kinh; Âu Dương: thắng thì **mượn Hằng Nhạc phong 500 năm** — **lão tổ Huyền Đạo Tông từ vực ngoại chiến trường về**, **lão tổ Hằng Nhạc đều đã chết**; Tôn hoảng loạn ("Thanh Long quốc rút hết lão tổ Nguyên Anh 500 năm trước"); VL: lời Tư Đồ Nam là thật.
 - **Lữ Tung vs Hứa Mộc (205–270s) — KHỐI ĐÁNH NHAU:** **bàn tay tử mang** khổng lồ; **sáu cầu vàng** — quái phong — nổ vòng; nắm đấm nện xuống; Hứa Mộc **phun huyết — huyết long ấn lên giấy vàng** — **linh bảo** sáng như mặt trời nhỏ, nắm đấm tan; VL: "**tờ phù này — ta cũng có một tờ!**"; Lữ Tung tung **hai rồng trắng** (phi kiếm).
 - **Kết (270–300s):** người trung niên **hừ lạnh** — **trường hồng đen** cuốn hai rồng trắng, **bẻ gãy đôi**; Lữ Tung hộc máu; chưởng môn: "**đừng khinh người quá đáng!**" — trưởng lão rút pháp bảo; người trung niên bước ra: "**Hằng Nhạc này — chẳng qua cũng chỉ thế!**" — giậm chân, **vết nứt chạy tới mép đài**. Chữ: **TIÊN NGHỊCH — hết chương 50** · "Tập sau: Chiến ý".
 
 ## Ánh sáng
-đỉnh Thương Tùng nắng vàng (tiếp Tập 24) → trận hai: **tro đen + khói xanh xám** (hài) → pháp trận lam **bừng sáng** khi áo tím hiện → lúc Âu Dương nói về thuỷ tổ chết: **mây kéo che nắng**, trời **xám dần** (kể bằng ánh sáng: "trời như tối lại") → trận ba: **tử mang tím ô**, cầu vàng chói, **huyết long đỏ**, linh bảo **trắng như mặt trời nhỏ** (loá cả khung), rồng trắng bạc, **trường hồng đen** nuốt ánh sáng → kết: trời xám, vết nứt lộ ánh đỏ sẫm.
+đỉnh Thương Tùng nắng vàng (tiếp Tập 24) → trận hai: **tro đen + khói xanh xám** (hài) → pháp trận lam **bừng sáng** khi áo tím hiện → lúc Âu Dương nói về lão tổ chết: **mây kéo che nắng**, trời **xám dần** (kể bằng ánh sáng: "trời như tối lại") → trận ba: **tử mang tím ô**, cầu vàng chói, **huyết long đỏ**, linh bảo **trắng như mặt trời nhỏ** (loá cả khung), rồng trắng bạc, **trường hồng đen** nuốt ánh sáng → kết: trời xám, vết nứt lộ ánh đỏ sẫm.
 
 ## Trục
 Giữ Tập 24: Hằng Nhạc **trái**, Huyền Đạo Tông **phải**; trên đài người Hằng Nhạc **trái**, khách **phải**. Đòn của Lữ Tung bay **trái → phải**; trường hồng đen của người trung niên bắn **từ phải (đoàn khách) sang giữa**. Người trung niên bước ra **từ cuối đoàn (phải-sau) tiến tới giữa** — kẻ ngoài lấn vào.
@@ -186,7 +186,7 @@ Giữ Tập 24: Hằng Nhạc **trái**, Huyền Đạo Tông **phải**; trên 
 
 #### S25-43 · 6.0s · TCN AD · MÁY: đẩy vào 6% — ĐIỂM NHẤN LỚN
 - Diễn: AD **lắc đầu** chậm rãi.
-- AD: "Hoàng Long đạo hữu — lá bùa này đạo hữu đã thấy. Linh lực trên đó — **không phải thuỷ tổ Nguyên Anh thì không chế nổi**. Nói thật với ông: Huyền Đạo Tông ta có **một vị thuỷ tổ** — vừa **từ vực ngoại chiến trường của tu chân quốc cấp bốn trở về**… mang về một tin." (ngưng) "**Mấy vị thuỷ tổ của Hằng Nhạc — đều đã chết.**"
+- AD: "Hoàng Long đạo hữu — lá bùa này đạo hữu đã thấy. Linh lực trên đó — **không phải lão tổ Nguyên Anh thì không chế nổi**. Nói thật với ông: Huyền Đạo Tông ta có **một vị lão tổ** — vừa **từ vực ngoại chiến trường của tu chân quốc cấp bốn trở về**… mang về một tin." (ngưng) "**Mấy vị lão tổ của Hằng Nhạc — đều đã chết.**"
 - ÂT: **nhạc tắt phụt** → một tiếng ngân trầm dài.
 
 #### S25-44 · 3.6s · TOÀN trời · MÁY: YÊN
@@ -206,7 +206,7 @@ Giữ Tập 24: Hằng Nhạc **trái**, Huyền Đạo Tông **phải**; trên 
 
 #### S25-48 · 5.0s · CẬN TON · MÁY: YÊN
 - Diễn: TON **mặt trắng bệch**, mắt vô hồn, lẩm bẩm.
-- TON: "Xong rồi… xong rồi… **thuỷ tổ chết cả rồi**… Trước kia Hằng Nhạc còn dựa vào chuyện thuỷ tổ đang ở ngoài mà doạ các phái khác, gắng gượng đứng vững… giờ thì… **xong rồi**! Chết tiệt — nếu không vì **năm trăm năm trước**, **Thanh Long quốc** — tu chân quốc cấp bốn — tranh tinh vực ngoại, **rút hết thuỷ tổ Nguyên Anh của Triệu quốc đi**… Hằng Nhạc đâu tới nông nỗi này!"
+- TON: "Xong rồi… xong rồi… **lão tổ chết cả rồi**… Trước kia Hằng Nhạc còn dựa vào chuyện lão tổ đang ở ngoài mà doạ các phái khác, gắng gượng đứng vững… giờ thì… **xong rồi**! Chết tiệt — nếu không vì **năm trăm năm trước**, **Thanh Long quốc** — tu chân quốc cấp bốn — tranh tinh vực ngoại, **rút hết lão tổ Nguyên Anh của Triệu quốc đi**… Hằng Nhạc đâu tới nông nỗi này!"
 - Hình mờ 1.2s: đảo tu chân "cấp 4" trên cao **thả xuống những cột sáng** hút các bóng Nguyên Anh từ đảo "cấp 3" bay lên, biến vào tinh không (vần Tập 23 S23-34).
 
 #### S25-49 · 3.6s · TRUNG CM quát · MÁY: YÊN + rung 0.15s
@@ -288,8 +288,8 @@ Giữ Tập 24: Hằng Nhạc **trái**, Huyền Đạo Tông **phải**; trên 
 - Chữ: **TIÊN NGHỊCH — hết chương 50** · "Tập sau: **Ngưng Khí mười bốn tầng**".
 
 ---
-**Tổng ≈ 238 s hình + khoảng thở giọng → ~5'00"** (66 mã shot). Máy chuyển động: S25-43 (đẩy tin thuỷ tổ chết), S25-66 (kéo lùi kết lô) → **64/66 shot máy yên**.
-**Khối đặc sắc:** S25-13…21 (**"tự bạo đại pháp"** — bom nổ trong tay Tôn Hạo, đen thui, bị thổi bay về núi), S25-27 (**pháp trận lam — ba áo tím bước ra**), S25-37…49 (**lá bùa thuỷ tổ, "thuỷ tổ Hằng Nhạc đều đã chết", mượn núi 500 năm** — ánh sáng xám dần), S25-50…58 (**Lữ Tung vs Hứa Mộc**: bàn tay tử mang, sáu cầu vàng + quái phong + nổ vòng, nắm đấm nện, **huyết long ấn lên giấy vàng → linh bảo như mặt trời nhỏ**, hai rồng trắng), S25-57 (VL: "ta cũng có tờ phù này"), S25-59 (**trường hồng đen bẻ gãy đôi hai phi kiếm**), S25-65 (**giậm chân — vết nứt chạy tới mép đài**).
+**Tổng ≈ 238 s hình + khoảng thở giọng → ~5'00"** (66 mã shot). Máy chuyển động: S25-43 (đẩy tin lão tổ chết), S25-66 (kéo lùi kết lô) → **64/66 shot máy yên**.
+**Khối đặc sắc:** S25-13…21 (**"tự bạo đại pháp"** — bom nổ trong tay Tôn Hạo, đen thui, bị thổi bay về núi), S25-27 (**pháp trận lam — ba áo tím bước ra**), S25-37…49 (**lá bùa lão tổ, "lão tổ Hằng Nhạc đều đã chết", mượn núi 500 năm** — ánh sáng xám dần), S25-50…58 (**Lữ Tung vs Hứa Mộc**: bàn tay tử mang, sáu cầu vàng + quái phong + nổ vòng, nắm đấm nện, **huyết long ấn lên giấy vàng → linh bảo như mặt trời nhỏ**, hai rồng trắng), S25-57 (VL: "ta cũng có tờ phù này"), S25-59 (**trường hồng đen bẻ gãy đôi hai phi kiếm**), S25-65 (**giậm chân — vết nứt chạy tới mép đài**).
 **Nhân vật cần:** VL 20t, TON, CM, DH, MA, AD, TCL, **TNB**, LP, LM, **LS**, **HM (mới)**, TH2, **LTU (mới)**, TC, **TYHNP (mới)**, VT 21t, DTHD ×~25, nội môn ~40. **Bối cảnh:** **B52**. **Đạo cụ:** bom ×4–5 (Tôn Hạo), phi kiếm đỏ của Tôn Hạo, **ngọc giản** (vỡ), **lá bùa vàng sẫm** dán ngực Hứa Mộc, **sáu cầu vàng**, **tờ giấy vàng linh bảo**, **hai phi kiếm bạc** (gãy), pháp bảo các trưởng lão. **Hiệu ứng mới:** nổ bom trong tay + người đen thui khói bốc, cuồng phong thổi người bay xa, **pháp trận lam + cột sáng triệu hồi**, linh áp méo không khí từ lá bùa, **tử mang → bàn tay khổng lồ → nắm đấm**, quái phong xoáy, sóng xung kích vòng, **huyết vụ → huyết long → đồ hình ấn lên giấy**, linh bảo loá như mặt trời, **phi kiếm hoá rồng trắng**, **trường hồng đen siết bẻ kiếm**, vết nứt đất lộ ánh đỏ.
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)

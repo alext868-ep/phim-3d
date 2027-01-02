@@ -9,7 +9,7 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 - **Một người định thắng thua (12–60s):** người trung niên nhảy lên đài: "cùng lên một lượt, Chu Bằng ta một người đủ"; Hằng Nhạc giận; Huyền Đạo Tông kính cẩn; Âu Dương: đại đệ tử, **trụ mười hơi thở không bại là Hằng Nhạc thắng**.
 - **Trương Cuồng bại (60–120s) — khối đánh:** Trương Cuồng lên; Chu Bằng: "tầng sáu, giấu tầng tám — không đủ"; **rắn đen hoá mãng xà ngút trời, hút riêng Trương Cuồng**; bóp cổ, ném; nữ áo tím đỡ; vết tay đen trên cổ.
 - **Chưởng môn nhận thua (120–160s):** tầng mười, còn giấu bùa; đại đệ tử Hằng Nhạc cũng chỉ tầng mười; "lần này vô vọng… Hằng Nhạc phong không giữ được"; "người tiếp theo?" — ai cũng cúi đầu; **chỉ VL không tránh ánh mắt**; "ngươi muốn lên?"; chưởng môn thấy VL dũng khí; VL im; Chu Bằng tuyên bố thắng.
-- **Rời đi (160–200s):** Âu Dương huýt gọi rết; cả đoàn lên lưng rết; Chu Bằng đứng trên đầu rết; lời vọng: thuỷ tổ Hằng Nhạc đã chết, mai **Phác Nam Tử** tới; trưởng bối đi báo sư tổ Kết Đan; Tôn mặt khổ về vườn.
+- **Rời đi (160–200s):** Âu Dương huýt gọi rết; cả đoàn lên lưng rết; Chu Bằng đứng trên đầu rết; lời vọng: lão tổ Hằng Nhạc đã chết, mai **Phác Nam Tử** tới; trưởng bối đi báo sư tổ Kết Đan; Tôn mặt khổ về vườn.
 - **Tư Đồ Nam (200–250s):** VL tiếc không lấy được độc rết (Vương Hạo chưa đưa thuốc); về gian nhà nội môn cũ; vào mộng — "sao không lên? một chưởng đập chết hắn"; **"ngươi đã Ngưng Khí tầng mười bốn"**; tu trong mộng nên tu vi không khớp, sẽ tự lộ.
 - **Kết (250–260s):** "sư phụ ngươi tới!" — cửa bật mở: Tôn Đại Trụ, mắt loé: "**Theo ta!**" "Tập sau: Chén trà".
 
@@ -152,14 +152,14 @@ Hằng Nhạc **trái**, Huyền Đạo Tông **phải**; trên đài: người 
 - Diễn: rết **chuyển mình**, lao vút đi sang phải, kéo theo mây đen.
 
 #### S26-34 · 5.6s · TOÀN trời xa · MÁY: YÊN
-- AD (giọng trầm vọng lại): "Chư vị đạo hữu Hằng Nhạc — lời tại hạ vừa nói **câu nào cũng thật**: **toàn bộ thuỷ tổ Nguyên Anh** của Hằng Nhạc — **đã tử trận**! Huyền Đạo Tông ta đã thắng — **ngày mai, thuỷ tổ Phác Nam Tử** của tệ tông sẽ giáng lâm. Các vị — **mau rời đi** thôi!"
+- AD (giọng trầm vọng lại): "Chư vị đạo hữu Hằng Nhạc — lời tại hạ vừa nói **câu nào cũng thật**: **toàn bộ lão tổ Nguyên Anh** của Hằng Nhạc — **đã tử trận**! Huyền Đạo Tông ta đã thắng — **ngày mai, lão tổ Phác Nam Tử** của tệ tông sẽ giáng lâm. Các vị — **mau rời đi** thôi!"
 - ÂT: tiếng vọng kéo dài, sấm xa.
 
 #### S26-35 · 3.6s · TRUNG trưởng bối · MÁY: YÊN
 - Diễn: CM và các trưởng bối **mặt u ám**, nhíu mày — như có **đám mây đen đè trong lòng**; CM phất tay giải tán đệ tử, rồi cùng các sư đệ **bay vội về phía nội sơn** (tìm sư tổ Kết Đan).
 
 #### S26-36 · 3.6s · TRUNG nội môn bất an · MÁY: YÊN
-- Diễn: đệ tử tản đi, **thì thầm lo lắng** ("thuỷ tổ… chết cả rồi?"); TON **mặt khổ sở**, **chắp tay sau lưng** đi vội về phía vườn thuốc.
+- Diễn: đệ tử tản đi, **thì thầm lo lắng** ("lão tổ… chết cả rồi?"); TON **mặt khổ sở**, **chắp tay sau lưng** đi vội về phía vườn thuốc.
 
 ## ĐOẠN F — TƯ ĐỒ NAM
 
@@ -173,7 +173,7 @@ Hằng Nhạc **trái**, Huyền Đạo Tông **phải**; trên đài: người 
 
 #### S26-39 · 4.0s · TOÀN lối tới dãy nhà · MÁY: YÊN
 - Diễn: VL **không về vườn Tôn** — rẽ hướng khác, đi tới **một dãy nhà nội môn** cũ, dừng trước **một gian** phủ bụi.
-- DẪN: "Nội môn đệ tử ai cũng được cấp một gian nhà — chỉ cần còn tên trong sổ môn phái, sẽ không giao cho người khác. Bao năm trôi qua, gian nhà từ trước khi cậu tới Tạp Vụ Xứ — vẫn là của cậu."
+- DẪN: "Nội môn đệ tử ai cũng được cấp một gian nhà — chỉ cần còn tên trong sổ môn phái, sẽ không giao cho người khác. Bao năm trôi qua, gian nhà từ trước khi cậu tới phòng tạp vụ — vẫn là của cậu."
 
 #### S26-40 · 3.6s · TRUNG gian nhà cũ · MÁY: YÊN
 - Bối cảnh: gian nhà nội môn cũ — bụi mỏng, mạng nhện góc, nắng chiều xiên qua cửa sổ.
@@ -223,8 +223,8 @@ Hằng Nhạc **trái**, Huyền Đạo Tông **phải**; trên đài: người 
 
 ---
 **Tổng ≈ 178 s hình + khoảng thở giọng → ~4'20"** (50 shot). Máy chuyển động: S26-11 (ngẩng lộ mãng xà), S26-33 (lia theo rết), S26-50 (đẩy kết) → **47/50 shot máy yên**.
-**Khối đặc sắc:** S26-03/04 (Chu Bằng hiện trên đài, "một người là đủ"), S26-10…17 (**rắn hoá mãng xà ngút trời — lực hút chỉ nhắm Trương Cuồng — bóp cổ, ném — vết tay đen**), S26-22…29 (**cả hàng cúi đầu, chỉ VL đứng thẳng** — "ngươi muốn lên?"), S26-30…34 (gọi rết, rời đi, lời tuyên bố thuỷ tổ chết), S26-41…45 (**Tư Đồ Nam: "ngươi đã Ngưng Khí tầng mười bốn"**), S26-49/50 (Tôn ngược sáng: "Theo ta!").
+**Khối đặc sắc:** S26-03/04 (Chu Bằng hiện trên đài, "một người là đủ"), S26-10…17 (**rắn hoá mãng xà ngút trời — lực hút chỉ nhắm Trương Cuồng — bóp cổ, ném — vết tay đen**), S26-22…29 (**cả hàng cúi đầu, chỉ VL đứng thẳng** — "ngươi muốn lên?"), S26-30…34 (gọi rết, rời đi, lời tuyên bố lão tổ chết), S26-41…45 (**Tư Đồ Nam: "ngươi đã Ngưng Khí tầng mười bốn"**), S26-49/50 (Tôn ngược sáng: "Theo ta!").
 **Nhân vật cần:** VL 20t (Cự Phú), CB, TC, TYHNP, CM, AD, TON, TDN (quầng đỏ), DTHD ×~25, nội môn ~40 (VT 21t, TH2, CHU trong đó), NGO, **MANG (mới — phim-3d)**. **Bối cảnh:** B52 (thạch đài có vết nứt), **gian nhà nội môn cũ của VL (mới — dựng từ B41: phòng gỗ, bụi, mạng nhện)**, B43 tối. **Đạo cụ:** Cự Phú, CHAU. **Hiệu ứng mới:** rắn lớn dần thành mãng xà, **lực hút nhắm đúng một người**, dấu tay đen trên cổ, minh hoạ linh khí bị "màng" giữ (tu vi không khớp).
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
-- Viết thẳng từ chữ gốc chương 51 (bản Khởi Điểm hiện hành): đủ từng đoạn theo thứ tự — lời thách của Chu Bằng; Âu Dương nêu luật mười hơi thở; Trương Cuồng bại bởi mãng xà (hút riêng một người, bóp cổ, ném, vết tay đen, nữ áo tím đỡ trượt dài); nội tâm chưởng môn (tầng mười + bùa giấu tu vi, đại đệ tử Hằng Nhạc cũng tầng mười, Hằng Nhạc phong không giữ được); Chu Bằng hỏi "người tiếp theo", chỉ VL không tránh ánh mắt, chưởng môn thấy VL dũng khí; Huyền Đạo Tông rời đi trên rết, lời tuyên bố về thuỷ tổ và Phác Nam Tử; trưởng bối đi báo sư tổ Kết Đan; Tôn về vườn; VL tiếc độc rết, về gian nhà cũ (quy định tên trong sổ); Tư Đồ Nam nói tầng mười bốn, tu vi không khớp vì tu trong mộng; Tôn tới "Theo ta!".
+- Viết thẳng từ chữ gốc chương 51 (bản Khởi Điểm hiện hành): đủ từng đoạn theo thứ tự — lời thách của Chu Bằng; Âu Dương nêu luật mười hơi thở; Trương Cuồng bại bởi mãng xà (hút riêng một người, bóp cổ, ném, vết tay đen, nữ áo tím đỡ trượt dài); nội tâm chưởng môn (tầng mười + bùa giấu tu vi, đại đệ tử Hằng Nhạc cũng tầng mười, Hằng Nhạc phong không giữ được); Chu Bằng hỏi "người tiếp theo", chỉ VL không tránh ánh mắt, chưởng môn thấy VL dũng khí; Huyền Đạo Tông rời đi trên rết, lời tuyên bố về lão tổ và Phác Nam Tử; trưởng bối đi báo sư tổ Kết Đan; Tôn về vườn; VL tiếc độc rết, về gian nhà cũ (quy định tên trong sổ); Tư Đồ Nam nói tầng mười bốn, tu vi không khớp vì tu trong mộng; Tôn tới "Theo ta!".

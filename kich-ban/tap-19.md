@@ -248,7 +248,7 @@ Bên sông: VL quay mặt về sông (**phải**), Trương Cuồng hiện **sau
 - NGHĨ VL (thoáng, mặt không đổi): "Gần một năm…"
 
 #### S19-53 · 5.6s · TCN TON · MÁY: YÊN
-- TON: "Dẫn lực thuần thục rồi, tới tầng hai là luyện được **ngự vật thuật** — phi kiếm dựa vào ngự vật mà điều khiển; nhưng muốn tới đó phải có tu vi **tầng bốn**. Giờ giao lưu sắp tới, không được để người ta cười. Ngươi tu vi thấp, chắc chẳng được lên đài — nhưng cũng **không được làm mất danh hiệu của ta**."
+- TON: "Dẫn lực thuần thục rồi, tới tầng hai là luyện được **khu vật thuật** — phi kiếm dựa vào khu vật mà điều khiển; nhưng muốn tới đó phải có tu vi **tầng bốn**. Giờ giao lưu sắp tới, không được để người ta cười. Ngươi tu vi thấp, chắc chẳng được lên đài — nhưng cũng **không được làm mất danh hiệu của ta**."
 
 #### S19-54 · 4.6s · TCN TON ném lệnh bài · MÁY: YÊN
 - Diễn: TON **ném một tấm lệnh bài** — VL chụp.

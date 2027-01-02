@@ -6,7 +6,7 @@ Ký hiệu engine: `CHẬM` quay chậm · `VA` khung va chạm · `CHÚ THÍCH`
 
 ## Mạch
 - **Mở (0–15s):** nhắc: cỏ thuốc héo ở vườn Tôn trưởng lão; VL vừa xuống núi bằng tiên phù. → tiêu đề.
-- **Trưởng lão tra (15–70s):** tử dạ hoa cũng héo, đất vẫn ẩm — "chỉ có một đứa tới"; **mây lành bảy màu** bay tới Tạp Vụ Xứ; tiếng quát như sấm; Lưu quỳ dập đầu, nịnh "Vương sư đệ là tấm gương"; (DẪN: Tôn thực chất hạng bét); trường hồng tới Thổ viện, thần thức quét phòng — VL đã đi. Lưu hối hận xanh ruột.
+- **Trưởng lão tra (15–70s):** tử dạ hoa cũng héo, đất vẫn ẩm — "chỉ có một đứa tới"; **mây lành bảy màu** bay tới phòng tạp vụ; tiếng quát như sấm; Lưu quỳ dập đầu, nịnh "Vương sư đệ là tấm gương"; (DẪN: Tôn thực chất hạng bét); trường hồng tới Thổ viện, thần thức quét phòng — VL đã đi. Lưu hối hận xanh ruột.
 - **Chạy bằng tiên phù (70–110s) — khối hành động:** dán phù, hơi nóng chui vào chân, **hai chân toả ánh trắng**, lướt qua rừng đêm như ánh chớp; thú rừng giạt ra; rạng sáng ra khỏi rừng; huyện thành phiên chợ mua quà.
 - **Về làng (110–175s):** băng đỏ chữ THỌ, xe ngựa; VL hiện ra như tia sáng — họ hàng sững rồi **tâng bốc** (ngược hẳn Tập 4); Cha mừng, mặt bớt nếp nhăn; Mẹ chạy ra. Tiệc thọ: Chú Sáu xin lỗi, bà mai lại ngỏ, có kẻ say đòi đòi lại gia sản — Cha cười, không tin. "Một người đắc đạo, gà chó lên trời."
 - **Lời nói dối đầu tiên (175–205s):** đêm, cha mẹ hỏi chuyện trong phái — VL kể mình được coi trọng; cha mẹ cười; VL nghĩ "chẳng qua mười năm — ta nhịn!" Mẹ khâu túi trong áo. Sáng thứ ba cả làng tiễn.
@@ -14,7 +14,7 @@ Ký hiệu engine: `CHẬM` quay chậm · `VA` khung va chạm · `CHÚ THÍCH`
 - **Kết (270–280s):** sáng, TH bật dậy "Nước! Khát chết mất!" — VL nhìn châu, vừa tò mò vừa sợ. "Tập sau: Sư phụ".
 
 ## Ánh sáng
-vườn thuốc chập tối (đèn lồng) → mây bảy màu rực trong đêm → Tạp Vụ Xứ tối, Lưu cầm đèn → rừng đêm: **nguồn sáng chính là chân VL** (ánh trắng chiếu từ dưới lên, cây cối lướt qua vệt sáng) → rạng sáng hồng ngoài bìa rừng → chợ huyện sáng rực → làng trưa nắng đẹp, đỏ rực băng THỌ (ấm **thật** — khác tiệc giả Tập 4) → đêm đèn dầu trong buồng → đường về: mây đen giông xám → phòng đêm giông: đèn dầu + **chớp lam** đập từng nhịp; đốm nước phát sáng lam.
+vườn thuốc chập tối (đèn lồng) → mây bảy màu rực trong đêm → phòng tạp vụ tối, Lưu cầm đèn → rừng đêm: **nguồn sáng chính là chân VL** (ánh trắng chiếu từ dưới lên, cây cối lướt qua vệt sáng) → rạng sáng hồng ngoài bìa rừng → chợ huyện sáng rực → làng trưa nắng đẹp, đỏ rực băng THỌ (ấm **thật** — khác tiệc giả Tập 4) → đêm đèn dầu trong buồng → đường về: mây đen giông xám → phòng đêm giông: đèn dầu + **chớp lam** đập từng nhịp; đốm nước phát sáng lam.
 
 ## Trục
 Trưởng lão (quyền lực) đến từ **phải-trên**. VL chạy về nhà: **phải → trái**. Về làng: khách ở phải, nhà VL trái (như Tập 1). Quay về Hằng Nhạc: **trái → phải**.
@@ -46,9 +46,9 @@ Trưởng lão (quyền lực) đến từ **phải-trên**. VL chạy về nhà
 - HU: mây bảy màu (chính), gió thổi dạt luống thuốc · ÂT: "vù——" + ngân.
 
 #### S08-06 · 3.0s · TOÀN trời đêm Hằng Nhạc · MÁY: YÊN
-- Diễn: vệt mây bảy màu lướt qua mái ngói các viện, hạ xuống phía Tạp Vụ Xứ (trái-dưới).
+- Diễn: vệt mây bảy màu lướt qua mái ngói các viện, hạ xuống phía phòng tạp vụ (trái-dưới).
 
-#### S08-07 · 3.4s · TOÀN sân Tạp Vụ Xứ đêm · MÁY: YÊN + rung 0.2s
+#### S08-07 · 3.4s · TOÀN sân phòng tạp vụ đêm · MÁY: YÊN + rung 0.2s
 - Diễn: mây đáp giữa sân, gió thổi tung bụi; TON quát — **tiếng như sấm rền**, mái ngói rung, đèn lồng chao.
 - TON: "**Ai quản nơi này?!**"
 - HU: sóng âm gợn không khí · ÂT: giọng vang + sấm.

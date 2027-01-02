@@ -6,7 +6,7 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
 ## Mạch (giữ đủ, đúng thứ tự — hết lô chương 71–80)
 - **Mở (0–12s):** nhắc: khoai nướng trên đỉnh núi, "trông cả vào ngươi". → tiêu đề.
-- **Đằng gia thành (12–60s):** DẪN: gia tộc tu chân danh tiếng phương bắc Triệu quốc; thuỷ tổ **Đằng Hình Sâm** kết anh trong 500 năm gần đây nên **không dự trận vực ngoại** của các tu chân quốc cấp bốn trở lên; **khách khanh Vô Phong cốc**; không ai muốn chọc; giao dịch hội **đầu tháng** náo nhiệt; xích mích → **lệnh cấm đấu**; từng **diệt hai Kết Đan** → ai cũng tuân.
+- **Đằng gia thành (12–60s):** DẪN: gia tộc tu chân danh tiếng phương bắc Triệu quốc; lão tổ **Đằng Hình Sâm** kết anh trong 500 năm gần đây nên **không dự trận vực ngoại** của các tu chân quốc cấp bốn trở lên; **khách khanh Vô Phong cốc**; không ai muốn chọc; giao dịch hội **đầu tháng** náo nhiệt; xích mích → **lệnh cấm đấu**; từng **diệt hai Kết Đan** → ai cũng tuân.
 - **Cổng thành (60–120s):** hai trường hồng đáp ngoài thành — TH28: "cấm bay, cấm đấu, nên ở đây yên tâm"; thành nhỏ như **thị trấn**; hai đệ tử Đằng gia tươi cười phát **thẻ thông hành** — **tầng 3**; hàng dài — VL đứng cuối, thần thức dò: cao nhất **tầng 13**; **tu sĩ Trúc Cơ** ~30 mặt âm trầm bay tới, **phất tay áo — gió quái** thổi dạt cả hàng; TH28 suýt bị đẩy xa — VL túm lại; VL lùi mấy bước, nhìn lạnh; hắn ném **lệnh bài**, đệ tử Đằng gia cung kính dẫn vào; TH28: "tu vi gì vậy?" — "**Trúc Cơ**."
 - **Khách điếm (120–145s):** TH28 nộp **hai hạ phẩm** vào thành; dẫn tới khách điếm, **hai trung phẩm** thuê hai phòng; "mong nhân sâm 500 năm bán được giá, chia đôi".
 - **Tế luyện (145–215s) — khối phép:** VL lấy kiếm + vỏ; ném kiếm, bấm quyết — **kim quang** bay ra (gỡ phong); kiếm sống lại, **lao ra — đâm tường vô hình**, mấy lần; **quay mũi đâm VL**; VL tế **ngọc phù**, một **kim quang** doạ kiếm lùi, lượn quanh người VL; kiếm đâm loạn bốn phía; VL phun linh lực bọc kiếm — **thuấn di ra cửa**: **đen → lam**, yếu đi; kim quang đuổi; lại thuấn di ra **cửa sổ**: **lam → lục**; VL ngộ: **thuấn di gắn với màu**, không có chủ cấp linh lực thì tốn rất nhiều; TDN: pháp bảo càng linh tính càng khó luyện; VL càng muốn luyện; **kim quang thứ hai** — hai đạo chặn, thuấn di nữa cũng không thoát.
@@ -42,15 +42,15 @@ Cổng thành: hàng người chạy **trái → phải** vào cổng (cổng �
 
 #### S37-04 · 7.0s · TOÀN minh hoạ · MÁY: YÊN
 - Hình minh hoạ: bóng một lão giả uy nghi ngồi trên đài cao (không rõ mặt), sau lưng mây tụ; xa xa, các tu chân quốc lớn giao chiến nơi tinh vực (vệt sáng trên trời sao) — lão không đi.
-- DẪN: "Thuỷ tổ gia tộc — **Đằng Hình Sâm** — kết anh thành công trong vòng năm trăm năm gần đây, nên **không tham gia trận chiến vực ngoại** của các tu chân quốc cấp bốn trở lên. Ông còn là **khách khanh của Vô Phong cốc** — địa vị tôn quý, thân phận siêu nhiên."
-- CHÚ THÍCH: "**Đằng Hình Sâm** — thuỷ tổ Nguyên Anh".
+- DẪN: "Lão tổ gia tộc — **Đằng Hình Sâm** — kết anh thành công trong vòng năm trăm năm gần đây, nên **không tham gia trận chiến vực ngoại** của các tu chân quốc cấp bốn trở lên. Ông còn là **khách khanh của Vô Phong cốc** — địa vị tôn quý, thân phận siêu nhiên."
+- CHÚ THÍCH: "**Đằng Hình Sâm** — lão tổ Nguyên Anh".
 
 #### S37-05 · 5.0s · TOÀN chợ đông người (minh hoạ) · MÁY: YÊN
-- DẪN: "Có một thuỷ tổ như thế, Đằng gia tuy không phải đại môn đại phái — cũng **không ai muốn trêu vào**. Giao dịch hội của Đằng gia thành thành nơi giao lưu của vô số tu sĩ; **mấy ngày đầu mỗi tháng**, thành náo nhiệt vô cùng."
+- DẪN: "Có một lão tổ như thế, Đằng gia tuy không phải đại môn đại phái — cũng **không ai muốn trêu vào**. Giao dịch hội của Đằng gia thành thành nơi giao lưu của vô số tu sĩ; **mấy ngày đầu mỗi tháng**, thành náo nhiệt vô cùng."
 
 #### S37-06 · 6.0s · TOÀN minh hoạ · MÁY: YÊN
 - Hình minh hoạ: hai tu sĩ gặp nhau giữa phố, rút pháp bảo — một bóng lão giả hiện trên không, phất tay, một bảng đá khắc hai chữ lớn "**CẤM ĐẤU**" dựng ở cổng.
-- DẪN: "Người đông ắt sinh xích mích; kẻ có thù gặp nhau động thủ là khó tránh. Vì thế thuỷ tổ Đằng gia ra **lệnh cấm đấu**: phàm ở trong thành — **nghiêm cấm tranh đấu**."
+- DẪN: "Người đông ắt sinh xích mích; kẻ có thù gặp nhau động thủ là khó tránh. Vì thế lão tổ Đằng gia ra **lệnh cấm đấu**: phàm ở trong thành — **nghiêm cấm tranh đấu**."
 
 #### S37-07 · 4.6s · TOÀN minh hoạ · MÁY: YÊN
 - Hình minh hoạ: hai vệt sáng lớn (hai cao thủ Kết Đan) bị một bàn tay khổng lồ trên mây bóp tắt.

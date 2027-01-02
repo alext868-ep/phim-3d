@@ -5,7 +5,7 @@ Mã: VL4 = vuong-lam-24t-toc-dai · TDN (giọng) · DL = dang-le → DLT = **da
 Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
 ## Mạch (chương 83 → giữa 84 — giữ đủ, đúng thứ tự)
-- **Mở (0–12s):** nhắc: lam tuyến đằng, Đằng Lệ bước qua — dị biến. → tiêu đề.
+- **Mở (0–12s):** nhắc: dây mây xanh, Đằng Lệ bước qua — dị biến. → tiêu đề.
 - **Bờ sông (12–60s):** hai ngày sau VL bên sông đổ nước — "âm hồn bất tán"; chạy; DL rón rén **không dám dùng pháp lực**: nội giáp **mất ánh bong mảng**, **tay phải rũ**, tóc rối, mặt xanh mét; từ nhỏ thiên chi kiêu tử chưa từng nhục thế.
 - **Hồi ức dây leo (60–105s):** dịch phun **làm tan nội giáp**; chém một thành hai; lôi cầu không diệt hết; kiếm VL đánh lén — **tay phải bị thương**; dùng **nguyên bảo** một đòn của thái gia gia — diệt quá nửa, số còn lại rút xuống đất, thoát; VL không đánh chính diện — DL phải **thả kiếm lượn quanh người cả ngày**.
 - **Uống nước (105–150s):** năm sáu ngày khô cổ; vốc nước — ngọt; vốc nữa — **tiểu kiếm hiện trước mặt**; lùi, kiếm hộ thân đón — keng keng — tiểu kiếm **yếu hơn, xước sâu thêm**, biến; tóc rơi — "bắt được ngươi… cực hình… **rút hồn luyện sống** — Đằng Lệ ta thề!"; VL đang chạy **rỉ máu khoé miệng**, xót vết xước.
@@ -27,8 +27,8 @@ VL4 chạy **trái → phải** (như Tập 38); DL đuổi từ **trái**. Kho�
 ## ĐOẠN A — MỞ
 
 #### S39-01 · 3.2s · TOÀN · MÁY: YÊN
-- Hình Tập 38 S38-34 (cự kiếm — thuấn di) → S38-51 (nội giáp vàng) → S38-70 (lam tuyến đằng quất lên) → S38-73 (chỉ lam sáng dưới chân Đằng Lệ). Chữ "**Tập trước**".
-- DẪN: "Thiếu chủ Đằng gia — Đằng Lệ, Trúc Cơ hậu kỳ — đuổi giết Vương Lâm vào Man Hoang tùng lâm. Vương Lâm để lại một cái bẫy: lam tuyến đằng."
+- Hình Tập 38 S38-34 (cự kiếm — thuấn di) → S38-51 (nội giáp vàng) → S38-70 (dây mây xanh quất lên) → S38-73 (chỉ lam sáng dưới chân Đằng Lệ). Chữ "**Tập trước**".
+- DẪN: "Thiếu chủ Đằng gia — Đằng Lệ, Trúc Cơ hậu kỳ — đuổi giết Vương Lâm vào Man Hoang tùng lâm. Vương Lâm để lại một cái bẫy: dây mây xanh."
 
 #### S39-02 · 2.6s · đen → chữ
 - **TIÊN NGHỊCH** — "Tập 39: Thi mị".

@@ -1,12 +1,12 @@
 # Tập 2 — "Tiên nhân" (Chương 2–3)
 
 ~2'50" · 57 shot · 16:9. Quy ước: `kich-ban/QUY-UOC.md` · luật: `SO-TAY-DAO-DIEN.md` · nhân vật `kich-ban/nhan-vat-c1-10.md` · bối cảnh `kich-ban/boi-canh-c1-10.md`.
-Mã: VL · CT (chú Tư) · BC (bác Cả) · VT (Vương Trác) · VH (Vương Hạo) · TSH (Trương sư huynh) · TAM (Tam sư huynh, áo đen) · TN (thiếu nữ linh căn) · TS (thí sinh) · DT (đệ tử Hằng Nhạc).
+Mã: VL · CT (tứ thúc) · BC (bác Cả) · VT (Vương Trác) · VH (Vương Hạo) · TSH (Trương sư huynh) · TAM (Tam sư huynh, áo đen) · TN (thiếu nữ linh căn) · TS (thí sinh) · DT (đệ tử Hằng Nhạc).
 
 ## Mạch
 - **Móc câu (0–14s):** nhảy trước tới khảo hạch — bàn tay áo đen đặt lên đầu từng đứa: "Không hợp lệ" ×3; hàng trái dài ra; VL trong đám chờ, tay run. DẪN: "Bốn mươi tám người. Chỉ vài người được chọn." → tiêu đề.
-- **Lên đường (14–40s):** xe đêm, Chú Tư trêu; đêm không ngủ ở nhà chú; rạng sáng đại trạch, "phải giành thể diện cho cha cháu".
-- **Sân đại trạch (40–80s):** Bác Cả dặn "theo anh Vương Trác"; Vương Hạo làm quen (áo phồng); **kiếm quang giáng**, Trương sư huynh lạnh lùng; Vương Trác khoe linh căn; tay áo cuốn ba đứa bay đi; Chú Tư: "nhất định phải được chọn!"
+- **Lên đường (14–40s):** xe đêm, Tứ thúc trêu; đêm không ngủ ở nhà chú; rạng sáng đại trạch, "phải giành thể diện cho cha cháu".
+- **Sân đại trạch (40–80s):** Bác Cả dặn "theo anh Vương Trác"; Vương Hạo làm quen (áo phồng); **kiếm quang giáng**, Trương sư huynh lạnh lùng; Vương Trác khoe linh căn; tay áo cuốn ba đứa bay đi; Tứ thúc: "nhất định phải được chọn!"
 - **Bay + sơn môn (80–105s):** kẹp nách bay, gió rát, "nhắm mắt"; rơi xuống đất; mở ra Hằng Nhạc (núi, bậc đá, đại điện 7 màu, cầu trăng khuyết), DẪN về Hằng Nhạc Phái; áo đen đến; Vương Hạo "nói gì cũng phải được chọn".
 - **Khảo hạch linh căn (105–160s):** 48 người; trượt liên tiếp; Vương Trác đạt; thiếu nữ đạt; Vương Hạo quỳ nịnh → trượt → **dâng hộp ngọc** → dược đồng; "kẻ khóc, đưa đi!"; **VL: "Không hợp lệ!"** (cao trào — tai ù).
 - **Kết (160–170s):** vòng hai "nghị lực": leo bậc đá 3 ngày. VL ngẩng nhìn bậc đá vào mây, **bước lên đầu tiên**. Nhá: "Tập sau: Vô tình".

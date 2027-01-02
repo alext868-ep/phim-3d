@@ -7,7 +7,7 @@ Nối tiếp `kich-ban/boi-canh-c1-10.md` (B01–B29 giữ mã). Mã mới từ 
                        HẬU SƠN (2 Kết Đan bế quan) — phải-trên, mây phủ
                                    ▲
    THỔ viện (ký danh, góc BẮC) ─── CHÍNH VIỆN (nội môn + trưởng lão; đan phòng; vườn thuốc Tôn trưởng lão)
-        │  Tạp Vụ Xứ (B26)             │
+        │  phòng tạp vụ (B26)             │
    KIM · MỘC · THUỶ viện               HOẢ viện (gần ĐÔNG MÔN) ── ĐÔNG MÔN ── đường núi ── MẠCH SUỐI
                                                                               └─ rừng sau: giàn hồ lô dại, hốc giấu hồ lô
 ```
@@ -15,7 +15,7 @@ Nối tiếp `kich-ban/boi-canh-c1-10.md` (B01–B29 giữ mã). Mã mới từ 
 ## Lô chương 11–20 (Tập 7–10)
 | Mã | Bối cảnh | Đồ vật chính | Giờ / ánh sáng | Tập |
 |---|---|---|---|---|
-| B26 (sửa) | Tạp Vụ Xứ | **thêm gian kho sau cửa: 10 chum đất nung khổng lồ** (cao ~3,5 m, miệng ~3 m, có bậc gỗ để leo đổ nước), đòn gánh + thùng gỗ dựa tường; sân trước rộng để Lưu ngồi thổ nạp quay mặt về hướng đông | rạng sáng (mặt trời mọc sau sân), hoàng hôn | 7, 9 |
+| B26 (sửa) | phòng tạp vụ | **thêm gian kho sau cửa: 10 chum đất nung khổng lồ** (cao ~3,5 m, miệng ~3 m, có bậc gỗ để leo đổ nước), đòn gánh + thùng gỗ dựa tường; sân trước rộng để Lưu ngồi thổ nạp quay mặt về hướng đông | rạng sáng (mặt trời mọc sau sân), hoàng hôn | 7, 9 |
 | B29 | phòng ký danh (đã có) | thêm: **đêm giông** — nước đọng khắp bàn, sàn, chăn; sương giá trên người Trương Hổ; chớp qua cửa sổ | đêm đèn dầu; đêm giông chớp lam | 7, 8, 9 |
 | B30 | Đông Môn + mạch suối | cổng đá Đông Môn (hai trụ đá, biển khắc); suối trong núi: **thác nhỏ đổ vào hồ đá**, đá rêu, cây lớn nghiêng, nắng xuyên lá | sáng xanh trong; trưa; chiều | 7, 9, 10 |
 | B31 | đường núi gánh nước | đường đất dốc, bậc đá lởm chởm, **khe đá vắng có bụi cây che** (chỗ ngâm châu) | sáng / hoàng hôn đỏ / trước rạng sáng sao | 7 |
@@ -37,17 +37,17 @@ Nối tiếp `kich-ban/boi-canh-c1-10.md` (B01–B29 giữ mã). Mã mới từ 
 | B43 | **mộng cảnh trong hạt châu** | không gian vô biên: nền chàm thẫm, **hàng nghìn vật phát sáng** lơ lửng (cầu sáng nhỏ → to như nhà ở xa, tinh thể nhọn, đốm li ti như sao; trắng lam, vàng nhạt, tím nhạt), trôi cực chậm; mặt phẳng **sương mờ phản chiếu** dưới chân (có bóng đổ mờ); không gió; khi bị "xé" ra: **rạn như kính** + chớp trắng | không mặt trời/trăng; ánh sáng từ vật phát sáng — nhân vật luôn có **viền lam** (phân biệt với đời thực ánh cam) | 12 → |
 | B41 (thêm) | gian Hoả viện | dây buộc then cửa → cổ tay; bát đá dưới gầm giường; đèn dầu + bình dầu; hồ lô treo vách | đêm | 11, 12, 13 |
 | B30 (thêm) | **hạ lưu suối** | bãi đá phẳng nước nông, tảng đá lớn nằm phơi (VL nằm ngửa nhìn trời), một tảng đá tập **địa liệt** | chiều | 13 |
-| B26 (thêm) | Tạp Vụ Xứ — **phòng Lưu** | phòng trong: giường có **ngăn bí mật dưới ván**, bàn, vách gỗ (TH dán lưng), rìu chặt củi dựng góc, đèn dầu; sau: **sân chất đồ vứt ra**, **ghế của VL giữa sân**, **gian kho tạp vật** hẻo lánh (VL tu luyện), **tảng đá lớn** (tập dẫn lực) | đêm (án mạng); ngày (VL ngồi ghế chia việc); đông **tuyết phủ** | 13, 14, 15 |
+| B26 (thêm) | phòng tạp vụ — **phòng Lưu** | phòng trong: giường có **ngăn bí mật dưới ván**, bàn, vách gỗ (TH dán lưng), rìu chặt củi dựng góc, đèn dầu; sau: **sân chất đồ vứt ra**, **ghế của VL giữa sân**, **gian kho tạp vật** hẻo lánh (VL tu luyện), **tảng đá lớn** (tập dẫn lực) | đêm (án mạng); ngày (VL ngồi ghế chia việc); đông **tuyết phủ** | 13, 14, 15 |
 | B44 | khe núi sâu | vực hẹp trong rừng, sương mù, không đáy nhìn thấy (ném xác) | đêm trăng | 14 |
 | B45 | Chính Viện — thềm đại điện (ký danh kéo tới kêu oan) | bậc đá cao, cửa điện đóng; đám ký danh quỳ dưới sân | ngày | 14 |
 
 ## Lô chương 31–40 (Tập 16–20)
 | Mã | Bối cảnh | Đồ vật chính | Giờ / ánh sáng | Tập |
 |---|---|---|---|---|
-| B26 (thêm) | Tạp Vụ Xứ mùa đông | sân **tuyết dày** (và sân **sạch tuyết** sau khi VL gom), chum lớn trong phòng, hàng trăm hồ lô nhỏ xếp bậc thềm | chạng vạng tuyết, đêm đèn lồng | 16 |
+| B26 (thêm) | phòng tạp vụ mùa đông | sân **tuyết dày** (và sân **sạch tuyết** sau khi VL gom), chum lớn trong phòng, hàng trăm hồ lô nhỏ xếp bậc thềm | chạng vạng tuyết, đêm đèn lồng | 16 |
 | B46 | **bãi giao dịch** sâu trong núi | bãi trống rộng tuyết phủ, vách đá + tùng đen vây quanh, đường núi hẹp dẫn vào, **vài ngọn lửa ma trơi xanh nhạt** lơ lửng; vài chục "bóng đen" (người bọc sương) đứng vòng cung | nửa đêm tuyết, trăng mờ | 16, 17 |
 | B47 | **đại điện chính Hằng Nhạc** | điện rộng mênh mông, **mấy chục pho tượng tiên hiền khổng lồ** xếp hai bên, **mười mấy ghế trưởng lão** hai dãy, ghế chưởng môn giữa trên bậc, sàn đá bóng; ngoài cửa: **quảng trường đá** lớn + bậc cao (đón khách) | trong: ánh sáng trời qua cửa cao + đèn đồng; ngoài: ngày trong | 17, 18, 19, 20 |
-| B48 | **hậu sơn** (không gian tu luyện do các thuỷ tổ Nguyên Anh bày) | thung lũng trọc không cây cỏ, **một vách đá khổng lồ chi chít hang như tổ ong** (vài trăm cửa hang, có cái bịt đá), chân vách bãi đất phẳng, **một con sông nhỏ** chảy trong thung (linh khí mờ bốc trên mặt nước); trời có **ánh sáng trắng dịu không rõ mặt trời** | ngày dịu; lúc rời đi: **màn sáng trắng + ký hiệu xoáy** | 18, 19 |
+| B48 | **hậu sơn** (không gian tu luyện do các lão tổ Nguyên Anh bày) | thung lũng trọc không cây cỏ, **một vách đá khổng lồ chi chít hang như tổ ong** (vài trăm cửa hang, có cái bịt đá), chân vách bãi đất phẳng, **một con sông nhỏ** chảy trong thung (linh khí mờ bốc trên mặt nước); trời có **ánh sáng trắng dịu không rõ mặt trời** | ngày dịu; lúc rời đi: **màn sáng trắng + ký hiệu xoáy** | 18, 19 |
 | B49 | hang tu luyện ở hậu sơn | hang nhỏ, **một giường đá**, trên vách **một tay nắm đá** — kéo thì **phiến đá lớn hạ xuống bịt cửa** (ầm ầm); tối, chỉ khe sáng quanh phiến đá | tối; mở cửa: nắng chói ùa vào | 18, 19 |
 | B17 (thêm) | Kiếm Linh Các — bên trong | trong nhà: **giá gỗ cắm hàng chục cổ kiếm** toả kiếm ý (ánh lam lạnh lăn tăn); **thanh thứ ba bên phải: "Cự Phú"** — tấm ván chữ nhật rộng hai bàn tay dài ba thước **mạ vàng chói**, chuôi khảm **hai viên kim cương to**, tua kiếm chỉ vàng, tấm thẻ gỗ đặt trên; thần thức bị giới hạn 3 trượng (vòng mờ quanh người) | trong nhà tối, kiếm phát sáng | 20 |
 | B50 | bầu trời Hằng Nhạc (đón Huyền Đạo Tông) | **thiên túc ngô công** dài ~100 trượng đạp mây đen, sấm chớp quanh; **rồng tím** (Tử Nhạc tiên kiếm) cuộn trên không; dưới là quảng trường B47 | ngày, mây đen theo rết | 20 |
@@ -73,7 +73,7 @@ Nối tiếp `kich-ban/boi-canh-c1-10.md` (B01–B29 giữ mã). Mã mới từ 
 | B52 (thêm 2) | Thương Tùng phong **sau khi trận vỡ** | đỉnh lún mấy chục trượng, tùng cổ thụ nghiêng đổ, **cầu đá gãy giữa** (hai mố cầu trơ trọi), mảnh bạch ngọc vỡ rải đài | trời xám | 29, 30 |
 | B55 | **tam hợp viện nhà VL** (sau 5 năm) | thay B03/B05: ba dãy nhà ngói mới quanh sân vuông, cổng gỗ có **chữ Phúc lớn** đỏ, góc sân xưởng mộc (bàn bào, phôi gỗ, tượng gỗ dở của học trò), bếp có ống khói; trong nhà chính: bàn ăn lớn | mờ sáng → ngày → khuya đèn dầu | 30, 31 |
 | B56 | núi trọc + hang bế quan lần hai | ngọn núi trọc lốc xám nâu; trong hang: **mạch nước ngầm** chảy trong khe đá, phân + dấu chân thú; cửa hang bị **đá chồng kín** | trưa khô; trong hang tối, nước lấp lánh | 32 |
-| B57 | thung lũng trước hang (sau 4 năm) | đống đá cửa hang thành **vách rêu phủ dây leo** kín mít; hàng chục dã thú + dị thú (hươu sừng ngọc, cáo lông bạc, **mặc tinh thú**) nằm phục thổ nạp | chiều trong; khi thần thức quét: tối sầm một nhịp | 32 |
+| B57 | thung lũng trước hang (sau 4 năm) | đống đá cửa hang thành **vách rêu phủ dây leo** kín mít; hàng chục dã thú + dị thú (hươu sừng ngọc, cáo lông bạc, **tinh thú**) nằm phục thổ nạp | chiều trong; khi thần thức quét: tối sầm một nhịp | 32 |
 | B58 | quan đạo + rừng ven đường | đường đất rộng bụi vàng, hàng cây hai bên, đồng cỏ; một khu rừng rậm sát đường (chỗ hai kẻ nấp) | trưa hè → chiều xiên | 33 |
 | B59 | bãi trại ven quan đạo | khoảng đất trống: **hơn mười xe ngựa xếp vòng tròn**, ngựa buộc chung, lều vải, **đống lửa trại** giữa vòng, vò rượu; ngoài vòng tối, rừng thưa | hoàng hôn → đêm lửa cam | 33, 34 |
 | B59 (thêm) | bãi trại — đêm cướp | **cây lớn** tán rộng sát rìa trại (phải-sau, chỗ Trương Hổ nấp); đất quanh vòng xe **trồi cát** (hắc y bò lên); về sau mây đen che trăng, lửa rạp | đêm lửa cam → mây đen | 34, 35 |
@@ -81,7 +81,7 @@ Nối tiếp `kich-ban/boi-canh-c1-10.md` (B01–B29 giữ mã). Mã mới từ 
 | B61 | **Đằng gia thành** | thị trấn tu chân: tường thấp đá xám, cổng gỗ có **cờ Đằng gia vàng nhạt**, bảng đá "cấm đấu"; trong: phố nhỏ nhà ngói thấp, sạp hàng pháp khí/ linh thảo, tu sĩ qua lại | ban ngày nắng trong | 37 → |
 | B62 | phòng khách điếm Đằng gia thành + hành lang | phòng gỗ: chiếu, bàn thấp, đèn dầu; **cửa phòng (phải)**, **cửa sổ (trái)**; hành lang gỗ ngoài cửa (Trương Hổ ngồi canh) | chiều → đêm đèn dầu → rạng sáng → sáng | 37 → |
 | B63 | hoang mạc | cát vàng, gò đá, không một bóng cây; xa về tây là dải rừng sẫm | nắng gắt, bụi | 38 |
-| B64 | **Man Hoang tùng lâm** | ngoài: rừng liên miên, **sương tím đen** lượn trên tán; trong: cổ thụ chọc trời, lá mục dày, rết rắn, kỳ hoa dị thảo, **chướng khí vàng đục**, dây leo (có **lam tuyến đằng** chỉ lam); về sau: sông nhỏ, khoảng trống cây bị nhổ gốc (thi mị) | ngày xanh tối, chùm nắng lọt lá; đêm trăng | 38 → |
+| B64 | **Man Hoang tùng lâm** | ngoài: rừng liên miên, **sương tím đen** lượn trên tán; trong: cổ thụ chọc trời, lá mục dày, rết rắn, kỳ hoa dị thảo, **chướng khí vàng đục**, dây leo (có **dây mây xanh** chỉ lam); về sau: sông nhỏ, khoảng trống cây bị nhổ gốc (thi mị) | ngày xanh tối, chùm nắng lọt lá; đêm trăng | 38 → |
 | B65 | hốc cây trong cổ thụ (đoạt cơ) | hốc khoét trong thân cây khổng lồ, hẹp, ẩm, vách gỗ thô; khe sáng lọt vào; ngoài cửa hốc tiểu kiếm lượn canh | tối → sáng sớm xanh | 40 |
 | B66 | **phế tích thành chết** (trong Man Hoang tùng lâm) | thành nghìn vạn người đã chết: nhà sập vô biên, dây leo quấn khắp, cỏ dại, phân thú, **đất nứt như sẹo**, **khối kim loại khổng lồ tàn khuyết**, tường đổ; vài gian còn nguyên — **đồ sứ trên đất**, có cái sót chất đen; chỗ ở tạm của VL: gian sập đã dọn + đá bày trận quanh | ngày xám; đêm **hàn khí xanh lam** đặc như nước | 41 → |
 | B67 | tháp gãy + hai tượng (nguồn cột sáng) | **trụ đá tròn khổng lồ gãy giữa thân**; **hai pho tượng cầm cự kiếm** hai bên; **chóp tháp dài ~30 trượng** đè lên tượng; trên chóp **thạch châu đường kính ~2 trượng** phát **cột sáng trắng** (chu kỳ ~nửa canh giờ, theo nắng) | ngày | 41 → |

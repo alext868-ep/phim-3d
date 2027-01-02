@@ -25,7 +25,7 @@ Trong vườn: **Tôn trái, VL phải** (VL đến từ cổng bên phải). B�
 
 #### S27-01 · 3.4s · TOÀN · MÁY: YÊN
 - Hình Tập 26 S26-34 (rết mang đoàn Huyền Đạo Tông bay đi) → S26-45 (quầng đỏ TDN) → S26-50 (Tôn ngược sáng ở cửa). Chữ "**Tập trước**".
-- DẪN: "Huyền Đạo Tông thắng, báo rằng ngày mai thuỷ tổ Phác Nam Tử sẽ tới. Tư Đồ Nam nói Vương Lâm đã là Ngưng Khí tầng mười bốn — thì sư phụ Tôn Đại Trụ đẩy cửa bước vào."
+- DẪN: "Huyền Đạo Tông thắng, báo rằng ngày mai lão tổ Phác Nam Tử sẽ tới. Tư Đồ Nam nói Vương Lâm đã là Ngưng Khí tầng mười bốn — thì sư phụ Tôn Đại Trụ đẩy cửa bước vào."
 
 #### S27-02 · 2.6s · đen → chữ
 - **TIÊN NGHỊCH** — "Tập 27: Chén trà".
@@ -55,7 +55,7 @@ Trong vườn: **Tôn trái, VL phải** (VL đến từ cổng bên phải). B�
 
 #### S27-08 · 4.6s · TRUNG TON · MÁY: YÊN
 - Diễn: TON thở dài, nhìn về phía Thương Tùng phong.
-- TON: "Ở đây **hết chỗ sống** rồi. Thuỷ tổ Huyền Đạo Tông tới — ai nấy đều phải chạy lấy mạng."
+- TON: "Ở đây **hết chỗ sống** rồi. Lão tổ Huyền Đạo Tông tới — ai nấy đều phải chạy lấy mạng."
 
 #### S27-09 · 3.2s · CẬN chén trà · MÁY: YÊN
 - Diễn: **thần thức VL** (gợn sóng trong suốt) lướt qua chén — trong nước trà **ánh lên những đốm linh khí** li ti.

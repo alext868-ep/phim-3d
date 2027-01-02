@@ -5,17 +5,17 @@ Mã: VL = vuong-lam-15t-ao-do · KD = ký danh quần chúng (truong-ho nhuộm)
 Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
 ## Mạch
-- **Mở (0–15s):** nhắc: VL bị giao quản Tạp Vụ Xứ, quyết làm hỏng bét để bị đổi; đám ký danh quỳ xin tha. → tiêu đề.
+- **Mở (0–15s):** nhắc: VL bị giao quản phòng tạp vụ, quyết làm hỏng bét để bị đổi; đám ký danh quỳ xin tha. → tiêu đề.
 - **Đấu tố nhau (15–55s) — hài:** anh em Triệu Tiểu Nhị/Tiểu Tam tố nhau; kẻ "chưa từng nói xấu"; hai nữ ký danh õng ẹo đòi "tối tới hầu"; VL quát "câm hết!"
 - **Chia việc trả thù (55–110s):** gánh nước 20 chum, giặt 500 cân áo, quét cả phái, **dọn nhà xí — thấy một con ruồi thì ở luôn trong đó**, hái 500 cân thuốc (ngất xỉu); chỉ đúng từng khuôn mặt từng mỉa mình.
 - **Công khai đòi hối lộ (110–150s):** giao "mặt lạ" giữ sổ lễ; một đứa dâng 3 tiên phù → 20 chum còn 5; "ghi giấy, mười ngày một lượt"; đóng sầm cửa; ai nấy chửi thầm.
 - **Tu luyện trong kho tạp vật (150–190s):** gian kho hẻo lánh; hai tháng; ký danh không xong việc → dâng phù; không ai đổi người; biệt danh "**Hắc Tâm Vương**".
 - **Ngưng Khí tầng hai (190–230s) — khối đột phá:** tầng một cực hạn; mở khẩu quyết — **thành công**; tạp chất đen lần hai; soi nước: **mắt sáng như chớp**; dẫn lực 8–9/10 → nhấc **tảng đá lớn** (khối tiên pháp).
-- **Tuyết (230–270s):** đông, tỉ thí nội môn + đại tái ký danh mười năm một lần — chuyện Tạp Vụ Xứ bị gác; **tuyết lớn phong núi**; VL đứng giữa sân, **dẫn lực tuỳ tâm — tuyết tản ra quanh người không bông nào chạm áo** (hình đẹp nhất tập); nhớ nhà: lò sưởi, cha khắc gỗ, mẹ muối dưa, con quay gỗ; giấu vào lòng.
+- **Tuyết (230–270s):** đông, tỉ thí nội môn + đại tái ký danh mười năm một lần — chuyện phòng tạp vụ bị gác; **tuyết lớn phong núi**; VL đứng giữa sân, **dẫn lực tuỳ tâm — tuyết tản ra quanh người không bông nào chạm áo** (hình đẹp nhất tập); nhớ nhà: lò sưởi, cha khắc gỗ, mẹ muối dưa, con quay gỗ; giấu vào lòng.
 - **Kết (270–285s):** thần thức quét thấy Vương Hạo; "anh không lạnh à?"; "ta tầng hai rồi" — "thôi đi!"; VH mang phần đan dược; đỏ mặt: "**cho em mượn ít tiên phù được không?**" "Tập sau: Tuyết thuỷ".
 
 ## Ánh sáng
-sân Tạp Vụ Xứ trưa nắng (tiếp Tập 14) → chiều (chia việc) → đêm gian kho: một khe sáng trăng + đèn dầu nhỏ → mộng cảnh lam → suối rạng sáng (soi mặt) → trưa Tạp Vụ Xứ (tảng đá) → **đông: tuyết trắng xám, trời chì, ánh sáng dịu không bóng gắt**; hồi ức nhà: **ánh lửa lò sưởi cam** ấm rực (tương phản) → phòng: nước nóng bốc hơi.
+sân phòng tạp vụ trưa nắng (tiếp Tập 14) → chiều (chia việc) → đêm gian kho: một khe sáng trăng + đèn dầu nhỏ → mộng cảnh lam → suối rạng sáng (soi mặt) → trưa phòng tạp vụ (tảng đá) → **đông: tuyết trắng xám, trời chì, ánh sáng dịu không bóng gắt**; hồi ức nhà: **ánh lửa lò sưởi cam** ấm rực (tương phản) → phòng: nước nóng bốc hơi.
 
 ## Trục
 Giữ bố cục đảo ngược của Tập 14: VL **trên hiên (phải, cao)**, ký danh **dưới sân (trái)**. Người được giao việc nặng bị "đẩy" ra **trái**; kẻ dâng lễ bước **lên phải**. Cảnh tuyết: VL nhìn về **trái** (hướng làng — quá khứ).
@@ -26,7 +26,7 @@ Giữ bố cục đảo ngược của Tập 14: VL **trên hiên (phải, cao)*
 
 #### S15-01 · 3.0s · TOÀN · MÁY: YÊN
 - Hình Tập 14 S14-58 (VL trên hiên, trăm ký danh quỳ). Chữ "**Tập trước**".
-- DẪN: "Bị ép quản Tạp Vụ Xứ, Vương Lâm quyết làm cho nơi này hỏng bét — để bị đổi đi, yên tâm tu luyện. Và tiện thể… báo thù."
+- DẪN: "Bị ép quản phòng tạp vụ, Vương Lâm quyết làm cho nơi này hỏng bét — để bị đổi đi, yên tâm tu luyện. Và tiện thể… báo thù."
 
 #### S15-02 · 2.6s · đen → chữ
 - **TIÊN NGHỊCH** — "Tập 15: Hắc Tâm Vương".
@@ -107,7 +107,7 @@ Giữ bố cục đảo ngược của Tập 14: VL **trên hiên (phải, cao)*
 
 #### S15-20 · 3.6s · CẬN VL · MÁY: YÊN
 - Diễn: VL ngừng tay, **ngẫm nghĩ**.
-- NGHĨ VL: "Việc này chúng làm không xong — ngoài đi tìm trưởng lão chẳng còn đường nào. Nhưng nếu trên kia vẫn không động tĩnh… thì phiền. **Phải làm cho to hơn nữa** — để cả phái biết, Vương Lâm ta ngồi ở Tạp Vụ Xứ là một **sai lầm lớn**!"
+- NGHĨ VL: "Việc này chúng làm không xong — ngoài đi tìm trưởng lão chẳng còn đường nào. Nhưng nếu trên kia vẫn không động tĩnh… thì phiền. **Phải làm cho to hơn nữa** — để cả phái biết, Vương Lâm ta ngồi ở phòng tạp vụ là một **sai lầm lớn**!"
 
 #### S15-21 · 4.4s · TRUNG TL · MÁY: YÊN
 - Diễn: VL chỉ một **khuôn mặt lạ** (TL — người mới, chưa từng dính líu).
@@ -140,8 +140,8 @@ Giữ bố cục đảo ngược của Tập 14: VL **trên hiên (phải, cao)*
 
 ## ĐOẠN E — TU LUYỆN TRONG KHO
 
-#### S15-28 · 4.0s · TOÀN Tạp Vụ Xứ vắng · MÁY: YÊN
-- Diễn: VL đi một vòng khắp Tạp Vụ Xứ, **gõ vách, mở từng cửa**; cuối dãy sau, sau một cánh cửa hẻo lánh: **gian kho tạp vật** nhỏ chất ngổn ngang.
+#### S15-28 · 4.0s · TOÀN phòng tạp vụ vắng · MÁY: YÊN
+- Diễn: VL đi một vòng khắp phòng tạp vụ, **gõ vách, mở từng cửa**; cuối dãy sau, sau một cánh cửa hẻo lánh: **gian kho tạp vật** nhỏ chất ngổn ngang.
 
 #### S15-29 · 3.6s · TRUNG gian kho · MÁY: YÊN
 - Bối cảnh: kho tạp vật (B26 sau): chổi, thùng hỏng, bao tải; một khe sáng trăng từ lỗ thông gió.
@@ -155,9 +155,9 @@ Giữ bố cục đảo ngược của Tập 14: VL **trên hiên (phải, cao)*
 - NGHĨ VL: "Đã tới mức này rồi… sao các sư bá trưởng lão **vẫn chưa đổi người**? Chẳng lẽ… phải quá đáng hơn nữa?"
 
 #### S15-32 · 5.0s · TRUNG KD xì xào · MÁY: YÊN
-- Bối cảnh: B27 lối đi, KD gánh nước ngang qua, ghé tai nhau liếc về Tạp Vụ Xứ.
+- Bối cảnh: B27 lối đi, KD gánh nước ngang qua, ghé tai nhau liếc về phòng tạp vụ.
 - KD1: "Phế vật, vô sỉ…" — KD2 (hạ giọng): "Giờ còn có tên mới — '**Hắc Tâm Vương**'!"
-- DẪN: "So với 'Hoàng Thử Lang' của họ Lưu — cảnh giới cao hơn hẳn một bậc."
+- DẪN: "So với 'con chồn' của họ Lưu — cảnh giới cao hơn hẳn một bậc."
 - Nhấn: hài.
 
 ## ĐOẠN F — NGƯNG KHÍ TẦNG HAI
@@ -190,7 +190,7 @@ Giữ bố cục đảo ngược của Tập 14: VL **trên hiên (phải, cao)*
 - Mộng cảnh: VL chỉ tay — hồ lô nhấc lên, hạ xuống **liên tục đều đặn**; chữ đếm "**9/10**".
 - DẪN: "Một năm rưỡi trong mộng — dẫn lực thuật giờ mười lần đã thành tám chín."
 
-#### S15-40 · 5.6s · TOÀN sân Tạp Vụ Xứ · MÁY: YÊN — KHỐI tiên pháp (CHẬM 1.6–4.6s)
+#### S15-40 · 5.6s · TOÀN sân phòng tạp vụ · MÁY: YÊN — KHỐI tiên pháp (CHẬM 1.6–4.6s)
 - Bối cảnh: B26 sân trưa, một **tảng đá lớn** cao ngang ngực.
 - Diễn: VL đứng cách năm bước, giơ tay, bấm quyết → quanh tảng đá **méo không khí** (bàn tay vô hình) → tảng đá **rung, nứt đất quanh chân**, **nhấc lên khỏi mặt đất** nửa thước (đất vụn rơi lả tả) → lơ lửng rung rung → VL **gồng mặt**, từ từ hạ xuống "**ình**" (VA, bụi toả tròn).
 - HU: bàn tay vô hình, đất vụn rơi, bụi toả (chính) · ÂT: đá nghiến, "ình" trầm.
@@ -199,7 +199,7 @@ Giữ bố cục đảo ngược của Tập 14: VL **trên hiên (phải, cao)*
 
 #### S15-41 · 4.0s · hình minh hoạ đông · MÁY: YÊN
 - Hình: sân đá lớn Chính Viện treo cờ đỏ chuẩn bị tỉ thí; cắt: ký danh tụ tập thì thầm, **mắt hừng hực**. Chữ góc "**Mùa đông**".
-- DẪN: "Vào đông, cả phái lo chuẩn bị **tỉ thí nội môn cuối năm**. Năm nay lại đúng dịp **đại tái ký danh mười năm một lần** — ba người đứng đầu được làm đồng tử nội môn. Ký danh nào cũng mài dao chờ, ngấm ngầm tính toán. Chuyện Tạp Vụ Xứ… bị gác lại, không ai ngó ngàng."
+- DẪN: "Vào đông, cả phái lo chuẩn bị **tỉ thí nội môn cuối năm**. Năm nay lại đúng dịp **đại tái ký danh mười năm một lần** — ba người đứng đầu được làm đồng tử nội môn. Ký danh nào cũng mài dao chờ, ngấm ngầm tính toán. Chuyện phòng tạp vụ… bị gác lại, không ai ngó ngàng."
 
 #### S15-42 · 3.0s · CẬN VL · MÁY: YÊN
 - Diễn: VL thất vọng lắc đầu, rồi nhún vai.
@@ -207,7 +207,7 @@ Giữ bố cục đảo ngược của Tập 14: VL **trên hiên (phải, cao)*
 
 #### S15-43 · 5.0s · TOÀN Hằng Nhạc tuyết · MÁY: hạ 8% (lộ cảnh — mùa mới)
 - Bối cảnh/giờ: **tuyết lớn phong núi**, bông tuyết to như lông ngỗng; mái ngói, cây tùng phủ trắng, núi xa mờ trắng.
-- Diễn: máy hạ chậm từ trời tuyết xuống sân Tạp Vụ Xứ.
+- Diễn: máy hạ chậm từ trời tuyết xuống sân phòng tạp vụ.
 - DẪN: "Nghìn dặm băng phong, vạn dặm tuyết bay."
 - ÂT: gió tuyết rì rào, tĩnh lặng.
 
@@ -266,7 +266,7 @@ Giữ bố cục đảo ngược của Tập 14: VL **trên hiên (phải, cao)*
 - NGHĨ VL: "Nói thật — người ta lại không tin. Nói dối che đậy — có khi lại bị nghi." (ngưng) "Ta với Vương Hạo… chưa thân tới mức đó."
 
 #### S15-56 · 3.6s · TRUNG trong phòng · MÁY: YÊN
-- Bối cảnh: phòng VL ở Tạp Vụ Xứ, ấm nước trên lò nhỏ.
+- Bối cảnh: phòng VL ở phòng tạp vụ, ấm nước trên lò nhỏ.
 - Diễn: VL rót **chén nước nóng** (hơi bốc); VH thổi phù phù, nhấp một ngụm.
 - VL: "Hôm nay sao rảnh tới chỗ ta? Đan phòng hết bận rồi à?"
 
@@ -277,7 +277,7 @@ Giữ bố cục đảo ngược của Tập 14: VL **trên hiên (phải, cao)*
 
 #### S15-58 · 5.6s · TCN VH → VL · MÁY: đẩy vào 6% — kết tập
 - Diễn: VH bị nhìn **đỏ mặt**, gãi đầu, rồi **xích lại gần**, hạ giọng thần bí.
-- VH: "Anh Thiết Trụ… nghe nói mấy tháng nay anh ở Tạp Vụ Xứ **sung sướng lắm**?" — VL (nhấp nước): "Vương Hạo, có gì cứ nói thẳng. Giúp được — ta nhất định giúp." — VH (nhìn ra cửa, thì thầm): "Em biết anh là người thông minh… nói thật nhé. Em biết chỗ anh có **nhiều tiên phù thăm nhà** lắm — anh… **cho em mượn ít được không?**"
+- VH: "Anh Thiết Trụ… nghe nói mấy tháng nay anh ở phòng tạp vụ **sung sướng lắm**?" — VL (nhấp nước): "Vương Hạo, có gì cứ nói thẳng. Giúp được — ta nhất định giúp." — VH (nhìn ra cửa, thì thầm): "Em biết anh là người thông minh… nói thật nhé. Em biết chỗ anh có **nhiều tiên phù thăm nhà** lắm — anh… **cho em mượn ít được không?**"
 - Diễn: VL khựng chén nước giữa chừng, nhướng mày.
 - ÂT: trống một tiếng. Chữ: "Tập sau: **Tuyết thuỷ**".
 

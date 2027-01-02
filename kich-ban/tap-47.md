@@ -7,10 +7,10 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 ## Mạch (giữ đủ, đúng thứ tự)
 - **Mở (0–12s):** nhắc: Ngô Vũ, tượng vỡ, ống sao. → tiêu đề.
 - **Thi Âm Tông (12–110s) — DẪN lớn:** ma đạo Triệu quốc, kém **Thiên Đạo Môn** nhưng **đệ nhất bí ẩn**: đệ tử, sơn môn, Nguyên Anh — không ai biết; lời đồn đã bị diệt môn; không bị quên vì **công pháp**: **cả đời luyện một thi thể**; 500 năm trước **Trúc Cơ hậu kỳ có thi khôi Nguyên Anh** — mất tích khó hiểu, cả giới chấn động, ai cũng mơ nhập tông — không ai tìm được sơn môn; **cực tây Triệu quốc** bình nguyên âm hàn + **cửu địa chi khí**; cự kiêu ma đạo phá cấm vào — **không có gì** — trò cười bị chính đạo chê, dần quên; giữa bình nguyên vùng sương — **đầm lầy** — dưới là **hang động khổng lồ**, nhánh nối nhánh, chiếm cả lòng đất — **sơn môn Thi Âm Tông**; hang chính bằng mấy đại điện Hằng Nhạc; **tám cây gỗ tím** thành trận, **49 vòng sáng**; **tám thanh niên** ngồi trên, mỗi người **một quan tài**.
-- **Trận sáng (110–175s):** **5 vòng** — thiếu niên áo lam + quan tài; "từ đâu?" — "nhánh **Lỗ quốc** cấp hai, **Lâm Dịch**, dự **kiểm tra thăng cấp**" — "**động mười tám bên phải**"; mấy người nữa, cao nhất **13 vòng**; rồi **6 → 13 → 28** — "**có tiền bối tới**"; linh khí thu mạnh, vòng vọt lên… **40** — tám người **quỳ một gối**: "**Cung nghênh tiền bối…**"; **43** — **phủ phục hai gối**, mắt cuồng nhiệt (40 = địa vị cao; quá 40 = **thuỷ tổ Nguyên Anh**).
+- **Trận sáng (110–175s):** **5 vòng** — thiếu niên áo lam + quan tài; "từ đâu?" — "nhánh **Lỗ quốc** cấp hai, **Lâm Dịch**, dự **kiểm tra thăng cấp**" — "**động mười tám bên phải**"; mấy người nữa, cao nhất **13 vòng**; rồi **6 → 13 → 28** — "**có tiền bối tới**"; linh khí thu mạnh, vòng vọt lên… **40** — tám người **quỳ một gối**: "**Cung nghênh tiền bối…**"; **43** — **phủ phục hai gối**, mắt cuồng nhiệt (40 = địa vị cao; quá 40 = **lão tổ Nguyên Anh**).
 - **Tới (175–215s):** VL ~20 lạnh lùng **áo vải đen** + A Ngốc chín lá bùa; hàn khí toả; "ồ?"; VL **phun kiếm** lượn chĩa tám cây; tám người **tầng 15** — chém được trong chớp mắt; A Ngốc đứng yên nhìn **ký hiệu trên gỗ**, trầm tư; "tiền bối là…?" — "**Vương Lâm** — phiền báo **Dạ Tự Tại sư thúc**, có việc quan trọng"; "không quyết được — gặp **chấp sự trưởng lão**?"
-- **Đường hang (215–275s):** thanh niên kính VL (Trúc Cơ), tò mò A Ngốc; VL nhìn quan tài — **xác khô mở mắt sát cơ** — thanh niên vỗ quan tài: thi khôi sư phụ tặng, **thu khi dọn vực ngoại chiến trường**; VL: "**Trúc Cơ sơ kỳ** — không tệ" — y kinh (quan tài chặn thần thức); "thi khôi của ngài?" — gật; "linh tính như **phi thiên la sát** của Dạ thuỷ tổ"; A Ngốc nhe răng gào — "**nói được**?"; y **lải nhải** không dứt (Thi Âm Tông Triệu quốc là **trạm trung chuyển**, kiểm tra thăng cấp cấp 1–2…); VL chịu không nổi **bay vọt ra**.
-- **Mộc Nhũng (275–345s):** hang **năm cột đá**, **cầu lửa lam** trên mỗi cột; lão **tóc hạc mặt trẻ** thổ nạp — khí xanh vào thất khiếu rồi vào cột; **Trúc Cơ trung kỳ**; "**43 vòng**, muốn gặp Dạ thuỷ tổ"; "ai mở trận?" — "**Ngô Vũ!**" — "thuỷ tổ mất tích mấy trăm năm? ngươi là gì?" — "**đệ tử**"; "**sư thúc về tông** — vãn bối **Mộc Nhũng**"; đuổi thanh niên (y lẩm bẩm); "sao thuỷ tổ không về?" — "**thi khôi có vấn đề**"; ngọc giản truyền tin; VL hỏi cầu lửa — **lam viêm ma hoả** (kim đan Kết Đan chính đạo, Dạ Tự Tại tế luyện); VL **ngưng khói thành thực** — nghi cuối tan (không biết âm hàn VL khác một trời một vực).
+- **Đường hang (215–275s):** thanh niên kính VL (Trúc Cơ), tò mò A Ngốc; VL nhìn quan tài — **xác khô mở mắt sát cơ** — thanh niên vỗ quan tài: thi khôi sư phụ tặng, **thu khi dọn vực ngoại chiến trường**; VL: "**Trúc Cơ sơ kỳ** — không tệ" — y kinh (quan tài chặn thần thức); "thi khôi của ngài?" — gật; "linh tính như **phi thiên la sát** của Dạ lão tổ"; A Ngốc nhe răng gào — "**nói được**?"; y **lải nhải** không dứt (Thi Âm Tông Triệu quốc là **trạm trung chuyển**, kiểm tra thăng cấp cấp 1–2…); VL chịu không nổi **bay vọt ra**.
+- **Mộc Nhũng (275–345s):** hang **năm cột đá**, **cầu lửa lam** trên mỗi cột; lão **tóc hạc mặt trẻ** thổ nạp — khí xanh vào thất khiếu rồi vào cột; **Trúc Cơ trung kỳ**; "**43 vòng**, muốn gặp Dạ lão tổ"; "ai mở trận?" — "**Ngô Vũ!**" — "lão tổ mất tích mấy trăm năm? ngươi là gì?" — "**đệ tử**"; "**sư thúc về tông** — vãn bối **Mộc Nhũng**"; đuổi thanh niên (y lẩm bẩm); "sao lão tổ không về?" — "**thi khôi có vấn đề**"; ngọc giản truyền tin; VL hỏi cầu lửa — **lam viêm ma hoả** (kim đan Kết Đan chính đạo, Dạ Tự Tại tế luyện); VL **ngưng khói thành thực** — nghi cuối tan (không biết âm hàn VL khác một trời một vực).
 - **Dạ Tự Tại (345–360s):** cầu lửa tối, khói xanh thành **bóng người**, **uy áp**; VL tim đập; MN quỳ; "**Ngươi là đệ tử của sư đệ Ngô Vũ?**" "Tập sau: Lô đỉnh".
 
 ## Ánh sáng
@@ -25,7 +25,7 @@ Hang chính: tám cây gỗ thành vòng, trận **giữa**; VL hiện giữa tr
 
 #### S47-01 · 3.2s · TOÀN · MÁY: YÊN
 - Hình Tập 46 S46-21 (Ngô Vũ tiểu nhân) → S46-67 (tượng vỡ) → S46-73 (ống sao). Chữ "**Tập trước**".
-- DẪN: "Nguyên anh Ngô Vũ — thuỷ tổ Thi Âm Tông — mở truyền tống trận, nhờ Vương Lâm tới tông cầu cứu sư huynh Dạ Tự Tại. Vương Lâm cùng A Ngốc bị hút vào ống sao."
+- DẪN: "Nguyên anh Ngô Vũ — lão tổ Thi Âm Tông — mở truyền tống trận, nhờ Vương Lâm tới tông cầu cứu sư huynh Dạ Tự Tại. Vương Lâm cùng A Ngốc bị hút vào ống sao."
 
 #### S47-02 · 2.6s · đen → chữ
 - **TIÊN NGHỊCH** — "Tập 47: Thi Âm Tông".
@@ -131,7 +131,7 @@ Hang chính: tám cây gỗ thành vòng, trận **giữa**; VL hiện giữa tr
 
 #### S47-25 · 6.0s · TOÀN tám người phủ phục · MÁY: YÊN
 - Diễn: tám người mặt **đổi liên tục**, vẻ kinh hãi tan — thay bằng **cuồng nhiệt gần như sùng bái**; từ quỳ một gối đổi thành **phủ phục hai gối**, ngẩng đầu nhìn chằm trận.
-- DẪN: "Trận này mà sáng **bốn mươi vòng** — nghĩa là người tới có **địa vị cao** trong Thi Âm Tông. Quá bốn mươi vòng — ngoài địa vị cao, còn nghĩa là người tới là **thuỷ tổ Nguyên Anh**."
+- DẪN: "Trận này mà sáng **bốn mươi vòng** — nghĩa là người tới có **địa vị cao** trong Thi Âm Tông. Quá bốn mươi vòng — ngoài địa vị cao, còn nghĩa là người tới là **lão tổ Nguyên Anh**."
 
 ## ĐOẠN D — TỚI
 
@@ -196,7 +196,7 @@ Hang chính: tám cây gỗ thành vòng, trận **giữa**; VL hiện giữa tr
 
 #### S47-40 · 5.0s · TRUNG TDD nhìn QN · MÁY: YÊN
 - Diễn: mặt thanh niên **tò mò**, nhìn kỹ A Ngốc hồi lâu, kinh ngạc.
-- TDD: "Tiền bối — thi khôi này **linh tính dồi dào** thế — ngài tế luyện thế nào vậy? Thi khôi có linh tính thế này — chỉ có **phi thiên la sát** của **Dạ thuỷ tổ** mới có."
+- TDD: "Tiền bối — thi khôi này **linh tính dồi dào** thế — ngài tế luyện thế nào vậy? Thi khôi có linh tính thế này — chỉ có **phi thiên la sát** của **Dạ lão tổ** mới có."
 - CHÚ THÍCH: "**Phi thiên la sát**".
 - Diễn: VL27A liếc y, **không nói có không**.
 
@@ -232,7 +232,7 @@ Hang chính: tám cây gỗ thành vòng, trận **giữa**; VL hiện giữa tr
 
 #### S47-48 · 4.0s · TRUNG TDD · MÁY: YÊN
 - Diễn: thanh niên cũng bay vào, thấy lão, lập tức cung kính ôm quyền.
-- TDD: "Trưởng lão — vị tiền bối này vừa ra từ truyền tống trận, **mở bốn mươi ba vòng sáng** — muốn gặp **Dạ thuỷ tổ**."
+- TDD: "Trưởng lão — vị tiền bối này vừa ra từ truyền tống trận, **mở bốn mươi ba vòng sáng** — muốn gặp **Dạ lão tổ**."
 
 #### S47-49 · 4.0s · CẬN MN · MÁY: YÊN
 - Diễn: nghe tới đây — mặt lão **đổi sắc**, vẻ lạnh nhạt **tan biến**, nhìn VL27A **kỳ lạ**, trầm giọng.
@@ -241,7 +241,7 @@ Hang chính: tám cây gỗ thành vòng, trận **giữa**; VL hiện giữa tr
 
 #### S47-50 · 4.6s · CẬN MN · MÁY: YÊN
 - Diễn: nghe cái tên ấy — mặt lão **lại đổi**, **đứng bật dậy**.
-- MN: "**Ngô Vũ thuỷ tổ** — người đã **mất tích mấy trăm năm**? Ngài ấy…… ngươi là **gì của ngài**?"
+- MN: "**Ngô Vũ lão tổ** — người đã **mất tích mấy trăm năm**? Ngài ấy…… ngươi là **gì của ngài**?"
 - VL27A (liếc): "**Đệ tử.**"
 
 #### S47-51 · 5.0s · CẬN MN · MÁY: YÊN
@@ -255,12 +255,12 @@ Hang chính: tám cây gỗ thành vòng, trận **giữa**; VL hiện giữa tr
 
 #### S47-53 · 4.0s · TRUNG MN + TDD · MÁY: YÊN
 - Diễn: MN cười lớn, quay sang liếc thanh niên, **sầm mặt** quát.
-- MN: "Không có việc của ngươi nữa — về đi! **Vương sư thúc** để ta đưa tới chỗ Dạ thuỷ tổ."
+- MN: "Không có việc của ngươi nữa — về đi! **Vương sư thúc** để ta đưa tới chỗ Dạ lão tổ."
 - Diễn: thanh niên vội vâng dạ, quay người — miệng **lẩm bẩm không thành tiếng** mấy câu — bay đi nhanh (hài).
 
 #### S47-54 · 5.0s · TRUNG MN mời · MÁY: YÊN
 - Diễn: thanh niên đi rồi — MN **nhiệt tình** mời VL27A bay lên cột đá, cười hỏi.
-- MN: "**Vương huynh** — không biết sao lần này **thuỷ tổ không cùng về**?"
+- MN: "**Vương huynh** — không biết sao lần này **lão tổ không cùng về**?"
 
 #### S47-55 · 4.0s · CẬN VL27A · MÁY: YÊN
 - Diễn: VL27A nhìn đối phương **đầy ẩn ý**, giọng tuỳ ý.
@@ -268,18 +268,18 @@ Hang chính: tám cây gỗ thành vòng, trận **giữa**; VL hiện giữa tr
 
 #### S47-56 · 5.0s · TRUNG MN · MÁY: YÊN
 - Diễn: MN gật gù.
-- MN: "Thi khôi của Ngô Vũ thuỷ tổ — là loại **chỉ kém phi thiên la sát** của Dạ thuỷ tổ. Thi khôi **cấp càng cao**, càng **dễ có vấn đề**. Nhưng với tu vi của thuỷ tổ — chắc xử lý **dễ như trở bàn tay**."
+- MN: "Thi khôi của Ngô Vũ lão tổ — là loại **chỉ kém phi thiên la sát** của Dạ lão tổ. Thi khôi **cấp càng cao**, càng **dễ có vấn đề**. Nhưng với tu vi của lão tổ — chắc xử lý **dễ như trở bàn tay**."
 - Diễn: vừa nói vừa **dò xét mặt VL27A** — VL27A **trước sau điềm tĩnh**.
 
 #### S47-57 · 4.6s · CẬN tay MN · MÁY: YÊN + VA — KHỐI (CHẬM 0.4–3.0s)
-- Diễn: MN trầm ngâm: "Vương huynh chờ chút — ta **liên lạc Dạ thuỷ tổ** ngay." — vỗ túi tế **một ngọc giản**, cầm ngưng thần một lát rồi **ném ra**; ngọc giản loé mấy lần, nhanh chóng **chui vào một lối hang**.
+- Diễn: MN trầm ngâm: "Vương huynh chờ chút — ta **liên lạc Dạ lão tổ** ngay." — vỗ túi tế **một ngọc giản**, cầm ngưng thần một lát rồi **ném ra**; ngọc giản loé mấy lần, nhanh chóng **chui vào một lối hang**.
 
 #### S47-58 · 4.6s · CẬN VL27A nhìn cầu lửa · MÁY: YÊN
 - Diễn: MN nhìn A Ngốc, định nói — VL27A **lên tiếng trước**, nhìn cầu lửa lam trên các cột, hơi kinh ngạc.
 - VL27A: "Mộc huynh — khí tức cầu lửa lam này toả ra **âm mà có dương** — **không phải vật thường**."
 
 #### S47-59 · 6.0s · TRUNG MN · MÁY: YÊN
-- MN (cười lớn): "Vương huynh — **lam viêm ma hoả** này do **kim đan** của mấy cao thủ **Kết Đan** chính đạo liên minh **mấy trăm năm trước** hoá thành; sau được **Dạ Tự Tại thuỷ tổ** tế luyện — thành **một bảo vật nữa** của Thi Âm Tông ta. Với việc tu luyện của bọn ta — lợi ích rất nhiều; nhất là **thi khôi**, càng có lợi lớn."
+- MN (cười lớn): "Vương huynh — **lam viêm ma hoả** này do **kim đan** của mấy cao thủ **Kết Đan** chính đạo liên minh **mấy trăm năm trước** hoá thành; sau được **Dạ Tự Tại lão tổ** tế luyện — thành **một bảo vật nữa** của Thi Âm Tông ta. Với việc tu luyện của bọn ta — lợi ích rất nhiều; nhất là **thi khôi**, càng có lợi lớn."
 - CHÚ THÍCH: "**Lam viêm ma hoả**".
 
 #### S47-60 · 5.0s · CẬN tay VL27A · MÁY: YÊN — KHỐI (CHẬM 0.6–4.0s) — ĐIỂM NHẤN
@@ -312,4 +312,4 @@ Hang chính: tám cây gỗ thành vòng, trận **giữa**; VL hiện giữa tr
 **Nhân vật cần:** **VL27A (mới — áo đen)**, QN, **TG8 ×8 + LDX + TDD (de-tu-thi-am, mới)**, **MN (mới)**, **DTT (mới — dạng bóng khói)**; minh hoạ: cự kiêu ma đạo, chính đạo cười (quần chúng đổi áo). **Bối cảnh:** **B71 bình nguyên cực tây (mới)**, đầm lầy sương, **B72 mạng hang + đường hang (mới)**, **B73 hang chính + trận tám cây gỗ tím (mới)**, **B74 hang năm cột + lam viêm ma hoả (mới)**. **Đạo cụ:** **quan tài lơ lửng ×10 (mới)**, ngọc giản truyền tin. **Hiệu ứng mới:** 49 vòng sáng bừng theo số, linh khí thu mạnh, quan tài lơ lửng theo người, mắt xác mở trong khe quan tài, khí xanh tuần hoàn thất khiếu ↔ cột, ngọc giản bay chui vào hang, **khói lam ngưng thành cầu băng**, **khói xanh tụ thành bóng người + uy áp**.
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
-- Viết thẳng từ chữ gốc phần cuối chương 94 và chương 95 (bản Khởi Điểm hiện hành): đủ theo thứ tự — DẪN Thi Âm Tông (ma đạo, kém Thiên Đạo Môn, bí ẩn nhất; không ai biết đệ tử/ sơn môn/ Nguyên Anh; đồn bị diệt môn; thấp điệu nhưng không bị quên vì công pháp; một đời một thi; kỳ tích — 500 năm trước Trúc Cơ hậu kỳ có thi khôi Nguyên Anh, mất tích, chấn động, ai cũng mơ nhập, không tìm được sơn môn); bình nguyên cực tây (hàn khí, cửu địa chi khí — Nguyên Anh không muốn chạm, dưới Nguyên Anh chạm là thương; ma đạo phá cấm tìm báu — không có gì, đào đất — không; trò cười, chính đạo chê; bị quên); trung tâm vùng sương — đầm lầy — hang khổng lồ nhánh nối nhánh chiếm cả lòng đất — sơn môn; hang chính bằng mấy đại điện Hằng Nhạc; tám cây gỗ tím thành trận, sóng linh lực không đầu không cuối; ký hiệu cổ; đường sáng huỳnh quang thành 49 vòng; tám thanh niên, tám quan tài; 5 vòng — thiếu niên áo lam + quan tài, "từ đâu", "Lỗ quốc cấp hai Lâm Dịch, kiểm tra thăng cấp", "động 18 bên phải", tính toán chui vào; mấy canh giờ, cao nhất 13 vòng (hai người mở mắt); 6, thêm 7 ("ồ"), 13 → 28 ("có tiền bối tới", bốn người, lạnh mà kính); linh khí thu, ầm ầm, vọt quá 28; bốn người còn lại mở mắt kinh; 40 — đứng dậy quỳ một gối thủ ấn "cung nghênh tiền bối"; (ch95) 43 dừng; từ kinh sang cuồng nhiệt, phủ phục hai gối (40 = địa vị cao, >40 = thuỷ tổ Nguyên Anh); hai bóng: ~20 lạnh lùng điềm tĩnh áo vải đen thẳng tắp + quái nhân da lam chín bùa; hàn khí toả; "ồ", ngạc nhiên; VL phun kiếm chĩa tám cây; tám người tầng 15 — chém trong chớp mắt; A Ngốc thôi ngó nghiêng, nhìn ký hiệu trên gỗ, trầm tư; đứng dậy, "tiền bối là?"; lời nghĩ sẵn "Vương Lâm, báo Dạ Tự Tại sư thúc, có việc quan trọng"; "không quyết được, gặp chấp sự trưởng lão?"; gật, đi, A Ngốc theo; thanh niên nhảy xuống, quan tài theo, "mời"; dọc đường y kính (Trúc Cơ), chú ý A Ngốc; VL nhìn quan tài (hàn khí, sương chặn thần thức, gần Trúc Cơ trung kỳ nhìn thấu — xác khô như ngủ, mở mắt sát cơ); y vỗ quan tài, "sư phụ tặng, thu khi dọn vực ngoại chiến trường, ngũ cảm nhạy, sát khí nặng"; "Trúc Cơ sơ kỳ, không tệ"; y kinh (quan tài chặn thần thức → có khi hậu kỳ), càng kính; "thi khôi của ngài?" — gật; "linh tính như phi thiên la sát của Dạ thuỷ tổ"; không đáp; A Ngốc bực nhe răng gào; "đã nói được?"; VL nhíu mày, y hỏi mãi, tự nói (thi khôi → đồng môn → sư phụ → sư tổ); VL nghe ra đại khái; "trạm trung chuyển cấp 4–5 xuống 1–2, kiểm tra thăng cấp ở đây"; hang rộng dần, y vẫn lải nhải, VL tăng tốc bay ra; hang nhỏ hơn, năm cột đá, cầu lửa lam, hơi ấm; lão tóc hạc mặt trẻ, hồng hào, tóc bay không gió, khí xanh vào thất khiếu rồi vào cột — tuần hoàn; lão mở mắt tinh quang; Trúc Cơ trung kỳ; thanh niên: "43 vòng, muốn gặp Dạ thuỷ tổ"; lão đổi sắc, "ai mở trận?" — "Ngô Vũ!"; đứng bật dậy, "thuỷ tổ mất tích mấy trăm năm? ngươi là gì?" — "đệ tử"; hít hơi (vai vế cực cao, không được đắc tội); "sư thúc về tông, vãn bối Mộc Nhũng, cao danh?" — "Vương Lâm, sư thúc không dám"; cười lớn, đuổi thanh niên; y vâng, lẩm bẩm, đi; mời lên cột, "sao thuỷ tổ không về?" — "thi khôi có vấn đề, gấp xử lý"; "chỉ kém phi thiên la sát, cấp càng cao càng dễ có vấn đề, thuỷ tổ xử lý dễ", dò mặt — VL điềm tĩnh; ngọc giản truyền tin chui vào lối hang; định nói về A Ngốc — VL hỏi trước về cầu lửa (âm mà có dương); lam viêm ma hoả (kim đan mấy Kết Đan chính đạo mấy trăm năm trước, Dạ Tự Tại tế luyện, lợi cho tu luyện nhất là thi khôi); VL dẫn khói lam, nhả âm hàn, co thành cầu lam nhỏ; Mộc Nhũng hơi biến sắc, "ngưng khói thành thực, cần âm hàn thâm hậu, Ngô Vũ sư thúc thương ngươi"; nghi cuối tan (không biết khác một trời một vực); cầu lửa tối, khói xanh tụ thành bóng người, uy áp khổng lồ; VL co đồng tử tim đập; Mộc Nhũng quỳ; giọng âm u "ngươi là đệ tử của sư đệ Ngô Vũ?".
+- Viết thẳng từ chữ gốc phần cuối chương 94 và chương 95 (bản Khởi Điểm hiện hành): đủ theo thứ tự — DẪN Thi Âm Tông (ma đạo, kém Thiên Đạo Môn, bí ẩn nhất; không ai biết đệ tử/ sơn môn/ Nguyên Anh; đồn bị diệt môn; thấp điệu nhưng không bị quên vì công pháp; một đời một thi; kỳ tích — 500 năm trước Trúc Cơ hậu kỳ có thi khôi Nguyên Anh, mất tích, chấn động, ai cũng mơ nhập, không tìm được sơn môn); bình nguyên cực tây (hàn khí, cửu địa chi khí — Nguyên Anh không muốn chạm, dưới Nguyên Anh chạm là thương; ma đạo phá cấm tìm báu — không có gì, đào đất — không; trò cười, chính đạo chê; bị quên); trung tâm vùng sương — đầm lầy — hang khổng lồ nhánh nối nhánh chiếm cả lòng đất — sơn môn; hang chính bằng mấy đại điện Hằng Nhạc; tám cây gỗ tím thành trận, sóng linh lực không đầu không cuối; ký hiệu cổ; đường sáng huỳnh quang thành 49 vòng; tám thanh niên, tám quan tài; 5 vòng — thiếu niên áo lam + quan tài, "từ đâu", "Lỗ quốc cấp hai Lâm Dịch, kiểm tra thăng cấp", "động 18 bên phải", tính toán chui vào; mấy canh giờ, cao nhất 13 vòng (hai người mở mắt); 6, thêm 7 ("ồ"), 13 → 28 ("có tiền bối tới", bốn người, lạnh mà kính); linh khí thu, ầm ầm, vọt quá 28; bốn người còn lại mở mắt kinh; 40 — đứng dậy quỳ một gối thủ ấn "cung nghênh tiền bối"; (ch95) 43 dừng; từ kinh sang cuồng nhiệt, phủ phục hai gối (40 = địa vị cao, >40 = lão tổ Nguyên Anh); hai bóng: ~20 lạnh lùng điềm tĩnh áo vải đen thẳng tắp + quái nhân da lam chín bùa; hàn khí toả; "ồ", ngạc nhiên; VL phun kiếm chĩa tám cây; tám người tầng 15 — chém trong chớp mắt; A Ngốc thôi ngó nghiêng, nhìn ký hiệu trên gỗ, trầm tư; đứng dậy, "tiền bối là?"; lời nghĩ sẵn "Vương Lâm, báo Dạ Tự Tại sư thúc, có việc quan trọng"; "không quyết được, gặp chấp sự trưởng lão?"; gật, đi, A Ngốc theo; thanh niên nhảy xuống, quan tài theo, "mời"; dọc đường y kính (Trúc Cơ), chú ý A Ngốc; VL nhìn quan tài (hàn khí, sương chặn thần thức, gần Trúc Cơ trung kỳ nhìn thấu — xác khô như ngủ, mở mắt sát cơ); y vỗ quan tài, "sư phụ tặng, thu khi dọn vực ngoại chiến trường, ngũ cảm nhạy, sát khí nặng"; "Trúc Cơ sơ kỳ, không tệ"; y kinh (quan tài chặn thần thức → có khi hậu kỳ), càng kính; "thi khôi của ngài?" — gật; "linh tính như phi thiên la sát của Dạ lão tổ"; không đáp; A Ngốc bực nhe răng gào; "đã nói được?"; VL nhíu mày, y hỏi mãi, tự nói (thi khôi → đồng môn → sư phụ → sư tổ); VL nghe ra đại khái; "trạm trung chuyển cấp 4–5 xuống 1–2, kiểm tra thăng cấp ở đây"; hang rộng dần, y vẫn lải nhải, VL tăng tốc bay ra; hang nhỏ hơn, năm cột đá, cầu lửa lam, hơi ấm; lão tóc hạc mặt trẻ, hồng hào, tóc bay không gió, khí xanh vào thất khiếu rồi vào cột — tuần hoàn; lão mở mắt tinh quang; Trúc Cơ trung kỳ; thanh niên: "43 vòng, muốn gặp Dạ lão tổ"; lão đổi sắc, "ai mở trận?" — "Ngô Vũ!"; đứng bật dậy, "lão tổ mất tích mấy trăm năm? ngươi là gì?" — "đệ tử"; hít hơi (vai vế cực cao, không được đắc tội); "sư thúc về tông, vãn bối Mộc Nhũng, cao danh?" — "Vương Lâm, sư thúc không dám"; cười lớn, đuổi thanh niên; y vâng, lẩm bẩm, đi; mời lên cột, "sao lão tổ không về?" — "thi khôi có vấn đề, gấp xử lý"; "chỉ kém phi thiên la sát, cấp càng cao càng dễ có vấn đề, lão tổ xử lý dễ", dò mặt — VL điềm tĩnh; ngọc giản truyền tin chui vào lối hang; định nói về A Ngốc — VL hỏi trước về cầu lửa (âm mà có dương); lam viêm ma hoả (kim đan mấy Kết Đan chính đạo mấy trăm năm trước, Dạ Tự Tại tế luyện, lợi cho tu luyện nhất là thi khôi); VL dẫn khói lam, nhả âm hàn, co thành cầu lam nhỏ; Mộc Nhũng hơi biến sắc, "ngưng khói thành thực, cần âm hàn thâm hậu, Ngô Vũ sư thúc thương ngươi"; nghi cuối tan (không biết khác một trời một vực); cầu lửa tối, khói xanh tụ thành bóng người, uy áp khổng lồ; VL co đồng tử tim đập; Mộc Nhũng quỳ; giọng âm u "ngươi là đệ tử của sư đệ Ngô Vũ?".

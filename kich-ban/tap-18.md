@@ -8,7 +8,7 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 ## Mạch
 - **Mở (0–12s):** nhắc: Tôn xách VL tới đại điện. → tiêu đề.
 - **Đại điện (12–80s):** hơn 40 nội môn (đen, trắng, đỏ — không tím); chưởng môn áo lam; Tôn khúm núm; **lão mặt đỏ mỉa** "thầy nào trò nấy"; Tôn mặt đỏ trắng; chưởng môn: tập huấn, **một vạn Đoạt Linh Đan**, mong có **áo tím**; **màn sáng trắng: "Khai! — Khứ!"** (khối tiên pháp lớn).
-- **Hậu sơn (80–150s):** thung lũng trọc, **vách đá tổ ong**; Vương Trác cười khinh; **Trương Cuồng bay ra từ vách** — giới thiệu hậu sơn (các thuỷ tổ Nguyên Anh bày), 50 bình đan; VL bước lên — Trương Cuồng dò hỏi "chưa tới tầng một?"; "ta đưa ngươi một đoạn" — lực đẩy đưa VL lên cửa hang; VL mặt sầm.
+- **Hậu sơn (80–150s):** thung lũng trọc, **vách đá tổ ong**; Vương Trác cười khinh; **Trương Cuồng bay ra từ vách** — giới thiệu hậu sơn (các lão tổ Nguyên Anh bày), 50 bình đan; VL bước lên — Trương Cuồng dò hỏi "chưa tới tầng một?"; "ta đưa ngươi một đoạn" — lực đẩy đưa VL lên cửa hang; VL mặt sầm.
 - **Hang đá (150–185s):** giường đá, **kéo tay nắm — phiến đá ầm ầm hạ xuống bịt cửa**; hài lòng; thiếu nước — có tuyết thuỷ + tiếng sông.
 - **Hai năm = 13 năm (185–235s) — montage tu luyện:** tầng ba; **bình cảnh tầng bốn — một sức mạnh kỳ lạ chặn lại**; tầng ba **không có giới hạn**; hồ lô sương cuối — không dám đụng.
 - **Ra ngoài (235–285s):** kéo cửa, nắng chói; ẩn tu vi xuống tầng một; **bay xuống bằng dẫn lực** (đã lô hoả thuần thanh); Vương Trác + Tôn Hạo mỉa, ném bình bắt lấy nước; VL thần thức nhìn thấu — **linh lực Tôn Hạo tầng bốn còn yếu hơn mình**; Trương sư huynh quát "đủ rồi!"; VL hỏi (lệch một tầng): "tầng một tới đỉnh sao không đột phá được?"
@@ -102,7 +102,7 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
 #### S18-19 · 6.0s · TCN TC · MÁY: YÊN
 - Diễn: TC quét mắt lạnh qua mọi người.
-- TC: "Các sư đệ — đây là **hậu sơn** của Hằng Nhạc. Gọi là hậu sơn nhưng không thật nằm sau núi Hằng Nhạc — mà là nơi **mấy vị thuỷ tổ Nguyên Anh năm trăm năm trước hợp sức bày ra**, dành riêng cho nội môn tu luyện. Linh khí hơn bên ngoài xa. Đã tới thì tranh thủ từng khắc — kẻ nào lơ là, **đừng trách sư huynh ném ra khỏi hậu sơn**!"
+- TC: "Các sư đệ — đây là **hậu sơn** của Hằng Nhạc. Gọi là hậu sơn nhưng không thật nằm sau núi Hằng Nhạc — mà là nơi **mấy vị lão tổ Nguyên Anh năm trăm năm trước hợp sức bày ra**, dành riêng cho nội môn tu luyện. Linh khí hơn bên ngoài xa. Đã tới thì tranh thủ từng khắc — kẻ nào lơ là, **đừng trách sư huynh ném ra khỏi hậu sơn**!"
 
 #### S18-20 · 3.6s · CẬN VL · MÁY: YÊN
 - Diễn: VL **hơi cúi đầu**, mắt lạnh.
@@ -209,7 +209,7 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
 #### S18-46 · 4.0s · TCN TH2 · MÁY: YÊN
 - Diễn: TH2 (~25, áo trắng) **cười khẩy**, khoanh tay. CHÚ THÍCH: "**Tôn Hạo** — nội môn áo trắng".
-- TH2: "Vương Lâm, ngươi vốn không nên tới đây. Ở Tạp Vụ Xứ lẫn với đám ký danh, còn thấy mình cao sang. Ở đây — **ngươi là kẻ kém nhất**."
+- TH2: "Vương Lâm, ngươi vốn không nên tới đây. Ở phòng tạp vụ lẫn với đám ký danh, còn thấy mình cao sang. Ở đây — **ngươi là kẻ kém nhất**."
 
 #### S18-47 · 4.6s · CẬN VL thần thức · MÁY: YÊN — điểm nhấn bí ẩn
 - Diễn: VL lặng lẽ **quét thần thức** (sóng gợn mờ) qua VT, TH2 → trên đầu hai người hiện **chữ nổi mờ** (góc nhìn VL): VT "**tầng ba**", TH2 "**tầng bốn — đỉnh**"; nhìn xuyên mờ: linh khí trong TH2 **mỏng hơn** của VL.

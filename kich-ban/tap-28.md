@@ -133,7 +133,7 @@ PNT trên trời **phải cao** (về hướng Huyền Đạo Tông, như Tập 
 
 #### S28-28 · 3.6s · TRUNG thấp PNT · MÁY: YÊN
 - Diễn: PNT — **mặt rộng tai to**, mày rậm, **uy nghiêm**, đạo bào đen tím thêu mây lửa; chắp tay sau lưng, nhìn xuống như nhìn kiến.
-- CHÚ THÍCH: "**Phác Nam Tử** — thuỷ tổ Nguyên Anh Huyền Đạo Tông".
+- CHÚ THÍCH: "**Phác Nam Tử** — lão tổ Nguyên Anh Huyền Đạo Tông".
 
 #### S28-29 · 7.0s · CẬN PNT · MÁY: YÊN
 - PNT (cười lạnh): "**Biết rồi còn hỏi!** Hộ sơn đại trận của Hằng Nhạc các ngươi — nếu là **năm trăm năm trước**, lão phu còn kiêng dè mấy phần; giờ nhìn lại — **chẳng qua thế này**! Đợi lão phu **phá xong** rồi hãy nói chuyện với đám tiểu bối các ngươi!"

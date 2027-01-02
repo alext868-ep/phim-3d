@@ -143,7 +143,7 @@ Bậc leo **từ trái-dưới lên phải-trên**. Máy đặt bên **vách** n
 - Diễn: NDT liếc hàng TS, mắt thoáng phức tạp (cô từng như chúng).
 
 #### S03-27 · 4.6s · TCN TAM · MÁY: YÊN
-- Thoại: TAM: "Ba người hợp lệ — đưa tới Tạp Vụ Xứ. Hai mươi lăm kẻ bỏ cuộc — trả về gia tộc. Mười một đứa này, tỉnh lại thì đưa tới Kiếm Linh Các, xem có đứa nào hữu duyên với kiếm linh. Không có — cũng trả về."
+- Thoại: TAM: "Ba người hợp lệ — đưa tới phòng tạp vụ. Hai mươi lăm kẻ bỏ cuộc — trả về gia tộc. Mười một đứa này, tỉnh lại thì đưa tới Kiếm Linh Các, xem có đứa nào hữu duyên với kiếm linh. Không có — cũng trả về."
 - Diễn: nói xong **phất tay áo quay đi**, không nhìn hàng TS.
 
 ## ĐOẠN E — KIẾM LINH CÁC
