@@ -166,3 +166,4 @@ Sinh lại: `python shot/mau-chuan/_viet.py && python giong.py mau-chuan`; Mac: 
 - Đạo cụ mới: thêm một dòng vào `GRIP` (kiểu, trục y/z theo 'ngon'/'cai'/'long', điểm cầm trong hệ đạo cụ). Thiếu → `KIEM cầm nắm: ... chưa có điểm cầm`.
 - Mẫu: `shot/mau-chuan/m05` (bữa cơm: gắp vào bát con, hút tẩu). Lỗi đã soát: `xuat/LOI-CAM-NAM.md`.
 - **Đeo lưng** (backlog B2): `cam` đồ dài (`cu-phu`, `vo-kiem`) vào `upperChest`/`chest`/`spine` → engine tự đặt cỡ + vị trí sau lưng (chuôi sau vai phải, thân chéo xuống), bỏ qua pos/rot của shot. Giữ kiểu cũ `{"cu": true}`.
+- **Phủ thoại tự động** (backlog B4): mốc máy nào giữ một góc > 8 s trong lúc có thoại → engine chèn góc mỗi ~3,5 s (OTS/ cận người nói/ phản ứng người nghe; giọng không hình → `qua-vai-diem` nhìn vào quầng/ `nguon`, cận nguồn). Tắt shot `"phu_thoai": false`, một mốc `"phu": false`; `"phu_thoai": {"gioi_han": 10, "nguon": [x,y,z]}`. Kiểu máy mới `qua-vai-diem` {nv, diem}.

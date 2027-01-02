@@ -54,7 +54,7 @@ function kieuShot(q, ctx) {
     xs = q.khung ?? 'tu'; ys = 0.12;
   } else if (K === 'qua-vai-diem') { // qua vai nv nhìn về điểm q.diem (nguồn tiếng, quầng sáng, vật ở xa); nhìn giữa đầu người và nguồn → cả hai trong khung
     const N = V3(q.diem || [0, 2, -4]); const D = N.clone().sub(nv.root.position); D.y = 0; D.normalize(); const lat = V(-D.z, 0, D.x).multiplyScalar(q.ben ?? 1);
-    p = nv.diem('co').addScaledVector(D, -(q.xa ?? 1.1)).addScaledVector(lat, 0.45).add(V(0, 0.12 + (q.cao || 0), 0)); n = nv.diem('dau').lerp(N, 0.45); xs = q.khung ?? 0; ys = 0;
+    const Hd = nv.diem('dau'); const Nn = N.clone(); Nn.y = Math.min(N.y, Hd.y + 0.7); p = nv.diem('co').addScaledVector(D, -(q.xa ?? 1.1)).addScaledVector(lat, 0.45).add(V(0, 0.3 + (q.cao || 0), 0)); n = Hd.clone().lerp(Nn, 0.4); xs = q.khung ?? 0; ys = -0.12;
   } else if (K === 'hai-nguoi') { // hai người theo chiều sâu: nv gần máy (mép khung), doi sâu phía sau
     const D = doi.root.position.clone().sub(nv.root.position); D.y = 0; const L = D.length(); D.normalize();
     p = nv.diem('co').addScaledVector(D, -(q.xa ?? 1.6)).addScaledVector(benV, 0.9 + (q.rong ?? 0)).add(V(0, q.cao ?? 0.05, 0));
