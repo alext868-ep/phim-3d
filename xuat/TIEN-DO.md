@@ -3,6 +3,13 @@
 - Vòng lặp: làm xong tập N (nháp → soát → nét) → phim-review rút kinh nghiệm TỪ TẬP N (xuat/KINH-NGHIEM-TAP-NN.md: cái gì chưa tốt, cải tiến gì) → các phiên áp MỌI cải tiến vào engine/ công thức → dùng cho tập N+1 → tập N+1 xong lại rút kinh nghiệm cho N+2… Mỗi tập phải tốt hơn tập trước.
 - Cải tiến engine chỉ cần có trước khi tập kế tiếp render; không chờ, không quay lại.
 
+## DỰNG v2 — LƯỢT 4 (phim-dung-phim 03/01/2027) — T52 lỗi nhịp 41 → 0 · RENDER LẠI: T52 (đang giữ) + mọi tập viết lại/ mới tự áp
+- T52 review chấm (mặt 10 = 3, 4,9 s/shot) là bản render TRƯỚC dựng v2. Bản Mac đang giữ để dựng lại sẽ có: TB 3,5 s/cú, CV 0,44, 0 cú đều, 0 cắt nhảy, móc câu + thẻ tiêu đề + chuyển cảnh + thẻ "Tập sau".
+- Công thức nay **mặc định cho mọi `tap-*`** (gồm tập 22–31 vừa viết lại + 25b/25c/30b). Mẫu `mau-*` vẫn phải ghi `dung_v2`.
+- `dung_tap` ghi `kiem/dung-tap-NN.txt` (số cú cắt thật + lỗi nhịp) mỗi lần chạy. **Mac commit tệp này cùng "kết quả kiểm"**; phim-review đếm cú theo tệp này (máy dò cảnh trên video bỏ sót cú trong cảnh tối: T51 chỉ bắt 53%).
+1. **Mac — T52**: `git pull` rồi dựng như đã định. Cần bản có lượt 3 (ghép không tràn RAM) + lượt 4.
+2. `mau-dung`: dòng trong HANG-RENDER vẫn hiệu lực (lượt 2+3). Nếu đã render lượt 2 thì chỉ cần `--chi-ghep`.
+
 ## DỰNG v2 — LƯỢT 3 (phim-dung-phim 03/01/2027) — K10 + ghép an toàn · RENDER LẠI: chỉ GHÉP lại `mau-dung`; T52 ghép bằng bản mới
 - K10 đã sửa (review chê thẻ tiêu đề chữ xám mờ trên nền đen). Thẻ tiêu đề và thẻ "Tập sau" nay dùng khung phim đứng yên, nhoè và tối làm nền; chữ đậm trắng/ vàng nhạt, có viền + bóng. Đã thử ghép trên đoạn giả 640×360, chữ đọc rõ.
 - **Sửa lỗi nguy hiểm trong `ghep_dung.mjs`**: đoạn móc câu trước đây tách bằng `split` từ thân tập, nên ffmpeg phải giữ trong RAM mọi khung tới chỗ móc câu. Tập 10 phút ở 1080p sẽ tràn RAM/ treo Mac; mẫu 59 s chưa lộ. Nay móc câu lấy bằng đầu vào riêng (tua tới chỗ cần).

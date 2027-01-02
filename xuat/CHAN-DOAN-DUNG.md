@@ -62,4 +62,13 @@ Sửa ở tầng chung:
 phim-review chấm mẫu dựng v2. **Giữ**: móc câu rồi thẻ tiêu đề, lời nối qua cú cắt (J/L-cut), phản ứng người nghe chèn giữa câu. **Sửa K10**: thẻ tiêu đề chữ xám mờ trên nền gần đen. Đã làm lại: nền là khung phim nhoè tối, chữ đậm có viền.
 Sửa thêm một lỗi tự phát hiện trong `ghep_dung.mjs`: đoạn móc câu trước đây tách ra từ thân tập bằng `split`. Cách đó bắt ffmpeg giữ trong RAM mọi khung từ đầu tập tới chỗ móc câu, tập 10 phút 1080p cần hàng chục GB. Mẫu 59 s không lộ lỗi này. Nay móc câu và nền thẻ đều lấy bằng đầu vào riêng (tua tới đúng chỗ).
 
+## Lượt 4 (03/01/2027, theo `KINH-NGHIEM-TAP-52.md`: T52 mặt 10 = 3, 4,9 s/shot)
+Tệp T52 review chấm được render lúc 13:07Z, **trước** khi dựng v2 mặc định. Mac đang giữ T52 để dựng lại.
+- **Vì sao video đếm ít cú hơn?** Đã kiểm `datMay`: engine cắt thật ở mọi mốc, không có cú "vô hình". Máy dò cảnh bỏ sót cú trong cảnh tối (T51 53%, T52 86%). Vì vậy `dung_tap` nay ghi `kiem/dung-tap-NN.txt` với số cú thật.
+- **Bảng kiểm xét theo loại cảnh đã nới theo nhịp đoạn** (giống engine), hết báo vượt chuẩn giả ở đoạn lắng.
+- **Cắt nhảy tính theo góc máy:** cùng cỡ, cùng người mà đổi góc ≥ 30° thì không còn là cắt nhảy. Sửa được cả cú người viết. Bước gộp không được tạo ra cắt nhảy mới (T52 s40 do chính bước gộp gây ra).
+- **Cú thiết lập cho shot mở cảnh ngắn** (≥ 2 s).
+- **Toàn cảnh không người không báo vượt chuẩn.**
+- **Kết quả:** T52 lỗi nhịp 41 → **0** (CV 0,44, không còn cú đều, không cắt nhảy); T48 47 → 9; T51 64 → 23.
+
 Lưu ý khi chấm: phim-review đếm T51 được 87 cắt trong 10'33" bằng máy dò cảnh trên video, còn số mốc máy trong shot là 163. Chênh nhau có thể vì máy dò không bắt được các cú OTS/ cận cùng tông màu. Vì vậy chấm mặt 10 phải xem cả video lẫn số đo của `dungphim.mjs`.

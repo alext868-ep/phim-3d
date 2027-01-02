@@ -9,11 +9,13 @@ const SD = path.join(ROOT, 'shot', tap), KD = path.join(ROOT, 'khung-' + tap, `r
 const T = JSON.parse(fs.readFileSync(path.join(SD, 'tap.json'), 'utf8')); const G = JSON.parse(fs.readFileSync(path.join(SD, 'giong.json'), 'utf8'));
 const chi = A.chi ? String(A.chi).split(',') : null;
 const mt = f => fs.existsSync(f) ? fs.statSync(f).mtimeMs : 0;
-// công thức dựng (phim-dung-phim): MẶC ĐỊNH từ Tập 52 (cuốn chiếu, không dựng lại tập cũ); tập khác bật bằng tap.json "dung_v2": true, tắt bằng false
-// → lập lại shot/tap-NN/dung.json khi shot/ giọng/ công thức đổi (rẻ, không render)
-const DV2 = T.dung_v2 ?? (+(tap.match(/^tap-(\d+)$/) || [0, 0])[1] >= 52), DJ = path.join(SD, 'dung.json');
+// công thức dựng (phim-dung-phim): MẶC ĐỊNH cho mọi tap-* được dựng từ nay (cuốn chiếu: tập cũ không dựng lại nên chỉ tập mới/ viết lại nhận); mau-* bật bằng tap.json "dung_v2": true; tắt: false
+// → lập lại shot/tap-NN/dung.json khi shot/ giọng/ công thức đổi (rẻ, không render); ghi kiem/dung-tap-NN.txt = số cú cắt THẬT + lỗi nhịp (máy dò cảnh trên video bỏ sót cú trong cảnh tối → phim-review đếm theo tệp này)
+const DV2 = T.dung_v2 ?? /^tap-/.test(tap), DJ = path.join(SD, 'dung.json');
 if (DV2) { const moi = Math.max(mt(path.join(SD, 'tap.json')), mt(path.join(SD, 'giong.json')), mt(path.join(ROOT, 'engine', 'dungphim.js')), mt(path.join(ROOT, 'dungphim.mjs')), ...T.shots.map(m => mt(path.join(SD, m + '.json'))));
-  if (A['dung-lai'] || mt(DJ) < moi) { const { ghiKeHoach } = await import('./dungphim.mjs'); console.log('kế hoạch dựng', ghiKeHoach(tap)); } }
+  const { catTap, bao, ghiKeHoach } = await import('./dungphim.mjs'); const R = catTap(tap);
+  if (A['dung-lai'] || mt(DJ) < moi) console.log('kế hoạch dựng', ghiKeHoach(tap, R));
+  const b = bao(tap, R); fs.mkdirSync(path.join(ROOT, 'kiem'), { recursive: true }); fs.writeFileSync(path.join(ROOT, 'kiem', 'dung-' + tap + '.txt'), b.text + '\n'); console.log(b.text.split('\n').slice(1, 2).join('')); }
 const DP = DV2 && fs.existsSync(DJ) ? JSON.parse(fs.readFileSync(DJ, 'utf8')) : null;
 const engineT = Math.max(...fs.readdirSync(path.join(ROOT, 'engine')).filter(f => DV2 || !['dungphim.js', 'package.json'].includes(f)).map(f => mt(path.join(ROOT, 'engine', f))), mt(path.join(ROOT, 'shot.html'))); // dungphim.js chỉ ảnh hưởng tập bật dung_v2
 const can = T.shots.filter(m => (!chi || chi.includes(m)) && (A.lai || mt(path.join(KD, m + '.mp4')) < Math.max(mt(path.join(SD, m + '.json')), mt(path.join(SD, 'giong.json')), DP ? mt(DJ) : 0, A['ke-engine'] ? 0 : engineT)));

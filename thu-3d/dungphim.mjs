@@ -7,7 +7,7 @@ import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath }
 import { phuMay, phuMayDanh, phuThoai } from './engine/mayquay.js';
 import { bangThoiGian, nangTran, chenMayDanh } from './engine/trandau.js';
 import { moRongDau, danDoanBay, tachNga } from './engine/congthuc.js';
-import { dungPhim, coCat, loaiCanh, nhipCanh, CONG_THUC, kiemNhip, keHoachTap } from './engine/dungphim.js';
+import { dungPhim, coCat, loaiCanh, nhipCanh, loaiTheoNhip, gocMay, CONG_THUC, kiemNhip, keHoachTap } from './engine/dungphim.js';
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2); const taps = args.filter(a => !a.startsWith('--')); const JS = args.includes('--json'), TRUOC = args.includes('--truoc');
 
@@ -42,7 +42,7 @@ export function catTap(tap, o = {}) {
     cat.forEach((c, i) => { const b = cat[i + 1]?.t ?? DAI; const dur = b - c.t;
       const thoai = LINES.some(l => l.text && l.at < b && l.at + (l.dur || 2) > c.t);
       cuts.push({ shot: ma, iS, t: +(s.t0 + c.t).toFixed(2), tl: +c.t.toFixed(2), dur: +dur.toFixed(2), co: coCat(c.m, S), kieu: c.m.kieu || (c.m.vi ? 'tay' : '?'), nv: c.m.nv || (c.m.vi && c.m.vi.nv) || null,
-        dong: !!(c.m.den || c.m.duong || c.m.kieu === 'quay-vong'), thoai, loai, nhip: NC[iS].nhip, dau_shot: i === 0, boicanh: S.boicanh, gio: S.gio, tu: c.m._dung || (c.m._tu ? 'tu' : null), ly_do: c.m.ly_do || S.giu_lau || null }); });
+        dong: !!(c.m.den || c.m.duong || c.m.kieu === 'quay-vong'), thoai, loai: loaiTheoNhip(loai, o.truoc ? null : NC[iS].nhip), goc: gocMay(c.m, S), nhip: NC[iS].nhip, dau_shot: i === 0, boicanh: S.boicanh, gio: S.gio, tu: c.m._dung || (c.m._tu ? 'tu' : null), ly_do: c.m.ly_do || S.giu_lau || null }); });
   });
   if (!o.truoc) { const K = keHoachTap(shots, cuts, t0); for (const s of shots) if (K.chuyen[s.ma]) s.chuyen = K.chuyen[s.ma]; // bảng kiểm tính cả chuyển cảnh/ thẻ do kế hoạch dựng tạo
     const n = +(tap.match(/\d+$/) || [0])[0]; if (T.tap_sau || (n && fs.existsSync(path.join(ROOT, 'shot', 'tap-' + String(n + 1).padStart(2, '0'), 'tap.json'))) || (shots[shots.length - 1]?.S.chu || []).some(c => /Tập sau/i.test(c.text || ''))) shots.the_tap_sau = true; }

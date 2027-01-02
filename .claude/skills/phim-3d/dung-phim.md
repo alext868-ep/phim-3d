@@ -18,7 +18,7 @@ Lỗi chính của phim hiện nay không phải shot dài mà là **ĐỀU**: c
 
 ## 2. Luật cắt
 - **Không đều**: không 3 cú liền dài bằng nhau ±0,3 s. Thoại thường thì xen kẽ hai cách: GỘP (một cú giữ 5–6,5 s) và TÁCH (dài + ngắn 1,1–1,6 s). Cảnh căng luôn TÁCH. Cảnh lắng luôn GỘP; nếu hai người thay nhau nói thì giữ cả hai trong một cú `hai-nguoi`.
-- **Không cắt nhảy**: 2 cú liền không được cùng cỡ cảnh + cùng người, kể cả qua biên hai shot.
+- **Không cắt nhảy**: 2 cú liền không được cùng cỡ cảnh + cùng người + lệch góc < 30°, kể cả qua biên hai shot và kể cả cú người viết (trừ cú có `giu`/ `ly_do`). Khi gộp cú giữa, không được để hai cú còn lại thành cắt nhảy.
 - **Cú ngắn = phản ứng người nghe** (L-cut: cắt sang người nghe 0,4 s trước khi câu dứt, tiếng người nói kéo sang). Người nghe là người có thoại trong shot, không phải xác hay tượng.
 - **J-cut**: cứ cú thứ hai vào người nói thì cắt trễ 0,45–0,6 s sau khi câu bắt đầu (nghe tiếng trước rồi mới thấy mặt).
 - **Chèn chi tiết (insert)**: đặc tả tay cầm đồ (`dac-ta bo: tayP`), đặc tả mắt ở câu `!`/`?` trong cảnh căng hoặc lắng.
@@ -47,12 +47,12 @@ mở móc câu (15% đầu: dồn) → kể (thường) → lắng (các cảnh 
 
 ## 5. Công cụ
 - Đo/ kiểm (máy chủ, không render): `node thu-3d/dungphim.mjs tap-NN` (áp công thức) · `--truoc` (dựng cũ) · `--ke-hoach` · `--ghi` (viết `shot/tap-NN/dung.json`). Báo lỗi: `tinh-dai` (> 8 s không lý do), `vuot-loai`, `deu`, `lap-co` (cắt nhảy), `thiet-lap`, `chuyen`, `toan-can` (hội thoại > 30 s chỉ có cận), `moc`, `ket`, `cong` (đường cong phẳng).
-- **MẶC ĐỊNH BẬT từ Tập 52** (theo quy trình cuốn chiếu, tập cũ không dựng lại). Tập khác muốn bật thì ghi `"dung_v2": true` trong `tap.json`; tắt thì ghi `false`. Từ đó `dung_tap.mjs` tự lập lại `dung.json` mỗi lần chạy nếu shot/ giọng/ công thức đã đổi. shot.html áp `dungPhim` sau `phuThoai`, rồi `ghep_dung.mjs` ghép (chuyển cảnh + móc câu + thẻ). Tập không bật thì chạy y như cũ. `"tap_sau": "…"` trong tap.json để ghi đè tên tập sau.
+- **MẶC ĐỊNH BẬT cho mọi `tap-*` được dựng từ nay** (lượt 4; gồm cả tập 22–31 viết lại). Theo cuốn chiếu, tập cũ không dựng lại nên chỉ tập mới nhận. Mẫu `mau-*` bật bằng `"dung_v2": true`; tắt thì ghi `false`. Mỗi lần chạy `dung_tap`, báo cáo `kiem/dung-tap-NN.txt` được ghi lại (số cú cắt THẬT, TB, phân bố, lỗi nhịp). Từ đó `dung_tap.mjs` tự lập lại `dung.json` mỗi lần chạy nếu shot/ giọng/ công thức đã đổi. shot.html áp `dungPhim` sau `phuThoai`, rồi `ghep_dung.mjs` ghép (chuyển cảnh + móc câu + thẻ). Tập không bật thì chạy y như cũ. `"tap_sau": "…"` trong tap.json để ghi đè tên tập sau.
 - Tắt một shot: `"dung": false`. Mã: `thu-3d/engine/dungphim.js` (luật), `thu-3d/dungphim.mjs` (đo + kế hoạch), `thu-3d/ghep_dung.mjs` (ghép).
 - **Viết shot mới (phim-3d)**: đừng chia đều mỗi câu một cú. Để công thức lo, hoặc tự viết theo mục 1–2. Cảnh nào cố ý đứng lâu thì ghi `ly_do`.
 
 ## 6. Mốc chấm mặt 10 "Nhịp dựng & chuyển cảnh" (phim-review dùng, thang v2)
-Đo trước bằng `node thu-3d/dungphim.mjs tap-NN`, rồi xem video.
+Đo trước bằng `node thu-3d/dungphim.mjs tap-NN` (hoặc đọc `kiem/dung-tap-NN.txt` do Mac ghi), rồi xem video. **Đếm cú theo tệp này, đừng đếm bằng máy dò cảnh.** Máy dò cảnh trên video bỏ sót nhiều cú OTS/ cận trong cảnh tối: T51 hang đêm chỉ bắt được 87/163 cú (53%), T52 ban ngày bắt 120/139 (86%).
 | Điểm | Số đo | Xem |
 |---|---|---|
 | 2 | có cú > 8 s không lý do; hoặc "đều" > 20/tập; hoặc CV < 0,3 | hội thoại dài một góc/ toàn cận, cắt giật |
