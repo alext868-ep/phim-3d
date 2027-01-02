@@ -195,6 +195,7 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - tap-19: xong 02/01/2027 07:05, 6'56", 1080p, engine lượt 13–17. Tự soát 59 cảnh, mọi tiêu chí ≥ 3; to nhất −0,6 dB. Đã xếp hàng làm lại 7 cảnh hang (s22–s27c) bằng engine lượt 18 cho hết da ám xanh.
 - tap-01: bản nét mới 02/01/2027 06:10, 5'13", 1080p, engine lượt 13. Xem lại 74 cảnh, mọi tiêu chí ≥ 3; to nhất −0,4 dB. Thay bản cũ trên Releases.
 - tap-02: bản nét mới 02/01/2027, 1080p, engine lượt 13. Xem lại toàn bộ cảnh, mọi tiêu chí ≥ 3; to nhất −0,3 dB. Thay bản cũ trên Releases.
+- tap-03: bản nét mới 02/01/2027 07:11, 1080p, engine lượt 13–18. Xem lại toàn bộ cảnh, mọi tiêu chí ≥ 3; to nhất −0,5 dB. Sửa lỗi cây trắng (engine) và góc máy s15. Thay bản cũ trên Releases.
 - Engine: tự hạ tay (lượt 7) đã thêm ngoại lệ khi đang cầm đồ đưa lên miệng (uống hồ lô) và hạ dần theo mức che để tay không giật. Tư thế `lau-mat` và ngồi `an` đã hạ tay về đúng mặt/ngực. Khe núi: mép vực dời ra đúng x = 0, sương mỏng bớt.
 - Mẫu chuẩn m01–m04: nháp mới (engine lượt 6) đã lên Releases `mau-chuan-nhap.mp4`, chờ chủ dự án xem.
 - Engine lượt 3: vệt loé đẹp ở hạt châu, đèn; hơi gắt khi có đom đóm/hạt bay sát máy ban đêm (tập 7 s54 đã tắt `vet`). Nên bỏ qua hạt nhỏ gần máy.
