@@ -1,6 +1,5 @@
 # Hàng render cho Mac (máy chủ ghi, thu-3d/mac_tu_chay.sh đọc). Mỗi dòng: tap-NN nhap|net. Ưu tiên từ trên xuống.
-tran-t24 nhap  # phim-canh-danh lượt 11: đám đông dạt chỗ Triệu Long đáp (nháp 12:46Z bị chân quần chúng che khung)
-mau-canh-danh nhap  # phim-canh-danh lượt 9: hết quần chúng che khung, tay ra đòn gập
+tran-t24 nhap  # phim-canh-danh lượt 12: dư âm cẩu máy qua đám đông, cận tay tụ lực thấy tay
 mau-an-quyet nhap  # phim-canh-danh lượt 9: đứng dậy qua ngồi xổm
 mau-dien-xuat nhap  # phim-dien-xuat: 35 s Vương Lâm về nhà (3 người, cảm xúc đổi chiều) — diễn xuất tự động, so với nháp tập 8 168–204 s
 mau-dung nhap  # phim-dung-phim lượt 2: hết cú trống s29 (~9,6 s), tự bỏ cú chèn trống; nghe cả tiếng

@@ -408,7 +408,7 @@
    "t": 2.467
   },
   {
-   "kieu": "trung",
+   "kieu": "can",
    "nv": "lp",
    "ben": 1,
    "tay": 0.2,
@@ -416,22 +416,14 @@
    "t": 3.2
   },
   {
-   "kieu": "dac-ta",
+   "kieu": "trung",
    "nv": "lp",
    "bo": "tayP",
-   "goc": 25,
+   "goc": -35,
+   "ong": 70,
    "tay": 0.15,
    "ben": 1,
    "t": 5.213
-  },
-  {
-   "kieu": "toan-than",
-   "nv": "lp",
-   "goc": -60,
-   "ong": 30,
-   "tay": 0.3,
-   "ben": 1,
-   "t": 6.613
   }
  ],
  "_cat_that": [
@@ -449,15 +441,11 @@
   ],
   [
    3.2,
-   "trung"
+   "can"
   ],
   [
    5.213,
-   "dac-ta"
-  ],
-  [
-   6.613,
-   "toan-than"
+   "trung"
   ]
  ],
  "thoai": [

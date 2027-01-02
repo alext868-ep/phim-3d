@@ -548,7 +548,7 @@ def tran_kich_ban(ma, a, b, nhip, nen=None, cao=0.0, xem=None, seed=1, ben=1):
             p.tieng('tu-luc', 0.1, 0.7, dai); p.hk['doi_mau'].append([0.4, dai, HEX.get(mau, '#3a7bff'), 0.2, 'overlay'])
             tr.dat(p, 0, dict(kieu='goc-thap', nv=X, ong=24, xa=2.8, den=dict(xa=2.2), em='lin', tay=0.2))
             tr.dat(p, c[0], dict(kieu='toan-than', nv=X, goc=R.choice([-60, 60]), ong=30, tay=0.3))  # thấy hiệu ứng đã thành hình quanh người
-            tr.dat(p, c[0] + c[1], dict(kieu='dac-ta', nv=X, bo='tayP', goc=25, tay=0.15))  # cận tay kết ấn
+            tr.dat(p, c[0] + c[1], dict(kieu='trung', nv=X, bo='tayP', goc=R.choice([-35, 35]), ong=70, tay=0.15))  # cận tay kết ấn: cỡ trung nhắm vào tay, góc chéo — thấy tay + mặt (tele đặc tả hay chỉ thấy tay áo)
         elif lo == 'ban':
             n = nb.get('so_don', 5); dap = nb.get('dap', 'trung'); ke = _chia(R, max(1.2, dai - 0.9), n, 0.32, 0.7); ti = 0.55
             tr.an(p, X, 0.0, 'kiem-chi-chi', mau=mau, vach=[[0, 0, 0], [0.1, 0.06, 0.04], [-0.08, 0.02, 0.06], [0.06, 0.08, 0.05]], vach_dai=dai)

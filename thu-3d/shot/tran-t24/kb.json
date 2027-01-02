@@ -404,7 +404,7 @@
    "t": 2.23
   },
   {
-   "kieu": "trung",
+   "kieu": "can",
    "nv": "tl",
    "ben": 1,
    "tay": 0.2,
@@ -412,10 +412,11 @@
    "t": 3.2
   },
   {
-   "kieu": "dac-ta",
+   "kieu": "trung",
    "nv": "tl",
    "bo": "tayP",
-   "goc": 25,
+   "goc": -35,
+   "ong": 70,
    "tay": 0.15,
    "ben": 1,
    "t": 4.029
@@ -436,11 +437,11 @@
   ],
   [
    3.2,
-   "trung"
+   "can"
   ],
   [
    4.029,
-   "dac-ta"
+   "trung"
   ]
  ],
  "thoai": [

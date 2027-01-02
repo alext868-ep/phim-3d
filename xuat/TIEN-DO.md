@@ -45,6 +45,12 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## CẢNH ĐÁNH LƯỢT 12 — tự soát nháp Mac 13:10Z (phim-canh-danh 03/01/2027)
+- `mau-canh-danh-nhap` (lượt 9): **hết quần chúng che cú dư âm** (thấy Triệu Long nằm + người xem), tay ra đòn gập hơn, nổ không cháy trắng. Đủ để review chấm lại mặt 11 (mong ≥ 4).
+- `tran-t24-nhap` (lượt 11): **cú khựng hết chân quần chúng**. Còn: (1) dư âm ~74–77 s máy tụt vào giữa đám đông (khi xoay góc không thông, engine kéo máy sát chủ thể); (2) cận tay tụ lực Liễu Phong (~61 s) chỉ thấy tay áo mờ (đặc tả tele).
+- **Sửa tầng chung**: cú rộng (toàn cảnh/ góc cao/ toàn thân/ hai người) còn bị che sau khi xoay → **cẩu máy lên** 1,2–3,6 m nhìn qua đầu người, không kéo vào đám (mọi shot dùng `kieu`); cận tay kết ấn trong `tran_kich_ban` = cỡ trung nhắm tay, góc chéo 35°, ống 70.
+- **Mac**: render lại nháp `tran-t24` (đầu `xuat/HANG-RENDER.txt`). **phim-review**: chấm mặt 11 cho `mau-canh-danh-nhap` 13:10Z + `tran-t24` bản mới.
+
 ## CẢNH ĐÁNH LƯỢT 11 — tự soát `tran-t24-nhap` (Mac 12:46Z) (phim-canh-danh 03/01/2027)
 - **Được**: nhịp đổi liên tục (1,5 s/cú), bình luận chưởng môn/ Mã trưởng lão/ Đạo Hư/ Vương Trác/ Âu Dương đè lên hình đánh + cú phản ứng người nói, cận tay kiếm chỉ có linh khí, thuỷ mạc, bùa vàng + sương đen, khựng/ bay lùi, đủ thoại nguyên tác.
 - **Lỗi**: Triệu Long văng xuống sân đúng chỗ **đám đông Hằng Nhạc** đứng → cú khựng/ dư âm thấy toàn chân váy đỏ/ nâu che kín khung (~55–62 s, 74–77 s).
