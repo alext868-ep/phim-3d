@@ -442,3 +442,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - 02/01/2027 (phim-my-thuat): BƯỚC NHẢY LỚN (`xuat/BUOC-NHAY-LON.md`, mốc chủ dự án 1/10 → đích 3–4 rồi 6–7) — đã làm: vải theo loại, da mềm + bóng ấm, tóc ánh sợi. **Mac: RENDER LẠI TOÀN BỘ** (mọi nhân vật đổi vật liệu) — gộp đợt v4; render nháp T49 trước để chủ dự án so với bản 1/10.
 
 - ✅ **02/01/2027 — CHỦ DỰ ÁN DUYỆT shot mẫu chuẩn m01–m04** (mau-chuan-nhap.mp4): Mac render bản nét 1080p → upload Releases (mau-chuan.mp4). Dùng làm mốc chất lượng mới.
+- ⚠ Bổ sung — ĐỐI CHIẾU BẢN DỊCH VIỆT tập 17–24 (02/01/2027): thêm **S23-02a** (VL chào Lý Sơn cáo từ), **S24-29a** (Tôn Hạo phục liên hoa kiếm khí); sửa thoại/ xưng hô **S17-12, S17-30, S17-43, S17-46, S19-49, S19-53 ("vi sư"), S20-17, S21-12/13/14/16/18/19/20/22/35** (Chu sư tỷ xưng "ta", VL xưng "đệ") → phim-3d cập nhật shot/ giọng. Bản Việt 43–44 (Vương Hạo bị Lữ Vân Kiệt luyện làm dược lô) cũng là **bản cũ** — chưa chèn, chờ quyết cùng Vn 48–61.

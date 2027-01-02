@@ -1,6 +1,6 @@
 # Tập 24 — "Thương Tùng phong" (nửa sau Chương 47 – Chương 48)
 
-~4'40" · 56 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (**B52 Thương Tùng phong** — mới, xem cuối tệp) · tóm tắt `truyen/tom-tat-chuong-41-50.md`.
+~4'45" · 57 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (**B52 Thương Tùng phong** — mới, xem cuối tệp) · tóm tắt `truyen/tom-tat-chuong-41-50.md`.
 Mã: VL = vuong-lam-20t-ao-do (vác Cự Phú) · TON · TDN (giọng trong mộng) · CM · MA (sư phụ Triệu Long) · DH · AD · TCL · TNB · LP = Liễu Phong · LM · LS · ADSM · DTHD · TL = trieu-long · VT = vuong-trac-21t · TH2 = ton-hao · nội môn ~40.
 Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
@@ -144,6 +144,10 @@ Phó phong của Hằng Nhạc, nối với đỉnh chính bằng **một cây c
 - Diễn: VT **nheo mắt**, gật "vâng" — NGHĨ VT: "Liên hoa kiếm khí? Hừ — tiểu gia cũng biết. Đợi ta luyện năm năm — nhất định hơn hắn."
 - Diễn: TH2 bên cạnh **ghen tị**, chăm chú xem.
 
+#### S24-29a · 2.6s · TCN TH2 · MÁY: YÊN
+- Diễn: TH2 nhìn các đoá sen quanh TL, mắt không rời, vừa phục vừa ghen.
+- NGHĨ TH2: "Triệu sư huynh ngày thường chẳng nói mấy câu… không ngờ liên hoa kiếm khí đã luyện tới mức này."
+
 #### S24-30 · 2.6s · CẬN TL · MÁY: YÊN
 - TL (quát lớn): "Liễu sư đệ — liên hoa kiếm khí của ta uy lực rất lớn, **cẩn thận**!"
 
@@ -249,9 +253,10 @@ Phó phong của Hằng Nhạc, nối với đỉnh chính bằng **một cây c
 - ÂT: trống hài một tiếng. Chữ: "Tập sau: **Tự bạo**".
 
 ---
-**Tổng ≈ 218 s hình + khoảng thở giọng → ~4'40"** (56 shot). Máy chuyển động: S24-06 (lia theo đoàn trên cầu), S24-09 (lia đọc tranh khắc), S24-56 (đẩy kết) → **53/56 shot máy yên**.
+**Tổng ≈ 221 s hình + khoảng thở giọng → ~4'45"** (57 shot). Máy chuyển động: S24-06 (lia theo đoàn trên cầu), S24-09 (lia đọc tranh khắc), S24-56 (đẩy kết) → **54/57 shot máy yên**.
 **Khối đặc sắc:** S24-06 (**cầu đá trăng khuyết giữa biển mây** — vần hình Tập 2), S24-10 (**sát ý tám khối bạch ngọc** — trời chiến trường đỏ), S24-14 (**chưởng môn vén mây**), S24-26…43 (**TRẬN MỘT**: sen trắng liên hoa kiếm khí → mưa kiếm khí → **thuỷ mạc** tụ giọt nước thành màn cầu vồng → kiếm khí chìm vào màn nước → **phản xạ toàn bộ** → phù hoá sương đen → **xuyên thủng, hất văng**), S24-45 (Mã trưởng lão hoá mây đỏ).
 **Nhân vật cần:** VL 20t (Cự Phú), TON, TDN (ảo ảnh), CM, MA, DH, AD, TCL, lão giả khách thứ ba, TNB, **LP**, LM, **LS**, ADSM, DTHD ×~25, **TL (mới)**, VT 21t, TH2, nội môn ~40. **Bối cảnh:** B43 (tối), **B52 Thương Tùng phong (mới)**, thành lửa Chu Tước (ảo ảnh). **Đạo cụ:** Cự Phú, hơn chục tiên phù (cháy thành sương đen), thuốc quý, bom của Tôn Hạo (giấu). **Hiệu ứng mới:** sát khí bạch ngọc (khí trắng như đao + trời đỏ ảo giác), vén mây, **sen kiếm khí**, **mưa kiếm khí**, **thuỷ mạc** (giọt nước tụ + màn nước cầu vồng + kiếm khí chìm + phản xạ), phù cháy thành sương đen, hoá mây đỏ.
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự.
+- Đối chiếu bản dịch Việt (02/01/2027, phần giữa Vn 47 "Tỷ Thí" — từ ba ngày với Tư Đồ Nam tới lúc Tôn Hạo xin ra trận hai): thêm S24-29a (Tôn Hạo thầm phục liên hoa kiếm khí của Triệu Long); sửa thoại: không. Phần này chung cho cả hai bản, tình tiết khớp. Vn 48 "Xuất Trận" (Chu Bằng một mình thách cả nội môn, nuốt Trương Cuồng bằng mãng xà, VL đứng ra và thắng Chu Bằng, rồi đấu Dương Nghị) là bản CŨ, lại nằm sau mạch tập này — KHÔNG chèn. Khác biệt nhỏ giữ nguyên: bản Việt gọi "tám cây cột đá trắng" (kịch bản "tám khối bạch ngọc"); bản Việt nói linh khí Thương Tùng phong "không kém chỗ hai sư tổ Kết Đan bế quan" (kịch bản: đây là nơi hai vị bế quan); bản Việt chỉ nói Tư Đồ Nam là "cường giả" Chu Tước quốc (kịch bản "đệ nhất cường giả"); Tôn Đại Trụ ghét lại "nếu qua một thời gian" vẫn tầng ba (kịch bản "mười năm"); lời dặn của Âu Dương: bản Việt "không địch nổi thì lui ngay" (kịch bản "không đối cứng, vòng vèo mà thắng").

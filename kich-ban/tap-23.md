@@ -1,6 +1,6 @@
 # Tập 23 — "Thiên Nghịch" (Chương 46 – nửa đầu 47)
 
-~4'40" · 54 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (B43 mộng cảnh) · tóm tắt `truyen/tom-tat-chuong-41-50.md`.
+~4'45" · 55 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (B43 mộng cảnh) · tóm tắt `truyen/tom-tat-chuong-41-50.md`.
 Mã: VL = vuong-lam-20t-ao-do · LS = ly-son · TDN = tu-do-nam (**chủ yếu là GIỌNG**; hình ảnh chỉ trong **hồi ức / ảo ảnh** — bóng mờ trong suốt đỏ rực) · TON (vắng) · CHAU.
 **Lưu ý nội dung:** Tư Đồ Nam trong truyện có vài câu thô tục về nữ đệ tử — phim **nói giảm** (chỉ giữ ý "lão là kẻ tà dâm, coi người như cỏ rác"). Đoạn một đôi nội môn tình tự trong núi — phim chỉ nghe tiếng thì thầm xa rồi VL lặng lẽ rời đi.
 Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
@@ -29,6 +29,11 @@ Trong bóng tối mộng cảnh: VL ở **giữa-dưới**, giọng TDN **từ t
 
 #### S23-02 · 2.6s · đen → chữ
 - **TIÊN NGHỊCH** — "Tập 23: Thiên Nghịch".
+
+#### S23-02a · 2.6s · TCN VL cáo từ · MÁY: YÊN
+- Bối cảnh: B51 đêm.
+- Diễn: VL cầm ba quả bom, nhìn LS một cái, ôm quyền.
+- VL: "Lý Sơn sư huynh — không làm phiền huynh buôn bán nữa. Vương mỗ cáo từ!"
 
 ## ĐOẠN B — GIẢI MÃ QUẢ BOM
 
@@ -259,9 +264,10 @@ Trong bóng tối mộng cảnh: VL ở **giữa-dưới**, giọng TDN **từ t
 - ÂT: nhạc trận mạc trầm → trống một tiếng. Chữ: "Tập sau: **Thương Tùng phong**".
 
 ---
-**Tổng ≈ 222 s hình + khoảng thở giọng → ~4'40"** (54 shot). Máy chuyển động: S23-16 (kéo lùi khi mộng cảnh tắt), S23-33 (ngẩng lộ các tầng tu chân quốc), S23-54 (đẩy kết) → **51/54 shot máy yên**.
+**Tổng ≈ 225 s hình + khoảng thở giọng → ~4'45"** (55 shot). Máy chuyển động: S23-16 (kéo lùi khi mộng cảnh tắt), S23-33 (ngẩng lộ các tầng tu chân quốc), S23-54 (đẩy kết) → **52/55 shot máy yên**.
 **Khối đặc sắc:** S23-05/07 (**giải mã bom — bọc thần thức**), S23-13 (thần thức bung tràn mộng cảnh), S23-15/16 (**vật phát sáng tắt dây chuyền → bóng tối tuyệt đối**), S23-18 (**giọng nói đầu tiên** + quầng đỏ), S23-25 (ảo ảnh rút hồn VT, đại trạch cháy), S23-33/34 (**bậc thang các tu chân quốc lơ lửng**, thăng cấp), S23-37 (**đốm sáng = nguyên anh tinh hoa** — giải đáp nhiều tập), S23-39 (**hồi ức tranh Thiên Nghịch châu giữa tinh không, nhục thân vỡ**), S23-41 (bàn tay đỏ đoạt xá bị bật lại), S23-42 (ngũ hành quanh châu).
 **Nhân vật cần:** VL 20t, LS, **TDN (mới — bóng mờ đỏ; chủ yếu giọng)**, cao thủ tinh vực ×10 (bóng mờ — dùng các mẫu có sẵn phủ ánh sáng), VT (ảo ảnh), đôi nội môn (xa). **Bối cảnh:** B51, B34/B35, rừng đêm + hốc đá, **B43 (+ trạng thái tắt tối)**, hư không tinh vực (ảo ảnh), Thương Tùng phong (nhá xa). **Đạo cụ:** ba quả bom, tín vật Hợp Hoan Tông (thẻ ngọc hồng), CHAU, đèn dầu. **Hiệu ứng mới:** bom trong suốt + sợi thần thức vàng + thần thức lam bạc bọc quanh, thần thức bung cầu, **vật phát sáng tắt dây chuyền**, quầng đỏ thẫm (mắt lửa), ảo ảnh lửa, đảo tu chân lơ lửng, sợi chỉ đỏ nối đốm sáng, tinh không + tranh cướp + nhục thân vỡ tro lửa, ngũ hành xoay quanh châu.
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự. Ghi chú: lời thô tục của Tư Đồ Nam và cảnh đôi nam nữ (chương 47) cố ý nói giảm vì chuẩn nội dung YouTube — ý nghĩa giữ nguyên.
+- Đối chiếu bản dịch Việt (02/01/2027, Vn 46 + đầu Vn 47): thêm S23-02a (VL chào Lý Sơn "Vương mỗ cáo từ" trước khi Lý Sơn dặn với theo); sửa thoại: không. Khác biệt nhỏ giữ nguyên: bản Việt đo thời gian toả thần thức bằng phút (một, ba, mười, ba mươi phút) — kịch bản giữ "nửa nén / một nén / hai nén nhang"; câu dâm tà của Tư Đồ Nam bản Việt nói rõ hơn ("ba mươi tuổi đã nếm") — kịch bản nói giảm; bản Việt để VL tò mò nhìn đôi nam nữ một lúc rồi mới đi — kịch bản cho VL lặng lẽ rời đi ngay (chuẩn nội dung); câu "môn phái nhìn giống như hổ" ở bản Việt là dịch nhầm tên Trương Hổ — kịch bản đúng.

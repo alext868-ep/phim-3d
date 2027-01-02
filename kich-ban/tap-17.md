@@ -1,7 +1,7 @@
 # Tập 17 — "Khẩu quyết" (Chương 33–34)
 
 ~4'40" · 58 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` · tóm tắt `truyen/tom-tat-chuong-31-40.md`.
-Mã: VL = vuong-lam-15t-ao-do · VH = vuong-hao-ao-da · BD = bóng đen (sương đen) · BD-KIEU (Vương Trác — giọng kiêu, không lộ) · BD-CT chủ trì · TC = truong-cuong (áo tím) · TON · KD · TSH = truong-su-huynh-ao-den · VT = vuong-trac-ao-do.
+Mã: VL = vuong-lam-15t-ao-do · VH = vuong-hao-ao-da · BD = bóng đen (sương đen) · BD-KIEU (Vương Trác — giọng kiêu, không lộ) · BD-CT chủ trì · BD2, BD3 = bóng đen rao đổi khẩu quyết · TC = truong-cuong (áo tím) · TON · KD · TSH = truong-su-huynh-ao-den · VT = vuong-trac-ao-do.
 Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
 ## Mạch
@@ -71,7 +71,8 @@ Bãi giao dịch: vòng bóng đen **giữa**, VL mép **trái**; TC tới từ 
 
 #### S17-12 · 2.6s · TRUNG BD2 · MÁY: YÊN
 - BD2: "**Khẩu quyết tầng bốn** — ta đổi với ngươi!"
-- Diễn: VL (khối sương) **nhướng đầu**: "Chỉ tầng bốn?"
+- Diễn: VL (khối sương) **nhướng đầu**, khẽ nhíu mày.
+- VL (khàn): "Chỉ tầng bốn?"
 
 #### S17-13 · 2.6s · TRUNG BD3 · MÁY: YÊN
 - BD3: "Ta đưa **tầng bốn, năm, sáu** — đổi chất lỏng của ngươi, được không?"
@@ -142,7 +143,9 @@ Bãi giao dịch: vòng bóng đen **giữa**, VL mép **trái**; TC tới từ 
 ## ĐOẠN E — TẨU THOÁT (khối hành động)
 
 #### S17-30 · 3.0s · TOÀN · MÁY: YÊN
-- Diễn: (tua) mấy món cuối đổi xong; BD-CT: "Tan hội." — các bóng đen tản ra, **kẻ mừng kẻ cụt hứng**.
+- Diễn: (tua) mấy món cuối đổi xong.
+- BD-CT: "Tan hội."
+- Diễn: các bóng đen tản ra, **kẻ mừng kẻ cụt hứng**.
 
 #### S17-31 · 3.4s · ĐT chân VL · MÁY: YÊN — khối
 - Diễn: VL **không đi cùng VH**; cúi xuống, tay **lướt nhanh** — **dán tờ phù này chồng lên tờ phù kia** trên bắp chân, **mấy chục tờ** (ghép nhanh 6 nhịp) → từng tờ **bừng sáng nối nhau**, ánh trắng dày dần như **lớp giáp sáng** bọc quanh chân (CHẬM 2.0–3.0s).
@@ -203,7 +206,7 @@ Bãi giao dịch: vòng bóng đen **giữa**, VL mép **trái**; TC tới từ 
 - VL (cao giọng, cung kính): "Đệ tử Vương Lâm xin cầu kiến sư phụ." — TON (sau cửa, bực): "**Ngươi tới làm gì?**"
 
 #### S17-43 · 3.4s · TCN VL · MÁY: YÊN
-- VL: "Đệ tử tu vi kém cỏi, tự thấy không thể thắng trong kỳ tỉ thí mấy hôm tới, sợ làm sư phụ mất mặt… nên xin **không tham gia**."
+- VL: "Đệ tử tu vi kém cỏi, tự thấy không thể thắng trong kỳ tỉ thí ngày mai, sợ làm sư phụ mất mặt… nên xin **không tham gia**."
 
 #### S17-44 · 4.6s · TRUNG cổng (giọng TON) · MÁY: YÊN
 - TON: "Hừ, ngươi còn biết điều. Lần này đệ tử của Đạo Hư sư thúc ngươi là **Vương Trác** — tuổi nhỏ đã Ngưng Khí tầng một đỉnh, lúc nào cũng có thể vào tầng hai. Ngươi có đi cũng vô ích — **người ta một ngón tay là bóp chết ngươi**. Nghe nói hai đứa là họ hàng — sao khác nhau xa thế!"
@@ -214,7 +217,7 @@ Bãi giao dịch: vòng bóng đen **giữa**, VL mép **trái**; TC tới từ 
 - TON: "Còn việc gì không? Không thì **cút**! Thấy ngươi là ta tức!"
 
 #### S17-46 · 3.4s · TCN VL · MÁY: YÊN
-- VL (cúi đầu): "Sư phụ, trên núi buồn quá — đệ tử muốn **xuống núi một chuyến**, qua Tết mới về, có được không ạ?"
+- VL (cúi đầu): "Sư phụ, trên núi buồn quá — đệ tử muốn **xuống núi một chuyến**, đợi vài năm rồi mới về, có được không ạ?"
 - NGHĨ VL: "phòng tạp vụ đông người nhiều mắt — phải tìm chỗ khác tu."
 
 #### S17-47 · 5.6s · TRUNG cổng (giọng TON) · MÁY: YÊN
@@ -281,3 +284,4 @@ Bãi giao dịch: vòng bóng đen **giữa**, VL mép **trái**; TC tới từ 
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự. Bổ sung S17-41b: đại tái ký danh mười năm một lần — bước ngoặt đời của ký danh; không liên quan VL.
+- Đối chiếu bản dịch Việt (02/01/2027): khớp, không thêm shot; sửa thoại S17-12 (tách câu "Chỉ tầng bốn?" ra dòng thoại riêng), S17-30 (tách "Tan hội." khỏi Diễn), S17-43 ("mấy hôm tới" → "ngày mai"), S17-46 ("qua Tết mới về" → "đợi vài năm rồi mới về"); khai mã BD2, BD3. Giữ khác biệt nhỏ: bản Việt ghi VL về lúc trời tối (kịch bản: rạng sáng), "hơn mười tờ phù" rồi "mấy chục tờ", "hơn mười pho tượng/ánh mắt" (kịch bản: mấy chục).

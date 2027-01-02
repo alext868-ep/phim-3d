@@ -95,7 +95,7 @@ Kiếm Linh Các: VL đi **trái → phải** tới căn nhà (như Tập 3). Co
 
 #### S20-17 · 2.6s · CẬN BEO · MÁY: YÊN
 - Diễn: BEO nằm sóng soài, lồm cồm chống tay, mặt **sợ hãi** nhìn về căn nhà.
-- BEO (thất thanh): "Hắn… hắn là ai vậy?!"
+- BEO (thất thanh): "Vẫn… vẫn chưa hỏng!"
 
 #### S20-18 · 4.0s · TOÀN trong nhà · MÁY: YÊN
 - Bối cảnh: B17 trong — tối, **giá gỗ cắm hàng chục cổ kiếm dài ngắn**, mỗi thanh toả **kiếm ý** (ánh lam lạnh gợn như nước).
@@ -282,3 +282,4 @@ Kiếm Linh Các: VL đi **trái → phải** tới căn nhà (như Tập 3). Co
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự. Bổ sung S20-02b: Tôn cho giữ lệnh bài ra vào vườn, cấm đụng thảo dược; VL biết Tôn chỉ nhận mình vì tầng ba.
+- Đối chiếu bản dịch Việt (02/01/2027): khớp, không thêm; sửa thoại S20-17 (gã mập thất thanh "Vẫn chưa hỏng!" — đúng ý bản Việt). Giữ khác biệt nhỏ: bản Việt để chưởng môn quát "mỗi người đâm một nhát" (kịch bản: Mã trưởng lão), hạn "10 năm", "hơn 100 thanh phi kiếm", không nêu 137 pháp bảo (kịch bản: 20 năm, 200 thanh, 137 món), Cự Phú đúc "ngàn năm trước" (kịch bản năm trăm), "hơn mười người" xuống từ lưng rết (kịch bản mấy chục); bản Việt nói chỉ đệ tử tinh anh vượt được trận Kiếm Linh Các (kịch bản S20-15: chỉ hạ uy lực khi tuyển đệ tử); tấm thẻ bản Việt không có câu "gãy thì phải nối".

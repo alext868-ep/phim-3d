@@ -272,3 +272,4 @@ chiều muộn quảng trường → **hồi ức màu sepia ấm** (làng, nhà
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự.
+- Đối chiếu bản dịch Việt (02/01/2027, Vn 43–45): phần Lý Sơn rao hàng và bí mật quả bom khớp, không thêm shot; sửa thoại: không. Đoạn Vương Hạo ở bản Việt là bản CŨ (Tam sư huynh Lữ Vân Kiệt đổi tạo hoá đan lấy việc làm dược đồng, đưa "Lô hoả Khai đình đại pháp" để biến VH thành dược lô luyện nhân thọ đan, doạ cha mẹ VH, VH chỉ còn ~1 năm, xin VL sau này giết Lữ Vân Kiệt, VL không kể bài thuốc, VL "ngộ đạo" cá lớn nuốt cá bé) — KHÔNG chèn vì trái mạch bản hiện hành (VH tự đắc "công pháp lén đổi được", nhận lời nấu thuốc). Khác biệt nhỏ giữ nguyên: bản Việt Lý Sơn bày "hơn mười" quả bom (kịch bản "mấy chục"); xưng hô VH–VL giữ "anh – em" theo quyết định mục 9 của TU-DIEN-TEN.

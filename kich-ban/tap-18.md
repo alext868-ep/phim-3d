@@ -258,3 +258,4 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự.
+- Đối chiếu bản dịch Việt (02/01/2027): khớp, không thêm. Giữ khác biệt nhỏ: bản Việt ghi mỗi bình 100 viên Đoạt Linh Đan (kịch bản 50), hậu sơn do các lão tổ mở từ "ngàn năm trước" (kịch bản năm trăm năm); ý "linh lực Tôn Hạo yếu hơn VL" (S18-47) và câu VT ở S18-56 không có ở bản Việt chương 36 — giữ theo bản Khởi Điểm.

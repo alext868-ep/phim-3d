@@ -231,7 +231,7 @@ Bên sông: VL quay mặt về sông (**phải**), Trương Cuồng hiện **sau
 
 #### S19-49 · 5.0s · TCN TON · MÁY: YÊN
 - Diễn: TON **dịu mặt**, gật gù (lần đầu gần như hài lòng).
-- TON: "Thôi. Đã tới tầng ba — thì là **đệ tử thật sự** của Tôn Đại Trụ ta. Cả đời ta chỉ nhận mỗi mình ngươi. Từ hôm nay về đây ở. Mấy hôm nữa giao lưu với Huyền Đạo Tông — ngươi theo ta đi mở mắt." (ngưng) "À — tầng ba rồi, **luyện dẫn lực thuật** chưa?"
+- TON: "Thôi. Đã tới tầng ba — thì là **đệ tử thật sự** của Tôn Đại Trụ ta. Cả đời vi sư chỉ nhận mỗi mình ngươi. Từ hôm nay về đây ở. Mấy hôm nữa giao lưu với Huyền Đạo Tông — ngươi theo ta đi mở mắt." (ngưng) "À — tầng ba rồi, **luyện dẫn lực thuật** chưa?"
 
 #### S19-50 · 2.6s · TCN VL · MÁY: YÊN — hài
 - Diễn: VL **mặt tỉnh bơ**.
@@ -248,7 +248,7 @@ Bên sông: VL quay mặt về sông (**phải**), Trương Cuồng hiện **sau
 - NGHĨ VL (thoáng, mặt không đổi): "Gần một năm…"
 
 #### S19-53 · 5.6s · TCN TON · MÁY: YÊN
-- TON: "Dẫn lực thuần thục rồi, tới tầng hai là luyện được **khu vật thuật** — phi kiếm dựa vào khu vật mà điều khiển; nhưng muốn tới đó phải có tu vi **tầng bốn**. Giờ giao lưu sắp tới, không được để người ta cười. Ngươi tu vi thấp, chắc chẳng được lên đài — nhưng cũng **không được làm mất danh hiệu của ta**."
+- TON: "Dẫn lực thuần thục rồi, tới tầng hai là luyện được **khu vật thuật** — phi kiếm dựa vào khu vật mà điều khiển; nhưng muốn tới đó phải có tu vi **tầng bốn**. Giờ giao lưu sắp tới, không được để người ta cười. Ngươi tu vi thấp, chắc chẳng được lên đài — nhưng cũng **không được làm mất danh dự của vi sư**."
 
 #### S19-54 · 4.6s · TCN TON ném lệnh bài · MÁY: YÊN
 - Diễn: TON **ném một tấm lệnh bài** — VL chụp.
@@ -269,3 +269,4 @@ Bên sông: VL quay mặt về sông (**phải**), Trương Cuồng hiện **sau
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự.
+- Đối chiếu bản dịch Việt (02/01/2027): khớp, không thêm; sửa xưng hô S19-49, S19-53 (Tôn tự xưng "vi sư", "danh dự của vi sư"). Bản Việt chương 38 KHÔNG có cảnh VL dùng dẫn lực làm sập hàng trăm cửa đá lúc rời hậu sơn (S19-37…40) — giữ theo bản Khởi Điểm, không cắt.

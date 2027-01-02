@@ -7,7 +7,7 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 ## Mạch
 - **Mở (0–12s):** nhắc: Huyền Đạo Tông tới bằng con rết trăm trượng; đơn thuỷ linh căn; người trung niên bí ẩn. → tiêu đề.
 - **Hai bên dò xét (12–60s):** khách để ý áo đen tầng 6 và Vương Trác; bỏ qua VL; ba lão giả mừng thầm nhưng dè chừng át chủ bài; **chưởng môn** lo, thấy người trung niên → quyết gọi hạch tâm đệ tử; mời khách vào điện; **Đạo Hư giao Vương Trác tiếp đãi**.
-- **Bậc thềm (60–130s) — khoảng lặng:** VL ngồi góc phơi nắng; **Chu sư tỷ** tới ngồi cạnh — tâm sự: không chặt được trần duyên; VL nhớ **gương mặt già của cha mẹ**; CHU: "muội không chặt được — là tình thân".
+- **Bậc thềm (60–130s) — khoảng lặng:** VL ngồi góc phơi nắng; **Chu sư tỷ** tới ngồi cạnh — tâm sự: không chặt được trần duyên; VL nhớ **gương mặt già của cha mẹ**; CHU: "ta không chặt được — là tình thân".
 - **Bẫy (130–185s):** Vương Trác nhìn thấy, **ghen**; đề nghị đệ tử Hằng Nhạc lo cho rết ăn — "một sư đệ tu luyện chỉ phí thời gian"; Liễu Phong do dự — **người trung niên ho một tiếng** — đổi ý; VT: "Vương Lâm sư đệ — cẩn thận nhé!"; cả đám cười nhạo; Liễu Phong nhắc khéo.
 - **Con rết (185–240s) — khối đối mặt:** VL tới cách mười trượng; tả rết cận cảnh; **mắt rết mở — hàn ý ập tới** — VL hoá giải; rết **ngạc nhiên**; bắt thú bằng thần thức; gặp Tôn Hạo nói xấu trước Âu Dương sư muội; rết **phun khí đen — hai con thú tan thành máu, hút thành cột**.
 - **Kết (240–255s):** VL lùi mấy bước, nheo mắt: "rết càng to — độc càng mạnh…" → chợt nghĩ tới cha. "Tập sau: Độc rết".
@@ -72,14 +72,14 @@ Quảng trường: Hằng Nhạc **trái**, khách **phải**; con rết nằm *
 
 #### S21-12 · 3.4s · TRUNG CHU tới · MÁY: YÊN
 - Diễn: CHU (cũng đứng xa đám đông) nhìn thấy VL nhàn nhã → **đi tới**, không ngại bụi, **ngồi xuống bậc bên cạnh**.
-- CHU (cười nhẹ): "Vương sư đệ — muội vẫn muốn tìm dịp **chúc mừng đệ lên tầng ba**. Trong nội môn, ít ai khổ tu như đệ."
+- CHU (cười nhẹ): "Vương sư đệ — ta vẫn muốn tìm dịp **chúc mừng đệ lên tầng ba**. Trong nội môn, ít ai khổ tu như đệ."
 
 #### S21-13 · 2.6s · TCN VL · MÁY: YÊN
-- VL (cười, lắc đầu): "Sư tỷ quá lời. Ta thấy đa số đều chuyên tâm tu luyện cả."
+- VL (cười, lắc đầu): "Sư tỷ quá lời. Đệ thấy đa số đều chuyên tâm tu luyện cả."
 
 #### S21-14 · 5.0s · TCN CHU · MÁY: YÊN
 - Diễn: CHU nhìn mây, **thở dài khẽ**, giọng xa xăm.
-- CHU: "Vương sư đệ đừng tự hạ mình. Bốn năm bế quan ở hậu sơn, gần như ai cũng hay ra ngoài — riêng đệ muội hiếm khi thấy. Tu luyện khô khan lắm… nói thật lòng — **muội phục đệ**. Bốn năm lên tầng ba — cần nghị lực rất lớn."
+- CHU: "Vương sư đệ đừng tự hạ mình. Bốn năm bế quan ở hậu sơn, gần như ai cũng hay ra ngoài — riêng đệ thì ta hiếm khi thấy. Tu luyện khô khan lắm… nói thật lòng — **ta phục đệ**. Bốn năm lên tầng ba — cần nghị lực rất lớn."
 
 #### S21-15 · 2.6s · TCN VL · MÁY: YÊN
 - Diễn: VL **sờ mũi**, cười.
@@ -87,7 +87,7 @@ Quảng trường: Hằng Nhạc **trái**, khách **phải**; con rết nằm *
 
 #### S21-16 · 4.0s · CẬN CHU · MÁY: YÊN
 - Diễn: mắt CHU **chùng xuống**, buồn.
-- CHU: "Ba năm trước muội đã tầng ba rồi. Vậy mà tới giờ, những người vốn không bằng muội… đều vượt cả. Có lẽ… muội thật sự **không chặt được trần duyên**."
+- CHU: "Ba năm trước ta đã tầng ba rồi. Vậy mà tới giờ, những người vốn không bằng ta… đều vượt cả. Có lẽ… ta thật sự **không chặt được trần duyên**."
 
 #### S21-17 · 3.0s · TCN VL · MÁY: YÊN
 - Diễn: VL im một nhịp.
@@ -95,15 +95,15 @@ Quảng trường: Hằng Nhạc **trái**, khách **phải**; con rết nằm *
 
 #### S21-18 · 4.0s · CẬN CHU quay sang · MÁY: YÊN — khoảnh khắc đẹp
 - Diễn: CHU **quay sang nhìn VL**, đôi mắt to **sáng trong**, nở nụ cười (răng trắng, nắng trên má).
-- CHU: "Vương sư đệ — muội thấy tầng ba của đệ cũng **tới đỉnh rồi**, lúc nào cũng có thể đột phá. Chắc chẳng bao lâu nữa… đệ sẽ vượt muội."
+- CHU: "Vương sư đệ — ta thấy tầng ba của đệ cũng **tới đỉnh rồi**, lúc nào cũng có thể đột phá. Chắc chẳng bao lâu nữa… đệ sẽ vượt ta."
 
 #### S21-19 · 3.4s · TCN VL · MÁY: YÊN
 - Diễn: VL nhìn gương mặt đẹp tới **kinh tâm động phách** của CHU → **cười khổ**, lắc đầu, nhìn đi.
-- VL: "Ngắn hạn ta không đột phá nổi đâu. Trần duyên — đâu phải nói chặt là chặt. **Ta không làm được.**"
+- VL: "Ngắn hạn đệ không đột phá nổi đâu. Trần duyên — đâu phải nói chặt là chặt. **Đệ không làm được.**"
 
 #### S21-20 · 3.0s · TCN CHU · MÁY: YÊN
 - Diễn: CHU khựng, **ngập ngừng**.
-- CHU: "Vương sư đệ… muội hỏi đường đột — trần duyên mà đệ **không chặt được**… là gì?"
+- CHU: "Vương sư đệ… ta hỏi đường đột — trần duyên mà đệ **không chặt được**… là gì?"
 
 #### S21-21 · 5.0s · CẬN VL · MÁY: YÊN — ĐIỂM NHẤN
 - Diễn: VL **lắc đầu**, không đáp; mắt nhìn xa về **bên trái** (hướng làng) → hình mờ chồng 1.6s: **gương mặt già nua của cha mẹ** (cha tóc đã bạc thêm, mẹ mắt mờ hơn — dùng cha/me nhuộm tóc bạc hơn) đứng trước cổng nhà nhìn về phía núi.
@@ -112,7 +112,7 @@ Quảng trường: Hằng Nhạc **trái**, khách **phải**; con rết nằm *
 
 #### S21-22 · 4.0s · TCN CHU · MÁY: YÊN
 - Diễn: CHU thấy VL không muốn nói, **thở dài**, nhìn lại mây.
-- CHU: "Cái muội không chặt được — là **tình thân**. Tu tiên… tàn khốc quá. Có lẽ muội vốn **không hợp**."
+- CHU: "Cái ta không chặt được — là **tình thân**. Tu tiên… tàn khốc quá. Có lẽ ta vốn **không hợp**."
 
 ## ĐOẠN D — BẪY
 
@@ -164,7 +164,7 @@ Quảng trường: Hằng Nhạc **trái**, khách **phải**; con rết nằm *
 
 #### S21-35 · 3.6s · TCN CHU · MÁY: YÊN
 - Diễn: CHU **nhíu mày ghét** nhìn VT, hạ giọng với VL.
-- CHU: "Vương sư đệ… nếu muội không tới ngồi đây, hắn đã không nhắm vào đệ. Muội…"
+- CHU: "Vương sư đệ… nếu ta không tới ngồi đây, hắn đã không nhắm vào đệ. Ta…"
 
 #### S21-36 · 4.6s · CẬN VL · MÁY: YÊN
 - Diễn: VL **lắc đầu** nhẹ, mắt bình thản.
@@ -253,3 +253,4 @@ Quảng trường: Hằng Nhạc **trái**, khách **phải**; con rết nằm *
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự.
+- Đối chiếu bản dịch Việt (02/01/2027): tình tiết khớp, không thêm shot; sửa xưng hô Chu sư tỷ tự xưng "ta" (không "muội") ở S21-12/14/16/18/20/22/35 và Mạch, VL tự xưng "đệ" với sư tỷ ở S21-13/19.
