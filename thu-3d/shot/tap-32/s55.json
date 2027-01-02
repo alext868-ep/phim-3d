@@ -1,0 +1,104 @@
+{
+ "dai": 4.6,
+ "boicanh": "vach-reu",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "vet-sang",
+   "a": [
+    12,
+    2,
+    5.5
+   ],
+   "b": [
+    70,
+    30,
+    40
+   ],
+   "tu": 2.0,
+   "mau": "lam2"
+  }
+ ],
+ "nv": {
+  "lh": {
+   "ma": "lich-hai",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      11,
+      5.2
+     ],
+     "huong": -130
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      11,
+      5.2
+     ],
+     "huong": -130,
+     "tay": "sau",
+     "t0": 0.8
+    },
+    {
+     "hd": "dung-kiem",
+     "t0": 1.8,
+     "duong": [
+      [
+       1.8,
+       11,
+       0,
+       5.2
+      ],
+      [
+       2.6,
+       18,
+       8,
+       9
+      ]
+     ],
+     "lech": 60
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.8,
+    "sad": 0.7
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "lh",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "lh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "lh",
+   "text": "Nếu hắn thật muốn giết — đầu ta đã lìa khỏi cổ rồi…",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "lh"
+  }
+ ],
+ "ma": "s55"
+}

@@ -1,0 +1,242 @@
+{
+ "dai": 4.6,
+ "boicanh": "quan-dao",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     26,
+     0,
+     0.2
+    ]
+   ],
+   "huong": -90,
+   "lich": [
+    [
+     0,
+     "dung",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     27.6,
+     0,
+     1.4
+    ]
+   ],
+   "huong": -90,
+   "lich": [
+    [
+     0,
+     "dung",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     32,
+     0,
+     -2.2
+    ]
+   ],
+   "huong": -90,
+   "lich": [
+    [
+     0,
+     "dung",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     37,
+     0,
+     2.2
+    ]
+   ],
+   "huong": -90,
+   "lich": [
+    [
+     0,
+     "dung",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "xe-ngua",
+   "ten": "xe0",
+   "duong": [
+    [
+     0,
+     30.0,
+     0,
+     -90
+    ],
+    [
+     1,
+     30.0,
+     0,
+     -90
+    ]
+   ]
+  },
+  {
+   "loai": "xe-ngua",
+   "ten": "xe1",
+   "duong": [
+    [
+     0,
+     34.2,
+     0,
+     -90
+    ],
+    [
+     1,
+     34.2,
+     0,
+     -90
+    ]
+   ]
+  },
+  {
+   "loai": "xe-ngua",
+   "ten": "xe2",
+   "duong": [
+    [
+     0,
+     38.4,
+     0,
+     -90
+    ],
+    [
+     1,
+     38.4,
+     0,
+     -90
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       26,
+       0.2
+      ]
+     ],
+     "huong": -90
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.4
+   }
+  },
+  "lln": {
+   "ma": "luu-lao-ngu",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       27.6,
+       1.4
+      ]
+     ],
+     "huong": -90
+    }
+   ]
+  },
+  "k0": {
+   "ma": "tieu-su",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       32,
+       -2.2
+      ]
+     ],
+     "huong": -90
+    }
+   ]
+  },
+  "k1": {
+   "ma": "tieu-su",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       37,
+       2.2
+      ]
+     ],
+     "huong": -90
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    23.8,
+    2.2,
+    2.6
+   ],
+   "nhin": [
+    26.8,
+    2.0,
+    0.8
+   ],
+   "fov": 38
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "lt",
+   "text": "Thằng Dương Sâm cái gì cũng tốt — chỉ có cái nóng nảy; chẳng hỏi trắng đen, đã muốn ra oai phủ đầu người ta.",
+   "nghi": true,
+   "at": 0.2,
+   "nv": "lt"
+  },
+  {
+   "vai": "lln",
+   "text": "Thằng này — không sợ doạ người ta. Nhưng tay cưỡi ngựa của nó giỏi thật.",
+   "nv": "lln"
+  }
+ ],
+ "ma": "s21"
+}

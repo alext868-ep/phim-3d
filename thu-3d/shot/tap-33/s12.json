@@ -1,0 +1,211 @@
+{
+ "dai": 4.0,
+ "boicanh": "quan-dao",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     22,
+     0,
+     0.2
+    ],
+    [
+     4.0,
+     18,
+     0,
+     0.2
+    ]
+   ],
+   "huong": null,
+   "lich": [
+    [
+     0,
+     "di",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     23.6,
+     0,
+     -1.2
+    ],
+    [
+     4.0,
+     19.6,
+     0,
+     -1.2
+    ]
+   ],
+   "huong": null,
+   "lich": [
+    [
+     0,
+     "di",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     23.6,
+     0,
+     1.4
+    ],
+    [
+     4.0,
+     19.6,
+     0,
+     1.4
+    ]
+   ],
+   "huong": null,
+   "lich": [
+    [
+     0,
+     "di",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "xe-ngua",
+   "ten": "xe0",
+   "duong": [
+    [
+     0,
+     26.0,
+     0,
+     -90
+    ],
+    [
+     4.0,
+     22.0,
+     0,
+     -90
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       22,
+       0.2
+      ],
+      [
+       4.0,
+       18,
+       0.2
+      ]
+     ],
+     "huong": -90
+    }
+   ]
+  },
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       23.6,
+       -1.2
+      ],
+      [
+       4.0,
+       19.6,
+       -1.2
+      ]
+     ],
+     "huong": -90
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.7
+   }
+  },
+  "lln": {
+   "ma": "luu-lao-ngu",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       23.6,
+       1.4
+      ],
+      [
+       4.0,
+       19.6,
+       1.4
+      ]
+     ],
+     "huong": -90
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ds",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ds",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "chu": [
+  {
+   "text": "Dương Sâm",
+   "kieu": "goc",
+   "tu": 0.4,
+   "den": 3.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ds",
+   "text": "Đại tiêu đầu — lần này giao an toàn lô hàng ấy, về rồi chủ nhà chia cho mình mấy phần?",
+   "at": 0.3,
+   "nv": "ds"
+  }
+ ],
+ "ma": "s12"
+}

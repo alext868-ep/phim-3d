@@ -1,0 +1,158 @@
+{
+ "dai": 6.0,
+ "boicanh": "quan-dao",
+ "gio": "hoang-hon",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     2,
+     0,
+     0.2
+    ]
+   ],
+   "huong": -90,
+   "lich": [
+    [
+     0,
+     "dung",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "xe-ngua",
+   "ten": "xe0",
+   "duong": [
+    [
+     0,
+     5.0,
+     0,
+     -90
+    ],
+    [
+     1,
+     5.01,
+     0,
+     -90
+    ]
+   ]
+  },
+  {
+   "loai": "xe-ngua",
+   "ten": "xe1",
+   "duong": [
+    [
+     0,
+     9.2,
+     0,
+     -90
+    ],
+    [
+     1,
+     9.21,
+     0,
+     -90
+    ]
+   ]
+  },
+  {
+   "loai": "xe-ngua",
+   "ten": "xe2",
+   "duong": [
+    [
+     0,
+     13.4,
+     0,
+     -90
+    ],
+    [
+     1,
+     13.41,
+     0,
+     -90
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       2,
+       0.2
+      ]
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.3,
+       1.9,
+       0.2
+      ],
+      "fingR": "palm",
+      "spine": [
+       -0.1,
+       0.5,
+       0
+      ]
+     }
+    }
+   ],
+   "huong_ngua": -90,
+   "bieucam_co": {
+    "happy": 0.8
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "lt",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "lt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "lt",
+   "text": "Các tiểu tử! Mai vào địa phận Thiên Thuỷ thành — chủ nhà sẽ cho người ra đón. Hôm nay không tìm được chỗ trọ — nghỉ ở đây một đêm, sáng mai lên đường. Về tới thành, lão tử dẫn các ngươi tới Tân Hồng lâu — tìm mấy cô nương chơi cho đã!",
+   "to": 1.15,
+   "at": 0.3,
+   "nv": "lt"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "cuoi-xa",
+    5.0,
+    0.6
+   ]
+  ]
+ },
+ "ma": "s44"
+}

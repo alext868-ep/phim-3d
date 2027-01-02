@@ -1,0 +1,69 @@
+{
+ "dai": 4.0,
+ "boicanh": "quan-dao",
+ "gio": "trua",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Thấy ngươi bay mấy ngày liền, ta còn tưởng ngươi biết đường — hoá ra không biết à.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s04"
+}

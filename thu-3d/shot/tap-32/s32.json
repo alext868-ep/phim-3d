@@ -1,0 +1,106 @@
+{
+ "dai": 6.0,
+ "boicanh": "vach-reu",
+ "gio": "chieu",
+ "bc": {},
+ "nv": {
+  "lh": {
+   "ma": "lich-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.5,
+      1.5
+     ],
+     "huong": -120,
+     "tay": "sau",
+     "cao": 9
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.3
+   }
+  },
+  "tp": {
+   "ma": "tu-phi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7.6,
+      2.2
+     ],
+     "huong": -120,
+     "tay": "buong",
+     "cao": 9
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  },
+  "tsd": {
+   "ma": "tieu-su-de-hd",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      7.949999999999999,
+      2.4000000000000004
+     ],
+     "huong": -120,
+     "p": {
+      "cao": 9,
+      "handL": [
+       0.12,
+       0.95,
+       0.15
+      ],
+      "handR": [
+       -0.12,
+       0.95,
+       0.15
+      ],
+      "fingL": "cam",
+      "fingR": "cam"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.7
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tsd",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tsd",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tsd",
+   "text": "Sư tỷ là nhân vật thiên tài của Huyền Đạo Tông mình — bốn năm ngắn ngủi từ tầng bốn lên tầng bảy! Lần này bắt được mặc tinh thú làm kiếm linh, chắc chắn thành cao thủ. Sau này Lý Sơn mà còn bắt nạt đệ — sư tỷ phải giúp đệ đấy!",
+   "at": 0.2,
+   "nv": "tsd"
+  }
+ ],
+ "ma": "s32"
+}

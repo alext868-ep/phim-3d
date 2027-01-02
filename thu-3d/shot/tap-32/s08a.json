@@ -1,0 +1,102 @@
+{
+ "dai": 1.4,
+ "boicanh": "nha-vuong",
+ "gio": "sang",
+ "bc": {
+  "tam_hop": true
+ },
+ "nv": {
+  "cha": {
+   "ma": "cha-gia",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      4.2,
+      0.2
+     ],
+     "huong": 200,
+     "p": {
+      "handR": [
+       -0.1,
+       1.0,
+       0.45
+      ],
+      "fingR": "chi"
+     }
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.4,
+      0.4
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ],
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    5.2,
+    1.6,
+    3.0
+   ],
+   "nhin": [
+    3.6,
+    1.0,
+    -0.3
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.2
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Mấy ngày sau đó, Vương Lâm ở bên cha mẹ.",
+   "at": 0.1
+  }
+ ],
+ "ma": "s08a"
+}

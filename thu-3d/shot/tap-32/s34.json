@@ -1,0 +1,107 @@
+{
+ "dai": 6.0,
+ "boicanh": "vach-reu",
+ "gio": "chieu",
+ "bc": {},
+ "nv": {
+  "lh": {
+   "ma": "lich-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.5,
+      1.5
+     ],
+     "huong": -120,
+     "tay": "sau",
+     "cao": 9
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  },
+  "tp": {
+   "ma": "tu-phi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7.6,
+      2.2
+     ],
+     "huong": -120,
+     "tay": "buong",
+     "cao": 9
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  },
+  "tsd": {
+   "ma": "tieu-su-de-hd",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      7.949999999999999,
+      2.4000000000000004
+     ],
+     "huong": -120,
+     "p": {
+      "cao": 9,
+      "handL": [
+       0.12,
+       0.95,
+       0.15
+      ],
+      "handR": [
+       -0.12,
+       0.95,
+       0.15
+      ],
+      "fingL": "cam",
+      "fingR": "cam"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "blink": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "lh",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "lh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "lh",
+   "text": "Thằng Liễu Phong ấy — chẳng phải nhờ vào hậu sơn mới tu nhanh thế sao? Năm xưa thuỷ tổ chính vì ưng hậu sơn Hằng Nhạc nên mới đòi lấy. Không có thuỷ tổ — nó sao nhanh được. Tư chất có tốt đến mấy, không có linh khí dồi dào thì cũng mất mấy năm mới lên một tầng.",
+   "at": 0.2,
+   "nv": "lh"
+  }
+ ],
+ "ma": "s34"
+}

@@ -1,0 +1,178 @@
+{
+ "dai": 5.0,
+ "boicanh": "vach-reu",
+ "gio": "chieu",
+ "bc": {
+  "vo": -9
+ },
+ "hu": [
+  {
+   "loai": "thu",
+   "ten": "soi",
+   "vi": [
+    -3.5,
+    0,
+    -0.6
+   ],
+   "huong": 180,
+   "lich": [
+    [
+     0,
+     "rinh",
+     {
+      "toc": 3
+     }
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "mac-tinh",
+   "vi": [
+    -1.8,
+    0,
+    -0.6
+   ],
+   "huong": 180,
+   "lich": [
+    [
+     0,
+     "rinh",
+     {
+      "toc": 3
+     }
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "soi",
+   "vi": [
+    1.5999999999999996,
+    0,
+    -0.6
+   ],
+   "huong": 180,
+   "lich": [
+    [
+     0,
+     "rinh",
+     {
+      "toc": 3
+     }
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "mac-tinh",
+   "vi": [
+    3.3,
+    0,
+    -0.6
+   ],
+   "huong": 180,
+   "lich": [
+    [
+     0,
+     "rinh",
+     {
+      "toc": 3
+     }
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "soi",
+   "vi": [
+    -3.5,
+    0,
+    1.6
+   ],
+   "huong": 180,
+   "lich": [
+    [
+     0,
+     "rinh",
+     {
+      "toc": 3
+     }
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      0,
+      -4.4
+     ],
+     "den": [
+      0,
+      -2.6
+     ],
+     "t0": 0.4,
+     "t1": 3.0
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -2.6
+     ],
+     "huong": 0,
+     "tay": "buong",
+     "t0": 3.0
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "relaxed": 0.2,
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.9,
+    0.8,
+    0.4
+   ],
+   "nhin": [
+    0,
+    1.6,
+    -3
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Chính là — Vương Lâm, sau bốn năm bế quan.",
+   "at": 3.0
+  }
+ ],
+ "ma": "s57"
+}

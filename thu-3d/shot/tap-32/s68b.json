@@ -1,0 +1,26 @@
+{
+ "dai": 1.4,
+ "boicanh": "nha-vuong",
+ "gio": "trua",
+ "bc": {
+  "tam_hop": true
+ },
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    10,
+    40,
+    20
+   ],
+   "nhin": [
+    2,
+    0,
+    -1
+   ],
+   "fov": 40
+  }
+ ],
+ "ma": "s68b"
+}

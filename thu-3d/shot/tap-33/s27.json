@@ -1,0 +1,116 @@
+{
+ "dai": 4.0,
+ "boicanh": "quan-dao",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     -4.2,
+     0,
+     -0.6
+    ]
+   ],
+   "huong": 90,
+   "lich": [
+    [
+     0,
+     "dung",
+     {}
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       -4.2,
+       -0.6
+      ]
+     ],
+     "huong": 90
+    }
+   ],
+   "huong_ngua": 90,
+   "nhin": [
+    [
+     0,
+     "nv:vl:tayP"
+    ],
+    [
+     0.6,
+     "nv:vl"
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ds",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.6,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ds",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ds",
+   "text": "Dễ thôi — Thiên Thuỷ thành không xa nữa. Không biết huynh đệ tới Thiên Thuỷ thành làm gì?",
+   "at": 1.0,
+   "nv": "ds"
+  }
+ ],
+ "ma": "s27"
+}

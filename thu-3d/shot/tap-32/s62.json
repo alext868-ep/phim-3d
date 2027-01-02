@@ -1,0 +1,67 @@
+{
+ "dai": 8.0,
+ "boicanh": "vach-reu",
+ "gio": "chieu",
+ "bc": {
+  "vo": -9
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -2.6
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    5,
+    2.0,
+    5
+   ],
+   "nhin": [
+    0,
+    1.2,
+    -2.6
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Không biết người khác… Trúc Cơ thế nào?",
+   "at": 0.5,
+   "nv": "vl"
+  },
+  {
+   "vai": "tdn",
+   "text": "Đơn giản. Có môn phái — chỉ cần có một Nguyên Anh, là dùng tu vi bản thân giúp đệ tử Trúc Cơ. Nhục thân lão phu mà còn, cũng giúp ngươi được. Ở nước ta, địa vị Nguyên Anh tương đương Trúc Cơ ở chỗ này — không nhiều, nhưng đủ giúp đệ tử các phái."
+  }
+ ],
+ "ma": "s62"
+}

@@ -1,0 +1,225 @@
+{
+ "dai": 4.6,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    0,
+    0,
+    9
+   ],
+   "co": 1.0
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    -1.5,
+    0,
+    8.45
+   ],
+   "cao": 0.32
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    -0.8,
+    0,
+    7.61
+   ],
+   "cao": 0.32
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    0.8,
+    0,
+    7.61
+   ],
+   "cao": 0.32
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    1.5,
+    0,
+    8.45
+   ],
+   "cao": 0.32
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    1.5,
+    0,
+    9.55
+   ],
+   "cao": 0.32
+  },
+  {
+   "loai": "gan-xanh",
+   "nv": "vts",
+   "tu": 1.4,
+   "chi": 2.0,
+   "mau": [
+    0.55,
+    0.75,
+    1.0
+   ]
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.8,
+    1.42,
+    7.61
+   ],
+   "tu": 3.4,
+   "mau": "lam2",
+   "co": 0.08
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -1.5,
+      0.32,
+      8.45
+     ],
+     "huong": 70,
+     "tay": "dui"
+    }
+   ]
+  },
+  "vts": {
+   "ma": "vuong-tien-sinh",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.8,
+      0.32,
+      7.61
+     ],
+     "huong": 30,
+     "tay": "dui"
+    }
+   ],
+   "bieucam": [
+    [
+     0.3,
+     {
+      "blink": 1
+     }
+    ],
+    [
+     1.2,
+     {
+      "angry": 0.4
+     }
+    ]
+   ],
+   "khong_chop": true
+  },
+  "lln": {
+   "ma": "luu-lao-ngu",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.8,
+      0.32,
+      7.61
+     ],
+     "huong": -30,
+     "tay": "dui"
+    }
+   ]
+  },
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.5,
+      0.32,
+      8.45
+     ],
+     "huong": -70,
+     "tay": "dui"
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.5,
+      0.32,
+      9.55
+     ],
+     "huong": -110,
+     "tay": "dui"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vts",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.65,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vts",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "thoai": [],
+ "hk": {
+  "loe": [
+   [
+    3.4,
+    0.15
+   ]
+  ]
+ },
+ "ma": "s56"
+}

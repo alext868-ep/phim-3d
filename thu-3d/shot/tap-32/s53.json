@@ -1,0 +1,103 @@
+{
+ "dai": 4.0,
+ "boicanh": "vach-reu",
+ "gio": "chieu",
+ "bc": {},
+ "nv": {
+  "lh": {
+   "ma": "lich-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.2,
+      2.6
+     ],
+     "huong": -130,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6,
+    "angry": 0.3
+   }
+  },
+  "tp": {
+   "ma": "tu-phi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.9,
+      3.1
+     ],
+     "huong": -130,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "surprised": 0.4
+   }
+  },
+  "tsd": {
+   "ma": "tieu-su-de-hd",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      6.3,
+      2.5
+     ],
+     "huong": -130,
+     "p": {
+      "handL": [
+       0.15,
+       0.95,
+       0.2
+      ],
+      "fingL": "cam"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "surprised": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.5,
+    1.6,
+    4
+   ],
+   "nhin": [
+    0,
+    1.4,
+    -4
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Các ngươi đi đi!",
+   "to": 0.9,
+   "at": 1.6
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "gio",
+    0.8,
+    0.3
+   ]
+  ]
+ },
+ "ma": "s53"
+}

@@ -1,0 +1,205 @@
+{
+ "dai": 3.0,
+ "boicanh": "quan-dao",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     26,
+     0,
+     0.2
+    ],
+    [
+     3.0,
+     21,
+     0,
+     0.2
+    ]
+   ],
+   "huong": null,
+   "lich": [
+    [
+     0,
+     "di",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     27.6,
+     0,
+     -1.2
+    ],
+    [
+     3.0,
+     22.6,
+     0,
+     -1.2
+    ]
+   ],
+   "huong": null,
+   "lich": [
+    [
+     0,
+     "di",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     27.6,
+     0,
+     1.4
+    ],
+    [
+     3.0,
+     22.6,
+     0,
+     1.4
+    ]
+   ],
+   "huong": null,
+   "lich": [
+    [
+     0,
+     "di",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "xe-ngua",
+   "ten": "xe0",
+   "duong": [
+    [
+     0,
+     30.0,
+     0,
+     -90
+    ],
+    [
+     3.0,
+     25.0,
+     0,
+     -90
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       26,
+       0.2
+      ],
+      [
+       3.0,
+       21,
+       0.2
+      ]
+     ],
+     "huong": -90
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.6,
+    "blink": 0.4
+   }
+  },
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       27.6,
+       -1.2
+      ],
+      [
+       3.0,
+       22.6,
+       -1.2
+      ]
+     ],
+     "huong": -90
+    }
+   ]
+  },
+  "lln": {
+   "ma": "luu-lao-ngu",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       27.6,
+       1.4
+      ],
+      [
+       3.0,
+       22.6,
+       1.4
+      ]
+     ],
+     "huong": -90
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "lt",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.65,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "lt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "lt",
+   "text": "Sắp về tới Thiên Thuỷ thành rồi — chuyến này, coi như viên mãn.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "lt"
+  }
+ ],
+ "ma": "s11"
+}

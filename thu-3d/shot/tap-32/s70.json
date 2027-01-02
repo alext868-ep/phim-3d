@@ -1,0 +1,70 @@
+{
+ "dai": 6.0,
+ "boicanh": "tren-may",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "tay": "sau",
+     "cao": 4
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "relaxed": 0.4,
+    "happy": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Thiên Thuỷ thành — Vương Lâm chỉ nghe thầy đồ kể: rộng lớn vô cùng, đóng mấy chục vạn đại quân. Từ nhỏ đã mơ được tới xem. Trước khi bước vào giới tu chân, ước mơ lớn nhất của cậu là đỗ đạt kỳ thi huyện, lên kinh làm quan — rồi đón cha mẹ theo.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s70"
+}

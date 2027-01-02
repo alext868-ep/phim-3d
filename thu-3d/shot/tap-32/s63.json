@@ -1,0 +1,100 @@
+{
+ "dai": 6.0,
+ "boicanh": "vach-reu",
+ "gio": "chieu",
+ "bc": {
+  "vo": -9
+ },
+ "hu": [
+  {
+   "loai": "tho-nap",
+   "nv": "vl",
+   "tu": 0.2
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      -2.6
+     ],
+     "huong": 0,
+     "p": {
+      "spine": [
+       -0.1,
+       0,
+       0
+      ],
+      "head": [
+       -0.1,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     0.2,
+     {
+      "blink": 1
+     }
+    ],
+    [
+     2.4,
+     {
+      "relaxed": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Bốn năm nay — ngay năm thứ hai, Vương Lâm đã tới Ngưng Khí tầng mười lăm đại viên mãn. Hai năm sau, toàn bộ dùng để xung kích Trúc Cơ — vẫn không thành.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s63"
+}

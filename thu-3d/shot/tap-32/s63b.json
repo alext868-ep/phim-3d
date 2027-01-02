@@ -1,0 +1,90 @@
+{
+ "dai": 4.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "to-linh-khi",
+   "nv": "vl",
+   "tu": 0
+  },
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    0,
+    0
+   ],
+   "r": 1.4,
+   "tu": 0.2,
+   "mau": 10139903,
+   "bay_sac": [
+    [
+     1.0,
+     1.3
+    ],
+    [
+     2.0,
+     2.3
+    ],
+    [
+     3.0,
+     3.3
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "mau": [
+    0.6,
+    0.75,
+    1.0
+   ],
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.4,
+    4.2
+   ],
+   "nhin": [
+    0,
+    0.8,
+    0
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "brightness(0.9) saturate(0.7)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Nhưng vì xung kích nhiều lần, thân thể dần khớp lại với tu vi trong mộng — giờ nhìn bề ngoài, đã không còn là tầng ba, mà là tầng tám.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s63b"
+}

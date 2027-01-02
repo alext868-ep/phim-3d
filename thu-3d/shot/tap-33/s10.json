@@ -1,0 +1,202 @@
+{
+ "dai": 6.0,
+ "boicanh": "quan-dao",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     30,
+     0,
+     0.2
+    ],
+    [
+     6.0,
+     24,
+     0,
+     0.2
+    ]
+   ],
+   "huong": null,
+   "lich": [
+    [
+     0,
+     "di",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     31.6,
+     0,
+     -1.2
+    ],
+    [
+     6.0,
+     25.6,
+     0,
+     -1.2
+    ]
+   ],
+   "huong": null,
+   "lich": [
+    [
+     0,
+     "di",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     31.6,
+     0,
+     1.4
+    ],
+    [
+     6.0,
+     25.6,
+     0,
+     1.4
+    ]
+   ],
+   "huong": null,
+   "lich": [
+    [
+     0,
+     "di",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "xe-ngua",
+   "ten": "xe0",
+   "duong": [
+    [
+     0,
+     34.0,
+     0,
+     -90
+    ],
+    [
+     6.0,
+     28.0,
+     0,
+     -90
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       30,
+       0.2
+      ],
+      [
+       6.0,
+       24,
+       0.2
+      ]
+     ],
+     "huong": -90
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  },
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       31.6,
+       -1.2
+      ],
+      [
+       6.0,
+       25.6,
+       -1.2
+      ]
+     ],
+     "huong": -90
+    }
+   ]
+  },
+  "lln": {
+   "ma": "luu-lao-ngu",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       31.6,
+       1.4
+      ],
+      [
+       6.0,
+       25.6,
+       1.4
+      ]
+     ],
+     "huong": -90
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "lt",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "lt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ông hào sảng, thích kết giao — tiêu do ông áp, lục lâm các lộ đều nể vài phần. Dọc đường gặp vài tên trộm vặt, đều hữu kinh vô hiểm. Nguy nhất là gặp Lục Lâm Thập Minh — bày trận thế lớn, nhưng vừa thấy ông, đành phải rút.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s10"
+}

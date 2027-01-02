@@ -1,0 +1,79 @@
+{
+ "dai": 3.2,
+ "boicanh": "tren-may",
+ "gio": "chieu",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -2,
+       4,
+       0
+      ],
+      [
+       3.2,
+       6,
+       3,
+       4
+      ]
+     ],
+     "lech": 60
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4,
+    5,
+    6
+   ],
+   "nhin": [
+    0,
+    4,
+    0
+   ],
+   "fov": 50
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Sau bốn năm bế quan, Vương Lâm vẫn chưa Trúc Cơ được. Cậu đạp Cự Phú, bay về phía Thiên Thuỷ thành — thành lớn nhất phương bắc.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

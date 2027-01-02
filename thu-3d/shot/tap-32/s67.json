@@ -1,0 +1,87 @@
+{
+ "dai": 4.6,
+ "boicanh": "tren-may",
+ "gio": "trua",
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "cu-phu",
+   "vi": [
+    0,
+    3.92,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    1.57
+   ],
+   "co": 1.4
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "tay": "sau",
+     "cao": 4
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -40,
+    "xa": 1.6,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "gio-manh",
+    0.5
+   ]
+  ]
+ },
+ "ma": "s67"
+}

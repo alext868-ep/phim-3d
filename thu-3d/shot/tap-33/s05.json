@@ -1,0 +1,70 @@
+{
+ "dai": 4.6,
+ "boicanh": "quan-dao",
+ "gio": "trua",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.65,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Nếu không phải ông cứ giữa đường thấy rừng là bắt ta vào, rẽ trái rẽ phải… ta nhất định đã tìm được Thiên Thuỷ thành.",
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s05"
+}

@@ -1,0 +1,89 @@
+{
+ "dai": 8.0,
+ "boicanh": "vach-reu",
+ "gio": "chieu",
+ "bc": {
+  "vo": -9
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -2.6
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.6,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "hk": {
+  "loe": [
+   [
+    0.3,
+    0.15
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Nhưng cao thủ Trúc Cơ — với tu vi bây giờ ta đánh không lại, nói gì bắt sống.",
+   "at": 0.3,
+   "nv": "vl"
+  },
+  {
+   "vai": "tdn",
+   "text": "Cái đó yên tâm — có ta! Vì ngươi Trúc Cơ, cùng lắm ta liều thêm một lần. Ngươi chỉ cần tạo cho ta một cơ hội, ta giúp ngươi bắt. Có điều tốt nhất tìm kẻ vừa Trúc Cơ xong mà ra tay — ta đỡ tốn nguyên anh tinh hoa."
+  }
+ ],
+ "ma": "s60"
+}

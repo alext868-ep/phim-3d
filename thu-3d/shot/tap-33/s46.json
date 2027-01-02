@@ -1,0 +1,99 @@
+{
+ "dai": 4.6,
+ "boicanh": "quan-dao",
+ "gio": "chang-vang",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    0,
+    0,
+    9
+   ],
+   "co": 1.4
+  }
+ ],
+ "nv": {
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      5,
+      11
+     ],
+     "den": [
+      1.6,
+      7.6
+     ],
+     "t0": 0,
+     "t1": 2.6
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.8
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      5.6,
+      11.4
+     ],
+     "den": [
+      2.4,
+      8.0
+     ],
+     "t0": 0,
+     "t1": 2.6
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1,
+    1.8,
+    13
+   ],
+   "nhin": [
+    3,
+    1.2,
+    9
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Một ngày đi cùng, Dương Sâm thấy Vương Lâm rất hợp ý — cứ khoe chuyện áp tiêu. Vương Lâm nghe say sưa; cậu càng nghe, Dương Sâm càng kể hăng.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s46"
+}

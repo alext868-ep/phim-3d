@@ -1,0 +1,37 @@
+{
+ "dai": 4.6,
+ "boicanh": "vach-vuc",
+ "gio": "chieu",
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1,
+    8
+   ],
+   "nhin": [
+    0,
+    0.5,
+    0
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.6) brightness(0.9)"
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Chỗ bế quan tốt nhất — là hang phong nhãn trên vách núi. Nhưng…",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s13"
+}

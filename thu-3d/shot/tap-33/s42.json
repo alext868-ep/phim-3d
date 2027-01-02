@@ -1,0 +1,87 @@
+{
+ "dai": 4.0,
+ "boicanh": "quan-dao",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "than-thuc",
+   "vi": [
+    10,
+    1.2,
+    -9
+   ],
+   "r": 3,
+   "tu": 0.6
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "a",
+   "tu": 1.2,
+   "mau": "xam"
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "b",
+   "tu": 1.2,
+   "mau": "xam"
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      10,
+      -9
+     ],
+     "huong": 0,
+     "p": {
+      "drop": 0.35,
+      "head": [
+       0.1,
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  "b": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      11.2,
+      -9.6
+     ],
+     "huong": 10,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    6,
+    1.8,
+    0.5
+   ],
+   "nhin": [
+    10.5,
+    1.0,
+    -9.2
+   ],
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.8)"
+ },
+ "ma": "s42"
+}

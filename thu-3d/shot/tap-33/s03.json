@@ -1,0 +1,87 @@
+{
+ "dai": 3.6,
+ "boicanh": "quan-dao",
+ "gio": "trua",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": -90,
+     "tay": "buong",
+     "t0": 1.2,
+     "tu_huong": 90,
+     "xoay": 0.6
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "t0": 2.4,
+     "tu_huong": -90,
+     "xoay": 0.6
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    4,
+    12
+   ],
+   "nhin": [
+    0,
+    1,
+    0
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Mười ngày sau — Vương Lâm… hơi mơ hồ.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s03"
+}

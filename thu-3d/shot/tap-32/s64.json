@@ -1,0 +1,87 @@
+{
+ "dai": 3.0,
+ "boicanh": "vach-reu",
+ "gio": "chieu",
+ "bc": {
+  "vo": -9
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -2.6
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     1.6,
+     {
+      "angry": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.55,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 25
+  }
+ ],
+ "hk": {
+  "loe": [
+   [
+    1.6,
+    0.15
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Trúc Cơ……",
+   "to": 0.85,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s64"
+}

@@ -1,0 +1,109 @@
+{
+ "dai": 4.0,
+ "boicanh": "tren-may",
+ "gio": "chieu",
+ "hu": [
+  {
+   "loai": "vet-sang",
+   "a": [
+    -6,
+    4,
+    0
+   ],
+   "b": [
+    40,
+    -4,
+    30
+   ],
+   "tu": 0.6,
+   "mau": "vang"
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -2,
+       4,
+       0
+      ],
+      [
+       0.8,
+       0,
+       4,
+       0
+      ],
+      [
+       4,
+       30,
+       -2,
+       20
+      ]
+     ],
+     "lech": 60
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4,
+    5,
+    6
+   ],
+   "nhin": [
+    0,
+    4,
+    0
+   ],
+   "fov": 50,
+   "den": {
+    "nhin": [
+     8,
+     2,
+     6
+    ]
+   }
+  }
+ ],
+ "chu": [
+  {
+   "text": "Tập sau: Thiên Thuỷ thành",
+   "kieu": "giua",
+   "tu": 2.6,
+   "den": 4.0
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.5
+ },
+ "am": {
+  "nhac": "cang",
+  "nhac_to": 0.35
+ },
+ "ma": "s71"
+}

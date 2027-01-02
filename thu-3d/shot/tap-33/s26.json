@@ -1,0 +1,121 @@
+{
+ "dai": 3.6,
+ "boicanh": "quan-dao",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     -4.2,
+     0,
+     -0.6
+    ]
+   ],
+   "huong": 90,
+   "lich": [
+    [
+     0,
+     "dung",
+     {}
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       -4.2,
+       -0.6
+      ]
+     ],
+     "huong": 90
+    }
+   ],
+   "huong_ngua": 90
+  },
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": -90,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": -90,
+     "p": {
+      "tay": "om-quyen"
+     },
+     "t0": 1.0
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Tại hạ muốn hỏi hướng đi Thiên Thuỷ thành — nếu có quấy rầy, mong lượng thứ.",
+   "at": 1.0,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s26"
+}

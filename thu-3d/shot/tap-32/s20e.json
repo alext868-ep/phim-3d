@@ -1,0 +1,29 @@
+{
+ "dai": 1.2,
+ "boicanh": "vach-reu",
+ "gio": "sang",
+ "bc": {
+  "tron": true,
+  "mua": "rau"
+ },
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    3.2,
+    1.8,
+    3.2
+   ],
+   "nhin": [
+    0,
+    1.2,
+    -4
+   ],
+   "fov": 48
+  }
+ ],
+ "chu": [],
+ "thoai": [],
+ "ma": "s20e"
+}

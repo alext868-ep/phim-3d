@@ -1,0 +1,36 @@
+{
+ "dai": 1.2,
+ "boicanh": "vach-reu",
+ "gio": "sang",
+ "bc": {
+  "tron": true,
+  "mua": "ha"
+ },
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    3.2,
+    1.8,
+    3.2
+   ],
+   "nhin": [
+    0,
+    1.2,
+    -4
+   ],
+   "fov": 48
+  }
+ ],
+ "chu": [
+  {
+   "text": "Năm thứ hai…",
+   "kieu": "goc",
+   "tu": 0.1,
+   "den": 1.2
+  }
+ ],
+ "thoai": [],
+ "ma": "s20b"
+}

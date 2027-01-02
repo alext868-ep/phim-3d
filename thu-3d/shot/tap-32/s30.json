@@ -1,0 +1,125 @@
+{
+ "dai": 4.0,
+ "boicanh": "vach-reu",
+ "gio": "chieu",
+ "bc": {},
+ "nv": {
+  "lh": {
+   "ma": "lich-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.5,
+      1.5
+     ],
+     "huong": -120,
+     "tay": "sau",
+     "cao": 9
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      6.5,
+      1.5
+     ],
+     "huong": -30,
+     "tay": "sau",
+     "cao": 9,
+     "t0": 0.1,
+     "tu_huong": -120,
+     "xoay": 0.5
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.3
+   }
+  },
+  "tp": {
+   "ma": "tu-phi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7.6,
+      2.2
+     ],
+     "huong": -120,
+     "tay": "buong",
+     "cao": 9
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  },
+  "tsd": {
+   "ma": "tieu-su-de-hd",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      7.949999999999999,
+      2.4000000000000004
+     ],
+     "huong": -120,
+     "p": {
+      "cao": 9,
+      "handL": [
+       0.12,
+       0.95,
+       0.15
+      ],
+      "handR": [
+       -0.12,
+       0.95,
+       0.15
+      ],
+      "fingL": "cam",
+      "fingR": "cam"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "blink": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "lh",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "lh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "lh",
+   "text": "Tiểu sư đệ — ngươi tư chất tuyệt giai, nhưng chút khổ này cũng không chịu được, thì tu tiên thế nào.",
+   "at": 0.2,
+   "nv": "lh"
+  },
+  {
+   "vai": "tsd",
+   "text": "Tam sư huynh, đệ biết lỗi rồi.",
+   "nv": "tsd"
+  }
+ ],
+ "ma": "s30"
+}

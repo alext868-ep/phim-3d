@@ -1,0 +1,116 @@
+{
+ "dai": 3.0,
+ "boicanh": "quan-dao",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     16,
+     0,
+     -0.4
+    ],
+    [
+     3.0,
+     5,
+     0,
+     -0.4
+    ]
+   ],
+   "huong": null,
+   "lich": [
+    [
+     0,
+     "di",
+     {}
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       16,
+       -0.4
+      ],
+      [
+       3.0,
+       5,
+       -0.4
+      ]
+     ],
+     "huong": -90
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.6,
+    1.6,
+    1.0
+   ],
+   "nhin": [
+    6,
+    1.5,
+    -0.2
+   ],
+   "fov": 40
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "vo-ngua-gap",
+    0,
+    0.6,
+    3.0
+   ]
+  ]
+ },
+ "ma": "s22"
+}

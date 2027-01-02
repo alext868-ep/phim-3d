@@ -1,0 +1,80 @@
+{
+ "dai": 3.6,
+ "boicanh": "quan-dao",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     1.5,
+     0,
+     -1.5
+    ]
+   ],
+   "huong": -90,
+   "lich": [
+    [
+     0,
+     "dung",
+     {}
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       1.5,
+       -1.5
+      ]
+     ],
+     "huong": -90
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ds",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ds",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ds",
+   "text": "Giữ được mạng là tốt rồi. Thời buổi này — không yên ổn đâu.",
+   "at": 0.4,
+   "nv": "ds"
+  }
+ ],
+ "ma": "s41"
+}

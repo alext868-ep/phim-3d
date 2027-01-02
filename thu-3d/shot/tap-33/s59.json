@@ -1,0 +1,222 @@
+{
+ "dai": 7.0,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    0,
+    0,
+    9
+   ],
+   "co": 1.0
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    -1.5,
+    0,
+    8.45
+   ],
+   "cao": 0.32
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    -0.8,
+    0,
+    7.61
+   ],
+   "cao": 0.32
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    0.8,
+    0,
+    7.61
+   ],
+   "cao": 0.32
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    1.5,
+    0,
+    8.45
+   ],
+   "cao": 0.32
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    1.5,
+    0,
+    9.55
+   ],
+   "cao": 0.32
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -1.5,
+      0.32,
+      8.45
+     ],
+     "huong": 70,
+     "tay": "dui"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  },
+  "vts": {
+   "ma": "vuong-tien-sinh",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.8,
+      0.32,
+      7.61
+     ],
+     "huong": 30,
+     "tay": "dui"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -0.9199999999999999,
+      7.41
+     ],
+     "huong": 60,
+     "tay": "buong",
+     "t0": 0.6
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -0.9199999999999999,
+      7.41
+     ],
+     "huong": -60,
+     "tay": "buong",
+     "t0": 2.0,
+     "tu_huong": 60,
+     "xoay": 2.4
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5,
+    "sad": 0.5
+   }
+  },
+  "lln": {
+   "ma": "luu-lao-ngu",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.8,
+      0.32,
+      7.61
+     ],
+     "huong": -30,
+     "tay": "dui"
+    }
+   ]
+  },
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.5,
+      0.32,
+      8.45
+     ],
+     "huong": -70,
+     "tay": "dui"
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.5,
+      0.32,
+      9.55
+     ],
+     "huong": -110,
+     "tay": "dui"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    3.4,
+    1.8,
+    12.6
+   ],
+   "nhin": [
+    -0.8,
+    1.2,
+    8.2
+   ],
+   "fov": 46,
+   "den": {
+    "vi": [
+     -3.4,
+     1.8,
+     12.6
+    ]
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vts",
+   "text": "Lão Liễu — e là không ổn. Ta xem tất cả — ai cũng mang sắc huyết quang. Tuyệt đối không phải trùng hợp!",
+   "at": 0.8,
+   "nv": "vts"
+  },
+  {
+   "vai": "lt",
+   "text": "Ý tiên sinh là — tất cả chúng ta sắp gặp một kiếp đổ máu?",
+   "nv": "lt"
+  }
+ ],
+ "ma": "s59"
+}

@@ -1,0 +1,41 @@
+{
+ "dai": 6.0,
+ "boicanh": "tren-may",
+ "gio": "chieu",
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    30,
+    0.1
+   ],
+   "nhin": [
+    0,
+    0,
+    0
+   ],
+   "fov": 60
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.7) brightness(1.05)"
+ },
+ "chu": [
+  {
+   "text": "Thiên Thuỷ thành",
+   "kieu": "goc",
+   "tu": 2.6,
+   "den": 5.8
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Hằng Nhạc ở góc cực bắc Triệu quốc, hẻo lánh, toàn làng mạc. Đích đến của Vương Lâm — cách hơn vạn dặm: Thiên Thuỷ thành, thành lớn nhất phương bắc Triệu quốc.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s69"
+}

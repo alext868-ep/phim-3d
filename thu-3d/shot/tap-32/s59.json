@@ -1,0 +1,76 @@
+{
+ "dai": 7.0,
+ "boicanh": "vach-reu",
+ "gio": "chieu",
+ "bc": {
+  "vo": -9
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -2.6
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "relaxed": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Ngưng Khí đã viên mãn từ lâu — nhưng muốn Trúc Cơ thì quá khó; thử vô số lần, vẫn không được. Tư Đồ — cách ông nói, thật sự giúp Trúc Cơ nhanh được sao?",
+   "at": 0.3,
+   "nv": "vl"
+  },
+  {
+   "vai": "tdn",
+   "text": "Không sai! Quyết rồi hả? Dùng cách của ta? Ta đã khuyên từ trước — Trúc Cơ tuy khó, dùng cách của ta đảm bảo thành công."
+  }
+ ],
+ "ma": "s59"
+}

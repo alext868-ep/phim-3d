@@ -1,0 +1,85 @@
+{
+ "dai": 9.0,
+ "boicanh": "vach-reu",
+ "gio": "chieu",
+ "bc": {
+  "vo": -9
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -2.6
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "happy": 0.15
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "chu": [
+  {
+   "text": "Đoạt cơ đại pháp",
+   "kieu": "goc",
+   "tu": 0.6,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Tư Đồ — đoạt cơ đại pháp độc ác thế này, thuần tuý hại người lợi mình. Người bị đoạt cơ — chắc chắn phải chết. Cứ… xem thêm đã.",
+   "at": 0.3,
+   "nv": "vl"
+  },
+  {
+   "vai": "tdn",
+   "text": "Ngươi đấy — ta khuyên bao nhiêu lần rồi! Giới tu chân cá lớn nuốt cá bé — hại người lợi mình là lẽ trời! Tâm thái thế này, bao giờ mới tới Anh biến kỳ? Hừ — không muốn dùng cách của ta cũng được: ngươi mà kiếm được vật liệu thuộc tính mộc cực phẩm, nâng cấp hạt châu một lần, rồi tu bằng linh khí mộc — cũng đủ Trúc Cơ. Hoặc có một cao thủ Nguyên Anh giúp. Bằng không — đừng mơ!"
+  }
+ ],
+ "ma": "s61"
+}

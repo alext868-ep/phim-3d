@@ -1,0 +1,125 @@
+{
+ "dai": 3.0,
+ "boicanh": "vach-reu",
+ "gio": "chieu",
+ "bc": {},
+ "nv": {
+  "lh": {
+   "ma": "lich-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.5,
+      1.5
+     ],
+     "huong": -120,
+     "tay": "sau",
+     "cao": 9
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.3
+   }
+  },
+  "tp": {
+   "ma": "tu-phi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7.6,
+      2.2
+     ],
+     "huong": -120,
+     "tay": "buong",
+     "cao": 9
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      7.6,
+      2.2
+     ],
+     "huong": -80,
+     "p": {
+      "cao": 9,
+      "handR": [
+       -0.15,
+       1.2,
+       0.35
+      ],
+      "fingR": "chi"
+     },
+     "t0": 0.2
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  },
+  "tsd": {
+   "ma": "tieu-su-de-hd",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      7.949999999999999,
+      2.4000000000000004
+     ],
+     "huong": -120,
+     "p": {
+      "cao": 9,
+      "handL": [
+       0.12,
+       0.95,
+       0.15
+      ],
+      "handR": [
+       -0.12,
+       0.95,
+       0.15
+      ],
+      "fingL": "cam",
+      "fingR": "cam"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "blink": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tp",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tp",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tp",
+   "text": "Chờ chút là xong — bắt được mặc tinh thú là về.",
+   "at": 0.5,
+   "nv": "tp"
+  }
+ ],
+ "ma": "s31"
+}

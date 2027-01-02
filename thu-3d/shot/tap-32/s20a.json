@@ -1,0 +1,42 @@
+{
+ "dai": 1.2,
+ "boicanh": "vach-reu",
+ "gio": "sang",
+ "bc": {
+  "tron": true,
+  "mua": "xuan"
+ },
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    3.2,
+    1.8,
+    3.2
+   ],
+   "nhin": [
+    0,
+    1.2,
+    -4
+   ],
+   "fov": 48
+  }
+ ],
+ "chu": [
+  {
+   "text": "Năm thứ nhất…",
+   "kieu": "goc",
+   "tu": 0.1,
+   "den": 1.2
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Thời gian trôi như nước. Một năm, hai năm, ba năm, bốn năm — bất giác, bốn năm đã qua.",
+   "at": 0.1
+  }
+ ],
+ "ma": "s20a"
+}

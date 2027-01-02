@@ -1,0 +1,299 @@
+{
+ "dai": 3.6,
+ "boicanh": "quan-dao",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     26,
+     0,
+     0.2
+    ]
+   ],
+   "huong": -90,
+   "lich": [
+    [
+     0,
+     "dung",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     27.6,
+     0,
+     -1.2
+    ]
+   ],
+   "huong": -90,
+   "lich": [
+    [
+     0,
+     "dung",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     27.6,
+     0,
+     1.4
+    ]
+   ],
+   "huong": -90,
+   "lich": [
+    [
+     0,
+     "dung",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     32,
+     0,
+     -2.2
+    ]
+   ],
+   "huong": -90,
+   "lich": [
+    [
+     0,
+     "dung",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     37,
+     0,
+     2.2
+    ]
+   ],
+   "huong": -90,
+   "lich": [
+    [
+     0,
+     "dung",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "xe-ngua",
+   "ten": "xe0",
+   "duong": [
+    [
+     0,
+     30.0,
+     0,
+     -90
+    ],
+    [
+     1,
+     30.0,
+     0,
+     -90
+    ]
+   ]
+  },
+  {
+   "loai": "xe-ngua",
+   "ten": "xe1",
+   "duong": [
+    [
+     0,
+     34.2,
+     0,
+     -90
+    ],
+    [
+     1,
+     34.2,
+     0,
+     -90
+    ]
+   ]
+  },
+  {
+   "loai": "xe-ngua",
+   "ten": "xe2",
+   "duong": [
+    [
+     0,
+     38.4,
+     0,
+     -90
+    ],
+    [
+     1,
+     38.4,
+     0,
+     -90
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       26,
+       0.2
+      ]
+     ],
+     "huong": -90
+    }
+   ]
+  },
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       27.6,
+       -1.2
+      ]
+     ],
+     "huong": -90
+    }
+   ]
+  },
+  "lln": {
+   "ma": "luu-lao-ngu",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "vi": [
+      27.6,
+      1.4
+     ],
+     "huong": -90,
+     "p": null
+    },
+    {
+     "hd": "cuoi-ngua",
+     "vi": [
+      27.6,
+      1.4
+     ],
+     "huong": -90,
+     "t0": 1.6,
+     "p": {
+      "handR": [
+       -0.2,
+       1.75,
+       0.5
+      ],
+      "fingR": "chi"
+     }
+    }
+   ],
+   "bieucam": [
+    [
+     1.4,
+     {
+      "surprised": 0.5,
+      "angry": 0.3
+     }
+    ]
+   ]
+  },
+  "k0": {
+   "ma": "tieu-su",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       32,
+       -2.2
+      ]
+     ],
+     "huong": -90
+    }
+   ]
+  },
+  "k1": {
+   "ma": "tieu-su",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       37,
+       2.2
+      ]
+     ],
+     "huong": -90
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "lln",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "lln",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "lln",
+   "text": "Đại tiêu đầu — ông xem, đằng kia có phải có người đứng?",
+   "at": 1.6,
+   "nv": "lln"
+  }
+ ],
+ "ma": "s16"
+}

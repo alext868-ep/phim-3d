@@ -1,0 +1,107 @@
+{
+ "dai": 4.0,
+ "boicanh": "vach-reu",
+ "gio": "chieu",
+ "bc": {},
+ "nv": {
+  "lh": {
+   "ma": "lich-hai",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      5.2,
+      2.6
+     ],
+     "huong": -130,
+     "p": {
+      "spine": [
+       0.35,
+       0,
+       0
+      ],
+      "tay": "om-quyen"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6,
+    "angry": 0.3
+   }
+  },
+  "tp": {
+   "ma": "tu-phi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.9,
+      3.1
+     ],
+     "huong": -130,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "surprised": 0.4
+   }
+  },
+  "tsd": {
+   "ma": "tieu-su-de-hd",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      6.3,
+      2.5
+     ],
+     "huong": -130,
+     "p": {
+      "handL": [
+       0.15,
+       0.95,
+       0.2
+      ],
+      "fingL": "cam"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "surprised": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "lh",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "lh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "lh",
+   "text": "Vãn bối Lịch Hải, đệ tử Huyền Đạo Tông — không biết tiền bối tiềm tu nơi đây. Mạo muội — xin tiền bối thứ tội.",
+   "at": 0.3,
+   "nv": "lh"
+  }
+ ],
+ "ma": "s46"
+}

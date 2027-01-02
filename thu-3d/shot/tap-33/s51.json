@@ -1,0 +1,196 @@
+{
+ "dai": 5.0,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    0,
+    0,
+    9
+   ],
+   "co": 1.0
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    -1.5,
+    0,
+    8.45
+   ],
+   "cao": 0.32
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    -0.8,
+    0,
+    7.61
+   ],
+   "cao": 0.32
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    0.8,
+    0,
+    7.61
+   ],
+   "cao": 0.32
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    1.5,
+    0,
+    8.45
+   ],
+   "cao": 0.32
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    1.5,
+    0,
+    9.55
+   ],
+   "cao": 0.32
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -1.5,
+      0.32,
+      8.45
+     ],
+     "huong": 70,
+     "tay": "dui"
+    }
+   ]
+  },
+  "vts": {
+   "ma": "vuong-tien-sinh",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.8,
+      0.32,
+      7.61
+     ],
+     "huong": 30,
+     "tay": "dui"
+    }
+   ]
+  },
+  "lln": {
+   "ma": "luu-lao-ngu",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.8,
+      0.32,
+      7.61
+     ],
+     "huong": -30,
+     "tay": "dui"
+    }
+   ]
+  },
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.5,
+      0.32,
+      8.45
+     ],
+     "huong": -70,
+     "tay": "dui"
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.5,
+      0.32,
+      9.55
+     ],
+     "huong": -110,
+     "tay": "dui"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vts"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Tiên sinh thần đình đầy đặn, hai mắt mang tuệ — rõ là người cực kỳ thông minh. Cổ nhân nói xem thần mà biết vận — quả không sai.",
+   "at": 0.5,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s51"
+}

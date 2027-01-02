@@ -1,0 +1,120 @@
+{
+ "dai": 3.0,
+ "boicanh": "hang",
+ "gio": "dem",
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "mat-nuoc",
+   "vi": [
+    0.6,
+    0.02,
+    -0.9
+   ],
+   "co": 0.6
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.6,
+    0.1,
+    -0.9
+   ],
+   "tu": 0,
+   "mau": "lam2",
+   "co": 0.2
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.15,
+    1.1,
+    0.35
+   ],
+   "tu": 0.2,
+   "mau": "lam2",
+   "co": 0.06
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.2,
+      0.2
+     ],
+     "huong": 60
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ],
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.6)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Nơi này bị bịt kín hoàn toàn. Vương Lâm bắt đầu lần bế quan thứ hai.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s19"
+}

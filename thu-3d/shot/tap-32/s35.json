@@ -1,0 +1,273 @@
+{
+ "dai": 4.0,
+ "boicanh": "vach-reu",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "thu",
+   "ten": "soi",
+   "vi": [
+    -3.5,
+    0,
+    -0.6
+   ],
+   "huong": 155,
+   "lich": [
+    [
+     0,
+     "rinh",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "mac-tinh",
+   "vi": [
+    -1.8,
+    0,
+    -0.6
+   ],
+   "huong": 180,
+   "lich": [
+    [
+     0,
+     "rinh",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "ho",
+   "vi": [
+    -0.10000000000000009,
+    0,
+    -0.6
+   ],
+   "huong": 205,
+   "lich": [
+    [
+     0,
+     "rinh",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "soi",
+   "vi": [
+    1.5999999999999996,
+    0,
+    -0.6
+   ],
+   "huong": 155,
+   "lich": [
+    [
+     0,
+     "rinh",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "mac-tinh",
+   "vi": [
+    3.3,
+    0,
+    -0.6
+   ],
+   "huong": 180,
+   "lich": [
+    [
+     0,
+     "rinh",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "soi",
+   "vi": [
+    -3.5,
+    0,
+    1.6
+   ],
+   "huong": 205,
+   "lich": [
+    [
+     0,
+     "rinh",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "mac-tinh",
+   "vi": [
+    -1.8,
+    0,
+    1.6
+   ],
+   "huong": 155,
+   "lich": [
+    [
+     0,
+     "rinh",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "ho",
+   "vi": [
+    -0.10000000000000009,
+    0,
+    1.6
+   ],
+   "huong": 180,
+   "lich": [
+    [
+     0,
+     "rinh",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "soi",
+   "vi": [
+    1.5999999999999996,
+    0,
+    1.6
+   ],
+   "huong": 205,
+   "lich": [
+    [
+     0,
+     "rinh",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "mac-tinh",
+   "vi": [
+    3.3,
+    0,
+    1.6
+   ],
+   "huong": 155,
+   "lich": [
+    [
+     0,
+     "rinh",
+     {}
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "lh": {
+   "ma": "lich-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.5,
+      1.5
+     ],
+     "huong": -120,
+     "tay": "sau",
+     "cao": 9
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.3
+   }
+  },
+  "tp": {
+   "ma": "tu-phi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7.6,
+      2.2
+     ],
+     "huong": -120,
+     "tay": "buong",
+     "cao": 9
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  },
+  "tsd": {
+   "ma": "tieu-su-de-hd",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      7.949999999999999,
+      2.4000000000000004
+     ],
+     "huong": -120,
+     "p": {
+      "cao": 9,
+      "handL": [
+       0.12,
+       0.95,
+       0.15
+      ],
+      "handR": [
+       -0.12,
+       0.95,
+       0.15
+      ],
+      "fingL": "cam",
+      "fingR": "cam"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "blink": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    9.2,
+    10.6,
+    3.6
+   ],
+   "nhin": [
+    -1,
+    0.5,
+    -2
+   ],
+   "fov": 52
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tp",
+   "text": "Tam sư huynh xem — muội nhớ bốn năm trước chỗ này đâu có thế này. Sao mới bốn năm mà bao nhiêu dị thú tụ về đây thổ nạp vậy?",
+   "at": 0.3,
+   "nv": "tp"
+  }
+ ],
+ "ma": "s35"
+}

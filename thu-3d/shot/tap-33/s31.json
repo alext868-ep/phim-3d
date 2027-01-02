@@ -1,0 +1,254 @@
+{
+ "dai": 4.6,
+ "boicanh": "quan-dao",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     3.4,
+     0,
+     0.3
+    ]
+   ],
+   "huong": -90,
+   "lich": [
+    [
+     0,
+     "dung",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     5.0,
+     0,
+     1.6
+    ]
+   ],
+   "huong": -90,
+   "lich": [
+    [
+     0,
+     "dung",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "thu",
+   "ten": "ngua",
+   "duong": [
+    [
+     0,
+     -4.2,
+     0,
+     -0.6
+    ]
+   ],
+   "huong": 90,
+   "lich": [
+    [
+     0,
+     "dung",
+     {}
+    ]
+   ]
+  },
+  {
+   "loai": "xe-ngua",
+   "ten": "xe0",
+   "duong": [
+    [
+     0,
+     7.5,
+     0,
+     -90
+    ],
+    [
+     1,
+     7.5,
+     0,
+     -90
+    ]
+   ]
+  },
+  {
+   "loai": "xe-ngua",
+   "ten": "xe1",
+   "duong": [
+    [
+     0,
+     11.7,
+     0,
+     -90
+    ],
+    [
+     1,
+     11.7,
+     0,
+     -90
+    ]
+   ]
+  },
+  {
+   "loai": "xe-ngua",
+   "ten": "xe2",
+   "duong": [
+    [
+     0,
+     15.9,
+     0,
+     -90
+    ],
+    [
+     1,
+     15.9,
+     0,
+     -90
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       3.4,
+       0.3
+      ]
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.45,
+       1.6,
+       0.3
+      ],
+      "fingR": "chi"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.7
+   }
+  },
+  "lln": {
+   "ma": "luu-lao-ngu",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       5.0,
+       1.6
+      ]
+     ],
+     "huong": -90
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  },
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "cuoi-ngua",
+     "duong": [
+      [
+       0,
+       -4.2,
+       -0.6
+      ]
+     ],
+     "huong": 90
+    }
+   ],
+   "huong_ngua": 90
+  },
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 80,
+     "p": {
+      "tay": "om-quyen"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Vị tiêu đầu này — tiểu khả Vương Lâm, lần đầu ra khỏi nhà, giờ lạc đường, không biết đâu là hướng Thiên Thuỷ thành — mong tiêu đầu chỉ giúp một hai.",
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s31"
+}

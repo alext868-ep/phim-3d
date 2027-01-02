@@ -1,0 +1,236 @@
+{
+ "dai": 7.0,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    0,
+    0,
+    9
+   ],
+   "co": 1.0
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    -1.5,
+    0,
+    8.45
+   ],
+   "cao": 0.32
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    -0.8,
+    0,
+    7.61
+   ],
+   "cao": 0.32
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    0.8,
+    0,
+    7.61
+   ],
+   "cao": 0.32
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    1.5,
+    0,
+    8.45
+   ],
+   "cao": 0.32
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    1.5,
+    0,
+    9.55
+   ],
+   "cao": 0.32
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -1.5,
+      0.32,
+      8.45
+     ],
+     "huong": 70,
+     "tay": "dui"
+    }
+   ]
+  },
+  "vts": {
+   "ma": "vuong-tien-sinh",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.8,
+      0.32,
+      7.61
+     ],
+     "huong": 30,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.1,
+       0.95,
+       0.35
+      ],
+      "fingR": "chi"
+     }
+    },
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.8,
+      0.32,
+      7.61
+     ],
+     "huong": 30,
+     "tay": "dui",
+     "t0": 0.4,
+     "p": {
+      "handR": [
+       -0.1,
+       0.95,
+       0.35
+      ],
+      "fingR": "fist"
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:lln"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  },
+  "lln": {
+   "ma": "luu-lao-ngu",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.8,
+      0.32,
+      7.61
+     ],
+     "huong": -30,
+     "tay": "dui"
+    }
+   ]
+  },
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.5,
+      0.32,
+      8.45
+     ],
+     "huong": -70,
+     "tay": "dui"
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.5,
+      0.32,
+      9.55
+     ],
+     "huong": -110,
+     "tay": "dui"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vts",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vts",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vts",
+   "text": "Lưu Lão Ngũ — mây đen che thiên đình, ẩn hiện huyết quang chi tai. Gần đây sẽ gặp một kiếp. Qua được — thì trong ba tháng ắt có nhân duyên.",
+   "at": 0.6,
+   "nv": "vts"
+  },
+  {
+   "vai": "lln",
+   "text": "Một kiếp? Không sao — dân áp tiêu là lăn trên mũi dao, có huyết quang cũng khó tránh.",
+   "nv": "lln"
+  }
+ ],
+ "chu": [
+  {
+   "text": "Lưu Lão Ngũ",
+   "kieu": "goc",
+   "tu": 0.6,
+   "den": 3.0
+  }
+ ],
+ "ma": "s57"
+}
