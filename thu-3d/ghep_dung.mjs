@@ -1,5 +1,6 @@
 // Ghép tập theo kế hoạch dựng (phim-dung-phim) — dung_tap.mjs gọi khi tap.json "dung_v2": true và có shot/tap-NN/dung.json.
 // [móc câu 3–5 s trích từ đoạn căng nhất] → [thẻ tiêu đề tập] → [thân tập: cắt thẳng + chuyển cảnh có ý] → [thẻ "Tập sau"] → [ghi công]
+// Ghép theo ĐOẠN NHỎ (Mac 02/01/2027): mỗi chỗ chuyển cảnh/ móc câu/ thẻ dựng thành mp4 ngắn rồi nối bằng concat — chuỗi xfade + split cả tập làm ffmpeg 5.1 mất hình cuối tập và ăn > 11 GB RAM (SIGKILL).
 // Chuyển cảnh KHÔNG đổi tổng thời lượng (giữ khớp am.wav): mỗi bên kéo dài khung biên d/2 rồi hoà (mo-cheo = fade, den = fadeblack, trang = fadewhite, lia = smoothleft).
 import fs from 'node:fs'; import path from 'node:path'; import { spawnSync } from 'node:child_process';
 const XF = { 'mo-cheo': 'fade', den: 'fadeblack', trang: 'fadewhite', lia: 'smoothleft', khop: 'fade' };
@@ -7,44 +8,48 @@ const p = f => f.replace(/\\/g, '/'); const esc = f => p(f).replace(/:/g, '\\:')
 function daiVideo(FF, f) { const r = spawnSync(FF, ['-i', f, '-map', '0:v:0', '-c', 'copy', '-f', 'null', '-'], { encoding: 'utf8' }); const m = [...(r.stderr || '').matchAll(/frame=\s*(\d+)/g)].pop(); return m ? +m[1] / 24 : null; }
 
 export function ghepDung({ FF, FONT, W, H, KD, T, DP, am, card, dst, crf }) {
-  const shots = T.shots.map(ma => ({ ma, f: path.join(KD, ma + '.mp4') })); for (const s of shots) s.d = daiVideo(FF, s.f) ?? 4;
-  const C = DP.chuyen || {};
-  // đoạn liền (cắt thẳng) giữa các chuyển cảnh
-  const seg = [[]]; shots.forEach((s, i) => { if (i && C[s.ma] && XF[C[s.ma].kieu]) seg.push([]); seg[seg.length - 1].push(s); });
-  const args = ['-v', 'error']; const fl = [];
-  seg.forEach((g, k) => { const lf = path.join(KD, `dung-seg-${k}.txt`); fs.writeFileSync(lf, g.map(s => `file '${p(s.f)}'`).join('\n')); args.push('-f', 'concat', '-safe', '0', '-i', lf); g.d = g.reduce((a, s) => a + s.d, 0); });
-  const iA = seg.length; args.push('-i', am); const iC = iA + 1; args.push('-i', card);
-  seg.forEach((g, k) => fl.push(`[${k}:v]fps=24,format=yuv420p,setsar=1,settb=AVTB,setpts=PTS-STARTPTS[s${k}]`));
-  let acc = 's0', L = seg[0].d;
-  for (let k = 1; k < seg.length; k++) { const c = C[seg[k][0].ma]; const d = Math.min(c.dai || 0.5, 1.2, seg[k - 1].d, seg[k].d), h = d / 2;
-    fl.push(`[${acc}]tpad=stop_mode=clone:stop_duration=${h.toFixed(3)}[a${k}]`, `[s${k}]tpad=start_mode=clone:start_duration=${h.toFixed(3)}[b${k}]`,
-      `[a${k}][b${k}]xfade=transition=${XF[c.kieu]}:duration=${d.toFixed(3)}:offset=${(L - h).toFixed(3)}[x${k}]`); acc = `x${k}`; L += seg[k].d; }
-  // thân + âm
-  fl.push(`[${iA}:a]aformat=sample_rates=48000:channel_layouts=stereo,apad,atrim=0:${L.toFixed(3)},asetpts=PTS-STARTPTS[ab]`);
-  // móc câu + nền thẻ lấy bằng ĐẦU VÀO RIÊNG (tua tới chỗ cần), không split thân tập: split bắt ffmpeg giữ mọi khung tới chỗ móc câu trong RAM (tập 10 phút 1080p = hàng chục GB)
-  let iN = iC + 1; const vao = (...a) => { args.push(...a); return iN++; };
-  const parts = []; const tenF = (ten, txt) => { const f = path.join(KD, ten); fs.writeFileSync(f, txt); return esc(f); };
+  const shots = T.shots.map(ma => ({ ma, f: path.join(KD, ma + '.mp4') })); for (const s of shots) { s.d = daiVideo(FF, s.f) ?? 4; s.n = Math.round(s.d * 24); s.dau = 0; s.cuoi = s.n; } // [dau, cuoi) = khung giữ nguyên
+  const C = DP.chuyen || {}; let loi = 0;
+  const run = (a, ten) => { const r = spawnSync(FF, ['-v', 'error', ...a], { stdio: 'inherit' }); if (r.status !== 0) { loi++; console.log('ghép v2 lỗi ở', ten, '— mã', r.status, 'tín hiệu', r.signal); } return r.status === 0; };
+  const MA = ['-an', '-c:v', 'libx264', '-preset', 'medium', '-crf', '14', '-pix_fmt', 'yuv420p', '-video_track_timescale', '12288', '-y'];
+  const N = 'fps=24,format=yuv420p,setsar=1'; const manh = ten => path.join(KD, `dung-${ten}.mp4`);
+  const doan = (ten, a, vf, n) => { const f = manh(ten); if (!run([...a, '-vf', vf, '-frames:v', String(n), ...MA, f], ten)) return f; // dựng một đoạn ngắn, kiểm đủ khung
+    const c = Math.round((daiVideo(FF, f) ?? 0) * 24); if (c !== n) { loi++; console.log('ghép v2: đoạn', ten, 'có', c, 'khung, cần', n); } return f; };
+  const tong = shots.reduce((a, s) => a + s.n, 0), L = tong / 24;
+  // chuyển cảnh: 2·hf khung quanh chỗ cắt = hf khung cuối shot trước (+ giữ khung biên) hoà với hf khung đầu shot sau
+  let soCh = 0; const noi = {};
+  for (let k = 1; k < shots.length; k++) { const s = shots[k], q = shots[k - 1], c = C[s.ma]; if (!c || !XF[c.kieu]) continue;
+    const hf = Math.min(Math.round(Math.min(c.dai || 0.5, 1.2) * 12), Math.floor(q.n / 2), Math.floor(s.n / 2)); if (hf < 1) continue;
+    const f = manh(`ch-${s.ma}`), h = (hf / 24).toFixed(5);
+    if (run(['-i', q.f, '-i', s.f, '-filter_complex', `[0:v]${N},trim=start_frame=${q.n - hf}:end_frame=${q.n},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=${h}[a];[1:v]${N},trim=end_frame=${hf},setpts=PTS-STARTPTS,tpad=start_mode=clone:start_duration=${h}[b];[a][b]xfade=transition=${XF[c.kieu]}:duration=${(2 * hf / 24).toFixed(5)}:offset=0,tpad=stop_mode=clone:stop_duration=1[v]`, '-map', '[v]', '-frames:v', String(2 * hf), ...MA, f], 'chuyển ' + s.ma)) { noi[s.ma] = f; q.cuoi = q.n - hf; s.dau = hf; soCh++; } }
+  const ds = [], tieng = []; // ds = danh sách mp4 nối; tieng = [loại, từ, dài]
   const FB = (['C:/Windows/Fonts/arialbd.ttf', '/System/Library/Fonts/Supplemental/Arial Bold.ttf', '/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf', '/usr/share/fonts/truetype/freefont/FreeSansBold.ttf'].find(f => fs.existsSync(f)) || '').replace(':', '\\:') || FONT;
   const the = (ten, dai, nen, dong) => { // thẻ chữ trên khung phim đứng yên, nhoè + tối (K10: chữ đậm sáng có viền, không xám mờ trên nền đen)
-    const v = `[${nen}:v]fps=24,scale=${W}:${H},setsar=1,trim=end_frame=1,loop=loop=${Math.ceil(dai * 24) + 2}:size=1:start=0,setpts=N/24/TB,trim=duration=${dai},format=yuv420p,gblur=sigma=${Math.max(6, Math.round(H / 45))},eq=brightness=-0.2:saturation=0.6,vignette=PI/3.5,`
-      + dong.map(([txt, co, y, mau, dam]) => `drawtext=fontfile='${dam ? FB : FONT}':textfile='${tenF(ten + '-' + y + '.txt', txt)}':fontsize=${Math.round(H * co)}:fontcolor=${mau}:borderw=${Math.max(1, Math.round(H * co / 18))}:bordercolor=black@0.55:shadowx=0:shadowy=${Math.max(1, Math.round(H / 360))}:shadowcolor=black@0.6:x=(w-tw)/2:y=h*${y}-th/2:alpha='min(1,min(t/0.35,(${dai}-t)/0.45))'`).join(',') + `,settb=AVTB[${ten}v]`;
-    fl.push(v, `anullsrc=r=48000:cl=stereo,atrim=0:${dai}[${ten}a]`); parts.push(ten); };
+    const n = Math.round(dai * 24); const tenF = (y, txt) => { const f = path.join(KD, `${ten}-${y}.txt`); fs.writeFileSync(f, txt); return esc(f); };
+    ds.push(doan(ten, nen, `fps=24,scale=${W}:${H},setsar=1,trim=end_frame=1,loop=loop=${n + 2}:size=1:start=0,setpts=N/24/TB,format=yuv420p,gblur=sigma=${Math.max(6, Math.round(H / 45))},eq=brightness=-0.2:saturation=0.6,vignette=PI/3.5,`
+      + dong.map(([txt, co, y, mau, dam]) => `drawtext=fontfile='${dam ? FB : FONT}':textfile='${tenF(y, txt)}':fontsize=${Math.round(H * co)}:fontcolor=${mau}:borderw=${Math.max(1, Math.round(H * co / 18))}:bordercolor=black@0.55:shadowx=0:shadowy=${Math.max(1, Math.round(H / 360))}:shadowcolor=black@0.6:x=(w-tw)/2:y=h*${y}-th/2:alpha='min(1,min(t/0.35,(${dai}-t)/0.45))'`).join(','), n)); tieng.push(['im', 0, n / 24]); };
   const M = DP.moc && DP.moc.dai >= 2 && DP.moc.tu + DP.moc.dai <= L ? DP.moc : null;
-  if (M) { const lw = path.join(KD, 'dung-ca-tap.txt'); fs.writeFileSync(lw, shots.map(s => `file '${p(s.f)}'`).join('\n'));
-    const iv = vao('-ss', String(M.tu), '-t', String(M.dai), '-f', 'concat', '-safe', '0', '-i', lw), ia = vao('-ss', String(M.tu), '-t', String(M.dai), '-i', am);
-    fl.push(`[${iv}:v]fps=24,format=yuv420p,setsar=1,setpts=PTS-STARTPTS,trim=duration=${M.dai},fade=t=out:st=${(M.dai - 0.45).toFixed(2)}:d=0.45,settb=AVTB[mocv]`, `[${ia}:a]aformat=sample_rates=48000:channel_layouts=stereo,asetpts=PTS-STARTPTS,atrim=0:${M.dai},afade=t=out:st=${(M.dai - 0.6).toFixed(2)}:d=0.6[moca]`);
-    parts.push('moc'); }
+  if (M) { let t0 = 0, i0 = 0; while (i0 < shots.length - 1 && t0 + shots[i0].n / 24 <= M.tu) t0 += shots[i0++].n / 24;
+    let i1 = i0, t1 = t0; while (i1 < shots.length && t1 < M.tu + M.dai) t1 += shots[i1++].n / 24;
+    const lf = path.join(KD, 'dung-moc.txt'); fs.writeFileSync(lf, shots.slice(i0, i1).map(s => `file '${p(s.f)}'`).join('\n'));
+    const n = Math.round(M.dai * 24), d0 = Math.round((M.tu - t0) * 24);
+    ds.push(doan('moc', ['-f', 'concat', '-safe', '0', '-i', lf], `${N},trim=start_frame=${d0},setpts=PTS-STARTPTS,fade=t=out:st=${(M.dai - 0.45).toFixed(2)}:d=0.45`, n)); tieng.push(['moc', t0 + d0 / 24, n / 24]); }
   const m = (DP.tieu_de || '').match(/^(.*?)\s*[—-]\s*(Tập\s*\d+)\s*:?\s*(.*)$/); const phim = m ? m[1] : 'Tiên Nghịch', so = m ? m[2] : '', ten = m ? m[3] : (DP.tieu_de || '');
-  const nenDau = vao('-t', '0.2', '-i', shots[0].f);
-  the('td', 3.2, nenDau, [[phim.toUpperCase().split('').join(' '), 0.034, 0.35, '0xf0d890', 1], [so, 0.055, 0.47, 'white', 0], [ten, 0.1, 0.6, 'white', 1]]);
-  fl.push(`[${acc}]null[thanv]`, `[ab]anull[thana]`); parts.push('than');
-  if (DP.tap_sau) { const nenCuoi = vao('-sseof', '-0.3', '-i', shots[shots.length - 1].f); the('ts', 3.2, nenCuoi, [['TẬP SAU', 0.042, 0.4, '0xf0d890', 1], [DP.tap_sau, 0.085, 0.55, 'white', 1]]); }
-  fl.push(`[${iC}:v]fps=24,format=yuv420p,setsar=1,settb=AVTB[cgv]`, `anullsrc=r=48000:cl=stereo,atrim=0:${T.them_cuoi || 3}[cga]`); parts.push('cg');
-  const nm = x => x === 'moc' ? ['mocv', 'moca'] : x === 'than' ? ['thanv', 'thana'] : [x + 'v', x + 'a'];
-  fl.push(parts.map(x => nm(x).map(y => `[${y}]`).join('')).join('') + `concat=n=${parts.length}:v=1:a=1[vo][ao]`);
-  const fs1 = path.join(KD, 'dung-filter.txt'); fs.writeFileSync(fs1, fl.join(';\n'));
-  args.push('-filter_complex', fl.join(';'), /* chuỗi trực tiếp: ffmpeg 7 bỏ -filter_complex_script, ffmpeg 5 chưa có -/filter_complex */ '-map', '[vo]', '-map', '[ao]', '-c:v', 'libx264', '-preset', 'medium', '-crf', String(crf), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ac', '2', '-movflags', '+faststart', '-y', dst);
-  const r = spawnSync(FF, args, { stdio: 'inherit' });
-  console.log('GHÉP dựng v2:', seg.length - 1, 'chuyển cảnh', M ? `· móc câu ${M.shot} ${M.dai}s` : '', DP.tap_sau ? '· thẻ Tập sau' : '');
-  return r.status === 0;
+  the('td', 3.25, ['-t', '0.2', '-i', shots[0].f], [[phim.toUpperCase().split('').join(' '), 0.034, 0.35, '0xf0d890', 1], [so, 0.055, 0.47, 'white', 0], [ten, 0.1, 0.6, 'white', 1]]);
+  for (const s of shots) { if (noi[s.ma]) ds.push(noi[s.ma]); if (s.cuoi <= s.dau) continue;
+    ds.push(s.dau === 0 && s.cuoi === s.n ? s.f : doan('cat-' + s.ma, ['-i', s.f], `${N},trim=start_frame=${s.dau}:end_frame=${s.cuoi},setpts=PTS-STARTPTS`, s.cuoi - s.dau)); }
+  tieng.push(['than', 0, L]);
+  if (DP.tap_sau) the('ts', 3.25, ['-sseof', '-0.6', '-i', shots[shots.length - 1].f], [['TẬP SAU', 0.042, 0.4, '0xf0d890', 1], [DP.tap_sau, 0.085, 0.55, 'white', 1]]);
+  ds.push(card); tieng.push(['im', 0, daiVideo(FF, card) ?? 3]);
+  if (loi) return false;
+  const lf = path.join(KD, 'dung-list.txt'); fs.writeFileSync(lf, ds.map(f => `file '${p(f)}'`).join('\n'));
+  const A0 = 'aformat=sample_rates=48000:channel_layouts=stereo'; const so2 = x => x.toFixed(5);
+  const fl = [`[0:v]fps=24,format=yuv420p,setsar=1[vo]`, ...tieng.map(([k, tu, d], i) => k === 'im' ? `anullsrc=r=48000:cl=stereo,atrim=0:${so2(d)}[t${i}]`
+    : k === 'moc' ? `[2:a]${A0},apad,atrim=0:${so2(d)},asetpts=PTS-STARTPTS,afade=t=out:st=${(d - 0.6).toFixed(2)}:d=0.6[t${i}]` : `[1:a]${A0},apad,atrim=0:${so2(d)},asetpts=PTS-STARTPTS[t${i}]`),
+    tieng.map((_, i) => `[t${i}]`).join('') + `concat=n=${tieng.length}:v=0:a=1[ao]`];
+  const mt = tieng.find(x => x[0] === 'moc');
+  const ok = run(['-f', 'concat', '-safe', '0', '-i', lf, '-i', am, ...(mt ? ['-ss', so2(mt[1]), '-i', am] : []), '-filter_complex', fl.join(';'), '-map', '[vo]', '-map', '[ao]', '-c:v', 'libx264', '-preset', 'medium', '-crf', String(crf), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ac', '2', '-movflags', '+faststart', '-y', dst], 'nối cuối');
+  const can = Math.round(tieng.reduce((a, x) => a + x[2], 0) * 24), co = ok ? Math.round((daiVideo(FF, dst) ?? 0) * 24) : 0;
+  console.log('GHÉP dựng v2:', soCh, 'chuyển cảnh', M ? `· móc câu ${M.shot} ${M.dai}s` : '', DP.tap_sau ? '· thẻ Tập sau' : '', `· ${co}/${can} khung`);
+  return ok && Math.abs(co - can) <= 2;
 }
