@@ -1,0 +1,48 @@
+s03: tay vl che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s01: khung trống (không thấy nhân vật nào) t=0.0
+s01: khung trống (không thấy nhân vật nào) t=0.5 — đang có thoại
+s01: khung trống (không thấy nhân vật nào) t=1.0 — đang có thoại
+s01: khung trống (không thấy nhân vật nào) t=1.5 — đang có thoại
+s01: khung trống (không thấy nhân vật nào) t=2.0 — đang có thoại
+s01: khung trống (không thấy nhân vật nào) t=2.5 — đang có thoại
+s01: khung trống (không thấy nhân vật nào) t=3.0 — đang có thoại
+s01: khung trống (không thấy nhân vật nào) t=3.5 — đang có thoại
+s01: khung trống (không thấy nhân vật nào) t=4.0 — đang có thoại
+s01: khung trống (không thấy nhân vật nào) t=4.5 — đang có thoại
+s01: khung trống (không thấy nhân vật nào) t=5.0 — đang có thoại
+s01: khung trống (không thấy nhân vật nào) t=5.5 — đang có thoại
+s01: khung trống (không thấy nhân vật nào) t=6.0
+s06: hz lọt vào đồ vật → đẩy ra 0.11m
+s05: hz lọt vào đồ vật → đẩy ra 0.11m
+s08: ds lọt vào đồ vật → đẩy ra 0.11m; t1 chìm 0.63m → bù
+s08: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s07: tay hz che mặt t=2.6 → engine hạ tay (sửa shot cho gọn)
+s11: tay hz che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s12: khung trống (không thấy nhân vật nào) t=3.0 — đang có thoại
+s12: khung trống (không thấy nhân vật nào) t=3.5 — đang có thoại
+s12: khung trống (không thấy nhân vật nào) t=4.0 — đang có thoại
+s12: khung trống (không thấy nhân vật nào) t=4.5
+s12: khung trống (không thấy nhân vật nào) t=5.0
+s14: ds lọt vào đồ vật → đẩy ra 0.11m; t1 chìm 0.63m → bù
+s14: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s17: tay hz che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s19: đèn quá mạnh ở mặt → đã hạ đèn còn 29%
+s19: đèn quá mạnh ở mặt → đã hạ đèn còn 30%
+s18: ds lọt vào đồ vật → đẩy ra 0.11m; t1 chìm 0.63m → bù
+s18: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s21: tay hz che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s20: t1 chìm 0.63m → bù
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 17%
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 42%
+s22b: tc lọt vào đồ vật → đẩy ra 0.21m
+s22: tay vl che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s24: máy mốc 0 cắt đầu → ngóc máy (vl, t=0.0)
+s27: lln chìm 0.63m → bù; t1 chìm 0.63m → bù
+s27: tay vl che mặt t=1.5 → engine hạ tay (sửa shot cho gọn)
+s29: khung trống (không thấy nhân vật nào) t=0.0
+s29: khung trống (không thấy nhân vật nào) t=0.5
+s29: máy mốc 0 cắt đầu → ngóc máy (hz, t=1.0)
+s29: tay vl che mặt t=2.2 → engine hạ tay (sửa shot cho gọn)
+s30: vl lọt vào đồ vật → đẩy ra 0.08m
+s31: máy mốc 0 cắt đầu → ngóc máy (vl, t=0.0)

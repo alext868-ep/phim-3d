@@ -45,3 +45,50 @@ s62: tc chìm 0.30m → bù
 s65: tnb chìm 0.30m → bù
 s64: qc0 chìm 0.30m → bù
 s66: tnb chìm 0.30m → bù; qc9 chìm 0.30m → bù
+s03: người đang nói (dh) mất đầu khỏi khung t=2.5
+s03: người đang nói (dh) mất đầu khỏi khung t=3.0
+s03: người đang nói (dh) mất đầu khỏi khung t=3.5
+s04: người đang nói (th2) mất đầu khỏi khung t=3.5
+s04: người đang nói (th2) mất đầu khỏi khung t=4.0
+s04: người đang nói (th2) mất đầu khỏi khung t=4.5
+s04: người đang nói (th2) mất đầu khỏi khung t=5.0
+s04: người đang nói (th2) mất đầu khỏi khung t=5.5
+s07: tay th2 che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s12: người đang nói (ls) mất đầu khỏi khung t=3.5
+s12: người đang nói (ls) mất đầu khỏi khung t=4.0
+s12: người đang nói (ls) mất đầu khỏi khung t=4.5
+s12: người đang nói (ls) mất đầu khỏi khung t=5.0
+s12: người đang nói (ls) mất đầu khỏi khung t=5.5
+s14: tay th2 che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s18: người đang nói (ls) mất đầu khỏi khung t=6.0
+s18: người đang nói (ls) mất đầu khỏi khung t=6.5
+s18: người đang nói (ls) mất đầu khỏi khung t=7.0
+s18: người đang nói (ls) mất đầu khỏi khung t=7.5
+s18: người đang nói (ls) mất đầu khỏi khung t=8.0
+s18: người đang nói (ls) mất đầu khỏi khung t=8.5
+s18: người đang nói (ls) mất đầu khỏi khung t=9.0
+s19: qc6 chìm 0.30m → bù
+s20: qc3 chìm 0.30m → bù; qc7 chìm 0.30m → bù
+s21: tay th2 che mặt t=1.5 → engine hạ tay (sửa shot cho gọn)
+s21: tay cm che mặt t=2.3 → engine hạ tay (sửa shot cho gọn)
+s27: khung trống (không thấy nhân vật nào) t=0.0
+s27: khung trống (không thấy nhân vật nào) t=0.5
+s27: khung trống (không thấy nhân vật nào) t=1.0
+s27: khung trống (không thấy nhân vật nào) t=1.5
+s27: khung trống (không thấy nhân vật nào) t=2.0
+s27: khung trống (không thấy nhân vật nào) t=2.5
+s27: khung trống (không thấy nhân vật nào) t=3.0
+s27: khung trống (không thấy nhân vật nào) t=3.5
+s27: khung trống (không thấy nhân vật nào) t=4.0
+s27: khung trống (không thấy nhân vật nào) t=4.5
+s28: qc1 chìm 0.30m → bù; qc3 chìm 0.30m → bù
+s35: qc5 chìm 0.30m → bù
+s37: máy mốc 0 cắt đầu → ngóc máy (hm, t=0.0)
+s44: qc8 chìm 0.30m → bù
+s52: tay ltu che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s54: tay ltu che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s55: hm lọt vào đồ vật → đẩy ra 0.39m
+s62: tc chìm 0.30m → bù
+s64: qc0 chìm 0.30m → bù
+s65: tnb chìm 0.30m → bù
+s66: tnb chìm 0.30m → bù; qc9 chìm 0.30m → bù

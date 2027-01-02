@@ -54,3 +54,6 @@ s39: khung trống (không thấy nhân vật nào) t=1.0 — đang có thoại
 s39: đèn quá mạnh ở mặt → đã hạ đèn còn 16%
 s39: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
 s39: đèn quá mạnh ở mặt → đã hạ đèn còn 35%
+s01: cb chìm 0.30m → bù
+s05: qc1 chìm 0.30m → bù; qc3 chìm 0.30m → bù
+s06: qc6 chìm 0.30m → bù
