@@ -38,3 +38,13 @@ Kiến trúc lượt 3–9 (王府, sư tử đá, lan can, chợ, phế tích);
 | K12 | **Tóc bị gió không quất qua mặt ở cận/ trung** (giới hạn góc lò xo tóc mái/ đuôi khi máy gần) | phim-my-thuat | cận có gió: mắt luôn thấy |
 | K5 (nhắc) | Thoại > 3 câu liền phải đổi tư thế/ cử chỉ ít nhất 1 lần (mẫu diễn xuất 10–15 s) | phim-dien-xuat | không đoạn > 4 s đứng im khi nói |
 | K1/ K2 | Giữ nguyên (T52 ít cảnh hang; rừng đêm 4:40 vẫn trắng đục sương) | phim-my-thuat | |
+
+
+## Bổ sung: T52 nháp dựng v2 (14:00Z) + mẫu 14:00Z — phim-review 21:15
+**Đo:** 10'05", 139 cắt ≈ **4.35 s/shot** (bản 13:07Z: 4.9 s), −14.1 LUFS, stereo −22 dB. TB 15 mặt thang v2 vẫn **≈ 3.2** (hình gần như không đổi, chỉ dựng lại).
+- **Đạt:** nhịp dày hơn, có cú thiết lập đầu cảnh; chèn phản ứng.
+- **Chưa:** tượng sư tử đá mờ vẫn chiếm nửa trái khung (4:00) → **K8**; sau tường trấn vẫn nền trơn (2:40, 4:00) → **K11** (engine xong 2c9fa4d nhưng nháp dựng lại chỉ ghép, chưa render lại shot); mở tập bằng khung gần đen 0:00–0:05 → **K6**.
+- **Mẫu diễn xuất 14:00Z:** vai qua vai nhỏ lại, người nói chỉ tay/ đổi dáng (6–10 s) — **K5/ K8 tiến bộ trên mẫu**; còn 13–15 s hai người gần như đứng yên.
+- **Mẫu âm 14:00Z (giọng mới VieNeu):** stereo −20 dB, −14.3 LUFS. Máy chủ không nghe được — **cần chủ dự án/ Mac nghe** để xác nhận 5 vai khác giọng.
+
+**Cho tập kế tiếp (T53):** render shot mới bằng engine hiện tại (đã có K5, K11, khối mặt/ áo) — đó mới là lần đầu đo được các mục này; giữ K8 (tiền cảnh ≤ 1/4 khung) làm kiểm bắt buộc trong `kiem/`.
