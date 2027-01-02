@@ -1,6 +1,6 @@
 # Tập 55 — "Liễu Mi" (Chương 109–110)
 
-~8'30" · 84 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật mục "Chương 101–110" trong `VIEC-MAC.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (B81, B83; **B84 mới** — chỗ tập hợp Huyền Đạo Tông) · tóm tắt `truyen/tom-tat-chuong-101-110.md` (chương 109, 110).
+~8'40" · 85 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật mục "Chương 101–110" trong `VIEC-MAC.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (B81, B83; **B84 mới** — chỗ tập hợp Huyền Đạo Tông) · tóm tắt `truyen/tom-tat-chuong-101-110.md` (chương 109, 110).
 Mã: VL27A = vuong-lam-27t-ao-den · LS = ly-son · PM = dao-nhan-phieu-mieu-truc-co (thanh niên áo trắng — Tập 54 S54-82) · HH = nu-de-tu-hop-hoan (nữ dẫn đầu Hợp Hoan Tông, áo hồng) · HHQ = đệ tử Hợp Hoan quần chúng ×~12 · LGD = lao-gia-dan-vo-phong · VPQ = de-tu-vo-phong ×17 (nhân bản) · NGU = quần chúng các phái khác · LM = lieu-mi-truc-co (+ **phất trần** sợi như tóc trắng, cán như ngọc đen) · LP = lieu-phong-30t · MSH = ma-su-huynh · HDQ = đệ tử Huyền Đạo Tông quần chúng ×7 · PNT = phac-nam-tu (chỉ nhắc) · hồi tưởng: cha-me VL (gương mặt hiền — Tập 52 S52-79 trở về trước), Liễu Mi ~18 ở Hằng Nhạc (Tập 20).
 **Lưu ý dàn dựng:** người chết = **hoá tượng băng**, không máu (MSH: vết thương ngực **chỉ là vòng băng lam**, không lộ thịt). Hạt gạo nổ: **đốm xanh → chói → vòng sóng lam thẫm** như thuỷ triều (như Tập 54 S54-25 nhưng dữ hơn). Đoạn cô gái Hợp Hoan sợ quá **ướt quần** → dựng kín: chỉ **mặt đỏ bừng**, hai tay **che vạt váy**, VL nhíu mày đẩy cô xa ra — không cận chỗ ướt.
 
@@ -11,7 +11,7 @@ Mã: VL27A = vuong-lam-27t-ao-den · LS = ly-son · PM = dao-nhan-phieu-mieu-tru
 - **Nổ (150–235s) — khối:** VL **chộp Lý Sơn** lùi nhanh, dẫn lực điều hạt gạo đâm tới; lão vỗ ô — "**xoạt**" mở — **kim quang**, **gió quái**, lửa vàng **tách khỏi ô**, nóng rực; hạt gạo chạm **vòng gió** ngoài cùng — **lửa vàng bọc kín**; VL mặt như thường, chân không dừng: "**Nổ!**"; đốm xanh → chói bốn phía → "**bụp**" → **vòng sóng lam thẫm** như thuỷ triều, **vạn ngựa phi**, **hơn ba trăm trượng**; **gió hoá tinh thể** rơi từ trời; **lửa vàng bị đóng băng — trong băng như vẫn cháy**; ô giữ **dáng mở nửa** phủ băng; lão **chưa kịp phản ứng**, mặt **vẫn đắc ý khinh thường** — thành tượng; **mười bảy đệ tử** — cả kẻ chạy xa nhất — thành băng; **300 trượng không một người sống** — **vùng cấm sự sống**.
 - **Sau nổ (235–260s):** LS đầu trống rỗng, há miệng — mắt thành **kính trọng**; Hợp Hoan thoát kiếp, đứng **năm trăm trượng** ngoài không dám nhúc nhích — vì **ánh mắt lạnh VL** nhìn sang.
 - **Bảy lệnh bài (260–340s):** mười mấy tượng băng dáng khác nhau; HH mặt trắng bệch, **đặt lệnh bài xuống**; "**lệnh bài có tất cả mấy cái?**" — "**bảy**"; VL tính: tính cả của HH trong tay **bốn**, thiếu **ba**; nhớ Dạ Tự Tại nói tranh ở đây là **cướp lệnh bài của nhau**, TDN lúc tỉnh giới thiệu sơ **cách vào vực ngoại** — "**tư cách có mấy?**" — do dự, thấy mắt loé hàn quang run: "**ba — chỉ ba suất**"; vội thêm: **bảy lệnh bài, lúc thông đạo mở mà quá ba cái chưa huỷ → huỷ tư cách Triệu quốc**; VL liếc — tim loạn: "**ba lệnh bài còn lại ta biết chỗ một cái; tha ta, ta nói hết.**"
-- **Chỗ lệnh bài (340–400s):** "**Nói.**" — "**chỗ tập hợp Huyền Đạo Tông** — chắc còn vài người vây đánh; lúc nãy vội bắt Lý Sơn không để ý; chắc **có lệnh bài**"; LS biến sắc rồi cười khổ — mắt VL nhìn sang; "**Ở trong tay Liễu Mi trưởng lão……**" — định nói dối, nhưng nhìn mắt VL **lạnh từ đáy lòng** — gặp **Phác Nam Tử** cũng chưa từng thế; "**Liễu Mi trưởng lão?**" — hiện **gương mặt nữ tử kiều mị**; "**cô ta Trúc Cơ rồi?**" — gật, ngưỡng mộ: "**Phác Nam Tử thuỷ tổ đích thân thi pháp giúp**"; VL lặng — nhớ **Hằng Nhạc**; **gương mặt hiền từ cha mẹ** — tim **quặn thắt**.
+- **Chỗ lệnh bài (340–400s):** "**Nói.**" — "**chỗ tập hợp Huyền Đạo Tông** — chắc còn vài người vây đánh; lúc nãy vội bắt Lý Sơn không để ý; chắc **có lệnh bài**"; LS biến sắc rồi cười khổ — mắt VL nhìn sang; "**Ở trong tay Liễu Mi trưởng lão……**" — định nói dối, nhưng nhìn mắt VL **lạnh từ đáy lòng** — gặp **Phác Nam Tử** cũng chưa từng thế; "**Liễu Mi trưởng lão?**" — hiện **gương mặt nữ tử kiều mị**; "**cô ta Trúc Cơ rồi?**" — gật, ngưỡng mộ: "**Phác Nam Tử lão tổ đích thân thi pháp giúp**"; VL lặng — nhớ **Hằng Nhạc**; **gương mặt hiền từ cha mẹ** — tim **quặn thắt**.
 - **Bay tới (400–450s):** chộp cách không HH + LS, nhảy vọt lên trời — cô hoảng, **(ướt quần)** mặt đỏ bừng; "**Chỉ chỗ Huyền Đạo Tông.**" — nhíu mày, **để cô xa ra chút**; cô rụt rè chỉ, LS **bỏ kháng cự** chỉ kỹ hơn; tới nơi: **đất bừa bộn**, vừa ác đấu; vung tay — hai người ngã xuống; "**Ngươi đi được rồi.**" — lùi tới **trăm trượng** mới tế kiếm chạy mất.
 - **Gọi người (450–500s):** "**Lý Sơn — gọi người Huyền Đạo Tông ra. Ta chỉ cần lệnh bài, không muốn giết người.**"; LS toát mồ hôi, cười khổ, **ngọc giản áp trán**, ném — **mũi tên rời dây**; lát sau **vòng sáng trắng** → **chuỗi cột sáng tròn khổng lồ**; trong đó **~mười người** ngồi bắt ấn; giữa — **nữ tử khiến tim đập rộn**, trang nghiêm, hai tay như **nâng bình báu**, trên đầu **phất trần** (sợi như tóc trắng, cán như ngọc đen), **gợn sóng** toả ra; VL nhìn lướt từng mặt.
 - **Gặp lại (500–545s):** LM mở mắt — thấy LS — thấy **VL bên LS**, ngẩn, nhìn kỹ mấy lần, **thần thái khác lạ**, nhìn chằm; tay phải vung — phất trần rơi vào tay; cột sáng tan; **LP ~30** nhìn phức tạp, đứng dậy ôm quyền: "**Vương… sư huynh, lâu không gặp……**"; thần thức: **Trúc Cơ sơ kỳ**, linh cơ **chưa vững**.
@@ -209,7 +209,7 @@ Thung: VL + LS **trái**, lão + Vô Phong Cốc **phải**, Hợp Hoan **phải
 #### S55-45 · 6.0s · CẬN LS · MÁY: YÊN
 - Diễn: LS mấp máy định nói khác — nhìn vào mắt VL27A, **rùng mình**, buột ra.
 - LS: "**Ở trong tay… Liễu Mi trưởng lão……**"
-- DẪN: "Lý Sơn định nói dối. Nhưng không hiểu sao — nhìn vào mắt Vương Lâm là **lạnh từ đáy lòng**. Ngay khi gặp thuỷ tổ **Phác Nam Tử** — y cũng chưa từng như thế."
+- DẪN: "Lý Sơn định nói dối. Nhưng không hiểu sao — nhìn vào mắt Vương Lâm là **lạnh từ đáy lòng**. Ngay khi gặp lão tổ **Phác Nam Tử** — y cũng chưa từng như thế."
 
 #### S55-46 · 5.0s · CẬN VL27A · MÁY: YÊN
 - Diễn: VL27A trầm ngâm.
@@ -217,11 +217,11 @@ Thung: VL + LS **trái**, lão + Vô Phong Cốc **phải**, Hợp Hoan **phải
 - Hình mờ 1.2s: gương mặt **nữ tử kiều mị** ~18 (Liễu Mi, Tập 20 — Hằng Nhạc) hiện dần.
 
 #### S55-47 · 3.6s · TRUNG · MÁY: YÊN
-- VL27A (nhìn LS): "**Cô ta — Trúc Cơ rồi?**"
+- VL27A (nhìn LS): "**Nàng — đã Trúc Cơ rồi?**"
 
 #### S55-48 · 4.6s · CẬN LS · MÁY: YÊN
 - Diễn: LS gật, giọng **ngưỡng mộ**.
-- LS: "**Phác Nam Tử thuỷ tổ** — đích thân thi pháp giúp cô ấy Trúc Cơ."
+- LS: "Nàng được **Phác Nam Tử lão tổ** đích thân thi pháp, giúp Trúc Cơ."
 
 #### S55-49 · 7.0s · CẬN VL27A + hồi tưởng · MÁY: đẩy vào 6% — ĐIỂM NHẤN
 - Diễn: VL27A **lặng đi**.
@@ -311,7 +311,7 @@ Thung: VL + LS **trái**, lão + Vô Phong Cốc **phải**, Hợp Hoan **phải
 
 #### S55-70 · 5.0s · CẬN MSH · MÁY: YÊN
 - Diễn: lão **ngẩn** — rồi **cười lạnh**.
-- MSH: "**Dư nghiệt Hằng Nhạc** — dù ngươi Trúc Cơ, cũng **không đủ tư cách** nói ngông trước mặt bọn ta. **Cút!**"
+- MSH: "**Thì ra là ngươi!** Dư nghiệt Hằng Nhạc — dù đã Trúc Cơ, cũng **không đủ tư cách** tới trước mặt lão phu mà nói ngông. **Cút!**"
 
 #### S55-71 · 4.0s · TOÀN · MÁY: YÊN + VA
 - Diễn: MSH **phất tay áo** — **một trận bão** nổi lên (xoáy gió cuốn đá, lá), chớp mắt thổi tới trước VL27A.
@@ -336,6 +336,10 @@ Thung: VL + LS **trái**, lão + Vô Phong Cốc **phải**, Hợp Hoan **phải
 
 #### S55-77 · 4.0s · TOÀN HDQ · MÁY: YÊN
 - Diễn: đệ tử Huyền Đạo Tông **mặt đại biến**, lùi sát vào nhau.
+
+#### S55-77a · 6.0s · CẬN LP + hình mờ · MÁY: YÊN
+- Hình mờ 1.5s (ấm vàng): LP ngồi giữa trận, PNT (bóng, lưng) đặt tay trên đỉnh đầu y — linh quang bừng lên; chữ nhảy góc "hơn một năm trước".
+- DẪN: "Bao năm nay — Liễu Phong vẫn lặng lẽ lấy Vương Lâm làm **mục tiêu phải vượt qua**. Hơn một năm trước, nhờ **Phác Nam Tử** giúp, y Trúc Cơ thành công — cứ ngỡ mình **đã vượt được** Vương Lâm."
 
 #### S55-78 · 6.0s · CẬN LP · MÁY: YÊN
 - Diễn: LP **đứng sững**, tim lạnh, trán **mồ hôi**.
@@ -371,7 +375,7 @@ Thung: VL + LS **trái**, lão + Vô Phong Cốc **phải**, Hợp Hoan **phải
 - ÂT: đá khép → đen. Chữ: "Tập sau: **…**" (tên điền khi viết Tập 56).
 
 ---
-**Tổng ≈ 421 s hình + khoảng thở giọng → ~8'35"** (84 shot). Máy chuyển động: S55-09, 16, 20, 24, 25, 26, 29, 41, 49, 51, 52, 53, 59, 60, 63, 74, 84 → **67/84 shot máy yên**.
+**Tổng ≈ 427 s hình + khoảng thở giọng → ~8'40"** (85 shot). Máy chuyển động: S55-09, 16, 20, 24, 25, 26, 29, 41, 49, 51, 52, 53, 59, 60, 63, 74, 84 → **68/85 shot máy yên**.
 **Khối đặc sắc:** S55-03…08 (Phiêu Miểu Tông bỏ tư cách, các phái mở túi rời đi), S55-09…17 (**lão giả đan — Thiên Lôi Phong Hoả Tán**), S55-18…30 (**hạt gạo bị lửa vàng bọc — "Nổ!" — sóng thuỷ triều 300 trượng: gió hoá tinh thể, lửa vàng đông trong băng vẫn như cháy, lão giữ vẻ khinh thường, 17 đệ tử thành băng — vùng cấm sự sống**), S55-34…41 (**bảy lệnh bài — ba suất — quá ba chưa huỷ thì huỷ tư cách**), S55-42…49 (**"Liễu Mi trưởng lão" — Phác Nam Tử giúp Trúc Cơ — nhớ cha mẹ, tim quặn**), S55-58…66 (**cột sáng — Liễu Mi nâng bình báu, phất trần — Liễu Phong "Vương sư huynh"**), S55-67…73 (**Mã sư huynh — bão hoá băng — một kiếm**), S55-74…78 (sát ý không giữ nữa, kiếm khựng), S55-79…82 (**Liễu Mi ném lệnh bài, không nói một câu — thở dài u uẩn**), S55-83…84 (**bóp nát bốn lệnh bài** — bế quan).
 **Nhân vật cần:** VL27A, LS, PM, HH, HHQ ×~12, LGD, VPQ ×17, NGU, **LM** (Trúc Cơ) + **phất trần** (đạo cụ — VIEC-MAC ghi còn thiếu, phim-3d dựng bằng code), LP, MSH, HDQ ×7; hồi tưởng: cha mẹ VL, Liễu Mi ~18. **Bối cảnh:** B81 (thung), B83 (thạch phủ), **B84 mới** (chỗ tập hợp Huyền Đạo Tông — bãi đá giữa rừng, đất cày xới sau ác đấu). **Đạo cụ:** lệnh bài ×7 (4 bị bóp), túi trữ vật (lộn ngược), hạt gạo xanh, **Thiên Lôi Phong Hoả Tán** (ô ba tấc hoạ tiết lửa vàng), ngọc giản truyền tin, **phất trần**. **Hiệu ứng mới:** **ô bung — gió xoáy + lửa vàng tách khỏi ô**, **sóng xung kích băng kiểu thuỷ triều**, **gió hoá tinh thể rơi**, **lửa đông trong băng vẫn sáng**, **cột sáng tròn trận pháp** + người ngồi bắt ấn, **bão hoá băng cách 5 trượng**, lệnh bài bóp vỡ thành bụi sáng.
 
@@ -380,3 +384,4 @@ Thung: VL + LS **trái**, lão + Vô Phong Cốc **phải**, Hợp Hoan **phải
 - Đủ theo thứ tự chương 110: "Nói."; chỗ tập hợp HĐT, còn vài người vây đánh, vội bắt Lý Sơn không để ý, chắc có lệnh bài; LS biến sắc rồi cười khổ vì mắt VL nhìn sang; "Ở trong tay Liễu Mi trưởng lão" — định nói dối nhưng nhìn mắt VL lạnh từ đáy lòng, gặp PNT cũng chưa thế; "Liễu Mi trưởng lão?" — trầm ngâm, hiện gương mặt nữ tử kiều mị; "cô ta Trúc Cơ rồi?" — gật, ngưỡng mộ, PNT đích thân thi pháp giúp; VL lặng, nhớ Hằng Nhạc, gương mặt hiền từ cha mẹ, tim quặn thắt; chộp cách không cô gái và LS nhảy vọt lên trời; cô hoảng, quần ướt, mặt đỏ; "Chỉ chỗ HĐT"; nhíu mày, cách không để cô xa ra; cô rụt rè chỉ, LS bỏ kháng cự chỉ kỹ hơn; bay nhanh tới, đất bừa bộn vừa ác đấu; vung tay hai người ngã; "Ngươi đi được rồi"; lùi dần tới trăm trượng tế kiếm chạy mất; "Lý Sơn — gọi người HĐT ra, ta chỉ cần lệnh bài, không muốn giết người"; LS toát mồ hôi cười khổ, ngọc giản áp trán, ném, mũi tên rời dây; lát sau vòng sáng trắng, sáng dần, chuỗi cột sáng tròn khổng lồ vọt trời; trong đó ~10 người ngồi bắt thủ ấn; giữa là nữ tử khiến tim đập rộn, trang nghiêm, hai tay như nâng bình báu, trên đầu phất trần (sợi như tóc trắng, cán như ngọc đen), gợn toả ra; VL mắt loé nhìn lướt từng mặt; nữ tử mở mắt, thấy LS không để ý, thấy VL bên LS, ngẩn, nhìn kỹ mấy lần, thần thái khác lạ, nhìn chằm; tay phải vung phất trần rơi vào tay; cột sáng tan; thanh niên ~30 nhìn phức tạp, đứng dậy ôm quyền "Vương… sư huynh, lâu không gặp" = Liễu Phong anh Liễu Mi; thần thức: Trúc Cơ sơ kỳ, linh cơ chưa vững, vừa thăng cấp; VL thở nhẹ "HĐT…… thôi, đưa lệnh bài, không làm khó"; lão giả đứng dậy âm trầm cười lạnh "tiểu bối ở đâu, miệng lớn, đòi lệnh bài HĐT ta; Liễu Phong, quen hắn?"; LP cười khổ "Mã sư huynh, hắn hẳn là Vương Lâm, trước ở Hằng Nhạc"; lão ngẩn rồi cười lạnh "dư nghiệt Hằng Nhạc, dù Trúc Cơ cũng không đủ tư cách nói ngông, cút"; phất tay áo bão nổi, tới trước VL; VL không tránh, năm trượng bão hoá tinh thể băng rơi; lục quang, lão run, ngực vết thương cỡ miệng bát, thành tượng băng tắt thở; cảm giác mãnh liệt: từ khi biến dị trong lòng luôn có sát ý, nhiều lần suýt không giữ, dứt khoát không giữ nữa; lục quang lập loè, kiếm sâm lãnh lượn quanh chĩa HĐT — nhưng thỉnh thoảng khựng, bị cưỡng ép đè; đệ tử HĐT đại biến; Liễu Phong đứng sững tim lạnh mồ hôi: giấu thực lực năm xưa? tu vi quỷ dị, Mã sư huynh Trúc Cơ trung kỳ chết một kiếm, tu vi gì, càng nghĩ càng kinh; Liễu Mi không lộ mấy vẻ ngạc nhiên, nhìn sâu VL, dứt khoát ném lệnh bài; không nói một câu, mắt luôn nhìn VL; VL cất, lạnh liếc LM, bay lên mất bóng; lâu sau LM thu mắt thở dài u uẩn, phong tư tuyệt đại trước VL như chẳng có tác dụng; VL về động phủ, năm lệnh bài, nghĩ chút, không do dự bóp nát bốn, giữ một nhét túi; dẫn lực điều đá bịt cửa hang, bày trận cảnh báo, bế quan chuẩn bị trận lớn hai tháng sau.
 - Dàn dựng: vết thương MSH thể hiện bằng **vòng băng lam cỡ miệng bát** (không lộ thịt); chi tiết "quần ướt" giữ bằng **DẪN** + diễn che vạt váy, không cận. Hình mờ S55-37 (Dạ Tự Tại/ TDN) chỉ minh hoạ điều truyện nhắc lại, không thêm tình tiết.
 - Tên tập sau để "(chương 111)" — sẽ đặt khi đọc lô chương 111–120.
+- Đối chiếu bản dịch Việt (02/01/2027): thêm S55-77a (Liễu Phong vẫn lấy VL làm mục tiêu vượt qua; hơn một năm trước nhờ Phác Nam Tử Trúc Cơ, tưởng đã vượt — làm nền cho nỗi sợ S55-78); sửa thoại S55-47, S55-48 (gọi Liễu Mi là "nàng"), S55-70 ("Thì ra là ngươi!", lão Mã tự xưng "lão phu").
