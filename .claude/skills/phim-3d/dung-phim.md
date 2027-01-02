@@ -45,6 +45,15 @@ Lỗi chính của phim hiện nay không phải shot dài mà là **ĐỀU**: c
 | cùng cảnh | cắt thẳng | — |
 Ghi tay trong shot: `"chuyen": "den"` hoặc `{"kieu": "khop", "dai": 0.6}` (khớp hình). Shot đã có `hk.fade_vao/fade_ra` thì giữ nguyên, không thêm.
 
+## 3a. Chuỗi cận dài (K14, lượt 11 — review T54 3:00–5:10: toàn cận/ đặc tả VL ngồi thiền cùng cỡ)
+- Cộng dồn thời lượng các cú cận/ đặc tả liền nhau, kể cả qua nhiều shot. Quá 14 s thì chèn vào giữa cú đang xét một **cú giãn**, luân phiên:
+  - toàn thân (hang: 24 mm cách 2,2 m) hoặc góc cao ngoài trời;
+  - đặc tả tay (ấn/ hạt);
+  - toàn thân góc bên kia;
+  - đặc tả đan điền.
+- Các bước gộp phía sau không được xoá cú giãn. Bảng kiểm báo `can-lien` khi > 20 s liền toàn cận.
+- phim-3d viết cảnh tu luyện một người thì nên tự xen cận tay/ hạt/ đan điền, toàn hang, đổi giờ.
+
 ## 3b. Đoạn DẪN TRUYỆN (K13, lượt 10 — review T53: khoảng không đen + bokeh 0:20–2:10, 7:30–10:30, "đoạn dẫn dài vẫn nặng vì hình giống nhau")
 - Đoạn dẫn là chuỗi shot chỉ có lời dẫn (vai `dan`, không ai nói trên hình). Đoạn dài > 60 s phải có ≥ 3 kiểu hình (bối cảnh/ giờ). Không kiểu nào chiếm > 60% thời lượng, không quá 30% khung tối. Mỗi ≤ 20 s đổi kiểu: tranh cuộn/ bản đồ (`ban-do`), cảnh thật có ánh sáng, chữ số liệu, xen cận VL nghe/ nghĩ.
 - Bảng kiểm báo `dan-dai` kèm số đo. **phim-3d chạy `node thu-3d/dungphim.mjs tap-NN` trước khi giao Mac; còn `dan-dai` thì viết lại phần minh hoạ.**
@@ -58,7 +67,8 @@ mở móc câu (15% đầu: dồn) → kể (thường) → lắng (các cảnh 
   - preset `may-xam`;
   - khói/ bụi ≥ 4 lớp;
   - shot có mờ vào/ ra.
-  Hồi tưởng sepia bị trừ nhẹ. Cả tập đều tối thì vẫn lấy cảnh căng nhất. Tiếp theo → **thẻ tiêu đề** (TIÊN NGHỊCH · Tập N · tên tập, 3,2 s) → "Tập trước" → tập.
+  Hồi tưởng sepia bị trừ nhẹ. Cả tập đều tối thì vẫn lấy cảnh căng nhất.
+  Lượt 11 (K6 tái phát ở T54): kế hoạch đưa ra tối đa 4 ứng viên (`moc`, `moc_ung`). `ghep_dung` dựng từng đoạn rồi **đo độ sáng thật** (signalstats YAVG). Đoạn nào YAVG < 45 (dưới khoảng 13%) thì thử ứng viên kế; hết ứng viên thì không có móc câu, mở thẳng vào tập. Tiếp theo → **thẻ tiêu đề** (TIÊN NGHỊCH · Tập N · tên tập, 3,2 s) → "Tập trước" → tập.
 - **Thẻ tiêu đề thay đúng chỗ shot tiêu đề cũ** (lượt 6, Mac soát T52 thấy hai thẻ + chớp trắng thừa). Tập có shot tiêu đề trong 90 s đầu (vd s02 đen 2,6 s có chữ `tieu-de`) thì thẻ v2 thế vào đúng khung của shot đó, giữ nguyên thời lượng, âm không lệch. Không đặt chuyển cảnh kề shot này. Tập không có shot tiêu đề thì thẻ chen vào trước thân tập. Thứ tự đầu tập: móc câu → "Tập trước" → thẻ tiêu đề → tập.
 - **Nền thẻ** (lượt 6): khung giữa shot sáng đầu tiên có người, sau shot tiêu đề (`nen_td`). Thẻ "Tập sau" dùng khung giữa shot sáng cuối tập (`nen_ts`). Không lấy khung đầu/ cuối tập vì hay đen do mờ vào/ ra. Phông đậm dự phòng cho Docker: DejaVuSans-Bold (đủ dấu tiếng Việt).
 - **Thẻ chữ** (lượt 3, K10): nền là khung đầu tập (thẻ "Tập sau" thì khung cuối tập) đứng yên, nhoè và tối đi, có viền tối quanh mép. Chữ đậm màu trắng/ vàng nhạt, có viền + bóng, hiện trong 0,35 s rồi tắt trong 0,45 s. Không dùng chữ mảnh trên nền đen.

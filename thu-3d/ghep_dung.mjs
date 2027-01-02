@@ -31,12 +31,19 @@ export function ghepDung({ FF, FONT, W, H, KD, T, DP, am, card, dst, crf }) {
   const the = (ten, dai, nen, dong) => { const n = Math.round(dai * 24); ds.push(theF(ten, n, nen, dong)); tieng.push(['im', 0, n / 24]); };
   // nền thẻ: khung giữa một shot sáng có người (dung.json nen_td/ nen_ts) — khung đầu tập thường đen vì fade_vao (Mac soát T52)
   const nen = (x, du) => { const s = x && shots.find(q => q.ma === x.shot) || du; const t = x ? Math.min(x.t ?? 0, Math.max(0, s.d - 0.3)) : Math.max(0, Math.min(1.5, s.d / 2)); return ['-ss', t.toFixed(2), '-t', '0.2', '-i', s.f]; };
-  const M = DP.moc && DP.moc.dai >= 2 && DP.moc.tu + DP.moc.dai <= L ? DP.moc : null;
-  if (M) { let t0 = 0, i0 = 0; while (i0 < shots.length - 1 && t0 + shots[i0].n / 24 <= M.tu) t0 += shots[i0++].n / 24;
-    let i1 = i0, t1 = t0; while (i1 < shots.length && t1 < M.tu + M.dai) t1 += shots[i1++].n / 24;
-    const lf = path.join(KD, 'dung-moc.txt'); fs.writeFileSync(lf, shots.slice(i0, i1).map(s => `file '${p(s.f)}'`).join('\n'));
-    const n = Math.round(M.dai * 24), d0 = Math.round((M.tu - t0) * 24);
-    ds.push(doan('moc', ['-f', 'concat', '-safe', '0', '-i', lf], `${N},trim=start_frame=${d0},setpts=PTS-STARTPTS,fade=t=out:st=${(M.dai - 0.45).toFixed(2)}:d=0.45`, n)); tieng.push(['moc', t0 + d0 / 24, n / 24]); }
+  // móc câu: thử lần lượt DP.moc rồi DP.moc_ung; đo độ sáng thật của đoạn đã dựng (K6 tái phát ở T54: đoán theo shot chưa đủ), tối quá thì bỏ qua ứng viên
+  const sangTB = f => { const r = spawnSync(FF, ['-v', 'error', '-i', f, '-vf', 'fps=4,signalstats,metadata=print:key=lavfi.signalstats.YAVG:file=-', '-f', 'null', '-'], { encoding: 'utf8', maxBuffer: 1e8 }); const v = [...(r.stdout || '').matchAll(/YAVG=([\d.]+)/g)].map(x => +x[1]); return v.length ? v.reduce((a, x) => a + x, 0) / v.length : 255; };
+  let M = null;
+  for (const [k, X] of [DP.moc, ...(DP.moc_ung || [])].entries()) { if (!X || X.dai < 2 || X.tu + X.dai > L) continue;
+    let t0 = 0, i0 = 0; while (i0 < shots.length - 1 && t0 + shots[i0].n / 24 <= X.tu) t0 += shots[i0++].n / 24;
+    let i1 = i0, t1 = t0; while (i1 < shots.length && t1 < X.tu + X.dai) t1 += shots[i1++].n / 24;
+    const lf = path.join(KD, `dung-moc${k}.txt`); fs.writeFileSync(lf, shots.slice(i0, i1).map(s => `file '${p(s.f)}'`).join('\n'));
+    const n = Math.round(X.dai * 24), d0 = Math.round((X.tu - t0) * 24), l0 = loi;
+    const f = doan('moc' + k, ['-f', 'concat', '-safe', '0', '-i', lf], `${N},trim=start_frame=${d0},setpts=PTS-STARTPTS,fade=t=out:st=${(X.dai - 0.45).toFixed(2)}:d=0.45`, n);
+    if (loi > l0) { loi = l0; continue; } const y = sangTB(f); // YAVG 0–255 (dải 16–235): < 45 ≈ dưới 13% độ sáng
+    if (y < 45) { console.log(`ghép v2: móc câu ${X.shot} tối (YAVG ${y.toFixed(0)}) → thử ứng viên khác`); continue; }
+    ds.push(f); tieng.push(['moc', t0 + d0 / 24, n / 24]); M = X; break; }
+  if (!M && DP.moc) console.log('ghép v2: không có móc câu đủ sáng → mở thẳng vào tập');
   const m = (DP.tieu_de || '').match(/^(.*?)\s*[—-]\s*(Tập\s*\d+)\s*:?\s*(.*)$/); const phim = m ? m[1] : 'Tiên Nghịch', so = m ? m[2] : '', ten = m ? m[3] : (DP.tieu_de || '');
   const chuTD = [[phim.toUpperCase().split('').join(' '), 0.034, 0.35, '0xf0d890', 1], [so, 0.055, 0.47, 'white', 0], [ten, 0.1, 0.6, 'white', 1]];
   // thẻ tiêu đề THAY đúng chỗ shot tiêu đề cũ của tập (dung.json the_td, vd s02 đen 2,6 s) → không còn hai thẻ, giữ nguyên thời lượng nên âm vẫn khớp; tập không có shot tiêu đề thì thẻ chen trước thân

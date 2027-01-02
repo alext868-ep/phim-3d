@@ -1,5 +1,11 @@
 ⚠️ **02/01/2027 — Chủ dự án xem tập 52 nháp: TIẾNG MÉO, NHIỀU TẠP ÂM, XOÁ PHÔNG QUÁ ĐÀ.** phim-am-thanh + phim-my-thuat đang sửa tầng chung. Mac: tập đang dựng dở cứ xong; TẬP KẾ TIẾP chỉ dựng nháp SAU khi thấy dòng 'ĐÃ SỬA (âm méo/ xoá phông)' ở tệp này.
 
+## DỰNG v2 — LƯỢT 11 (phim-dung-phim 03/01/2027) — K6 đo sáng thật + K14 chuỗi cận · RENDER LẠI: T54 (ghép lại + 2 shot), T55 tự áp
+- **K6** (T54 mở tập 0:00 gần đen): `ghep_dung` nay dựng đoạn móc câu rồi đo độ sáng thật (YAVG). Tối thì thử ứng viên kế (tối đa 4), không có thì mở thẳng vào tập.
+- **K14** (T54 3:00–5:10 toàn cận VL thiền): chuỗi cận/ đặc tả quá 14 s được chèn cú giãn (toàn thân/ góc cao/ đặc tả tay/ đan điền). Bảng kiểm mới `can-lien`.
+1. **Mac — T54** (gộp với lượt 7): `git pull && cd thu-3d && node dung_tap.mjs tap-54 --w 854 --h 480 --chi s06,s07,s08,s09,s10,s13,s16,s17,s31,s33,s35,s37,s40,s43,s44,s51,s56 --ghep` → Releases --clobber. Soát: 0–5 s sáng, thấy người; 3:00–5:10 có cú toàn thân xen giữa các cận.
+2. **T55**: dựng nháp khi có dòng "ĐÃ SỬA (âm méo/ xoá phông)". Công thức tự áp.
+
 ## DỰNG v2 — LƯỢT 10 (phim-dung-phim 03/01/2027) — K13 đoạn dẫn truyện · RENDER LẠI: không thêm
 - Review T53: mặt 10 = 3. Đoạn dẫn dài nặng vì hình giống nhau (khoảng không đen, mộng cảnh đêm).
 - **Bảng kiểm mới `dan-dai`** (trong `kiem/dung-tap-NN.txt` và `node thu-3d/dungphim.mjs tap-NN`): báo đoạn dẫn truyện > 60 s có < 3 kiểu hình, hoặc một kiểu > 60%, hoặc > 30% khung tối. T53 bắt đúng 2 đoạn review chê; **T54: s61–s68 (76 s, 73% cùng cảnh)**.

@@ -341,6 +341,7 @@ Luật + công thức: `.claude/skills/phim-3d/dung-phim.md`. Chẩn đoán: `xu
 - **Lượt 8**: cú do dựng tự chèn/ tự chia: cận ≤ 70 mm, đặc tả ≤ 100 mm, `dof` ~½ mặc định (chủ dự án chê T52 xoá phông quá đà); cú người viết giữ nguyên.
 - **Lượt 9**: cú tự chèn KHÔNG ghi `dof` (theo mặc định kiểu máy sau 0f26d40), chỉ trần ống 70/100 mm; cú toàn cảnh thay cú đầu mang `_thay` → bị lớp soát bỏ thì trả lại cú người viết.
 - **Lượt 10 (K13)**: bảng kiểm `dan-dai` — đoạn chỉ có lời dẫn > 60 s mà < 3 kiểu hình/ một kiểu > 60%/ > 30% tối; mờ chéo 0,7 s giữa các shot minh hoạ lời dẫn (`laDan`, `laToi` trong dungphim.js).
+- **Lượt 11**: K14 chuỗi cận/ đặc tả > 14 s (kể cả qua shot, `ctx.can_lien`) → chèn cú giãn `_dung: gian` (toàn thân/ góc cao/ đặc tả tay/ đan điền), bảng kiểm `can-lien`; K6 `ghep_dung` đo YAVG đoạn móc câu, < 45 thì thử `moc_ung`.
 - Trong shot: `"dung": false` (tắt cả shot) · mốc `"giu": true` hoặc `"ly_do": "…"` (cố ý giữ lâu) · `"loai_canh": "thoai-lang"` (ép loại) · `"chuyen": "den" | "mo-cheo" | "trang" | "lia" | {"kieu", "dai"}` (chuyển vào shot này).
 - Đo (máy chủ, không render): `node dungphim.mjs tap-NN` · `--truoc` (dựng cũ) · `--ghi`. `engine/package.json` `{"type":"module"}` để node import được engine.
 

@@ -9,7 +9,8 @@
    "nhip": "don",
    "truoc": null,
    "sua_dau": true,
-   "d_truoc": []
+   "d_truoc": [],
+   "can_lien": 0
   },
   "s30": {
    "loai": "thoai",
@@ -21,7 +22,8 @@
    "d_truoc": [
     2.9,
     1.1
-   ]
+   ],
+   "can_lien": 0
   },
   "s31": {
    "loai": "thoai",
@@ -37,7 +39,8 @@
    "d_truoc": [
     3.01,
     2.78
-   ]
+   ],
+   "can_lien": 0
   },
   "s32": {
    "loai": "thoai-cang",
@@ -53,7 +56,8 @@
    "d_truoc": [
     2.38,
     3
-   ]
+   ],
+   "can_lien": 5.38
   },
   "s33": {
    "loai": "thoai",
@@ -69,7 +73,8 @@
    "d_truoc": [
     1.93,
     3.86
-   ]
+   ],
+   "can_lien": 0
   },
   "s34": {
    "loai": "thoai",
@@ -85,7 +90,8 @@
    "d_truoc": [
     2.13,
     2.16
-   ]
+   ],
+   "can_lien": 0
   },
   "s34b": {
    "loai": "canh",
@@ -97,7 +103,8 @@
    "d_truoc": [
     4.54,
     4.53
-   ]
+   ],
+   "can_lien": 0
   },
   "s35": {
    "loai": "thoai",
@@ -109,7 +116,8 @@
    "d_truoc": [
     4.53,
     2.42
-   ]
+   ],
+   "can_lien": 0
   }
  },
  "chuyen": {
@@ -124,6 +132,7 @@
   "tu": 15.37,
   "dai": 5
  },
+ "moc_ung": [],
  "the_td": null,
  "nen_td": {
   "shot": "s30",

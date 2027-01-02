@@ -165,6 +165,17 @@ export function dungPhim(S, LINES, DAI, defs, ctx = {}) {
     if (m.giu || m.ly_do || m._dung === 've' || (p.den && !m._dung && !m._tu)) continue;
     if (giongCu(m, p, S)) { const thay = chonMoc(loai, (m.t ?? 0) + 0.05, { defs, LINES, truoc: p, sau: res[i + 1], lan: lan++, S, ben }); if (thay) res[i] = { ...thay, t: m.t, tay: 0.12, _dung: (m._dung || 'tu') + '+doi-co' }; }
   }
+  // (3c) K14 — CHUỖI CẬN dài (review T54 3:00–5:10: toàn cận/ đặc tả VL ngồi thiền qua nhiều shot): cộng dồn thời lượng cú cận/ đặc tả liền nhau (kể cả shot trước, ctx.can_lien);
+  //      quá 14 s mà cú đang xét đủ dài → chèn giữa cú một cú GIÃN luân phiên: toàn thân/ góc cao (thấy không gian), đặc tả tay (ấn/ hạt), đan điền — hết chuỗi mặt cùng cỡ
+  res.sort((x, y) => (x.t ?? 0) - (y.t ?? 0));
+  { let r = ctx.can_lien || 0, k = 0; const hep = HEP.test(S.boicanh || '');
+    for (let i = 0; i < res.length; i++) { const m = res[i], a = m.t ?? 0, b = res[i + 1]?.t ?? DAI, d = b - a; const co = m._co ?? coCat(m, S);
+      if ((co !== 'can' && co !== 'dac-ta') || m._dung === 'gian') { r = 0; continue; }
+      if (r + d > 14 && d >= 2.6 && !m.giu && !m.ly_do) { const nv = nvCua(m) && C.includes(nvCua(m)) ? nvCua(m) : C[0];
+        const gian = [hep ? { kieu: 'toan-than', nv, ong: 24, xa: 2.2, goc: 35 } : { kieu: 'goc-cao', nv, ong: 35 }, { kieu: 'dac-ta', nv, bo: 'tayP', ong: 60, xa: 0.6, goc: 30, co: 'dac-ta' },
+          hep ? { kieu: 'toan-than', nv, ong: 24, xa: 2.0, goc: -40 } : { kieu: 'toan-than', nv, ong: 28, goc: -40 }, { kieu: 'dac-ta', nv, bo: 'hong', ong: 60, xa: 0.7, goc: 20, co: 'dac-ta' }];
+        const tc = +(a + Math.min(d * 0.55, 2.6)).toFixed(2); res.splice(i + 1, 0, { ...gian[k++ % gian.length], t: tc, tay: 0.1, _dung: 'gian' }); r = 0; i++; continue; }
+      r += d; } }
   // (4) PHÁ ĐỀU (lỗi chính của tập 44–50: 60% số cú nằm trong 3–5 s, "3 cú liền cùng độ dài" ×30–40/tập):
   //   khi cú đang xét dài gần bằng 2 cú trước (±0,6 s, tính cả cú cuối shot trước từ ctx.d_truoc):
   //   cảnh lắng → GỘP với cú sau thành một nhịp giữ dài (thở, 5–7,5 s); còn lại → TÁCH thành dài + ngắn (chèn phản ứng/ chi tiết 1,1–1,6 s, thường là L-cut sang người nghe).
@@ -178,9 +189,9 @@ export function dungPhim(S, LINES, DAI, defs, ctx = {}) {
         const n = res[i + 1]; const c = (res[i + 2]?.t ?? DAI) - (n?.t ?? DAI);
         const dauCau = n && (LINES || []).some(l => l.text && Math.abs(l.at - (n.t ?? 0)) < 0.35 && l.nv !== res[i].nv); // cú sau mở câu của người khác: đừng gộp
         const gop = lang || (!cang && doi++ % 2 === 1); // thoại thường: xen kẽ gộp (giữ dài) và tách (dài + ngắn) → nhịp có biên độ, TB không đổi
-        if (gop && n && !n.giu && !n.den && !dauCau && d + c <= (lang ? 7.5 : 6.5) && !giongCu(res[i], res[i + 2], S)) { res.splice(i + 1, 1); continue; } // gộp → xét lại cú dài mới; không gộp nếu thành cắt nhảy với cú sau nữa (T52 s40)
+        if (gop && n && !n.giu && !n.den && n._dung !== 'gian' && !dauCau && d + c <= (lang ? 7.5 : 6.5) && !giongCu(res[i], res[i + 2], S)) { res.splice(i + 1, 1); continue; } // gộp → xét lại cú dài mới; không gộp nếu thành cắt nhảy với cú sau nữa (T52 s40)
         // cảnh lắng mà cú sau là người kia mở câu: giữ cả hai trong một cú hai người (two-shot) thay vì cắt qua lại
-        if (lang && dauCau && n && !n.giu && !n.den && C.length >= 2 && d + c <= 7.5 && !['toan', 'rong'].includes(coCat(res[i], S))) {
+        if (lang && dauCau && n && !n.giu && !n.den && n._dung !== 'gian' && C.length >= 2 && d + c <= 7.5 && !['toan', 'rong'].includes(coCat(res[i], S))) {
           const x = res[i].nv && C.includes(res[i].nv) ? res[i].nv : C[0]; const doiNV = C.find(id => id !== x);
           res[i] = { t: res[i].t ?? 0, kieu: 'hai-nguoi', nv: doiNV, doi: x, ben, tay: 0.1, _dung: 'giu-hai-nguoi' }; res.splice(i + 1, 1); hist.push(d + c); i++; continue; }
         if (deu && d >= 2.6) { const ngan = Math.min(1.6, Math.max(1.1, d * 0.38)); let tc = b - ngan;
@@ -193,7 +204,7 @@ export function dungPhim(S, LINES, DAI, defs, ctx = {}) {
     } }
   // (4b) nhịp thở cuối cảnh: shot cuối một cảnh (trước chuyển cảnh) giữ cú cuối ≥ 3,5 s — dư âm trước khi sang cảnh khác
   if (ctx.cuoi_canh && res.length >= 2 && !/cang/.test(loai)) { const k = res.length - 1; const dk = DAI - (res[k].t ?? 0);
-    if (dk < 3.5 && !res[k].giu && DAI - (res[k - 1].t ?? 0) <= 7.5 && (res[k]._dung || !(LINES || []).some(l => l.text && Math.abs(l.at - (res[k].t ?? 0)) < 0.35))) res.splice(k, 1); }
+    if (dk < 3.5 && !res[k].giu && res[k]._dung !== 'gian' && DAI - (res[k - 1].t ?? 0) <= 7.5 && (res[k]._dung || !(LINES || []).some(l => l.text && Math.abs(l.at - (res[k].t ?? 0)) < 0.35))) res.splice(k, 1); }
   // (5) J-cut cho cú tự chia thoại (phuMay/ phuThoai cắt đúng lúc câu bắt đầu → đều như máy): cú thứ 2, 4… vào người nói trễ 0,45 s (tiếng đi trước hình)
   let j = 0; for (let i = 1; i < res.length; i++) { const m = res[i]; if (!m._tu || m._dung) continue; const l = (LINES || []).find(x => x.text && Math.abs(x.at - 0.12 - (m.t ?? 0)) < 0.05 && x.nv === m.nv);
     if (l && j++ % 2 === 1) { const nt = (m.t ?? 0) + 0.55, nx = res[i + 1]?.t ?? DAI; if (nx - nt > mn && nt - (res[i - 1].t ?? 0) > mn) { m.t = +nt.toFixed(2); m._dung = 'J-cut'; } } }
@@ -249,6 +260,9 @@ export function kiemNhip(cuts, shots, tong) {
   // hội thoại dài toàn cận
   let run = []; const xet = () => { const d = run.reduce((a, c) => a + c.dur, 0); if (d > 30 && run.every(c => c.co === 'can' || c.co === 'dac-ta')) add('toan-can', run[0], `${Math.round(d)} s hội thoại chỉ có cận`); run = []; };
   for (const c of cuts) { if (c.thoai) run.push(c); else xet(); } xet();
+  // K14 — chuỗi cận/ đặc tả liền nhau > 20 s (toàn mặt cùng cỡ, không thấy không gian)
+  { let run = []; const xetCan = () => { const d = run.reduce((x, c) => x + c.dur, 0); if (d > 20) add('can-lien', run[0], ` s liền toàn cận/ đặc tả (${run.length} cú, ${run[0].shot}–${run[run.length - 1].shot}) → K14: xen toàn thân/ góc cao/ chi tiết tay`); run = []; };
+    for (const c of cuts) { if (/^(can|dac-ta)$/.test(c.co) && c.tu !== 'gian' && c.loai !== 'danh') run.push(c); else xetCan(); } xetCan(); }
   // K13 — đoạn DẪN TRUYỆN dài (lời dẫn "dan" suốt > 60 s): người mới dễ lạc nếu hình cùng một kiểu/ tối (review T53: khoảng không đen 0:20–2:10, 7:30–10:30)
   { let a = -1; const xetDan = (i0, i1) => { const ss = shots.slice(i0, i1); const d = ss.reduce((x, s) => x + s.DAI, 0); if (d <= 60) return;
       const kieu = {}; for (const s of ss) { const k = s.S.boicanh + '/' + s.S.gio; kieu[k] = (kieu[k] || 0) + s.DAI; } const [kMax, dMax] = Object.entries(kieu).sort((x, y) => y[1] - x[1])[0];
@@ -289,14 +303,15 @@ export function keHoachTap(shots, cuts, tong) {
     if (laDan(p) && laDan(s) && s.DAI >= 3 && p.DAI >= 3) chuyen[s.ma] = { kieu: 'mo-cheo', dai: 0.7, ly_do: 'minh hoạ lời dẫn (K13)' }; // đoạn dẫn truyện: hoà hình như tranh kể chuyện, không cắt cứng
   });
   // móc câu: đoạn 4–6 s căng nhất ở 25–85% tập (đòn đánh/ câu hỏi/ câu thét), chiếu trước tiêu đề
-  let tot = null, toiNhat = null; for (const s of shots) { if (s.t0 < tong * 0.25 || s.t0 > tong * 0.85) continue;
+  const ds = []; let toiNhat = null; for (const s of shots) { if (s.t0 < tong * 0.25 || s.t0 > tong * 0.85) continue;
     const L = (s.LINES || []).filter(l => l.text); let d = (s.loai === 'danh' ? 3 : /cang/.test(s.loai) ? 2 : 0) + L.filter(l => /[!?]/.test(l.text)).length + ((s.S.hk?.va || []).length ? 1 : 0) + (s.S.hk?.loe ? 0.5 : 0);
     // móc câu là 5 s đầu tiên khán giả thấy: phải SÁNG và có người (review T52 v2: mở tập khung gần đen, K6) — cảnh đêm/ hang/ lọc tối bị trừ, không người thì bỏ
     const toi = /dem|toi|chang-vang/.test(s.S.gio || '') || /^hang|hang-/.test(s.S.boicanh || '') || /brightness\(0(\.[0-7]\d*)?\)/.test(s.S.hk?.loc || '') || /may-xam|hang|dem/.test(JSON.stringify(s.S.dienanh || '')) || (s.S.hu || []).filter(h => /khoi|bui-no|suong/.test(h.loai)).length >= 4; // khói/ bụi dày cũng làm khung đục tối (T52 s62)
     if (s.S.khong_moc) continue; /* shot tự xin không làm móc câu */ if (!Object.values(s.S.nv || {}).some(x => !x.nen) || s.S.hk?.fade_vao || s.S.hk?.fade_ra) continue; if (/sepia|grayscale/.test(s.S.hk?.loc || '')) d -= 1.5; // hồi tưởng không làm móc câu nếu có cảnh hiện tại
     if (toi) d -= 5; else if (/sang|trua|chieu/.test(s.S.gio || '')) d += 0.5;
-    if (d > 0 && (!tot || d > tot.d)) tot = { d, s }; if (toi && d + 5 > 1 && (!toiNhat || d > toiNhat.d)) toiNhat = { d, s }; }
-  if (!tot) tot = toiNhat; // cả tập toàn cảnh tối (hang): vẫn có móc câu, lấy cảnh căng nhất
-  const moc = tot ? { shot: tot.s.ma, tu: +(tot.s.t0 + Math.max(0, Math.min(tot.s.DAI - 5, 0.2))).toFixed(2), dai: +Math.min(5, Math.max(3, tot.s.DAI)).toFixed(2) } : null;
-  return { chuyen, moc, the_td: td, nen_td: nTD ? { shot: nTD.ma, t: +(nTD.DAI * 0.5).toFixed(2) } : null, nen_ts: nTS ? { shot: nTS.ma, t: +(nTS.DAI * 0.5).toFixed(2) } : null };
+    if (d > 0) ds.push({ d, s }); if (toi && d + 5 > 1 && (!toiNhat || d > toiNhat.d)) toiNhat = { d, s }; }
+  ds.sort((x, y) => y.d - x.d); if (!ds.length && toiNhat) ds.push(toiNhat); // cả tập toàn cảnh tối (hang): vẫn có móc câu, lấy cảnh căng nhất
+  const mocCua = x => ({ shot: x.s.ma, tu: +(x.s.t0 + Math.max(0, Math.min(x.s.DAI - 5, 0.2))).toFixed(2), dai: +Math.min(5, Math.max(3, x.s.DAI)).toFixed(2) });
+  const moc = ds[0] ? mocCua(ds[0]) : null, moc_ung = ds.slice(1, 4).map(mocCua); // ghep_dung đo độ sáng thật của móc câu; tối (K6 tái phát ở T54) thì thử ứng viên kế
+  return { chuyen, moc, moc_ung, the_td: td, nen_td: nTD ? { shot: nTD.ma, t: +(nTD.DAI * 0.5).toFixed(2) } : null, nen_ts: nTS ? { shot: nTS.ma, t: +(nTS.DAI * 0.5).toFixed(2) } : null };
 }

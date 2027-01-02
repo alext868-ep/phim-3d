@@ -111,4 +111,10 @@ Tệp T52 review chấm được render lúc 13:07Z, **trước** khi dựng v2 
   - Dựng tự thêm mờ chéo giữa các shot minh hoạ: T53 2 chỗ, T55 3 chỗ; nhiều shot T53 đã có mờ sẵn.
   - Phần hình (thay khoảng không đen bằng tranh cuộn/ cảnh sáng/ cận VL) là việc viết shot của phim-3d.
 
+## Lượt 11 (03/01/2027) — review T54 (KINH-NGHIEM-TAP-54)
+- **Mặt 10 = 3** (5,0 s/shot trên video). TB 15 mặt 3,13, tăng so với T53.
+- **K6 tái phát** (0:00 gần đen). Nay phần ghép đo độ sáng thật của móc câu và thử ứng viên kế. Đã thử trên đoạn giả: ứng viên đen YAVG 20 bị bỏ, lấy ứng viên sáng.
+- **K14** (3:00–5:10 toàn cận VL ngồi thiền). Thêm bước phá chuỗi cận: T54 s40 và s44 nay có cú toàn thân chen vào. Thêm bảng kiểm `can-lien`.
+- Theo tệp shot: T53 9 · T54 6 · T55 7.
+
 Lưu ý khi chấm: phim-review đếm T51 được 87 cắt trong 10'33" bằng máy dò cảnh trên video, còn số mốc máy trong shot là 163. Chênh nhau có thể vì máy dò không bắt được các cú OTS/ cận cùng tông màu. Vì vậy chấm mặt 10 phải xem cả video lẫn số đo của `dungphim.mjs`.
