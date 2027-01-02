@@ -30,6 +30,40 @@ SFX = {
 NEN = {'suoi': lambda d: 0.6 * A.vut(d, 1, 1500, 6000)[:int(d * A.SR)] if d > 0.2 else np.zeros(int(d * A.SR)), 'gio': lambda d: A.gio(d, 1), 'chim': lambda d: A.chim(d, 1), 'de': lambda d: A.de(d, 1), 'dam-dong': lambda d: A.dam_dong(d, 1), 'lua': lambda d: np.concatenate([A.tach(1) * (i % 7 == 0) for i in range(int(d * 12.5))])[:int(d * SR)] if d > 0.2 else np.zeros(int(d * SR))}
 
 
+# N6(a) backlog v04: hồ sơ giọng theo nhóm — edge-tts tiếng Việt chỉ có 2 giọng, nên tô thêm chất giọng lúc trộn (không cần tạo lại mp3)
+NHOM_GIONG = {
+    'gia': {'gia', 'ton', 'alg', 'tdn', 'pnt', 'bc', 'lln', 'dga', 'dhn'},      # lão nhân: run nhẹ, tối, hơi khàn
+    'phan': {'tam', 'tsh', 'vt', 'bd', 'bd2', 'bd3', 'bt', 'lt', 'dhn'},         # phản diện: dày trầm, vang lạnh
+    'quai': {'tm', 'qn', 'qt', 'tk', 'na', 'bdvl'},                             # quái/ thi khôi/ quan tài: đục, méo nhẹ, vang hang
+    'nu_gia': {'lpn'},                                                          # nữ lớn tuổi: run nhẹ, tối
+    'thieu': {'vl', 'vh', 'tsd', 'tl'},                                         # thiếu niên: sáng, gọn
+}
+def _loc_thap(x, fc):  # lọc thông thấp một cực
+    a = np.exp(-2 * np.pi * fc / SR)
+    try:
+        from scipy.signal import lfilter; return lfilter([1 - a], [1, -a], x)
+    except ImportError: pass
+    y = np.empty_like(x); z = 0.0
+    for i in range(0, len(x), 4096):  # theo khối cho nhanh (đủ cho giọng)
+        seg = x[i:i + 4096]; out = np.empty_like(seg)
+        for j, v in enumerate(seg): z = (1 - a) * v + a * z; out[j] = z
+        y[i:i + 4096] = out
+    return y
+def chat_giong(x, vai):
+    if len(x) < 10: return x
+    t = np.arange(len(x)) / SR; g = [k for k, v in NHOM_GIONG.items() if vai in v]
+    if 'gia' in g or 'nu_gia' in g:
+        x = x * (1 + 0.1 * np.sin(2 * np.pi * 5.5 * t)); lp = _loc_thap(x, 3200); x = lp * 0.8 + x * 0.2
+        rng = np.random.default_rng(len(x)); env = np.abs(_loc_thap(np.abs(x), 30)); x = x + rng.normal(0, 1, len(x)) * env * 0.05
+    if 'phan' in g:
+        lp = _loc_thap(x, 260); x = x + lp * 0.6; x = vang(x, 0.09, 0.22, 3)
+    if 'quai' in g:
+        lp = _loc_thap(x, 900); x = np.tanh((x * 0.5 + lp * 0.9) * 1.8) / 1.4; x = vang(x, 0.16, 0.35, 4)
+    if 'thieu' in g:
+        lp = _loc_thap(x, 500); x = x + (x - lp) * 0.25
+    return x
+
+
 def main(tap):
     sd = os.path.join(HERE, 'shot', tap)
     T = json.load(open(os.path.join(sd, 'tap.json'), encoding='utf8')); G = json.load(open(os.path.join(sd, 'giong.json'), encoding='utf8'))
@@ -40,6 +74,7 @@ def main(tap):
         S = json.load(open(os.path.join(sd, ma + '.json'), encoding='utf8')); am = S.get('am', {})
         for l in G[ma]['thoai']:
             x = doc(os.path.join(HERE, l['file'])); x = x[int(l.get('cat', 0) * SR * 0.9):]
+            x = chat_giong(x, l['vai'])
             if l.get('nghi'): x = vang(x * 0.85, 0.12, 0.3, 3)
             if l['vai'] == 'dan': x = vang(x, 0.07, 0.18, 2)
             sl = next((q for q in S.get('thoai', []) if q.get('text') == l['text']), {})
