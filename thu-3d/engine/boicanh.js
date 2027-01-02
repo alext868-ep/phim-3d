@@ -181,8 +181,9 @@ export function denDau(k, parent, pos) { // đèn dầu: đế + bấc + lửa +
 export function khoi(k, pos, o = {}) { // cột khói bếp/ khói tẩu
   const P = V3(pos); const n = o.n || 40, cao = o.cao || 3, mau = o.mau || [0.85, 0.82, 0.8], co = o.co || 0.35, toc = o.toc || 0.35;
   k.capNhat.push(t => {
+    const tu = o.tu || 0, d = t - tu; if (d < 0) return; // o.tu: lúc bắt đầu bốc khói; o.den: lúc thôi toả (khói cũ tan dần)
     for (let i = 0; i < n; i++) {
-      const ph = ((t * toc + i / n) % 1); const y = ph * cao; const dx = Math.sin(ph * 5 + i) * 0.15 * (1 + ph * 2) + (o.gio || 0.6) * ph * ph * cao * 0.5;
+      const ph = ((t * toc + i / n) % 1), sinh = t - ph / toc; if ((tu > 0 && sinh < tu) || (o.den != null && sinh > o.den)) continue; const y = ph * cao; const dx = Math.sin(ph * 5 + i) * 0.15 * (1 + ph * 2) + (o.gio || 0.6) * ph * ph * cao * 0.5;
       k.DUST.emit(P.clone().add(V(dx, y, Math.cos(ph * 4 + i) * 0.1 * ph)), co * (0.4 + ph * 1.6), mau, (o.a || 0.35) * Math.sin(Math.PI * ph) * (1 - ph * 0.5));
     }
   });

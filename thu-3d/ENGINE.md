@@ -136,3 +136,4 @@ Sinh lại: `python shot/mau-chuan/_viet.py && python giong.py mau-chuan`; Mac: 
 - `rong-tim` nay là rồng có hình khối (thân vảy, đầu sừng, chân vuốt); `nui-den` `lua:t` có dung nham + lửa bọc + hắt đỏ.
 - `vat-bay` thêm `den` (giờ biến mất); `vet-sang` thiếu `den` mặc định tu+1,6.
 - Sân `tam_hop`: trống trong x −8…8, z 0,6…3,0 — dãy nhà đông choán x 4,5…7,5, z −3,4…0,6: đừng đặt người/máy vào đó. `duong-nui`: mặt đường ở |z|<1,4, đi chéo ra ngoài sẽ lún.
+- `khoi` nhận `tu`/`den` (giờ bắt đầu/thôi bốc) — trước đây khói luôn có từ đầu shot.
