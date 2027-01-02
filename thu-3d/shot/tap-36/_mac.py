@@ -79,3 +79,19 @@ def mac(S):
     hd('s46', 'hz', ngoi(PH, HH, **CAMK_H), ngoi(PH, HH, 0.8, handR=[-0.12, 0.8, 0.26], fingR='cam', head=[-0.08, 0, 0])); hd('s48', 'vl', ngoi(PV, HV, handR=[-0.12, 0.72, 0.24], fingR='cam'))
     may('s41', (0, [3.0, 1.35, 1.9], [0.1, 0.95, 0.65], 40), (4, [2.7, 1.3, 0.4], [0.1, 0.95, 0.65], 40)); may('s50', (0, [2.6, 1.25, 0.2], [0.1, 0.98, 0.65], 42), (6, [3.6, 1.6, 0.9], [0.0, 1.05, 0.65], 42))
     import luot_may; luot_may.luot(S)
+    # người đứng trùng thùng xe → bị nâng lên mặt xe, trông lơ lửng
+    CHO = {(-2.4, 12.9): [-0.9, 12.5], (-3.6, 12.3): [-3.4, 11.3]}
+    for m in ('s08', 's14', 's18', 's20'):
+        for d in s[m]['nv'].values():
+            for h in d['hd']:
+                if len(h.get('vi', [])) == 2 and tuple(h['vi']) in CHO: h['vi'] = list(CHO[tuple(h['vi'])])
+                if 'duong' in h and (h['duong'][0][1], h['duong'][0][3]) in CHO: q = h['duong'][0]; c = CHO[(q[1], q[3])]; h['duong'][0] = [q[0], c[0], q[2], c[1]]
+    for m in ('s20', 's25', 's27'): s[m]['bc'] = dict(s[m]['bc'], bo_xe=[6, 7])
+    s['s34b']['hk']['loc'] = 'brightness(1.1) saturate(0.5)'; s['s42b']['hk']['loc'] = 'brightness(1.2) saturate(0.45)'
+    DAP = {'t1': [-5.2, 5.1], 't2': [-5.7, 5.9]}  # đáp xa ống kính, không che Vương Lâm
+    for m in ('s20', 's25', 's27'):
+        for k, c in DAP.items():
+            for h in s[m]['nv'][k]['hd']:
+                if h.get('vi') and h['vi'][1] < 6: h['vi'] = list(c)
+                if 'duong' in h:
+                    for q in h['duong'][1:]: q[1], q[3] = c

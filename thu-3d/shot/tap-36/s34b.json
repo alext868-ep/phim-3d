@@ -83,7 +83,7 @@
  "hk": {
   "fade_vao": 0.25,
   "fade_ra": 0.25,
-  "loc": "brightness(0.7) saturate(0.4)"
+  "loc": "brightness(1.1) saturate(0.5)"
  },
  "ma": "s34b"
 }

@@ -322,3 +322,9 @@ s04a: máy mốc 0 bị vật chắn → tiến qua  (cha, t=0.0)
 s04d: me chìm 0.24m → bù
 s04d: tay cha che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
 s06: máy mốc 0 bị vật chắn → tiến qua  (ct, t=1.2)
+s13f: vl lọt vào đồ vật → đẩy ra 0.10m
+s14: máy mốc 0 bị vật chắn → tiến qua  (k2, t=3.7)
+s16a: khung trống (không thấy nhân vật nào) t=0.0
+s16a: khung trống (không thấy nhân vật nào) t=0.5
+s19a: khung trống (không thấy nhân vật nào) t=0.0
+s19a: khung trống (không thấy nhân vật nào) t=0.5
