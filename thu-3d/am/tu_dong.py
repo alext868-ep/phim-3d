@@ -229,3 +229,22 @@ def cam_chu(S, thoai_giong):
         if n: diem[k] = n
     if not diem: return None, 0
     k = max(diem, key=lambda k: (diem[k], -[x for x, _ in _TU].index(k))); return k, diem[k]
+
+
+def gon(ev, toi_da=2, cach=0.4):
+    """gọn sự kiện tự động trong MỘT shot: cùng tên thì ≤ toi_da lần, cách nhau ≥ cach giây (giữ cái to nhất trước);
+    vó ngựa/ bước chân nhiều người: một vòng dài nhất (to hơn chút). Cú va thật (va-dap/ keng-va/ no-lon) giữ nguyên."""
+    ra = []; nhom = {}
+    for e in ev: nhom.setdefault(e[1], []).append(e)
+    for ten, L in nhom.items():
+        if ten == 'vo-ngua':
+            dai = max(L, key=lambda e: e[3].get('d', 0)); ra.append((dai[0], ten, min(0.45, dai[2] * (1 + 0.15 * (len(L) - 1))), dai[3], dai[4])); continue
+        if ten in ('buoc-chuoi', 'vai') and len(L) > 3: L = sorted(L, key=lambda e: -e[2])[:3]  # bước chân/ vải của ≤ 3 người
+        elif ten not in ('buoc-chuoi', 'va-dap', 'keng-va', 'no-lon'):  # cú va thật của cảnh đánh (va_shot) giữ nguyên
+            chon = []
+            for e in sorted(L, key=lambda e: -e[2]):
+                if len(chon) >= toi_da: break
+                if all(abs(e[0] - c[0]) >= cach for c in chon): chon.append(e)
+            L = chon
+        ra += L
+    return sorted(ra, key=lambda e: e[0])

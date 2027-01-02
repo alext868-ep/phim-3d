@@ -114,6 +114,7 @@ def main(tap, ra=None):
             mix(gui, x * uot, at - off)
         # --- foley / fx tự động + khai báo tay ---
         S['_dai'] = d; ev = TD.su_kien(S, chan); phap = TD.la_phap(S)
+        ev = TD.gon(ev)  # 03/01: hiệu ứng lặp (8 vệt sáng/ shot, nhiều người cưỡi ngựa) → mỗi tiếng ≤ 2 lần/ shot, cách ≥ 0,4 s; vó ngựa 1 vòng
         for s in am.get('sfx', []):
             ev.append((s[1], s[0], s[2] if len(s) > 2 else 0.5, {'d': s[3]} if len(s) > 3 else {}, None))
         for k, (t, ten, to, ts, nv) in enumerate(ev):
@@ -222,7 +223,7 @@ def main(tap, ra=None):
     kn = ep(NL, NR, dn, -18, -14); km = ep(ML, MR, dm, -12, -6); kx = ep(XLb, XR, dx, -12, +2); kw = min(1.0, vt * 10 ** (-20 / 20) / r_((WL + WR) / 2, sp))
     NL, NR, ML, MR, XLb, XR, WL, WR = NL * kn, NR * kn, ML * km, MR * km, XLb * kx, XR * kx, WL * kw, WR * kw
     KIEM = {'thoai_db': 20 * np.log10(vt), 'nen_duoi_thoai': 20 * np.log10(vt / r_((NL + NR) / 2 * dn, sp)), 'nhac_duoi_thoai': 20 * np.log10(vt / r_((ML + MR) / 2 * dm, sp)),
-            'tieng_dong_duoi_thoai': 20 * np.log10(vt / r_((XLb + XR) / 2 * dx, sp)), 'vang_duoi_thoai': 20 * np.log10(vt / r_((WL + WR) / 2, sp)), 'he_so': [kn, km, kx, kw]}
+            'tieng_dong_duoi_thoai': min(60.0, 20 * np.log10(vt / r_((XLb + XR) / 2 * dx, sp))), 'vang_duoi_thoai': 20 * np.log10(vt / r_((WL + WR) / 2, sp)), 'he_so': [kn, km, kx, kw]}
     L = VL + XLb * dx + WL + NL * dn + ML * dm; R = VR + XR * dx + WR + NR * dn + MR * dm
     L = XL.eq(L, [('hp', 30)]); R = XL.eq(R, [('hp', 30)])
     if os.environ.get('AM_DO'):  # đo từng lớp (RMS dBFS trước chuẩn hoá) để cân mix
