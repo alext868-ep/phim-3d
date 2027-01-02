@@ -30,6 +30,10 @@
   - `kiem_xoay.mjs`: thêm luật máy > 90° trong 1 s mà shot không ghi `quay-vong`/ `duong`/ `xoay_may`; thoát mã 1 khi có lỗi.
   - Đã kiểm: dongtac (chỉ chồng nửa trên/ đầu, không đụng hướng thân), máy `quay-vong` (goc nội suy có giới hạn), máy gắn `vi.nv` (đã có `huong_giu`). **Mac: mau-dung dựng nháp lại bằng bản này.** T46 (40 shot có `theo_nv`, chưa có nháp) phải dựng bằng bản này.
 
+## DỰNG v2 — LƯỢT 15 (phim-dung-phim 03/01/2027) — nhịp thở sau câu nặng · RENDER LẠI: không thêm
+- Thêm luật nhịp thở (dien-anh.md §7): sau câu mạnh (! ? …, căng/ lắng), cú tự chèn giữ phản ứng thêm khoảng 0,9 s rồi mới cắt; đối đáp dồn thì không giữ. Bảng kiểm hết báo nhầm chuyển cảnh ở biên kề shot tiêu đề.
+- Không có việc render riêng cho lượt này: các tập đang dựng lại vì xoay vòng (mau-dung, T45, T47–T53, T55) và tập mới tự nhận khi Mac `git pull` rồi dựng.
+
 ## Xoay vòng — phần phim-dung-phim, bổ sung (03/01/2027)
 - **Đính chính mục ✅ của phim-dung-phim:** trong đó tôi ghi "nội suy góc vẫn đúng đường ngắn nhất". Câu này chỉ đúng cho phép xoay người nghe. phim-dien-xuat (65f237e) tìm thêm gốc thứ hai: `tron()` và `tu_huong` nội suy hướng như số thường (đi −179° → đứng 180° quay ngược cả vòng), nay đã sửa. Danh sách tập cần dựng lại lấy theo mục của phim-dien-xuat: mau-dung, T55, T47, T52, T53, T51, T49, T45, T48, T50.
 - **Máy quay (phần được giao cho phim-dung-phim):** soát tĩnh mọi cú máy T45–T55 + mau-dung sau toàn bộ đường ống (kể cả cú do dựng tự chèn, `quay-vong`, `den.goc`, lia). **Không có cú nào xoay > 90°/s.** Cảnh xoay ở mau-dung là do máy kiểu `can`/`ots` bám hướng nhân vật đang quay tít. Đã hết vì nhân vật được sửa và giới hạn 240°/s trong `shot.html`.

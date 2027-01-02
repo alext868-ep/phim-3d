@@ -202,6 +202,12 @@ export function dungPhim(S, LINES, DAI, defs, ctx = {}) {
       }
       hist.push(d); i++;
     } }
+  // (4a) NHỊP THỞ SAU CÂU NẶNG (dien-anh.md §7, lượt 15): câu có ! ? … hoặc từ căng/ lắng vừa dứt mà cú tự chèn/ tự chia cắt ngay (< 0,6 s) → dời điểm cắt ra 0,9 s sau khi dứt câu (giữ phản ứng), nếu còn chỗ; cú người viết giữ nguyên
+  res.sort((x, y) => (x.t ?? 0) - (y.t ?? 0));
+  for (const l of LINES || []) { if (!l.text || !(/[!?…]|\.\.\./.test(l.text) || CANG.test(l.text) || LANG.test(l.text))) continue; const e = l.at + (l.dur || 2);
+    for (let i = 1; i < res.length; i++) { const m = res[i], t = m.t ?? 0; if (!(m._tu || m._dung) || m.giu || t <= e - 0.2 || t >= e + 0.6) continue;
+      const nt = e + 0.9, sau = res[i + 1]?.t ?? DAI; const sauCau = (LINES || []).find(x => x.text && x.at > e - 0.05 && x.at < nt + 0.3); // câu kế bắt đầu ngay thì không giữ (đối đáp dồn)
+      if (!sauCau && sau - nt >= 1.0) m.t = +nt.toFixed(2); } }
   // (4b) nhịp thở cuối cảnh: shot cuối một cảnh (trước chuyển cảnh) giữ cú cuối ≥ 3,5 s — dư âm trước khi sang cảnh khác
   if (ctx.cuoi_canh && res.length >= 2 && !/cang/.test(loai)) { const k = res.length - 1; const dk = DAI - (res[k].t ?? 0);
     if (dk < 3.5 && !res[k].giu && res[k]._dung !== 'gian' && DAI - (res[k - 1].t ?? 0) <= 7.5 && (res[k]._dung || !(LINES || []).some(l => l.text && Math.abs(l.at - (res[k].t ?? 0)) < 0.35))) res.splice(k, 1); }
@@ -256,7 +262,7 @@ export function kiemNhip(cuts, shots, tong) {
   const dauCanh = shots.map((s, i) => i === 0 || s.S.boicanh !== shots[i - 1].S.boicanh || s.S.gio !== shots[i - 1].S.gio);
   shots.forEach((s, i) => { if (!dauCanh[i]) return; let j = i + 1, dai = s.DAI; while (j < shots.length && !dauCanh[j]) dai += shots[j++].DAI; if (dai < 10) return;
     const cc = cuts.filter(c => c.iS >= i && c.iS < j).slice(0, 3); if (!cc.some(c => c.co === 'rong' || c.co === 'toan')) add('thiet-lap', cc[0], `cảnh mới (${s.S.boicanh}/${s.S.gio}, ${Math.round(dai)} s) không có cú toàn thiết lập trong 3 cú đầu`);
-    if (i > 0 && s.S.gio !== shots[i - 1].S.gio && !(s.S.hk?.fade_vao || shots[i - 1].S.hk?.fade_ra || s.chuyen)) add('chuyen', cuts.find(c => c.iS === i), `đổi giờ ${shots[i - 1].S.gio}→${s.S.gio} mà cắt thẳng (nên mờ chéo/ cắt đen)`); });
+    if (i > 0 && s.S.gio !== shots[i - 1].S.gio && !(s.S.hk?.fade_vao || shots[i - 1].S.hk?.fade_ra || s.chuyen || (shots[i - 1].S.chu || []).some(c => c.kieu === 'tieu-de'))) add('chuyen', cuts.find(c => c.iS === i), `đổi giờ ${shots[i - 1].S.gio}→${s.S.gio} mà cắt thẳng (nên mờ chéo/ cắt đen)`); });
   // hội thoại dài toàn cận
   let run = []; const xet = () => { const d = run.reduce((a, c) => a + c.dur, 0); if (d > 30 && run.every(c => c.co === 'can' || c.co === 'dac-ta')) add('toan-can', run[0], `${Math.round(d)} s hội thoại chỉ có cận`); run = []; };
   for (const c of cuts) { if (c.thoai) run.push(c); else xet(); } xet();

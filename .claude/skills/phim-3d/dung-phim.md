@@ -36,6 +36,7 @@ Lỗi chính của phim hiện nay không phải shot dài mà là **ĐỀU**: c
 - **Không gian hẹp** (hang, nội thất, hốc cây, thạch phủ, phòng, kho…; lượt 7). Người viết đặt máy sát 0,4–0,8 m. Cú cận 85 mm mặc định thì lùi khoảng 2,6 m nên đâm vách (T54 hang đá: 16/20 cú chèn bị bỏ). Nay cận dùng 45 mm đứng cách 1 m, đặc tả 60 mm cách 0,6 m, toàn thân cách 2,2 m; không chèn góc cao/ toàn cảnh.
 - **Cú chèn bị chắn/ trống**: engine thử góc ngược, phía trục kia, lùi/ gần lại, hoặc toàn thân 24 mm cho cú thiết lập. Hết cách mới bỏ cú đó và in KIEM.
 - **Thiết lập không gian**: cảnh mới (đổi bối cảnh hoặc giờ) mở bằng toàn cảnh. Nội thất dùng toàn thân 24 mm, không lùi máy ra ngoài tường.
+- **Nhịp thở sau câu nặng** (lượt 15). Câu có ! ? … hoặc từ căng/ lắng vừa dứt mà cú tự chèn cắt ngay (< 0,6 s) thì dời điểm cắt ra 0,9 s sau khi dứt câu, để giữ phản ứng. Không áp khi câu kế đến ngay (đối đáp dồn). Cú người viết giữ nguyên.
 - **Nhịp thở cuối cảnh**: cú cuối cảnh giữ ≥ 3,5 s (dư âm) trước khi chuyển cảnh, trừ cảnh căng.
 - Máy đứng yên là mặc định. Cú có `den` (máy chạy) được dài gấp 1,5.
 
