@@ -247,3 +247,4 @@ s15: a chìm 0.60m → bù; b chìm 0.60m → bù
 s17: p chìm 0.60m → bù
 s16: a chìm 0.60m → bù; a2 chìm 0.60m → bù; b chìm 0.60m → bù; b2 chìm 0.60m → bù; c chìm 0.60m → bù
 s22: n1 chìm 0.60m → bù; n2 chìm 0.60m → bù; n3 chìm 0.60m → bù; n4 chìm 0.60m → bù
+s27: tay b phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=14.1 — dùng ấn/ tay tự nhiên, khuỷu gập
