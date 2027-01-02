@@ -26,6 +26,7 @@ Lỗi chính của phim hiện nay không phải shot dài mà là **ĐỀU**: c
 - **Chỉ chèn cú vào người cỡ thường, đứng trên đất.** Bỏ quần chúng, pho tượng hay người khổng lồ (`co` ≠ 1, có `gan`), người đặt cao trên 2,5 m. Lỗi mẫu lượt 1: cận "pho tượng" có `co: 24` thành cú trống, chỉ thấy vách. Engine còn tự soát lại: cú tự chèn nào có chủ thể ngoài khung hoặc bị vật đặc chắn thì bỏ đi và in `KIEM … dựng — bỏ cú tự chèn`.
 - **Nhịp lại chuỗi cú tự chèn** (lượt 5): phủ thoại tự động (`phuThoai`) cắt đều 3,5 s, cận và trung luân phiên, như máy (T53 s14/ s54/ s72). Chuỗi ≥ 3 cú tự chèn liền nhau được đặt lại theo mẫu độ dài lệch nhau của loại cảnh: thoại 3,8/2,2/4,6/2,8/5,2/1,8; thoại căng 2,2/1,4/3,0/1,8/2,6/1,2; thoại lắng 5,4/2,6/4,4/6,2/3,2. Cứ cú thứ 3 là một cú khác cỡ: toàn thân, đặc tả, theo lưng hoặc góc thấp.
 - **Cảnh không người dẫn truyện** (núi, trời, thành): cú tĩnh > 8 s được tách bằng biến thể của chính cú đó — tele vào giữa khung, rồi trôi máy chậm về điểm nhìn. Không đổi hướng máy nên không chui vào địa hình.
+- **Không gian hẹp** (hang, nội thất, hốc cây, thạch phủ, phòng, kho…; lượt 7). Người viết đặt máy sát 0,4–0,8 m. Cú cận 85 mm mặc định thì lùi khoảng 2,6 m nên đâm vách (T54 hang đá: 16/20 cú chèn bị bỏ). Nay cận dùng 45 mm đứng cách 1 m, đặc tả 60 mm cách 0,6 m, toàn thân cách 2,2 m; không chèn góc cao/ toàn cảnh.
 - **Cú chèn bị chắn/ trống**: engine thử góc ngược, phía trục kia, lùi/ gần lại, hoặc toàn thân 24 mm cho cú thiết lập. Hết cách mới bỏ cú đó và in KIEM.
 - **Thiết lập không gian**: cảnh mới (đổi bối cảnh hoặc giờ) mở bằng toàn cảnh. Nội thất dùng toàn thân 24 mm, không lùi máy ra ngoài tường.
 - **Nhịp thở cuối cảnh**: cú cuối cảnh giữ ≥ 3,5 s (dư âm) trước khi chuyển cảnh, trừ cảnh căng.
@@ -44,7 +45,13 @@ Ghi tay trong shot: `"chuyen": "den"` hoặc `{"kieu": "khop", "dai": 0.6}` (kh�
 
 ## 4. Đường cong cả tập (engine tự gán nhịp cho từng CẢNH; cảnh dài > 100 s được chia thành ĐOẠN 50–70 s để có dồn/ lắng ngay trong cảnh thoại dài)
 mở móc câu (15% đầu: dồn) → kể (thường) → lắng (các cảnh êm nhất, 1/3 dưới) → cao trào (cảnh căng nhất ở 50–92%: dồn) → dư âm (cảnh ngay sau cao trào: lắng) → kết treo.
-- **Móc câu**: 3–5 s căng nhất ở 25–85% tập (đòn, câu hỏi, câu thét) chiếu lên trước, mờ ra → **thẻ tiêu đề** (TIÊN NGHỊCH · Tập N · tên tập, 3,2 s) → "Tập trước" → tập.
+- **Móc câu**: 3–5 s căng nhất ở 25–85% tập (đòn, câu hỏi, câu thét) chiếu lên trước, mờ ra. Lượt 7 (K6 — review T52 v2 chê mở tập khung gần đen): móc câu phải SÁNG và có người. Các cảnh sau bị trừ điểm nặng:
+  - cảnh đêm/ hang;
+  - `brightness` ≤ 0,7;
+  - preset `may-xam`;
+  - khói/ bụi ≥ 4 lớp;
+  - shot có mờ vào/ ra.
+  Hồi tưởng sepia bị trừ nhẹ. Cả tập đều tối thì vẫn lấy cảnh căng nhất. Tiếp theo → **thẻ tiêu đề** (TIÊN NGHỊCH · Tập N · tên tập, 3,2 s) → "Tập trước" → tập.
 - **Thẻ tiêu đề thay đúng chỗ shot tiêu đề cũ** (lượt 6, Mac soát T52 thấy hai thẻ + chớp trắng thừa). Tập có shot tiêu đề trong 90 s đầu (vd s02 đen 2,6 s có chữ `tieu-de`) thì thẻ v2 thế vào đúng khung của shot đó, giữ nguyên thời lượng, âm không lệch. Không đặt chuyển cảnh kề shot này. Tập không có shot tiêu đề thì thẻ chen vào trước thân tập. Thứ tự đầu tập: móc câu → "Tập trước" → thẻ tiêu đề → tập.
 - **Nền thẻ** (lượt 6): khung giữa shot sáng đầu tiên có người, sau shot tiêu đề (`nen_td`). Thẻ "Tập sau" dùng khung giữa shot sáng cuối tập (`nen_ts`). Không lấy khung đầu/ cuối tập vì hay đen do mờ vào/ ra. Phông đậm dự phòng cho Docker: DejaVuSans-Bold (đủ dấu tiếng Việt).
 - **Thẻ chữ** (lượt 3, K10): nền là khung đầu tập (thẻ "Tập sau" thì khung cuối tập) đứng yên, nhoè và tối đi, có viền tối quanh mép. Chữ đậm màu trắng/ vàng nhạt, có viền + bóng, hiện trong 0,35 s rồi tắt trong 0,45 s. Không dùng chữ mảnh trên nền đen.

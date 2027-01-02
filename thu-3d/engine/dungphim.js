@@ -12,6 +12,7 @@ const MUC = { 'thoai': 3.4, 'thoai-cang': 2.3, 'thoai-lang': 4.6, 'thiet-lap': 4
 
 // mẫu độ dài (giây) khi đặt lại chuỗi cú tự chèn — cố ý lệch nhau, có cú ngắn chen, có cú giữ dài
 const MAU_NHIP = { 'thoai': [3.8, 2.2, 4.6, 2.8, 5.2, 1.8], 'thoai-cang': [2.2, 1.4, 3.0, 1.8, 2.6, 1.2], 'thoai-lang': [5.4, 2.6, 4.4, 6.2, 3.2], 'lang': [6.0, 3.4, 5.2], 'canh': [4.6, 2.8, 5.4], 'hanh-dong': [2.6, 1.6, 3.4, 2.0], 'cang': [1.8, 1.1, 2.4, 1.4], 'thiet-lap': [4.2, 3.0] };
+export const HEP = /^hang|hang-|^trong|hoc-|thach-phu|phong|kho|tang-kinh|mat-that|dong-phu|lao/; // bối cảnh hẹp
 const hashMa = s => [...String(s || 'x')].reduce((a, c) => a * 31 + c.charCodeAt(0) >>> 0, 7) % 97;
 // cảnh không người (dẫn truyện trên núi/ trời/ thành): cú tĩnh > 8 s tách bằng biến thể của chính cú đó — tele vào giữa khung, rồi trôi máy chậm về điểm nhìn (không thêm vật, không đổi hướng nên không chui vào địa hình)
 function canhVang(M, DAI, S) {
@@ -92,7 +93,10 @@ function chonMoc(loai, t, ctx) { // chọn cú chèn khác cỡ/ người với 
   const ai = noi || mot; if (ai && cam(defs, ai) && lan % 3 === 1) ung.unshift({ kieu: 'dac-ta', nv: ai, bo: 'tayP', ong: 100, goc: 35, co: 'dac-ta', _ct: 'tay' });
   if (ai && l && /[!?]/.test(l.text) && lan % 2 === 0 && /cang|lang/.test(loai)) ung.unshift({ kieu: 'dac-ta', nv: ai, ong: 135, goc: 20, _ct: 'mat' });
   if (ai && loai === 'lang' && lan % 2 === 1) ung.unshift({ kieu: 'goc-cao', nv: ai }, { kieu: 'toan-canh', nv: ai, goc: 150, xa: 9, cao: 3.2, ong: 28, den: { xa: 10 }, em: 'lin' });
-  return ung.find(m => !giongCu(m, truoc, S) && !giongCu(m, sau, S) && (!truoc || m.kieu + m.nv !== truoc.kieu + nvCua(truoc))) || ung.find(m => !giongCu(m, truoc, S) && !giongCu(m, sau, S)) || null;
+  // không gian hẹp (hang, nội thất, hốc cây…): người viết đặt máy sát 0,4–0,8 m; cận 85 mm mặc định lùi ~2,6 m → đâm vách, bị lớp soát bỏ (T54 hang-da: 16/20 cú). Cận/ đặc tả → ống ngắn, máy gần; toàn thân/ hai người thu khoảng cách
+  if (HEP.test(S.boicanh || '')) for (const m of ung) { if (m.kieu === 'can') Object.assign(m, { ong: 45, xa: 1.0 }); else if (m.kieu === 'dac-ta') Object.assign(m, { ong: 60, xa: 0.6 }); else if (m.kieu === 'toan-than') Object.assign(m, { ong: 24, xa: 2.2 }); else if (m.kieu === 'hai-nguoi') m.xa = 1.1; else if (m.kieu === 'goc-cao' || m.kieu === 'toan-canh') m.kieu = 'x'; }
+  const hop = ung.filter(m => m.kieu !== 'x');
+  return hop.find(m => !giongCu(m, truoc, S) && !giongCu(m, sau, S) && (!truoc || m.kieu + m.nv !== truoc.kieu + nvCua(truoc))) || hop.find(m => !giongCu(m, truoc, S) && !giongCu(m, sau, S)) || null;
 }
 
 // ---------- dựng một shot ----------
@@ -272,9 +276,14 @@ export function keHoachTap(shots, cuts, tong) {
     if (doiNoi) chuyen[s.ma] = { kieu: 'mo-cheo', dai: 0.5, ly_do: 'đổi nơi' };
   });
   // móc câu: đoạn 4–6 s căng nhất ở 25–85% tập (đòn đánh/ câu hỏi/ câu thét), chiếu trước tiêu đề
-  let tot = null; for (const s of shots) { if (s.t0 < tong * 0.25 || s.t0 > tong * 0.85) continue;
-    const L = (s.LINES || []).filter(l => l.text); const d = (s.loai === 'danh' ? 3 : /cang/.test(s.loai) ? 2 : 0) + L.filter(l => /[!?]/.test(l.text)).length + ((s.S.hk?.va || []).length ? 1 : 0) + (s.S.hk?.loe ? 0.5 : 0);
-    if (d > 0 && (!tot || d > tot.d)) tot = { d, s }; }
+  let tot = null, toiNhat = null; for (const s of shots) { if (s.t0 < tong * 0.25 || s.t0 > tong * 0.85) continue;
+    const L = (s.LINES || []).filter(l => l.text); let d = (s.loai === 'danh' ? 3 : /cang/.test(s.loai) ? 2 : 0) + L.filter(l => /[!?]/.test(l.text)).length + ((s.S.hk?.va || []).length ? 1 : 0) + (s.S.hk?.loe ? 0.5 : 0);
+    // móc câu là 5 s đầu tiên khán giả thấy: phải SÁNG và có người (review T52 v2: mở tập khung gần đen, K6) — cảnh đêm/ hang/ lọc tối bị trừ, không người thì bỏ
+    const toi = /dem|toi|chang-vang/.test(s.S.gio || '') || /^hang|hang-/.test(s.S.boicanh || '') || /brightness\(0(\.[0-7]\d*)?\)/.test(s.S.hk?.loc || '') || /may-xam|hang|dem/.test(JSON.stringify(s.S.dienanh || '')) || (s.S.hu || []).filter(h => /khoi|bui-no|suong/.test(h.loai)).length >= 4; // khói/ bụi dày cũng làm khung đục tối (T52 s62)
+    if (!Object.values(s.S.nv || {}).some(x => !x.nen) || s.S.hk?.fade_vao || s.S.hk?.fade_ra) continue; if (/sepia|grayscale/.test(s.S.hk?.loc || '')) d -= 1.5; // hồi tưởng không làm móc câu nếu có cảnh hiện tại
+    if (toi) d -= 5; else if (/sang|trua|chieu/.test(s.S.gio || '')) d += 0.5;
+    if (d > 0 && (!tot || d > tot.d)) tot = { d, s }; if (toi && d + 5 > 1 && (!toiNhat || d > toiNhat.d)) toiNhat = { d, s }; }
+  if (!tot) tot = toiNhat; // cả tập toàn cảnh tối (hang): vẫn có móc câu, lấy cảnh căng nhất
   const moc = tot ? { shot: tot.s.ma, tu: +(tot.s.t0 + Math.max(0, Math.min(tot.s.DAI - 5, 0.2))).toFixed(2), dai: +Math.min(5, Math.max(3, tot.s.DAI)).toFixed(2) } : null;
   return { chuyen, moc, the_td: td, nen_td: nTD ? { shot: nTD.ma, t: +(nTD.DAI * 0.5).toFixed(2) } : null, nen_ts: nTS ? { shot: nTS.ma, t: +(nTS.DAI * 0.5).toFixed(2) } : null };
 }

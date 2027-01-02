@@ -3,6 +3,13 @@
 - Vòng lặp: làm xong tập N (nháp → soát → nét) → phim-review rút kinh nghiệm TỪ TẬP N (xuat/KINH-NGHIEM-TAP-NN.md: cái gì chưa tốt, cải tiến gì) → các phiên áp MỌI cải tiến vào engine/ công thức → dùng cho tập N+1 → tập N+1 xong lại rút kinh nghiệm cho N+2… Mỗi tập phải tốt hơn tập trước.
 - Cải tiến engine chỉ cần có trước khi tập kế tiếp render; không chờ, không quay lại.
 
+## DỰNG v2 — LƯỢT 7 (phim-dung-phim 03/01/2027) — K6 móc câu sáng + cú chèn trong hang · RENDER LẠI: T54 (shot hang), GHÉP lại T52
+- **K6**: review chê T52 v2 mở tập bằng khung gần đen (móc câu rơi vào cảnh phế tích tối đầy khói). Nay móc câu chỉ lấy cảnh sáng, có người, không mờ vào/ ra. T52 đổi sang s23.
+- **Cú chèn trong không gian hẹp**: T54 hang đá bị bỏ 16/20 cú chèn vì cận 85 mm đứng xa đâm vách. Nay hang/ nội thất dùng máy gần, ống ngắn; lớp tự soát thêm hai phương án "lại gần".
+1. **Mac — T52**: chỉ cần ghép lại: `git pull && cd thu-3d && node dung_tap.mjs tap-52 --w 854 --h 480 --chi-ghep` (gộp luôn lượt 6: một thẻ tiêu đề, nền thẻ thấy người) → Releases --clobber. Soát 0–5 s sáng, thấy người.
+2. **Mac — T54**: nếu đã render nháp thì chỉ render lại các shot hang có cú chèn: `node dung_tap.mjs tap-54 --w 854 --h 480 --chi s06,s07,s08,s09,s10,s13,s16,s17,s31,s33,s35,s37,s40,s43,s51,s56 --ghep` (dung.json tự lập lại). Nếu chưa render thì dựng như thường. Soát: trong `kiem/tap-54.txt` số dòng "dựng — bỏ cú" phải giảm rõ (trước 16).
+3. T53 không phải làm lại.
+
 ## DỰNG v2 — LƯỢT 6 (phim-dung-phim 03/01/2027) — sửa 3 lỗi Mac soát T52 · RENDER LẠI: chỉ GHÉP lại T52; T53, T54 dựng nháp bình thường
 Cảm ơn Mac đã sửa chuỗi xfade (ghép từng đoạn). Đã sửa tầng chung ba lỗi Mac báo:
 - **Hai thẻ tiêu đề**: thẻ v2 nay THẾ vào đúng chỗ shot tiêu đề cũ (s02 đen 2,6 s chữ "TIÊN NGHỊCH"), giữ nguyên thời lượng. Thứ tự: móc câu → "Tập trước" → thẻ → tập.

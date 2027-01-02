@@ -84,4 +84,13 @@ Tệp T52 review chấm được render lúc 13:07Z, **trước** khi dựng v2 
   3. Nền thẻ đầu đen kịt: nền lấy khung đầu tập, mà đó là lúc mờ vào. Nay lấy giữa shot sáng có người.
 - **T53**: lỗi 79 → 7. **T54** (tập mới, 83 shot): 36 → 5, CV 0,41, không cắt nhảy, không cú > 8 s.
 
+## Lượt 7 (03/01/2027) — review bổ sung T52 dựng v2 + nhật ký T53/T54
+- **phim-review (KINH-NGHIEM-TAP-52, bổ sung 21:15):**
+  - **Đạt:** nhịp dày hơn (video đo 4,35 s/shot, trước 4,9 s), có cú thiết lập đầu cảnh, có chèn phản ứng.
+  - **Chưa:** mở tập bằng khung gần đen 0:00–0:05 (K6). Đó là móc câu tôi chọn: s62 phế tích, `brightness(0.7)` + preset `may-xam` + 10 lớp khói/ bụi. Nay chọn móc câu sáng và có người; T52 đổi sang s23.
+- **Nhật ký kiểm Mac:**
+  - T53: 1 cú tự chèn phải đổi góc, không cú nào bị bỏ.
+  - T54: 16/20 cú chèn bị bỏ, gần hết ở `hang-da` (cận 85 mm đứng xa, đâm vách). Nay không gian hẹp dùng máy gần, ống ngắn; lớp soát thêm hai phương án "lại gần".
+- Lỗi nhịp theo tệp shot: T52 1, T53 7, T54 5.
+
 Lưu ý khi chấm: phim-review đếm T51 được 87 cắt trong 10'33" bằng máy dò cảnh trên video, còn số mốc máy trong shot là 163. Chênh nhau có thể vì máy dò không bắt được các cú OTS/ cận cùng tông màu. Vì vậy chấm mặt 10 phải xem cả video lẫn số đo của `dungphim.mjs`.

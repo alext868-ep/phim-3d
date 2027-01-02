@@ -192,7 +192,7 @@ if (DP && Array.isArray(S.may) && S.may.some(m => m._dung && m._dung !== 've')) 
   S.may.forEach((m, i) => { if (!m._dung || m._dung === 've' || !NV[m.nv]) return;
     try { let ly = loiCu(i); if (!ly) return; const g = m.goc ?? 30;
       const thu = m._dung === 'thiet-lap' ? [{ goc: -g }, { goc: g + 140 }, { goc: -g - 140 }, { xa: (m.xa ?? 10) * 0.55, cao: (m.cao ?? 3) * 0.6 }, { kieu: 'toan-than', ong: 24, goc: 40, xa: 4.2, cao: 0.9, den: undefined }, { kieu: 'toan-than', ong: 24, goc: -40, xa: 3.4, cao: 0.6, den: undefined }]
-        : [{ goc: -g }, { ben: -(m.ben ?? 1) }, { goc: g * 0.5, xa: m.xa != null ? m.xa * 0.7 : undefined }];
+        : [{ goc: -g }, { ben: -(m.ben ?? 1) }, { goc: g * 0.5, xa: m.xa != null ? m.xa * 0.7 : undefined }, { ong: 45, xa: 1.0 }, { ong: 35, xa: 0.75, goc: -g }]; // 2 phương án cuối: lại gần, ống ngắn (không gian hẹp — T54 hang-da)
       for (const bt of thu) { S.may[i] = { ...m, ...bt }; if (!loiCu(i)) { console.warn(`KIEM ${S.ma}: dựng — cú tự chèn ${m._dung} ${m.kieu} ${m.nv} t=${m.t} ${ly} → đổi ${JSON.stringify(bt)}`); ly = null; break; } }
       if (ly) { S.may[i] = m; bo.push([i, ly]); } } catch { } });
   for (const [i, ly] of bo.reverse()) { console.warn(`KIEM ${S.ma}: dựng — bỏ cú tự chèn ${S.may[i]._dung} ${S.may[i].kieu} ${S.may[i].nv} t=${S.may[i].t} (${ly}, đã thử góc khác)`); S.may.splice(i, 1); }
