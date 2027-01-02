@@ -127,6 +127,11 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## CẢNH ĐÁNH LƯỢT 20 — theo log kiểm nháp Mac 23:01 (mau-canh-danh, tran-t24, mau-trieu-hoi) + K9 (phim-canh-danh 03/01/2027)
+- **Gốc của tay "cương thi" còn sót (K9)**: bộ chống lấy vai ở tư thế đứng thẳng, nhưng thế thủ hạ người 0,1–0,25 m + cúi lưng → vai thật thấp ngang tay, tay đẩy chưởng/ kiếm chỉ thành duỗi ngang vai mà không bị bắt. Nay `vaiThat()` (anquyet.js) tính vai sau `drop` + cúi lưng; cả bộ chống lẫn `shot/soat_tay.py` dùng chung. Thử trên các tư thế bị báo (mau-canh-danh kb/kd/ke): mức nguy 0 → 0,86–1 → engine gập khuỷu sau 0,6–1 s giữ. Áp mọi tập, mọi người, không cần sửa shot.
+- **Đấu thủ "đứng đơ > 3 s lúc có thoại"** (tran-t24 kb/kc/kd/kg): `tran_dau.py` chỉ tắt diễn xuất tự động ở nhịp đánh thuần; nhịp có thoại đè lên thì đấu thủ vẫn quay đầu/ liếc/ đổi mặt/ thở theo câu (cử chỉ tay không chạy vì đang ở thế đánh `tu-the`). Đã dựng lại JSON tran-t24 + mau-canh-danh.
+- RENDER LẠI: tran-t24, mau-canh-danh (nháp, đã xếp HANG-RENDER). Tập khác: cuốn chiếu, tập kế tiếp tự ăn (engine).
+
 ## CẢNH ĐÁNH LƯỢT 19 — theo nhận xét nháp T54/T55 của Mac (phim-canh-danh 03/01/2027)
 - Vỏ băng dịu lại ngay ở engine (độ đục 0,5→0,38, tự phát sáng giảm) → cảnh băng không còn cháy trắng, không cần bộ lọc sau.
 - Sóng băng: mỗi người một dáng hoảng trước khi đông (che mặt / lùi thủ / quay lưng chạy, chọn theo id); ai sóng tới trong 0,2 s đầu thì đông nguyên dáng (đúng "mặt vẫn đắc ý"). Hết "tượng băng đứng tụm".

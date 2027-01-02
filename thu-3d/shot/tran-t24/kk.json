@@ -62,7 +62,6 @@
      "nv:lp"
     ]
    ],
-   "dien_xuat": false,
    "bieucam": [
     [
      0.0,
@@ -95,14 +94,6 @@
        0.8,
        0.2
       ],
-      "fingR": "sword",
-      "fingL": "palm",
-      "spine": [
-       0.12,
-       0.15,
-       0
-      ],
-      "drop": 0.1,
       "elbowR": [
        -0.5,
        -0.6,
@@ -112,7 +103,15 @@
        0.5,
        -0.6,
        -0.3
-      ]
+      ],
+      "fingR": "sword",
+      "fingL": "palm",
+      "spine": [
+       0.12,
+       0.15,
+       0
+      ],
+      "drop": 0.1
      },
      "tron": 0.12,
      "clip": {
@@ -127,7 +126,6 @@
      "nv:tl"
     ]
    ],
-   "dien_xuat": false,
    "quyet": [
     [
      3.56,

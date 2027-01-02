@@ -120,7 +120,8 @@ class Pha:
                 if h.get('hd') == 'bi-day': h['bay'] = round(c(h.pop('_het')) - t0, 3)
                 out.append(h)
             out[0]['t0'] = 0
-            d = dict(ma=spec['ma'], hd=out, nhin=[[0, 'nv:' + tr.doi(id)]], dien_xuat=False)  # võ sĩ: tư thế đánh do công thức lo — tắt cử chỉ hội thoại tự động (dienxuat.js); người xem giữ diễn xuất
+            d = dict(ma=spec['ma'], hd=out, nhin=[[0, 'nv:' + tr.doi(id)]])  # võ sĩ: tư thế đánh do công thức lo
+            if not getattr(self, 'thoai', None): d['dien_xuat'] = False  # nhịp đánh thuần: tắt diễn xuất tự động; nhịp có thoại giữ đầu/ mắt/ mặt/ thở (cử chỉ tay dienxuat.js chỉ chạy khi 'dung' nên không phá thế) — hết 'đứng đơ > 3 s lúc có thoại' (tran-t24 kb/kc/kd/kg)
             if spec.get('nhip_pha', {}).get(self.ten): d['nhip'] = 2
             for key in ('bieucam', 'gio_toc'):
                 v = spec.get('_' + key, {}).get(self.ten)

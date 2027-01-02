@@ -93,17 +93,20 @@ export function apAn(p, d, t, hdCur) {
 
 // ---------- CHỐNG CƯƠNG THI ----------
 const VAI = { R: V(-0.17, 1.32, 0.0), L: V(0.17, 1.32, 0.0) }, TAM = 0.5; // vai + tầm với cánh tay (hệ Seed-san)
-export function nguyCo(h, s) { // 0..1: mức "cương thi" của đích tay (ngang vai + duỗi gần hết tầm)
-  if (!h?.isVector3 || h.isWorld) return 0; const v = h.clone().sub(VAI[s]); const L = v.length(); if (L < 1e-3) return 0;
+export function vaiThat(s, p) { // vai sau khi hạ người (drop) + cúi/ ngửa lưng — thủ thế hạ 0,1–0,25 m làm vai thấp ngang tay (mau-canh-danh kb/kd/ke)
+  const sp = (p?.spine || [])[0] || 0, dr = p?.drop || 0; return VAI[s].clone().add(V(0, -dr - 0.45 * (1 - Math.cos(sp)), 0));
+}
+export function nguyCo(h, s, p) { // 0..1: mức "cương thi" của đích tay (ngang vai + duỗi gần hết tầm)
+  if (!h?.isVector3 || h.isWorld) return 0; const vai = vaiThat(s, p); const v = h.clone().sub(vai); const L = v.length(); if (L < 1e-3) return 0;
   const ngang = 1 - clamp((Math.abs(v.y) / L - 0.26) / 0.2); const xa = clamp((L / TAM - 0.78) / 0.14); const raNgoai = clamp((Math.max(v.z, Math.abs(v.x) * 0.9) / L - 0.55) / 0.2);
   return ngang * xa * raNgoai;
 }
 export function chongCuongThi(p, d, S, giu) { // giu: giây tư thế tay hiện tại đã được giữ
   if (d.cuong_thi === 'giu' || S.cuong_thi === 'giu') return;
   const w0 = clamp((giu - 0.6) / 0.4); if (w0 <= 0) return;
-  for (const s of ['R', 'L']) { const h = p['hand' + s]; const r = nguyCo(h, s) * w0; if (r <= 0.01) continue;
-    const v = h.clone().sub(VAI[s]); const L = v.length(); const dir = v.clone().divideScalar(L); dir.y -= 0.45; dir.normalize();
-    const moi = VAI[s].clone().addScaledVector(dir, Math.min(L, TAM * 0.72)); moi.x += (s === 'R' ? 0.05 : -0.05); // về gần thân, thấp xuống, hơi vào giữa
+  for (const s of ['R', 'L']) { const h = p['hand' + s]; const r = nguyCo(h, s, p) * w0; if (r <= 0.01) continue;
+    const vai = vaiThat(s, p); const v = h.clone().sub(vai); const L = v.length(); const dir = v.clone().divideScalar(L); dir.y -= 0.45; dir.normalize();
+    const moi = vai.clone().addScaledVector(dir, Math.min(L, TAM * 0.72)); moi.x += (s === 'R' ? 0.05 : -0.05); // về gần thân, thấp xuống, hơi vào giữa
     p['hand' + s] = h.clone().lerp(moi, r); p['elbow' + s] = V(s === 'R' ? -0.85 : 0.85, -0.7, -0.15); // khuỷu gập xuống/ ra ngoài → vai hạ
     const wr = p['wrist' + s] || [0, 0, 0]; p['wrist' + s] = [wr[0], wr[1], wr[2] * (1 - 0.5 * r)]; // cổ tay bớt bẻ
     (p._chongCT ||= []).push(s); }

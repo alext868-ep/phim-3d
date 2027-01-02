@@ -5,9 +5,10 @@ D = os.path.dirname(os.path.abspath(__file__))
 VAI = {'R': (-0.17, 1.32, 0.0), 'L': (0.17, 1.32, 0.0)}; TAM = 0.5
 TAY = {'chi_cu': None}  # preset engine đã sửa ('chi'); tư thế trong shot mới là nguồn chính
 cl = lambda x: max(0.0, min(1.0, x))
-def nguy(h, s):
+def nguy(h, s, p=None):  # p: tư thế — drop/ spine hạ vai (như vaiThat() ở engine)
     if not isinstance(h, list) or len(h) < 3: return 0
-    v = [h[i] - VAI[s][i] for i in range(3)]; L = math.sqrt(sum(x * x for x in v)) or 1e-3
+    p = p or {}; vai = list(VAI[s]); vai[1] -= (p.get('drop') or 0) + 0.45 * (1 - math.cos(((p.get('spine') or [0])[0]) or 0))
+    v = [h[i] - vai[i] for i in range(3)]; L = math.sqrt(sum(x * x for x in v)) or 1e-3
     return (1 - cl((abs(v[1]) / L - 0.26) / 0.2)) * cl((L / TAM - 0.78) / 0.14) * cl((max(v[2], abs(v[0]) * 0.9) / L - 0.55) / 0.2)
 def soat(tap):
     d = os.path.join(D, tap); G = {}
@@ -23,7 +24,7 @@ def soat(tap):
             for i, h in enumerate(L):
                 t0 = h.get('t0', 0) or 0; t1 = (L[i + 1].get('t0', dai) if i + 1 < len(L) else dai) or dai; p = h.get('p') or {}
                 for s, k in (('R', 'handR'), ('L', 'handL')):
-                    r = nguy(p.get(k), s)
+                    r = nguy(p.get(k), s, p)
                     if r > 0.5 and t1 - t0 > 1.0: out.append((S['ma'], id, s, round(t1 - t0, 1), p.get(k)))
     return out
 if __name__ == '__main__':
