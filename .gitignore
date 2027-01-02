@@ -1,3 +1,43 @@
+# BÍ MẬT — tuyệt đối không đưa lên git
+tool-gemini/ho-so-chrome/
+**/ho-so-chrome/
+.env
+*.env
+*.key
+*.pem
+*token*
+*secret*
+.git-credentials
+
+# cài lại được
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# rác render / tạm
+thu-3d/khung*/
+**/khung*/
+*.log
+tmp/
+tai-ve-tam/
+
+# tạm của hệ điều hành / trình soạn
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+~$*
+
+# video thành phẩm để ở GitHub Releases (tag phim-moi-nhat), không vào git
+xuat/*.mp4
+xuat/**/*.mp4
+
+# tệp gốc VRoid chỉ giữ trên Mac (~/phim-vroid), sao lưu zip ở Releases
+thu-3d/nhan-vat/**/*.vroid
+
+# OpenGame Game Character Database: giấy phép cấm phân phối lại — chỉ để trên máy, không commit/ Releases/ Telegram (kể cả cache chuyển đổi)
+thu-3d/tai-ve/opengame/
 
 # thư viện âm tải về (am/tai_am.py) — không commit
 thu-3d/am/kho/
