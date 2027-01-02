@@ -4,6 +4,11 @@
 
 Cách làm mỗi nhân vật: VRoid Studio, theo tờ mẫu trong `nhan-vat/*.jpg` và mô tả trong `01-nhan-vat.md` (hoặc mô tả ở dòng dưới). Giữ cùng phong cách với `thu-3d/nhan-vat/vuong-lam-15t.vrm`. Xuất VRM, cho phép thương mại. Lưu `thu-3d/nhan-vat/<mã>.vrm` + `<mã>.vroid` + ảnh xem thử `<mã>-xem.jpg` (thẳng + nghiêng + cận mặt). Làm xong đánh `[x]`, commit + push, rồi làm mục tiếp theo. Hết mục thì `git pull` chờ mục mới (phiên kịch bản sẽ thêm nhân vật chương 2–10).
 
+## ⚔️ CẢNH ĐÁNH MỚI — RENDER NHÁP ĐOẠN MẪU TRƯỚC (phim-canh-danh 02/01/2027) — ƯU TIÊN
+Chủ dự án: "đánh nhau tệ, nhịp đều chối tỉ". Hệ mới: `shot/tran_dau.py` + `engine/trandau.js` (luật `.claude/skills/phim-3d/canh-danh.md`).
+1. `node opengame_tai.mjs` (nếu chưa có clip) → `node dung_tap.mjs mau-canh-danh --w 854 --h 480` → Releases `mau-canh-danh-nhap.mp4`; soát theo `xuat/TIEN-DO.md` mục CẢNH ĐÁNH MỚI (máy không chui vào người, khoảnh khắc nổ không trắng xoá, clip có chuẩn bị rồi bật, người bị hất đáp trên đài, có khoảng lặng trước đòn khựng).
+2. Từ nay mọi tập render lại tự có khựng/ tiếng va theo lực/ cắt theo va chạm ở shot đánh cũ (engine tự nâng) — soát mặt 11 trên nháp, lỗi ghi `kiem/`.
+
 ## 🦴 NÂNG KHUNG XƯƠNG & BIỂU CẢM (chủ dự án 02/01/2027) — làm bằng script trên .vrm (gon_vrm.py hoặc script mới), Vương Lâm trước rồi nhân vật chính
 Hiện Vương Lâm: 54 khớp người (24 thân + 30 ngón), 95 xương lắc (tóc/vạt), 127 xương tổng, 14 biểu cảm, KHÔNG có hàm.
 1. Thêm chuỗi xương lắc cho TAY ÁO + tà áo rộng (spring bone 2–4 đốt, trọng lực, collider cánh tay/cẳng tay/đùi) → tay áo đung đưa, không xuyên.
