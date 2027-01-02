@@ -43,7 +43,18 @@ export function mesh(geo, mat, parent, pos, o = {}) {
   m.castShadow = o.cast !== false; m.receiveShadow = o.receive !== false;
   parent.add(m); if (o.outline) addOutline(m, o.outline === true ? 0.012 : o.outline); return m;
 }
-export function box(parent, w, h, d, mat, pos, o = {}) { return mesh(new THREE.BoxGeometry(w, h, d), mat, parent, pos, { outline: true, ...o }); }
+// V3 (phim-my-thuat 03/01/2027): khối đá tự nhiên — hộp vát tròn mép + gồ ghề nhẹ theo vị trí (không nứt mép), thay cạnh dao cắt của BoxGeometry. box() tự dùng khi vật liệu đá (daMat → userData.khoiDa); o.vuong: true giữ hộp vuông; o.gho (0..1, mặc định 1) độ gồ ghề
+const _boDa = {};
+export function boDa(w, h, d, gho = 1) {
+  const key = [w, h, d, gho].map(x => (+x).toFixed(3)).join(); if (_boDa[key]) return _boDa[key];
+  const m = Math.min(w, h, d), r = Math.min(0.13, m * 0.24), sg = x => Math.max(3, Math.min(32, Math.ceil(x / 0.06)));
+  const g = new THREE.BoxGeometry(w, h, d, sg(w), sg(h), sg(d)), P = g.attributes.position, hx = w / 2 - r, hy = h / 2 - r, hz = d / 2 - r, q = new THREE.Vector3(), c = new THREE.Vector3(), a = Math.min(0.09, m * 0.1) * gho;
+  for (let i = 0; i < P.count; i++) { q.fromBufferAttribute(P, i); c.set(clamp(q.x, -hx, hx), clamp(q.y, -hy, hy), clamp(q.z, -hz, hz)); const n = q.clone().sub(c); if (n.lengthSq() < 1e-10) continue; n.normalize();
+    const f = Math.sin(q.x * 3.1 + Math.sin(q.z * 2.3 + q.y * 1.7) * 1.9) * Math.cos(q.z * 2.9 - q.y * 2.6) * 0.65 + Math.sin(q.x * 9.1 + q.y * 8.3 - q.z * 7.7) * 0.25 + Math.sin(q.x * 23 - q.z * 19 + q.y * 17) * 0.1; // nhiễu theo vị trí: hai đỉnh trùng nhau ở mép dời như nhau
+    q.copy(c).addScaledVector(n, r + a * f * (q.y < -h / 2 + 0.001 ? 0 : 1)); P.setXYZ(i, q.x, q.y, q.z); } // mặt đáy giữ phẳng (đặt lên nền)
+  g.computeVertexNormals(); _boDa[key] = g; return g;
+}
+export function box(parent, w, h, d, mat, pos, o = {}) { return mesh(mat?.userData?.khoiDa && !o.vuong && Math.min(w, h, d) > 0.05 ? boDa(w, h, d, o.gho ?? 1) : new THREE.BoxGeometry(w, h, d), mat, parent, pos, { outline: true, ...o }); }
 
 // texture vẽ bằng canvas
 export function canvasTex(w, h, draw, rep) {

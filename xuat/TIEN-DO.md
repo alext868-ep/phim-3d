@@ -839,3 +839,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - 03/01 phim-my-thuat: sen-kiem đổi thành hoa sen cánh thật (hết chấm trắng mờ như bụi ống kính) — Mac dùng cho nháp tập/ trận kế (tran-t24 render lại khi tiện).
 - 03/01 phim-my-thuat: K12 tóc không quất qua mặt khi có gió/ quay đầu (engine, tự áp) — Mac không cần render lại riêng; T56 trở đi tự có.
 - 03/01 phim-my-thuat: K3 trời dị tượng (troi-7/ may7) chỉ nửa trên, chân trời thấy trời thật — engine tự áp; Mac dùng cho nháp tập kế (T49 nếu có lượt dựng lại thì tự có).
+- 03/01 phim-my-thuat: V3 khối đá hộp (giường đá hang, bệ, tảng kê, cột đá thô — mọi box dùng daMat) tự vát tròn mép + gồ ghề — engine tự áp; Mac dùng cho nháp tập kế (T46 trở đi), không render lại tập cũ riêng.

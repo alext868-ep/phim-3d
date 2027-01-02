@@ -16,7 +16,7 @@ export function vanDa(mau = '#6a6258', reu = 0, seed = 1) {
     if (reu) for (let i = 0; i < 260 * reu; i++) { g.fillStyle = `rgba(${70 + r() * 30 | 0},${95 + r() * 40 | 0},${40 + r() * 20 | 0},${0.15 + r() * 0.25})`; const s = 3 + r() * 18; g.beginPath(); g.arc(r() * w, r() * h * 0.6, s, 0, 6.3); g.fill(); }
   }); t.wrapS = t.wrapT = THREE.RepeatWrapping; _tex[key] = t; return t;
 }
-export const daMat = (mau, reu, rep = 2, o = {}) => { const t = vanDa(mau, reu).clone(); t.needsUpdate = true; t.repeat.set(rep, rep); return matDaThat(t, rep, o); }; // màu vân canvas + normal đá CC0, bán tả thực (?kt_tex=0 / ?kt_toon=1: như cũ)
+export const daMat = (mau, reu, rep = 2, o = {}) => { const t = vanDa(mau, reu).clone(); t.needsUpdate = true; t.repeat.set(rep, rep); const { vuong, ...o2 } = o; const m = matDaThat(t, rep, o2); if (vuong !== true) m.userData.khoiDa = true; return m; }; // V3: userData.khoiDa → box() dựng khối đá vát mép gồ ghề (o.vuong: true = đá đẽo vuông) // màu vân canvas + normal đá CC0, bán tả thực (?kt_tex=0 / ?kt_toon=1: như cũ)
 
 // khối đá lồi lõm (thay hình nón/ hộp trơn)
 export function daKhoi(parent, pos, s = 0.5, seed = 1, o = {}) {
