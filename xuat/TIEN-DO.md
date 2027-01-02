@@ -215,6 +215,7 @@ Ghi chú:
 Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04, 06 (đã sẵn từ trước) → 01 → 02 → 03 → 05 → `node ghep_tong.mjs`.
 
 ## Mac
+- nguyen-anh-tu-do-nam (Tập 56): xong 02/01/2027, thân nửa trong suốt lam trắng, ngực gần trong hẳn; engine nhanvat.js thêm lớp chiều sâu cho mẫu trong suốt (không lộ mảng).
 (Mac ghi 1 dòng mỗi tập render xong ở đây.)
 - **Nhân vật nâng cấp (02/01/2027)**: 118 mẫu .vrm có xương xoay cánh/cẳng tay, lò xo tay áo (mẫu tay rộng), 11 biểu cảm riêng (`nhiu-may`, `nghien-rang`, `cuoi-khay`, `lanh-lung`, `dau-don`, `tro-mat`, `tho-doc`, `ha-mieng-rong`, `mim-cuoi-nhe`, `nhin-xeo`, `nhin-xeo-phai`; xem DANH-MUC-MAU.md mục 5) — máy chủ dùng được ngay trong shot. Thêm 12 mẫu thật: Vương Lâm 20t, Vương Trác 21t, Trương Cuồng, Lữ Tung, Đạo Hư, Tống sư thúc, béo Kiếm Linh Các, Lý Sơn, nam thuỷ linh căn, Liễu Mi, Âu Dương sư muội, Tư Đồ Nam. Tập cần render lại: mọi tập có các vai này (16–32) → gộp vào đợt v3.
 - **Đợt v3**: thứ tự Mac làm: nét 33→44 (đang chạy, engine mới) → nháp 30 + 28 → nháp 45 → nháp 01→29, 31, 32 → nét. Bỏ các shot vá lẻ của 11–22 vì v3 làm lại cả tập.

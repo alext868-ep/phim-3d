@@ -1,0 +1,18 @@
+s27: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s27: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s27: đèn quá mạnh ở mặt → đã hạ đèn còn 29%
+s27: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
+cầm nắm: đạo cụ "phi-kiem" chưa có điểm cầm chuẩn (engine/camnam.js GRIP) → đặt theo pos/rot cũ
+s29a: tay b che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s31: tay b che mặt t=4.7 → engine hạ tay (sửa shot cho gọn)
+s32: khung trống (không thấy nhân vật nào) t=9.5 — đang có thoại
+s32: khung trống (không thấy nhân vật nào) t=10.0 — đang có thoại
+s32: khung trống (không thấy nhân vật nào) t=10.5 — đang có thoại
+s32: khung trống (không thấy nhân vật nào) t=11.0 — đang có thoại
+s32: khung trống (không thấy nhân vật nào) t=11.5 — đang có thoại
+s32: khung trống (không thấy nhân vật nào) t=12.0 — đang có thoại
+s32: khung trống (không thấy nhân vật nào) t=12.5 — đang có thoại
+s32: khung trống (không thấy nhân vật nào) t=13.0 — đang có thoại
+s32: khung trống (không thấy nhân vật nào) t=13.5 — đang có thoại
+s37: tay dt che mặt t=2.0 → engine hạ tay (sửa shot cho gọn)
+s40: tay ls che mặt t=1.8 → engine hạ tay (sửa shot cho gọn)

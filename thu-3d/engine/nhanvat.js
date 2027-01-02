@@ -86,10 +86,12 @@ export class NhanVat {
     if (o.batTam || !(await coTep(url))) { url = GOC[cfg.goc]; nv.tam = true; nv.muon = false; daDungTam.add(ma); }
     const gltf = await loader.loadAsync(url); const vrm = gltf.userData.vrm; VRMUtils.removeUnnecessaryVertices(gltf.scene);
     nv.vrm = vrm; nv.root = new THREE.Group(); nv.root.add(vrm.scene); scene.add(nv.root);
+    const trong = [];
     vrm.scene.traverse(m => {
       if (!m.isMesh) return; m.castShadow = true; m.frustumCulled = false;
       const ms = Array.isArray(m.material) ? m.material : [m.material];
       for (const x of ms) chongChay(x);
+      if (ms.every(x => x.transparent && x.depthWrite) && !m.userData.loc) trong.push(m); /* mẫu nửa trong suốt (trong_suot.py) */
       if (ms.every(x => HIDE.test(x.name))) m.visible = false;
       if ((nv.muon || o.nhuom) && !nv.tam && (o.tam || TAM[ma])) { // mẫu mượn của Mac: nhuộm áo theo màu của vai cho quần chúng khác nhau
         const c = cfg.cloth, mx = Math.max(...c, 1e-3), sang = Math.min(1, Math.max(0.3, mx * 1.6)), n = c.map(v => (o.nhuom ? v / mx : 0.25 + 0.75 * v / mx) * sang); // giữ độ tối (áo đen/ xám đậm không thành màu nhạt)
@@ -106,6 +108,11 @@ export class NhanVat {
         if (cfg.toi) { x.color?.multiplyScalar(cfg.toi); x.shadeColorFactor?.multiplyScalar(cfg.toi); }
       }
     });
+    for (const m of trong) { // thân trong suốt: ghi chiều sâu trước để chỉ thấy lớp ngoài cùng (không lộ mảng tam giác, không thấy tóc sau gáy qua mặt)
+      const d = new THREE.MeshBasicMaterial({ map: (Array.isArray(m.material) ? m.material[0] : m.material).map, alphaTest: 0.02, colorWrite: false, transparent: true, side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 4 });
+      const c = m.isSkinnedMesh ? new THREE.SkinnedMesh(m.geometry, d) : new THREE.Mesh(m.geometry, d); if (m.isSkinnedMesh) c.bind(m.skeleton, m.bindMatrix);
+      c.morphTargetInfluences = m.morphTargetInfluences; c.morphTargetDictionary = m.morphTargetDictionary; c.frustumCulled = false; c.castShadow = false; c.renderOrder = -0.5; c.userData.loc = true; m.castShadow = false; m.add(c);
+    }
     nv.root.scale.setScalar(nv.tam ? cfg.scale : (o.scale || 1));
     const B = n => vrm.humanoid.getNormalizedBoneNode(n); nv.B = B;
     nv.root.updateMatrixWorld(true);
