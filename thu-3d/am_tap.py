@@ -64,10 +64,21 @@ def main(tap):
         mix_into(M, x * e, a - 0.1)
     # nhạc/nền nhỏ lại khi có thoại
     ve = np.abs(V); w = int(0.25 * SR); cs = np.concatenate([[0], np.cumsum(ve)]); idx = np.arange(len(ve)); lo = np.clip(idx - w // 2, 0, len(ve)); hi = np.clip(idx + w // 2, 0, len(ve)); ve = (cs[hi] - cs[lo]) / np.maximum(1, hi - lo); duck = 1 - 0.45 * np.clip(ve * 12, 0, 1)
-    out = V * 1.0 + (M * 0.9 + N * 0.8) * duck + X * 0.9
-    out = np.tanh(out * 1.1) / np.tanh(1.1); out = out / max(1e-9, np.abs(out).max()) * 0.95
-    od = os.path.join(HERE, 'khung-' + tap); os.makedirs(od, exist_ok=True)
-    subprocess.run([FF, '-v', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-y', os.path.join(od, 'am.wav')], input=(out * 32767).astype(np.int16).tobytes(), check=True)
+    # B1 (backlog v01): stereo — thoại + tiếng động ở giữa; nhạc/ nền mở rộng hai bên (trễ Haas lệch L/R, khử tương quan nhẹ)
+    def tre(x, ms): n = int(SR * ms / 1000); return np.concatenate([np.zeros(n), x[:len(x) - n]])
+    rong = (M * 0.9 + N * 0.8) * duck; giua = V * 1.0 + X * 0.9
+    L = giua + rong * 0.85 + tre(rong, 11) * 0.3; R = giua + tre(rong, 17) * 0.85 - tre(rong, 5) * 0.15
+    st = np.stack([L, R], 1); st = np.tanh(st * 1.1) / np.tanh(1.1); st = st / max(1e-9, np.abs(st).max()) * 0.9
+    od = os.path.join(HERE, 'khung-' + tap); os.makedirs(od, exist_ok=True); tho = os.path.join(od, 'am_tho.wav'); ra = os.path.join(od, 'am.wav')
+    subprocess.run([FF, '-v', 'error', '-f', 's16le', '-ar', str(SR), '-ac', '2', '-i', '-', '-y', tho], input=(st * 32767).astype(np.int16).tobytes(), check=True)
+    # chuẩn âm 2 lượt: −14 LUFS, đỉnh thật −1.5 dBTP, LRA ≤ 11 (YouTube)
+    LN = 'loudnorm=I=-14:TP=-1.5:LRA=11'
+    r = subprocess.run([FF, '-hide_banner', '-i', tho, '-af', LN + ':print_format=json', '-f', 'null', '-'], capture_output=True, text=True, encoding='utf8', errors='ignore').stderr
+    try:
+        j = json.loads(r[r.rindex('{'):r.rindex('}') + 1])
+        af = LN + f":measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
+    except Exception: af = LN
+    subprocess.run([FF, '-v', 'error', '-i', tho, '-af', af + ',alimiter=limit=0.84:level=false', '-ar', str(SR), '-ac', '2', '-y', ra], check=True); os.remove(tho)
     print('ok am.wav', round(tong, 1), 's')
 
 

@@ -126,7 +126,9 @@ export class HauKy {
     const { cx, W, H } = this; const fs = Math.round(H * 0.042);
     cx.save(); cx.globalAlpha = s.a ?? 1; cx.font = `${s.nghi ? 'italic ' : ''}bold ${fs}px Arial, "Segoe UI", sans-serif`; cx.textAlign = 'center'; cx.textBaseline = 'alphabetic';
     const lines = wrap(cx, s.text, W * 0.8); let y = H * 0.915 - (lines.length - 1) * fs * 1.15;
-    for (const l of lines) { cx.lineWidth = fs * 0.16; cx.strokeStyle = 'rgba(0,0,0,0.9)'; cx.lineJoin = 'round'; cx.strokeText(l, W / 2, y); cx.fillStyle = s.mau || (s.nghi ? '#dfe9ff' : '#fff'); cx.fillText(l, W / 2, y); y += fs * 1.15; }
+    { let yy = y; for (const l of lines) { const w = cx.measureText(l).width + fs * 0.9, h = fs * 1.18; const x0 = W / 2 - w / 2, y0 = yy - fs * 0.9; // B9: nền mờ bo góc sau từng dòng — đọc được cả trên trời trắng
+        cx.fillStyle = 'rgba(0,0,0,0.34)'; cx.beginPath(); if (cx.roundRect) cx.roundRect(x0, y0, w, h, fs * 0.3); else cx.rect(x0, y0, w, h); cx.fill(); yy += fs * 1.15; } }
+    for (const l of lines) { cx.lineWidth = fs * 0.19; cx.strokeStyle = 'rgba(0,0,0,0.9)'; cx.lineJoin = 'round'; cx.strokeText(l, W / 2, y); cx.fillStyle = s.mau || (s.nghi ? '#dfe9ff' : '#fff'); cx.fillText(l, W / 2, y); y += fs * 1.15; }
     cx.restore();
   }
   chu(c) { // chữ trên hình: goc | giua | tieu-de | nho
