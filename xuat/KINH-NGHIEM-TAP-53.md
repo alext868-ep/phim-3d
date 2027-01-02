@@ -30,7 +30,7 @@ K1 vách hang, K6 tiêu đề, túi trữ vật, dựng v2 nhịp 4.5 s, chú th
 ## SỬA cho tập kế tiếp
 | # | Việc | Chủ | Kiểm |
 |---|---|---|---|
-| **K13** | **Mẫu minh hoạ lời dẫn/ giảng lịch sử**: thay khoảng không đen bằng (a) tranh cuộn thuỷ mặc/ bản đồ (đã có mẫu T47/T48), (b) cảnh thật có ánh sáng (tông môn, chiến trường xa, tượng cổ nhân), (c) chữ số liệu; mỗi cụm ≤ 20 s cùng kiểu, xen cận VL nghe/ nghĩ | phim-3d + phim-dung-phim | đoạn dẫn > 60 s không quá 30% khung gần đen; ≥ 3 kiểu hình |
+| **K13** | **Mẫu minh hoạ lời dẫn/ giảng lịch sử**: thay khoảng không đen bằng (a) tranh cuộn thuỷ mặc/ bản đồ (đã có mẫu T47/T48), (b) cảnh thật có ánh sáng (tông môn, chiến trường xa, tượng cổ nhân), (c) chữ số liệu; mỗi cụm ≤ 20 s cùng kiểu, xen cận VL nghe/ nghĩ | phim-3d + phim-dung-phim | đoạn dẫn > 60 s không quá 30% khung gần đen; ≥ 3 kiểu hình **phim-kien-truc 02/01: bối cảnh (b) sẵn — `co-dien` (quảng trường cổ, tượng cổ nhân khổng lồ), `vuc-ngoai` (chiến trường vực ngoại); mẫu `shot/_kt/r1–r3.json`, ảnh `xuat/anh-thu/KT-K13-minh-hoa.jpg`.** |
 | K7 | Bokeh/ hạt trong không gian tối giảm số lượng, đừng phủ đều khung | phim-my-thuat | |
 | K8 | Giữ kiểm tiền cảnh ≤ 1/4 khung (T53 ít vi phạm — tốt) | phim-my-thuat | |
 | K3 | Trời dị tượng nửa trên (chưa có cảnh để đo ở T53) | phim-my-thuat | |
