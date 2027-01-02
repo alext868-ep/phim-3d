@@ -83,3 +83,20 @@ s58: máy quay nằm trong khối (15.0,3.2)…(21.0,6.8) t=8.5
 s58: máy quay nằm trong khối (15.0,3.2)…(21.0,6.8) t=9.0
 s58: máy quay nằm trong khối (15.0,3.2)…(21.0,6.8) t=9.5
 s58: máy quay nằm trong khối (15.0,3.2)…(21.0,6.8) t=10.0
+s04: a lọt vào đồ vật → đẩy ra 0.15m; b lọt vào đồ vật → đẩy ra 0.45m
+s06: tay cha che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s08: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s08: đèn quá mạnh ở mặt → đã hạ đèn còn 23%
+s08: đèn quá mạnh ở mặt → đã hạ đèn còn 21%
+s08: đèn quá mạnh ở mặt → đã hạ đèn còn 22%
+s11: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s14: tam chìm 0.24m → bù
+s14: máy quay nằm trong khối (6.7,-3.5)…(10.3,1.5) t=0.0
+s14: đèn quá mạnh ở mặt → đã hạ đèn còn 52%
+s14: máy quay nằm trong khối (6.7,-3.5)…(10.3,1.5) t=0.5
+s14: đèn quá mạnh ở mặt → đã hạ đèn còn 53%
+s14: máy quay nằm trong khối (6.7,-3.5)…(10.3,1.5) t=1.0
+s14: máy quay nằm trong khối (6.7,-3.5)…(10.3,1.5) t=1.5
+s14: đèn quá mạnh ở mặt → đã hạ đèn còn 56%
+s14: máy quay nằm trong khối (6.7,-3.5)…(10.3,1.5) t=2.0
+s14: máy quay nằm trong khối (6.7,-3.5)…(10.3,1.5) t=2.5

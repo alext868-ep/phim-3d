@@ -55,6 +55,7 @@ Thêm: T5 s02 hổ rình nên quay góc nghiêng qua bụi (mặt thẳng mẫu 
 | 18 Hậu sơn | 3 | 3 | 4 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt sau 2 vòng (vách hang tổ ong đẹp; nền sân đá còn hơi đơn điệu). Thêm: 10 tương phản 3 · 11 chiều sâu 4 · 12 máy quay 3 · 13 tư thế 3. |
 | 19 Bốn năm | 3 | 3 | 4 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt sau 2 vòng (cảnh hang da hơi xanh, làm lại bằng engine lượt 18). Thêm: 10 tương phản 3 · 11 chiều sâu 3 · 12 máy quay 3 · 13 tư thế 3. |
 | 20 Cự Phủ | 3 | 3 | 4 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt sau 2 vòng (rết nghìn chân và rồng kiếm trên trời rõ hình). Thêm: 10 tương phản 3 · 11 chiều sâu 3 · 12 máy quay 3 · 13 tư thế 3. |
+| 21 Ngô công | 3 | 3 | 4 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt sau 2 vòng (rết nghìn chân rõ hình; rồng s01 sẽ thay mẫu mới). Thêm: 10 tương phản 3 · 11 chiều sâu 3 · 12 máy quay 3 · 13 tư thế 3. |
 
 (Mac chấm 02/01/2027 trên nháp 480p; mọi mục ≥ 3 → cho render 1080p.)
 

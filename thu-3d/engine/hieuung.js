@@ -34,9 +34,10 @@ export function phiKiem(k, o) {
   return s;
 }
 export function vetSang(k, o) { // vệt sáng lam vút qua trời (xa)
+  o = { ...o, den: o.den ?? (o.tu ?? 0) + 1.6, tu: o.tu ?? 0 }; // thiếu den thì vệt không hiện
   k.capNhat.push(t => {
     if (t < o.tu || t > o.den + 0.6) return; const u = lin(t, o.tu, o.den);
-    const A = V3(o.a), B = V3(o.b); const head = A.clone().lerp(B, eIn(u * 0.5 + u * 0.5));
+    const A = V3(o.a), B = V3(o.b); const head = A.clone().lerp(B, u);
     const col = MAU[o.mau || 'lam'];
     for (let j = 0; j < 60; j++) { const uu = Math.max(0, u - j * 0.006); const q = A.clone().lerp(B, uu); const a = (1 - j / 60) * (t > o.den ? 1 - (t - o.den) / 0.6 : 1); k.FX.emit(q, (o.co || 1.2) * (1 - j / 80), j < 3 ? MAU.trang : col, a * 0.8); }
     if (t <= o.den) k.FX.emit(head, (o.co || 1.2) * 3, col, 0.5);

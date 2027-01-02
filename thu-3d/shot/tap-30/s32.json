@@ -65,7 +65,7 @@
     -30
    ],
    "tu": 0.4,
-   "mau": "trang"
+   "mau": "lam2"
   },
   {
    "loai": "vet-sang",
@@ -80,7 +80,7 @@
     -33
    ],
    "tu": 0.55,
-   "mau": "trang"
+   "mau": "lam2"
   },
   {
    "loai": "vet-sang",
@@ -95,7 +95,7 @@
     -36
    ],
    "tu": 0.7,
-   "mau": "trang"
+   "mau": "lam2"
   },
   {
    "loai": "vet-sang",
@@ -110,7 +110,7 @@
     -39
    ],
    "tu": 0.85,
-   "mau": "trang"
+   "mau": "lam2"
   },
   {
    "loai": "vet-sang",
@@ -125,7 +125,7 @@
     -42
    ],
    "tu": 1.0,
-   "mau": "trang"
+   "mau": "lam2"
   },
   {
    "loai": "vet-sang",
@@ -140,7 +140,7 @@
     -45
    ],
    "tu": 1.15,
-   "mau": "trang"
+   "mau": "lam2"
   },
   {
    "loai": "vet-sang",
@@ -155,7 +155,7 @@
     -48
    ],
    "tu": 1.2999999999999998,
-   "mau": "trang"
+   "mau": "lam2"
   },
   {
    "loai": "vet-sang",
@@ -170,7 +170,7 @@
     -51
    ],
    "tu": 1.4500000000000002,
-   "mau": "trang"
+   "mau": "lam2"
   }
  ],
  "nv": {
