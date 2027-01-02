@@ -278,3 +278,18 @@ def nhac_tran(kieu, d):  # nhạc trận theo pha: dao (dạo đầu) · don (d�
     elif kieu == 'tran-du':  # dư âm: nền thấp, một tiếng chuông xa
         out += nen([hz(-31), hz(-24), hz(-19)], d, 0.09)  # 02/01: bỏ chuông xa
     return out
+
+
+# ---------- THÚ TRIỆU HỒI (phim-canh-danh 03/01/2027) ----------
+def gam_rong(d=2.4, to=0.9):  # rồng gầm: gằn trầm (sóng cưa lọc + rung biên độ), cao độ lên rồi xuống, vang dài
+    t = t_(d); f = 55 + 35 * np.sin(np.pi * np.clip(t / (d * 0.7), 0, 1)); ph = 2 * np.pi * np.cumsum(f) / SR
+    saw = 2 * ((ph / (2 * np.pi)) % 1) - 1; gru = saw * (0.6 + 0.4 * np.sin(2 * np.pi * 23 * t)) + 0.5 * np.sin(ph * 0.5)
+    x = loc_pho(gru, 30, 1400) * env(len(t), 0.15, 0.6) + 0.35 * nhieu(d, 80, 900) * env(len(t), 0.05, 0.8)
+    y = np.concatenate([x, np.zeros(int(1.2 * SR))])
+    for k, tre in enumerate((0.11, 0.23, 0.37, 0.55)): y[int(tre * SR):int(tre * SR) + len(x)] += x * 0.42 ** (k + 1)  # vang núi
+    return to * y / (np.abs(y).max() + 1e-9)
+
+
+def linh_ngan(d=1.8, to=0.35):  # linh khí ngân có chủ đích: hợp âm mềm vào chậm, không 'ting' chói
+    t = t_(d); s = sum(a * np.sin(2 * np.pi * hz(n) * t + 0.3 * np.sin(2 * np.pi * 4.5 * t)) for n, a in ((-5, 1), (2, 0.7), (7, 0.45), (14, 0.2)))
+    return to * s * env(len(t), 0.35, 0.7) / 2.4

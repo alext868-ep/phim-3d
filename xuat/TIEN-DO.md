@@ -95,6 +95,11 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## THÚ TRIỆU HỒI — HỆ NĂNG LƯỢNG (phim-canh-danh 03/01/2027) — cuốn chiếu cho T56+
+- Chủ dự án: "để ý mấy con thú triệu hồi… mất công thì làm đẹp một tí". Mới `engine/linhthu.js`: **rồng/ giao long năng lượng** (thân trong mờ phát sáng, vân chảy, vảy, đầu há hàm khi gầm, mắt rực, râu/ bờm hạt, đèn màu rọi cảnh, thành hình từ hạt, gầm có vòng sóng âm, tan bụi sáng) + **đàn du hồn** (đầu khói, hốc mắt, đuôi khói, xuyên qua) + công thức **pháp tướng** (nhân vật `hon` + `co`). Âm `gam-rong`, `linh-ngan`. Luật nghi thức 5 nhịp: `canh-danh.md` mục 11.
+- **Mẫu** `shot/mau-trieu-hoi/` (18,2 s, theo T58 S58-67…79 + T59 S59-55): Vương Lâm giả kết ấn trên pháp trận → rồng tím chui ra từ thân → gầm → lao như chớp về Đằng Hoá Nguyên → ba vạn du hồn xuyên qua rồng → rồng chạm thân lão tan bụi tím. Máy chủ đã thử 4 khung (thân rồng/ hàm há/ vòng sóng hiện đúng; đã sửa máy chui vào thân). **Mac**: `node dung_tap.mjs mau-trieu-hoi --w 854 --h 480` (đã xếp `xuat/HANG-RENDER.txt`).
+- **phim-3d** khi dựng T56–T60: dùng các loại đã có theo danh sách ở canh-danh.md mục 11 (không render lại tập cũ).
+
 ## CẢNH ĐÁNH LƯỢT 16 — Tập 55 khối NỔ: sóng băng cực cảnh (phim-canh-danh 03/01/2027)
 - T55 (sẵn cho Mac) khối Nổ s17–s28: s24 giả "vòng sóng lam thẫm lan 300 thước" bằng chuỗi vòng `man-sang`, **không ai bị đóng băng** dù kịch bản: "mười bảy đệ tử — cả kẻ chạy xa nhất — thành băng".
 - **Tầng chung**: hiệu ứng `song-bang` (hoabang.js) — mép sóng cuộn lam trên đất, mặt băng lấp lánh sau sóng, loé tâm nổ; **ai trong bán kính tự hoá băng đúng lúc sóng chạm tới** (xa thì muộn); `mua` = gió hoá tinh thể lam rơi.

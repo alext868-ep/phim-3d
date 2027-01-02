@@ -381,3 +381,11 @@ Tự chạy cho mọi nhân vật chính khi shot có thoại (không cần sử
 ### DOF (xoá phông) mặc định mới (phim-my-thuat 03/01/2027 — chủ dự án T52: "xoá phông quá đà")
 - Theo cỡ cảnh (mayquay KIEU): cận 0,35 · đặc tả 0,5 · ots 0,3 · qua-vai-điểm 0,2 · trung/ toàn/ hai-người/ theo-lưng/ quay-vòng **0** (không xoá phông). DOF tự động chỉ khi khung < 0,9 m, mức 0,3.
 - Hậu kỳ: trần `dof_max` 0,45 (mọi `dof` shot ghi cao hơn bị chặn), nhoè tối đa 8 px, tiền cảnh mờ một nửa (không che mặt). Muốn xoá phông mạnh có chủ đích: `"dienanh": {"dof_max": 1}` + `"dof": {"mo": 0.8}` ở mốc máy.
+## THÚ TRIỆU HỒI NĂNG LƯỢNG — `engine/linhthu.js` (phim-canh-danh 03/01/2027; chủ dự án: "để ý mấy con thú triệu hồi… nó đẹp ở mấy cái đó")
+- **`linh-long`** (rồng/ giao long khí) trong `hu`: `{mau: "tim"|[r,g,b], co, dai (m thân, 15), r (bán kính, 0.75), duong: [[t,x,y,z]…] (đường ĐẦU rồng, thời gian cảnh — nên bắt đầu từ giây âm để thân có sẵn đường bay), tu, hien (giây thành hình), tu_nv: "id" (chui ra từ ngực người đó), gam: [t…] (há hàm + 3 vòng sóng âm), tan: t, tan_dai, xuyen: [t0,t1] (thân trong hơn), den: false (tắt đèn màu)}`.
+  Thân = ống thuôn bám đường bay (tự uốn lượn, phồng nhịp) + shader năng lượng cộng sáng (viền fresnel, vân chảy dọc thân, vảy mờ, mép đang thành hình sáng rực); đầu sọ + mõm + hàm (há khi gầm) + sừng; mắt rực; râu + bờm bằng dải hạt; đèn màu rọi cảnh; thành hình từ đầu → đuôi (linh khí hút từ người triệu hồi); tan thành bụi sáng.
+  Lưu ý máy: cận đầu rồng đặt máy **xa ≥ 8–9 m** nhìn theo đường bay (ống 36–50); đầu đứng yên lâu thì thân tự cuộn quanh — cho đầu bay chậm theo vòng cung.
+- **`dam-hon`** (du hồn chỉ có cái đầu, khói xám): `{tu, den, tu_vi: [x,y,z] (mặt cờ/ nguồn), dich: [x,y,z] | "nv:id", n, toc, r (độ toả), xuyen: true (bay xuyên qua rồi ra sau)}` — đầu khói + hai hốc mắt tối + đuôi khói.
+- **Pháp tướng khổng lồ sau lưng**: nhân vật phụ cùng mẫu (hoặc mẫu riêng) `"hon": [r,g,b], "hon_mo": 0.3, "co": 4–6`, đứng sau người, `cot-sang` xuyên qua, chuyển động chậm (tu-the + dao).
+- Âm: sfx `gam-rong` (gằn trầm, vang núi), `linh-ngan` (linh khí ngân mềm, không 'ting').
+

@@ -108,3 +108,14 @@ S += tran_kich_ban('s26', a=dict(id='tl', ma=TL, vi=[-1.6, 0], mau='luc'), b=dic
 - **Lượt 11**: người bị hất văng xuống sân/ vào khu khán giả → đám đông tự dạt (engine); khi viết tay, `den` của `bi-day` nên ngoài vòng `dam-nguoi` hoặc thêm `tranh`.
 - **Hoá băng (lượt 14)**: người bị cực cảnh giết → `bang: t` (băng lan 0,7 s, đứng yên, lấp lánh) rồi `bang_vo: t+1…2` (vỡ vụn) — không máu; xem ENGINE.md mục HOÁ TƯỢNG BĂNG.
 - **Nổ băng cực cảnh (lượt 16)**: dùng `song-bang` (một dòng hu) thay chuỗi vòng `man-sang` giả sóng — ai trong bán kính tự đóng băng theo khoảng cách; shot sau ghi tượng `bang: -1`. Sửa tập đã viết mà không đụng bộ sinh của phim-3d: tệp `shot/tap-NN/_danh.py` (hàm `danh(S)`), `_viet.py` gọi sau `_mac.py`.
+
+## 11. Thú triệu hồi / pháp tướng (03/01/2027) — `engine/linhthu.js`, mẫu `shot/mau-trieu-hoi/`
+Điểm nhấn thị giác — không làm khối đặc. **Nghi thức 5 nhịp** (mỗi lần triệu hồi):
+1. **Kết ấn**: `quyet` tu-linh → ket-an/ kiem-quyet (xung sáng), `phap-tran` + `hao-quang` xung 90–110 dưới chân, `hat-linh` xoáy; máy góc thấp ngước → cận tay.
+2. **Thành hình**: `linh-long` `tu_nv` = người triệu hồi, `hien` 1,2–1,5 s (linh khí hút vào, thân hiện từ đầu tới đuôi); `doi_mau` màu công pháp 0,2; toàn cảnh góc thấp thấy thú so với người.
+3. **Gầm**: `gam: [t]` + `hk.rung` 0,5 + `hk.song` tại đầu + sfx `gam-rong`; cắt cận mặt thú (máy xa ≥ 8 m, ống dài).
+4. **Tấn công**: đường đầu lao nhanh (thân thành vệt quỹ đạo), `tan_anh` + vệt tốc độ `hk.toc`, speed ramp chậm lúc gần mục tiêu.
+5. **Tan**: `tan` → bụi sáng + `linh-ngan`.
+Pháp tướng khổng lồ: nhân vật phụ `hon` + `co` 4–6 sau lưng, mờ 0,25–0,35, chuyển động chậm, ánh sáng xuyên qua. Hồn: `dam-hon`.
+Danh sách cần cho tập tới (rà 03/01): T56 nguyên anh khổng lồ Tư Đồ Nam (pháp tướng) · T58 người khổng lồ + hai giao long hắc quang (linh-long mau den) · T58–59 **rồng tím** (Vương Lâm giả, xuyên hồn, tan bụi tím) + ba vạn du hồn (dam-hon) + muỗi máu · T59 nguyên anh tiểu nhân DHN · T60 giao long thông đạo tan.
+
