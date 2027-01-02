@@ -20,7 +20,6 @@ def vang(x, tre=0.18, k=0.35, n=4):  # tiếng vọng (lời nghĩ / vọng lạ
     return y
 
 
-KIEM_FX = {'kiem-khi', 'vet-chem', 'vong-chem', 'cu-kiem', 'phi-kiem', 'phi-kiem-la', 'kiem-quang', 'tia-lua'}
 SFX = {
     'go': lambda d: A.go(600, 1), 'go-duc': lambda d: A.go(900, 1), 'go-tau': lambda d: A.go(420, 1), 'cop': lambda d: A.cop(1), 'tach': lambda d: A.tach(1),
     'vut': lambda d: A.vut(d or 1.0, 1), 'vut-nhanh': lambda d: A.vut(d or 0.4, 1, 400, 6000), 'chuong': lambda d: A.chuong(A.hz(3), d or 3, 1), 'chuong-cao': lambda d: A.chuong(A.hz(15), d or 2, 1),
@@ -88,9 +87,7 @@ def main(tap):
                 mix_into(N, to * sig * np.clip(np.minimum(tt / 0.2, (n / SR - tt) / 0.3), 0, 1), off - 0.2)
         for ti, *m in (S.get('hk') or {}).get('va', []):  # khung va chạm → tiếng tự động; [t, mạnh, khung_khựng, kiểu nhe|nang|kiem|no] (cảnh đánh: tran_dau.py)
             mm = m[0] if m else 1
-            if S.get('tran_tu_dong') is not False and not S.get('toc_do'): mm = max(0.3, mm)  # sàn lực như engine nangTran
-            kieu = m[2] if len(m) > 2 and m[2] else (None if S.get('tran_tu_dong') is False else ('no' if mm >= 1.1 else 'nang' if mm >= 0.5 else 'kiem' if any(h.get('loai') in KIEM_FX for h in S.get('hu', [])) else 'nhe'))  # shot cũ: suy kiểu tiếng theo lực (như engine/trandau.js nangTran)
-            if kieu: mix_into(X, min(1.0, 0.55 + 0.45 * mm) * A.va(kieu, 1), off + ti)
+            if len(m) > 2 and m[2]: mix_into(X, min(1.0, 0.55 + 0.45 * mm) * A.va(m[2], 1), off + ti)
             else: mix_into(X, 0.6 * mm * A.trong(80, 40, 1.2, 1), off + ti); mix_into(X, 0.5 * mm * A.cop(1), off + ti); mix_into(X, 0.3 * mm * A.vut(0.35, 1, 800, 7000), off + ti - 0.3)
         for a_, b_ in am.get('lang', []): LG.append((off + a_, off + b_))  # khoảng lặng trước đòn quyết định: nhạc + nền gần tắt
         for s in am.get('sfx', []):

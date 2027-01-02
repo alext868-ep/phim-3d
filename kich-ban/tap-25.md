@@ -158,7 +158,7 @@ Giữ Tập 24: Hằng Nhạc **trái**, Huyền Đạo Tông **phải**; trên 
 - Diễn: đệ tử Huyền Đạo Tông **xì xào kinh sợ** nhìn LTU.
 - DẪN: "Hai mươi năm trước, Lữ Tung từng rực rỡ trong kỳ giao lưu — dù cuối cùng vẫn thua, nhưng để lại ấn tượng rất sâu cho các trưởng lão Huyền Đạo Tông."
 
-## ĐOẠN D — BÙA CỦA THUỶ TỔ
+## ĐOẠN D — BÙA CỦA LÃO TỔ
 
 #### S25-36 · 3.6s · TCN AD · MÁY: YÊN
 - Diễn: AD **mặt trầm xuống**, giọng nghiêm.

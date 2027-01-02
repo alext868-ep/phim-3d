@@ -38,7 +38,7 @@ import { tiaSang } from './engine/chatlieu.js';
 import { raiDat, nenRai } from './engine/moitruong.js';
 import { capNhatCam } from './engine/camnam.js';
 import { moRongDau, danDoanBay, tachNga } from './engine/congthuc.js';
-import { bangThoiGian, mauKhung, nangTran, chenMayDanh } from './engine/trandau.js';
+import { bangThoiGian, mauKhung } from './engine/trandau.js';
 
 const P = new URLSearchParams(location.search);
 const W = +(P.get('w') || 1920), H = +(P.get('h') || 1080), FPS = +(P.get('fps') || 24);
@@ -49,10 +49,8 @@ const tapDir = shotUrl.replace(/\/[^/]+$/, '');
 let G = {}; try { const r = await fetch(tapDir + '/giong.json'); if (r.ok) G = (await r.json())[S.ma] || {}; } catch { }
 const DAI = G.dai || S.dai || 4;
 const LINES = G.thoai || S.thoai || [];
-const VA_MAX = nangTran(S, DAI, FPS); // shot đánh cũ: khựng + tiếng theo lực + ramp thay quay chậm tràn lan (trandau.js)
 const TG = bangThoiGian(S, DAI, FPS); // cảnh đánh: speed ramp `toc_do` + khựng (hit-stop) ở va chạm (engine/trandau.js)
 if (S.may && !Array.isArray(S.may) && S.may.tu_dong) S.may = S.may.tu_dong === 'giao-dau' ? phuMayDanh(S.may, S, DAI) : phuMay(S.may, LINES, DAI); // tự chia góc máy cảnh thoại
-chenMayDanh(S, TG, DAI, VA_MAX); // shot đánh cũ một góc tĩnh → cắt theo va chạm; người nhận tóc giật + bụi
 
 const k = taoKhung(W, H); k.fps = FPS; k.gio = S.gio || 'chieu'; k.capNhat = []; k.tatDen = S.tat_den;
 k.FX = makePoints(k.scene, k.camera, H, 12000, true); k.DUST = makePoints(k.scene, k.camera, H, 9000, false);
