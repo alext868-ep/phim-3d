@@ -224,7 +224,7 @@ export function manSuong(k, s, mau, y) { // màn sương tròn bán kính 140 m,
 // cây tùng (phim-my-thuat): 5–6 tầng tán rủ, mép răng cưa lởm chởm, tầng dưới rộng sẫm → ngọn nhọn sáng; thân lộ dưới tán
 function tangTung(r, h, seed, c0, c1) { // V3 (phim-my-thuat): 40 cạnh × 5 tầng; mép xẻ 9–12 chùm kim rủ nhọn, gân kim dọc tầng (khe sẫm, gờ sáng), lốm đốm — cận không còn là tấm nhựa
   const n = 40; const g = new THREE.ConeGeometry(r, h, n, 5, true); const P = g.attributes.position; const col = []; const A = new THREE.Color(c0), B = new THREE.Color(c1); const L = 9 + (seed % 4);
-  for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i), z = P.getZ(i); const a = Math.atan2(z, x), u = y / h + 0.5; const f = ((a / 6.2832 * L + seed * 0.37) % 1 + 1) % 1, nhon = Math.pow(1 - Math.abs(f - 0.5) * 2, 2.2);
+  for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i), z = P.getZ(i); const a = Math.atan2(z, x), u = Math.max(0, y / h + 0.5) /* âm li ti → pow ra NaN = mép đen */; const f = ((a / 6.2832 * L + seed * 0.37) % 1 + 1) % 1, nhon = Math.pow(1 - Math.abs(f - 0.5) * 2, 2.2);
     const mep = Math.max(0, 1 - u / 0.38), gan = Math.sin(a * 31 + u * 9 + seed); let k = (1 + 0.26 * nhon * mep) * (1 + 0.045 * gan * (1 - u * 0.6));
     P.setXYZ(i, x * k, y - 0.16 * h * nhon * mep - 0.05 * h * mep, z * k);
     const c = A.clone().lerp(B, Math.pow(u, 0.9) * 0.85 + 0.15 * nhon * mep); c.multiplyScalar((0.84 + 0.14 * gan) * (0.86 + 0.28 * hash(Math.round(a * 11) * 37 + Math.round(u * 9), seed))); col.push(c.r, c.g, c.b); }
@@ -446,7 +446,7 @@ export const BOICANH = {
     mesh(geo, toon(0xb8956a), s, [0, 0.02, 0], { cast: false });
     for (const [x, z, sc] of [[0, 1.2, 1], [1.2, 1.5, 0.7], [-1.3, 1.3, 0.8], [2.4, 0.9, 0.5]]) mesh(new THREE.DodecahedronGeometry(0.35 * sc), toon(0x8a8276), s, [x, 0.18 * sc, z], { scale: [1.4, 0.7, 1], outline: 0.012 });
     box(s, 0.9, 0.42, 0.6, toon(0x8a8276), [0, 0.21, 1.5], { rot: [0, 0.1, 0] }); // tảng đá VL ngồi
-    ruongBacThang(s, [-4, -3.4, -14], { n: 8, r: 6, chin: true }); ruongBacThang(s, [12, -2.8, -8], { huong: -40, n: 6, r: 4, chin: true });
+    if (o.ruong !== false) ruongBacThang(s, [-4, -3.4, -14], { n: 8, r: 6, chin: true }); if (o.ruong !== false) ruongBacThang(s, [12, -2.8, -8], { huong: -40, n: 6, r: 4, chin: true });
     for (const [x, z] of [[-22, -30], [-18, -34], [24, -28]]) nha(s, { vi: [x, 0, z], huong: 20, w: 5, d: 3 });
     khoi(k, [-18, 4.5, -33], { cao: 6, co: 0.9, n: 30 }); khoi(k, [24, 4.2, -27], { cao: 5, co: 0.8, n: 26 });
     // xóm nhỏ quanh hai nhà cũ + vườn rau luống, đống rơm, rặng cây che chân trời (trước: bãi cỏ trơ)

@@ -1,0 +1,99 @@
+đồ đeo: "quan-tai-nho" của d0 chạm đất (điểm lung) → đổi "diem" hoặc "lech"
+đồ đeo: "quan-tai-nho" của d1 chạm đất (điểm lung) → đổi "diem" hoặc "lech"
+đồ đeo: "quan-tai-nho" của d2 chạm đất (điểm lung) → đổi "diem" hoặc "lech"
+đồ đeo: "quan-tai-nho" của d3 chạm đất (điểm lung) → đổi "diem" hoặc "lech"
+s11: khung trống (không thấy nhân vật nào) t=0.0
+s11: khung trống (không thấy nhân vật nào) t=0.5
+s11: khung trống (không thấy nhân vật nào) t=1.0
+s11: khung trống (không thấy nhân vật nào) t=1.5
+s11: khung trống (không thấy nhân vật nào) t=2.0
+s14: khung trống (không thấy nhân vật nào) t=2.5
+s14: khung trống (không thấy nhân vật nào) t=3.0
+s14: khung trống (không thấy nhân vật nào) t=3.5
+s14: khung trống (không thấy nhân vật nào) t=4.0
+s14: khung trống (không thấy nhân vật nào) t=4.5
+s13: khung trống (không thấy nhân vật nào) t=7.0 — đang có thoại
+s13: khung trống (không thấy nhân vật nào) t=7.5 — đang có thoại
+s13: khung trống (không thấy nhân vật nào) t=8.0 — đang có thoại
+s13: khung trống (không thấy nhân vật nào) t=8.5 — đang có thoại
+s13: khung trống (không thấy nhân vật nào) t=9.0
+s13: khung trống (không thấy nhân vật nào) t=9.5
+s15: khung trống (không thấy nhân vật nào) t=0.0
+s15: khung trống (không thấy nhân vật nào) t=0.5
+s15: khung trống (không thấy nhân vật nào) t=1.0
+s15: khung trống (không thấy nhân vật nào) t=1.5 — đang có thoại
+s15: khung trống (không thấy nhân vật nào) t=2.0 — đang có thoại
+s16: khung trống (không thấy nhân vật nào) t=0.0
+s16: khung trống (không thấy nhân vật nào) t=0.5
+s16: khung trống (không thấy nhân vật nào) t=1.0
+s16: khung trống (không thấy nhân vật nào) t=1.5
+s16: khung trống (không thấy nhân vật nào) t=2.0
+s16: khung trống (không thấy nhân vật nào) t=2.5
+s19: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
+s17: khung trống (không thấy nhân vật nào) t=16.5 — đang có thoại
+s17: khung trống (không thấy nhân vật nào) t=17.0 — đang có thoại
+s17: khung trống (không thấy nhân vật nào) t=17.5 — đang có thoại
+s17: khung trống (không thấy nhân vật nào) t=18.0 — đang có thoại
+s17: khung trống (không thấy nhân vật nào) t=18.5 — đang có thoại
+s17: khung trống (không thấy nhân vật nào) t=19.0 — đang có thoại
+s17: khung trống (không thấy nhân vật nào) t=19.5 — đang có thoại
+s17: khung trống (không thấy nhân vật nào) t=20.0 — đang có thoại
+s17: khung trống (không thấy nhân vật nào) t=20.5 — đang có thoại
+s22: tay vl che mặt t=11.0 → engine hạ tay (sửa shot cho gọn)
+đồ đeo: "quan-tai-nho" của a chạm đất (điểm lung) → đổi "diem" hoặc "lech"
+đồ đeo: "quan-tai-nho" của a chạm đất (điểm lung) → đổi "diem" hoặc "lech"
+s26: tay vl che mặt t=5.5 → engine hạ tay (sửa shot cho gọn)
+đồ đeo: "quan-tai-nho" của a chạm đất (điểm lung) → đổi "diem" hoặc "lech"
+đồ đeo: "quan-tai-nho" của b chạm đất (điểm lung) → đổi "diem" hoặc "lech"
+s27: đèn quá mạnh ở mặt → đã hạ đèn còn 29%
+s27: tay vl che mặt t=13.8 → engine hạ tay (sửa shot cho gọn)
+s28: đèn quá mạnh ở mặt → đã hạ đèn còn 29%
+s53: khung trống (không thấy nhân vật nào) t=0.0
+s53: khung trống (không thấy nhân vật nào) t=0.5
+s53: khung trống (không thấy nhân vật nào) t=1.0 — đang có thoại
+s53: khung trống (không thấy nhân vật nào) t=1.5 — đang có thoại
+s53: khung trống (không thấy nhân vật nào) t=2.0 — đang có thoại
+s52: khung trống (không thấy nhân vật nào) t=4.5 — đang có thoại
+s52: khung trống (không thấy nhân vật nào) t=5.0 — đang có thoại
+s52: khung trống (không thấy nhân vật nào) t=5.5 — đang có thoại
+s52: khung trống (không thấy nhân vật nào) t=6.0 — đang có thoại
+s56: đèn quá mạnh ở mặt → đã hạ đèn còn 31%
+s56: đèn quá mạnh ở mặt → đã hạ đèn còn 29%
+s55: tay vl che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s55: đèn quá mạnh ở mặt → đã hạ đèn còn 29%
+s58: khung trống (không thấy nhân vật nào) t=7.0 — đang có thoại
+s58: khung trống (không thấy nhân vật nào) t=7.5 — đang có thoại
+s58: khung trống (không thấy nhân vật nào) t=8.0 — đang có thoại
+s58: khung trống (không thấy nhân vật nào) t=8.5 — đang có thoại
+s58: khung trống (không thấy nhân vật nào) t=9.0 — đang có thoại
+s58: khung trống (không thấy nhân vật nào) t=9.5 — đang có thoại
+s59: người đang nói (vl) mất đầu khỏi khung t=15.5
+s59: khung trống (không thấy nhân vật nào) t=15.5 — đang có thoại
+s59: người đang nói (vl) mất đầu khỏi khung t=16.0
+s59: khung trống (không thấy nhân vật nào) t=16.0 — đang có thoại
+s59: người đang nói (vl) mất đầu khỏi khung t=16.5
+s59: khung trống (không thấy nhân vật nào) t=16.5 — đang có thoại
+s59: người đang nói (vl) mất đầu khỏi khung t=17.0
+s59: khung trống (không thấy nhân vật nào) t=17.0 — đang có thoại
+s59: người đang nói (vl) mất đầu khỏi khung t=17.5
+s59: khung trống (không thấy nhân vật nào) t=17.5 — đang có thoại
+s59: người đang nói (vl) mất đầu khỏi khung t=18.0
+s59: khung trống (không thấy nhân vật nào) t=18.0 — đang có thoại
+s59: người đang nói (vl) mất đầu khỏi khung t=18.5
+s59: khung trống (không thấy nhân vật nào) t=18.5 — đang có thoại
+s63: khung trống (không thấy nhân vật nào) t=2.0
+s63: khung trống (không thấy nhân vật nào) t=2.5
+s63: khung trống (không thấy nhân vật nào) t=3.0
+s66: khung trống (không thấy nhân vật nào) t=0.0
+s66: người đang nói (vl) mất đầu khỏi khung t=0.5
+s66: khung trống (không thấy nhân vật nào) t=0.5 — đang có thoại
+s66: người đang nói (vl) mất đầu khỏi khung t=1.0
+s66: khung trống (không thấy nhân vật nào) t=1.0 — đang có thoại
+s66: người đang nói (vl) mất đầu khỏi khung t=1.5
+s66: khung trống (không thấy nhân vật nào) t=1.5 — đang có thoại
+s66: người đang nói (vl) mất đầu khỏi khung t=2.0
+s66: khung trống (không thấy nhân vật nào) t=2.0 — đang có thoại
+s66: người đang nói (vl) mất đầu khỏi khung t=2.5
+s66: khung trống (không thấy nhân vật nào) t=2.5 — đang có thoại
+s66: người đang nói (vl) mất đầu khỏi khung t=3.0
+s66: khung trống (không thấy nhân vật nào) t=3.0 — đang có thoại

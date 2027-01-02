@@ -8,6 +8,7 @@ def mac(S):
     # s24: Vương Trác nói mà quay lưng -> quay ra trước mặt
     s['s24']['may'] = [dict(t=0, vi=dict(nv='vt', bo='dau', goc=30, xa=1.3, cao=-0.12), nhin=dict(nv='vt', bo='dau', lech=[0, -0.1, 0]), fov=34)]
     # s29: nhìn thẳng xuống bãi cỏ trống -> bay lướt qua làng, thấy nhà, ruộng, núi
+    s['s29']['bc'] = dict(s['s29'].get('bc', {}), ruong=False)  # nhìn từ trên cao: ruộng bậc thang chìm đất thành vòng nhựa
     s['s29']['may'] = [dict(t=0, vi=[14, 17, 14], nhin=[2, 0, -18], fov=50, tuyen=True, den=dict(vi=[-8, 20, 2], nhin=[-20, 0, -32]))]
     # --- vòng 2 (xem nháp 480p) ---
     for m in ('s01a', 's01b', 's01c'):  # tam sư huynh đang nói mà mất đầu -> ngang tầm mắt, qua vai thí sinh
