@@ -286,7 +286,9 @@ export function phuThoai(S, LINES, dai, defs) {
         m = k3 === 0 ? { kieu: 'qua-vai-diem', nv: nghe, diem: N, ong: 32 } : k3 === 1 ? { kieu: 'can', nv: nghe, ong: 85, goc: 20 }
           : k3 === 2 ? { vi: [N[0] * 0.55, Math.max(1.2, N[1] * 0.7), N[2] * 0.55 + 2.2], nhin: N, fov: 46, khung: 'giua' } : { kieu: 'goc-thap', nv: nghe, ong: 28 }; }
       else if (nghe) m = lan % 2 ? { kieu: 'can', nv: nghe, ong: 85 } : { kieu: 'trung', nv: nghe, ong: 50, goc: -32 }; // trước là góc thấp: máy hay chui vào xe hàng/ tán cây → khung đen (tập 34 s31, s33)
-      if (!m) continue; out.push({ ...m, t: +(tc - (tc === l.at ? 0.1 : 0)).toFixed(2), tay: 0.15 }); lan++; tCuoi = tc; }
+      if (!m) continue; out.push({ ...m, chen: 1, t: +(tc - (tc === l.at ? 0.1 : 0)).toFixed(2), tay: 0.15 }); lan++; tCuoi = tc; }
   });
-  out.sort((a, b) => (a.t ?? 0) - (b.t ?? 0)); const res = []; for (const m of out) { if (res.length && (m.t ?? 0) - (res[res.length - 1].t ?? 0) < 0.9) res[res.length - 1] = m; else res.push(m); } return res;
+  out.sort((a, b) => (a.t ?? 0) - (b.t ?? 0)); const res = []; for (const m of out) { const tr = res[res.length - 1], g = tr ? (m.t ?? 0) - (tr.t ?? 0) : 9;
+    // chỉ gộp khi dính góc máy TỰ CHÈN (giữ góc người viết); cú cắt nhanh viết tay (cảnh đánh 0,3–0,8 s) phải giữ nguyên — trước đây bị nuốt hết
+    if (g < 0.9 && m.chen && !tr.chen) continue; if (g < 0.9 && (tr?.chen || g < 0.04)) { res[res.length - 1] = tr.chen && !m.chen ? m : { ...m }; continue; } res.push(m); } return res;
 }

@@ -16,6 +16,10 @@ XEM = dict(cm=dict(ma=CM, hd=[dict(hd='dung', vi=[-5.2, -1.6], huong=80, tay='sa
 S = tran_dau('k', a=dict(id='tl', ma=TL, vi=[-1.8, 0.0], mau='luc'), b=dict(id='lp', ma=LP, vi=[1.8, 0.0], mau='lam'),
              chieu_thuc=dict(a=['chi', 'can'], b=['chuong', 'can'], dai=dict(ai='a', loai='sen-kiem', dap='phan')),
              cuong_do=2, thoi_luong=26, nen=NEN, cao=0.6, thang='b', xem=XEM, xem_phan_ung=['cm', 'ad'], seed=24, ben=1)
+# Mac: toàn cảnh mặc định (trục +25/+40/−20) rơi vào bia đá góc đài → xoay về giữa hai bia, bỏ đá tiền cảnh
+for s in S:
+    for m in s['may']:
+        if m.get('kieu') == 'toan-canh': m['goc'] = dict(ka=176, ke=168, kf=186).get(s['ma'], m['goc']); m.pop('tien_canh', None)
 S[0].setdefault('chu', []).append(dict(text='Triệu Long — Liễu Phong', kieu='goc', tu=0.3, den=2.6))
 S[0]['hk']['fade_vao'] = 0.4; S[-1]['hk']['fade_ra'] = 0.6
 
