@@ -187,3 +187,5 @@ s65: ton lọt vào đồ vật → đẩy ra 0.36m
 s66: ton lọt vào đồ vật → đẩy ra 0.36m
 s67: ton lọt vào đồ vật → đẩy ra 0.36m
 s68: ton chìm 0.16m → bù
+s28: tay vl che mặt t=0.5 → engine hạ tay (sửa shot cho gọn)
+s55: tay ton che mặt t=1.6 → engine hạ tay (sửa shot cho gọn)
