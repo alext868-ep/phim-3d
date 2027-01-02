@@ -1,3 +1,5 @@
+🎬 **03/01/2027 — CHỦ DỰ ÁN: RENDER NGAY TẬP 46 NHÁP (854x480), ƯU TIÊN SỐ 1.** Xoay vòng đã có 'ĐÃ SỬA' → GỠ lệnh dừng. Mac: git pull, dựng tap-46 nháp trước mọi việc khác (đã để đầu HANG-RENDER), upload Releases phim-moi-nhat, rồi tiếp hàng.
+
 🛑 **02/01/2027 — LỖI NẶNG: nhân vật/ cảnh XOAY VÒNG TÍT (chủ dự án thấy ở mau-dung, T46).** Mac TẠM DỪNG dựng nháp/ nét mới cho tới khi có dòng 'ĐÃ SỬA (xoay vòng)' ở tệp này (phim-dung-phim/ phim-dien-xuat/ phim-my-thuat đang sửa).
 - 02/01 23:34 (Mac) **Xoay vòng — ĐÃ TÌM RA GỐC, đã đẩy bản sửa; CHỜ máy chủ xác nhận để gỡ lệnh dừng (Mac chưa dựng lại).**
   - Gốc: `dienxuat.js` "người nghe xoay thân về người nói" (`xoay_nghe`). Ngô Vũ nói, A Mộc xoay về Ngô Vũ; Ngô Vũ ngồi trên vai A Mộc (`theo_nv`) nên xoay theo → vòng lặp, ~6 vòng/s từ giây 1,5 (s30: 9.360° cộng dồn). Sửa: không xoay khi người nói bám trên người nghe/ cách < 0,6 m → còn 97°.
