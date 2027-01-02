@@ -23,7 +23,7 @@ export const PRESET = {
   'hang': { da_mau: [1, 0.86, 0.78], mat_max: 0.45, da_am: 0.08, do_max: 1.0, vet: 0.25, ao: 4.5, phoi: 1.15, tm: 'agx', tp: 1.35, bh: 0.95, key: 1.5, fill: 0.5, rim: [0x9fd0ff, 1.5], vien: [0.3, 0.45, 0.55, 3.0], bong: [0.45, 0.55, 0.7],
     suong: { mau: [0.2, 0.21, 0.26], dac: 0.05, tu: 3, max: 0.6 }, nen: { lanh: 0.3, nhat: 0.3, toi: 0.3 }, tach: { bong: [0, 0.024, 0.042], sang: [0.06, 0.042, 0], can: 0.55 },
     bloom: { manh: 0.75, nguong: 1.3, rong: 0.5 }, tia: 0.9, gian: 0.035, vignette: 0.6 },
-  'trong-nha': { mat_max: 0.62, da_am: 0.04, do_max: 1.0, vet: 0.2, ao: 4.0, phoi: 1.1, tm: 'agx', tp: 1.2, bh: 1.05, key: 1.2, fill: 0.7, rim: [0xbcd4ff, 1.3], vien: [0.35, 0.4, 0.55, 3.2], bong: [0.6, 0.62, 0.85],
+  'trong-nha': { da_mau: [1, 0.84, 0.73], mat_max: 0.52, da_am: 0.07, do_max: 1.0, vet: 0.2, ao: 4.0, phoi: 1.1, tm: 'agx', tp: 1.2, bh: 1.05, key: 1.2, fill: 0.7, rim: [0xbcd4ff, 1.3], vien: [0.35, 0.4, 0.55, 3.2], bong: [0.6, 0.62, 0.85],
     suong: { mau: [0.35, 0.3, 0.28], dac: 0.03, tu: 4, max: 0.35 }, nen: { lanh: 0.25, nhat: 0.2, toi: 0.2 }, tach: { bong: [0, 0.018, 0.048], sang: [0.06, 0.03, -0.006], can: 0.5 },
     bloom: { manh: 0.7, nguong: 1.3, rong: 0.55 }, tia: 0.55, gian: 0.03, vignette: 0.5 },
   'le-hoi': { bh_sang: 1.4, mat_max: 0.6, da_am: 0.05, do_max: 1.0, vet: 0.45, ao: 3.0, phoi: 1.1, tm: 'agx', tp: 1.2, bh: 1.2, key: 1.15, fill: 0.7, rim: [0x88aaff, 1.6], vien: [0.3, 0.38, 0.65, 3.2], bong: [0.55, 0.55, 0.9],
@@ -50,7 +50,7 @@ export const PRESET = {
   'tran-dau': { da_am: 0.04, vet: 0.4, keyNv: 0.45, phoi: 1.0, tm: 'aces', tp: 1.32, bh: 1.05, key: 1.4, fill: 0.55, rim: [0xa8c8ff, 2.0], vien: [0.35, 0.45, 0.75, 3.0], bong: [0.5, 0.55, 0.85],
     suong: { mau: [0.25, 0.3, 0.45], dac: 0.02, tu: 8, max: 0.55 }, nen: { lanh: 0.3, nhat: 0.35, toi: 0.18 }, tach: { bong: [0, 0.018, 0.06], sang: [0.06, 0.024, -0.012], can: 0.5 },
     bloom: { manh: 0.7, nguong: 1.3, rong: 0.6 }, tia: 0.4, gian: 0.035, vignette: 0.55 },
-  'may-xam': { phoi: 1.0, tm: 'agx', tp: 1.28, den: 0.035, bh: 1.05, key: 1.2, fill: 0.75, troi_toi: 0.35, mat_max: 0.7, troi: [0.55, 0.62, 0.8], rim: [0xdde6ff, 1.4], vien: [0.38, 0.44, 0.55, 3.2], bong: [0.55, 0.62, 0.85],
+  'may-xam': { da_mau: [1, 0.92, 0.85], da_am: 0.05, phoi: 1.0, tm: 'agx', tp: 1.28, den: 0.035, bh: 1.05, key: 1.2, fill: 0.75, troi_toi: 0.35, mat_max: 0.6, troi: [0.55, 0.62, 0.8], rim: [0xdde6ff, 1.4], vien: [0.38, 0.44, 0.55, 3.2], bong: [0.55, 0.62, 0.85],
     suong: { mau: [0.5, 0.58, 0.7], dac: 0.018, tu: 9, max: 0.45 }, nen: { lanh: 0.3, nhat: 0.15, toi: 0.1 }, tach: { bong: [-0.02, 0.03, 0.09], sang: [0.045, 0.022, -0.012], can: 0.5 },
     bloom: { manh: 0.35, nguong: 1.3, rong: 0.5 }, tia: 0.15, gian: 0.035, vignette: 0.5 }, // trời âm u kiểu điện ảnh: lam thép lạnh, tương phản, da ấm (lượt 29)
 };
