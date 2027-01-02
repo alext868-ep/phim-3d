@@ -301,3 +301,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 47: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-47.md, cuối chương 94 – 95 "Thi Âm Tông")
 - Tập 48: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-48.md, chương 96 – đầu 97 "Lô đỉnh")
 - Tập 49: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-49.md, cuối chương 97 – 98 "Biến lớn")
+- Tập 50: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-50.md, chương 99–100 "Thạch châu") · **hết lô chương 91–100**
