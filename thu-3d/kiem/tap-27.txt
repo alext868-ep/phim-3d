@@ -11,3 +11,7 @@ s48: vl lơ lửng 0.19m → bù
 s49: vl lơ lửng 0.19m → bù
 s49: máy mốc 0 cắt đầu → ngóc máy (vl, t=0.0)
 s51: khung trống (không thấy nhân vật nào) t=0.0
+s14: khung trống (không thấy nhân vật nào) t=1.0
+s14: khung trống (không thấy nhân vật nào) t=1.5
+s14: khung trống (không thấy nhân vật nào) t=2.0
+s14: khung trống (không thấy nhân vật nào) t=2.5

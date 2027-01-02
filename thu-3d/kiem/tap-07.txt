@@ -457,3 +457,4 @@ s51: vl chìm 0.16m → bù
 s52: vl chìm 0.16m → bù
 s53: vl lọt vào đồ vật → đẩy ra 0.21m
 s53: đèn quá mạnh ở mặt → đã hạ đèn còn 31%
+s24: vl lọt vào đồ vật → đẩy ra 0.11m

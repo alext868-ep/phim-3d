@@ -66,3 +66,23 @@ s22: qc2 chìm 0.30m → bù; qc1 chìm 0.30m → bù
 s24: qc5 chìm 0.30m → bù
 s26: qc0 chìm 0.30m → bù
 s32: qc5 chìm 0.30m → bù
+s34: khung trống (không thấy nhân vật nào) t=0.0
+s34: khung trống (không thấy nhân vật nào) t=0.5 — đang có thoại
+s34: khung trống (không thấy nhân vật nào) t=1.0 — đang có thoại
+s34: khung trống (không thấy nhân vật nào) t=1.5 — đang có thoại
+s34: khung trống (không thấy nhân vật nào) t=2.0 — đang có thoại
+s34: khung trống (không thấy nhân vật nào) t=2.5 — đang có thoại
+s34: khung trống (không thấy nhân vật nào) t=3.0 — đang có thoại
+s34: khung trống (không thấy nhân vật nào) t=3.5 — đang có thoại
+s34: khung trống (không thấy nhân vật nào) t=4.0 — đang có thoại
+s34: khung trống (không thấy nhân vật nào) t=4.5 — đang có thoại
+s34: khung trống (không thấy nhân vật nào) t=5.0 — đang có thoại
+s35: tay cm che mặt t=2.5 → engine hạ tay (sửa shot cho gọn)
+s37: vl chìm 0.60m → bù
+s36: qc6 chìm 0.30m → bù; qc7 chìm 0.30m → bù
+s36: khung trống (không thấy nhân vật nào) t=3.0
+s36: khung trống (không thấy nhân vật nào) t=3.5
+s38: vl chìm 0.60m → bù
+s39: khung trống (không thấy nhân vật nào) t=0.0
+s39: khung trống (không thấy nhân vật nào) t=0.5 — đang có thoại
+s39: khung trống (không thấy nhân vật nào) t=1.0 — đang có thoại
