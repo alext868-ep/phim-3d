@@ -45,25 +45,29 @@ description: Quy trình DUY NHẤT làm phim Tiên Nghịch 3D toon (three.js + 
 10. **Tự quyết, không đánh dấu (?)**: chỗ truyện không tả / chưa rõ (ngoại hình, tính cách, giọng, thoại, phong cách) thì tự thiết kế cho đẹp, hợp tiên hiệp, nhất quán rồi làm luôn — không ghi "(?)", không hỏi lại. Quần chúng: 1 mẫu, nhân bản bằng đổi màu/tỉ lệ.
 11. Chủ dự án chỉ nêu VÍ DỤ; Claude chịu trách nhiệm nội dung và tự quyết chuyên môn. Chỉ hỏi khi đụng tiền, tài khoản, hoặc đổi hướng lớn.
 
-## Tiêu chí review thẩm mỹ (chủ dự án yêu cầu 02/01/2027 — Mac và mọi phiên dùng chung)
-Review kỹ thuật (xuyên, lơ lửng, khung trống, cháy sáng) CHƯA ĐỦ. Mỗi tập nháp phải chấm thêm 13 tiêu chí, mỗi tiêu chí 1–5 điểm (xem tờ ảnh tổng: `ffmpeg -i tap-NN-nhap.mp4 -vf "fps=1/10,scale=320:-2,tile=6x6" -frames:v 1 to.jpg`, chạy ưu tiên thấp). **Không đạt ≥ 3 ở MỌI tiêu chí thì không render bản nét** — sửa bối cảnh/ engine/ shot trước.
+## Tiêu chí review thẩm mỹ — THANG v2 (chủ dự án 02/01/2027: "nâng tiêu chuẩn để mọi người vào xem và theo dõi")
+Chuẩn so sánh: **khán giả YouTube xem donghua tiên hiệp 3D**. Điểm 3 = "người làm xem được", CHƯA đủ cho khán giả. **Đích: ≥ 4 ở MỌI mặt** (4 = khán giả không thấy gì gợn mắt). Chấm theo tập, ghi ví dụ shot/ giây; mặt nào thấp nhất quyết định việc sửa trước. Mọi phiên (review, Mac, my-thuat, 3d) dùng chung bảng này. Xem tờ khung: `ffmpeg -i tap.mp4 -vf "fps=1/6,scale=480:-2,tile=4x4" k-%02d.jpg` (ưu tiên thấp).
 
-| # | Tiêu chí | 1–2 điểm (phải sửa) | 3 điểm (đạt) | 4–5 điểm (đẹp) |
-|---|---|---|---|---|
-| 1 | Bối cảnh có chiều sâu | mặt phẳng trơn, nền trống, một lớp | có tiền/ trung/ hậu cảnh, có chất liệu | nhiều tầng, chất liệu đá/ gỗ/ vải rõ, chi tiết đời sống |
-| 2 | Ánh sáng có chủ đích | phẳng đều, cháy trắng, tối mù | có nguồn sáng rõ, có bóng | ánh sáng kể chuyện: tia sáng, viền sáng, tương phản ấm/ lạnh |
-| 3 | Đạo cụ có hình khối | que/ tấm/ khối trơn (xương như que, thư là giấy trắng) | nhận ra vật | có chi tiết thật (khớp xương, chữ + nếp gấp, men bát…) |
-| 4 | Nhân vật diễn | đứng đơ, không nhìn nhau | có tư thế, nhìn đúng người | cử chỉ theo thoại, biểu cảm, phản ứng |
-| 5 | Bố cục khung | chủ thể lệch/ cắt đầu, khung trống, nhìn thẳng mặt thú | chủ thể rõ | quy tắc 1/3, có điểm nhấn, khoảng thở, tiền cảnh che khung |
-| 6 | Màu sắc thống nhất theo cảm xúc | một màu gắt (đỏ rực, xám chết) suốt cảnh | hợp giờ/ nơi | bảng màu có chủ đích theo cảm xúc, chuyển màu theo nhịp truyện |
-| 7 | Hiệu ứng không khí | sương cháy trắng che mặt, không có gì | có bụi/ sương/ khói vừa phải | không khí làm cảnh sống (bụi trong tia sáng, lá bay, hơi thở) |
-| 8 | Nhịp cắt | một cú máy kéo dài > 8 s khi có thoại dài, cắt giật | cắt theo câu thoại | đổi góc theo cảm xúc, có cận – trung – toàn |
-| 9 | Phụ đề/ chữ | dài > 2 dòng, che mặt, lỗi chữ | ≤ 2 dòng, dễ đọc | chú thích tên/ mốc thời gian gọn, đẹp |
-| 10 | Tương phản màu (02/01) | cả khung một tông (toàn be/ nâu/ cam), nhân vật chìm vào nền | nhân vật tách nền bằng sáng-tối | tách nóng-lạnh rõ: nắng/ đèn ấm, bóng/ trời lạnh; điểm nhấn màu có chủ đích |
-| 11 | Chiều sâu khung (02/01) | nền phông phẳng, mọi thứ cùng độ nét/ độ sáng, nhân vật dàn hàng ngang | có tiền/ trung/ hậu, người đứng chéo | tiền cảnh che mép, xoá phông cận cảnh, sương xa, người xếp tam giác theo chiều sâu |
-| 12 | Ngôn ngữ máy quay điện ảnh (02/01) | khung chính diện ngang tầm mắt mọi cú, lối truyện tranh | đổi cỡ cảnh + góc theo nhịp | tiêu cự có chủ đích (24–35 toàn, 50 trung, 85–135 cận), OTS giữ trục 180°, góc thấp/ cao có lý do, máy chuyển động mượt có động cơ |
-| 13 | Tư thế tự nhiên (02/01) | đứng nghiêm đơ, tay xuôi thẳng, không nhìn nhau | có trọng tâm, cử chỉ theo thoại | diễn bằng cả thân: dồn chân, tay theo vai/ tâm trạng (chắp sau lưng, bão quyền, chống cằm…), mắt nhìn đúng chỗ |
+| # | Mặt | 2 (phải sửa) | 3 (người làm xem được) | 4 (khán giả không gợn — ĐÍCH) | 5 (ngang donghua tốt) |
+|---|---|---|---|---|---|
+| 1 | Nguyên tác & dễ hiểu | bỏ/ đảo tình tiết, người mới không theo được | đủ tình tiết, có dẫn truyện/ chú thích | người chưa đọc truyện hiểu ai, vì sao, chuyện gì; nội tâm rõ; không lê thê | kể có nhịp, cài đặt – trả ý, đoạn cao trào được dồn nén đúng chỗ |
+| 2 | Nhân vật | sai giai đoạn/ đổi mặt giữa tập, mặt cháy trắng, quần chúng nhân bản | mặt đúng vai, đồng nhất, biểu cảm cơ bản | biểu cảm theo câu thoại (giận, đau, cười khẩy…), mắt có hồn, quần chúng khác mặt | vi biểu cảm (mí, mày, môi), dáng/ khí chất riêng từng vai |
+| 3 | Cầm nắm & tay | đồ lơ lửng cạnh tay, xuyên, sai hướng | đồ dính tay đúng hướng | ngón ôm đúng kiểu đồ (nắm/ kẹp/ đỡ), tay đổi tư thế khi nhấc/ đặt, không xuyên, mắt nhìn theo đồ | đồ có trọng lượng (vai/ khuỷu chùng), tay kia hỗ trợ tự nhiên, không lỗi nào cả tập |
+| 4 | Tư thế, diễn, đi lại | đứng/ ngồi đơ > 5 s nhiều lần, trượt chân, tay xuôi thẳng | có trọng tâm, cử chỉ cơ bản nhưng lặp, đôi chỗ đơ | diễn bằng cả thân theo cảm xúc, người nghe phản ứng, đi/ chạy không trượt, chuyển tư thế mượt | diễn xuất có nhịp anime (đánh trên hai, giữ dáng), không tư thế nào lặp lộ |
+| 5 | Vải áo, tóc | xuyên thân, cứng như ống, giật | tà/ tóc đung đưa, ít xuyên | tay áo/ tà/ tóc theo chuyển động + gió, không xuyên ở cận | vải có trọng lượng, linh áp làm áo tóc bay có chủ đích |
+| 6 | Bối cảnh | nền trơn, khối nguyên thuỷ lộ rõ (chóp, hộp, bụi khối to), lặp | đủ đồ, có tầng, nhưng low-poly/ lặp nhận ra | chi tiết đời sống + chất liệu, nhiều tầng sâu, không vật nào "giả" ở cỡ cảnh đang dùng | nơi chốn có bản sắc riêng, nhìn là nhớ |
+| 7 | Ánh sáng | phẳng đều, cháy trắng, tối mù | có nguồn sáng, có bóng | ánh sáng kể chuyện (hướng, viền, ấm/ lạnh) ở mọi cảnh, mặt luôn đọc được | ánh sáng đổi theo cảm xúc/ thời gian trong cảnh |
+| 8 | Màu & tương phản | một tông xám/ be/ đỏ suốt cảnh | hợp giờ/ nơi, nhân vật tách nền | bảng màu có chủ đích, tách nóng–lạnh, điểm nhấn màu | màu dẫn cảm xúc theo mạch tập |
+| 9 | Máy quay & bố cục | chính diện ngang mắt mọi cú, cắt đầu, khung trống, lối truyện tranh | đổi cỡ cảnh + góc theo nhịp | ngôn ngữ điện ảnh: 1/3, tiền cảnh, OTS giữ trục, góc thấp/ cao có lý do, máy chạy có động cơ | cú máy đáng nhớ (theo kiếm, xoáy quanh đòn, lộ cảnh) |
+| 10 | Nhịp dựng & chuyển cảnh | một góc > 8 s khi thoại, hội thoại dài toàn cận, cắt giật | cắt theo câu thoại, 3–6 s/shot | đổi nhịp theo cảm xúc, J/L-cut, chuyển cảnh có ý, không đoạn nào dài lê | nhịp tạo hồi hộp/ dư âm rõ |
+| 11 | FX tiên hiệp & đánh | đấm đá võ thường, FX che mặt, vật pháp bảo là tấm dẹt | có pháp thuật, có màu linh lực | đủ 4 nhịp (chuẩn bị – ra chiêu – va chạm – dư âm), hit-stop, pháp bảo có khối, nhiều góc | khối đánh đặc sắc, quay chậm khoảnh khắc đinh, linh áp lên môi trường |
+| 12 | Giọng, tiếng, nhạc | giọng máy đều đều, sai vai, quá nhỏ/ vỡ | đúng giới/ tuổi, chuẩn −14 LUFS | giọng phân biệt vai + có cảm xúc (giận, sợ, thì thầm), tiếng động khớp hành động, nhạc theo cảnh | diễn giọng tốt, thiết kế âm làm cảnh lớn lên |
+| 13 | Phụ đề & chữ | > 2 dòng, che mặt, lỗi chữ | ≤ 2 dòng, dễ đọc | chú thích tên/ chiêu/ địa danh gọn đẹp, không đè mặt, khớp giọng | chữ thiết kế theo phong cách phim |
+| 14 | Lỗi kỹ thuật | khung trống/ đen, lơ lửng, nhấp nháy, máy trong vật, lẫn shot cũ–mới | lỗi lẻ tẻ | không lỗi nào khán giả nhận ra cả tập | — |
+| 15 | **Đồ đeo** (kiếm hông, túi trữ vật, hồ lô, ngọc bội, hộp/ kiếm lưng, vòng tay, túi gấm…) | thiếu đồ truyện có, che khung, xuyên thân, sai chỗ | có đúng đồ, đúng chỗ khi đứng | đúng vị trí theo giải phẫu + trang phục, lắc theo người, không xuyên khi đi/ chạy/ ngồi, rút/ cất chuyển tay mượt | đồ đeo kể chuyện (lộ ra đúng lúc, phát sáng khi dùng) |
+
+**Luật render (thang v2):** không render bản nét nếu có mặt < 3; tập mới phải ≥ 3 mọi mặt và có ít nhất một nửa số mặt ≥ 4. Thang cũ 13 tiêu chí (trước 02/01 chiều) bỏ; điểm cũ không so trực tiếp với thang v2.
 
 **MỐC CHẤT LƯỢNG MỚI (02/01/2027): `thu-3d/shot/mau-chuan/` m01–m04** (toàn cảnh núi tiên, đối thoại OTS chiều tà, cận đêm trăng, khối pháp thuật). Tập mới phải đạt mức này. Công cụ: hậu kỳ `engine/dienanh.js` (tự bật), kiểu máy `kieu` trong `may`, tư thế/ hiệu ứng mới — xem `thu-3d/ENGINE.md` mục ĐIỆN ẢNH. Viết shot mới: ưu tiên `kieu` (hai-nguoi/ ots/ can/ goc-thap/ toan-canh…) thay vì toạ độ máy tay, mỗi cảnh thoại ít nhất 1 toàn thiết lập + cặp OTS/ cận; không dàn nhân vật hàng ngang.
 
-Ghi điểm + việc sửa theo shot vào `xuat/REVIEW-THAM-MY.md`. Tư liệu thêm chỉ dùng CC0/ CC-BY (ghi `thu-3d/GIAY-PHEP.md`). Chất liệu/ đạo cụ dùng lại: `thu-3d/engine/chatlieu.js` (vân đá, khối đá lồi lõm, nhũ đá, xương/ sọ/ lồng ngực, lá thư có chữ, tia sáng lọt khe).
+Ghi điểm + việc sửa theo shot vào `xuat/REVIEW-VONG-NN.md` (phim-review) và `xuat/BACKLOG-CAI-TIEN.md`. Tư liệu thêm chỉ dùng CC0/ CC-BY (ghi `thu-3d/GIAY-PHEP.md`). Chất liệu/ đạo cụ dùng lại: `thu-3d/engine/chatlieu.js` (vân đá, khối đá lồi lõm, nhũ đá, xương/ sọ/ lồng ngực, lá thư có chữ, tia sáng lọt khe).

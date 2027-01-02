@@ -5,18 +5,18 @@ CHỦ DỰ ÁN: "Tối ưu chung chứ. Làm ra một bản Releases thì xem c�
 
 Quy trình mỗi vòng:
 1. git pull. Tải bản nháp/ nét mới nhất (gh release download … -R alext868-ep/phim-3d; 404 thì báo, không dùng token), trích khung dày ở các đoạn có: đối thoại, cầm nắm, đi lại, giao đấu/ pháp thuật, cảnh đông người, toàn cảnh, đêm/ trong nhà. Nghe thử giọng/ nhạc (đọc thông số, độ lớn bằng ffmpeg volumedetect/ ebur128).
-2. Chấm THEO BẢNG 14 MẶT (1–5 điểm, ghi ví dụ shot cụ thể): (1) trung thành nguyên tác & dễ hiểu; (2) nhân vật (mặt, tóc, biểu cảm, đúng giai đoạn); (3) cầm nắm & tay; (4) tư thế/ diễn xuất/ đi lại (trượt chân, đứng đơ); (5) vải áo/ tóc chuyển động, xuyên; (6) bối cảnh (chi tiết, chiều sâu, cây, địa hình, nội thất); (7) ánh sáng; (8) màu & tương phản; (9) máy quay & bố cục (điện ảnh, không truyện tranh); (10) nhịp dựng & chuyển cảnh; (11) hiệu ứng tiên hiệp & cảnh đánh; (12) giọng đọc (đúng vai, cảm xúc, tốc độ), tiếng động, nhạc, độ lớn; (13) phụ đề & chữ; (14) lỗi kỹ thuật (khung trống, lơ lửng, nhấp nháy, giật).
-3. Ghi xuat/REVIEW-VONG-NN.md (điểm 14 mặt, so với vòng trước: mặt nào tăng/ giảm) và cập nhật xuat/BACKLOG-CAI-TIEN.md: danh sách cải tiến xếp theo (tác động × số tập ảnh hưởng), mỗi mục ghi: mặt, mô tả, CHỦ (phim-my-thuat = đồ hoạ engine/ cầm nắm/ tư thế/ FX; phim-3d = shot/ giọng/ nhịp; phim-kb = kịch bản/ nguyên tác; Mac = nhân vật/ render/ vải trong VRoid), tiêu chí "xong".
+2. Chấm THEO THANG v2 — 15 MẶT (bảng mốc 2/3/4/5 ở .claude/skills/phim-3d/SKILL.md mục "Tiêu chí review thẩm mỹ — THANG v2"; chuẩn = khán giả YouTube xem donghua tiên hiệp 3D; 3 = người làm xem được, 4 = khán giả không gợn = ĐÍCH mọi mặt): (1) nguyên tác & dễ hiểu; (2) nhân vật; (3) cầm nắm & tay; (4) tư thế/ diễn/ đi lại; (5) vải áo/ tóc; (6) bối cảnh; (7) ánh sáng; (8) màu & tương phản; (9) máy quay & bố cục; (10) nhịp dựng; (11) FX tiên hiệp & đánh; (12) giọng/ tiếng/ nhạc; (13) phụ đề & chữ; (14) lỗi kỹ thuật; (15) ĐỒ ĐEO (kiếm hông, túi trữ vật, hồ lô, ngọc bội, hộp lưng, vòng tay, túi gấm…: đúng vị trí giải phẫu + trang phục, di chuyển theo người, không xuyên, không che khung). Ghi ví dụ shot/ giây cho mọi điểm < 4. Ghi rõ "thang v2" ở đầu tệp review.
+3. Ghi xuat/REVIEW-VONG-NN.md (điểm 15 mặt thang v2, so với vòng trước: mặt nào tăng/ giảm) và cập nhật xuat/BACKLOG-CAI-TIEN.md: danh sách cải tiến xếp theo KHOẢNG CÁCH TỚI MỐC 4 (mặt thấp nhất trước) × số tập ảnh hưởng, mỗi mục ghi: mặt, mô tả, CHỦ (phim-my-thuat = đồ hoạ engine/ cầm nắm/ tư thế/ FX; phim-3d = shot/ giọng/ nhịp; phim-kb = kịch bản/ nguyên tác; Mac = nhân vật/ render/ vải trong VRoid), tiêu chí "xong".
    QUAN TRỌNG: ưu tiên sửa ở TẦNG CHUNG (engine/ mẫu/ công thức) để MỌI tập cùng tốt lên, không vá lẻ từng shot. Sau khi tầng chung đổi → ghi "RENDER LẠI TOÀN BỘ (phiên bản vN)" để Mac render lại mọi tập theo thứ tự.
-4. Mặt nào < 3 điểm ở vòng này thì vòng sau phải tăng; nếu không tăng → nâng mức ưu tiên lên đầu backlog và ghi rõ lý do chưa tăng.
+4. Mặt nào < 4 điểm (thang v2) ở vòng này thì vòng sau phải tăng hoặc có kế hoạch rõ; nếu không tăng → nâng mức ưu tiên lên đầu backlog và ghi rõ lý do chưa tăng.
 5. Commit + push (chỉ tệp review/ backlog của bạn). Gửi tóm tắt vòng cho chủ dự án: node C:\Users\Administrator\claude-tele-2\send-doc.mjs "Review vong NN" xuat/REVIEW-VONG-NN.md.
 Các phiên khác: đầu mỗi lượt phải đọc xuat/BACKLOG-CAI-TIEN.md và nhận mục của mình (ghi "ĐANG LÀM/ XONG").
-Báo cáo ngắn: điểm 14 mặt vòng này, 5 cải tiến chung quan trọng nhất đã giao.
+Báo cáo ngắn: điểm 15 mặt (thang v2) vòng này, 5 cải tiến chung quan trọng nhất đã giao.
 
 NHỊP: mở đầu lượt, so thời gian cập nhật các tệp trên Releases với vòng review trước (ghi ở đầu xuat/REVIEW-VONG-NN.md gần nhất). Nếu chưa có video mới từ vòng trước → không review lại; chỉ kiểm backlog xem mục nào đã XONG/ quá hạn, nhắc lại ưu tiên, rồi kết thúc lượt ngắn.
 
 
-REVIEW TỔNG THỂ DỰ ÁN (chủ dự án 02/01/2027: 'review tổng thể chứ đâu phải chỉ mình video', từ cái nhỏ nhất): mỗi vòng ngoài 14 mặt video, chấm thêm TẦNG NGUỒN (1–5 điểm + việc cải tiến vào backlog):
+REVIEW TỔNG THỂ DỰ ÁN (chủ dự án 02/01/2027: 'review tổng thể chứ đâu phải chỉ mình video', từ cái nhỏ nhất): mỗi vòng ngoài 15 mặt video (thang v2), chấm thêm TẦNG NGUỒN (1–5 điểm + việc cải tiến vào backlog):
 (A) thiết kế nhân vật: khung xương (số khớp, twist, xương lắc tay áo/tóc/tà), biểu cảm (số lượng, độ sâu), texture/ MToon, tỉ lệ, biến thể giai đoạn, đồng nhất giữa các tập;
 (B) đạo cụ & thú: mô hình, điểm cầm, rig/ animation;
 (C) bối cảnh & công thức bối cảnh: tái dùng, chi tiết, hiệu năng;
