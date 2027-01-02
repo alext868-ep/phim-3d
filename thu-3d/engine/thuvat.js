@@ -17,8 +17,8 @@ export const LOAI = {
       'FrontUpperLeg.L': [1.3, 0.92, 1.3], 'FrontUpperLeg.R': [1.3, 0.92, 1.3], 'FrontLowerLeg.L': [1.25, 0.9, 1.25], 'FrontLowerLeg.R': [1.25, 0.9, 1.25], 'BackUpperLeg.L': [1.2, 0.92, 1.2], 'BackUpperLeg.R': [1.2, 0.92, 1.2],
       Tail1: [0.75, 1.1, 0.75], Tail2: [0.75, 1.1, 0.75], Tail3: [0.8, 1.1, 0.8] } },
   ngua: { file: '/tai-ve/thu/ngua.glb', dai: 2.3, mac: 'dung' },
-  'mac-tinh': { file: '/tai-ve/thu/ho.glb', dai: 1.5, mac: 'dung', mat: 0x60ffe0, mau: { Main: [0.08, 0.08, 0.1], Main_Light: [0.2, 0.22, 0.3], Nose: [0.05, 0.05, 0.05] } }, // mặc tinh thú (ch.72): thú đen bóng, mắt lam ngọc
-  soi: { file: '/tai-ve/thu/ho.glb', dai: 1.7, mac: 'dung', mau: { Main: [0.36, 0.36, 0.38], Main_Light: [0.6, 0.6, 0.58], Nose: [0.08, 0.08, 0.08] } }, // sói xám: cùng khung, không sọc, không đổi tỉ lệ
+  'mac-tinh': { file: '/tai-ve/thu/ho.glb', dai: 1.5, mac: 'dung', mat: 0x60ffe0, mau: { Main: [0.012, 0.014, 0.024], Main_Light: [0.05, 0.06, 0.1], Nose: [0.05, 0.05, 0.05] } }, // mặc tinh thú (ch.72): thú đen bóng, mắt lam ngọc
+  soi: { file: '/tai-ve/thu/ho.glb', dai: 1.7, mac: 'dung', mau: { Main: [0.13, 0.13, 0.145], Main_Light: [0.32, 0.31, 0.3], Nose: [0.08, 0.08, 0.08] } }, // sói xám: cùng khung, không sọc, không đổi tỉ lệ
   chim: { file: '/tai-ve/thu/chim.glb', dai: 0.32, mac: 'bay', vien: 0.004 },
   ga: { file: '/tai-ve/thu/ga.glb', dai: 0.42, mac: 'dung', vien: 0.005 },
 };
