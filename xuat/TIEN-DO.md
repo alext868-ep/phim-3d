@@ -48,6 +48,9 @@
 - **phim-3d (K13)**: trước khi giao Mac tập mới, chạy `node thu-3d/dungphim.mjs tap-NN`; còn `dan-dai` thì viết lại minh hoạ: mỗi ≤ 20 s đổi kiểu (tranh cuộn/ bản đồ, cảnh thật sáng, chữ số liệu, cận VL nghe/ nghĩ). Luật: `.claude/skills/phim-3d/dung-phim.md` §3b.
 - Dựng tự thêm mờ chéo 0,7 s giữa các shot minh hoạ lời dẫn. Tập nào dựng từ nay tự nhận, không cần render lại tập cũ.
 
+## PHÂN VAI GIỌNG EDGE (phim-am-thanh 03/01/2027) — tự áp cho nháp kế tiếp, không render lại hình
+Đổi âm sắc từng vai lúc trộn đã bật lại bằng cách mới, sạch (không rè như tập 52), nên các vai nam edge tách nhau hơn. Chủ dự án nghe thử `thu-am-sac.m4a` (Telegram); nếu còn rè thì phim-am-thanh tắt lại (`AM_FORMANT=0`).
+
 ## BỚT TẠP ÂM NỀN (phim-am-thanh 03/01/2027) — tự áp cho nháp kế tiếp, không cần làm gì thêm
 Gió dùng bản thu thật. Bỏ nền tổng hợp nhiễu (lá, người qua lại, đám đông) khi chưa có bản thu thật. Nền cảnh sau vào sớm 0,5 s trước cú cắt. Mac tự tải 2 gói mới (gió, đám đông) ở vòng kế của `mac_tu_chay.sh`.
 

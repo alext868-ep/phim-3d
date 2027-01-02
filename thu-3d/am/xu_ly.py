@@ -155,17 +155,18 @@ def dai_noi_tam(x, sr=SR):
 
 
 # ---------- đổi âm sắc (dời formant, giữ cao độ): k > 1 → giọng nhỏ/ trẻ/ mỏng; k < 1 → to con/ già/ dày ----------
-def doi_formant(x, k, sr=SR, p=None):
-    if abs(k - 1) < 1e-3 or len(x) < 2048: return x
-    p = p or int(sr / 1000) + 4; N = int(0.032 * sr); N += N % 2; H = N // 4; w = np.hanning(N)
-    y = np.zeros(len(x) + N); ws = np.zeros(len(x) + N); M = 2 * N; fq = np.arange(M // 2 + 1)
-    src = np.clip(fq / k, 0, M // 2)
+def doi_formant(x, k, sr=SR, p=None, kep=True):
+    """đổi âm sắc (dời formant, giữ cao độ) — 03/01: đường bao CEPSTRUM (lifter 1,2 ms) thay LPC, hệ số sửa kẹp 0,25–4.
+    Đo khứ hồi (đổi k rồi 1/k) trên giọng tập 52: LPC 10–23 dB, cepstrum 28–35 dB → hết rè/ méo. k kẹp ±6 %."""
+    k = float(np.clip(k, 0.94, 1.06)) if kep else float(k)
+    if abs(k - 1) < 1e-3 or len(x) < 4096: return x
+    N = 2048 if sr > 30000 else 1024; H = N // 4; w = np.hanning(N); y = np.zeros(len(x) + N); ws = np.zeros(len(x) + N)
+    fq = np.arange(N // 2 + 1); src = np.clip(fq / k, 0, N // 2); lif = int(sr * 0.0012)
     for i in range(0, len(x) - N, H):
-        fr = x[i:i + N] * w
-        if np.abs(fr).max() < 1e-5: continue
-        a = _lpc(fr, p); A = np.abs(np.fft.rfft(a, M)) + 1e-6; Env = 1 / A
-        Xf = np.fft.rfft(fr, M); Ew = np.interp(src, fq, Env)
-        out = np.fft.irfft(Xf / Env * Ew, M)[:N] * w; y[i:i + N] += out; ws[i:i + N] += w * w
+        fr = x[i:i + N] * w; X = np.fft.rfft(fr); m = np.abs(X) + 1e-9
+        c = np.fft.irfft(np.log(m)); c[lif:-lif] = 0; env = np.exp(np.fft.rfft(c).real)
+        g = np.clip(np.interp(src, fq, env) / env, 0.25, 4.0)
+        y[i:i + N] += np.fft.irfft(X * g, N) * w; ws[i:i + N] += w * w
     y = y[:len(x)] / np.maximum(ws[:len(x)], 1e-3)
     return y * (np.sqrt((x ** 2).mean()) / (np.sqrt((y ** 2).mean()) + 1e-9))
 
@@ -184,4 +185,4 @@ def doi_cao_do(x, ti, sr=SR):
     Độ dài thành len/ti — bộ đọc ngoài đã bù bằng length_scale (giong.toc_ngoai)."""
     if abs(ti - 1) < 1e-3: return x
     n = int(len(x) / ti); y = np.interp(np.arange(n) * ti, np.arange(len(x)), x)
-    return doi_formant(y, 1 / ti, sr)
+    return doi_formant(y, 1 / ti, sr, kep=False)

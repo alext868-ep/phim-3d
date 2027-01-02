@@ -95,7 +95,7 @@ def main(tap, ra=None):
             sl = next((q for q in S.get('thoai', []) if q.get('text') == l['text']), {}); cam = l.get('cam') or sl.get('cam') or 'thuong'
             g, r_, p_, v_, kf, mau = GVm.lay(l['vai'], V1_VAI)
             if '-v2-' not in l['file']:  # giọng cũ (chế độ "tron"): đổi âm sắc + đoán cảm xúc ngay lúc trộn — không đổi độ dài, không phải render lại hình
-                if abs(kf - 1) > 1e-3 and os.environ.get('AM_FORMANT'): x = XL.doi_formant(x, kf)  # 03/01: TẮT mặc định — dời formant LPC lúc trộn gây rè/ méo (tập 52)
+                if abs(kf - 1) > 1e-3 and os.environ.get('AM_FORMANT', '1') != '0': x = XL.doi_formant(x, kf)  # 03/01 chiều: bật lại bằng cepstrum (sạch, ±6 %); tắt: AM_FORMANT=0 (LPC cũ gây méo tập 52)
                 if not (l.get('cam') or sl.get('cam')): cam = CX.doan({**sl, 'text': l['text'], 'nghi': l.get('nghi')})
             x = XL.eq(x, [('hp', 75), (320, -2.0, 1.2), (3500, 2.0, 1.0), ('hs', 10000, 1.5)] + GVm.MAU.get(mau, []))
             if cam == 'thi-tham': x = XL.thi_tham(x) * 1.2
