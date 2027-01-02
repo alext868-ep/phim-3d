@@ -431,3 +431,5 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - 02/01/2027 (phim-my-thuat): **VẢI** hết "giấy bóng" — bỏ matcap ánh lụa, vải thô mờ + sheen mềm ở mép, lụa ánh nhẹ chỉ ở viền, vân dệt + loang màu, nếp tối hơn (ảnh `xuat/anh-thu/vai-truoc-sau.jpg`). **Mac: RENDER LẠI TOÀN BỘ** (mọi nhân vật đổi vật liệu áo) — gộp đợt v4.
 - Tập 59: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-59.md, chương 117 "Thân vong" — nguồn bản dịch Việt Vn 100) · ⚠ chương rất nặng (tự chặt tay, hồn cha mẹ, cắn nuốt thân) — dựng đúng mục LUẬT DÀN DỰNG đầu tệp
 - 02/01/2027 (phim-my-thuat): BƯỚC NHẢY LỚN (`xuat/BUOC-NHAY-LON.md`, mốc chủ dự án 1/10 → đích 3–4 rồi 6–7) — đã làm: vải theo loại, da mềm + bóng ấm, tóc ánh sợi. **Mac: RENDER LẠI TOÀN BỘ** (mọi nhân vật đổi vật liệu) — gộp đợt v4; render nháp T49 trước để chủ dự án so với bản 1/10.
+
+- ✅ **02/01/2027 — CHỦ DỰ ÁN DUYỆT shot mẫu chuẩn m01–m04** (mau-chuan-nhap.mp4): Mac render bản nét 1080p → upload Releases (mau-chuan.mp4). Dùng làm mốc chất lượng mới.
