@@ -152,7 +152,10 @@ const ctx = { nv: NV, camera: k.camera, seed: (S.ma || 'x').length }; k._ctx = c
   const ten = Object.keys(defs)[0];
   await Promise.all(chon.map(async (c, j) => {
     const id = 'qc' + j, ma = POOL[(c.i * 5 + j) % POOL.length], h = hash(c.i, 17);
-    const dung0 = { hd: 'dung', vi: [c.vi[0], c.vi[2]], ...(c.vi[1] ? { cao: c.vi[1] } : {}), huong: c.huong * 180 / Math.PI, tay: ['buong', 'sau', 'khoanh', 'buong'][(c.i + j) % 4] };
+    // quần chúng hướng người về sự việc (tâm các nhân vật chính) + lệch ngẫu nhiên ±25° → dáng đang vây xem, không đứng đơ một hướng
+    let hq = c.huong * 180 / Math.PI; if (S.quan_chung_huong !== false && chinh.length) { const cx = chinh.reduce((a, q) => a + q[0], 0) / chinh.length, cz = chinh.reduce((a, q) => a + q[1], 0) / chinh.length;
+      if (Math.hypot(cx - c.vi[0], cz - c.vi[2]) > 0.8) hq = Math.atan2(cx - c.vi[0], cz - c.vi[2]) * 180 / Math.PI + (h - 0.5) * 50; }
+    const dung0 = { hd: 'dung', vi: [c.vi[0], c.vi[2]], ...(c.vi[1] ? { cao: c.vi[1] } : {}), huong: hq, tay: ['buong', 'sau', 'khoanh', 'buong'][(c.i + j) % 4] };
     const quy = { hd: 'quy', vi: [c.vi[0], c.vi[2]], huong: c.huong * 180 / Math.PI, quy: 0.01, p: { spine: [0.75, 0, 0], head: [0.3, 0, 0], handL: [0.15, 0.2, 0.45], handR: [-0.15, 0.2, 0.45], fingL: 'palm', fingR: 'palm' } }; // quỳ rạp
     const d = { ma, nen: true, hd: c.hd === 'quy' ? (c.t0 != null ? [dung0, { ...quy, t0: c.t0 }] : [quy]) : [dung0], tho: 3 + h * 1.5, pha: h * 6.28 };
     if (ten && hash(c.i, 5) < 0.6) d.nhin = [[0, null], [0.4 + h * 1.5, 'nv:' + ten]];

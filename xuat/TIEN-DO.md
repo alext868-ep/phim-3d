@@ -55,6 +55,9 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 21 (phim-my-thuat 02/01/2027) — sau khi xem bản nét tập 20
+- Quần chúng đứng đơ nhiều hướng → tự quay về sự việc (dáng vây xem). Thử tập 20 s28. Mac: tập đang mở dùng luôn.
+
 ## Engine lượt 20 (phim-my-thuat 02/01/2027) — sau khi xem tập 3–4 bản engine mới
 - Sân đêm: đèn lồng chỉ là đốm trắng nhạt → giấy đèn có gân, sáng HDR, giữ màu điểm sáng sau AgX, lõi hạt nhuốm màu. Ghi chú phim-3d: tập 4 nhiều cảnh đêm có `hk.loc: saturate(0.72)` làm xám thêm — nên bỏ (hậu kỳ mới đã lo màu).
 - Mac: nháp tập đang mở dùng luôn.

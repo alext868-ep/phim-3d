@@ -108,6 +108,7 @@ Mốc kiểu cũ (`vi`/`nhin`/`fov`) vẫn chạy; thêm được `ong`, `dof`, 
 - **Hướng đứng tự tính**: `"huong": "nv:th"` (quay mặt về nhân vật th) hoặc `"huong": [x, z]` (quay về điểm); `"lech_huong": 20` lệch thêm (đứng chéo, không đối diện thẳng). Dùng được cho mọi hành động và `tu_huong`. NÊN dùng thay số độ để hết lỗi 0/180 quay lưng nhau.
 - **Tự nhìn khi thoại**: nhân vật chính không ghi `nhin` thì người nghe tự nhìn người đang nói, người nói nhìn người gần nhất (mắt theo luôn). Tắt: `"tu_nhin": false`.
 - **Chống tay che mặt** (lượt 7): sau khi đặt máy, bàn tay nằm trước mặt trên màn hình (và gần máy hơn mặt) thì engine tự hạ tay xuống trước ngực, in `KIEM … tay X che mặt` để sửa shot cho gọn. Bỏ qua tay cố ý gần mặt (`lau-mat`, `tay-cam`, `vuot-rau`, `gai-dau`, `tay-nai`) và nhân vật có `"che_mat": true`; tắt cả shot `"chong_che": false`.
+- **Quần chúng vây xem** (lượt 21): quần chúng VRM tự xoay người về tâm các nhân vật chính (lệch ngẫu nhiên ±25°) thay vì hướng cố định của chỗ đứng. Tắt: `"quan_chung_huong": false`.
 - **Trọng tâm contrapposto tự động** khi đứng (dồn một chân, hông nghiêng, vai nghiêng ngược, đổi chân chậm). Tắt: `"trong_tam": 0` (vd đứng nghiêm vận công); chọn chân: `1`/`-1`.
 - Mắt nhân vật tự nhìn theo mục tiêu `nhin` (không chỉ khi nhìn máy). Tắt: `"mat_theo": false`.
 - DÀN CẢNH: không đứng hàng ngang song song máy — đặt chéo/ tam giác theo chiều sâu, người gần người xa, hướng người lệch nhau 100–140°.
