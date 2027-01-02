@@ -153,4 +153,13 @@ Tệp T52 review chấm được render lúc 13:07Z, **trước** khi dựng v2 
   2. Các bước gộp/ nhịp lại/ nhịp thở đôi khi để lại cú > 7,5 s (T53 s71 8,1 s). Thêm lưới cuối tách đôi bằng cú phản ứng; bước nhịp thở không kéo cú trước quá 7,5 s.
 - **Theo số đo tệp shot:** T52 4 · T53 4–5 (còn 2 `dan-dai` chờ phim-3d) · T54 4 · T55 4. Điểm thật chờ review trên bản dựng lại.
 
+## Lượt 17 (03/01/2027) — đo trước T56–T58 (phim-3d vừa để sẵn)
+- **Lỗi nhịp trước → sau công thức:** T56 44 → 8, T57 28 → 2, T58 48 → 4. Theo số đo tệp shot, cả ba đạt mốc 4.
+- **Sửa tầng chung:**
+  1. Bỏ điều kiện "đứng cao > 2,5 m" khỏi danh sách người được chèn cú. Đằng Hoá Nguyên đứng trên vách 6 m (T58 s48) bị loại nên mất cú thiết lập; lỗi gốc lượt 2 chỉ do pho tượng khổng lồ `co: 24`.
+  2. Bộ chọn cú có thêm phương án dự phòng (toàn thân/ góc thấp/ đặc tả), vì cảnh một người từng hết phương án nên để lọt cắt nhảy qua biên shot (T56 s04, s41).
+  3. Bảng kiểm không còn đòi cú thiết lập ở cảnh không người (phong cảnh/ mộng cảnh chính là cú thiết lập).
+- **Còn cho phim-3d (K13):** T56 có 2 đoạn dẫn truyện toàn tối: s32–s37 (71 s, hang đêm) và s44–s58 (179 s, 91% mộng cảnh đêm, chỉ 2 kiểu hình).
+- Sự cố ghi đè `dienxuat.js` (e40a3e9, phim-dien-xuat) làm mất bản vá xoay vòng. Đã kiểm: lưới chống xoay trong `shot.html` và chặn ở `dung_tap` vẫn còn nguyên.
+
 Lưu ý khi chấm: phim-review đếm T51 được 87 cắt trong 10'33" bằng máy dò cảnh trên video, còn số mốc máy trong shot là 163. Chênh nhau có thể vì máy dò không bắt được các cú OTS/ cận cùng tông màu. Vì vậy chấm mặt 10 phải xem cả video lẫn số đo của `dungphim.mjs`.

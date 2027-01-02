@@ -62,7 +62,7 @@ export function loaiCanh(S, LINES) {
 
 // ---------- các mốc chèn (theo kiểu máy điện ảnh của mayquay.js) ----------
 // người thật cỡ thường, đứng trên mặt đất: bỏ quần chúng, pho tượng/ khổng lồ (`co` ≠ 1, `gan`), người đặt trên cao (hồn/ nguyên anh cỡ người vẫn tính) → cú cận/ OTS tự chèn không chui vào vách (lỗi mau-dung s29: cận "tuong" co 24)
-const thuong = d => !d.nen && !d.an && !d.gan && !(d.co && Math.abs(d.co - 1) > 0.35) && !(d.hd || []).some(a => (a.cao || 0) > 2.5);
+const thuong = d => !d.nen && !d.an && !d.gan && !(d.co && Math.abs(d.co - 1) > 0.35); // lượt 17: bỏ điều kiện đứng cao > 2,5 m — người đứng trên vách/ mái vẫn cỡ thường (T58 s48 Đằng Hoá Nguyên cao 6 m bị loại → mất cú thiết lập)
 const chinh = defs => Object.keys(defs || {}).filter(id => thuong(defs[id]));
 function noiLuc(LINES, t) { return (LINES || []).find(l => l.text && t >= l.at - 0.05 && t < l.at + (l.dur || 2)); }
 function cam(defs, id) { return (defs[id]?.cam || []).some(c => /Hand/.test(c[1] || 'rightHand')); }
@@ -92,6 +92,7 @@ function chonMoc(loai, t, ctx) { // chọn cú chèn khác cỡ/ người với 
   else if (nghe && C.length >= 2) ung.push({ kieu: 'can', nv: C[lan % 2], ong: 85, goc: 25 }, { kieu: 'hai-nguoi', nv: C[0], doi: C[1], ben }, { kieu: 'ots', nv: C[1], doi: C[0], ben });
   else if (mot) ung.push({ kieu: 'can', nv: mot, ong: 85, goc: 28 }, { kieu: 'trung', nv: mot, ong: 50, goc: -30 }, { kieu: 'theo-lung', nv: mot });
   if (!ung.length) return null;
+  { const ai0 = noi || mot; if (ai0) ung.push({ kieu: 'toan-than', nv: ai0, ong: 28, goc: 40 }, { kieu: 'goc-thap', nv: ai0, ong: 28 }, { kieu: 'dac-ta', nv: ai0, ong: 100, goc: 20 }); } // dự phòng khi mọi phương án trùng cú trước/ sau (T56 s04 cắt nhảy qua biên vì hết phương án)
   if (ctx.phan_ung && noi && nghe) ung.unshift({ kieu: 'can', nv: nghe, doi: noi, ong: 85, ben }); // nhịp ngắn = phản ứng người nghe (L-cut)
   // chi tiết (insert): tay đang cầm đồ / đặc tả mắt ở câu mạnh, cảnh lắng
   const ai = noi || mot; if (ai && cam(defs, ai) && lan % 3 === 1) ung.unshift({ kieu: 'dac-ta', nv: ai, bo: 'tayP', ong: 100, goc: 35, co: 'dac-ta', _ct: 'tay' });
@@ -267,7 +268,7 @@ export function kiemNhip(cuts, shots, tong) {
   // cảnh: thiết lập + chuyển cảnh
   const dauCanh = shots.map((s, i) => i === 0 || s.S.boicanh !== shots[i - 1].S.boicanh || s.S.gio !== shots[i - 1].S.gio);
   shots.forEach((s, i) => { if (!dauCanh[i]) return; let j = i + 1, dai = s.DAI; while (j < shots.length && !dauCanh[j]) dai += shots[j++].DAI; if (dai < 10) return;
-    const cc = cuts.filter(c => c.iS >= i && c.iS < j).slice(0, 3); if (!cc.some(c => c.co === 'rong' || c.co === 'toan')) add('thiet-lap', cc[0], `cảnh mới (${s.S.boicanh}/${s.S.gio}, ${Math.round(dai)} s) không có cú toàn thiết lập trong 3 cú đầu`);
+    const cc = cuts.filter(c => c.iS >= i && c.iS < j).slice(0, 3); if (!cc.some(c => c.co === 'rong' || c.co === 'toan') && chinh(s.S.nv).length) add('thiet-lap', cc[0], `cảnh mới (${s.S.boicanh}/${s.S.gio}, ${Math.round(dai)} s) không có cú toàn thiết lập trong 3 cú đầu`);
     if (i > 0 && s.S.gio !== shots[i - 1].S.gio && !(s.S.hk?.fade_vao || shots[i - 1].S.hk?.fade_ra || s.chuyen || (shots[i - 1].S.chu || []).some(c => c.kieu === 'tieu-de'))) add('chuyen', cuts.find(c => c.iS === i), `đổi giờ ${shots[i - 1].S.gio}→${s.S.gio} mà cắt thẳng (nên mờ chéo/ cắt đen)`); });
   // hội thoại dài toàn cận
   let run = []; const xet = () => { const d = run.reduce((a, c) => a + c.dur, 0); if (d > 30 && run.every(c => c.co === 'can' || c.co === 'dac-ta')) add('toan-can', run[0], `${Math.round(d)} s hội thoại chỉ có cận`); run = []; };

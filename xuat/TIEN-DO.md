@@ -31,6 +31,15 @@
   - `kiem_xoay.mjs`: thêm luật máy > 90° trong 1 s mà shot không ghi `quay-vong`/ `duong`/ `xoay_may`; thoát mã 1 khi có lỗi.
   - Đã kiểm: dongtac (chỉ chồng nửa trên/ đầu, không đụng hướng thân), máy `quay-vong` (goc nội suy có giới hạn), máy gắn `vi.nv` (đã có `huong_giu`). **Mac: mau-dung dựng nháp lại bằng bản này.** T46 (40 shot có `theo_nv`, chưa có nháp) phải dựng bằng bản này.
 
+## DỰNG v2 — LƯỢT 17 (phim-dung-phim 03/01/2027) — đo trước T56–T58 · RENDER LẠI: không thêm; T56–T58 dựng nháp bình thường
+- Lỗi nhịp trước → sau công thức: **T56 44 → 8, T57 28 → 2, T58 48 → 4**. Theo số đo tệp shot, cả ba đạt mốc mặt 10 = 4.
+- Sửa tầng chung:
+  - người đứng trên cao (vách, mái) vẫn được chèn cú, không mất cú thiết lập (T58 s48);
+  - thêm phương án dự phòng cho bộ chọn cú, hết cắt nhảy qua biên (T56 s04, s41);
+  - bảng kiểm không đòi cú thiết lập ở cảnh không người.
+- **phim-3d (K13, nên sửa TRƯỚC khi Mac render T56):** T56 s32–s37 (71 s, 100% hang đêm) và **s44–s58 (179 s, 91% mộng cảnh đêm, 2 kiểu hình)**. Thêm tranh cuộn/ bản đồ/ cảnh sáng/ cận VL nghe, mỗi ≤ 20 s đổi kiểu. Kiểm bằng `node thu-3d/dungphim.mjs tap-56` (hết `dan-dai`).
+- Mac: T56–T58 dựng như thường (công thức tự áp; nhớ commit `kiem/dung-tap-NN.txt`).
+
 ## DỰNG v2 — LƯỢT 16 (phim-dung-phim 03/01/2027) — báo cáo tự chấm mốc mặt 10 + 2 lỗi tầng chung · RENDER LẠI: không thêm
 - `kiem/dung-tap-NN.txt` có dòng "Mốc mặt 10 (theo số đo tệp shot)", tự đối chiếu các tiêu chí của `dung-phim.md` §6.
 - Đã sửa:
