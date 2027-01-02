@@ -240,6 +240,15 @@ def main(tap, ra=None):
     giua_ = os.path.join(od, 'am_giua.wav'); subprocess.run([FF, '-v', 'error', '-i', tho, '-af', af, '-ar', '48000', '-ac', '2', '-y', giua_], check=True)  # hai bước: tránh lỗi 'reinitializing filters' (như am_tap.py)
     subprocess.run([FF, '-v', 'error', '-i', giua_, '-af', 'aresample=192000,aformat=sample_fmts=dbl:channel_layouts=stereo,alimiter=limit=0.84:attack=5:release=50:level=false', '-ar', '48000', '-ac', '2', '-y', ra], check=True); os.remove(tho); os.remove(giua_)
     json.dump({k: (round(v, 2) if isinstance(v, float) else [round(float(q), 3) for q in v]) for k, v in KIEM.items()}, open(os.path.join(od, 'am-kiem.json'), 'w'), ensure_ascii=False)
+    try:  # 03/01: nguồn âm cho thẻ ghi công + tóm tắt âm thanh cho phiên review (kiem/tap-NN-am.txt)
+        json.dump({'nhac_tu_soan': bool(SO.co_san() and not os.environ.get('NHAC_CU')), 'tieng_that': bool(KH.ds('keng-va') or KH.ds('buoc-da'))}, open(os.path.join(od, 'am-nguon.json'), 'w'))
+        kd = os.path.join(HERE, 'kiem'); os.makedirs(kd, exist_ok=True)
+        tt = [f'ÂM {tap}: {round(tong, 1)} s · thoại {KIEM["thoai_db"]:.1f} dB · nền −{KIEM["nen_duoi_thoai"]:.1f} · nhạc −{KIEM["nhac_duoi_thoai"]:.1f} · tiếng động −{KIEM["tieng_dong_duoi_thoai"]:.1f} dB dưới thoại',
+              'NHẠC: ' + ' · '.join(f'{int(a_ // 60)}:{int(a_ % 60):02d} {k}' for a_, _, k, _ in cues)]
+        open(os.path.join(kd, tap + '-am.txt'), 'w', encoding='utf8').write('
+'.join(tt) + '
+')
+    except Exception as e: print('tóm tắt âm bỏ qua:', e)
     print('ok am v2', ra, round(tong, 1), 's', 'nhạc:', ' → '.join(f'{k}' for _, _, k, _ in cues))
 
 
