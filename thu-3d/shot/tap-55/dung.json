@@ -1381,6 +1381,16 @@
   }
  },
  "chuyen": {
+  "s08": {
+   "kieu": "mo-cheo",
+   "dai": 0.7,
+   "ly_do": "minh hoạ lời dẫn (K13)"
+  },
+  "s09": {
+   "kieu": "mo-cheo",
+   "dai": 0.7,
+   "ly_do": "minh hoạ lời dẫn (K13)"
+  },
   "s20": {
    "kieu": "trang",
    "dai": 0.5,
@@ -1395,6 +1405,11 @@
    "kieu": "trang",
    "dai": 0.5,
    "ly_do": "hồi tưởng"
+  },
+  "s30": {
+   "kieu": "mo-cheo",
+   "dai": 0.7,
+   "ly_do": "minh hoạ lời dẫn (K13)"
   },
   "s31": {
    "kieu": "trang",

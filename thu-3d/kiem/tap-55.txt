@@ -374,3 +374,16 @@ s83: khung trống (không thấy nhân vật nào) t=6.0
 s83: khung trống (không thấy nhân vật nào) t=6.5
 s84: máy mốc 0 bị vật chắn → tiến qua  (vl, t=0.0)
 s84: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.5 — dùng ấn/ tay tự nhiên, khuỷu gập
+s24: v6 lọt vào đồ vật → đẩy ra 0.12m
+s24: máy mốc 0 bị vật chắn → tiến qua  (v12, t=3.2)
+s28: tay lg phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s28: tay lg trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s29: tay lg phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s29: tay lg trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s29: diễn xuất — v13 quay đầu khỏi máy cận (96°) → engine xoay mặt về máy 11°
+s30: tay v1 che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s30: tay v9 che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s30: tay v13 che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s30: tay lg phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s30: tay lg trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s30: diễn xuất — lg (lao-gia-dan-vo-phong) đứng đơ > 3 s lúc có thoại (t≈6.8) — thêm hành động/ bỏ "khong_dien"

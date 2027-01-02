@@ -651,3 +651,13 @@ s82: diễn xuất — q15 (hac-y-nhan) đứng đơ > 3 s lúc có thoại (t�
 s82: diễn xuất — q3 (de-tu-huyen-dao-nam) không nhìn người nói t (t≈8.0, shot ghi nhin chỗ khác)
 s82: diễn xuất — q4 (de-tu-vo-phong) không nhìn người nói t (t≈8.0, shot ghi nhin chỗ khác)
 s82: diễn xuất — q5 (de-tu-vo-phong) không nhìn người nói t (t≈8.0, shot ghi nhin chỗ khác)
+s27: vl lọt sâu vào đồ vật (cần sửa shot)
+s28: vl lọt sâu vào đồ vật (cần sửa shot)
+s28: khung trống (không thấy nhân vật nào) t=0.0
+s28: khung trống (không thấy nhân vật nào) t=0.5 — đang có thoại
+s28: khung trống (không thấy nhân vật nào) t=1.0 — đang có thoại
+s28: khung trống (không thấy nhân vật nào) t=1.5 — đang có thoại
+s28: khung trống (không thấy nhân vật nào) t=2.0 — đang có thoại
+s28: khung trống (không thấy nhân vật nào) t=2.5 — đang có thoại
+s30: tay vl che mặt t=4.1 → engine hạ tay (sửa shot cho gọn)
+s30: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=4.3 — dùng ấn/ tay tự nhiên, khuỷu gập
