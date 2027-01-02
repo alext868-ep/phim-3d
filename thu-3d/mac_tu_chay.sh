@@ -7,8 +7,17 @@ set -u
 cd "$(dirname "$0")/.."
 export FFMPEG="${FFMPEG:-$HOME/bin/ffmpeg}"
 REPO=alext868-ep/phim-3d
+# Máy Mac của chủ dự án KHÔNG cài node/ gh/ ffmpeg trực tiếp: hình dựng bằng bộ node tạm (GPU), ghép + trộn âm + upload bằng Docker (OrbStack)
+GOC="$(pwd)"; TAM="$GOC/../cong-cu-tam/env.sh"; DK=0; if ! command -v gh >/dev/null && [ -f "$TAM" ]; then . "$TAM"; DK=1; fi
+dung() { # dung <tap> <w> <h>
+  if [ $DK = 0 ]; then ( cd thu-3d && node dung_tap.mjs "$1" --w $2 --h $3 --song 3 ); return; fi
+  local DS; DS=$(python3 -c "import json;print(','.join(json.load(open('thu-3d/shot/$1/tap.json'))['shots']))") || return 1
+  ( cd thu-3d && node dung_tap.mjs "$1" --w $2 --h $3 --chi "$DS" --song 3 ) || return 1
+  docker run --rm --init --ipc=host -e CPU=1 -v "$GOC":/p -v /p/thu-3d/node_modules -v /System/Library/Fonts/Supplemental/Arial.ttf:/System/Library/Fonts/Supplemental/Arial.ttf:ro -w /p/thu-3d phim-render:1 node dung_tap.mjs "$1" --w $2 --h $3 --chi-ghep
+}
+tai_len() { if [ $DK = 0 ]; then gh release upload phim-moi-nhat "$1" --clobber -R "$REPO"; else docker run --rm -v phim-gh:/root/.config/gh -v "$GOC/xuat":/u:ro phim-gh:1 gh release upload phim-moi-nhat "/u/$(basename "$1")" --clobber -R "$REPO"; fi; }
 while true; do
-  if ! git pull --rebase -q; then
+  if ! git pull --rebase --autostash -q; then
     git rebase --abort 2>/dev/null
     echo "$(date '+%d/%m %H:%M') git pull loi, thu lai sau"; sleep 300; continue
   fi
@@ -24,12 +33,12 @@ while true; do
   if [ -z "$VIEC" ]; then sleep 600; continue; fi
   set -- $VIEC; TAP=$1; KIEU=$2
   echo "$(date '+%d/%m %H:%M') render $TAP $KIEU (engine $MA_ENGINE)"
-  if [ "$KIEU" = "net" ]; then KT="--w 1920 --h 1080"; RA="xuat/$TAP.mp4"; else KT="--w 854 --h 480"; RA="xuat/$TAP-nhap.mp4"; fi
-  if ( cd thu-3d && node dung_tap.mjs "$TAP" $KT --song 3 ); then
-    gh release upload phim-moi-nhat "$RA" --clobber -R "$REPO" && \
+  if [ "$KIEU" = "net" ]; then W=1920; H=1080; RA="xuat/$TAP.mp4"; else W=854; H=480; RA="xuat/$TAP-nhap.mp4"; fi
+  MOC=$(mktemp); if dung "$TAP" $W $H && [ "$RA" -nt "$MOC" ]; then # tệp ra phải MỚI hơn lúc bắt đầu, tránh đưa lại bản cũ
+    tai_len "$RA" && \
       echo "$TAP $KIEU $MA_ENGINE $(date '+%d/%m %H:%M')" >> xuat/DA-RENDER.txt
   else
-    echo "$TAP $KIEU LOI $(date '+%d/%m %H:%M')" >> xuat/DA-RENDER.txt
+    echo "$TAP $KIEU LOI $(date '+%d/%m %H:%M')" >> xuat/DA-RENDER.txt; sleep 900 # lỗi thì nghỉ, khỏi thử lại liên tục
   fi
-  git add xuat/DA-RENDER.txt && git commit -qm "Mac tu chay: $TAP $KIEU" && { git push -q || { git pull --rebase -q && git push -q; }; }
+  git add xuat/DA-RENDER.txt thu-3d/kiem && git commit -qm "Mac tu chay: $TAP $KIEU" && { git push -q || { git pull --rebase -q && git push -q; }; }
 done
