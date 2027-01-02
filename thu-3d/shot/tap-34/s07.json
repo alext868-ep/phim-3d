@@ -1,0 +1,192 @@
+{
+ "dai": 6.0,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    0,
+    0,
+    9
+   ],
+   "co": 1.0
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.88,
+      8.32
+     ],
+     "huong": 70,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vts": {
+   "ma": "vuong-tien-sinh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.0,
+      7.27
+     ],
+     "huong": 60,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.0,
+      7.27
+     ],
+     "huong": 60,
+     "p": {
+      "spine": [
+       0.5,
+       0,
+       0
+      ],
+      "tay": "om-quyen"
+     },
+     "t0": 2.6
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -1.0,
+      7.27
+     ],
+     "huong": 60,
+     "tay": "buong",
+     "t0": 3.4
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.0,
+      7.27
+     ],
+     "huong": 60,
+     "p": {
+      "spine": [
+       0.5,
+       0,
+       0
+      ],
+      "tay": "om-quyen"
+     },
+     "t0": 4.0
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl"
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "surprised": 0.4
+   }
+  },
+  "lln": {
+   "ma": "luu-lao-ngu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      7.27
+     ],
+     "huong": -30,
+     "tay": "buong"
+    }
+   ]
+  },
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.88,
+      8.32
+     ],
+     "huong": -70,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.88,
+      9.68
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vts",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vts",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vts",
+   "text": "Không liên quan tiểu… huynh đệ! Tiền đồ tiểu huynh đệ không thể đo lường — tướng thuật của Vương mỗ học chưa tinh… nhìn không thấu… nhìn không thấu.",
+   "to": 0.9,
+   "at": 0.3,
+   "nv": "vts"
+  }
+ ],
+ "ma": "s07"
+}

@@ -1,0 +1,129 @@
+{
+ "dai": 4.0,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    0,
+    0,
+    9
+   ],
+   "co": 1.0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.88,
+      9.68
+     ],
+     "huong": -110,
+     "p": {
+      "handR": [
+       -0.1,
+       1.05,
+       0.35
+      ],
+      "fingR": "cam",
+      "handL": [
+       0.1,
+       1.08,
+       0.35
+      ],
+      "fingL": "cam",
+      "head": [
+       0.4,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "hop-ngoc",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.05
+      ],
+      "scale": 1.4
+     }
+    ],
+    [
+     "khoai",
+     "leftHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.04
+      ],
+      "scale": 0.5
+     }
+    ],
+    [
+     "bua-vang",
+     "leftHand",
+     {
+      "pos": [
+       0,
+       0.04,
+       0.05
+      ],
+      "scale": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.63,
+    1.45,
+    8.93
+   ],
+   "nhin": [
+    1.8299999999999998,
+    1.05,
+    9.33
+   ],
+   "fov": 30
+  }
+ ],
+ "chu": [
+  {
+   "text": "Nhân sâm năm trăm năm",
+   "kieu": "goc",
+   "tu": 0.6,
+   "den": 3.8
+  }
+ ],
+ "ma": "s45"
+}

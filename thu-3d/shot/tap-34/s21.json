@@ -1,0 +1,179 @@
+{
+ "dai": 4.6,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    0,
+    0,
+    9
+   ],
+   "co": 1.0
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -1.88,
+      8.32
+     ],
+     "den": [
+      -2.8,
+      8.6
+     ],
+     "t0": 0,
+     "t1": 1.2
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -2.8,
+      8.6
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.2,
+       1.0,
+       0.2
+      ],
+      "fingR": "fist"
+     },
+     "t0": 1.2
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.6
+   }
+  },
+  "vts": {
+   "ma": "vuong-tien-sinh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.0,
+      7.27
+     ],
+     "huong": 30,
+     "tay": "buong"
+    }
+   ]
+  },
+  "lln": {
+   "ma": "luu-lao-ngu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      7.27
+     ],
+     "huong": -30,
+     "tay": "buong"
+    }
+   ]
+  },
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.88,
+      8.32
+     ],
+     "huong": -70,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.88,
+      9.68
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  },
+  "th": {
+   "ma": "tong-hanh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.6,
+      8.6
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4,
+    "angry": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "lt",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "lt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "lt",
+   "text": "Đừng nói lão phu không có thứ nhân sâm gì đó — mà dù có, với võ công của ngươi, cướp nổi từ tay ta chăng?",
+   "at": 1.0,
+   "nv": "lt"
+  }
+ ],
+ "ma": "s21"
+}

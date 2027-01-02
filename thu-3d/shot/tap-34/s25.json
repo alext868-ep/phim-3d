@@ -1,0 +1,378 @@
+{
+ "dai": 4.0,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    0,
+    0,
+    9
+   ],
+   "co": 1.0
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.8,
+      8.6
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vts": {
+   "ma": "vuong-tien-sinh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.98,
+      9.98
+     ],
+     "huong": 40,
+     "tay": "buong"
+    }
+   ]
+  },
+  "lln": {
+   "ma": "luu-lao-ngu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.48,
+      10.58
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.88,
+      8.32
+     ],
+     "huong": -70,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.88,
+      9.68
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  },
+  "th": {
+   "ma": "tong-hanh",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -4.6,
+      8.6
+     ],
+     "den": [
+      -5.6,
+      8.6
+     ],
+     "t0": 0,
+     "t1": 0.8
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      -5.6,
+      8.6
+     ],
+     "huong": 60,
+     "t0": 0.9,
+     "p": {
+      "spine": [
+       0.9,
+       0,
+       0
+      ],
+      "head": [
+       0.2,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4,
+    "angry": 0.4
+   }
+  },
+  "h0": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      7.2,
+      9.0
+     ],
+     "huong": -90
+    }
+   ]
+  },
+  "h1": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      6.58,
+      11.93
+     ],
+     "huong": -114
+    }
+   ]
+  },
+  "h2": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      4.82,
+      14.35
+     ],
+     "huong": -138
+    }
+   ]
+  },
+  "h3": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      2.22,
+      15.85
+     ],
+     "huong": -162
+    }
+   ]
+  },
+  "h4": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -0.75,
+      16.16
+     ],
+     "huong": 174
+    }
+   ]
+  },
+  "h5": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -3.6,
+      15.24
+     ],
+     "huong": 150
+    }
+   ]
+  },
+  "h6": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -5.82,
+      13.23
+     ],
+     "huong": 126
+    }
+   ]
+  },
+  "h7": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -7.04,
+      10.5
+     ],
+     "huong": 102
+    }
+   ]
+  },
+  "h8": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -7.04,
+      7.5
+     ],
+     "huong": 78
+    }
+   ]
+  },
+  "h9": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -5.82,
+      4.77
+     ],
+     "huong": 54
+    }
+   ]
+  },
+  "h10": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -3.6,
+      2.76
+     ],
+     "huong": 30
+    }
+   ]
+  },
+  "h11": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -0.75,
+      1.84
+     ],
+     "huong": 6
+    }
+   ]
+  },
+  "h12": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      2.22,
+      2.15
+     ],
+     "huong": -18
+    }
+   ]
+  },
+  "h13": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      4.82,
+      3.65
+     ],
+     "huong": -42
+    }
+   ]
+  },
+  "h14": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      6.58,
+      6.07
+     ],
+     "huong": -66
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.8,
+    2.6,
+    15
+   ],
+   "nhin": [
+    -3,
+    0.6,
+    9
+   ],
+   "fov": 56
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "th",
+   "text": "Cung nghênh đại đương gia giá lâm!",
+   "to": 1.2,
+   "at": 1.2,
+   "nv": "th"
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "dam-dong",
+    0.3
+   ]
+  ]
+ },
+ "ma": "s25"
+}

@@ -1,0 +1,158 @@
+{
+ "dai": 3.0,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    0,
+    0,
+    9
+   ],
+   "co": 1.0
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.88,
+      8.32
+     ],
+     "huong": 70,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vts": {
+   "ma": "vuong-tien-sinh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.0,
+      7.27
+     ],
+     "huong": 30,
+     "tay": "buong"
+    }
+   ]
+  },
+  "lln": {
+   "ma": "luu-lao-ngu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      7.27
+     ],
+     "huong": 180,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.0,
+      7.27
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.2,
+       1.2,
+       0.4
+      ],
+      "fingR": "fist"
+     },
+     "t0": 0.3
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.9
+   }
+  },
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.88,
+      8.32
+     ],
+     "huong": -70,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.88,
+      9.68
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "lln",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "lln",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "lln",
+   "text": "Đường nào hảo hán tới đây — không hiểu quy củ quá rồi!",
+   "to": 1.2,
+   "at": 0.3,
+   "nv": "lln"
+  }
+ ],
+ "ma": "s14"
+}

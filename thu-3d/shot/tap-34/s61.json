@@ -1,0 +1,106 @@
+{
+ "dai": 3.6,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    0,
+    0,
+    9
+   ],
+   "co": 1.0
+  }
+ ],
+ "nv": {
+  "bt": {
+   "ma": "bach-trien",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.6,
+      12.4
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   },
+   "nhin": [
+    [
+     0,
+     "nv:hz"
+    ]
+   ]
+  },
+  "hz": {
+   "ma": "truong-ho-28t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.6999999999999997,
+      11.4
+     ],
+     "huong": 40,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   },
+   "bieucam": [
+    [
+     1.6,
+     {
+      "surprised": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "bt",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "bt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "bt",
+   "text": "Trương Hổ — đã gặp người quen, sao không dám nhận?",
+   "at": 0.3,
+   "nv": "bt"
+  },
+  {
+   "vai": "th28",
+   "text": "Sư tôn — đệ tử không quen người này.",
+   "nv": "hz"
+  }
+ ],
+ "ma": "s61"
+}

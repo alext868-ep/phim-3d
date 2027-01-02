@@ -1,0 +1,207 @@
+{
+ "dai": 2.4,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    0,
+    0,
+    9
+   ],
+   "co": 1.0
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.88,
+      8.32
+     ],
+     "huong": 70,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vts": {
+   "ma": "vuong-tien-sinh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.0,
+      7.27
+     ],
+     "huong": 30,
+     "tay": "buong"
+    }
+   ]
+  },
+  "lln": {
+   "ma": "luu-lao-ngu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      7.27
+     ],
+     "huong": -30,
+     "tay": "buong"
+    }
+   ]
+  },
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.88,
+      8.32
+     ],
+     "huong": -70,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.88,
+      9.68
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  },
+  "s0": {
+   "ma": "tieu-su",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.23,
+      12.38
+     ],
+     "huong": 160,
+     "tay": "buong"
+    }
+   ]
+  },
+  "s1": {
+   "ma": "tieu-su",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.12,
+      10.8
+     ],
+     "huong": 120,
+     "tay": "buong"
+    }
+   ]
+  },
+  "s2": {
+   "ma": "tieu-su",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.8,
+      12.12
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "s3": {
+   "ma": "tieu-su",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.23,
+      5.62
+     ],
+     "huong": 20,
+     "tay": "buong"
+    }
+   ]
+  },
+  "s4": {
+   "ma": "tieu-su",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.63,
+      5.45
+     ],
+     "huong": -10,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    10,
+    6,
+    22
+   ],
+   "nhin": [
+    0,
+    0.8,
+    9
+   ],
+   "fov": 54
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "cuoi-xa",
+    0,
+    0.2
+   ],
+   [
+    "gam",
+    1.0,
+    0.3
+   ]
+  ]
+ },
+ "ma": "s09"
+}

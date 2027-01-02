@@ -1,0 +1,170 @@
+{
+ "dai": 3.6,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    0,
+    0,
+    9
+   ],
+   "co": 1.0
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.8,
+      8.6
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vts": {
+   "ma": "vuong-tien-sinh",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -1.0,
+      7.27
+     ],
+     "den": [
+      1.98,
+      9.98
+     ],
+     "t0": 0,
+     "t1": 1.0
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.98,
+      9.98
+     ],
+     "huong": 40,
+     "p": {
+      "handR": [
+       -0.3,
+       1.2,
+       0.4
+      ],
+      "fingR": "palm"
+     },
+     "t0": 1.0
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  },
+  "lln": {
+   "ma": "luu-lao-ngu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.48,
+      10.58
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam": [
+    [
+     1.6,
+     {
+      "surprised": 0.5
+     }
+    ]
+   ]
+  },
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.88,
+      8.32
+     ],
+     "huong": -70,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.88,
+      9.68
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vts",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vts",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vts",
+   "text": "Ngươi làm gì? Tiểu huynh đệ không phải gian tế!",
+   "to": 1.15,
+   "at": 1.0,
+   "nv": "vts"
+  }
+ ],
+ "ma": "s23"
+}

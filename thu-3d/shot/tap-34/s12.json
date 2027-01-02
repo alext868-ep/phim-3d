@@ -1,0 +1,91 @@
+{
+ "dai": 3.6,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    0,
+    0,
+    9
+   ],
+   "co": 1.0
+  }
+ ],
+ "nv": {
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      1.1,
+      8.3
+     ],
+     "huong": -120,
+     "p": {
+      "handL": [
+       0.15,
+       0.75,
+       0.35
+      ],
+      "handR": [
+       -0.15,
+       0.75,
+       0.35
+      ],
+      "fingL": "om",
+      "fingR": "om",
+      "head": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "sad": 1,
+    "angry": 0.8
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ds",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ds",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ds",
+   "text": "Nhị Cẩu — anh thề báo thù cho em!",
+   "to": 1.15,
+   "at": 0.6,
+   "nv": "ds"
+  }
+ ],
+ "ma": "s12"
+}

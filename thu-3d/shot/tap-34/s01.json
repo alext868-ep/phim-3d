@@ -1,0 +1,160 @@
+{
+ "dai": 3.2,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    0,
+    0,
+    9
+   ],
+   "co": 1.0
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -1.5,
+      0.32,
+      8.45
+     ],
+     "huong": 70,
+     "tay": "dui"
+    }
+   ]
+  },
+  "lln": {
+   "ma": "luu-lao-ngu",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.8,
+      0.32,
+      7.61
+     ],
+     "huong": -30,
+     "tay": "dui"
+    }
+   ]
+  },
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.5,
+      0.32,
+      8.45
+     ],
+     "huong": -70,
+     "tay": "dui"
+    }
+   ]
+  },
+  "vts": {
+   "ma": "vuong-tien-sinh",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.0,
+      7.27
+     ],
+     "huong": 40,
+     "p": {
+      "spine": [
+       0.45,
+       0.3,
+       0
+      ],
+      "head": [
+       0.3,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "aa": 1,
+    "sad": 0.6
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.5,
+      0.32,
+      9.55
+     ],
+     "huong": -110,
+     "tay": "dui"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.4,
+    1.9,
+    13.4
+   ],
+   "nhin": [
+    0,
+    0.7,
+    8.4
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương tiên sinh xem tướng — thấy ai trong đoàn tiêu cũng mang sắc huyết quang. Nhìn tới Vương Lâm, ông phun ra một ngụm máu.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

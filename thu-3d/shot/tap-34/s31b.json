@@ -1,0 +1,52 @@
+{
+ "dai": 1.2,
+ "boicanh": "bai-khao-hach",
+ "gio": "sang",
+ "nv": {
+  "b": {
+   "ma": "dan-lang-3",
+   "co": 0.6,
+   "mau": [
+    0.4,
+    0.35,
+    0.3
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.0,
+    -2.2
+   ],
+   "nhin": [
+    0,
+    0.8,
+    0
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.6) brightness(0.9)"
+ },
+ "ma": "s31b"
+}

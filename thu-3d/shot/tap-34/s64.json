@@ -1,0 +1,226 @@
+{
+ "dai": 6.0,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    0,
+    0,
+    9
+   ],
+   "co": 1.0
+  },
+  {
+   "loai": "gan-xanh",
+   "nv": "hz",
+   "tu": 3.0,
+   "mau": [
+    0.6,
+    0.1,
+    0.1
+   ]
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    3.9999999999999996,
+    1.62,
+    11.8
+   ],
+   "tu": 3.6,
+   "mau": "do",
+   "co": 0.05
+  }
+ ],
+ "nv": {
+  "bt": {
+   "ma": "bach-trien",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.6,
+      12.4
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   },
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.8
+     }
+    ],
+    [
+     2.4,
+     {
+      "happy": 0.6,
+      "angry": 0.5
+     }
+    ]
+   ]
+  },
+  "hz": {
+   "ma": "truong-ho-28t",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      3.9999999999999996,
+      11.8
+     ],
+     "huong": 40,
+     "p": {
+      "tay": "om-quyen",
+      "spine": [
+       0.3,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      3.9999999999999996,
+      11.8
+     ],
+     "huong": 40,
+     "p": {
+      "spine": [
+       0.4,
+       0,
+       0
+      ],
+      "handL": [
+       0.15,
+       1.5,
+       0.15
+      ],
+      "handR": [
+       -0.15,
+       1.5,
+       0.15
+      ],
+      "fingL": "fist",
+      "fingR": "fist"
+     },
+     "t0": 3.0
+    }
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     2.8,
+     {
+      "sad": 1,
+      "aa": 0.6,
+      "blink": 0.5
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.88,
+      9.68
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     4.6,
+     {
+      "angry": 0.3,
+      "surprised": 0.2
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "hz",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "hz",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "chu": [
+  {
+   "text": "Tập sau: Tức Mặc lão nhân",
+   "kieu": "giua",
+   "tu": 5.0,
+   "den": 6.0
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.65) saturate(0.8)",
+  "fade_ra": 0.4
+ },
+ "thoai": [
+  {
+   "vai": "bt",
+   "text": "Cút! Đi thu hết huyết tinh phàm nhân dưới kia cho ta. Chỗ này không có việc của ngươi.",
+   "to": 1.1,
+   "at": 0.3,
+   "nv": "bt"
+  },
+  {
+   "vai": "bt",
+   "text": "Khảm — lệ — ma…",
+   "to": 0.8,
+   "nv": "bt"
+  }
+ ],
+ "am": {
+  "nhac": "cang",
+  "nhac_to": 0.4
+ },
+ "ma": "s64"
+}

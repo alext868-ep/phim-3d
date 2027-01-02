@@ -1,0 +1,173 @@
+{
+ "dai": 4.0,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    0,
+    0,
+    9
+   ],
+   "co": 1.0
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.88,
+      8.32
+     ],
+     "huong": 70,
+     "p": {
+      "handL": [
+       0.1,
+       1.05,
+       0.3
+      ],
+      "handR": [
+       -0.1,
+       1.05,
+       0.3
+      ],
+      "fingL": "palm",
+      "fingR": "palm"
+     }
+    },
+    {
+     "hd": "di",
+     "tu": [
+      -1.88,
+      8.32
+     ],
+     "den": [
+      -1.41,
+      7.31
+     ],
+     "t0": 1.4,
+     "t1": 2.4
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vts"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "sad": 0.3
+   }
+  },
+  "vts": {
+   "ma": "vuong-tien-sinh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.0,
+      7.27
+     ],
+     "huong": 30,
+     "tay": "buong"
+    }
+   ]
+  },
+  "lln": {
+   "ma": "luu-lao-ngu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      7.27
+     ],
+     "huong": -30,
+     "tay": "buong"
+    }
+   ]
+  },
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.88,
+      8.32
+     ],
+     "huong": -70,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.88,
+      9.68
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "lt",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "lt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "lt",
+   "text": "Tiên sinh — tiểu huynh đệ làm sao? Có phải bị chúng ta liên luỵ, cũng có huyết quang?",
+   "at": 0.4,
+   "nv": "lt"
+  }
+ ],
+ "ma": "s03"
+}

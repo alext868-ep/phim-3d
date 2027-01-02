@@ -1,0 +1,126 @@
+{
+ "dai": 5.0,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    0,
+    0,
+    9
+   ],
+   "co": 1.0
+  }
+ ],
+ "nv": {
+  "bt": {
+   "ma": "bach-trien",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.6,
+      12.4
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   },
+   "bieucam": [
+    [
+     0.6,
+     {
+      "happy": 0.8,
+      "angry": 0.5
+     }
+    ]
+   ]
+  },
+  "hz": {
+   "ma": "truong-ho-28t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.6999999999999997,
+      11.4
+     ],
+     "huong": 40,
+     "tay": "buong"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      3.6999999999999997,
+      11.4
+     ],
+     "den": [
+      3.9999999999999996,
+      11.8
+     ],
+     "t0": 2.4,
+     "t1": 3.0
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      3.9999999999999996,
+      11.8
+     ],
+     "huong": 40,
+     "p": {
+      "tay": "om-quyen",
+      "spine": [
+       0.3,
+       0,
+       0
+      ]
+     },
+     "t0": 3.0
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6,
+    "surprised": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.3999999999999995,
+    1.6,
+    10.8
+   ],
+   "nhin": [
+    4.199999999999999,
+    1.5,
+    12.0
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "bt",
+   "text": "Chẳng khác gì. Chỉ là tầng tám — uống máu ngươi, ta tăng được không ít tu vi.",
+   "at": 0.6,
+   "nv": "bt"
+  },
+  {
+   "vai": "th28",
+   "text": "Sư tôn — người này là bạn thuở nhỏ của đệ tử… xin… xin tha cho hắn.",
+   "nv": "hz"
+  }
+ ],
+ "ma": "s63"
+}
