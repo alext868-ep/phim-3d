@@ -61,6 +61,7 @@ NEN_HAM = {
     'hang': lambda d, s: TG.hang_nen(d, 1, s), 'rung': lambda d, s: TG.chim(d, 0.6, s, (1, 2)) + 0.5 * TG.gio(d, 1, s + 7, 1.4), 'huyen': lambda d, s: XL.lp(TG.linh_khi(d, 1, s, -12), 3000) * 0.6,
     'banh-xe': lambda d, s: TG.dinh(XL.lp(np.random.default_rng(s).standard_normal(int(d * SR)), 400)) * (0.7 + 0.3 * np.sin(2 * np.pi * 3 * XL.t_(d))),
 }
+NHIEU_GIA = {'la', 'nguoi', 'dong'}  # nền tổng hợp từ nhiễu dải rộng — bỏ nếu không có tệp thu thật
 NEN_CU = {'de': 'trung', 'dam-dong': 'dong', 'gio': 'gio', 'chim': 'chim', 'suoi': 'suoi', 'lua': 'lua'}
 VONG = 24.0
 
@@ -140,6 +141,7 @@ def main(tap, ra=None):
             if isinstance(e, dict) and e.get('loai') in ('dam-nguoi',): cac['dong'] = max(cac.get('dong', 0), 0.1)
         for loai, to in cac.items():
             if loai not in NEN_HAM: continue
+            if loai in NHIEU_GIA and not KH.co('nen-' + loai): continue  # 03/01: lớp nhiễu tổng hợp (lá/ người/ đám đông) nghe như tạp âm → chỉ dùng khi có bản thu thật
             gg = nen_g.setdefault(loai, np.zeros(n)); a, b = int(off * SR), min(n, int((off + d) * SR)); gg[a:b] = np.maximum(gg[a:b], to)
         # --- nhạc theo cảm xúc ---
         for a_, b_ in am.get('lang', []): LG.append((off + a_, off + b_))
@@ -166,7 +168,8 @@ def main(tap, ra=None):
     # nền: gain mượt (0,6 s) nhân vòng lặp
     NL, NR = np.zeros(n), np.zeros(n); ker = np.hanning(61) / np.hanning(61).sum(); buoc = SR // 100  # làm mượt ở 100 Hz rồi nội suy
     for i, (loai, gg) in enumerate(nen_g.items()):
-        th = np.convolve(gg[::buoc], ker, 'same'); gs = np.interp(np.arange(n), np.arange(len(th)) * buoc, th)
+        th = np.convolve(gg[::buoc], ker, 'same'); th = np.concatenate([th[50:], np.full(50, th[-1])])  # J-cut: nền cảnh sau vào sớm 0,5 s
+        gs = np.interp(np.arange(n), np.arange(len(th)) * buoc, th)
         NL += gs * vong_lap(loai, 50 + i, n); NR += gs * vong_lap(loai, 90 + i, n)
     # nhạc TỰ SOẠN (am/soan.py: MIDI ngũ cung → FluidSynth + GeneralUser GS); máy thiếu FluidSynth thì dùng nhạc tổng hợp cũ
     if SO.co_san() and not os.environ.get('NHAC_CU'):

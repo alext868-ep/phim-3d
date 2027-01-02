@@ -17,6 +17,8 @@ def main():
     N = json.load(open(os.path.join(HERE, 'kho_nguon.json'), encoding='utf8')); os.makedirs(KHO, exist_ok=True); ghi = []; dem = {}
     for ng in N:
         if ng.get('giay_phep') not in ('CC0', 'PD'): print('BỎ (không phải CC0/ PD):', ng['ten']); continue
+        dau = os.path.join(KHO, '.' + ng['id'])  # đã tải gói này → bỏ qua (chỉ tải gói mới thêm vào kho_nguon.json)
+        if os.path.exists(dau): ghi.append(f"{ng['ten']} — {ng.get('tac_gia', '?')} — {ng['giay_phep']} — {ng['trang']}"); continue
         try: b = tai(ng['tai'])
         except Exception as e: print('LỖI tải', ng['ten'], e); continue
         ten_goc = ng['tai'].rsplit('/', 1)[-1]
@@ -29,7 +31,7 @@ def main():
                 if fnmatch.fnmatch(os.path.basename(m).lower(), c['mau'].lower()) or fnmatch.fnmatch(m.lower(), c['mau'].lower()):
                     ra = os.path.join(d, (ng['id'] + '-' + os.path.basename(m)).replace(' ', '_'))
                     open(ra, 'wb').write(data); dem[c['vao']] = dem.get(c['vao'], 0) + 1
-        ghi.append(f"{ng['ten']} — {ng.get('tac_gia', '?')} — {ng['giay_phep']} — {ng['trang']}")
+        open(dau, 'w').write('ok'); ghi.append(f"{ng['ten']} — {ng.get('tac_gia', '?')} — {ng['giay_phep']} — {ng['trang']}")
     open(os.path.join(KHO, 'NGUON.txt'), 'w', encoding='utf8').write('\n'.join(ghi) + '\n')
     for k in sorted(dem): print(f'{k:16s} {dem[k]} tệp')
 

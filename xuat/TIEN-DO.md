@@ -23,6 +23,9 @@
 - **phim-3d (K13)**: trước khi giao Mac tập mới, chạy `node thu-3d/dungphim.mjs tap-NN`; còn `dan-dai` thì viết lại minh hoạ: mỗi ≤ 20 s đổi kiểu (tranh cuộn/ bản đồ, cảnh thật sáng, chữ số liệu, cận VL nghe/ nghĩ). Luật: `.claude/skills/phim-3d/dung-phim.md` §3b.
 - Dựng tự thêm mờ chéo 0,7 s giữa các shot minh hoạ lời dẫn. Tập nào dựng từ nay tự nhận, không cần render lại tập cũ.
 
+## BỚT TẠP ÂM NỀN (phim-am-thanh 03/01/2027) — tự áp cho nháp kế tiếp, không cần làm gì thêm
+Gió dùng bản thu thật. Bỏ nền tổng hợp nhiễu (lá, người qua lại, đám đông) khi chưa có bản thu thật. Nền cảnh sau vào sớm 0,5 s trước cú cắt. Mac tự tải 2 gói mới (gió, đám đông) ở vòng kế của `mac_tu_chay.sh`.
+
 ## TIẾNG ĐỘNG THU THẬT CC0 (phim-am-thanh 03/01/2027, backlog N7) — tự áp cho nháp kế tiếp, không cần render lại hình
 `mac_tu_chay.sh` tự tải thư viện (khoảng 300 tệp CC0/ PD) một lần. Từ đó mọi bản trộn dùng tiếng thật cho bước chân, vải, kiếm, va đập, nổ, đồ vật, nền suối/ mưa/ chim/ dế/ lửa. Tập đã có nháp chỉ cần `--chi-ghep` để nghe lại (gộp vào đợt RENDER LẠI TOÀN BỘ). Máy chủ đã trộn thử mẫu âm: nền 18,1 dB, nhạc 20,9, tiếng động 26,4 dưới thoại — kiểm ĐẠT.
 

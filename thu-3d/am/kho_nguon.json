@@ -506,5 +506,33 @@
     "vao": "keo-ket"
    }
   ]
+ },
+ {
+  "id": "parkw",
+  "ten": "Park ambiences - wind",
+  "trang": "https://opengameart.org/content/park-ambiences",
+  "giay_phep": "CC0",
+  "tac_gia": "Thimras",
+  "tai": "https://opengameart.org/sites/default/files/park_ambience_wind.wav",
+  "chon": [
+   {
+    "mau": "*",
+    "vao": "nen-gio"
+   }
+  ]
+ },
+ {
+  "id": "crowd",
+  "ten": "Crowd Shouting/Speaking Ambience",
+  "trang": "https://opengameart.org/content/crowd-shoutingspeaking-ambience",
+  "giay_phep": "CC0",
+  "tac_gia": "StarNinjas",
+  "tai": "https://opengameart.org/sites/default/files/crowd_shouting.ogg",
+  "chon": [
+   {
+    "mau": "*",
+    "vao": "nen-dong"
+   }
+  ]
  }
 ]

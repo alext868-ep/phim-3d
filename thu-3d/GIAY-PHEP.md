@@ -164,3 +164,5 @@ Kiểm TỪNG giọng tiếng Việt (MODEL_CARD, trích nguyên văn):
 | Birdsong mild sunny day | stephan (pdsounds.org) | PD | https://commons.wikimedia.org/wiki/File:Birdsong_mild_sunny_day.ogg |
 | Pouring water in mug in sink | earthcalling (pdsounds.org) | PD | https://commons.wikimedia.org/wiki/File:Pouring_water_in_mug_in_sink.ogg |
 | Squeaky door | leonmire (pdsounds.org) | PD | https://commons.wikimedia.org/wiki/File:Squeaky_door.ogg |
+| Park ambiences — wind | Thimras | CC0 | https://opengameart.org/content/park-ambiences |
+| Crowd Shouting/Speaking Ambience | StarNinjas | CC0 | https://opengameart.org/content/crowd-shoutingspeaking-ambience |
