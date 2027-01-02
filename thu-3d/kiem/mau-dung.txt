@@ -107,3 +107,43 @@ s35: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
 s35: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
 s35: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
 s35: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s29: tay tuong trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s29: tay tk che mặt t=1.8 → engine hạ tay (sửa shot cho gọn)
+s29: tay tk trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.8 — dùng ấn/ tay tự nhiên, khuỷu gập
+s29: tay tk phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=4.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s31: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s31: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s31: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s31: diễn xuất — qn quay đầu khỏi máy cận (86°) → engine xoay mặt về máy 2°
+s31: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s30: diễn xuất — qn quay đầu khỏi máy cận (94°) → engine xoay mặt về máy 9°
+s30: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s30: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s30: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s30: diễn xuất — nv quay đầu khỏi máy cận (90°) → engine xoay mặt về máy 5°
+s30: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s33: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s33: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s33: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s32: diễn xuất — nv quay đầu khỏi máy cận (110°) → engine xoay mặt về máy 26°
+s32: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s32: diễn xuất — vl quay đầu khỏi máy cận (148°) → engine xoay mặt về máy 10°
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s32: diễn xuất — qn quay đầu khỏi máy cận (92°) → engine xoay mặt về máy 8°
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s32: diễn xuất — qn (lam-phu-quai-nhan) trượt chân (5.73 m/s, t≈15.1) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s34b: diễn xuất — a quay đầu khỏi máy cận (87°) → engine xoay mặt về máy 2°
+s34: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s34: diễn xuất — qn quay đầu khỏi máy cận (87°) → engine xoay mặt về máy 2°
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s34: diễn xuất — qn (lam-phu-quai-nhan) trượt chân (5.73 m/s, t≈15.1) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s35: diễn xuất — qn quay đầu khỏi máy cận (95°) → engine xoay mặt về máy 10°
+s35: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s35: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s35: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s35: đèn quá mạnh ở mặt → đã hạ đèn còn 26%

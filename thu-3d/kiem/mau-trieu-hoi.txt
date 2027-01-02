@@ -2,3 +2,5 @@ r1: tay vlg che mặt t=0.3 → engine hạ tay (sửa shot cho gọn)
 r4: tay dhn phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
 r1: tay vlg che mặt t=0.3 → engine hạ tay (sửa shot cho gọn)
 r4: tay dhn phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+r1: tay vlg che mặt t=0.3 → engine hạ tay (sửa shot cho gọn)
+r4: tay dhn phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập

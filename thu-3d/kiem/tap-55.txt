@@ -387,3 +387,4 @@ s30: tay v13 che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
 s30: tay lg phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
 s30: tay lg trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
 s30: diễn xuất — lg (lao-gia-dan-vo-phong) đứng đơ > 3 s lúc có thoại (t≈6.8) — thêm hành động/ bỏ "khong_dien"
+s24: v6 lọt vào đồ vật → đẩy ra 0.12m
