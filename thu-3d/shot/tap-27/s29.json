@@ -1,0 +1,125 @@
+{
+ "dai": 3.4,
+ "boicanh": "vuon-thuoc",
+ "gio": "hoang-hon",
+ "hu": [
+  {
+   "loai": "ban-tay-khi",
+   "dich": "ton",
+   "troi": 9,
+   "lon": 2.2,
+   "tu": -5,
+   "chop": -4.5,
+   "chap": -1
+  }
+ ],
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.1,
+      4.2
+     ],
+     "huong": -90,
+     "p": {
+      "handL": [
+       0.2,
+       1.0,
+       0.0
+      ],
+      "handR": [
+       -0.2,
+       1.0,
+       0.0
+      ],
+      "fingL": "fist",
+      "fingR": "fist",
+      "spine": [
+       -0.05,
+       0,
+       0
+      ],
+      "head": [
+       0.15,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "relaxed": 0.6,
+    "blink": 0.35
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.9,
+      4.2
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.5,
+    1.6,
+    2.4
+   ],
+   "nhin": [
+    -1.5,
+    1.4,
+    4.2
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.24) saturate(1.2) brightness(0.94)"
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Tác dụng?",
+   "at": 0.2,
+   "nv": "vl"
+  },
+  {
+   "vai": "ton",
+   "text": "Khống chế mọi hành vi của người khác trong thời gian ngắn. Là vật cần thiết để luyện khôi lỗi.",
+   "nv": "ton"
+  }
+ ],
+ "ma": "s29"
+}

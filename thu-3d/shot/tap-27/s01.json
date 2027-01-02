@@ -1,0 +1,61 @@
+{
+ "dai": 3.4,
+ "boicanh": "trong-nha",
+ "gio": "chieu",
+ "bc": {
+  "cuaSang": "#f0d8a8",
+  "den": false,
+  "tuongTruoc": true
+ },
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.8,
+      2.3
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.4,
+    1.5,
+    -1.6
+   ],
+   "nhin": [
+    0.7,
+    1.4,
+    2.2
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.2
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Huyền Đạo Tông thắng, báo rằng ngày mai thuỷ tổ Phác Nam Tử sẽ tới. Tư Đồ Nam nói Vương Lâm đã là Ngưng Khí tầng mười bốn — thì sư phụ Tôn Đại Trụ đẩy cửa bước vào.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

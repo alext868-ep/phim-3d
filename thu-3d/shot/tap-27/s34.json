@@ -1,0 +1,77 @@
+{
+ "dai": 5.0,
+ "boicanh": "vuon-thuoc",
+ "gio": "hoang-hon",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.9,
+      4.2
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.55,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.34) saturate(1.2) brightness(0.92)"
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Hoá linh thảo là gì? Chuyện của ta — ông đã nói với ai chưa? Tam thi tuyến trùng thảo — sao trước kia không dùng?",
+   "at": 0.2,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s34"
+}

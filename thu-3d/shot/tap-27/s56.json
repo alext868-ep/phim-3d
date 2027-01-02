@@ -1,0 +1,119 @@
+{
+ "dai": 7.0,
+ "boicanh": "mong-canh",
+ "gio": "sang",
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    5,
+    -6
+   ],
+   "r": 3,
+   "tu": -5,
+   "noi": [
+    [
+     3.0,
+     9
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": {
+      "head": [
+       0.3,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": {
+      "head": [
+       -0.2,
+       0,
+       0
+      ]
+     },
+     "t0": 1.0
+    }
+   ],
+   "bieucam_co": {
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "chu": [
+  {
+   "text": "Tập sau: Kiếp tới",
+   "kieu": "giua",
+   "tu": 5.6,
+   "den": 7.0
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.6
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Tiền bối — tu luyện tiếp theo, có phải nên chuẩn bị Trúc Cơ? Khẩu quyết Trúc Cơ, vãn bối không biết chút nào.",
+   "at": 0.6,
+   "nv": "vl"
+  },
+  {
+   "vai": "tdn",
+   "text": "Lão phu biết là được. Trúc Cơ mới thật sự bước vào hàng tu tiên — rất khó. Tốt nhất tìm chỗ u tĩnh bế quan. Linh tuyền, tuyết thuỷ — không dùng được nữa; lúc Trúc Cơ cần linh khí khổng lồ — phải chuẩn bị rất nhiều sương."
+  },
+  {
+   "vai": "vl",
+   "text": "Sương thì dễ — chỉ tốn thời gian.",
+   "nv": "vl"
+  }
+ ],
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.35
+ },
+ "ma": "s56"
+}

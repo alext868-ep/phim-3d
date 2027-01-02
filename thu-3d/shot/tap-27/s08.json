@@ -1,0 +1,98 @@
+{
+ "dai": 4.6,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "hu": [
+  {
+   "loai": "ban-tron",
+   "vi": [
+    [
+     -2.0,
+     4.2
+    ]
+   ],
+   "da": true,
+   "bat": 0
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    -2.0,
+    0,
+    5.1
+   ],
+   "cao": 0.42
+  },
+  {
+   "loai": "vat",
+   "ten": "chen",
+   "vi": [
+    -2.0,
+    0.81,
+    4.15
+   ]
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    -2.0,
+    0.84,
+    4.15
+   ],
+   "cao": 0.3,
+   "n": 6,
+   "co": 0.025,
+   "a": 0.2
+  }
+ ],
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.1,
+      4.2
+     ],
+     "huong": -150,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "text": "Ở đây hết chỗ sống rồi. Thuỷ tổ Huyền Đạo Tông tới — ai nấy đều phải chạy lấy mạng.",
+   "at": 0.3,
+   "nv": "ton"
+  }
+ ],
+ "ma": "s08"
+}

@@ -1,0 +1,94 @@
+{
+ "dai": 3.6,
+ "boicanh": "vuon-thuoc",
+ "gio": "hoang-hon",
+ "hu": [
+  {
+   "loai": "ban-tay-khi",
+   "dich": "ton",
+   "troi": 9,
+   "lon": 2.2,
+   "tu": -5,
+   "chop": -4.5,
+   "chap": -1
+  }
+ ],
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.1,
+      4.2
+     ],
+     "huong": -90,
+     "p": {
+      "handL": [
+       0.2,
+       1.0,
+       0.0
+      ],
+      "handR": [
+       -0.2,
+       1.0,
+       0.0
+      ],
+      "fingL": "fist",
+      "fingR": "fist",
+      "spine": [
+       -0.05,
+       0,
+       0
+      ],
+      "head": [
+       0.15,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "relaxed": 0.6,
+    "blink": 0.35
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": -10,
+    "xa": 0.65,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 27
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.32) saturate(1.2) brightness(0.92)"
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "text": "Trước khi đi — muốn xem ngươi rốt cuộc có bí mật gì không. Nên chuẩn bị chén trà này.",
+   "at": 0.2,
+   "nv": "ton"
+  }
+ ],
+ "ma": "s33"
+}

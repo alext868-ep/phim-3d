@@ -1,0 +1,57 @@
+{
+ "dai": 1.2,
+ "boicanh": "trong-nha",
+ "gio": "chieu",
+ "bc": {
+  "cuaSang": "#f0d8a8",
+  "den": false,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    0.2,
+    0.0,
+    0.2
+   ],
+   "co": 1.4
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    0.2,
+    0.08,
+    0.2
+   ],
+   "cao": 0.5,
+   "n": 8,
+   "co": 0.06,
+   "a": 0.25
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "nhin": [
+    0.2,
+    0.05,
+    0.2
+   ],
+   "fov": 36
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.6) brightness(0.9)"
+ },
+ "ma": "s32b"
+}

@@ -1,0 +1,98 @@
+{
+ "dai": 5.6,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "hu": [
+  {
+   "loai": "ban-tay-khi",
+   "dich": "ton",
+   "troi": 9,
+   "lon": 2.2,
+   "tu": -5,
+   "chop": -4.5,
+   "chap": -1
+  },
+  {
+   "loai": "gan-xanh",
+   "nv": "ton",
+   "tu": 0,
+   "mau": [
+    0.55,
+    0.3,
+    0.3
+   ]
+  }
+ ],
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.1,
+      4.2
+     ],
+     "huong": -90,
+     "p": {
+      "handL": [
+       0.2,
+       1.0,
+       0.0
+      ],
+      "handR": [
+       -0.2,
+       1.0,
+       0.0
+      ],
+      "fingL": "fist",
+      "fingR": "fist",
+      "spine": [
+       -0.05,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "angry": 1.0
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.85)"
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "text": "Vương Lâm! Ngươi làm gì?! Ngươi muốn giết thầy diệt tổ sao? Giết ta — Hằng Nhạc không tha cho ngươi!",
+   "to": 1.1,
+   "at": 0.3,
+   "nv": "ton"
+  }
+ ],
+ "ma": "s21"
+}

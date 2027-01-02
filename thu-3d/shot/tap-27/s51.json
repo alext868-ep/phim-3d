@@ -1,0 +1,121 @@
+{
+ "dai": 5.0,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": true,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.27,
+    1.02,
+    0.78
+   ],
+   "tu": 0.3,
+   "mau": "xanh",
+   "co": 0.08
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.2,
+      0.4
+     ],
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.05,
+       1.0,
+       0.38
+      ],
+      "fingR": "cam",
+      "head": [
+       0.45,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ],
+    [
+     "tui",
+     "hips",
+     {
+      "pos": [
+       0.16,
+       -0.05,
+       0.08
+      ]
+     }
+    ],
+    [
+     "hat-chau-la",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.02
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vl:tayP"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.3,
+    1.25,
+    1.25
+   ],
+   "nhin": [
+    0.2,
+    1.02,
+    0.78
+   ],
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Từ ba ngày trước, mọi ký tự trên hạt châu đã biến mất — thay vào đó là một hình lá cây.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s51"
+}

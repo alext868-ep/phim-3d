@@ -1,0 +1,49 @@
+{
+ "dai": 1.2,
+ "boicanh": "chinh-vien",
+ "gio": "chieu",
+ "nv": {
+  "tsh": {
+   "ma": "truong-su-huynh-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4,
+      -2
+     ],
+     "huong": 0,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tsh",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 1.4,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tsh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.6) brightness(0.9)"
+ },
+ "ma": "s37b"
+}

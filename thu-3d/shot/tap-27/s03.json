@@ -1,0 +1,75 @@
+{
+ "dai": 3.0,
+ "boicanh": "trong-nha",
+ "gio": "chieu",
+ "bc": {
+  "cuaSang": "#f0d8a8",
+  "den": false,
+  "tuongTruoc": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.9,
+      -1.2
+     ],
+     "cao": 0.48,
+     "huong": 90
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ton"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.2
+   }
+  },
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.8,
+      2.3
+     ],
+     "huong": 200,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.6,
+    1.3,
+    1.2
+   ],
+   "nhin": [
+    -0.9,
+    1.1,
+    -1.2
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Lão muốn gì?",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s03"
+}

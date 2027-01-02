@@ -1,0 +1,85 @@
+{
+ "dai": 1.4,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -1.6,
+    0.8,
+    4.2
+   ]
+  }
+ ],
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.1,
+      4.2
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.1,
+       0.95,
+       0.35
+      ],
+      "fingR": "cam",
+      "head": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -1.6,
+      0.8,
+      4.2
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": -40,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.6) brightness(0.9)"
+ },
+ "ma": "s31b"
+}

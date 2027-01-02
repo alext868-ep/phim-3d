@@ -1,0 +1,122 @@
+{
+ "dai": 5.0,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": true,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "ngu-hanh",
+   "vi": [
+    0.2,
+    1.6,
+    0.95
+   ],
+   "r": 0.35,
+   "tu": 0.6,
+   "sang": [
+    0.35,
+    0.35,
+    1.3,
+    0.35,
+    0.35
+   ],
+   "cho": 1
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.2,
+      0.4
+     ],
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.05,
+       1.0,
+       0.38
+      ],
+      "fingR": "cam",
+      "head": [
+       0.2,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ],
+    [
+     "tui",
+     "hips",
+     {
+      "pos": [
+       0.16,
+       -0.05,
+       0.08
+      ]
+     }
+    ],
+    [
+     "hat-chau-la",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.02
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.0,
+    1.5,
+    2.3
+   ],
+   "nhin": [
+    0.2,
+    1.4,
+    0.6
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Tư Đồ Nam nói — trong ngũ hành, thuỷ nguyên tố đã viên mãn; giờ cần mộc nguyên tố. Lão đã nhiều lần giục Vương Lâm rời Hằng Nhạc, đi tìm vật liệu thuộc tính mộc.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s52"
+}

@@ -1,0 +1,97 @@
+{
+ "dai": 3.0,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "hu": [
+  {
+   "loai": "ban-tay-khi",
+   "dich": "ton",
+   "troi": 9,
+   "lon": 2.2,
+   "tu": -5,
+   "chop": -4.5,
+   "chap": -1
+  }
+ ],
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.1,
+      4.2
+     ],
+     "huong": -90,
+     "p": {
+      "handL": [
+       0.2,
+       1.0,
+       0.0
+      ],
+      "handR": [
+       -0.2,
+       1.0,
+       0.0
+      ],
+      "fingL": "fist",
+      "fingR": "fist",
+      "spine": [
+       -0.05,
+       0,
+       0
+      ],
+      "head": [
+       0.15,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.3
+     }
+    ],
+    [
+     1.2,
+     {
+      "relaxed": 0.6,
+      "blink": 0.35
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": -10,
+    "xa": 0.6,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.15) saturate(1.2) brightness(0.96)"
+ },
+ "ma": "s25"
+}

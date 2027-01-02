@@ -1,0 +1,142 @@
+{
+ "dai": 5.4,
+ "boicanh": "vuon-thuoc",
+ "gio": "chieu",
+ "hu": [
+  {
+   "loai": "ban-tron",
+   "vi": [
+    [
+     -2.0,
+     4.2
+    ]
+   ],
+   "da": true,
+   "bat": 0
+  },
+  {
+   "loai": "ghe",
+   "vi": [
+    -2.0,
+    0,
+    5.1
+   ],
+   "cao": 0.42
+  },
+  {
+   "loai": "vat",
+   "ten": "chen",
+   "vi": [
+    -2.0,
+    0.81,
+    4.15
+   ]
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    -2.0,
+    0.84,
+    4.15
+   ],
+   "cao": 0.3,
+   "n": 6,
+   "co": 0.025,
+   "a": 0.2
+  }
+ ],
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.1,
+      4.2
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.15,
+       1.0,
+       0.45
+      ],
+      "fingR": "chi",
+      "head": [
+       0.2,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.9,
+      4.2
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ton",
+    "bo": "dau",
+    "goc": 35,
+    "xa": 1.3,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "ton",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ton",
+   "text": "Đồ nhi, uống đi. Đây là linh dược vi sư chuẩn bị cho ngươi. Uống xong thì về thu dọn hành lý — theo ta rời Hằng Nhạc.",
+   "at": 0.3,
+   "nv": "ton"
+  }
+ ],
+ "ma": "s07"
+}

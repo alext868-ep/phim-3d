@@ -1,0 +1,84 @@
+{
+ "dai": 2.4,
+ "boicanh": "vuon-thuoc",
+ "gio": "hoang-hon",
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.9,
+      4.2
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.2,
+       0.95,
+       0.1
+      ],
+      "fingR": "fist"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 1.0
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.6,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.42) saturate(1.2) brightness(0.90)"
+ },
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Không sợ bị ta phát hiện?",
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s38"
+}

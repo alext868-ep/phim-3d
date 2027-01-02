@@ -1,0 +1,120 @@
+{
+ "dai": 7.0,
+ "boicanh": "vuon-thuoc",
+ "gio": "hoang-hon",
+ "hu": [
+  {
+   "loai": "ban-tay-khi",
+   "dich": "ton",
+   "troi": 9,
+   "lon": 2.2,
+   "tu": -5,
+   "chop": -4.5,
+   "chap": -1
+  }
+ ],
+ "nv": {
+  "ton": {
+   "ma": "ton-dai-tru",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.1,
+      4.2
+     ],
+     "huong": -90,
+     "p": {
+      "handL": [
+       0.2,
+       1.0,
+       0.0
+      ],
+      "handR": [
+       -0.2,
+       1.0,
+       0.0
+      ],
+      "fingL": "fist",
+      "fingR": "fist",
+      "spine": [
+       -0.05,
+       0,
+       0
+      ],
+      "head": [
+       0.15,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "relaxed": 0.6,
+    "blink": 0.35
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.9,
+      4.2
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "cu-phu",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.16
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.5,
+    1.6,
+    2.2
+   ],
+   "nhin": [
+    -1.5,
+    1.4,
+    4.2
+   ],
+   "fov": 42
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.40) saturate(1.2) brightness(0.90)"
+ },
+ "thoai": [
+  {
+   "vai": "ton",
+   "text": "Tam thi tuyến trùng thảo trước kia ta không có. Năm ngoái xuống núi, ta lấy điển tịch trộm của phái đổi với một đạo hữu. Người đó nói — dưới Trúc Cơ thì thành công mười phần, không màu không mùi. Ta vốn định dùng lên Tam sư điệt ở đan phòng… để moi Tạo Hoá Đan.",
+   "at": 0.2,
+   "nv": "ton"
+  }
+ ],
+ "ma": "s37"
+}
