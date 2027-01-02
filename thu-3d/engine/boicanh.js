@@ -527,10 +527,10 @@ export const BOICANH = {
     cay(s, [5.2, 0, -2.0], 2.0, 21); mesh(new THREE.CylinderGeometry(0.9, 1.0, 0.4, 16), m.da, s, [5.2, 0.2, -2.0], { outline: 0.01 });
     // cổng son phía nam + sư tử đá (B11)
     const cg = new THREE.Group(); cg.position.set(0, 0, 7.5); s.add(cg);
-    box(cg, 18, 3.2, 0.5, m.tuong, [0, 1.6, 0]); box(cg, 4.6, 0.3, 1.4, m.da, [0, 0.15, 0.6]);
+    for (const sx of [-1, 1]) box(cg, 7.2, 3.2, 0.5, m.tuong, [sx * 5.4, 1.6, 0]); /* chừa lối đi 3,6 m giữa hai trụ: trước là tường đặc, người ra cổng xuyên tường */ box(cg, 4.6, 0.06, 1.6, m.da, [0, 0.03, 0.4]);
     for (const x of [-1.8, 1.8]) box(cg, 0.5, 4.2, 0.5, son, [x, 2.1, 0.3]); box(cg, 4.6, 0.5, 0.7, sonToi, [0, 4.3, 0.3]); maiCong(cg, 5.4, 2.0, 0.9, [0, 4.55, 0.3], { lift: 0.4, over: 0.5 });
     for (const x of [-1.05, 1.05]) box(cg, 1.6, 3.6, 0.12, son, [x * 0.82, 1.9, 0.18], { rot: [0, x * 1.1, 0] });
-    box(cg, 1.8, 0.5, 0.06, toon(0x1a1a2a), [0, 3.7, 0.62]); for (const x of [-0.9, 0.9]) box(cg, 0.08, 0.08, 0.02, vang, [x * 0.3, 1.9, 0.62], { outline: false });
+    box(cg, 1.8, 0.5, 0.06, toon(0x1a1a2a), [0, 3.7, 0.62]);
     for (const x of [-3.0, 3.0]) { const l = new THREE.Group(); l.position.set(x, 0, 8.8); s.add(l); box(l, 1.0, 0.8, 1.0, m.da, [0, 0.4, 0]); mesh(new THREE.SphereGeometry(0.42, 12, 10), toon(0x8a8a86), l, [0, 1.15, 0.05], { scale: [0.9, 1.1, 1], outline: 0.015 }); mesh(new THREE.SphereGeometry(0.3, 12, 10), toon(0x8a8a86), l, [0, 1.75, 0.2], { outline: 0.015 }); }
     for (const x of [-12, -8, 8, 12]) cay(s, [x, 0, 12], 1.2, x + 30);
     for (const [x, z] of [[-6.6, -5.6], [-6.6, -4.8], [6.6, -5.4], [-6.8, 4.6], [-6.2, 4.9]]) chum(s, [x, 0, z], 0.9 + hash(x | 0, z | 0) * 0.3); for (const x of [-4.5, 4.5]) chauCay(s, [x, 0.54, -6.4], 1.1); for (const x of [-6.9, 6.9]) coPhuon(k, s, [x, 0, 5.5], 0xb02a1a, 4.2); denCot(k, s, [-6.6, 0, 2.2]); denCot(k, s, [6.6, 0, 2.6]); gio(s, [6.4, 0, 4.4]); dongCui(s, [-7, 0, 0.5], Math.PI / 2); matDat(k, s, 'da', 8, 4); mayTroi(k); nuiXa(k); return {};
