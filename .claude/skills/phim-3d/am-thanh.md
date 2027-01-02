@@ -34,4 +34,6 @@ Tài liệu phụ của skill `phim-3d`. Chẩn đoán gốc: `xuat/CHAN-DOAN-AM
 | **4** | **giọng phân vai rõ và có cảm xúc (giận/ buồn/ thì thầm khác nhau), tiếng động đủ theo hành động (bước chân theo nền, vải, tiên hiệp), nhạc theo cảm xúc có chủ đề, trộn sạch (stereo, vang đúng không gian, nhạc nhường thoại)** |
 | 5 | như 4 + nhịp âm thanh dẫn cảm xúc: khoảng lặng có chủ đích, J/L-cut, hit-stop có im lặng trước đòn, chủ đề Vương Lâm biến tấu theo giai đoạn |
 
+Thang v2 trong SKILL.md (mặt 12) dùng chung mốc này; bảng trên là chi tiết để chấm.
+
 Cách chấm nhanh: nghe 3 đoạn 20 s (đối thoại, di chuyển, đánh) bằng tai nghe. Đo `ebur128` và `astats` (kênh L−R phải khác −∞).

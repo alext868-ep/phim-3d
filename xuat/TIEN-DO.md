@@ -9,6 +9,13 @@ node dung_tap.mjs tap-NN --song 3     # render mọi shot + am_tap.py + ghép �
 node ghep_tong.mjs                     # khi đủ 6 tập → xuat/tien-nghich-chuong-1-10.mp4 (+ bản nén 720p)
 ```
 
+## ÂM THANH v2 — ĐOẠN MẪU CHỜ MAC (phim-am-thanh 02/01/2027) — làm trước đợt RENDER LẠI TOÀN BỘ
+Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot câm; một giọng cho mọi vai; nhạc ngẫu nhiên. Đã làm tầng chung v2, xem `.claude/skills/phim-3d/am-thanh.md`.
+1. **Mac**: `node dung_tap.mjs mau-am --w 854 --h 480` (65 s, tập 25 s47–s60: đối thoại trưởng lão → hoảng loạn → giao đấu bùa nổ/ linh bảo). Giọng v2 có sẵn. Upload `mau-am-nhap.mp4`. Nghe bằng tai nghe rồi ghi nhận xét vào đây.
+   Máy chủ đã trộn thử riêng phần âm (ưu tiên Idle): −14,1 LUFS, đỉnh −2,6 dBFS, stereo thật (S thấp hơn M 4 dB), không có khoảng lặng chết. Nhạc chạy `cang` → `chien` liền suốt trận.
+2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
+3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
+
 ## CẢNH ĐÁNH MỚI — ĐOẠN MẪU CHỜ MAC RENDER NHÁP (phim-canh-danh 02/01/2027) — ƯU TIÊN
 Chủ dự án (xem tới T24): "Đánh nhau tệ quá. Hiệu ứng, cử động. Nhịp độ đều chối tỉ." → chẩn đoán `xuat/CHAN-DOAN-CANH-DANH.md`, luật `.claude/skills/phim-3d/canh-danh.md`.
 Hệ thống mới: công thức `shot/tran_dau.py` (6 pha biến nhịp, tự kiểm luật cắt), engine `engine/trandau.js` (speed ramp, hit-stop, clip khớp đỉnh đòn, đổi màu khung, xung nhịp tim), âm đòn nặng/ nhẹ/ kiếm/ nổ + nhạc trận theo pha.

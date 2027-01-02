@@ -14,7 +14,7 @@ description: Quy trình DUY NHẤT làm phim Tiên Nghịch 3D toon (three.js + 
 - `scene.html` (cảnh đời thường), `danh.html` (cảnh đánh nhau tiên hiệp): three.js + `@pixiv/three-vrm`. Thời gian tiến theo khung (deterministic), không realtime.
 - `render.mjs`: Playwright mở trang bằng Chrome headless + SwiftShader (máy chủ KHÔNG có GPU), chụp từng khung → thư mục khung (KHÔNG commit, đã .gitignore) → ffmpeg `C:\ProgramData\chocolatey\bin\ffmpeg.exe` ghép + âm thanh.
   `node render.mjs --page danh.html --w 1920 --h 1080 --fps 24 --frames 240 --out khung-x` (`--only 0,60,130` để xem thử vài khung).
-- Âm thanh: `am_3d.py`, `am_danh.py` (tự tạo). Giọng: edge-tts (vi-VN-NamMinhNeural / vi-VN-HoaiMyNeural, chỉnh pitch/rate theo vai).
+- Âm thanh: **v2** (phim-am-thanh 02/01/2027) `am_tap2.py` + thư viện `am/` (tiếng động/ nền/ nhạc cổ phong tự tổng hợp, tự gắn theo hành động/ bối cảnh), bật bằng `"am_v2": true` trong tap.json — luật ở `am-thanh.md`. Giọng: edge-tts + bảng vai `kich-ban/GIONG-VAI.md` (âm sắc formant, cảm xúc `cam` từng câu).
 - Nhân vật hiện có: `tai-ve/Seed-san.vrm` (VRM Public License 1.0, cho thương mại, **bắt buộc ghi công "Seed-san model by VirtualCast, Inc."** trong mô tả video — xem `GIAY-PHEP.md`). Nhân vật thật của phim (Vương Lâm, Cha, Mẹ, Chú Tư, Bác Cả, Vương Trác) sẽ do chủ dự án tạo bằng VRoid Studio → `.vrm` đặt vào `thu-3d/nhan-vat/`. Tờ mẫu 2D tham khảo ngoại hình: `nhan-vat/*.jpg`, mô tả `01-nhan-vat.md`.
 - Nội dung: `00-tom-tat-chuong.md`, `02-tap01-kich-ban.md` (mạch truyện + thoại đã duyệt), `SO-TAY-DAO-DIEN.md` (luật máy quay/dàn cảnh/diễn xuất — áp dụng cho 3D), `DAN-CANH-TAP01.md`, `02-tap01-kich-ban-ky-thuat.md` (viết cho 2D; lấy ý dàn cảnh/thoại, bỏ phần kỹ thuật 2D).
 
@@ -25,6 +25,7 @@ description: Quy trình DUY NHẤT làm phim Tiên Nghịch 3D toon (three.js + 
 - `anh-sang.md` — ánh sáng toon kể chuyện, bóng đổ three.js (bias, hộp bóng), AO N8AO, thứ tự hậu kỳ.
 - `vrm.md` — tham số MToon tường minh, lò xo tóc, biểu cảm, nhép miệng theo âm tiết tiếng Việt, VRMA.
 - `kien-truc.md` — kiến trúc tông môn/ cung điện (02/01/2027): tỉ lệ cột/ mái/ bậc, màu ngói theo cấp bậc, bố cục trục + nhiều tầng sân; thư viện `engine/kientruc.js`. Tông môn KHÔNG dùng nhà vách đất `nha()`.
+- `am-thanh.md` — đạo diễn âm thanh: giọng phân vai + cảm xúc, foley tự động, nền, nhạc chủ đề, trộn stereo/ vang/ ducking, mốc chấm mặt 12.
 - `hau-ky.md` — ghép ffmpeg an toàn, CRF, chuẩn âm -14 LUFS, kiểm khung lạc (Mac).
 - Đề xuất engine chờ tích hợp: `thu-3d/de-xuat/README.md`. Tóm tắt nghiên cứu nguồn: `xuat/NGHIEN-CUU.md`.
 
