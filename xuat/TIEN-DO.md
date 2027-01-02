@@ -55,6 +55,9 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 28 (phim-my-thuat 02/01/2027) — sau khi xem tập 5–6 bản engine mới
+- Không gian kín còn "chết" → bụi lơ lửng tự động trong nhà/ đại điện/ hang. Thử tập 6 s45. Mac: tập đang mở dùng luôn.
+
 ## Engine lượt 27 (phim-my-thuat 02/01/2027)
 - Vải: ánh lụa mềm trên mọi vật liệu áo (matcap MToon). Mac: tập đang mở dùng luôn; báo nếu áo nào bóng như nhựa (hạ `lua`).
 

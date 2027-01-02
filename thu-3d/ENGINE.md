@@ -129,6 +129,7 @@ Màu: `lam` `tim` `vang` `do` `luc` `trang` `bac` `lua` `den` hoặc [r,g,b].
 - `mong-canh` (lượt 24): mặt nước soi không ghi độ sâu → quầng/ hiệu ứng lớn hạ qua mặt nước không bị cắt vạch ngang.
 - Trời: mây tích fbm trên vòm (sáng theo hướng nắng, đáy xám xanh; đêm mờ tối) thay dải mây sin.
 
+- **Bụi lơ lửng trong nhà** (lượt 28): trong-nha/ đại điện/ hang/ kho/ phòng tự có ~140 hạt bụi li ti trôi chậm, lấp lánh ấm, neo lưới thế giới (không trượt theo máy). Chỉnh `"bui_bay": {"n": 200, "mau": [r,g,b]}`, tắt `false`; bật ngoài trời: `"bui_bay": {}`.
 - **Rải chi tiết mặt đất** (lượt 12, `engine/moitruong.js`): cảnh ngoài trời (hnp-khu, chinh-vien, vườn thuốc, làng, bãi khảo hạch, chợ, đường núi…) tự rải đám cỏ lún phún, sỏi, lá khô, mảng đất loang quanh nhân vật (bán kính 14 m); chỉ trên mặt đất trống (tránh lối đá, đồ vật, chân người). Chỉnh `"rai_dat": {"r": 14, "co": 1, "soi": 1, "la": 1, "loang": 1, "mau_co": [r,g,b], "tam": [x,z]}`; tắt `"rai_dat": false`; bật cho bối cảnh khác: `"rai_dat": {}`.
 
 ### Shot mẫu chuẩn — `shot/mau-chuan/` (MỐC CHẤT LƯỢNG MỚI)
