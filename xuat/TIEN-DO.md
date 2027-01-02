@@ -304,3 +304,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 48: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-48.md, chương 96 – đầu 97 "Lô đỉnh")
 - Tập 49: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-49.md, cuối chương 97 – 98 "Biến lớn")
 - Tập 50: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-50.md, chương 99–100 "Thạch châu") · **hết lô chương 91–100**
+- Tập 51: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-51.md, chương 101–102 "Ngọc giản hồn phách") · bắt đầu lô chương 101–110 (tóm tắt: truyen/tom-tat-chuong-101-110.md; nhân vật: VIEC-MAC mục "Chương 101–110")
