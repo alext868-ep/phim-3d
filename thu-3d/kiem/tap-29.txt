@@ -1,0 +1,2 @@
+s04: máy mốc 0 bị vật chắn → tiến qua  (pnt, t=0.0)
+s04: tay pnt che mặt t=1.8 → engine hạ tay (sửa shot cho gọn)
