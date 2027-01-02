@@ -6,6 +6,11 @@
 
 ⚠️ **02/01/2027 — Chủ dự án xem tập 52 nháp: TIẾNG MÉO, NHIỀU TẠP ÂM, XOÁ PHÔNG QUÁ ĐÀ.** phim-am-thanh + phim-my-thuat đang sửa tầng chung. Mac: tập đang dựng dở cứ xong; TẬP KẾ TIẾP chỉ dựng nháp SAU khi thấy dòng 'ĐÃ SỬA (âm méo/ xoá phông)' ở tệp này.
 
+## DỰNG v2 — LƯỢT 14 (phim-dung-phim 03/01/2027) — J/L-cut qua biên shot · RENDER LẠI: chỉ GHÉP lại T52–T55 (gộp với lượt 13)
+- Mới: J-cut qua biên shot. Khi shot sau mở bằng câu của người khác, hình shot trước đứng thêm khoảng 0,4–0,75 s trong lúc tiếng người mới đã vào. Chỉ đổi lúc ghép, không render lại hình, tiếng vẫn khớp.
+- Số chỗ J-cut theo kế hoạch: T52 11, T53 2, T54 3, T55 5.
+1. **Mac**: với T52, T53, T54, T55: `git pull && cd thu-3d && node dung_tap.mjs tap-NN --w 854 --h 480 --chi-ghep` → Releases --clobber. Lệnh này gộp luôn thẻ ghi công của lượt 13. Soát ở vài chỗ biên có J-cut (danh sách trong `shot/tap-NN/dung.json` mục `jl`): hình cũ đứng dưới nửa giây, không giật; môi người mới khớp tiếng khi hình đổi.
+
 ## DỰNG v2 — LƯỢT 13 (phim-dung-phim 03/01/2027) — K16 thẻ ghi công dựng trong luồng ghép · RENDER LẠI: chỉ GHÉP lại T53, T54, T55
 - Review T55 lượt 2: K16 còn mở (4 s cuối là thẻ "Tập sau", không thấy ghi công). Nay thẻ ghi công được dựng ngay trong `ghep_dung` như thẻ tiêu đề/ "Tập sau" (chữ từ `credit.txt`, nền khung cuối nhoè tối, chữ tự co cho vừa dòng dài, 4–6 s, kiểm số khung). Không còn dựa vào `credit.mp4` dựng riêng.
 1. **Mac**: với mỗi tập 53, 54, 55: `git pull && cd thu-3d && node dung_tap.mjs tap-NN --w 854 --h 480 --chi-ghep` (vài phút, không render hình) → Releases --clobber. Lệnh này thay cho dòng ghép lại ở lượt 12. Soát: sau thẻ "Tập sau" có thẻ ghi công 4–6 s, ghi đúng bộ đọc (VieNeu/ Piper).

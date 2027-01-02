@@ -21,6 +21,11 @@ Lỗi chính của phim hiện nay không phải shot dài mà là **ĐỀU**: c
 - **Không cắt nhảy**: 2 cú liền không được cùng cỡ cảnh + cùng người + lệch góc < 30°, kể cả qua biên hai shot và kể cả cú người viết (trừ cú có `giu`/ `ly_do`). Khi gộp cú giữa, không được để hai cú còn lại thành cắt nhảy.
 - **Cú ngắn = phản ứng người nghe** (L-cut: cắt sang người nghe 0,4 s trước khi câu dứt, tiếng người nói kéo sang). Người nghe là người có thoại trong shot, không phải xác hay tượng.
 - **J-cut**: cứ cú thứ hai vào người nói thì cắt trễ 0,45–0,6 s sau khi câu bắt đầu (nghe tiếng trước rồi mới thấy mặt).
+- **J/L-cut QUA BIÊN SHOT** (lượt 14). Âm đã trộn theo từng shot nên không dời tiếng; dời hình bằng khung đứng yên, tổng khung giữ nguyên.
+  - J: shot sau mở bằng câu của người khác (at ≤ 0,8 s). k = at + 0,35 s (≤ 0,75 s) khung đầu shot sau được thay bằng khung cuối shot trước đứng yên → nghe người mới trước khi thấy mặt.
+  - L: câu cuối shot trước kéo sát biên và shot sau im ≥ 1,2 s. 8 khung cuối shot trước được thay bằng khung đầu shot sau.
+  - Không áp khi: biên có chuyển cảnh, kề shot tiêu đề, máy đang chạy ở biên, va chạm sát biên, trận đấu. Xen kẽ, không phải biên nào cũng áp.
+  - Kế hoạch ghi ở `dung.json` mục `jl`; `ghep_dung` thực hiện.
 - **Chèn chi tiết (insert)**: đặc tả tay cầm đồ (`dac-ta bo: tayP`), đặc tả mắt ở câu `!`/`?` trong cảnh căng hoặc lắng.
 - **Độc thoại dài** (> 5 s một góc): A (người nói) → phản ứng B → A góc khác → B…, không đứng một cận.
 - **Chỉ chèn cú vào người cỡ thường, đứng trên đất.** Bỏ quần chúng, pho tượng hay người khổng lồ (`co` ≠ 1, có `gan`), người đặt cao trên 2,5 m. Lỗi mẫu lượt 1: cận "pho tượng" có `co: 24` thành cú trống, chỉ thấy vách. Engine còn tự soát lại: cú tự chèn nào có chủ thể ngoài khung hoặc bị vật đặc chắn thì bỏ đi và in `KIEM … dựng — bỏ cú tự chèn`.

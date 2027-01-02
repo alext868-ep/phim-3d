@@ -127,4 +127,10 @@ Tệp T52 review chấm được render lúc 13:07Z, **trước** khi dựng v2 
 - K15, K18 đạt; K6 giữ đạt. **K16 vẫn mở**: 4 s cuối là thẻ "Tập sau: Tế kiếm", không thấy khung ghi công.
 - Thẻ ghi công trước đây là `credit.mp4` dựng ngoài luồng ghép, khác phông/ định dạng, và Docker thiếu phông thường. Nay dựng ngay trong luồng ghép: chữ tự co, dài 4–6 s, kiểm số khung. Đã thử trên đoạn giả: 7 dòng hiện đủ, 473/473 khung.
 
+## Lượt 14 (03/01/2027) — J/L-cut qua biên shot
+- Chưa có review mới. Mốc 4 của mặt 10 đòi J/L-cut. Trước đây chỉ có J/L bên trong shot, vì âm trộn cố định theo shot.
+- Nay `ghep_dung` mượn khung đứng yên ở biên (khung cuối shot trước hoặc khung đầu shot sau), tổng khung giữ nguyên nên tiếng vẫn khớp.
+  - Số chỗ J-cut theo kế hoạch: T52 11, T53 2, T54 3, T55 5. L-cut hầu như không có, vì shot nào cũng mở bằng câu ở 0,3 s.
+  - Đã thử trên đoạn giả: 551/551 khung, hình cũ đứng thêm 0,42 s trong lúc tiếng mới đã vào.
+
 Lưu ý khi chấm: phim-review đếm T51 được 87 cắt trong 10'33" bằng máy dò cảnh trên video, còn số mốc máy trong shot là 163. Chênh nhau có thể vì máy dò không bắt được các cú OTS/ cận cùng tông màu. Vì vậy chấm mặt 10 phải xem cả video lẫn số đo của `dungphim.mjs`.

@@ -49,9 +49,14 @@ export function ghepDung({ FF, FONT, W, H, KD, T, DP, am, card, dst, crf }) {
   // thẻ tiêu đề THAY đúng chỗ shot tiêu đề cũ của tập (dung.json the_td, vd s02 đen 2,6 s) → không còn hai thẻ, giữ nguyên thời lượng nên âm vẫn khớp; tập không có shot tiêu đề thì thẻ chen trước thân
   const sTD = DP.the_td && shots.find(s => s.ma === DP.the_td && !noi[s.ma] && s.dau === 0 && s.cuoi === s.n);
   if (!sTD) the('td', 3.25, nen(DP.nen_td, shots[0]), chuTD);
-  for (const s of shots) { if (noi[s.ma]) ds.push(noi[s.ma]); if (s.cuoi <= s.dau) continue;
+  // J/L-cut qua biên shot (dung.json jl): mượn khung đứng yên, tổng khung giữ nguyên → tiếng trộn sẵn vẫn khớp
+  const truocJL = {}, sauJL = {}; const dungYen = (ten, vao, k) => doan(ten, vao, `${N},trim=end_frame=1,loop=loop=${k + 2}:size=1:start=0,setpts=N/24/TB`, k);
+  shots.forEach((s, i) => { const j = (DP.jl || {})[s.ma], q = shots[i - 1]; if (!j || !q || noi[s.ma] || s === sTD || q === sTD) return; const k = Math.round(j.k || 8);
+    if (j.kieu === 'J' && s.cuoi - s.dau > k + 12) { truocJL[s.ma] = dungYen('j-' + s.ma, ['-sseof', '-0.15', '-i', q.f], k); s.dau += k; }
+    else if (j.kieu === 'L' && q.cuoi - q.dau > k + 12) { sauJL[q.ma] = dungYen('l-' + s.ma, ['-i', s.f], k); q.cuoi -= k; } });
+  for (const s of shots) { if (noi[s.ma]) ds.push(noi[s.ma]); if (truocJL[s.ma]) ds.push(truocJL[s.ma]); if (s.cuoi <= s.dau) continue;
     if (s === sTD) { ds.push(theF('td', s.n, nen(DP.nen_td, shots[Math.min(shots.length - 1, shots.indexOf(s) + 1)]), chuTD)); continue; }
-    ds.push(s.dau === 0 && s.cuoi === s.n ? s.f : doan('cat-' + s.ma, ['-i', s.f], `${N},trim=start_frame=${s.dau}:end_frame=${s.cuoi},setpts=PTS-STARTPTS`, s.cuoi - s.dau)); }
+    ds.push(s.dau === 0 && s.cuoi === s.n ? s.f : doan('cat-' + s.ma, ['-i', s.f], `${N},trim=start_frame=${s.dau}:end_frame=${s.cuoi},setpts=PTS-STARTPTS`, s.cuoi - s.dau)); if (sauJL[s.ma]) ds.push(sauJL[s.ma]); }
   tieng.push(['than', 0, L]);
   if (DP.tap_sau) the('ts', 3.25, nen(DP.nen_ts, shots[shots.length - 1]), [['TẬP SAU', 0.042, 0.4, '0xf0d890', 1], [DP.tap_sau, 0.085, 0.55, 'white', 1]]);
   // ghi công (K16): dựng NGAY trong luồng ghép (cùng định dạng/ phông với thẻ khác, kiểm số khung) thay vì credit.mp4 dựng ngoài — T55 lượt 2 không thấy khung ghi công sau thẻ "Tập sau"

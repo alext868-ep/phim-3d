@@ -89,7 +89,7 @@ export function ghiKeHoach(tap, R = catTap(tap)) {
   const sau = path.join(ROOT, 'shot', 'tap-' + String(n + 1).padStart(2, '0'), 'tap.json'); if (!tapSau && n && fs.existsSync(sau)) tapSau = (JSON.parse(fs.readFileSync(sau, 'utf8')).tieu_de || '').replace(/^.*?Tập \d+:\s*/, '');
   const cuoi = R.shots[R.shots.length - 1]; const chuTS = (cuoi?.S.chu || []).find(c => /Tập sau/i.test(c.text || ''));
   if (!tapSau && chuTS) tapSau = chuTS.text.replace(/^Tập sau:\s*/i, '');
-  const D = { ban: 1, tao: 'dungphim.mjs', shots: Object.fromEntries(R.shots.map(s => [s.ma, s.ctx])), chuyen: K.chuyen, moc: K.moc, moc_ung: K.moc_ung, the_td: K.the_td, nen_td: K.nen_td, nen_ts: K.nen_ts,
+  const D = { ban: 1, tao: 'dungphim.mjs', shots: Object.fromEntries(R.shots.map(s => [s.ma, s.ctx])), chuyen: K.chuyen, jl: K.jl, moc: K.moc, moc_ung: K.moc_ung, the_td: K.the_td, nen_td: K.nen_td, nen_ts: K.nen_ts,
     tieu_de: R.T.tieu_de || tap, tap_sau: tapSau, bo_chu_tap_sau: !!chuTS };
   fs.writeFileSync(path.join(SD, 'dung.json'), JSON.stringify(D, null, 1) + '\n'); return path.join(SD, 'dung.json');
 }

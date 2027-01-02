@@ -302,6 +302,19 @@ export function keHoachTap(shots, cuts, tong) {
     if (doiNoi) { chuyen[s.ma] = { kieu: 'mo-cheo', dai: 0.5, ly_do: 'đổi nơi' }; return; }
     if (laDan(p) && laDan(s) && s.DAI >= 3 && p.DAI >= 3) chuyen[s.ma] = { kieu: 'mo-cheo', dai: 0.7, ly_do: 'minh hoạ lời dẫn (K13)' }; // đoạn dẫn truyện: hoà hình như tranh kể chuyện, không cắt cứng
   });
+  // J/L-CUT QUA BIÊN SHOT (lượt 14): âm trộn cố định theo shot nên không dời tiếng; dời HÌNH bằng cách mượn khung đứng yên — tổng khung giữ nguyên, tiếng vẫn khớp.
+  //   J: câu đầu shot sau (người khác nói, at ≤ 0,8 s) → k khung đầu shot sau = khung cuối shot trước đứng yên: nghe người mới trước khi thấy mặt.
+  //   L: câu cuối shot trước kéo tới sát biên, shot sau im ≥ 1,2 s → k khung cuối shot trước = khung đầu shot sau: tiếng người trước phủ lên hình người nghe.
+  //   Bỏ qua: biên đã có chuyển cảnh, kề shot tiêu đề, máy đang chạy ở biên, va chạm/ loé sát biên, trận đấu. Xen kẽ (không phải biên nào cũng J/L) để không thành máy.
+  const jl = {}; let demJL = 0;
+  const mocCuoi = s => { const M = Array.isArray(s.S.may) ? s.S.may : []; return M.reduce((a, m) => ((m.t ?? 0) >= (a?.t ?? -1) ? m : a), null); };
+  const dong = m => !!(m && (m.den || m.duong || m.kieu === 'quay-vong'));
+  shots.forEach((s, i) => { if (!i) return; const p = shots[i - 1]; if (chuyen[s.ma] || s.ma === td || p.ma === td || p.loai === 'danh' || s.loai === 'danh') return;
+    if (p.S.hk?.fade_ra || s.S.hk?.fade_vao || dong(mocCuoi(p)) || dong((s.S.may || [])[0])) return;
+    if ((p.S.hk?.va || []).some(v => v[0] > p.DAI - 1) || (s.S.hk?.va || []).some(v => v[0] < 1)) return;
+    const Ls = (s.LINES || []).filter(l => l.text), Lp = (p.LINES || []).filter(l => l.text); const dau = Ls[0], cuoi = Lp[Lp.length - 1];
+    if (dau && dau.at <= 0.8 && dau.nv && (!cuoi || cuoi.nv !== dau.nv) && demJL++ % 2 === 0) { const k = Math.round(Math.min(0.75, dau.at + 0.35) * 24); if (k >= 6 && s.DAI * 24 > k + 24) jl[s.ma] = { kieu: 'J', k }; return; }
+    if (cuoi && cuoi.at + (cuoi.dur || 2) > p.DAI - 0.4 && (!dau || dau.at > 1.2) && demJL++ % 2 === 0) { const k = 8; if (p.DAI * 24 > k + 24) jl[s.ma] = { kieu: 'L', k }; } });
   // móc câu: đoạn 4–6 s căng nhất ở 25–85% tập (đòn đánh/ câu hỏi/ câu thét), chiếu trước tiêu đề
   const ds = []; let toiNhat = null; for (const s of shots) { if (s.t0 < tong * 0.25 || s.t0 > tong * 0.85) continue;
     const L = (s.LINES || []).filter(l => l.text); let d = (s.loai === 'danh' ? 3 : /cang/.test(s.loai) ? 2 : 0) + L.filter(l => /[!?]/.test(l.text)).length + ((s.S.hk?.va || []).length ? 1 : 0) + (s.S.hk?.loe ? 0.5 : 0);
@@ -313,5 +326,5 @@ export function keHoachTap(shots, cuts, tong) {
   ds.sort((x, y) => y.d - x.d); if (!ds.length && toiNhat) ds.push(toiNhat); // cả tập toàn cảnh tối (hang): vẫn có móc câu, lấy cảnh căng nhất
   const mocCua = x => ({ shot: x.s.ma, tu: +(x.s.t0 + Math.max(0, Math.min(x.s.DAI - 5, 0.2))).toFixed(2), dai: +Math.min(5, Math.max(3, x.s.DAI)).toFixed(2) });
   const moc = ds[0] ? mocCua(ds[0]) : null, moc_ung = ds.slice(1, 4).map(mocCua); // ghep_dung đo độ sáng thật của móc câu; tối (K6 tái phát ở T54) thì thử ứng viên kế
-  return { chuyen, moc, moc_ung, the_td: td, nen_td: nTD ? { shot: nTD.ma, t: +(nTD.DAI * 0.5).toFixed(2) } : null, nen_ts: nTS ? { shot: nTS.ma, t: +(nTS.DAI * 0.5).toFixed(2) } : null };
+  return { chuyen, jl, moc, moc_ung, the_td: td, nen_td: nTD ? { shot: nTD.ma, t: +(nTD.DAI * 0.5).toFixed(2) } : null, nen_ts: nTS ? { shot: nTS.ma, t: +(nTS.DAI * 0.5).toFixed(2) } : null };
 }
