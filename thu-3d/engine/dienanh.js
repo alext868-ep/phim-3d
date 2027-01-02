@@ -154,6 +154,13 @@ void main(){
   gl_FragColor = vec4(clamp(c, 0., 1.), 1.);
 }`;
 
+// matcap ánh lụa: nền đen, vệt sáng mềm chéo trên-trái + viền mảnh dưới (cộng thêm, không làm tối)
+let _mcLua = null;
+function matcapLua() { if (_mcLua) return _mcLua; const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d'); g.fillStyle = '#000'; g.fillRect(0, 0, 128, 128);
+  let gr = g.createRadialGradient(46, 40, 2, 46, 40, 46); gr.addColorStop(0, 'rgba(255,255,255,0.95)'); gr.addColorStop(0.45, 'rgba(255,255,255,0.35)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.save(); g.translate(46, 40); g.rotate(-0.6); g.scale(1.6, 0.7); g.translate(-46, -40); g.fillStyle = gr; g.fillRect(0, 0, 128, 128); g.restore();
+  gr = g.createRadialGradient(64, 64, 52, 64, 64, 64); gr.addColorStop(0, 'rgba(255,255,255,0)'); gr.addColorStop(0.8, 'rgba(255,255,255,0.18)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.fillRect(0, 64, 128, 64);
+  _mcLua = new THREE.CanvasTexture(c); _mcLua.colorSpace = THREE.SRGBColorSpace; return _mcLua; }
+
 // ---------- lớp DienAnh ----------
 export class DienAnh {
   // k: khung (renderer, scene, camera), cfg: S.dienanh, ngu: {gio, boicanh}
@@ -220,6 +227,9 @@ export class DienAnh {
     const [vr, vg, vb, vp] = p.vien;
     for (const nv of Object.values(NV)) nv.vrm.scene.traverse(m => { if (!m.isMesh) return; for (const x of [].concat(m.material)) {
       if (x.parametricRimColorFactor) { x.parametricRimColorFactor.setRGB(vr, vg, vb); x.parametricRimColorFactor.multiplyScalar(0.8); x.parametricRimFresnelPowerFactor = vp + 2.5; x.parametricRimLiftFactor = 0.0; x.rimLightingMixFactor = 0.35; }
+      // vải (lượt 27): ánh lụa mềm theo hướng nhìn (matcap MToon, cộng như viền, nhuốm màu áo) → áo có độ bóng + khối theo nếp, không còn nhựa phẳng
+      if (/CLOTH/i.test(x.name || '') && x.matcapFactor && !x.userData._lua && (p.lua ?? 0.32) > 0) { x.userData._lua = 1; x.matcapTexture = matcapLua(); const c0 = (x.color || new THREE.Color(1, 1, 1)).clone(); const mx = Math.max(c0.r, c0.g, c0.b, 0.05);
+        x.matcapFactor.setRGB(0.35 + 0.65 * c0.r / mx, 0.35 + 0.65 * c0.g / mx, 0.35 + 0.65 * c0.b / mx).multiplyScalar(p.lua ?? 0.32); x.needsUpdate = true; }
       const da = /SKIN|_FACE|FaceMouth/i.test(x.name || m.name || ''); // da mặt/ thân: giữ ấm, không nhuộm lạnh (hết mặt xanh lục/ tím tái trong hang, đêm)
       if (x.shadeColorFactor && !x.userData._daBong) { x.userData._daBong = 1;
         if (da) { x.shadeColorFactor.lerp(new THREE.Color(0.95, 0.72, 0.68).multiply(x.color || new THREE.Color(1, 1, 1)), 0.35); if (x.emissive) { x.emissive.add(new THREE.Color(1, 0.72, 0.6).multiplyScalar(p.da_am ?? 0.03)); } if (x.parametricRimColorFactor) x.parametricRimColorFactor.multiplyScalar(0.6); if (x.color) x.color.multiply(new THREE.Color(...(p.da_mau || [1, 0.95, 0.9]))); }

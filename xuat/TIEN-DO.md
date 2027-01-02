@@ -55,6 +55,9 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 27 (phim-my-thuat 02/01/2027)
+- Vải: ánh lụa mềm trên mọi vật liệu áo (matcap MToon). Mac: tập đang mở dùng luôn; báo nếu áo nào bóng như nhựa (hạ `lua`).
+
 ## Engine lượt 26 (phim-my-thuat 02/01/2027)
 - Cảnh đánh toàn cú rộng đứng yên (tập 21–24) → `may.tu_dong = "giao-dau"` tự chia góc theo nhịp đòn và `hk.va`. phim-3d: dùng cho mọi khối giao đấu từ tập 37 trở đi (hoặc sửa tập 24 đoạn Liễu Phong – Triệu Long).
 
