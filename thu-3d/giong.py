@@ -40,6 +40,7 @@ VAI = {
     'tng': ('vi-VN-HoaiMyNeural', '-4%', '-6Hz', '+0%'),  # Trần Nghiên: thiếu phụ quyến rũ
     'lgt': ('vi-VN-NamMinhNeural', '-10%', '-20Hz', '+0%'),  # lão gầy Thiên Đạo Môn: lạnh, chậm
     'cmt': ('vi-VN-NamMinhNeural', '-14%', '-70Hz', '+10%'),  # Cự Ma tộc: vang như sấm, thô lỗ
+    'tlb': ('vi-VN-NamMinhNeural', '-30%', '-40Hz', '-10%'),  # tiếng kêu dưới lòng đất: khàn, kéo dài, xa
     'dhn': ('vi-VN-NamMinhNeural', '-10%', '-38Hz', '+5%'),  # Đằng Hoá Nguyên: lão tổ, trầm, uy, sát khí
     'na': ('vi-VN-NamMinhNeural', '-6%', '-30Hz', '+5%'),  # nguyên anh Đằng Hoá Nguyên: nhỏ, gắt
     'dl': ('vi-VN-NamMinhNeural', '+6%', '-2Hz', '+0%'), 'dga': ('vi-VN-NamMinhNeural', '-8%', '-28Hz', '+0%'), 'css': ('vi-VN-NamMinhNeural', '-10%', '-14Hz', '-5%'), 'ddg': ('vi-VN-NamMinhNeural', '+8%', '-6Hz', '+0%'),  # Đằng Lệ, Đằng Giáp/Ất, chủ sạp sách, đệ tử Đằng gia
