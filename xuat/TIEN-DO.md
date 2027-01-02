@@ -214,6 +214,12 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## ĐẦU RỒNG CẬN CẢNH (phim-canh-danh 03/01/2027 — chủ dự án: "QUAN TRỌNG ĐẦU RỒNG")
+- Dò thêm nguồn (Mint các bộ china/ dragons/ asian, Poly Pizza, OpenGameArt — chặn, Smithsonian — chặn, Sketchfab — cần đăng nhập): **đầu rồng Trung Hoa CC0 tốt nhất vẫn là Mint "Chinese Dragon"** (CC0 1.0); bản "Cartoon Chinese Dragon" có râu nhưng trẻ con, "Dragon Head Bust" là rồng Tây (không sừng hươu/ râu).
+- Sửa vật liệu đầu: bỏ lớp shader năng lượng đặc (xoá chi tiết → "bóng bay") → **vật liệu gốc mô hình** (vân + normal map vảy, ánh sáng cảnh) nhuộm màu công pháp giữ sáng tối, **sừng/ viền vàng**, bờm gần trắng, tự phát sáng nhẹ + viền fresnel; râu to hơn mọc từ lỗ mũi; hàm dưới há khi gầm.
+- Mẫu mới `shot/mau-dau-rong/` (8,4 s): d1 chính diện, d2 3/4, d3 nghiêng, d4 há miệng gầm góc thấp. Ảnh so cũ/ mới 4 góc: `xuat/anh-thu/dau-rong-can-4-goc.jpg` (đã gửi). 3/4 + nghiêng đẹp nhất; chính diện yếu → luật tránh.
+- RENDER LẠI: mau-dau-rong (mới) + mau-trieu-hoi (nháp, HANG-RENDER). Tập kế tiếp có triệu hồi (T58) tự dùng.
+
 ## THÚ TRIỆU HỒI — MUỖI MÁU T58 (phim-canh-danh 03/01/2027)
 - Khối đánh T58 (S58-65…80) = mẫu `mau-trieu-hoi`; còn thiếu **con muỗi to lớn** (S58-71: Đằng Hoá Nguyên cắn lưỡi phun búng máu hoá muỗi chặn rồng). Theo luật sinh vật: mô hình **muỗi thật CC0** (Mint, `mint.gg/free-3d-models/mosquito`) + shader máu đỏ sẫm, cánh nhoè, máu phun rồi tụ hình → `hu` loại `muoi-mau`. Đã thêm vào mẫu r3 (lão lùi → phun máu 1,7 s → muỗi 5 m chặn trước mõm rồng → tan 3,3 s). Ảnh: `xuat/anh-thu/muoi-mau-t58.jpg`.
 - Sửa `tai_sinh_vat.py`: tải bằng `curl` — `urllib` bị trang chặn 403 (Mac trước đây sẽ không tải được đầu rồng).

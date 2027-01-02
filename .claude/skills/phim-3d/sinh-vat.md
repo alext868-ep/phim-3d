@@ -13,6 +13,7 @@ Chủ dự án 03/01/2027 (xem mau-trieu-hoi): "ĐẦU RỒNG NHƯ THỔI BÓNG 
 ## Đặc điểm nhận dạng từng loài
 
 **Rồng Trung Hoa (long)** — "cửu tự": đầu lạc đà/ cá sấu (mõm DÀI, mũi to), sừng hươu PHÂN NHÁNH ngả ra sau, mắt quỷ có gờ mày dày, tai bò, cổ rắn, bụng sò (vảy bụng to ngang màu vàng), vảy cá chép, móng ưng (4–5 ngón), chân hổ; râu dài mềm như xúc tu từ mép mõm trôi về sau, bờm/ lông gáy như lửa, vây lưng răng cưa; thân rắn rất dài uốn lượn chữ S (không bay bằng cánh); thường vờn ngọc. Cận đầu: mõm há, nanh, râu bay, mắt rực.
+- **Cận đầu** (chủ dự án: "QUAN TRỌNG ĐẦU RỒNG"): vật liệu gốc mô hình (vân + normal map vảy, ánh sáng cảnh) nhuộm màu công pháp giữ sáng tối, sừng/ viền giữ vàng, bờm gần trắng, tự phát sáng nhẹ + viền fresnel — KHÔNG phủ shader năng lượng đặc (mất chi tiết → bóng bay). Góc đẹp: **3/4 và nghiêng**, há miệng gầm góc thấp 3/4; **tránh chính diện** (đầu tròn, mũi to). Mẫu: `shot/mau-dau-rong/` d1–d4, ảnh `xuat/anh-thu/dau-rong-can-4-goc.jpg`.
 - Đang dùng: đầu từ `dau-rong.glb` (Mint CC0) + thân ống năng lượng + vây lưng + râu dải (engine/linhthu.js `linh-long`). Còn thiếu: bốn chân móng ưng, vảy bụng rõ trên thân → nâng dần (ưu tiên lấy chân từ mô hình).
 
 **Giao long** — rồng chưa thành: như long nhưng KHÔNG sừng (hoặc sừng nhú), thân to nặng hơn, sống dưới nước, vảy tối (lục/ đen), đầu dẹt kiểu cá sấu/ mãng xà. Cách làm: `linh-long` + tắt sừng (chưa có cờ — cắt sừng bằng `Y_MIN` trong tai_sinh_vat.py cho tệp riêng `dau-giao.glb`).
