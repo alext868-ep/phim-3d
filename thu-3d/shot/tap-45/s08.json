@@ -1,0 +1,86 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.3
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   },
+   "nhin": [
+    [
+     0,
+     "nv:qn"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Chín lá bùa vàng trên người nó — quá kỳ quái. Lần trước bị trọng thương, xé một lá là lành ngay. Giờ lại xé thêm một lá — thực lực tăng gấp đôi.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  },
+  {
+   "vai": "dan",
+   "text": "Từ lần ấy, Vương Lâm đã rất tò mò về chín lá bùa."
+  }
+ ],
+ "ma": "s08"
+}

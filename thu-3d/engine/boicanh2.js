@@ -622,3 +622,49 @@ BOICANH['ho-to-ong'] = (k, o) => {
     const han = o.han ?? 0; if (han > 0) for (let i = 0; i < 80; i++) { const x = (hash(i, 74) - 0.5) * 60 + Math.sin(t * 0.2 + i) * 1.5, z = (hash(i, 75) - 0.5) * 60; k.DUST.emit(V(x, (Math.hypot(x, z) < R ? -D : 0) + 0.4 + hash(i, 76) * 1.5, z), 1.6, [0.55, 0.62, 0.78], 0.12 * han); } });
   nuiXa(k); return { ho: [R, D] };
 };
+
+// ===== chương 92 =====
+// B70 trung tâm phế tích: quảng trường đá vỡ, pho tượng trăm trượng (nam tử tóc dài cầm trường thương, cự long quấn thân) ở (0,·,−12), mặt quay về −x.
+//   o.len [t0, t1]: tượng trồi từ dưới đất lên nửa chừng (đất rung, bụi tuôn) — không có thì tượng đã trồi sẵn; o.mat t: mắt tượng sáng dần; o.cot8 t: tám cột sáng từ tám phía hội tụ lên tượng;
+//   o.vong_do [t0, t1]: vòng sáng đỏ bọc đầu rồng; o.quan_troi t: sương đen ngưng thành quan tài khổng lồ hạ xuống từ trên-phải; o.toi t: trời tối sầm.
+//   Trả về dau_rong [x,y,z] (đỉnh đầu rồng — VL ngồi: vi [x,z], cao = y).
+BOICANH['trung-tam'] = (k, o) => {
+  const s = k.scene; const dat = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#6a665e'; g.fillRect(0, 0, w, h); g.strokeStyle = 'rgba(40,38,34,0.7)'; g.lineWidth = 3; for (let i = 0; i <= 8; i++) { g.beginPath(); g.moveTo(i * 64, 0); g.lineTo(i * 64, h); g.stroke(); g.beginPath(); g.moveTo(0, i * 64); g.lineTo(w, i * 64); g.stroke(); } const r = rnd(9); for (let i = 0; i < 900; i++) { g.fillStyle = `rgba(${[[90, 86, 78], [60, 58, 52]][i % 2].join(',')},${0.2 + r() * 0.4})`; g.fillRect(r() * w, r() * h, 2 + r() * 10, 2 + r() * 8); } });
+  dat.wrapS = dat.wrapT = THREE.RepeatWrapping; dat.repeat.set(30, 30); mesh(new THREE.PlaneGeometry(240, 240), toon(0xffffff, dat), s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
+  const da = daMat('#7c776c', 0.35, 4), da2 = daMat('#5e5a52', 0.3, 3), tuong = daMat('#8c877a', 0.3, 3), rong = daMat('#6f6a5e', 0.4, 4);
+  for (let i = 0; i < 40; i++) { const a = hash(i, 81) * 6.283, d = 26 + hash(i, 82) * 50; const w = 3 + hash(i, 83) * 7, h = 1 + hash(i, 84) * (i % 4 === 0 ? 14 : 5); box(s, w, h, 2 + hash(i, 85) * 4, i % 2 ? da : da2, [Math.cos(a) * d, h / 2 - 0.2, Math.sin(a) * d - 12], { rot: [(hash(i, 86) - 0.5) * 0.2, -a, (hash(i, 87) - 0.5) * 0.2], outline: 0.006 }); }
+  // tượng (cao ~44 m, gốc ở y = 0 của nhóm); nhóm trồi tới y = −14
+  const T = new THREE.Group(); T.position.set(0, -14, -12); T.rotation.y = -Math.PI / 2; s.add(T); // mặt tượng hướng −x
+  const ao = new THREE.Mesh(new THREE.CylinderGeometry(3.2, 6.5, 26, 18), tuong); ao.position.y = 13; T.add(ao);
+  const than = new THREE.Mesh(new THREE.CylinderGeometry(3.4, 3.2, 10, 16), tuong); than.position.y = 31; T.add(than);
+  for (const sx of [-1, 1]) { const vai = new THREE.Mesh(new THREE.SphereGeometry(1.9, 12, 10), tuong); vai.position.set(sx * 3.9, 35, 0); T.add(vai); const canh = new THREE.Mesh(new THREE.CylinderGeometry(1.2, 1.0, 9, 10), tuong); canh.position.set(sx * 4.6, 31, 1.2); canh.rotation.x = -0.35; canh.rotation.z = sx * 0.15; T.add(canh); }
+  const dau = new THREE.Mesh(new THREE.SphereGeometry(2.6, 18, 14), tuong); dau.position.y = 39.5; dau.scale.set(1, 1.15, 1); T.add(dau);
+  const toc = new THREE.Mesh(new THREE.CylinderGeometry(2.7, 3.6, 9, 14, 1, true, Math.PI * 0.2, Math.PI * 1.6), daMat('#6a665c', 0.3, 3)); toc.material.side = THREE.DoubleSide; toc.position.set(0, 36.5, -0.4); toc.rotation.y = Math.PI; T.add(toc);
+  const bui = new THREE.Mesh(new THREE.CylinderGeometry(0.9, 1.1, 1.6, 10), tuong); bui.position.set(0, 42.2, -0.4); T.add(bui);
+  { const mui = new THREE.Mesh(new THREE.ConeGeometry(0.45, 1.6, 4), tuong); mui.position.set(0, 39.3, 2.75); mui.rotation.x = Math.PI / 2 + 0.25; T.add(mui); // nét mặt: mũi, mày, miệng, râu mép
+    for (const sx of [-1, 1]) { box(T, 1.3, 0.28, 0.5, tuong, [sx * 1.0, 40.7, 2.35], { rot: [0, 0, sx * -0.15], outline: 0.003 }); box(T, 0.9, 0.16, 0.3, da2, [sx * 0.55, 38.1, 2.45], { rot: [0, 0, sx * 0.35], outline: 0.002 }); }
+    box(T, 1.1, 0.14, 0.3, da2, [0, 37.7, 2.45], { outline: 0.002 }); }
+  const matM = new THREE.MeshBasicMaterial({ color: 0xfff2c0, transparent: true, opacity: 0 }); for (const sx of [-1, 1]) { const m = new THREE.Mesh(new THREE.SphereGeometry(0.32, 10, 8), matM); m.position.set(sx * 0.95, 40, 2.35); T.add(m); }
+  const thuong = new THREE.Mesh(new THREE.CylinderGeometry(0.35, 0.35, 44, 8), daMat('#5a564e', 0.3, 3)); thuong.position.set(5.2, 22, 2.2); thuong.rotation.z = -0.06; T.add(thuong); const mui = new THREE.Mesh(new THREE.ConeGeometry(0.9, 4, 8), daMat('#5a564e', 0.3, 3)); mui.position.set(6.5, 45.5, 2.2); mui.rotation.z = -0.06; T.add(mui);
+  // cự long quấn thân: ống xoắn ốc từ gốc lên vai, đầu rồng há miệng ở trước ngực bên trái tượng
+  const P = []; for (let i = 0; i <= 80; i++) { const u = i / 80, a = u * 6.283 * 2.2 + 0.6, r = 7.2 - u * 2.2; P.push(V(Math.cos(a) * r, 2 + u * 28, Math.sin(a) * r)); }
+  const duong = new THREE.CatmullRomCurve3(P); const ong = new THREE.Mesh(new THREE.TubeGeometry(duong, 200, 1.5, 12, false), rong); T.add(ong);
+  for (let i = 0; i < 60; i++) { const q = duong.getPointAt(i / 60); const v = new THREE.Mesh(new THREE.ConeGeometry(0.5, 1.4, 5), rong); v.position.copy(q).add(V(0, 1.4, 0)); T.add(v); }
+  const D0 = duong.getPointAt(1), D1 = duong.getPointAt(0.97); const dauR = new THREE.Group(); dauR.position.copy(D0); dauR.lookAt(D0.clone().multiplyScalar(2).sub(D1)); T.add(dauR);
+  box(dauR, 3.2, 2.2, 4.6, rong, [0, 0.3, 1.8], { outline: 0.004 }); box(dauR, 2.8, 0.8, 3.6, rong, [0, -1.4, 2.2], { rot: [0.45, 0, 0], outline: 0.004 });
+  for (const sx of [-1, 1]) { const sung = new THREE.Mesh(new THREE.ConeGeometry(0.35, 3.2, 6), rong); sung.position.set(sx * 1.0, 2.2, 0.6); sung.rotation.x = -0.9; dauR.add(sung); for (let j = 0; j < 4; j++) { const r = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.7, 5), toon(0xe0dccc)); r.position.set(sx * (0.5 + j * 0.25), -0.75, 3.6 - j * 0.4); r.rotation.x = Math.PI; dauR.add(r); } }
+  T.updateMatrixWorld(true); const DAU = dauR.localToWorld(V(0, 1.5, 1.2)); const yLen = T.position.y;
+  // tám cột sáng
+  const NGUON = []; for (let i = 0; i < 8; i++) { const a = i / 8 * 6.283 + 0.2; NGUON.push(V(Math.cos(a) * 160, 12 + hash(i, 88) * 10, Math.sin(a) * 160 - 12)); } const DICH = V(0, 26, -12);
+  const quan = new THREE.Group(); quan.visible = false; s.add(quan); box(quan, 9, 3.2, 3.4, toon(0x1a1216), [0, 0, 0], { outline: 0.004 }); box(quan, 9.4, 0.6, 3.8, toon(0x2a1c22), [0, 1.9, 0], { outline: 0.004 });
+  k.capNhat.push(t => {
+    if (o.len) { const u = clamp((t - o.len[0]) / (o.len[1] - o.len[0]), 0, 1); const e = u * u * (3 - 2 * u); T.position.y = lerp(-44, yLen, e); T.position.x = u > 0 && u < 1 ? Math.sin(t * 40) * 0.08 : 0;
+      if (u > 0 && u < 1) for (let i = 0; i < 40; i++) { const a = hash(i, 89) * 6.283, r = 7 + hash(i, 90) * 3; k.DUST.emit(V(Math.cos(a) * r, 0.3 + hash(i, 91) * 3, Math.sin(a) * r - 12), 1.6 + hash(i, 92) * 2, [0.45, 0.42, 0.38], 0.5); } }
+    const m = o.mat != null ? clamp((t - o.mat) / 1.5, 0, 1) : 0; matM.opacity = m; if (m > 0) { const E = T.localToWorld(V(0, 40, 2.6)); k.FX.emit(E, 2.2 * m, [1, 0.95, 0.75], 0.5 * m); }
+    const c8 = o.cot8 != null ? clamp((t - o.cot8) / 1.2, 0, 1) : 0; if (c8 > 0) { NGUON.forEach((A, j) => { for (let i = 0; i < 50; i++) { const u = ((i / 50) + t * 0.15) % 1; if (u > c8) continue; const p = A.clone().lerp(DICH, u); k.FX.emit(p, 1.4, [1, 0.95, 0.8], 0.35); } }); k.FX.emit(DICH, 9 * c8, [1, 0.92, 0.7], 0.35); }
+    if (o.vong_do && t >= o.vong_do[0] && t <= o.vong_do[1]) for (let i = 0; i < 60; i++) { const a = i / 60 * 6.283 + t * 0.5; k.FX.emit(DAU.clone().add(V(Math.cos(a) * 4.2, 0.6 + Math.sin(a * 3 + t) * 0.3, Math.sin(a) * 4.2)), 0.5, [1, 0.25, 0.2], 0.55); }
+    if (o.quan_troi != null && t >= o.quan_troi) { const d = t - o.quan_troi, u = clamp((d - 1.2) / 2.5, 0, 1); quan.visible = d > 1.0; quan.position.set(lerp(34, 20, u), lerp(56, 34, u), lerp(-30, -22, u)); quan.scale.setScalar(clamp((d - 1.0) / 0.8, 0.01, 1));
+      for (let i = 0; i < 90; i++) { const ph = (t * 0.3 + hash(i, 93)) % 1; const a = hash(i, 94) * 6.283, r = (1 - Math.min(1, d / 1.4)) * 14 * ph + 4; k.DUST.emit(quan.position.clone().add(V(Math.cos(a) * r, (hash(i, 95) - 0.5) * 5, Math.sin(a) * r * 0.6)), 3 + ph * 3, [0.06, 0.05, 0.08], 0.55); } }
+  });
+  nuiXa(k); return { dau_rong: [DAU.x, DAU.y, DAU.z] };
+};

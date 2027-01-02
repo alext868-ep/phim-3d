@@ -1,0 +1,104 @@
+{
+ "dai": 6.0,
+ "boicanh": "phe-tich",
+ "gio": "chieu",
+ "bc": {
+  "han": 0.2
+ },
+ "hu": [
+  {
+   "loai": "hat-linh",
+   "tam": [
+    -4.199999999999999,
+    1.2,
+    0.05
+   ],
+   "r": 0.06,
+   "cao": 0.08,
+   "n": 16,
+   "mau": "lam2"
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -4.6,
+      0
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.05,
+       1.2,
+       0.38
+      ],
+      "fingR": "chi",
+      "head": [
+       0.3,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "tayP",
+    "goc": -25,
+    "xa": 0.55,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "tayP",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "chu": [
+  {
+   "text": "Cực âm linh lực",
+   "kieu": "goc",
+   "tu": 3.0,
+   "den": 5.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Bỏ qua sức mạnh kỳ lạ của nó — lần đầu dùng linh lực biến dị trong thực chiến, uy lực — ta rất hài lòng. Thứ linh lực đổi được cấu trúc vật chất này… gọi là cực âm linh lực! Cực? — chữ thứ hai dã nhân nói ra, khi nhìn thấy linh lực của ta.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s23"
+}

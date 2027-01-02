@@ -1,0 +1,73 @@
+{
+ "dai": 4.0,
+ "boicanh": "trung-tam",
+ "gio": "dem",
+ "bc": {
+  "cot8": -3,
+  "quan_troi": -9
+ },
+ "hu": [
+  {
+   "loai": "suong-den",
+   "nv": "tk",
+   "tu": -3,
+   "an": -3,
+   "tan": 0.6
+  }
+ ],
+ "nv": {
+  "tk": {
+   "ma": "thi-khoi-a-moc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      20,
+      -22
+     ],
+     "huong": -120,
+     "tay": "sau",
+     "cao": 35.8
+    }
+   ],
+   "mau": [
+    0.6,
+    0.55,
+    0.65
+   ]
+  }
+ },
+ "cham": [
+  [
+   0,
+   4,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tk",
+    "bo": "nguc",
+    "goc": -30,
+    "xa": 2.4,
+    "cao": -0.6
+   },
+   "nhin": {
+    "nv": "tk",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 38
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.75) saturate(0.6)"
+ },
+ "ma": "s56"
+}

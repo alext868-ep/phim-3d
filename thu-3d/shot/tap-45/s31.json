@@ -1,0 +1,162 @@
+{
+ "dai": 4.0,
+ "boicanh": "phe-tich",
+ "gio": "sang",
+ "bc": {
+  "han": 0.2
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2,
+      2
+     ],
+     "huong": -130,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  },
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.2,
+      1.4
+     ],
+     "huong": -130,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.0,
+       0.05,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2,
+    1.6,
+    6
+   ],
+   "nhin": [
+    -10,
+    7,
+    -12
+   ],
+   "fov": 56
+  }
+ ],
+ "chu": [
+  {
+   "text": "hai ngày",
+   "kieu": "goc",
+   "tu": 0.4,
+   "den": 3.6
+  }
+ ],
+ "ma": "s31"
+}

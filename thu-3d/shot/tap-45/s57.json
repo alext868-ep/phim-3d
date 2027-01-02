@@ -1,0 +1,150 @@
+{
+ "dai": 4.0,
+ "boicanh": "trung-tam",
+ "gio": "dem",
+ "bc": {
+  "cot8": -3,
+  "quan_troi": -9
+ },
+ "nv": {
+  "tk": {
+   "ma": "thi-khoi-a-moc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      20,
+      -22
+     ],
+     "huong": -120,
+     "tay": "sau",
+     "cao": 35.8
+    }
+   ]
+  },
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -20.5,
+      -10.5
+     ],
+     "huong": 110,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.0,
+       0.05,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -26,
+    1.4,
+    -8
+   ],
+   "nhin": [
+    16,
+    30,
+    -20
+   ],
+   "fov": 62
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.75) saturate(0.6)"
+ },
+ "thoai": [
+  {
+   "vai": "tk",
+   "text": "Ngươi nói — nguyên anh của chủ nhân, trốn trong pho tượng này?",
+   "at": 0.4,
+   "nv": "tk"
+  }
+ ],
+ "ma": "s57"
+}

@@ -1,0 +1,74 @@
+{
+ "dai": 3.6,
+ "boicanh": "phe-tich",
+ "gio": "chieu",
+ "bc": {
+  "han": 0.2
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -4.6,
+      0
+     ],
+     "huong": 90,
+     "p": null
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.65,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Đất địa âm — ta nhất định phải tìm ra!",
+   "to": 1.0,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s25"
+}

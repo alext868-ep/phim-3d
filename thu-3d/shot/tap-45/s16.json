@@ -1,0 +1,212 @@
+{
+ "dai": 4.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.3
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "hao-quang",
+   "nv": "qn",
+   "tu": 0,
+   "mau": "lam"
+  },
+  {
+   "loai": "suong",
+   "vi": [
+    0.39999999999999997,
+    1.1,
+    0.35
+   ],
+   "tu": 0.4
+  }
+ ],
+ "nv": {
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.6,
+      0
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.2,
+       1.15,
+       0.42
+      ],
+      "fingR": "palm",
+      "head": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.0,
+       0.05,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ],
+    [
+     "ngoc-gian",
+     "rightLowerArm",
+     {
+      "pos": [
+       0,
+       -0.06,
+       0
+      ],
+      "scale": 5.0
+     }
+    ],
+    [
+     "ngoc-gian",
+     "rightLowerArm",
+     {
+      "pos": [
+       0,
+       -0.16,
+       0
+      ],
+      "scale": 4.5
+     }
+    ],
+    [
+     "ngoc-gian",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0
+      ],
+      "scale": 4.0
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "qn",
+    "bo": "tayP",
+    "goc": -30,
+    "xa": 0.55,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "qn",
+    "bo": "tayP",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30,
+   "den": {
+    "fov": 26
+   }
+  }
+ ],
+ "ma": "s16"
+}

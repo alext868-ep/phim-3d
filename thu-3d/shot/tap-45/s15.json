@@ -1,0 +1,225 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.3
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "gan-xanh",
+   "nv": "qn",
+   "tu": 0,
+   "mau": [
+    0.4,
+    0.7,
+    1.0
+   ]
+  },
+  {
+   "loai": "suong-gia",
+   "nv": "qn",
+   "tu": 0.6
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "qn",
+   "tu": 0.3,
+   "mau": "lam"
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.6,
+    1.3,
+    0.2
+   ],
+   "tu": 1.0,
+   "mau": "trang",
+   "co": 0.3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.6,
+    1.5,
+    0.1
+   ],
+   "tu": 2.0,
+   "mau": "trang",
+   "co": 0.3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.6,
+    1.1,
+    0.2
+   ],
+   "tu": 3.0,
+   "mau": "trang",
+   "co": 0.3
+  }
+ ],
+ "nv": {
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.6,
+      0
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.25,
+       1.05,
+       0.35
+      ],
+      "fingR": "palm"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.0,
+       0.05,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "surprised": 0.8,
+    "sad": 0.7
+   },
+   "khong_chop": true
+  }
+ },
+ "cham": [
+  [
+   0,
+   5,
+   0.6
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "qn",
+    "bo": "tayP",
+    "goc": -40,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "qn",
+    "bo": "tayP",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.85) saturate(0.7)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Nếu không có những ký hiệu ấy — giờ toàn thân nó đã bị đóng cứng.",
+   "at": 1.8
+  }
+ ],
+ "ma": "s15"
+}

@@ -1,0 +1,98 @@
+{
+ "dai": 3.2,
+ "boicanh": "ho-to-ong",
+ "gio": "sang-suong",
+ "bc": {
+  "r": 22,
+  "sau": 6,
+  "han": 0.1
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -13.3,
+    -5.8,
+    0.55
+   ],
+   "co": 0.36,
+   "mau": [
+    0.6,
+    0.85,
+    1.0
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -14,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "cao": -6
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -12.2,
+    -4.8,
+    1.8
+   ],
+   "nhin": [
+    -13.6,
+    -5.2,
+    0.2
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.6) brightness(0.9)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ở hố tổ ong, Vương Lâm phá được khí hải — linh lực của cậu đổi thành thứ có thể biến đá thành băng thạch. Thì quái nhân da lam lao tới.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

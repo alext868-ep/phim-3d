@@ -49,7 +49,7 @@ DH0 = [0, 0.5]
 shot('s03', dai=4.0, **RUNG, hu=[dict(loai='than-thuc', vi=[DH0[0], 1.3, DH0[1]], r=12, tu=0.8)], nv=dict(dh=DHd(di([-3, 0.5], DH0, 0, 3.4, tay='sau'), dung(DH0, 90, 'sau', t0=3.4))), may=[dict(t=0, vi=[-2.5, 1.5, 4], nhin=dict(nv='dh', bo='nguc'), fov=44)])
 shot('s04', dai=3.0, **RUNG, nv=dict(dh=DHd(dung(DH0, 90, 'sau'), bieucam=[[0.5, dict(happy=0.6, angry=0.2)]], nhin=[[0.4, [6, 1.2, -2]]])), may=[cam('dh', goc=-30, xa=0.8, fov=28)])
 LA = [dict(loai='la-bay', vi=[2, 1.5, 0], r=3, tu=0.2, n=40)]
-shot('s05', dai=3.6, **RUNG, hu=LA + [dict(loai='cuon-gio', vi=[2, 0.5, 0], r=2.5, tu=0.2)], nv=dict(dh=DHd(dung(DH0, 90, 'sau'))), may=[dict(t=0, vi=[-3, 2.2, 6], nhin=[1, 1.2, 0], fov=54)], hk=dict(va=[[0.3, 0.1]]), am=dict(sfx=[['gio-manh', 0.2, 0.6, 3.2], ['huyen-ao', 1.0, 0.4, 2.4]]))
+shot('s05', dai=3.6, **RUNG, hu=LA + [dict(loai='cuon-gio', tam=[2, 0.5, 0], r=2.5, tu=0.2, den=3.4)], nv=dict(dh=DHd(dung(DH0, 90, 'sau'))), may=[dict(t=0, vi=[-3, 2.2, 6], nhin=[1, 1.2, 0], fov=54)], hk=dict(va=[[0.3, 0.1]]), am=dict(sfx=[['gio-manh', 0.2, 0.6, 3.2], ['huyen-ao', 1.0, 0.4, 2.4]]))
 DH1 = [-1.5, 0.8]
 shot('s06', dai=3.0, **RUNG, hu=LA, nv=dict(dh=DHd(dung(DH0, 90, 'sau'), di(DH0, DH1, 0.4, 1.2, huong_co=90), dung(DH1, 90, t0=1.2), bieucam=[[0.3, dict(surprised=0.8, angry=0.3)]])), may=[dict(t=0, vi=dict(nv='dh', bo='nguc', goc=-50, xa=2.2), nhin=dict(nv='dh', bo='nguc'), fov=40)])
 SUONG_V = [5, 0, -0.5]

@@ -1,0 +1,180 @@
+{
+ "dai": 5.0,
+ "boicanh": "trung-tam",
+ "gio": "chang-vang",
+ "bc": {
+  "len": [
+   90,
+   99
+  ],
+  "cot8": -3
+ },
+ "nv": {
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -20.5,
+      -10.5
+     ],
+     "huong": 110,
+     "lay": 0.6
+    }
+   ],
+   "cam": [
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.0,
+       0.05,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -22,
+      -9
+     ],
+     "huong": 110,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "qn",
+    "bo": "nguc",
+    "goc": -60,
+    "xa": 1.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "qn",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 36
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "huyen-ao",
+    0.6,
+    0.6,
+    4.2
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "qn",
+   "text": "A… a… nê… ô… ka… ra… a…",
+   "to": 1.0,
+   "at": 1.0,
+   "nv": "qn"
+  }
+ ],
+ "ma": "s39"
+}

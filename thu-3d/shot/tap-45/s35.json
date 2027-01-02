@@ -1,0 +1,177 @@
+{
+ "dai": 6.0,
+ "boicanh": "phe-tich",
+ "gio": "sang",
+ "bc": {
+  "han": 0.2,
+  "cot": [
+   [
+    0.6,
+    1.9
+   ],
+   [
+    2.6,
+    3.9
+   ],
+   [
+    4.6,
+    6
+   ]
+  ],
+  "cot_vi": [
+   80,
+   -60
+  ]
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -8.2,
+      -11.8
+     ],
+     "huong": -90,
+     "p": {
+      "cao": 8.6,
+      "handR": [
+       -0.15,
+       1.35,
+       0.5
+      ],
+      "handL": [
+       0.15,
+       1.35,
+       0.5
+      ],
+      "fingR": "palm",
+      "fingL": "palm"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.0,
+       0.05,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    4,
+    6,
+    8
+   ],
+   "nhin": [
+    -9,
+    8,
+    -12
+   ],
+   "fov": 60
+  }
+ ],
+ "hk": {
+  "va": [
+   [
+    2.0,
+    0.12
+   ],
+   [
+    4.0,
+    0.12
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Thời gian vội vã — Vương Lâm theo quái nhân đi hết chỗ đặt thạch châu này tới chỗ khác. Phần lớn đã sập — nhưng thạch châu đều nguyên vẹn. Từng viên được mở, tia sáng tất cả chỉ về trung tâm thành.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s35"
+}

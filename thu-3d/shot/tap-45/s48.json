@@ -1,0 +1,122 @@
+{
+ "dai": 4.0,
+ "boicanh": "trung-tam",
+ "gio": "dem",
+ "bc": {
+  "cot8": -3,
+  "vong_do": [
+   -3,
+   9
+  ]
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -5.5,
+      -13.5
+     ],
+     "huong": 90,
+     "cao": 17.5
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -24,
+    14,
+    2
+   ],
+   "nhin": [
+    -5.5,
+    17.5,
+    -13.5
+   ],
+   "fov": 50
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.2) saturate(0.8) hue-rotate(-12deg)",
+  "va": [
+   [
+    0.8,
+    0.1
+   ],
+   [
+    1.6,
+    0.1
+   ],
+   [
+    2.4,
+    0.1
+   ],
+   [
+    3.2,
+    0.1
+   ]
+  ]
+ },
+ "chu": [
+  {
+   "text": "ngày 1",
+   "kieu": "goc",
+   "tu": 0.1,
+   "den": 0.85
+  },
+  {
+   "text": "ngày 2",
+   "kieu": "goc",
+   "tu": 0.88,
+   "den": 1.63
+  },
+  {
+   "text": "ngày 3",
+   "kieu": "goc",
+   "tu": 1.6600000000000001,
+   "den": 2.41
+  },
+  {
+   "text": "ngày 4",
+   "kieu": "goc",
+   "tu": 2.44,
+   "den": 3.19
+  },
+  {
+   "text": "ngày 5",
+   "kieu": "goc",
+   "tu": 3.22,
+   "den": 3.97
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Lần ngồi này — năm ngày!",
+   "at": 0.3
+  }
+ ],
+ "ma": "s48"
+}

@@ -1,0 +1,71 @@
+{
+ "dai": 3.6,
+ "boicanh": "trung-tam",
+ "gio": "chang-vang",
+ "bc": {
+  "cot8": -3,
+  "mat": -3
+ },
+ "hu": [
+  {
+   "loai": "hat-linh",
+   "tam": [
+    -5.5,
+    17.65,
+    -13.5
+   ],
+   "r": 0.5,
+   "cao": 0.3,
+   "n": 60,
+   "mau": "lam"
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.5,
+      -13.5
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "cao": 17.5
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4.3,
+    18.0,
+    -12.6
+   ],
+   "nhin": [
+    -5.5,
+    17.7,
+    -13.5
+   ],
+   "fov": 40
+  }
+ ],
+ "ma": "s45"
+}
