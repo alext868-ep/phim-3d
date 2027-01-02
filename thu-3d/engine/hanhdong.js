@@ -184,7 +184,9 @@ export const HD = {
     const pos = V3(p0).lerp(V3(p1), x); const dir = V3(p1).sub(V3(p0)); const p = coBan(a);
     p.pos = pos; p.heading = Math.atan2(dir.x, dir.z) + deg(a.lech ?? 60);
     p.footL = V(0.13, F, 0.12); p.footR = V(-0.12, F, -0.14); p.drop = 0.06; p.handL = V(0.2, 0.9, -0.12); p.handR = V(-0.05, 1.12, 0.2); p.fingR = 'sword'; p.elbowR = V(-0.6, -0.5, 0);
-    p.wind = V(-dir.x, 0.2, -dir.z).normalize().multiplyScalar(2.2); return p;
+    p.wind = V(-dir.x, 0.2, -dir.z).normalize().multiplyScalar(2.2); if (dir.lengthSq() < 1e-6) p.wind = V(0, 0.1, 0);
+    for (const [key, v] of Object.entries(a.p || {})) p[key] = (Array.isArray(v) && /^(hand|foot|elbow|knee)/.test(key)) ? V(...v) : v; // a.p: đè tay/đầu khi đang bay
+    return p;
   },
   'tu-the'(nv, u, a, ctx) { // tư thế tự do: a.p = {handR:[x,y,z], spine:[...], drop, ...}; a.dao = {handR:[dx,dy,dz,tanSo]} dao động; a.tay = tay dựng sẵn
     const p = coBan({ ...a, cao: a.cao ?? a.p?.cao }); tayPose(p, a.tay, u);

@@ -1,24 +1,11 @@
 {
  "dai": 3.0,
- "boicanh": "quan-dao",
- "gio": "hoang-hon",
- "bc": {},
+ "boicanh": "cho-huyen",
+ "gio": "chang-vang",
+ "bc": {
+  "cong": true
+ },
  "hu": [
-  {
-   "loai": "cu-kiem",
-   "vi": [
-    14,
-    44,
-    -10
-   ],
-   "dai": 60,
-   "tu": -5,
-   "dich": [
-    20,
-    0
-   ],
-   "bien": 30
-  },
   {
    "loai": "gan-xanh",
    "nv": "vl",
@@ -34,6 +21,21 @@
    "nv": "vl",
    "tu": 0.4,
    "mau": "lam"
+  },
+  {
+   "loai": "cu-kiem",
+   "vi": [
+    31,
+    23,
+    -7
+   ],
+   "dai": 24,
+   "tu": -5,
+   "dich": [
+    47,
+    0
+   ],
+   "bien": 13
   }
  ],
  "nv": {
@@ -45,18 +47,32 @@
      "duong": [
       [
        0,
-       26,
+       46,
        5,
-       0
+       0.6
       ],
       [
-       3,
-       27,
+       3.4,
+       48,
        5,
-       0
+       0.6
       ]
      ],
-     "lech": 90
+     "lech": -25,
+     "p": {
+      "handR": [
+       -0.06,
+       0.98,
+       0.3
+      ],
+      "handL": [
+       0.2,
+       0.8,
+       0.08
+      ],
+      "fingR": "chi",
+      "fingL": "relax"
+     }
     }
    ],
    "cam": [
@@ -71,6 +87,16 @@
       ],
       "scale": 0.6
      }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      55.606742803667316,
+      6.42,
+      3.231345342504631
+     ]
     ]
    ]
   }
@@ -87,25 +113,46 @@
    "t": 0,
    "vi": {
     "nv": "vl",
-    "bo": "nguc",
+    "bo": "dau",
     "goc": 20,
-    "xa": 1.0,
-    "cao": 0
+    "xa": 1.75,
+    "cao": -0.15
    },
    "nhin": {
     "nv": "vl",
-    "bo": "nguc",
+    "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.32,
      0
     ]
    },
-   "fov": 32
+   "fov": 34
+  },
+  {
+   "t": 3,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 1.54,
+    "cao": -0.15
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.32,
+     0
+    ]
+   },
+   "fov": 34
   }
  ],
  "hk": {
-  "loc": "brightness(0.6) saturate(1.3) hue-rotate(25deg)"
+  "loc": "brightness(1.12)"
  },
- "ma": "s33"
+ "ma": "s33",
+ "cuu_khung": false
 }

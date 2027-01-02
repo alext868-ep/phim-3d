@@ -92,3 +92,4 @@ s62: tc chìm 0.30m → bù
 s64: qc0 chìm 0.30m → bù
 s65: tnb chìm 0.30m → bù
 s66: tnb chìm 0.30m → bù; qc9 chìm 0.30m → bù
+s52: tay ltu che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
