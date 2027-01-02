@@ -101,8 +101,8 @@
   {
    "text": "Thất thải thiên uy",
    "kieu": "goc",
-   "tu": 2.4,
-   "den": 4.6
+   "tu": 8.6,
+   "den": 11.6
   }
  ],
  "thoai": [
@@ -112,5 +112,9 @@
    "at": 0.3
   }
  ],
- "ma": "s19"
+ "ma": "s19",
+ "hk": {
+  "loc": "brightness(1.02) saturate(0.82)"
+ },
+ "cham": null
 }

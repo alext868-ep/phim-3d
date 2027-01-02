@@ -821,7 +821,7 @@ BOICANH['hang-thi-am'] = (k, o) => {
 const may7Tex = () => canvasTex(1024, 512, (g, w, h) => { const C = ['#ff5a5a', '#ffa24a', '#ffe66a', '#6ae08a', '#5aa8ff', '#5a5aff', '#b05aff']; const r = rnd(81); g.fillStyle = '#c8c0d8'; g.fillRect(0, 0, w, h);
   for (let i = 0; i < 260; i++) { const x = r() * w, y = r() * h, rr = 30 + r() * 110; const gr = g.createRadialGradient(x, y, 0, x, y, rr); gr.addColorStop(0, C[(Math.floor(x / w * 7) + Math.floor(r() * 2)) % 7] + 'cc'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.beginPath(); g.arc(x, y, rr, 0, 6.283); g.fill(); } });
 export function troi7(k, o) { // mây bảy sắc phủ trời (dùng được ở mọi bối cảnh ngoài trời): o {tu, den, co (bán kính vòm, 300)}
-  const m = new THREE.Mesh(new THREE.SphereGeometry(o.co ?? 300, 48, 24, 0, Math.PI * 2, 0, Math.PI * 0.5), new THREE.MeshBasicMaterial({ map: may7Tex(), transparent: true, opacity: 0, side: THREE.BackSide, depthWrite: false, fog: false })); m.renderOrder = -5; k.scene.add(m);
+  const m = new THREE.Mesh(new THREE.SphereGeometry(o.co ?? 300, 48, 24, 0, Math.PI * 2, 0, Math.PI * 0.5), new THREE.MeshBasicMaterial({ map: may7Tex(), transparent: true, opacity: 0, side: THREE.BackSide, depthWrite: false, fog: false })); m.renderOrder = -5; k.scene.add(m); { const P = m.geometry.attributes.position, U = m.geometry.attributes.uv, R = o.co ?? 300; for (let i = 0; i < P.count; i++) { const x = P.getX(i), z = P.getZ(i), q = Math.acos(clamp(P.getY(i) / R, 0, 1)) / Math.PI * 0.98, d = Math.hypot(x, z) || 1; U.setXY(i, 0.5 + x / d * q, 0.5 + z / d * q); } } /* trải phẳng từ đỉnh vòm: hết mép nối dọc và chùm tia ở đỉnh */
   k.capNhat.push(t => { const a = clamp((t - (o.tu ?? -9)) / 1.5, 0, 1) * clamp(((o.den ?? 1e9) - t) / 0.8, 0, 1); m.material.opacity = 0.92 * a; m.rotation.y = t * 0.01; m.visible = a > 0; });
   return m;
 }
@@ -832,7 +832,7 @@ BOICANH['thong-thien'] = (k, o) => {
   const thap = new THREE.Group(); thap.position.copy(TV); s.add(thap);
   for (let i = 0; i < 9; i++) { const r = 4.4 - i * 0.38, h = H / 9; const m = new THREE.Mesh(new THREE.CylinderGeometry(r - 0.2, r, h, 8), da); m.position.y = h * (i + 0.5); thap.add(m); const mai = new THREE.Mesh(new THREE.CylinderGeometry(r + 0.7, r + 0.9, 0.5, 8), vang); mai.position.y = h * (i + 1); thap.add(mai); }
   const chop = new THREE.Mesh(new THREE.ConeGeometry(1.2, 6, 8), vang); chop.position.y = H + 3; thap.add(chop);
-  box(thap, 2.2, 3.2, 0.3, toon(0x2a2018), [0, 1.6, 4.35], { outline: 0.004 });
+  box(thap, 2.2, 3.2, 0.3, toon(0x5e4a34), [0, 1.6, 4.35], { outline: 0.004 }); for (const x of [-0.55, 0.55]) { box(thap, 0.98, 2.9, 0.06, toon(0x74593c), [x, 1.55, 4.52], { outline: 0.004 }); box(thap, 0.98, 0.09, 0.05, vang, [x, 2.2, 4.57], { outline: false }); box(thap, 0.98, 0.09, 0.05, vang, [x, 0.8, 4.57], { outline: false }); } /* cửa gỗ hai cánh nẹp đồng, hết mảng đen */
   const CHOP = V(0, H + 6, -20), HO = V(0, 160, -20);
   // mây bảy sắc
   const m7 = o.may7 != null ? troi7(k, { tu: o.may7 === true ? -9 : o.may7, den: o.tat }) : null;

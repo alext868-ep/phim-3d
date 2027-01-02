@@ -4,8 +4,7 @@
  "gio": "dem",
  "bc": {
   "kieu": "bang",
-  "dong": -3,
-  "khi": -3
+  "dong": -3
  },
  "nv": {
   "vl": {
@@ -17,7 +16,21 @@
       0,
       0
      ],
-     "huong": 90
+     "huong": 60,
+     "p": {
+      "handR": [
+       -0.06,
+       0.95,
+       0.28
+      ],
+      "handL": [
+       0.06,
+       0.93,
+       0.28
+      ],
+      "fingR": "chi",
+      "fingL": "chi"
+     }
     }
    ],
    "cam": [
@@ -41,29 +54,49 @@
  },
  "may": [
   {
-   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 24,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.06,
+     0
+    ]
+   },
+   "fov": 34,
+   "t": 0
+  },
+  {
    "vi": {
     "nv": "vl",
     "bo": "nguc",
-    "goc": 10,
-    "xa": 0.35
+    "goc": 14,
+    "xa": 0.55
    },
    "nhin": {
     "nv": "vl",
     "bo": "nguc",
     "lech": [
      0,
-     0.02,
-     0.08
+     0.05,
+     0.05
     ]
    },
-   "fov": 30
+   "fov": 32,
+   "t": 2.47
   }
  ],
  "hk": {
   "fade_vao": 0.25,
   "fade_ra": 0.25,
-  "loc": "sepia(0.3) brightness(0.9)"
+  "loc": "brightness(1.05) saturate(0.8)"
  },
  "thoai": [
   {
@@ -72,5 +105,33 @@
    "at": 0.3
   }
  ],
- "ma": "s52"
+ "ma": "s52",
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    -0.9,
+    0,
+    -1.5
+   ],
+   "co": 0.7,
+   "to": 0.5,
+   "sang": 9
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.07,
+    0.98,
+    0.12
+   ],
+   "tu": 2.6,
+   "mau": "luc",
+   "co": 0.12
+  }
+ ],
+ "cham": null,
+ "cuu_khung": false,
+ "phu_thoai": false
 }

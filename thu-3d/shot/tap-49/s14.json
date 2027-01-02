@@ -1,6 +1,6 @@
 {
  "dai": 5.0,
- "boicanh": "hau-son",
+ "boicanh": "thuong-tung",
  "gio": "sang",
  "bc": {},
  "hu": [
@@ -10,35 +10,34 @@
   }
  ],
  "nv": {},
- "cham": [
-  [
-   0.6,
-   4.0,
-   0.5
-  ]
- ],
+ "cham": null,
  "may": [
   {
-   "t": 0,
    "vi": [
     0,
-    3,
-    10
+    1.6,
+    9
    ],
    "nhin": [
     0,
-    40,
-    -20
+    7.5,
+    -12
    ],
-   "fov": 62,
+   "fov": 58,
    "den": {
     "vi": [
      0,
-     4,
-     16
+     2.2,
+     11
     ],
-    "fov": 70
-   }
+    "nhin": [
+     0,
+     7.5,
+     -12
+    ],
+    "fov": 58
+   },
+   "t": 0
   }
  ],
  "am": {
@@ -51,5 +50,10 @@
    ]
   ]
  },
- "ma": "s14"
+ "ma": "s14",
+ "hk": {
+  "loc": "brightness(1.02) saturate(0.82)"
+ },
+ "cuu_khung": false,
+ "phu_thoai": false
 }

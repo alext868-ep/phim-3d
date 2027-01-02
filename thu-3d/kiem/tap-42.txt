@@ -110,3 +110,5 @@ s67: tay qn che mặt t=3.3 → engine hạ tay (sửa shot cho gọn)
 s69: khung trống (không thấy nhân vật nào) t=1.5
 s69: khung trống (không thấy nhân vật nào) t=2.0
 s79: tay vl che mặt t=8.0 → engine hạ tay (sửa shot cho gọn)
+s69: khung trống (không thấy nhân vật nào) t=1.5
+s69: khung trống (không thấy nhân vật nào) t=2.0

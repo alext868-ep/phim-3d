@@ -12,11 +12,11 @@
     {
      "hd": "dung",
      "vi": [
-      2.6,
-      -1.1
+      2.5,
+      -1.15
      ],
-     "huong": -90,
-     "tay": "sau",
+     "huong": -68,
+     "tay": "buong",
      "cao": 3.2
     }
    ]
@@ -24,12 +24,11 @@
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "dt",
     "bo": "dau",
-    "goc": -25,
-    "xa": 0.75,
+    "goc": 24,
+    "xa": 1.0,
     "cao": 0
    },
    "nhin": {
@@ -37,17 +36,22 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 28
+   "fov": 32,
+   "t": 0
   }
  ],
  "hk": {
   "fade_vao": 0.25,
   "fade_ra": 0.25,
-  "loc": "sepia(0.3) hue-rotate(60deg) saturate(0.6) brightness(0.8)"
+  "loc": "sepia(0.3) brightness(1.0) saturate(0.7)"
  },
- "ma": "s09b"
+ "ma": "s09b",
+ "hu": [],
+ "cham": null,
+ "cuu_khung": false,
+ "phu_thoai": false
 }

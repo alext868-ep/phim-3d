@@ -13,48 +13,108 @@
  },
  "hu": [
   {
-   "loai": "loe-diem",
+   "loai": "vat",
+   "ten": "tang-da",
    "vi": [
-    -3,
-    1.3,
-    -10
+    -5.6,
+    -0.39,
+    -13.2
    ],
-   "tu": 0.4,
-   "mau": "trang",
-   "co": 0.15
+   "co": 1.3
   },
   {
-   "loai": "loe-diem",
+   "loai": "vat",
+   "ten": "tang-da",
    "vi": [
-    -1.4,
-    1.3,
-    -9.0
+    -4.9,
+    -0.21,
+    -13.9
    ],
-   "tu": 0.4,
-   "mau": "trang",
-   "co": 0.15
+   "co": 0.7
   },
   {
-   "loai": "loe-diem",
+   "loai": "vat",
+   "ten": "tang-da",
    "vi": [
-    -5.4,
-    1.3,
-    -7.2
+    5.2,
+    -0.45,
+    -13.6
    ],
-   "tu": 0.4,
-   "mau": "trang",
-   "co": 0.15
+   "co": 1.5
   },
   {
-   "loai": "loe-diem",
+   "loai": "vat",
+   "ten": "tang-da",
    "vi": [
-    6,
-    1.3,
-    -7
+    6.4,
+    -0.24,
+    -12.6
    ],
-   "tu": 0.4,
-   "mau": "trang",
-   "co": 0.15
+   "co": 0.8
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -8.5,
+    -0.48,
+    -9.5
+   ],
+   "co": 1.6
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    9.2,
+    -0.51,
+    -8.6
+   ],
+   "co": 1.7
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -3.4,
+    -0.18,
+    0.6
+   ],
+   "co": 0.6
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    3.9,
+    -0.27,
+    1.2
+   ],
+   "co": 0.9
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "p",
+   "tu": 0.3,
+   "mau": "do"
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "dt",
+   "tu": 0.3,
+   "mau": "do"
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "d0",
+   "tu": 0.3,
+   "mau": "do"
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "d1",
+   "tu": 0.3,
+   "mau": "do"
   }
  ],
  "nv": {
@@ -64,27 +124,27 @@
     {
      "hd": "dung",
      "vi": [
-      -3,
-      -10
+      -2.2,
+      -10.2
      ],
-     "huong": 150,
-     "tay": "sau"
+     "huong": 165,
+     "tay": "buong"
     }
    ],
-   "bieucam_co": {
-    "sad": 0.8,
-    "surprised": 0.8
-   },
    "nhin": [
     [
      0,
      [
       0,
-      140,
-      -8
+      130,
+      -14
      ]
     ]
-   ]
+   ],
+   "bieucam_co": {
+    "sad": 0.7,
+    "surprised": 0.6
+   }
   },
   "dt": {
    "ma": "da-tu-tai",
@@ -92,24 +152,24 @@
     {
      "hd": "dung",
      "vi": [
-      -1.4,
-      -9.0
+      -0.6,
+      -8.0
      ],
-     "huong": 170,
-     "tay": "sau"
+     "huong": 175,
+     "tay": "buong"
     }
    ],
    "bieucam_co": {
-    "sad": 0.8,
-    "surprised": 0.8
+    "sad": 0.7,
+    "surprised": 0.6
    },
    "nhin": [
     [
      0,
      [
       0,
-      140,
-      -8
+      130,
+      -14
      ]
     ]
    ]
@@ -123,24 +183,24 @@
       -5.4,
       -7.2
      ],
-     "huong": 140,
+     "huong": 150,
      "tay": "buong"
     }
    ],
-   "bieucam_co": {
-    "sad": 0.8,
-    "surprised": 0.8
-   },
    "nhin": [
     [
      0,
      [
       0,
-      140,
-      -8
+      130,
+      -14
      ]
     ]
-   ]
+   ],
+   "bieucam_co": {
+    "sad": 0.7,
+    "surprised": 0.6
+   }
   },
   "d1": {
    "ma": "lao-gay-thien-dao",
@@ -151,49 +211,78 @@
       6,
       -7
      ],
-     "huong": -140,
+     "huong": -150,
      "tay": "buong"
     }
    ],
-   "bieucam_co": {
-    "sad": 0.8,
-    "surprised": 0.8
-   },
    "nhin": [
     [
      0,
      [
       0,
-      140,
-      -8
+      130,
+      -14
      ]
     ]
-   ]
+   ],
+   "bieucam_co": {
+    "sad": 0.7,
+    "surprised": 0.6
+   }
   }
  },
  "may": [
   {
-   "t": 0,
    "vi": [
-    0,
-    1.0,
-    0
+    0.4,
+    0.8,
+    -13.4
    ],
    "nhin": [
-    0,
-    2.4,
-    -10
+    -1.4,
+    1.5,
+    -8.4
    ],
-   "fov": 64
+   "fov": 56,
+   "den": {
+    "vi": [
+     0.2,
+     0.8,
+     -13.7
+    ],
+    "nhin": [
+     -1.4,
+     1.5,
+     -8.4
+    ],
+    "fov": 56
+   },
+   "t": 0
+  },
+  {
+   "vi": [
+    -4.02,
+    1.3,
+    -8.2
+   ],
+   "nhin": [
+    -5.4,
+    1.24,
+    -7.2
+   ],
+   "fov": 36,
+   "t": 2.94
   }
  ],
  "hk": {
+  "loc": "brightness(1.02) saturate(0.82)",
   "rung": [
    [
     0,
     5
    ]
-  ]
+  ],
+  "rung_manh": 0.15
  },
  "thoai": [
   {
@@ -202,5 +291,8 @@
    "at": 0.4
   }
  ],
- "ma": "s44"
+ "ma": "s44",
+ "cham": null,
+ "cuu_khung": false,
+ "phu_thoai": false
 }
