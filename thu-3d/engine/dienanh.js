@@ -243,6 +243,7 @@ export class DienAnh {
       if (/HAIR/i.test(x.name || '') && !x.userData._toc && (p.toc_anh ?? 1) > 0 && x.isShaderMaterial) { x.userData._toc = 1; const ta = p.toc_anh ?? 1; if (x.shadingToonyFactor != null) x.shadingToonyFactor = Math.min(x.shadingToonyFactor, 0.6);
         const cu = x.onBeforeCompile, ck = x.customProgramCacheKey?.bind(x);
         x.onBeforeCompile = (sh, r) => { cu?.call(x, sh, r); if (!sh.fragmentShader.includes('// #include <envmap_fragment>')) return;
+          if (p.toc_gi !== false) { const [ki, kd] = p.toc_gi || [0.65, 1.3]; sh.fragmentShader = sh.fragmentShader.replace('vec3 col = reflectedLight.directDiffuse + reflectedLight.indirectDiffuse;', `vec3 col = reflectedLight.directDiffuse * ${kd.toFixed(3)} + reflectedLight.indirectDiffuse * ${ki.toFixed(3)};`); } // tóc có khối theo đèn chính (như da/ áo). "toc_gi": [gián, trực] | false
           sh.fragmentShader = sh.fragmentShader.replace('// #include <envmap_fragment>', `{ vec3 nV = normalize(normal); float band = exp(-pow((nV.y - 0.42) / 0.13, 2.0)) * (1.0 - 0.6 * abs(nV.x)) * step(0.0, nV.z);
             float soi = 0.55 + 0.45 * sin(uv.x * 420.0 + sin(uv.y * 37.0) * 3.0) * sin(uv.x * 157.0 + 1.3); float L = dot(col, vec3(0.3, 0.59, 0.11));
             col += (col * 3.0 + vec3(0.32, 0.32, 0.36)) * band * soi * ${ta.toFixed(3)} * clamp(L * 8.0, 0.45, 1.0); } // ánh sợi tóc

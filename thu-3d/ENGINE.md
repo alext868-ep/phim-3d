@@ -367,3 +367,4 @@ Tự chạy cho mọi nhân vật chính khi shot có thoại (không cần sử
 - Tự nhận kiểu viết tay cũ: `"khong_chop": true` + `"mau"` ngả lam → `bang: -1` (Tập 53 s28, s30… tự thành tượng băng thật).
 - Âm (am_tap/ am_tap2 qua `va_shot`): đóng băng = tiếng ngân (`kiem`), vỡ = `no`.
 
+- Tóc (HAIR): trực tiếp × 1,3 + gián tiếp × 0,65 → mặt dưới tóc tối, đỉnh sáng theo đèn chính (cùng cách da/ áo). `"dienanh": {"toc_gi": [0.65, 1.3] | false}`. Ảnh `xuat/anh-thu/toc-gi-truoc-sau.jpg`.
