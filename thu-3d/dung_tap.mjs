@@ -31,6 +31,7 @@ function chay(ma, lan = 0) {
       const r = spawnSync(FF, ['-v', 'error', '-framerate', '24', '-i', path.join(out, 'f%04d.jpg'), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-y', path.join(KD, ma + '.mp4')]);
       fs.writeFileSync(path.join(KD, ma + '.tam'), tam);
       const kt = (log.match(/KIEM .*$/mg) || []).map(x => x.replace(/^.*KIEM /, '')); if (kt.length) { fs.mkdirSync(path.join(ROOT, 'kiem'), { recursive: true }); fs.appendFileSync(path.join(ROOT, 'kiem', tap + '.txt'), kt.join('\n') + '\n'); } // báo lỗi lớp/ vị trí đã tự bù → máy chủ đọc để sửa shot
+      { const xv = kt.filter(x => /xoay vòng/.test(x)), dx = path.join(ROOT, 'kiem', 'xoay-' + tap), fx = path.join(dx, ma + '.txt'); if (xv.length) { fs.mkdirSync(dx, { recursive: true }); fs.writeFileSync(fx, xv.join('\n') + '\n'); } else fs.rmSync(fx, { force: true }); } // lỗi XOAY VÒNG theo từng shot (render lại shot đã sửa thì tự xoá) → cuối dung_tap chặn
       console.log(ma, 'xong', ((Date.now() - t0) / 1000).toFixed(0) + 's', r.status === 0 ? '' : 'LỖI MÃ HOÁ', (log.match(/lỗi trang.*$/m) || [''])[0]);
       fs.rmSync(out, { recursive: true, force: true });
       if (r.status !== 0 && lan < 1) { console.log(ma, 'thử lại'); return chay(ma, lan + 1).then(res); } res();
@@ -61,3 +62,6 @@ const dst = path.join(XD, tap + (NHAP ? '-nhap' : '') + '.mp4');
 let xong = false; if (DP) { const { ghepDung } = await import('./ghep_dung.mjs'); xong = ghepDung({ FF, FONT, W, H, KD, T, DP, am: path.join(ROOT, 'khung-' + tap, 'am.wav'), card, dst, crf: A.crf || (NHAP ? 26 : 21) }); if (!xong) console.log('GHÉP dựng v2 lỗi → ghép kiểu cũ'); }
 const r = xong ? { status: 0 } : spawnSync(FF, ['-v', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-i', path.join(ROOT, 'khung-' + tap, 'am.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', String(A.crf || (NHAP ? 26 : 21)), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-ac', '2', '-shortest', '-movflags', '+faststart', '-y', dst], { stdio: 'inherit' });
 console.log('GHÉP', r.status === 0 ? 'xong' : 'lỗi', dst, (fs.statSync(dst).size / 1e6).toFixed(1) + 'MB');
+// KIỂM XOAY VÒNG (chủ dự án 02/01/2027, lỗi nặng mau-dung T46): shot nào có nhân vật quay > 360°/2 s hoặc máy > 180°/1 s → thoát mã 3, mac_tu_chay không đưa lên
+{ const dx = path.join(ROOT, 'kiem', 'xoay-' + tap); const ds = fs.existsSync(dx) ? fs.readdirSync(dx).filter(f => T.shots.includes(f.replace(/\.txt$/, ''))) : [];
+  if (ds.length) { console.error('\n🛑 KIỂM XOAY VÒNG TRƯỢT — KHÔNG ĐƯA LÊN ' + tap + ':\n' + ds.map(f => '  ' + fs.readFileSync(path.join(dx, f), 'utf8').trim()).join('\n') + '\nSửa shot/ engine rồi render lại các shot trên (kiem/xoay-' + tap + '/).'); process.exit(3); } }

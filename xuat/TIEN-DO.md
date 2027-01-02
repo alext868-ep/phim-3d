@@ -6,6 +6,22 @@
 
 ⚠️ **02/01/2027 — Chủ dự án xem tập 52 nháp: TIẾNG MÉO, NHIỀU TẠP ÂM, XOÁ PHÔNG QUÁ ĐÀ.** phim-am-thanh + phim-my-thuat đang sửa tầng chung. Mac: tập đang dựng dở cứ xong; TẬP KẾ TIẾP chỉ dựng nháp SAU khi thấy dòng 'ĐÃ SỬA (âm méo/ xoá phông)' ở tệp này.
 
+✅ **ĐÃ SỬA (xoay vòng)** — phim-dung-phim xác nhận bản sửa của Mac + thêm lưới an toàn tầng chung (03/01/2027). Mac được dựng tiếp, với điều kiện đã `git pull` bản này.
+- **Nguyên nhân gốc (đã kiểm lại mã):** `dienxuat.js` có lệnh cho người nghe xoay thân về phía người nói (`xoay_nghe`, có từ 21:17 02/01). Ở T46/ mau-dung, Ngô Vũ (người nói) NGỒI TRÊN VAI A Mộc (`theo_nv`): vị trí và hướng của Ngô Vũ lấy theo hướng A Mộc (`shot.html`: `p.heading += o.root.rotation.y`). A Mộc xoay về Ngô Vũ thì Ngô Vũ dịch theo, khung sau lại lệch, A Mộc xoay tiếp… thành vòng phản hồi khoảng 6 vòng/s. Máy của các cú bám theo nhân vật (kiểu `can`/`ots` theo hướng người) quay theo, nên "cảnh cũng xoay". Phép nội suy góc vẫn đúng đường ngắn nhất (có `atan2(sin, cos)`); lỗi là do vòng phản hồi, không phải do độ/ radian.
+- **Bằng chứng:** `xuat/anh-thu/xoay-vong-mau-dung-s30.jpg` (mau-dung-nhap 12,5–16,5 s, 3 khung/s). Đầu và thân A Mộc đổi mặt trước → gáy → nghiêng chỉ trong 1/3 s.
+- **Đã sửa:**
+  - (Mac, a4069a4) Không xoay người nghe khi người nói bám trên người mình hoặc đứng cách < 0,6 m.
+  - (phim-dung-phim, bản này) `shot.html`:
+    - hướng thân mỗi nhân vật đổi tối đa 240°/s theo đường ngắn nhất, ngoài cảnh đánh/ `quay_nhanh`; vòng phản hồi nào khác cũng không còn quay tít được;
+    - `KIEM … xoay vòng` khi nhân vật quay tổng > 360° trong 2 s, hoặc máy > 180° trong 1 s trong cùng một cú không ghi máy chạy (90–180°/s chỉ báo "máy xoay nhanh").
+  - `dung_tap.mjs` ghi `kiem/xoay-tap-NN/<shot>.txt`. Còn tệp nào thì **thoát mã 3, không đưa lên**. Render lại shot đã sửa thì tệp tự xoá.
+  - Công cụ Mac `node kiem_xoay.mjs --shot …` vẫn dùng để soát trước.
+- **Tập/ mẫu bị hoặc cần soát** (chỉ bản render SAU 21:17 02/01 mới có mã `xoay_nghe`):
+  - CHẮC CHẮN BỊ: `mau-dung` (render 16:02Z) → **dựng nháp lại** (ngoại lệ cuốn chiếu, có trong HANG-RENDER).
+  - Không có `theo_nv` nên khả năng thấp, nhưng render sau 21:17 nên cần soát bằng `kiem_xoay` (hoặc dựng lại sẽ tự kiểm): T53, T54, T55 (shot render 14:54–15:23Z), `mau-dien-xuat`, `mau-trieu-hoi`, `mau-an-quyet`, `mau-canh-danh`, `tran-t24`.
+  - Tập có `theo_nv` nhưng nháp render TRƯỚC 21:17 thì không bị: T02–T05, T09, T46. Khi nào dựng lại thì bản này tự xử lý.
+- **Mac:** xem lại `mac_tu_chay.sh`, đảm bảo `dung_tap` trả mã khác 0 thì không gọi `tai_len`.
+
 ## DỰNG v2 — LƯỢT 14 (phim-dung-phim 03/01/2027) — J/L-cut qua biên shot · RENDER LẠI: chỉ GHÉP lại T52–T55 (gộp với lượt 13)
 - Mới: J-cut qua biên shot. Khi shot sau mở bằng câu của người khác, hình shot trước đứng thêm khoảng 0,4–0,75 s trong lúc tiếng người mới đã vào. Chỉ đổi lúc ghép, không render lại hình, tiếng vẫn khớp.
 - Số chỗ J-cut theo kế hoạch: T52 11, T53 2, T54 3, T55 5.

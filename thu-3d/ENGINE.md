@@ -348,6 +348,7 @@ Luật + công thức: `.claude/skills/phim-3d/dung-phim.md`. Chẩn đoán: `xu
 - **Lượt 12 (K16)**: ghi công — chỉ ghi "Microsoft Edge TTS" khi có câu `may` = edge; dựng v2 thẻ ghi công 3 + 0,35 s/dòng (4–6 s).
 - **Lượt 13 (K16)**: thẻ ghi công dựng trong `ghep_dung` (đọc `credit.txt`, nền khung cuối nhoè tối, chữ tự co, 4–6 s, kiểm số khung); `credit.mp4` chỉ còn làm dự phòng.
 - **Lượt 14**: J/L-cut qua biên shot — `dung.json` `jl` {ma: {kieu: J|L, k}}; `ghep_dung` thay k khung đầu shot sau bằng khung cuối shot trước đứng yên (J) hoặc ngược lại (L), tổng khung giữ nguyên.
+- **CHỐNG XOAY VÒNG (02/01/2027, lỗi nặng mau-dung)**: shot.html giới hạn hướng thân ≤ 240°/s theo đường ngắn nhất (trừ cảnh đánh/ `quay_nhanh`; tắt `gioi_han_quay: false`; đổi `toc_quay_max`), KIEM `xoay vòng` khi nhân vật quay > 360°/2 s hoặc máy > 180°/1 s trong cùng cú không ghi máy chạy (90–180°/s: `máy xoay nhanh`, chỉ báo); dung_tap ghi `kiem/xoay-tap-NN/` theo shot và thoát mã 3 → không đưa lên.
 - Trong shot: `"dung": false` (tắt cả shot) · mốc `"giu": true` hoặc `"ly_do": "…"` (cố ý giữ lâu) · `"loai_canh": "thoai-lang"` (ép loại) · `"chuyen": "den" | "mo-cheo" | "trang" | "lia" | {"kieu", "dai"}` (chuyển vào shot này).
 - Đo (máy chủ, không render): `node dungphim.mjs tap-NN` · `--truoc` (dựng cũ) · `--ghi`. `engine/package.json` `{"type":"module"}` để node import được engine.
 

@@ -3,4 +3,4 @@ mau-trieu-hoi nhap  # phim-canh-danh lượt 18: máy không chui vào thân r�
 tran-t24 nhap  # phim-canh-danh lượt 21: thế tay theo thân thật (hết cương thi/ tay che mặt), đấu thủ diễn ở nhịp có thoại
 mau-canh-danh nhap  # phim-canh-danh lượt 21: như trên
 mau-dien-xuat nhap  # phim-dien-xuat lượt 2: giữ mặt về máy khi cận, họ hàng hết che khung, thêm cận Mẹ, tay đặt vai gập khuỷu
-mau-dung nhap  # phim-dung-phim lượt 2+3: hết cú trống s29, thẻ tiêu đề sáng (K10), ghép không tràn RAM; đã render lượt 2 thì chỉ --chi-ghep; nghe cả tiếng
+mau-dung nhap  # XOAY VÒNG đã sửa (a4069a4 + chống xoay shot.html): dựng lại — ngoại lệ cuốn chiếu
