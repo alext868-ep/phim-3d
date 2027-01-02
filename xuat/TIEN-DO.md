@@ -588,3 +588,5 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - 03/01/2027 (phim-my-thuat): mặt nhân vật có khối (giảm ánh môi trường trên da + pháp tuyến mặt), da vẫn mờ. **Mac: gộp đợt RENDER LẠI v4** (mọi nhân vật); render nháp 1 tập cận nhiều (T52 hoặc T49) để chủ dự án xem mặt.
 - Tập 53: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-53.md, chương 105–106 "Cực cảnh giáng thế") · người chết = hoá tượng băng, không máu; các DẪN dài đã chia minh hoạ
 - Tập 60: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-60.md, Việt 101 ≈ Trung 118 "Vực ngoại chiến trường"; đối chiếu kich-ban/DOI-CHIEU/chuong-118.md) · bối cảnh mới B88 vực ngoại chiến trường
+- Tập 54: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-54.md, chương 107–108 "Hạt gạo xanh") · bối cảnh mới B83; hiệu ứng hạt gạo xanh + sóng băng tròn
+- Tập 61: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-61.md, Việt 102 ≈ Trung 119 "Thần thức tỉnh lại"; đối chiếu kich-ban/DOI-CHIEU/chuong-119.md) · tập không có người: bối cảnh mới B89 hư vô trong vết rách
