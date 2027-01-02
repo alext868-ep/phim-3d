@@ -90,28 +90,30 @@
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "tc2",
     "bo": "dau",
-    "goc": -20,
-    "xa": 0.7,
-    "cao": 0
+    "goc": 30,
+    "xa": 1.1,
+    "cao": 0.08
    },
    "nhin": {
     "nv": "tc2",
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.14,
      0
     ]
    },
-   "fov": 28
+   "fov": 32,
+   "t": 0
   }
  ],
  "hk": {
   "loc": "brightness(0.75)"
  },
- "ma": "s41"
+ "ma": "s41",
+ "cuu_khung": false,
+ "phu_thoai": false
 }

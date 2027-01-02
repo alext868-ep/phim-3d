@@ -63,3 +63,5 @@ s60: hz chìm 0.06m → bù
 s61: hz chìm 0.06m → bù
 s62: hz chìm 0.06m → bù
 s63: hz chìm 0.06m → bù
+s13: tay tcd che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s16: tay hz che mặt t=0.7 → engine hạ tay (sửa shot cho gọn)
