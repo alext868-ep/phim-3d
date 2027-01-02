@@ -1,0 +1,1 @@
+s54: xoay vòng — k0 quay 363° trong 2 s (t=2.3) — hướng muốn đổi liên tục (vòng phản hồi?)

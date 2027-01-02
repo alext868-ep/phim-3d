@@ -220,3 +220,6 @@ s84: tay km che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
 s84: tay km trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.6 — dùng ấn/ tay tự nhiên, khuỷu gập
 s83: tay km trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.6 — dùng ấn/ tay tự nhiên, khuỷu gập
 s83: tay km che mặt t=3.9 → engine hạ tay (sửa shot cho gọn)
+s54: diễn xuất — n0 quay đầu khỏi máy cận (107°) → engine xoay mặt về máy 22°
+s54: tay k0 che mặt t=2.0 → engine hạ tay (sửa shot cho gọn)
+s54: xoay vòng — k0 quay 363° trong 2 s (t=2.3) — hướng muốn đổi liên tục (vòng phản hồi?)

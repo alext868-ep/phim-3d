@@ -1,0 +1,1 @@
+s50: xoay vòng — dh quay 363° trong 2 s (t=2.0) — hướng muốn đổi liên tục (vòng phản hồi?)

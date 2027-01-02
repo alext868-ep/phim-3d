@@ -1,0 +1,1 @@
+s44: xoay vòng — dh quay 379° trong 2 s (t=1.5) — hướng muốn đổi liên tục (vòng phản hồi?)

@@ -147,3 +147,64 @@ s35: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
 s35: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
 s35: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
 s35: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s30: diễn xuất — qn quay đầu khỏi máy cận (95°) → engine xoay mặt về máy 10°
+s30: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s30: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s30: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s30: xoay vòng — qn quay 409° trong 2 s (t=1.8) — hướng muốn đổi liên tục (vòng phản hồi?)
+s30: diễn xuất — nv quay đầu khỏi máy cận (162°) → engine xoay mặt về máy 52°
+s30: diễn xuất — qn (lam-phu-quai-nhan) XOAY VÒNG: quay 434° trong 2 s (t≈2.2) — LỖI NẶNG, không upload
+s30: xoay vòng — nv quay 363° trong 2 s (t=2.8) — hướng muốn đổi liên tục (vòng phản hồi?)
+s30: diễn xuất — nv (ngo-vu) XOAY VÒNG: quay 363° trong 2 s (t≈2.8) — LỖI NẶNG, không upload
+s30: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s31: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s31: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s31: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s31: diễn xuất — qn quay đầu khỏi máy cận (85°) → engine xoay mặt về máy 1°
+s31: máy xoay nhanh — mốc 0 xoay 93° trong 1 s (t=1.7) mà mốc không ghi máy chạy
+s31: xoay vòng — qn quay 409° trong 2 s (t=1.8) — hướng muốn đổi liên tục (vòng phản hồi?)
+s31: diễn xuất — qn (lam-phu-quai-nhan) XOAY VÒNG: quay 406° trong 2 s (t≈1.8) — LỖI NẶNG, không upload
+s31: xoay vòng — máy mốc 0 xoay 181° trong 1 s (t=2.1) mà mốc không ghi máy chạy
+s31: xoay vòng — nv quay 363° trong 2 s (t=2.8) — hướng muốn đổi liên tục (vòng phản hồi?)
+s31: diễn xuất — nv (ngo-vu) XOAY VÒNG: quay 363° trong 2 s (t≈2.8) — LỖI NẶNG, không upload
+s31: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s29: tay tk che mặt t=1.8 → engine hạ tay (sửa shot cho gọn)
+s33: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s33: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s33: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s32: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s32: xoay vòng — qn quay 410° trong 2 s (t=1.8) — hướng muốn đổi liên tục (vòng phản hồi?)
+s32: xoay vòng — nv quay 410° trong 2 s (t=1.8) — hướng muốn đổi liên tục (vòng phản hồi?)
+s32: diễn xuất — qn (lam-phu-quai-nhan) XOAY VÒNG: quay 410° trong 2 s (t≈1.8) — LỖI NẶNG, không upload
+s32: diễn xuất — nv (ngo-vu) XOAY VÒNG: quay 410° trong 2 s (t≈1.8) — LỖI NẶNG, không upload
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s32: máy xoay nhanh — mốc 2 xoay 130° trong 1 s (t=4.5) mà mốc không ghi máy chạy
+s32: xoay vòng — máy mốc 2 xoay 230° trong 1 s (t=4.5) mà mốc không ghi máy chạy
+s32: diễn xuất — nv quay đầu khỏi máy cận (85°) → engine xoay mặt về máy 1°
+s32: diễn xuất — qn quay đầu khỏi máy cận (85°) → engine xoay mặt về máy 0°
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s32: diễn xuất — qn (lam-phu-quai-nhan) trượt chân (5.73 m/s, t≈15.0) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s34: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s34: diễn xuất — qn quay đầu khỏi máy cận (86°) → engine xoay mặt về máy 1°
+s34: máy xoay nhanh — mốc 0 xoay 93° trong 1 s (t=1.7) mà mốc không ghi máy chạy
+s34: xoay vòng — qn quay 409° trong 2 s (t=1.8) — hướng muốn đổi liên tục (vòng phản hồi?)
+s34: diễn xuất — qn (lam-phu-quai-nhan) XOAY VÒNG: quay 406° trong 2 s (t≈1.8) — LỖI NẶNG, không upload
+s34: xoay vòng — máy mốc 0 xoay 181° trong 1 s (t=2.1) mà mốc không ghi máy chạy
+s34: xoay vòng — nv quay 363° trong 2 s (t=2.8) — hướng muốn đổi liên tục (vòng phản hồi?)
+s34: diễn xuất — nv (ngo-vu) XOAY VÒNG: quay 363° trong 2 s (t≈2.8) — LỖI NẶNG, không upload
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s34: máy xoay nhanh — mốc 3 xoay 100° trong 1 s (t=7.5) mà mốc không ghi máy chạy
+s34: xoay vòng — máy mốc 3 xoay 190° trong 1 s (t=7.9) mà mốc không ghi máy chạy
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s34: diễn xuất — nv quay đầu khỏi máy cận (175°) → engine xoay mặt về máy 26°
+s34: diễn xuất — qn (lam-phu-quai-nhan) trượt chân (5.73 m/s, t≈15.0) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s34b: diễn xuất — a quay đầu khỏi máy cận (87°) → engine xoay mặt về máy 2°
+s35: diễn xuất — qn quay đầu khỏi máy cận (95°) → engine xoay mặt về máy 10°
+s35: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s35: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s35: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s35: đèn quá mạnh ở mặt → đã hạ đèn còn 26%

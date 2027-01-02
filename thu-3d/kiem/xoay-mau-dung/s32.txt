@@ -1,0 +1,3 @@
+s32: xoay vòng — qn quay 410° trong 2 s (t=1.8) — hướng muốn đổi liên tục (vòng phản hồi?)
+s32: xoay vòng — nv quay 410° trong 2 s (t=1.8) — hướng muốn đổi liên tục (vòng phản hồi?)
+s32: xoay vòng — máy mốc 2 xoay 230° trong 1 s (t=4.5) mà mốc không ghi máy chạy

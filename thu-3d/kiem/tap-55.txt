@@ -395,3 +395,6 @@ s30: tay v5 che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
 s30: tay v9 che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
 s30: tay v13 che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
 s30: diễn xuất — lg (lao-gia-dan-vo-phong) đứng đơ > 3 s lúc có thoại (t≈6.8) — thêm hành động/ bỏ "khong_dien"
+s07: máy mốc 0 (can) trong khối → xoay về góc 115° t=0.0
+s07: diễn xuất — b11 quay đầu khỏi máy cận (139°) → engine xoay mặt về máy 9°
+s07: máy mốc 1 (can) trong khối → xoay về góc 85° t=2.8

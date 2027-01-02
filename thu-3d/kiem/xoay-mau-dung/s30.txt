@@ -1,0 +1,2 @@
+s30: xoay vòng — qn quay 409° trong 2 s (t=1.8) — hướng muốn đổi liên tục (vòng phản hồi?)
+s30: xoay vòng — nv quay 363° trong 2 s (t=2.8) — hướng muốn đổi liên tục (vòng phản hồi?)
