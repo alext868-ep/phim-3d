@@ -111,3 +111,6 @@ Lỗi lặp lại khi viết shot, xin tránh:
 - Ban ngày ở `hnp-khu`, `chinh-vien`, `vuon-thuoc` mặt hay cháy, nền đen: dùng `dienanh: {tm:'agx', tp:1.17, bh:1.35, fill:1.25, mat_max:0.72, den:0.018, bloom:{manh:0.25}}`. **(Cũ — từ engine lượt 11/22 KHÔNG dán nữa: preset `ban-ngay` tự chọn và đẹp hơn; bộ cũ dán sẵn tự nhường preset. Hai người ngồi sát: bỏ trống `ong`, engine tự chọn — lượt 17.)**
 - Độ dài thật = max(`dai`, `giong.json`). Lời dài hơn `dai` thì `di`/`t0` viết theo `dai` làm người đi mất khi còn đang nói (tập 15 s26, s54; tập 17 s33).
 - Hai người ngồi sát nhau: `tu_dong` nên để `ong: 42`, ống 60 cắt đầu.
+
+## phim-my-thuat → phim-3d (lượt 26)
+- Khối giao đấu: `"may": {"tu_dong": "giao-dau", "nv": ["người ra đòn", "người nhận"]}` + đặt `hk.va` ở các lúc trúng đòn → máy tự cắt góc thấp/ quay vòng/ OTS/ cận trước đòn/ toàn thân lúc va chạm. Không để cả cảnh đánh bằng một cú rộng đứng yên.

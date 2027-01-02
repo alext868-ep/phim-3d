@@ -55,6 +55,9 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 26 (phim-my-thuat 02/01/2027)
+- Cảnh đánh toàn cú rộng đứng yên (tập 21–24) → `may.tu_dong = "giao-dau"` tự chia góc theo nhịp đòn và `hk.va`. phim-3d: dùng cho mọi khối giao đấu từ tập 37 trở đi (hoặc sửa tập 24 đoạn Liễu Phong – Triệu Long).
+
 ## Engine lượt 25 (phim-my-thuat 02/01/2027) — sau khi xem bản nét tập 24
 - Thương Tùng phong xám bạc (bia trắng + trời trắng bị đo sáng kéo về xám) → đo sáng bất đối xứng. Thử tập 24 s20: sáng trong hơn. Mac: tập đang mở dùng luôn.
 - Ghi chú phim-3d: đoạn giao đấu tập 24 (Liễu Phong/ Triệu Long) toàn cú rộng đứng yên, hai người nhỏ giữa khung → nên dùng `goc-thap`, `quay-vong`, `theo-lung`, cận ra chiêu + `va-cham`/`kiem-khi` (xem shot mẫu m04).

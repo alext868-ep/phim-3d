@@ -19,7 +19,7 @@ import { NhanVat, datTuThe, daDungTam, ngoiVai } from './engine/nhanvat.js';
 import { tuThe, giaTri } from './engine/hanhdong.js';
 import { BOICANH, anhSang, ghe, banGhe, denDau, khoi, xeNgua, denLong, nguoiDon, bachHo, CHO_NGUOI, chum, coPhuon, dongCui, chauCay, denCot } from './engine/boicanh.js';
 import { phiKiem, vetSang, laBay, buiNang, domSang, camDo, doVat, duong, kiemQuang, truongHong, cuonGio, loeDau, bayMau, loeDiem, vetMau, songKhi, hut, suong, buiNo, tiaLua, haoQuang, vetChem } from './engine/hieuung.js';
-import { datMay, tienCanh, phuMay, cuuKhung, NV_MESH } from './engine/mayquay.js';
+import { datMay, tienCanh, phuMay, phuMayDanh, cuuKhung, NV_MESH } from './engine/mayquay.js';
 import { DienAnh, chuThe } from './engine/dienanh.js';
 import { phapTran, kiemKhi, vongChem, vetTay, vaCham, hatLinh } from './engine/hieuung3.js';
 import { taoHo, nguaXe, taoThu } from './engine/thucanh.js';
@@ -39,7 +39,7 @@ const tapDir = shotUrl.replace(/\/[^/]+$/, '');
 let G = {}; try { const r = await fetch(tapDir + '/giong.json'); if (r.ok) G = (await r.json())[S.ma] || {}; } catch { }
 const DAI = G.dai || S.dai || 4;
 const LINES = G.thoai || S.thoai || [];
-if (S.may && !Array.isArray(S.may) && S.may.tu_dong) S.may = phuMay(S.may, LINES, DAI); // tự chia góc máy cảnh thoại
+if (S.may && !Array.isArray(S.may) && S.may.tu_dong) S.may = S.may.tu_dong === 'giao-dau' ? phuMayDanh(S.may, S, DAI) : phuMay(S.may, LINES, DAI); // tự chia góc máy cảnh thoại
 
 const k = taoKhung(W, H); k.fps = FPS; k.gio = S.gio || 'chieu'; k.capNhat = []; k.tatDen = S.tat_den;
 k.FX = makePoints(k.scene, k.camera, H, 12000, true); k.DUST = makePoints(k.scene, k.camera, H, 9000, false);

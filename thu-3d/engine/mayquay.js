@@ -227,3 +227,30 @@ export function cuuKhung(cam, k, ctx, id, o = {}) {
   cam.updateMatrixWorld(true); return sua;
 }
 export const NV_MESH = new Set();
+
+// ---------- TỰ CHIA GÓC MÁY cho cảnh GIAO ĐẤU (phim-my-thuat) ----------
+// shot: "may": {"tu_dong": "giao-dau", "nv": ["a", "b"], "nhip": 1.8, "ben": 1}
+// → mở góc thấp uy người ra đòn trước, rồi luân phiên quay vòng/ OTS/ theo lưng/ cận với rung tay máy; trước mỗi va chạm (hk.va) 0,4 s cắt cận
+//   người nhận đòn, đúng khoảnh khắc va chạm cắt sang toàn thân đổi góc (cắt theo hành động), sau va chạm là dư âm rộng chậm.
+export function phuMayDanh(cfg, S, dai) {
+  const [A, B] = cfg.nv || []; const ben = cfg.ben ?? 1; const nhip = cfg.nhip ?? 1.8; const out = [];
+  const va = ((S.hk && S.hk.va) || []).map(x => x[0]).sort((a, b) => a - b);
+  const moc = (t, m) => { t = +Math.max(0, t).toFixed(2); while (out.length && t - out[out.length - 1].t < 0.35) out.pop(); out.push({ t, ben, ...m }); };
+  const mau = [
+    (i) => ({ kieu: 'quay-vong', nv: A, doi: B, xa: 4.2, cao: 0.6, goc: 30 + i * 40, den: { goc: 75 + i * 40 }, em: 'lin', tay: 0.4 }),
+    () => ({ kieu: 'ots', nv: B, doi: A, tay: 0.5 }),
+    () => ({ kieu: 'theo-lung', nv: A, tay: 0.6 }),
+    () => ({ kieu: 'can', nv: B, doi: A, ong: 70, tay: 0.5 }),
+    () => ({ kieu: 'ots', nv: A, doi: B, tay: 0.5 }),
+    () => ({ kieu: 'goc-thap', nv: B, ong: 26, tay: 0.5 }),
+  ];
+  moc(0, { kieu: 'goc-thap', nv: A, ong: 24, tay: 0.3 });
+  let t = nhip, i = 0;
+  while (t < dai - 0.6) {
+    const v = va.find(x => x > t - nhip * 0.5 && x < t + nhip);
+    if (v != null) { moc(v - 0.4, { kieu: 'can', nv: B, doi: A, ong: 60, tay: 1.0 }); moc(v, { kieu: 'toan-than', nv: B, goc: (i % 2 ? -1 : 1) * 60, ong: 30, tay: 1.6 });
+      moc(v + 0.9, { kieu: 'toan-canh', nv: B, goc: 150, xa: 9, cao: 2.5, ong: 28, y: -0.1, den: { xa: 10 }, em: 'lin' }); t = v + 0.9 + nhip; va.splice(va.indexOf(v), 1); continue; }
+    moc(t, mau[i % mau.length](i)); i++; t += nhip * (0.8 + 0.4 * ((i * 37) % 10) / 10);
+  }
+  return out;
+}

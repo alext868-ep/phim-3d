@@ -94,6 +94,7 @@ Tham số chung: `nv`, `doi`, `ong` (mm), `co` (toan/trung/can/dac-ta), `goc` (�
 {"t": 7.5, "kieu": "can", "nv": "vl", "doi": "th", "den": {"ong": 105}, "em": "lin"},
 {"t": 0,   "kieu": "toan-canh", "nv": "vl", "goc": 205, "den": {"cao": 3.6, "xa": 10.5}, "em": "mem", "tien_canh": {"loai": "la", "ben": "trai"}}
 ```
+**Tự chia góc máy cảnh GIAO ĐẤU** (lượt 26): `"may": {"tu_dong": "giao-dau", "nv": ["a", "b"], "nhip": 1.8, "ben": 1}` → mở góc thấp uy `a`; luân phiên quay vòng/ OTS/ theo lưng/ cận/ góc thấp có rung tay máy, mỗi cú ~1,5–2 s; với mỗi `hk.va`: 0,4 s trước cắt cận `b` (người nhận đòn), đúng lúc va chạm cắt toàn thân đổi góc, 0,9 s sau là dư âm rộng. `a` = người ra đòn, `b` = người nhận. (Thời điểm `va` tính theo giây thật; cảnh có `cham` quay chậm thì đặt mốc máy tay.)
 **Tự chọn tiêu cự OTS/ hai người** (lượt 17): mốc `ots`/`hai-nguoi` không ghi `ong` → hai người cách < 1 m hoặc đang ngồi: ống 40 (hai-nguoi 28); < 1,6 m: 50; xa hơn: 60. `tu_dong` không ghi `ong` cũng theo luật này (không cần `ong: 42` tay nữa).
 **Tự chia góc máy cảnh thoại** (nhanh, đúng ngữ pháp điện ảnh): thay danh sách `may` bằng
 `"may": {"tu_dong": "doi-thoai", "nv": ["vl", "th"], "mo": "hai-nguoi" | "toan-canh" | "can", "ong": 60, "ben": 1, "tien_canh": "la"}`
