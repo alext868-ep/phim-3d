@@ -286,3 +286,13 @@ Luật + công thức đầy đủ: `.claude/skills/phim-3d/canh-danh.md`. Trậ
 - shot.html: tổng màu đèn cảnh ngả lam (xanh > đỏ × 1,12) → 3 đèn điểm ấm nhỏ (cam, tầm 2,6 m), mỗi khung gán cho 3 nhân vật gần máy nhất, đặt thấp chếch bên trước mặt (như hắt đuốc/ linh thạch), lập loè nhẹ. Bỏ qua người đã có lửa/ đèn ấm sẵn rọi đủ mạnh tới mặt (tổng cường độ theo khoảng cách > 2).
 - Shot: `"diem_am": false` tắt, `true` ép bật, `"diem_am_mau": 0xff9a50`, `"diem_am_manh": 2.2`.
 - Lưu ý: cảnh có lửa mạnh mà mặt vẫn lạnh (vd T48 s21) là do hậu kỳ preset `hang` nhuộm lạnh cả khung — chưa xử lý, cần mặt nạ da trong hậu kỳ.
+
+### VẢI theo loại (phim-my-thuat 02/01/2027 — chủ dự án: "bóng như giấy bóng") — ảnh `xuat/anh-thu/vai-truoc-sau.jpg`, `vai-can.jpg`
+- Bỏ "ánh lụa matcap" lượt 27. Vật liệu vải (tên CLOTH/ Tops/ Bottoms) theo `VAI_LOAI` (dienanh.js):
+  | loại | matcap ánh | viền sáng (sheen) | fresnel | toony | nếp (nhân bóng) | sợi/UV | vân dệt | loang |
+  |---|---|---|---|---|---|---|---|---|
+  | `tho` vải thô/ cotton (mặc định) | 0 (mờ) | 0,22 | 2,6 rộng | 0,62 mềm | 0,82 | 900 | 0,07 | 0,07 |
+  | `day` đay/ gai/ vải rách | 0 | 0,14 | 2,4 | 0,60 | 0,78 | 600 | 0,12 | 0,10 |
+  | `lua` lụa/ gấm | 0,10 chỉ ở mép | 0,32 | 3,2 | 0,70 | 0,86 | 1600 | 0,03 | 0,04 |
+  Sheen = fresnel rộng, yếu, màu vải pha sáng (vải đen ×1,6 pha 55% trắng → nếp xám mềm), trộn theo ánh sáng (chỗ tối không tự sáng). Vân dệt + sợi không đều + loang màu chèn vào shader MToon (trước alphamap).
+- Loại vải: shot `"vai": "lua"|"tho"|"day"` trong nv; không ghi → đoán theo tên mẫu (tiên nhân/ trưởng lão/ chưởng môn/ công chúa/ Tư Đồ Nam… = lụa; rách/ ăn mày/ dân làng/ tạp dịch = đay; còn lại thô).

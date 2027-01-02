@@ -157,6 +157,14 @@ void main(){
 
 // matcap ánh lụa: nền đen, vệt sáng mềm chéo trên-trái + viền mảnh dưới (cộng thêm, không làm tối)
 let _mcLua = null;
+// loại vải: anh = ánh matcap viền (0 = mờ), vien = hệ số viền sáng MToon, vienMu = độ gắt fresnel (cao = chỉ sát mép), vienTron = trộn viền với ánh sáng, toony = độ gắt chuyển sáng-tối (thấp = mềm như vải), dich = lệch bóng, nep = nhân màu bóng, soi = số sợi/ UV, det = độ rõ vân dệt, bien = loang màu
+export const VAI_LOAI = {
+  tho: { anh: 0, vien: 0.22, vienMu: 2.6, vienTron: 0.7, toony: 0.62, dich: -0.12, nep: 0.82, soi: 900, det: 0.07, bien: 0.07 },   // vải thô/ cotton (mặc định)
+  day: { anh: 0, vien: 0.14, vienMu: 2.4, vienTron: 0.7, toony: 0.6, dich: -0.15, nep: 0.78, soi: 600, det: 0.12, bien: 0.1 },    // đay/ gai/ áo vải rách
+  lua: { anh: 0.1, vien: 0.32, vienMu: 3.2, vienTron: 0.6, toony: 0.7, dich: -0.08, nep: 0.86, soi: 1600, det: 0.03, bien: 0.04 }, // lụa/ gấm: ánh rất nhẹ, mềm, chỉ ở viền
+};
+export const doanVai = ma => /tien-nhan|vuong-trac|truong-lao|chuong-mon|cong-chua|thieu-gia|hoang-|lieu-mi|nguyen-anh|tu-do-nam|phac-nam|ma-truong|ly-truong|mat-lanh|hong-dieu|tien-tu|cung-chu|dai-truong/.test(ma || '') ? 'lua' : /rach|an-may|dan-lang|tap-dich|nong|tieu-phu/.test(ma || '') ? 'day' : 'tho';
+let _mcVien; function matcapVien() { if (_mcVien) return _mcVien; const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d'); const gr = g.createRadialGradient(64, 64, 40, 64, 64, 64); gr.addColorStop(0, '#000'); gr.addColorStop(0.72, '#000'); gr.addColorStop(0.92, '#555'); gr.addColorStop(1, '#888'); g.fillStyle = gr; g.fillRect(0, 0, 128, 128); _mcVien = new THREE.CanvasTexture(c); _mcVien.colorSpace = THREE.SRGBColorSpace; return _mcVien; } // ánh chỉ ở mép (sheen vải), giữa tối
 function matcapLua() { if (_mcLua) return _mcLua; const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d'); g.fillStyle = '#000'; g.fillRect(0, 0, 128, 128);
   let gr = g.createRadialGradient(46, 40, 2, 46, 40, 46); gr.addColorStop(0, 'rgba(255,255,255,0.95)'); gr.addColorStop(0.45, 'rgba(255,255,255,0.35)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.save(); g.translate(46, 40); g.rotate(-0.6); g.scale(1.6, 0.7); g.translate(-46, -40); g.fillStyle = gr; g.fillRect(0, 0, 128, 128); g.restore();
   gr = g.createRadialGradient(64, 64, 52, 64, 64, 64); gr.addColorStop(0, 'rgba(255,255,255,0)'); gr.addColorStop(0.8, 'rgba(255,255,255,0.18)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.fillRect(0, 64, 128, 64);
@@ -229,8 +237,21 @@ export class DienAnh {
     for (const nv of Object.values(NV)) nv.vrm.scene.traverse(m => { if (!m.isMesh) return; for (const x of [].concat(m.material)) {
       if (x.parametricRimColorFactor) { x.parametricRimColorFactor.setRGB(vr, vg, vb); x.parametricRimColorFactor.multiplyScalar(0.8); x.parametricRimFresnelPowerFactor = vp + 2.5; x.parametricRimLiftFactor = 0.0; x.rimLightingMixFactor = 0.35; }
       // vải (lượt 27): ánh lụa mềm theo hướng nhìn (matcap MToon, cộng như viền, nhuốm màu áo) → áo có độ bóng + khối theo nếp, không còn nhựa phẳng
-      if (/CLOTH/i.test(x.name || '') && x.matcapFactor && !x.userData._lua && (p.lua ?? 0.32) > 0) { x.userData._lua = 1; x.matcapTexture = matcapLua(); const c0 = (x.color || new THREE.Color(1, 1, 1)).clone(); const mx = Math.max(c0.r, c0.g, c0.b, 0.05);
-        x.matcapFactor.setRGB(0.35 + 0.65 * c0.r / mx, 0.35 + 0.65 * c0.g / mx, 0.35 + 0.65 * c0.b / mx).multiplyScalar(p.lua ?? 0.32); x.needsUpdate = true; }
+      // VẢI (phim-my-thuat 02/01/2027, chủ dự án: "bóng như giấy bóng"): bỏ ánh lụa matcap lượt 27. Theo loại vải (VAI_LOAI): thô/ đay MỜ hẳn (không matcap, viền sáng rất nhẹ, chuyển bóng mềm),
+      // lụa/ gấm ánh rất nhẹ CHỈ ở viền (sheen vải). Mọi loại: vân dệt mịn + biến thiên màu nhẹ + nếp tối (bóng đổ trong nếp sâu hơn). Loại: nv.loaiVai (shot "vai": "lua"|"tho"|"day") hoặc đoán theo vai.
+      if (/CLOTH|Tops|Bottoms|huku/i.test(x.name || '') && !x.userData._vai) { x.userData._vai = 1; const L = VAI_LOAI[nv.loaiVai || doanVai(nv.ma)] || VAI_LOAI.tho;
+        if (x.matcapFactor) { if (L.anh > 0) { x.matcapTexture = matcapVien(); const c0 = (x.color || new THREE.Color(1, 1, 1)).clone(); const mx = Math.max(c0.r, c0.g, c0.b, 0.05); x.matcapFactor.setRGB(0.5 + 0.5 * c0.r / mx, 0.5 + 0.5 * c0.g / mx, 0.5 + 0.5 * c0.b / mx).multiplyScalar(L.anh); } else x.matcapFactor.setRGB(0, 0, 0); }
+        if (x.parametricRimColorFactor) { const cv = (x.color || new THREE.Color(1, 1, 1)).clone(); const sang = Math.max(cv.r, cv.g, cv.b); x.parametricRimColorFactor.copy(cv.lerp(new THREE.Color(1, 1, 1), sang < 0.15 ? 0.55 : 0.3)).multiplyScalar(L.vien * (sang < 0.15 ? 1.6 : 1)); x.parametricRimFresnelPowerFactor = L.vienMu; if (x.parametricRimLiftFactor != null) x.parametricRimLiftFactor = 0; } // sheen vải: fresnel RỘNG + yếu + màu vải pha sáng (vải đen được sheen xám mềm → hiện nếp, khối)
+        if (x.rimLightingMixFactor != null) x.rimLightingMixFactor = L.vienTron;
+        if (x.shadingToonyFactor != null) x.shadingToonyFactor = L.toony; if (x.shadingShiftFactor != null) x.shadingShiftFactor = Math.min(x.shadingShiftFactor, L.dich);
+        if (x.shadeColorFactor) x.shadeColorFactor.multiplyScalar(L.nep); // nếp/ mặt khuất tối hơn → khối vải
+        const cu = x.onBeforeCompile, ck = x.customProgramCacheKey?.bind(x);
+        x.onBeforeCompile = (sh, r) => { cu?.call(x, sh, r); if (!sh.fragmentShader.includes('// #include <alphamap_fragment>')) return;
+          sh.fragmentShader = sh.fragmentShader.replace('// #include <alphamap_fragment>', `{ vec2 q = uv * ${L.soi.toFixed(1)}; float w = 0.5 + 0.5 * sin(q.x * 6.2832) * sin(q.y * 6.2832); float sx = fract(sin(dot(floor(q * 0.5), vec2(12.9898, 78.233))) * 43758.5453);
+            vec2 g = uv * 7.0; float bt = sin(g.x * 3.1 + sin(g.y * 2.3) * 1.7) * sin(g.y * 2.7 + sin(g.x * 1.9)) * 0.5 + 0.5;
+            diffuseColor.rgb *= 1.0 + ${L.det.toFixed(3)} * (w - 0.5) + ${(L.det * 0.5).toFixed(3)} * (sx - 0.5) + ${L.bien.toFixed(3)} * (bt - 0.5); } // vân dệt + sợi không đều + loang màu
+  // #include <alphamap_fragment>`); };
+        x.customProgramCacheKey = () => (ck ? ck() : '') + 'vai' + L.soi + L.det + L.bien; x.needsUpdate = true; }
       const da = /SKIN|_FACE|FaceMouth/i.test(x.name || m.name || ''); // da mặt/ thân: giữ ấm, không nhuộm lạnh (hết mặt xanh lục/ tím tái trong hang, đêm)
       if (x.shadeColorFactor && !x.userData._daBong) { x.userData._daBong = 1;
         if (da) { x.shadeColorFactor.lerp(new THREE.Color(0.95, 0.72, 0.68).multiply(x.color || new THREE.Color(1, 1, 1)), 0.35); if (x.emissive) { x.emissive.add(new THREE.Color(1, 0.72, 0.6).multiplyScalar(p.da_am ?? 0.03)); } if (x.parametricRimColorFactor) x.parametricRimColorFactor.multiplyScalar(0.6); if (x.color) x.color.multiply(new THREE.Color(...(p.da_mau || [1, 0.95, 0.9]))); }
