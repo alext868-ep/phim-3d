@@ -9,8 +9,9 @@ const SD = path.join(ROOT, 'shot', tap), KD = path.join(ROOT, 'khung-' + tap, `r
 const T = JSON.parse(fs.readFileSync(path.join(SD, 'tap.json'), 'utf8')); const G = JSON.parse(fs.readFileSync(path.join(SD, 'giong.json'), 'utf8'));
 const chi = A.chi ? String(A.chi).split(',') : null;
 const mt = f => fs.existsSync(f) ? fs.statSync(f).mtimeMs : 0;
-// công thức dựng (phim-dung-phim): tap.json "dung_v2": true → lập lại shot/tap-NN/dung.json khi shot/ giọng/ công thức đổi (rẻ, không render)
-const DV2 = !!T.dung_v2, DJ = path.join(SD, 'dung.json');
+// công thức dựng (phim-dung-phim): MẶC ĐỊNH từ Tập 52 (cuốn chiếu, không dựng lại tập cũ); tập khác bật bằng tap.json "dung_v2": true, tắt bằng false
+// → lập lại shot/tap-NN/dung.json khi shot/ giọng/ công thức đổi (rẻ, không render)
+const DV2 = T.dung_v2 ?? (+(tap.match(/^tap-(\d+)$/) || [0, 0])[1] >= 52), DJ = path.join(SD, 'dung.json');
 if (DV2) { const moi = Math.max(mt(path.join(SD, 'tap.json')), mt(path.join(SD, 'giong.json')), mt(path.join(ROOT, 'engine', 'dungphim.js')), mt(path.join(ROOT, 'dungphim.mjs')), ...T.shots.map(m => mt(path.join(SD, m + '.json'))));
   if (A['dung-lai'] || mt(DJ) < moi) { const { ghiKeHoach } = await import('./dungphim.mjs'); console.log('kế hoạch dựng', ghiKeHoach(tap)); } }
 const DP = DV2 && fs.existsSync(DJ) ? JSON.parse(fs.readFileSync(DJ, 'utf8')) : null;

@@ -44,6 +44,8 @@ export function catTap(tap, o = {}) {
       cuts.push({ shot: ma, iS, t: +(s.t0 + c.t).toFixed(2), tl: +c.t.toFixed(2), dur: +dur.toFixed(2), co: coCat(c.m, S), kieu: c.m.kieu || (c.m.vi ? 'tay' : '?'), nv: c.m.nv || (c.m.vi && c.m.vi.nv) || null,
         dong: !!(c.m.den || c.m.duong || c.m.kieu === 'quay-vong'), thoai, loai, nhip: NC[iS].nhip, dau_shot: i === 0, boicanh: S.boicanh, gio: S.gio, tu: c.m._dung || (c.m._tu ? 'tu' : null), ly_do: c.m.ly_do || S.giu_lau || null }); });
   });
+  if (!o.truoc) { const K = keHoachTap(shots, cuts, t0); for (const s of shots) if (K.chuyen[s.ma]) s.chuyen = K.chuyen[s.ma]; // bảng kiểm tính cả chuyển cảnh/ thẻ do kế hoạch dựng tạo
+    const n = +(tap.match(/\d+$/) || [0])[0]; if (T.tap_sau || (n && fs.existsSync(path.join(ROOT, 'shot', 'tap-' + String(n + 1).padStart(2, '0'), 'tap.json'))) || (shots[shots.length - 1]?.S.chu || []).some(c => /Tập sau/i.test(c.text || ''))) shots.the_tap_sau = true; }
   return { T, cuts, shots, tong: t0 };
 }
 const f1 = x => (Math.round(x * 10) / 10).toFixed(1);
@@ -54,7 +56,7 @@ function bao(tap, R) {
   const L = kiemNhip(cuts, shots, tong);
   const theoLoai = {}; for (const c of cuts) { const x = theoLoai[c.loai] ||= { n: 0, s: 0 }; x.n++; x.s += c.dur; }
   const canh = shots.filter((s, i) => i === 0 || s.S.boicanh !== shots[i - 1].S.boicanh || s.S.gio !== shots[i - 1].S.gio).length;
-  const chuyen = shots.filter(s => s.S.hk?.fade_vao || s.S.hk?.fade_ra || s.S.chuyen).length;
+  const chuyen = shots.filter(s => s.S.hk?.fade_vao || s.S.hk?.fade_ra || s.S.chuyen || s.chuyen).length;
   // đường cong: TB độ dài cú theo từng phút
   const cong = []; for (let a = 0; a < tong; a += 60) { const c = cuts.filter(x => x.t >= a && x.t < a + 60); cong.push(c.length ? f1(60 / c.length) : '-'); }
   const out = [];

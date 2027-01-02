@@ -23,6 +23,7 @@ Lỗi chính của phim hiện nay không phải shot dài mà là **ĐỀU**: c
 - **J-cut**: cứ cú thứ hai vào người nói thì cắt trễ 0,45–0,6 s sau khi câu bắt đầu (nghe tiếng trước rồi mới thấy mặt).
 - **Chèn chi tiết (insert)**: đặc tả tay cầm đồ (`dac-ta bo: tayP`), đặc tả mắt ở câu `!`/`?` trong cảnh căng hoặc lắng.
 - **Độc thoại dài** (> 5 s một góc): A (người nói) → phản ứng B → A góc khác → B…, không đứng một cận.
+- **Chỉ chèn cú vào người cỡ thường, đứng trên đất.** Bỏ quần chúng, pho tượng hay người khổng lồ (`co` ≠ 1, có `gan`), người đặt cao trên 2,5 m. Lỗi mẫu lượt 1: cận "pho tượng" có `co: 24` thành cú trống, chỉ thấy vách. Engine còn tự soát lại: cú tự chèn nào có chủ thể ngoài khung hoặc bị vật đặc chắn thì bỏ đi và in `KIEM … dựng — bỏ cú tự chèn`.
 - **Thiết lập không gian**: cảnh mới (đổi bối cảnh hoặc giờ) mở bằng toàn cảnh. Nội thất dùng toàn thân 24 mm, không lùi máy ra ngoài tường.
 - **Nhịp thở cuối cảnh**: cú cuối cảnh giữ ≥ 3,5 s (dư âm) trước khi chuyển cảnh, trừ cảnh căng.
 - Máy đứng yên là mặc định. Cú có `den` (máy chạy) được dài gấp 1,5.
@@ -38,14 +39,14 @@ Lỗi chính của phim hiện nay không phải shot dài mà là **ĐỀU**: c
 | cùng cảnh | cắt thẳng | — |
 Ghi tay trong shot: `"chuyen": "den"` hoặc `{"kieu": "khop", "dai": 0.6}` (khớp hình). Shot đã có `hk.fade_vao/fade_ra` thì giữ nguyên, không thêm.
 
-## 4. Đường cong cả tập (engine tự gán nhịp cho từng CẢNH)
+## 4. Đường cong cả tập (engine tự gán nhịp cho từng CẢNH; cảnh dài > 100 s được chia thành ĐOẠN 50–70 s để có dồn/ lắng ngay trong cảnh thoại dài)
 mở móc câu (15% đầu: dồn) → kể (thường) → lắng (các cảnh êm nhất, 1/3 dưới) → cao trào (cảnh căng nhất ở 50–92%: dồn) → dư âm (cảnh ngay sau cao trào: lắng) → kết treo.
 - **Móc câu**: 3–5 s căng nhất ở 25–85% tập (đòn, câu hỏi, câu thét) chiếu lên trước, mờ ra → **thẻ tiêu đề** (TIÊN NGHỊCH · Tập N · tên tập, 3 s) → "Tập trước" → tập.
 - **Kết**: cú cuối giữ lâu → **thẻ "Tập sau · <tên tập sau>"** riêng 3,2 s (chữ "Tập sau" trong shot cuối tự bỏ, hết đè mặt B13) → ghi công.
 
 ## 5. Công cụ
 - Đo/ kiểm (máy chủ, không render): `node thu-3d/dungphim.mjs tap-NN` (áp công thức) · `--truoc` (dựng cũ) · `--ke-hoach` · `--ghi` (viết `shot/tap-NN/dung.json`). Báo lỗi: `tinh-dai` (> 8 s không lý do), `vuot-loai`, `deu`, `lap-co` (cắt nhảy), `thiet-lap`, `chuyen`, `toan-can` (hội thoại > 30 s chỉ có cận), `moc`, `ket`, `cong` (đường cong phẳng).
-- Bật cho một tập: `"dung_v2": true` trong `tap.json`. Từ đó `dung_tap.mjs` tự lập lại `dung.json` mỗi lần chạy nếu shot/ giọng/ công thức đã đổi. shot.html áp `dungPhim` sau `phuThoai`, rồi `ghep_dung.mjs` ghép (chuyển cảnh + móc câu + thẻ). Tập không bật thì chạy y như cũ. `"tap_sau": "…"` trong tap.json để ghi đè tên tập sau.
+- **MẶC ĐỊNH BẬT từ Tập 52** (theo quy trình cuốn chiếu, tập cũ không dựng lại). Tập khác muốn bật thì ghi `"dung_v2": true` trong `tap.json`; tắt thì ghi `false`. Từ đó `dung_tap.mjs` tự lập lại `dung.json` mỗi lần chạy nếu shot/ giọng/ công thức đã đổi. shot.html áp `dungPhim` sau `phuThoai`, rồi `ghep_dung.mjs` ghép (chuyển cảnh + móc câu + thẻ). Tập không bật thì chạy y như cũ. `"tap_sau": "…"` trong tap.json để ghi đè tên tập sau.
 - Tắt một shot: `"dung": false`. Mã: `thu-3d/engine/dungphim.js` (luật), `thu-3d/dungphim.mjs` (đo + kế hoạch), `thu-3d/ghep_dung.mjs` (ghép).
 - **Viết shot mới (phim-3d)**: đừng chia đều mỗi câu một cú. Để công thức lo, hoặc tự viết theo mục 1–2. Cảnh nào cố ý đứng lâu thì ghi `ly_do`.
 

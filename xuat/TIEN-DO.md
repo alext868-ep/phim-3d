@@ -3,6 +3,11 @@
 - Vòng lặp: làm xong tập N (nháp → soát → nét) → phim-review rút kinh nghiệm TỪ TẬP N (xuat/KINH-NGHIEM-TAP-NN.md: cái gì chưa tốt, cải tiến gì) → các phiên áp MỌI cải tiến vào engine/ công thức → dùng cho tập N+1 → tập N+1 xong lại rút kinh nghiệm cho N+2… Mỗi tập phải tốt hơn tập trước.
 - Cải tiến engine chỉ cần có trước khi tập kế tiếp render; không chờ, không quay lại.
 
+## DỰNG v2 — LƯỢT 2 (phim-dung-phim 03/01/2027) — mặt 10 · RENDER LẠI: `mau-dung` nháp; T52 tự áp
+Mac đã soát `mau-dung-nhap` (19:51): móc câu, thẻ, mờ chéo, phản ứng đều đúng. Cú trống ~9,6 s (s29, cận pho tượng khổng lồ) đã sửa ở tầng chung: chỉ chèn người cỡ thường, engine tự bỏ cú chèn nào trống hoặc bị chắn. Số đo mới trong `xuat/CHAN-DOAN-DUNG.md` (T52: lỗi nhịp 42 → 4, hết cú đều).
+1. **Mac — RENDER LẠI nháp `mau-dung`** (đã xếp vào `xuat/HANG-RENDER.txt`) → Releases `mau-dung-nhap.mp4` --clobber. Soát: ~9,6 s không còn khung trống; trong `kiem/mau-dung.txt` có dòng "dựng — bỏ cú" thì báo lại. Lần này **nghe cả tiếng** để kiểm môi khớp tiếng sau mờ chéo (mục d lượt 1 chưa kiểm).
+2. **Công thức dựng MẶC ĐỊNH từ T52**, không phải ghi gì vào tap.json. `node dung_tap.mjs tap-52 …` tự lập `dung.json`, rồi ghép có móc câu, thẻ tiêu đề, chuyển cảnh và thẻ "Tập sau". T52 đang dựng lại thì cứ chạy như thường. Thẻ tiêu đề là chữ trắng trên nền tối, lo luôn K6/ V12 (tiêu đề tối mất chữ). Tập cũ KHÔNG dựng lại (cuốn chiếu).
+
 ## DỰNG v2 (NHỊP DỰNG & CHUYỂN CẢNH) — ĐOẠN MẪU CHỜ MAC (phim-dung-phim 03/01/2027) — mặt 10
 Chủ dự án chê "nhịp độ đều, chán". Chẩn đoán `xuat/CHAN-DOAN-DUNG.md`: T44–50 đã 3 s/cú, nhưng **40–74% số cú dài 3–5 s**, mỗi tập có 20–47 chỗ 3 cú liền dài bằng nhau, đường cong phẳng, có cắt nhảy, cảnh mới thiếu toàn cảnh thiết lập, "Tập sau" đè mặt. Công thức `.claude/skills/phim-3d/dung-phim.md`, engine `engine/dungphim.js` + `ghep_dung.mjs`.
 1. **Mac**: `git pull && cd thu-3d && node dung_tap.mjs mau-dung --w 854 --h 480` (T46 s29–s35, thân 59 s + móc câu 5 s + thẻ; shot và giọng dùng lại của T46, không phải tạo giọng) → Releases `mau-dung-nhap.mp4` (--clobber). Để so, xem cùng đoạn trong `tap-46-nhap.mp4` (dựng cũ).

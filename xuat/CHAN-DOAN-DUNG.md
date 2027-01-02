@@ -40,3 +40,22 @@
 
 Lỗi nhịp giảm 55–80%. Cú đều giảm mạnh, cắt nhảy gần hết. T50 có đường cong 2,9 → 4,3 (lắng) → 2,5 (cao trào) → 7,5 (kết). Còn lại: CV mới ~0,4, chưa tới 0,5+ như phim thật. Lý do là tầng dựng không được đổi độ dài shot (độ dài theo giọng đọc). Muốn nữa thì bộ sinh shot của phim-3d phải viết theo `dung-phim.md` ngay từ đầu.
 Luật + công thức: `.claude/skills/phim-3d/dung-phim.md`. Đoạn mẫu: `thu-3d/shot/mau-dung` (T46 s29–s35, 59 s).
+
+## Lượt 2 (03/01/2027, sau khi Mac soát `mau-dung-nhap`)
+Mac soát bản nháp, các phần sau ĐÚNG: móc câu → thẻ tiêu đề, mờ chéo s29→s30, phản ứng của VL, cú qua vai Ngô Vũ, thẻ "Tập sau" và ghi công.
+**Lỗi**: khoảng 9,6 s có một cú trống, chỉ thấy vách. Đó là cú cận tự chèn nhắm vào "tuong", tức pho tượng khổng lồ (`co: 24`).
+Sửa ở tầng chung:
+- Chỉ chèn cú vào người cỡ thường.
+- Engine tự bỏ cú chèn nào bị trống hoặc bị vật chắn.
+- Cảnh dài được chia thành đoạn. Ví dụ T51 có cảnh hang dài 7 phút, nay trong cảnh đó có chỗ dồn, chỗ lắng.
+- Bảng kiểm tính cả chuyển cảnh và thẻ do kế hoạch dựng tạo ra.
+- Toàn cảnh không có người được giữ lâu hơn, tới 10–15 s.
+
+| Tập | Trước | Sau lượt 2 |
+|---|---|---|
+| 51 (review v20: 7,3 s/shot đo trên video, mặt 10 = 2) | 163 cú · TB 3,9 · CV 0,32 · 3–5 s 66% · đều 40 · lỗi 69 | 208 cú · TB 3,0 · CV 0,40 · đều 19 · lỗi 25 |
+| 52 (đang dựng) | 140 cú · TB 4,2 · CV 0,35 · đều 12 · lỗi 42 | 172 cú · TB 3,4 · CV 0,44 · **đều 0** · lỗi 4 |
+| 48 | đều 41 · lỗi 49 | đều 8 · lỗi 12 |
+| 50 | đều 47 · lỗi 64 | đều 18 · lỗi 23 |
+
+Lưu ý khi chấm: phim-review đếm T51 được 87 cắt trong 10'33" bằng máy dò cảnh trên video, còn số mốc máy trong shot là 163. Chênh nhau có thể vì máy dò không bắt được các cú OTS/ cận cùng tông màu. Vì vậy chấm mặt 10 phải xem cả video lẫn số đo của `dungphim.mjs`.

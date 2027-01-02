@@ -4,30 +4,30 @@
  "shots": {
   "s29": {
    "loai": "cang",
-   "nhip": "don",
    "dau_canh": true,
    "cuoi_canh": true,
+   "nhip": "don",
    "truoc": null,
    "sua_dau": true,
    "d_truoc": []
   },
   "s30": {
    "loai": "thoai",
-   "nhip": "don",
    "dau_canh": true,
    "cuoi_canh": false,
+   "nhip": "don",
    "truoc": null,
    "sua_dau": true,
    "d_truoc": [
-    1.1,
+    2.9,
     1.1
    ]
   },
   "s31": {
    "loai": "thoai",
-   "nhip": "don",
    "dau_canh": false,
    "cuoi_canh": false,
+   "nhip": "don",
    "truoc": {
     "_co": "trung",
     "kieu": "tay",
@@ -41,9 +41,9 @@
   },
   "s32": {
    "loai": "thoai-cang",
-   "nhip": "don",
    "dau_canh": false,
    "cuoi_canh": false,
+   "nhip": "don",
    "truoc": {
     "_co": "can",
     "kieu": "tay",
@@ -57,9 +57,9 @@
   },
   "s33": {
    "loai": "thoai",
-   "nhip": "don",
    "dau_canh": false,
    "cuoi_canh": false,
+   "nhip": "don",
    "truoc": {
     "_co": "toan",
     "kieu": "tay",
@@ -73,9 +73,9 @@
   },
   "s34": {
    "loai": "thoai",
-   "nhip": "don",
    "dau_canh": false,
    "cuoi_canh": true,
+   "nhip": "don",
    "truoc": {
     "_co": "toan",
     "kieu": "tay",
@@ -89,9 +89,9 @@
   },
   "s34b": {
    "loai": "canh",
-   "nhip": "thuong",
    "dau_canh": true,
    "cuoi_canh": true,
+   "nhip": "thuong",
    "truoc": null,
    "sua_dau": true,
    "d_truoc": [
@@ -101,9 +101,9 @@
   },
   "s35": {
    "loai": "thoai",
-   "nhip": "thuong",
    "dau_canh": true,
    "cuoi_canh": true,
+   "nhip": "thuong",
    "truoc": null,
    "sua_dau": true,
    "d_truoc": [

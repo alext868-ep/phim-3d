@@ -43,7 +43,9 @@ export function loaiCanh(S, LINES) {
 }
 
 // ---------- các mốc chèn (theo kiểu máy điện ảnh của mayquay.js) ----------
-const chinh = defs => Object.keys(defs || {}).filter(id => !defs[id].nen && !defs[id].an);
+// người thật cỡ thường, đứng trên mặt đất: bỏ quần chúng, pho tượng/ khổng lồ (`co` ≠ 1, `gan`), người đặt trên cao (hồn/ nguyên anh cỡ người vẫn tính) → cú cận/ OTS tự chèn không chui vào vách (lỗi mau-dung s29: cận "tuong" co 24)
+const thuong = d => !d.nen && !d.an && !d.gan && !(d.co && Math.abs(d.co - 1) > 0.35) && !(d.hd || []).some(a => (a.cao || 0) > 2.5);
+const chinh = defs => Object.keys(defs || {}).filter(id => thuong(defs[id]));
 function noiLuc(LINES, t) { return (LINES || []).find(l => l.text && t >= l.at - 0.05 && t < l.at + (l.dur || 2)); }
 function cam(defs, id) { return (defs[id]?.cam || []).some(c => /Hand/.test(c[1] || 'rightHand')); }
 export const nvCua = m => m ? (m.nv || (m.vi && m.vi.nv) || (typeof m.nhin === 'string' && m.nhin.startsWith('nv:') ? m.nhin.split(':')[1] : m.nhin && m.nhin.nv) || null) : null;
@@ -157,19 +159,25 @@ export function dungPhim(S, LINES, DAI, defs, ctx = {}) {
 // ---------- đường cong nhịp cả tập: gán mỗi CẢNH một nhịp ----------
 // mở (15% đầu) dồn = móc câu · cảnh căng nhất ở 50–92% = cao trào dồn · cảnh ngay sau cao trào + các cảnh êm nhất (1/3 dưới) = lắng · còn lại thường.
 // shots: [{S, DAI, loai}] theo thứ tự → [{nhip, dau_canh, cuoi_canh}]
+// Cảnh dài > 100 s (hội thoại 5–7 phút trong hang/ điện) được chia thành ĐOẠN ~50–70 s ở biên shot (ưu tiên chỗ đổi loại cảnh) → đường cong có cả bên trong cảnh.
 const DIEM_CANG = { danh: 3, 'thoai-cang': 2, cang: 2, 'hanh-dong': 1.5, thoai: 1, canh: 0.8, 'thiet-lap': 0.8, 'thoai-lang': 0.3, lang: 0.3 };
 export function nhipCanh(shots) {
   const dau = shots.map((s, i) => i === 0 || s.S.boicanh !== shots[i - 1].S.boicanh || s.S.gio !== shots[i - 1].S.gio);
-  const canh = []; shots.forEach((s, i) => { if (dau[i]) canh.push({ tu: i, den: i, t: 0, d: 0, diem: 0 }); const c = canh[canh.length - 1]; c.den = i; c.d += s.DAI; c.diem += (DIEM_CANG[s.loai] ?? 1) * s.DAI; });
-  const tong = canh.reduce((a, c) => a + c.d, 0); let t = 0; for (const c of canh) { c.t = t; t += c.d; c.cang = c.diem / Math.max(1, c.d); }
-  const xep = canh.filter(c => c.d >= 15).map(c => c.cang).sort((a, b) => a - b); const nguong = xep[Math.floor(xep.length / 3)] ?? 0;
-  const dinh = canh.filter(c => c.t + c.d / 2 > tong * 0.5 && c.t + c.d / 2 < tong * 0.92).sort((a, b) => b.cang - a.cang)[0];
-  canh.forEach((c, k) => { c.nhip = 'thuong';
-    if (c.t < tong * 0.15 && !shots.slice(c.tu, c.den + 1).every(s => /sepia|grayscale/.test(s.S.hk?.loc || ''))) c.nhip = 'don'; // cảnh "Tập trước" toàn sepia thì không tính
+  const canh = []; shots.forEach((s, i) => { if (dau[i]) canh.push({ tu: i, den: i, d: 0 }); const c = canh[canh.length - 1]; c.den = i; c.d += s.DAI; });
+  const doan = []; for (const c of canh) { let a = c.tu, d = 0;
+    for (let i = c.tu; i <= c.den; i++) { d += shots[i].DAI; const con = shots.slice(i + 1, c.den + 1).reduce((x, s) => x + s.DAI, 0);
+      const doiLoai = i < c.den && shots[i + 1].loai !== shots[i].loai;
+      if (i === c.den || (c.d > 100 && con >= 35 && (d >= 70 || (d >= 50 && doiLoai)))) { doan.push({ tu: a, den: i, d, diem: shots.slice(a, i + 1).reduce((x, s) => x + (DIEM_CANG[s.loai] ?? 1) * s.DAI, 0) }); a = i + 1; d = 0; } } }
+  const tong = doan.reduce((a, c) => a + c.d, 0); let t = 0; for (const c of doan) { c.t = t; t += c.d; c.cang = c.diem / Math.max(1, c.d); }
+  const xep = doan.filter(c => c.d >= 15).map(c => c.cang).sort((a, b) => a - b); const nguong = xep[Math.floor(xep.length / 3)] ?? 0;
+  const dinh = doan.filter(c => c.t + c.d / 2 > tong * 0.5 && c.t + c.d / 2 < tong * 0.92).sort((a, b) => b.cang - a.cang)[0];
+  doan.forEach((c, k) => { c.nhip = 'thuong';
+    if (c.t < tong * 0.15 && !shots.slice(c.tu, c.den + 1).every(s => /sepia|grayscale/.test(s.S.hk?.loc || ''))) c.nhip = 'don'; // "Tập trước" toàn sepia thì không tính
     else if (c === dinh) c.nhip = 'don';
-    else if (dinh && canh[k - 1] === dinh) c.nhip = 'lang';
+    else if (dinh && doan[k - 1] === dinh) c.nhip = 'lang';
     else if (c.cang <= nguong && c.d >= 15) c.nhip = 'lang'; });
-  const out = shots.map(() => ({})); for (const c of canh) for (let i = c.tu; i <= c.den; i++) out[i] = { nhip: c.nhip, dau_canh: i === c.tu, cuoi_canh: i === c.den };
+  const out = shots.map((s, i) => ({ dau_canh: dau[i], cuoi_canh: i === shots.length - 1 || dau[i + 1] }));
+  for (const c of doan) for (let i = c.tu; i <= c.den; i++) out[i].nhip = c.nhip;
   return out;
 }
 
@@ -179,7 +187,8 @@ export function kiemNhip(cuts, shots, tong) {
   const L = []; const add = (ma, c, msg) => L.push({ ma, shot: c?.shot, t: c?.t, msg });
   cuts.forEach((c, i) => {
     if (c.loai === 'danh') return; const [, mx] = CONG_THUC[c.loai] || [2.5, 6];
-    if (c.dur > (c.dong ? 12 : 8) && !c.ly_do) add('tinh-dai', c, `một góc ${c.dur.toFixed(1)} s (${c.co}${c.dong ? ', máy chạy' : ''}${c.thoai ? ', có thoại' : ''}) không lý do — ghi "ly_do" nếu cố ý`);
+    const vang = !chinh(shots[c.iS]?.S.nv).length; // không người: toàn cảnh/ cẩu máy dẫn truyện được giữ lâu hơn
+    if (c.dur > (c.dong ? (vang ? 15 : 12) : (vang ? 10 : 8)) && !c.ly_do) add('tinh-dai', c, `một góc ${c.dur.toFixed(1)} s (${c.co}${c.dong ? ', máy chạy' : ''}${c.thoai ? ', có thoại' : ''}) không lý do — ghi "ly_do" nếu cố ý`);
     else if (c.dur > mx * (c.dong ? 1.6 : 1.3)) add('vuot-loai', c, `cảnh ${c.loai} cú ${c.dur.toFixed(1)} s (chuẩn ${CONG_THUC[c.loai].join('–')} s)`);
     const p = cuts[i - 1], q = cuts[i - 2];
     if (p && q && p.loai !== 'danh' && q.loai !== 'danh' && Math.max(c.dur, p.dur, q.dur) - Math.min(c.dur, p.dur, q.dur) <= 0.6 && c.dur >= 1.5 && i + 1 < cuts.length) add('deu', c, `3 cú liền cùng độ dài (${q.dur}/${p.dur}/${c.dur} s)`);
@@ -197,7 +206,8 @@ export function kiemNhip(cuts, shots, tong) {
   const dau = cuts.filter(c => c.t < 15); const moc = dau.some(c => c.dur < 2.2 || /cang|danh/.test(c.loai)) || shots.slice(0, 3).some(s => s.LINES.some(l => /\?/.test(l.text || '')));
   if (!moc) add('moc', dau[0], '15 s đầu không có móc câu (cú nhanh/ căng/ câu hỏi)');
   const cuoi = shots[shots.length - 1]; const ts = (cuoi?.S.chu || []).find(c => /Tập sau/i.test(c.text || ''));
-  if (!ts) add('ket', cuts[cuts.length - 1], 'không có "Tập sau"'); else if (ts.kieu === 'giua') add('ket', cuts[cuts.length - 1], '"Tập sau" giữa khung, đè mặt/ phụ đề (B13) → thẻ riêng cuối tập');
+  if (shots.the_tap_sau) { } // dung_v2: thẻ "Tập sau" riêng do ghep_dung.mjs dựng
+  else if (!ts) add('ket', cuts[cuts.length - 1], 'không có "Tập sau"'); else if (ts.kieu === 'giua') add('ket', cuts[cuts.length - 1], '"Tập sau" giữa khung, đè mặt/ phụ đề (B13) → thẻ riêng cuối tập');
   // đường cong nhịp cả tập: TB s/cú theo phút phải dao động (mở nhanh → dồn → lắng → cao trào), không phẳng
   const ph = []; for (let a = 0; a + 30 < tong; a += 60) { const c = cuts.filter(x => x.t >= a && x.t < a + 60); if (c.length) ph.push(60 / c.length); }
   if (ph.length >= 3) { const lo = Math.min(...ph), hi = Math.max(...ph); if (hi / lo < 1.5) add('cong', null, `nhịp cả tập phẳng: s/cú theo phút ${ph.map(x => x.toFixed(1)).join(' ')} (cao/thấp ${(hi / lo).toFixed(2)} < 1,5)`); }

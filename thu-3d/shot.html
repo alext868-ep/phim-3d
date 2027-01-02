@@ -178,6 +178,17 @@ if (DP?.shots?.[S.ma] && Array.isArray(S.may)) S.may = dungPhim(S, LINES, DAI, d
 if (S.chong_nanh !== 'giu') { let dem = 0; for (const [id, d] of Object.entries(S.nv || {})) { const co = (d.hd || []).some(a => a.tay === 'chong-hong'); if (!co) continue; if (dem++ === 0) continue;
   const thay = ['sau', 'mot-tay-sau', 'khoanh', 'buong'][(id.length * 7 + (d.ma || '').length) % 4]; for (const a of d.hd) if (a.tay === 'chong-hong') a.tay = thay; } }
 const ctx = { nv: NV, camera: k.camera, seed: (S.ma || 'x').length, dongTac: S.dong_tac !== false }; k._ctx = ctx; ctx.defs = defs; ctx.khungTuDong = S.khung_tu_dong; ctx.ongTuDong = S.ong_tu_dong; ctx.mayTho = S.may_tho;
+// soát cú do dungPhim tự chèn: đặt máy giữa cú, chủ thể ngoài khung/ sau lưng máy/ bị vật đặc chắn → bỏ cú đó (cú trước kéo dài), in KIEM (lỗi mau-dung s29: cú trống chỉ thấy vách)
+if (DP && Array.isArray(S.may) && S.may.some(m => m._dung && m._dung !== 've')) { const bo = [];
+  S.may.forEach((m, i) => { if (!m._dung || m._dung === 've' || !NV[m.nv]) return; const tq = ((m.t ?? 0) + (S.may[i + 1]?.t ?? DAI)) / 2;
+    try { for (const [id, d] of Object.entries(defs)) { ctx.tt = tq; datTuThe(NV[id], tuThe(NV[id], d, tq, ctx)); } datMay(k.camera, S.may, tq, ctx, DAI); k.camera.updateMatrixWorld(true);
+      const q = NV[m.nv].diem(m.bo || 'dau').project(k.camera); const ngoai = !(q.z < 1 && Math.abs(q.x) < 0.92 && Math.abs(q.y) < 0.95);
+      let chan = false; if (!ngoai) { const H = NV[m.nv].diem(m.bo || 'dau'), D = k.camera.position.clone().sub(H), L = D.length(); const rc = new THREE.Raycaster(H, D.normalize(), 0.35, L - 0.05);
+        const vat = []; k.scene.traverse(o => { if (!o.isMesh || o.isSkinnedMesh || o.userData.tienCanh || NV_MESH.has(o) || !o.visible) return; const mt = [].concat(o.material)[0]; if (mt && !mt.transparent && mt.side !== THREE.BackSide && !mt.isShaderMaterial) vat.push(o); });
+        chan = rc.intersectObjects(vat, false).length > 0; }
+      if (ngoai || chan) bo.push([i, ngoai ? 'ngoài khung' : 'bị vật chắn']); } catch { } });
+  for (const [i, ly] of bo.reverse()) { console.warn(`KIEM ${S.ma}: dựng — bỏ cú tự chèn ${S.may[i]._dung} ${S.may[i].kieu} ${S.may[i].nv} t=${S.may[i].t} (${ly})`); S.may.splice(i, 1); }
+  ctx.tt = undefined; }
 // ---- quần chúng VRM: chọn ít chỗ trong khung hình (ít mà thật), nhuộm áo khác nhau, nhịp sống nhẹ ----
 {
   const chinh = Object.values(defs).map(d => { const a = (d.hd || [])[0] || {}; const v = a.vi || a.tu; if (a.ghe) return [a.ghe[0], a.ghe[2]]; return v ? [v[0], v.length > 2 && a.hd !== 'dung' ? v[2] : v[1]] : null; }).filter(Boolean);
