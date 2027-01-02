@@ -90,3 +90,21 @@ s16: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
 s16: đèn quá mạnh ở mặt → đã hạ đèn còn 33%
 s16: đèn quá mạnh ở mặt → đã hạ đèn còn 58%
 s18: vl lọt vào đồ vật → đẩy ra 0.30m
+s31: tay tp che mặt t=0.5 → engine hạ tay (sửa shot cho gọn)
+s32: người đang nói (tsd) mất đầu khỏi khung t=11.5
+s32: người đang nói (tsd) mất đầu khỏi khung t=12.0
+s32: người đang nói (tsd) mất đầu khỏi khung t=12.5
+s33: người đang nói (tp) mất đầu khỏi khung t=11.5
+s33: người đang nói (tp) mất đầu khỏi khung t=12.0
+s33: người đang nói (tp) mất đầu khỏi khung t=12.5
+s33: người đang nói (tp) mất đầu khỏi khung t=13.0
+s33: người đang nói (tp) mất đầu khỏi khung t=13.5
+s33: người đang nói (tp) mất đầu khỏi khung t=14.0
+s33: người đang nói (tp) mất đầu khỏi khung t=14.5
+s34: người đang nói (lh) mất đầu khỏi khung t=11.5
+s34: người đang nói (lh) mất đầu khỏi khung t=12.0
+s34: người đang nói (lh) mất đầu khỏi khung t=12.5
+s34: người đang nói (lh) mất đầu khỏi khung t=13.0
+s34: người đang nói (lh) mất đầu khỏi khung t=13.5
+s34: người đang nói (lh) mất đầu khỏi khung t=14.0
+s34: người đang nói (lh) mất đầu khỏi khung t=14.5

@@ -239,16 +239,17 @@ Mô tả: `truyen/tom-tat-chuong-91-100.md`.
 
 ## Chương 101–110 (lô mới — Tập 51 →)
 Mô tả: `truyen/tom-tat-chuong-101-110.md`. **Chương 103–104 có cảnh tàn sát Vương gia — dựng không máu me.**
-- [ ] do-tran — **Đỗ Trần** (Thi Âm Tông, Trúc Cơ hậu kỳ giả đan): trung niên **áo đen**, mặt vuông lạnh (dùng de-tu-thi-am biến thể già) + 2 hậu kỳ khác (nhân bản)
-- [ ] thi-khoi-long-den — thi khôi **xác khô lông đen dài, mắt xanh lè** (phá quan tài nuốt chủ) — sau khi nuốt **đổi giống hệt chủ** (dùng mẫu đệ tử)
-- [ ] thanh-nien-ao-hoa — đệ tử Thiên Đạo Môn **áo hoa**, cười cợt + ba sư huynh (hai nam một nữ, áo đen đỏ Thiên Đạo Môn)
-- [ ] khai-minh — **Khải Minh**: lão tu sĩ **tiên phong đạo cốt**, mặt nhiều nếp nhăn mà phiêu dật, **đạo bào trắng xám**, tay cầm **cổ kính**
-- [ ] vuong-dao + em gái — gia nhân gác cổng **áo vải xanh** ướt mồ hôi + tì nữ cầm bát sứ xanh
-- [ ] vuong-trac-24t — **Vương Trác** ~24: **áo kình đen**, kiếm sau lưng tua bay, tuấn tú, khoé mắt vết nhăn, vẻ tang thương (biến thể vuong-trac-21t)
-- [ ] vuong-hao-truong-thanh — **Vương Hạo**: **lưng hổ eo gấu**, đường hoàng, áo phú hộ nâu (biến thể)
-- [ ] tam-thuc / tam-tham / tu-thuc / cha-vuong-trac / tam-thuc-to — tộc nhân Vương gia (dùng mẫu dân làng/ cha-me đổi áo phú hộ, thêm râu tóc)
-- [ ] chu-quyen — **Chu Quyền** (Nguyên Thiên phái): thanh niên **áo trắng** · [ ] lao-gia-dan-vo-phong — lão ~70 Vô Phong Cốc **giả đan**, mắt tinh, + 17 đệ tử áo đỏ thẫm (nhân bản) · [ ] nu-de-tu-hop-hoan — nữ dẫn đầu Hợp Hoan Tông (áo hồng) · [ ] dao-nhan-phieu-mieu-truc-co — thanh niên áo trắng Phiêu Miểu Tông
-- [ ] lieu-mi-truc-co — **Liễu Mi** Trúc Cơ + **phất trần sợi như tóc trắng, cán như ngọc đen** (biến thể lieu-mi) · [ ] lieu-phong-30t — Liễu Phong ~30 · [ ] ma-su-huynh — lão **Mã sư huynh** Huyền Đạo Tông (Trúc Cơ trung kỳ, mặt âm)
+- [x] do-tran — **Đỗ Trần** (Thi Âm Tông, Trúc Cơ hậu kỳ giả đan): trung niên **áo đen**, mặt vuông lạnh (dùng de-tu-thi-am biến thể già) + 2 hậu kỳ khác (nhân bản)
+- [x] thi-khoi-long-den — thi khôi **xác khô lông đen dài, mắt xanh lè** (phá quan tài nuốt chủ) — sau khi nuốt **đổi giống hệt chủ** (dùng mẫu đệ tử)
+- [x] thanh-nien-ao-hoa — đệ tử Thiên Đạo Môn **áo hoa**, cười cợt + ba sư huynh (hai nam một nữ, áo đen đỏ Thiên Đạo Môn)
+- [x] khai-minh — **Khải Minh**: lão tu sĩ **tiên phong đạo cốt**, mặt nhiều nếp nhăn mà phiêu dật, **đạo bào trắng xám**, tay cầm **cổ kính**
+- [x] vuong-dao + em gái — gia nhân gác cổng **áo vải xanh** ướt mồ hôi + tì nữ cầm bát sứ xanh
+- [x] vuong-trac-24t — **Vương Trác** ~24: **áo kình đen**, kiếm sau lưng tua bay, tuấn tú, khoé mắt vết nhăn, vẻ tang thương (biến thể vuong-trac-21t)
+- [x] vuong-hao-truong-thanh — **Vương Hạo**: **lưng hổ eo gấu**, đường hoàng, áo phú hộ nâu (biến thể)
+- [x] tam-thuc / tam-tham / tu-thuc / cha-vuong-trac / tam-thuc-to — tộc nhân Vương gia (dùng mẫu dân làng/ cha-me đổi áo phú hộ, thêm râu tóc)
+- [x] chu-quyen — **Chu Quyền** (Nguyên Thiên phái): thanh niên **áo trắng** · [x] lao-gia-dan-vo-phong — lão ~70 Vô Phong Cốc **giả đan**, mắt tinh, + 17 đệ tử áo đỏ thẫm (nhân bản) · [x] nu-de-tu-hop-hoan — nữ dẫn đầu Hợp Hoan Tông (áo hồng) · [x] dao-nhan-phieu-mieu-truc-co — thanh niên áo trắng Phiêu Miểu Tông
+- [x] lieu-mi-truc-co — **Liễu Mi** Trúc Cơ + **phất trần sợi như tóc trắng, cán như ngọc đen** (biến thể lieu-mi) · [x] lieu-phong-30t — Liễu Phong ~30 · [x] ma-su-huynh — lão **Mã sư huynh** Huyền Đạo Tông (Trúc Cơ trung kỳ, mặt âm)
+- (Mac 02/01/2027) Tên tệp: do-tran · thi-khoi-long-den · thanh-nien-ao-hoa · su-huynh-thien-dao · su-ty-thien-dao · khai-minh · vuong-dao · vuong-dao-muoi · vuong-trac-24t · vuong-hao-truong-thanh · cha-vuong-trac · tam-tham · tu-thuc · tam-thuc-to (tam-thuc dùng mẫu có sẵn) · chu-quyen · lao-gia-dan-vo-phong · de-tu-vo-phong · nu-de-tu-hop-hoan · dao-nhan-phieu-mieu-truc-co · lieu-mi-truc-co · lieu-phong-30t · ma-su-huynh. Còn thiếu: đạo cụ **phất trần** (phim-3d dựng bằng code).
 - Phim-3d lo: **hàn hoả** lam lạnh trong vỏ kiếm, hang 16 cột + cầu lửa, **cửa tròn truyền tống**, **Quyết Minh cốc** (sương, rừng, suối, vách bắc), **khói hồng** từ ngọc giản hồn, quan tài vỡ + thi khôi nuốt chủ (**không máu**: khí trắng rút khỏi người), thước ngọc xanh + linh chi đen + **độc phong đỏ**, **cổ kính** lớn thành cửa, **đại trạch Vương gia** + màn tím bao trạch + **hồn kỳ đen** có mặt người, cực cảnh (băng lam lan mấy chục trượng, tia sét bị đóng băng), **hạt gạo xanh** nổ vòng băng 300/1000 trượng, **Thiên Lôi Phong Hoả Tán**, cột sáng trận Huyền Đạo Tông.
 
 ## Ghi chú từ phim-3d (01/01/2027)
