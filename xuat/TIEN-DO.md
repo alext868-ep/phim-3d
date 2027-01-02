@@ -55,6 +55,9 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 31 (phim-my-thuat 02/01/2027)
+- Nhép miệng theo âm tiết tiếng Việt bật thật: `giong.py` tự sinh `vis`. Tập 42 đã có `vis`. Tập 39–41 (Mac đang giữ) chưa — muốn có thì `python de-xuat/viseme_vi.py tap-NN --ghi` trước khi render (giong.json đổi → render lại cả tập).
+
 ## Engine lượt 30 (phim-my-thuat 02/01/2027) — sau khi xem tập 9 bản engine mới
 - Cận thoại đứng yên nhiều giây như ảnh tĩnh → "máy thở" (đẩy cực chậm + rung tay rất nhẹ) cho mốc tay đứng yên > 3,5 s. Bụi trong nhà ban đêm giảm mật độ. Mac: tập đang mở dùng luôn; báo nếu cảnh nào máy trôi gây khó chịu (tắt `may_tho: false`).
 

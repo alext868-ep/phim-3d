@@ -91,6 +91,9 @@ def main(tap):
         print(ma, 'dai', round(dai, 2), 'thoai', len(lines))
     json.dump(out, open(gp, 'w', encoding='utf8'), ensure_ascii=False)
     print('tong', round(sum(v['dai'] for v in out.values()), 1), 's')
+    try:  # nhép miệng theo âm tiết tiếng Việt → thêm 'vis' cho từng câu (engine tự dùng; phim-my-thuat lượt 31)
+        import importlib.util as _iu; _sp = _iu.spec_from_file_location('viseme_vi', os.path.join(HERE, 'de-xuat', 'viseme_vi.py')); _vm = _iu.module_from_spec(_sp); _sp.loader.exec_module(_vm); _vm.main(tap, True)
+    except Exception as e: print('viseme bỏ qua:', e)
 
 
 if __name__ == '__main__':

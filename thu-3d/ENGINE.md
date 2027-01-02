@@ -69,7 +69,7 @@ Ngưỡng bloom mọi preset 1,3 (da/ áo trắng dưới đèn không loé; ch�
 **Chống ngược nắng**: mặt trời trên màn hình nằm sát sau đầu chủ thể → tự hạ tia sáng, bloom, phơi sáng (không cần chỉnh tay `tia_sang: 0` từng cảnh nữa). Tắt: `"nguoc_nang": false`.
 Vệt loé ngang kiểu ống anamorphic (điểm rất sáng: đèn lồng, phép, mặt trời → vệt xanh ngang mảnh): mặc định ở `dem-trang` 0,35, `le-hoi` 0,45, `tran-dau` 0,4, `hang` 0,25, `trong-nha` 0,2; chỉnh `"dienanh": {"vet": 0.5, "vet_nguong": 1.5}`, tắt `"vet": 0`.
 Che khuất môi trường **N8AO** (CC0, gói `n8ao` — Mac chạy `npm i` trong `thu-3d/` một lần): mặc định 2.5, `hang` 4.5, `trong-nha` 4, đêm/ lễ hội 3; đổi/ tắt: `"dienanh": {"ao": 0}`. Thiếu gói thì tự bỏ (in `KIEM`).
-Nhép miệng theo âm tiết tiếng Việt: khi `giong.json` có `vis` (chạy `python de-xuat/viseme_vi.py tap-NN --ghi` sau `giong.py`) engine tự dùng, không thì nhép sin như cũ.
+Nhép miệng theo âm tiết tiếng Việt (lượt 31: `giong.py` tự gọi `de-xuat/viseme_vi.py` → mọi tập tạo giọng từ nay có `vis`; tập cũ chạy tay `python de-xuat/viseme_vi.py tap-NN --ghi`): miệng mở theo nguyên âm a/i/u/e/o, khép môi ở phụ âm môi; không có `vis` thì nhép sin như cũ.
 Đèn hiệu ứng tự thêm nên đánh dấu `userData.khongTinh = 1` để bộ chống cháy mặt không hạ đèn cảnh.
 
 ### Máy quay điện ảnh — `engine/mayquay.js` (mốc `may` có `kieu`)
