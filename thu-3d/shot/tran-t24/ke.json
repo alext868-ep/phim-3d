@@ -430,7 +430,7 @@
    "loai": "tia-lua",
    "vi": [
     1.5,
-    1.698,
+    1.822,
     0.0
    ],
    "mau": "luc",
@@ -442,7 +442,7 @@
    "loai": "tia-lua",
    "vi": [
     1.5,
-    1.793,
+    1.716,
     0.0
    ],
    "mau": "luc",
@@ -454,7 +454,7 @@
    "loai": "tia-lua",
    "vi": [
     1.5,
-    1.656,
+    1.759,
     0.0
    ],
    "mau": "luc",
@@ -466,7 +466,7 @@
    "loai": "tia-lua",
    "vi": [
     1.5,
-    1.803,
+    1.687,
     0.0
    ],
    "mau": "luc",
@@ -499,35 +499,42 @@
    "kieu": "can",
    "nv": "lp",
    "doi": "tl",
-   "goc": -70,
+   "goc": 70,
    "ong": 70,
    "tay": 0.8,
    "ben": 1,
    "t": 0.612
   },
   {
-   "kieu": "trung",
+   "kieu": "goc-thap",
    "nv": "tl",
    "ben": 1,
    "tay": 0.15,
-   "goc": -70,
    "t": 1.13
   },
   {
-   "kieu": "goc-thap",
+   "kieu": "trung",
    "nv": "tl",
-   "ong": 24,
-   "tay": 0.8,
+   "doi": "lp",
+   "goc": -75,
+   "tay": 0.7,
    "ben": 1,
    "t": 2.911
   },
   {
-   "kieu": "dac-ta",
+   "kieu": "toan-canh",
    "nv": "tl",
+   "tam": [
+    0.0,
+    1.4,
+    0.0
+   ],
+   "goc": 220.0,
+   "xa": 9,
+   "cao": 2.4,
+   "tay": 0.2,
    "ben": 1,
-   "tay": 0.3,
-   "goc": 70,
-   "t": 4.451
+   "t": 4.346
   }
  ],
  "_cat_that": [
@@ -541,15 +548,15 @@
   ],
   [
    1.2,
-   "trung"
-  ],
-  [
-   3.03,
    "goc-thap"
   ],
   [
-   4.7,
-   "dac-ta"
+   3.03,
+   "trung"
+  ],
+  [
+   4.6,
+   "toan-canh"
   ]
  ],
  "thoai": [

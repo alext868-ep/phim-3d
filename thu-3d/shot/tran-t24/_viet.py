@@ -1,3 +1,4 @@
+# (03/01/2027: thoại theo kịch bản BẢN CŨ của tác giả — kich-ban/tap-24.md sau khi viết lại tập 22–31)
 # KHỐI ĐÁNH TẬP 24 VIẾT LẠI BẰNG CÔNG THỨC (phim-canh-danh lượt 7) — Triệu Long (Liên hoa kiếm khí) vs Liễu Phong (Thuỷ mạc phản xạ), chương 48.
 # Thay cho s26–s43 của shot/tap-24 (bản cũ: 18 shot ~88 s, mỗi shot một góc tĩnh, quay chậm tràn lan). Giữ ĐỦ thoại + thứ tự biến cố nguyên tác:
 #   Triệu Long tụ liên hoa kiếm khí → chưởng môn/ Mã trưởng lão/ Đạo Hư/ Vương Trác bình luận → 'cẩn thận!' → mưa kiếm khí → 'Thuỷ mạc!' (lùi, màn nước)
@@ -26,22 +27,23 @@ NHIP = [
     dict(loai='tu-luc', ai='a', quyet='kiem-quyet', dai=4.0, hu=[SEN(tu=0.6)],
          thoai=[dict(vai='gia', nv='cm', text='Liên hoa kiếm ý của Triệu Long — đã có uy lực trung phẩm. Không tệ.')]),
     dict(loai='dao-dau', dai=4.0, hu=[SEN(tu=-5)],
-         thoai=[dict(vai='bc', nv='ma', text='Ha ha! Chưởng môn sư huynh — Triệu Long là đệ tử đắc ý nhất của ta! Thiên tư vốn không tệ, quý hơn là khổ luyện. Môn liên hoa kiếm khí này, nó luyện tới kiếm ý rồi!')]),
+         thoai=[dict(vai='bc', nv='ma', text='Ha ha! Chưởng môn sư huynh — Triệu Long là đệ tử đắc ý nhất của ta! Thiên tư vốn không tệ, quý hơn là khổ luyện. Môn liên hoa kiếm khí này nó tự chọn ở Tàng Kinh Các — luyện năm năm, cuối cùng tới cảnh giới trung phẩm!')]),
     dict(loai='dao-dau', dai=4.0, hu=[SEN(tu=-5)],
-         thoai=[dict(vai='gia', nv='dh', text='Liên hoa kiếm khí vốn nổi tiếng về công kích — các ngươi xem cho kỹ, học hỏi nhiều vào.'),
-                dict(vai='vt', nv='vt', text='Liên hoa kiếm khí? Hừ — tiểu gia cũng biết. Đợi ta luyện năm năm — nhất định hơn hắn.')]),
+         thoai=[dict(vai='gia', nv='dh', text='Liên hoa kiếm khí vốn nổi tiếng về công kích — các ngươi xem cho kỹ, học hỏi nhiều vào. Cơ hội thế này hiếm lắm!'),
+                dict(vai='vt', nv='vt', nghi=True, text='Liên hoa kiếm khí? Hừ — tiểu gia cũng biết. Đợi ta luyện năm năm — nhất định hơn hắn.'),
+                dict(vai='kd3', nv='th2', nghi=True, text='Triệu sư huynh ngày thường chẳng nói mấy câu… không ngờ liên hoa kiếm khí đã luyện tới mức này.')]),  # S24-29a
     dict(loai='ban', ai='a', so_don=4, dap='do', dai=3.4, khong_kiem_khi=True, hu=[SEN(tu=-5, ban=[0.4, 3.4], dich='lp')],
          thoai=[dict(vai='kd3', nv='tl', text='Liễu sư đệ — liên hoa kiếm khí của ta uy lực rất lớn, cẩn thận!')]),
     dict(loai='phong', ai='b', quyet='ket-an', lui=1.2, dai=3.2, hu=[TM(tu=0.2), SEN(tu=-5, ban=[0, 3.2], dich=[2.0, 1.6, 0.0])],
          thoai=[dict(vai='tsh', nv='lp', text='Thuỷ mạc!')]),
     dict(loai='ban', ai='a', so_don=5, dap='hut', dai=4.0, khong_kiem_khi=True, hu=[TM(tu=-5, hut=[0, 20]), SEN(tu=-5, ban=[0, 20], dich=[2.0, 1.6, 0.0])],
-         thoai=[dict(vai='bc', nv='ad', text='Liên hoa kiếm khí của Hằng Nhạc rất khó luyện — nhất là Triệu Long này, đã tới cảnh giới kiếm ý, công kích tuyệt hảo. Sau này các ngươi gặp phải — đừng khinh thường.')]),
+         thoai=[dict(vai='bc', nv='ad', text='Liên hoa kiếm khí của Hằng Nhạc rất khó luyện — vậy mà Triệu Long luyện tới cảnh giới này, uy lực rất mạnh. Sau này các ngươi gặp phải — nhớ kỹ: không địch nổi thì lui ngay. Còn muốn thắng — trừ phi các ngươi có thuỷ linh căn như Liễu Phong; khi ấy thuộc tính thuỷ trong trời đất tuỳ các ngươi điều động.')]),
     dict(loai='tu-luc', ai='b', quyet='kiem-chi', dai=3.2, hu=[TM(tu=-5)],
          thoai=[dict(vai='tsh', nv='lp', text='Triệu sư huynh — có đi có lại mới toại lòng nhau. Liên hoa kiếm khí này — huynh đỡ thử xem!')]),
     dict(loai='phong', ai='a', quyet='chuong', dai=3.6, hu=[TM(tu=-5, phan=[0.3, 3.6])] + BUA + [dict(loai='suong-den', nv='tl', tu=1.0, an=99)]),
     dict(loai='khung', ai='b', dai=3.6, den=[-6.0, 0.3], san=0, hu=[TM(tu=-5, phan=[0, 0.9]), dict(loai='suong-den', nv='tl', tu=-5, an=99)]),
     dict(loai='du-am', ai='b', dai=4.0, khong_cat_noi=True,
-         thoai=[dict(vai='dan', text='Trên người mấy lỗ xuyên thủng — may không trúng chỗ hiểm, không nguy tới tính mạng.')]),
+         thoai=[dict(vai='dan', text='Trên người một lỗ nhỏ xuyên qua — may không trúng chỗ hiểm, không nguy tới tính mạng.')]),
 ]
 S = tran_kich_ban('k', a=dict(id='tl', ma=TL, vi=[-1.6, 0.0], mau='luc'), b=dict(id='lp', ma=LP, vi=[1.6, 0.0], mau='lam'), nhip=NHIP, nen=NEN, cao=0.6, xem=XEM, seed=48, ben=1)
 

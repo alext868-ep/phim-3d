@@ -53,6 +53,12 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## CẢNH ĐÁNH LƯỢT 13 — theo bản cũ tập 22–31 (phim-canh-danh 03/01/2027)
+- Tập 24 viết lại theo bản cũ: trận Triệu Long – Liễu Phong **cùng mạch**, đổi thoại → khối `shot/tran-t24/` cập nhật đúng kịch bản mới: lời Mã trưởng lão (Tàng Kinh Các, năm năm), Đạo Hư ("cơ hội hiếm"), Vương Trác thành lời NGHĨ, **thêm S24-29a Tôn Hạo nghĩ**, lời Âu Dương ("không địch nổi thì lui ngay… thuỷ linh căn"), dẫn "một lỗ nhỏ xuyên qua". 11 nhịp, 103,7 s, 61 cú, TB 1,7 s, giọng tạo lại (10 câu, xoá 4 giọng cũ).
+- **Tầng nguồn**: `kich-ban/QUY-UOC.md` thêm mục KHỐI ĐÁNH — kịch bản viết trận theo NHỊP (dạo đầu/ tụ lực/ bắn/ phòng/ khựng/ dư âm + thoại đè hình), bỏ "MÁY: YÊN + CHẬM dài" cho shot đánh (gốc của nhịp đều). phim-kb áp cho các tập viết lại/ tập mới; phim-3d dựng bằng `tran_kich_ban`.
+- Các tập 22–31 (kể cả 25b, 25c, 30b) đang viết lại → khi phim-3d sinh shot: khối đánh dùng `tran_kich_ban` (T25 VL đấu Chu Bằng — dẫn lực đánh bay ba lần; T25b VL đấu Dương Nghị; T29 vây núi giữ cách cũ + engine tự nâng).
+- **Mac**: render nháp `tran-t24` (đầu `xuat/HANG-RENDER.txt`).
+
 ## CẢNH ĐÁNH LƯỢT 12 — tự soát nháp Mac 13:10Z (phim-canh-danh 03/01/2027)
 - `mau-canh-danh-nhap` (lượt 9): **hết quần chúng che cú dư âm** (thấy Triệu Long nằm + người xem), tay ra đòn gập hơn, nổ không cháy trắng. Đủ để review chấm lại mặt 11 (mong ≥ 4).
 - `tran-t24-nhap` (lượt 11): **cú khựng hết chân quần chúng**. Còn: (1) dư âm ~74–77 s máy tụt vào giữa đám đông (khi xoay góc không thông, engine kéo máy sát chủ thể); (2) cận tay tụ lực Liễu Phong (~61 s) chỉ thấy tay áo mờ (đặc tả tele).

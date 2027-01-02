@@ -393,7 +393,7 @@
    "kieu": "can",
    "nv": "lp",
    "ong": 80,
-   "goc": -30,
+   "goc": 30,
    "tay": 0.15,
    "ben": 1,
    "t": 1.35
@@ -401,7 +401,7 @@
   {
    "kieu": "toan-than",
    "nv": "lp",
-   "goc": 60,
+   "goc": -60,
    "ong": 30,
    "tay": 0.3,
    "ben": 1,

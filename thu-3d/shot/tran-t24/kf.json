@@ -411,7 +411,7 @@
    "kieu": "can",
    "nv": "lp",
    "doi": "tl",
-   "goc": 40,
+   "goc": -40,
    "ong": 80,
    "tay": 0.2,
    "ben": 1,
@@ -423,16 +423,15 @@
    "ben": 1,
    "tay": 0.15,
    "goc": 70,
-   "t": 1.35
+   "t": 1.05
   },
   {
-   "kieu": "toan-than",
+   "kieu": "goc-thap",
    "nv": "lp",
-   "goc": -70,
-   "ong": 30,
+   "ong": 26,
    "tay": 0.3,
    "ben": 1,
-   "t": 2.2
+   "t": 2.394
   }
  ],
  "_cat_that": [
@@ -441,12 +440,12 @@
    "can"
   ],
   [
-   1.35,
+   1.05,
    "trung"
   ],
   [
-   2.2,
-   "toan-than"
+   2.394,
+   "goc-thap"
   ]
  ],
  "thoai": [

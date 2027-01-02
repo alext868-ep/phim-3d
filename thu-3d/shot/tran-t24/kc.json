@@ -1,6 +1,6 @@
 {
  "ma": "kc",
- "dai": 12.93,
+ "dai": 16.71,
  "boicanh": "thuong-tung",
  "gio": "sang",
  "bc": {},
@@ -326,7 +326,7 @@
    "manh": 0.7,
    "xung": 64,
    "tu": 0.2,
-   "den": 13.93
+   "den": 17.71
   },
   {
    "loai": "hao-quang",
@@ -335,7 +335,7 @@
    "manh": 0.7,
    "xung": 70,
    "tu": 0.2,
-   "den": 13.93
+   "den": 17.71
   },
   {
    "loai": "sen-kiem",
@@ -391,21 +391,30 @@
    "t": 3.2
   },
   {
-   "kieu": "dac-ta",
-   "nv": "tl",
-   "doi": "lp",
-   "tay": 0.15,
-   "ben": 1,
-   "t": 5.82
-  },
-  {
    "kieu": "toan-than",
    "nv": "tl",
    "goc": -60,
    "ong": 30,
    "tay": 0.3,
    "ben": 1,
-   "t": 7.355
+   "t": 5.065
+  },
+  {
+   "kieu": "dac-ta",
+   "nv": "tl",
+   "doi": "lp",
+   "tay": 0.15,
+   "ben": 1,
+   "t": 7.52
+  },
+  {
+   "kieu": "trung",
+   "nv": "vl",
+   "goc": -35,
+   "ong": 55,
+   "tay": 0.15,
+   "ben": 1,
+   "t": 9.547
   },
   {
    "kieu": "can",
@@ -413,7 +422,7 @@
    "doi": "tl",
    "ong": 95,
    "ben": 1,
-   "t": 9.375
+   "t": 12.115
   },
   {
    "kieu": "goc-thap",
@@ -421,7 +430,7 @@
    "ong": 26,
    "tay": 0.3,
    "ben": 1,
-   "t": 10.943
+   "t": 14.165
   }
  ],
  "_cat_that": [
@@ -438,19 +447,23 @@
    "toan-canh"
   ],
   [
-   5.82,
-   "dac-ta"
-  ],
-  [
-   7.355,
+   5.065,
    "toan-than"
   ],
   [
-   9.375,
+   7.52,
+   "dac-ta"
+  ],
+  [
+   9.547,
+   "trung"
+  ],
+  [
+   12.115,
    "can"
   ],
   [
-   10.943,
+   14.165,
    "goc-thap"
   ]
  ],
@@ -458,7 +471,7 @@
   {
    "vai": "bc",
    "at": 0.4,
-   "text": "Ha ha! Chưởng môn sư huynh — Triệu Long là đệ tử đắc ý nhất của ta! Thiên tư vốn không tệ, quý hơn là khổ luyện. Môn liên hoa kiếm khí này, nó luyện tới kiếm ý rồi!",
+   "text": "Ha ha! Chưởng môn sư huynh — Triệu Long là đệ tử đắc ý nhất của ta! Thiên tư vốn không tệ, quý hơn là khổ luyện. Môn liên hoa kiếm khí này nó tự chọn ở Tàng Kinh Các — luyện năm năm, cuối cùng tới cảnh giới trung phẩm!",
    "nv": "ma"
   }
  ],
@@ -468,7 +481,7 @@
     "tim",
     0.2,
     0.5,
-    12.93
+    16.71
    ]
   ],
   "nhac": "tran-dao",

@@ -1,6 +1,6 @@
 {
  "ma": "kk",
- "dai": 7.26,
+ "dai": 7.4,
  "boicanh": "thuong-tung",
  "gio": "sang",
  "bc": {},
@@ -118,7 +118,7 @@
    ],
    "quyet": [
     [
-     3.49,
+     3.56,
      "thu-cong",
      {
       "mau": "lam",
@@ -317,21 +317,31 @@
  ],
  "may": [
   {
-   "kieu": "toan-than",
+   "kieu": "trung",
    "nv": "tl",
    "ben": 1,
    "tay": 0.5,
-   "goc": -60,
+   "goc": 70,
    "t": 0.0
   },
   {
    "kieu": "can",
-   "nv": "lp",
-   "doi": "tl",
-   "ong": 85,
-   "tay": 0.15,
+   "nv": "tl",
+   "doi": "lp",
+   "goc": -50,
+   "ong": 80,
+   "tay": 0.2,
    "ben": 1,
-   "t": 3.49
+   "t": 1.59
+  },
+  {
+   "kieu": "toan-than",
+   "nv": "lp",
+   "ben": 1,
+   "tay": 0.15,
+   "doi": "tl",
+   "goc": 60,
+   "t": 3.56
   },
   {
    "kieu": "trung",
@@ -340,20 +350,24 @@
    "ong": 55,
    "tay": 0.15,
    "ben": 1,
-   "t": 5.218
+   "t": 5.19
   }
  ],
  "_cat_that": [
   [
    0,
-   "toan-than"
+   "trung"
   ],
   [
-   3.49,
+   1.59,
    "can"
   ],
   [
-   5.218,
+   3.56,
+   "toan-than"
+  ],
+  [
+   5.19,
    "trung"
   ]
  ],
@@ -361,16 +375,16 @@
   {
    "vai": "dan",
    "at": 0.4,
-   "text": "Trên người mấy lỗ xuyên thủng — may không trúng chỗ hiểm, không nguy tới tính mạng."
+   "text": "Trên người một lỗ nhỏ xuyên qua — may không trúng chỗ hiểm, không nguy tới tính mạng."
   }
  ],
  "am": {
   "sfx": [
    [
     "tho-doc",
-    3.49,
+    3.56,
     0.4,
-    3.77
+    3.84
    ]
   ],
   "nhac": "tran-du",
