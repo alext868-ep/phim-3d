@@ -473,3 +473,12 @@ export function suTuDa(parent, pos, o = {}) {
   else mesh(new THREE.SphereGeometry(0.16, 12, 10), toi, g, [sx * 0.24, 0.98, 0.45], { outline: 0.006 }); // tú cầu
   return g;
 }
+
+// vách khung gỗ tường vôi (nội thất phòng tông môn/ khách điếm): cột + xà gỗ thẫm chia ô vôi ngà, chân ván gỗ cao ~0,8 m. dai = chiều dài vách (m), cao = chiều cao vách
+const _texVach = () => giaM('vachGo', () => canvasTex(512, 280, (g, w, h) => { const r = rnd(17);
+  g.fillStyle = '#cdbf9f'; g.fillRect(0, 0, w, h); for (let i = 0; i < 1400; i++) { g.fillStyle = `rgba(${r() < 0.55 ? '150,130,98' : '236,226,200'},${0.06 + r() * 0.12})`; g.fillRect(r() * w, r() * h, 3 + r() * 18, 2 + r() * 7); } const gr = g.createLinearGradient(0, 0, 0, h * 0.71); gr.addColorStop(0, 'rgba(90,70,45,0.18)'); gr.addColorStop(1, 'rgba(90,70,45,0.02)'); g.fillStyle = gr; g.fillRect(0, 0, w, h * 0.71);
+  const go = '#4a2a18', go2 = '#6a3e24', yV = h * 0.71; g.fillStyle = go2; g.fillRect(0, yV, w, h - yV); for (let x = 0; x < w; x += 64) { g.fillStyle = 'rgba(0,0,0,0.25)'; g.fillRect(x, yV, 3, h - yV); g.strokeStyle = 'rgba(30,15,8,0.45)'; g.lineWidth = 2; g.strokeRect(x + 10, yV + 12, 44, h - yV - 24); }
+  g.fillStyle = go; g.fillRect(0, yV - 8, w, 12); g.fillRect(0, 0, w, 14); g.fillRect(0, h * 0.36, w, 8); g.fillRect(0, 0, 16, h); g.fillRect(w / 2 - 8, 0, 16, h); })); // mỗi ô lặp = 2,5 m
+export function matVach(dai = 5, cao = 2.8) { const t = _texVach().clone(); t.needsUpdate = true; t.wrapS = THREE.RepeatWrapping; t.repeat.set(Math.max(1, dai / 2.5), 1); return toon(0xffffff, t); }
+// cột gỗ góc phòng/ giữa vách (khối thật có bóng, khớp kẻ dọc của vách)
+export function cotPhong(parent, pos, cao = 2.8) { return box(parent, 0.16, cao, 0.16, giaM('cotPhong', () => toon(0x4a2a18)), [pos[0], cao / 2, pos[2]], { outline: 0.006 }); }
