@@ -132,3 +132,35 @@ Kiểm TỪNG giọng tiếng Việt (MODEL_CARD, trích nguyên văn):
   > GeneralUser GS inherits the usage rights of the samples contained within, all of which allow full use in music production, including the ability to make profit from musical recordings created with GeneralUser GS.
 - Chương trình phối: **FluidSynth 2.6.4** (LGPL-2.1). Chỉ chạy công cụ, không phân phối lại; âm thanh tạo ra không bị ràng buộc.
 - Ghi công (không bắt buộc, nên có): `Nhạc: tự sáng tác · phối bằng GeneralUser GS (S. Christian Collins) + FluidSynth`.
+
+## Tiếng thu thật CC0/ phạm vi công cộng (phim-am-thanh 03/01/2027) — `thu-3d/am/kho_nguon.json`, tải bằng `am/tai_am.py`, KHÔNG commit tệp
+Đã đọc từng trang nguồn (OpenGameArt ghi "License(s): CC0"; Wikimedia Commons ghi "Public domain" — PD-author, từ pdsounds.org). CC0/ PD: không bắt buộc ghi công; vẫn ghi để minh bạch. Loại: mọi tệp CC-BY/ OGA-BY (chỉ lấy giấy phép CC0 khi trang cho chọn nhiều giấy phép), Pixabay/ Mixkit/ Sonniss/ BBC, bản âm tổng hợp (sfxr).
+
+| Gói | Tác giả | Giấy phép | Trang |
+|---|---|---|---|
+| Different steps on wood, stone, leaves, gravel and mud | TinyWorlds | CC0 | https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud |
+| 100 CC0 SFX #2 | rubberduck | CC0 | https://opengameart.org/content/100-cc0-sfx-2 |
+| 50 RPG sound effects (Kenney) | Kenney | CC0 | https://opengameart.org/content/50-rpg-sound-effects |
+| Walking on snow sound | IgnasD | CC0 | https://opengameart.org/content/walking-on-snow-sound |
+| Footsteps Leather, Cloth, Armor (chọn giấy phép CC0) | HaelDB | CC0 | https://opengameart.org/content/footsteps-leather-cloth-armor |
+| 202 More Sound Effects | OwlishMedia | CC0 | https://opengameart.org/content/202-more-sound-effects |
+| RPG Sound Pack | artisticdude | CC0 | https://opengameart.org/content/rpg-sound-pack |
+| Fantasy Sound Effects (Tinysized SFX) | Vehicle (Jan Schupke) | CC0 | https://opengameart.org/content/fantasy-sound-effects-tinysized-sfx |
+| Fantasy Weapons and Apparel SFX Library | Vehicle (Jan Schupke) | CC0 | https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library |
+| 20 Sword Sound Effects — Clashes | StarNinjas | CC0 | https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes |
+| 20 Sword Sound Effects — Attacks | StarNinjas | CC0 | https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes |
+| Swishes Sound Pack | artisticdude | CC0 | https://opengameart.org/content/swishes-sound-pack |
+| 75 CC0 breaking / falling / hit sfx | rubberduck | CC0 | https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx |
+| 25 CC0 bang / firework SFX | rubberduck | CC0 | https://opengameart.org/content/25-cc0-bang-firework-sfx |
+| 100 CC0 SFX | rubberduck | CC0 | https://opengameart.org/content/100-cc0-sfx |
+| Book Flip Sounds | Voltiment555 | CC0 | https://opengameart.org/content/book-flip-sounds |
+| CC0 Nature, Rain & Water Ambiences (AustralWaves) | yorgen (AustralWaves) | CC0 | https://opengameart.org/content/cc0-nature-rain-water-ambiences-11-long-field-recordings-%C2%B7-52-min |
+| Rain (loopable) | Ylmir | CC0 | https://opengameart.org/content/rain-loopable |
+| Fire Crackling | AntumDeluge | CC0 | https://opengameart.org/content/fire-crackling |
+| Ambient Bird Sounds | isaiah658 | CC0 | https://opengameart.org/content/ambient-bird-sounds |
+| AMB Morning Sounds (Perfect Loop) | Kresiek The Furry | CC0 | https://opengameart.org/content/amb-morning-sounds-perfect-loop |
+| Crickets Ambient Noise — loopable | Wolfgang_ | CC0 | https://opengameart.org/content/crickets-ambient-noise-loopable |
+| Shallow small river with stony riverbed | stephan (pdsounds.org) | PD | https://commons.wikimedia.org/wiki/File:Shallow_small_river_with_stony_riverbed.ogg |
+| Birdsong mild sunny day | stephan (pdsounds.org) | PD | https://commons.wikimedia.org/wiki/File:Birdsong_mild_sunny_day.ogg |
+| Pouring water in mug in sink | earthcalling (pdsounds.org) | PD | https://commons.wikimedia.org/wiki/File:Pouring_water_in_mug_in_sink.ogg |
+| Squeaky door | leonmire (pdsounds.org) | PD | https://commons.wikimedia.org/wiki/File:Squeaky_door.ogg |

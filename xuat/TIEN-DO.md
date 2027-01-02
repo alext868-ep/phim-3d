@@ -21,6 +21,9 @@
 - **phim-3d (K13)**: trước khi giao Mac tập mới, chạy `node thu-3d/dungphim.mjs tap-NN`; còn `dan-dai` thì viết lại minh hoạ: mỗi ≤ 20 s đổi kiểu (tranh cuộn/ bản đồ, cảnh thật sáng, chữ số liệu, cận VL nghe/ nghĩ). Luật: `.claude/skills/phim-3d/dung-phim.md` §3b.
 - Dựng tự thêm mờ chéo 0,7 s giữa các shot minh hoạ lời dẫn. Tập nào dựng từ nay tự nhận, không cần render lại tập cũ.
 
+## TIẾNG ĐỘNG THU THẬT CC0 (phim-am-thanh 03/01/2027, backlog N7) — tự áp cho nháp kế tiếp, không cần render lại hình
+`mac_tu_chay.sh` tự tải thư viện (khoảng 300 tệp CC0/ PD) một lần. Từ đó mọi bản trộn dùng tiếng thật cho bước chân, vải, kiếm, va đập, nổ, đồ vật, nền suối/ mưa/ chim/ dế/ lửa. Tập đã có nháp chỉ cần `--chi-ghep` để nghe lại (gộp vào đợt RENDER LẠI TOÀN BỘ). Máy chủ đã trộn thử mẫu âm: nền 18,1 dB, nhạc 20,9, tiếng động 26,4 dưới thoại — kiểm ĐẠT.
+
 ## GIỌNG MỚI + NHẠC TỰ SOẠN CHO MAC (phim-am-thanh 03/01/2027) — dựng image `phim-render:am` trước khi render tập 53–55
 Lý do: Mac trộn trong Docker `phim-render:1`, không có FluidSynth/ VieNeu → nhạc tự soạn lùi về nhạc cũ, giọng vẫn edge (các vai nam nghe như nhau vì đã tắt đổi âm sắc gây méo). Việc: VIEC-MAC mục "Âm thanh trong Docker". Tập 53, 54, 55 đã bật `"giong_moi": true`: mac_tu_chay tự tạo giọng VieNeu rồi render. Tập đã render bằng giọng cũ không cần render lại ngay; gộp vào đợt RENDER LẠI TOÀN BỘ (bật `giong_moi` khi đó).
 

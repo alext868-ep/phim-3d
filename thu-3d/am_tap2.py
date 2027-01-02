@@ -7,6 +7,7 @@ import sys, os, json, subprocess
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from am import soan as SO
+from am import kho as KH
 import am_tap as V1  # va_shot (phim-canh-danh)
 from am import xu_ly as XL, tieng as TG, nhac as NH, tu_dong as TD, giong_vai as GVm
 from am.xu_ly import SR
@@ -37,6 +38,8 @@ _KHO = {}
 
 
 def tieng(ten, to, seed, d=None):
+    x = KH.lay(ten, seed, d)  # tiếng thu thật CC0 (am/kho/<tên>/) nếu có
+    if x is not None: return to * x
     f = os.path.join(KHO, ten + '.wav')
     if os.path.exists(f):
         if f not in _KHO: _KHO[f] = doc(f)
@@ -63,6 +66,8 @@ VONG = 24.0
 
 
 def vong_lap(loai, seed, n):
+    y = KH.nen(loai, n, seed)  # nền thu thật (am/kho/nen-<loại>/) nếu có
+    if y is not None: return y
     d = VONG; x = NEN_HAM[loai](d + 2, seed); f = int(2 * SR); body = x[:int(d * SR)].copy()
     body[:f] = body[:f] * np.linspace(0, 1, f) + x[int(d * SR):int(d * SR) + f] * np.linspace(1, 0, f)  # nối vòng không vết
     body = body / (np.sqrt(np.mean(body ** 2)) + 1e-9) * 0.25
@@ -114,6 +119,8 @@ def main(tap, ra=None):
             if t > d + 0.5: continue
             if ten == 'buoc-chuoi':
                 for j, (tb, sig) in enumerate(TG.chuoi_buoc(t, ts['t1'], ts['nhip'], ts['nen'], 1.0, seed + k)):
+                    that = KH.lay('buoc-' + ts['nen'], seed + k * 31 + j)  # bước chân thu thật theo nền
+                    if that is not None: sig = that * (0.8 + 0.2 * ((j * 7919) % 5) / 4)
                     p = TD.pan_nv(S, nv, tb, 0.55); sg = chuan(sig, -33) * min(1.0, to / 0.35); a, b = XL.pan(sg, p)
                     mix(XLb, a, off + tb); mix(XR, b, off + tb); mix(gui, sg * uot * 0.8, tb)
                 continue

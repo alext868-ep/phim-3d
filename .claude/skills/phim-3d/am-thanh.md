@@ -66,3 +66,11 @@ Cách chấm nhanh: nghe 3 đoạn 20 s (đối thoại, di chuyển, đánh) b�
 - Mức (am_tap2 tự ép, ghi `khung-tap-NN/am-kiem.json`): lúc có lời, nền ≥ 18 dB, nhạc ≥ 10 dB (nhường 12 dB), tiếng động ≥ 12 dB, vang ≥ 20 dB dưới thoại. Nền lọc 100 Hz–9 kHz.
 - Master: tổng đỉnh −6 dBFS trước limiter → loudnorm 2 lượt −14 LUFS → limiter trần −1,5 dB. AAC ≥ 192 kb/s stereo.
 - **Kiểm trước khi upload**: `python3 thu-3d/am/kiem_am.py xuat/tap-NN-nhap.mp4` — `mac_tu_chay.sh` tự gọi, TRƯỢT thì không upload.
+
+## TIẾNG THU THẬT CC0 (03/01/2027 — backlog N7 "tiếng động tổng hợp nghe điện tử")
+- Thư viện: `thu-3d/am/kho/<tên>/` (KHÔNG commit, .gitignore). Tải bằng `python3 thu-3d/am/tai_am.py` theo `am/kho_nguon.json`: chỉ nhận nguồn **CC0** đã kiểm từng trang; giấy phép ghi ở GIAY-PHEP.md, danh sách tệp ở `kho/NGUON.txt`.
+- Bộ trộn (`am/kho.py`): có `kho/<tên>/` thì dùng tiếng thật, mỗi lần một biến thể khác nhau (không lặp tệp liền nhau). Không có thì dùng tiếng tự tổng hợp như cũ. Tên thư mục:
+  - `buoc-dat/da/go/co/la/tuyet/cat/nuoc`: bước chân theo nền
+  - tên trong `tieng.tieu_vat`: `vai`, `nga`, `kiem-ra-vo`, `keng-va`, `chem`, `va-dap`, `no-lon`, `da-lan`, `cua`, `chen`, `giay`, `rot-nuoc`…
+  - `nen-<loại>`: nền liên tục — `gio`, `chim`, `trung`, `suoi`, `lua`, `mua`, `dong`, `nguoi`…
+- Mức và tiết chế không đổi: tiếng thật vẫn qua `chuan()` + gain staging (phụ ≥ 12 dB, nền ≥ 18 dB dưới thoại) + giới hạn tiếng ngân.

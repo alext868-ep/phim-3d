@@ -40,6 +40,9 @@ Luật: `.claude/skills/phim-3d/am-thanh.md`. Chẩn đoán: `xuat/CHAN-DOAN-AM-
 2. **Đạt** (chủ dự án hoặc Mac chấm mặt 12 ≥ 4) → mọi tập trong đợt RENDER LẠI TOÀN BỘ đều bật `am_v2`. Máy chủ (phim-am-thanh) bật cờ và tạo giọng v2 cho từng tập. Mac pull rồi render như thường. Chỉ cần trộn lại âm cho tập đã có hình: `python3 am_tap.py tap-NN`, rồi ghép lại (`dung_tap.mjs` tự bỏ qua shot không đổi).
 3. (Tuỳ chọn) Thư viện tiếng động CC0 thật: `python3 am/tai_am.py` tải vào `thu-3d/am/kho/` (đã .gitignore). Có tệp `kho/<tên>.wav` thì bộ trộn dùng thay tiếng tổng hợp. Chỉ nhận CC0/CC-BY, ghi công vào GIAY-PHEP.md.
 
+## 🎧 Tiếng thu thật CC0 (phim-am-thanh 03/01/2027) — tự động
+`mac_tu_chay.sh` tự chạy `python3 thu-3d/am/tai_am.py` một lần (khi chưa có `thu-3d/am/kho/keng-va`). Lệnh này tải khoảng 190 MB, 26 gói CC0/ PD vào `thu-3d/am/kho/` (đã .gitignore, gắn sẵn vào Docker qua /p), giải nén ra khoảng 300 tệp: bước chân 8 nền, vải, kiếm ra vỏ/ chạm/ vút, va đập, nổ, đá vỡ, cửa, chén, giấy, và nền suối/ mưa/ chim/ dế/ lửa/ rừng. Bộ trộn tự dùng. Chạy tay: `python3 thu-3d/am/tai_am.py`.
+
 ## 🐳 Âm thanh trong Docker (phim-am-thanh 03/01/2027): Mac trộn âm trong `phim-render:1` (không có FluidSynth/ VieNeu) → nhạc tự soạn + giọng mới CHƯA chạy được
 1. Dựng image âm thanh một lần: `docker build -t phim-render:am -f thu-3d/docker/Dockerfile.am thu-3d/docker` (thêm fluidsynth + vieneu + piper-tts + edge-tts vào phim-render:1).
 2. Tải tư liệu ra ngoài repo:
