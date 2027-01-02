@@ -203,7 +203,7 @@ export function datTuThe(nv, p) {
   const em = nv.vrm.expressionManager; if (em) for (const k of EXPR) em.setValue(k, clamp((p.expr || {})[k] || 0));
   const wind = p.wind || V(0, 0, 0);
   const wdir = wind.clone().add(V(0, -0.35, 0)); const wpow = wdir.length(); wdir.normalize();
-  for (const j of nv.joints) { j.settings.gravityDir.copy(wdir); j.settings.gravityPower = Math.min(j._g0 + wpow * (j.vai ? 0.7 : 0.9), 2.6); }
+  for (const j of nv.joints) { j.settings.gravityDir.copy(wdir); j.settings.gravityPower = Math.min(j._g0 + wpow * (j.mai ? 0.12 : j.vai ? 0.7 : 0.9), 2.6); }
 }
 
 // ---------- vải áo ----------
@@ -226,7 +226,9 @@ function datVai(vrm) {
   for (const j of sbm.joints) {
     const nm = j.bone?.name || '';
     if (/CoatSkirt|Sleeve/.test(nm)) { Object.assign(j.settings, /end/.test(nm) ? VAI.duoi : VAI.goc); j.colliderGroups = [...j.colliderGroups, nhomChan]; j.vai = true; }
-    else if (/Hair/.test(nm)) { j.settings.dragForce = Math.max(j.settings.dragForce, 0.4); j.settings.gravityPower = Math.max(j.settings.gravityPower, 0.06); j.settings.hitRadius = Math.max(j.settings.hitRadius, 0.03); j.colliderGroups = [...j.colliderGroups, nhomToc]; }
+    else if (/Hair/.test(nm)) { j.settings.dragForce = Math.max(j.settings.dragForce, 0.4); j.settings.gravityPower = Math.max(j.settings.gravityPower, 0.06); j.settings.hitRadius = Math.max(j.settings.hitRadius, 0.03); j.colliderGroups = [...j.colliderGroups, nhomToc]; 
+      let g = j.bone; while (g && !/Hair1_/.test(g.name) && /Hair/.test(g.parent?.name || '')) g = g.parent; // gốc lọn tóc
+      if (g && g.position.z > 0.02 && /Hair/.test(g.name)) { j.mai = true; j.settings.stiffness = Math.max(j.settings.stiffness * 2.4, 1.6); j.settings.dragForce = Math.max(j.settings.dragForce, 0.65); j.settings.gravityPower = Math.min(j.settings.gravityPower, 0.06); } } // tóc mái/ tóc bên trán: giữ dáng mẫu (B12), chỉ đuôi tóc sau mới bay
   }
   sbm._isSortedJointsDirty = true;
   return { nhom: nhomChan, ghe, sbm, ngoi: false };

@@ -89,3 +89,4 @@ s15: máy mốc 0 cắt đầu → ngóc máy (vl, t=1.1)
 s16: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
 s16: đèn quá mạnh ở mặt → đã hạ đèn còn 33%
 s16: đèn quá mạnh ở mặt → đã hạ đèn còn 58%
+s18: vl lọt vào đồ vật → đẩy ra 0.30m
