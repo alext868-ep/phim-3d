@@ -24,3 +24,58 @@ kk: qc1 chìm 0.30m → bù
 kk: tay tl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
 kk: tay tl trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
 kk: tay lp che mặt t=3.5 → engine hạ tay (sửa shot cho gọn)
+ka: qc2 chìm 0.30m → bù
+ka: tay lp che mặt t=2.8 → engine hạ tay (sửa shot cho gọn)
+kb: tay tl che mặt t=0.2 → engine hạ tay (sửa shot cho gọn)
+kb: diễn xuất — tl (trieu-long) không nhìn người nói cm (t≈2.9, người nói ở sau lưng — xoay người "huong": "nv:cm")
+kb: diễn xuất — ma (ma-truong-lao) không nhìn người nói cm (t≈2.9, người nói ở sau lưng — xoay người "huong": "nv:cm")
+kb: diễn xuất — vl (vuong-lam-20t-ao-do) không nhìn người nói cm (t≈2.9, người nói ở sau lưng — xoay người "huong": "nv:cm")
+kb: diễn xuất — ton (ton-dai-tru) không nhìn người nói cm (t≈2.9, người nói ở sau lưng — xoay người "huong": "nv:cm")
+kb: máy mốc 4 cắt đầu → ngóc máy (tl, t=4.0)
+kc: qc7 chìm 0.30m → bù
+kc: diễn xuất — tl (trieu-long) không nhìn người nói ma (t≈2.9, người nói ở sau lưng — xoay người "huong": "nv:ma")
+kc: diễn xuất — cm (chuong-mon) không nhìn người nói ma (t≈2.9, người nói ở sau lưng — xoay người "huong": "nv:ma")
+kc: diễn xuất — vl (vuong-lam-20t-ao-do) không nhìn người nói ma (t≈2.9, người nói ở sau lưng — xoay người "huong": "nv:ma")
+kc: diễn xuất — ton (ton-dai-tru) không nhìn người nói ma (t≈2.9, người nói ở sau lưng — xoay người "huong": "nv:ma")
+kc: diễn xuất — ton (ton-dai-tru) đứng đơ > 3 s lúc có thoại (t≈6.8) — thêm hành động/ bỏ "khong_dien"
+kc: diễn xuất — lp (nam-thuy-linh-can) đứng đơ > 3 s lúc có thoại (t≈7.3) — thêm hành động/ bỏ "khong_dien"
+kc: tay tl che mặt t=7.4 → engine hạ tay (sửa shot cho gọn)
+kc: tay lp che mặt t=9.4 → engine hạ tay (sửa shot cho gọn)
+kc: diễn xuất — vl (vuong-lam-20t-ao-do) đứng đơ > 3 s lúc có thoại (t≈10.8) — thêm hành động/ bỏ "khong_dien"
+ke: qc5 chìm 0.30m → bù
+kd: qc7 chìm 0.30m → bù
+kd: diễn xuất — tl (trieu-long) không nhìn người nói dh (t≈2.9, người nói ở sau lưng — xoay người "huong": "nv:dh")
+kd: diễn xuất — cm (chuong-mon) không nhìn người nói dh (t≈2.9, người nói ở sau lưng — xoay người "huong": "nv:dh")
+kd: diễn xuất — ma (ma-truong-lao) không nhìn người nói dh (t≈2.9, người nói ở sau lưng — xoay người "huong": "nv:dh")
+kd: diễn xuất — vl (vuong-lam-20t-ao-do) không nhìn người nói dh (t≈2.9, người nói ở sau lưng — xoay người "huong": "nv:dh")
+kd: diễn xuất — ton (ton-dai-tru) không nhìn người nói dh (t≈2.9, người nói ở sau lưng — xoay người "huong": "nv:dh")
+kd: tay vt phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=8.1 — dùng ấn/ tay tự nhiên, khuỷu gập
+kd: diễn xuất — tl (trieu-long) không nhìn người nói vt (t≈9.5, người nói ở sau lưng — xoay người "huong": "nv:vt")
+kd: diễn xuất — cm (chuong-mon) không nhìn người nói vt (t≈9.5, người nói ở sau lưng — xoay người "huong": "nv:vt")
+kd: diễn xuất — ma (ma-truong-lao) không nhìn người nói vt (t≈9.5, người nói ở sau lưng — xoay người "huong": "nv:vt")
+kd: diễn xuất — dh (dao-hu) không nhìn người nói vt (t≈9.5, người nói ở sau lưng — xoay người "huong": "nv:vt")
+kd: diễn xuất — vl (vuong-lam-20t-ao-do) không nhìn người nói vt (t≈9.5, người nói ở sau lưng — xoay người "huong": "nv:vt")
+kd: diễn xuất — ton (ton-dai-tru) không nhìn người nói vt (t≈9.5, người nói ở sau lưng — xoay người "huong": "nv:vt")
+kd: tay lp che mặt t=10.2 → engine hạ tay (sửa shot cho gọn)
+kd: diễn xuất — vl (vuong-lam-20t-ao-do) đứng đơ > 3 s lúc có thoại (t≈10.8) — thêm hành động/ bỏ "khong_dien"
+kf: tay lp che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+kg: qc1 chìm 0.30m → bù
+kg: máy mốc 2 (goc-thap) vướng khối → xoay về góc -100° t=1.1
+kg: diễn xuất — lp (nam-thuy-linh-can) không nhìn người nói ad (t≈2.9, người nói ở sau lưng — xoay người "huong": "nv:ad")
+kg: diễn xuất — lp (nam-thuy-linh-can) đứng đơ > 3 s lúc có thoại (t≈6.5) — thêm hành động/ bỏ "khong_dien"
+kg: diễn xuất — cm (chuong-mon) đứng đơ > 3 s lúc có thoại (t≈6.8) — thêm hành động/ bỏ "khong_dien"
+kg: diễn xuất — dh (dao-hu) đứng đơ > 3 s lúc có thoại (t≈7.3) — thêm hành động/ bỏ "khong_dien"
+kg: tay tl che mặt t=8.1 → engine hạ tay (sửa shot cho gọn)
+ki: tay tl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.3 — dùng ấn/ tay tự nhiên, khuỷu gập
+kh: qc0 chìm 0.30m → bù
+kh: tay lp che mặt t=0.2 → engine hạ tay (sửa shot cho gọn)
+kh: khung trống (không thấy nhân vật nào) t=5.5
+kh: khung trống (không thấy nhân vật nào) t=6.0
+kh: khung trống (không thấy nhân vật nào) t=6.5
+kj: qc2 chìm 0.30m → bù
+kj: tay tl che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+kj: diễn xuất — tl (trieu-long) trượt chân (5.60 m/s, t≈2.3) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+kk: máy mốc 0 (toan-than) người che khung → xoay về góc -100° t=0.0
+kk: tay tl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+kk: tay tl trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+kk: tay lp che mặt t=3.5 → engine hạ tay (sửa shot cho gọn)
