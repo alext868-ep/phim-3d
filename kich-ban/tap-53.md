@@ -1,7 +1,7 @@
 # Tập 53 — "Cực cảnh giáng thế" (Chương 105–106)
 
 ~7'50" · 73 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật mục "Chương 101–110" trong `VIEC-MAC.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (B81) · tóm tắt `truyen/tom-tat-chuong-101-110.md` (chương 105, 106).
-Mã: VL27A = vuong-lam-27t-ao-den · CHAU (Thiên Nghịch châu — 3 lá) · 3TD = ba người Thiên Đạo Môn (1 trung kỳ nam, 1 nam, 1 nữ) · TNK = thanh niên kiếm quang · TNM = trung niên ma đạo (lôi phù) · CQ = **chu-quyen** · DTMT = đệ tử ma đạo trẻ · NGU = tu sĩ chính/ma quần chúng ×~12 · TDN (giọng) · minh hoạ thượng cổ (bóng).
+Mã: VL27A = vuong-lam-27t-ao-den · CHAU (Thiên Nghịch châu — 3 lá) · 3TD = ba người Thiên Đạo Môn — TDTK (trung kỳ nam), TDNA (nam), TDNU (nữ) (1 trung kỳ nam, 1 nam, 1 nữ) · TNK = thanh niên kiếm quang · TNM = trung niên ma đạo (lôi phù) · CQ = **chu-quyen** · DTMT = đệ tử ma đạo trẻ · NGU = tu sĩ chính/ma quần chúng ×~12 · TDN (giọng) · minh hoạ thượng cổ (bóng).
 **Lưu ý dàn dựng:** người bị giết = **hoá tượng băng lam rồi đổ** — không máu (máu phun cũng **đông băng** lấp lánh trước khi rơi). Mắt VL: **không còn huyết sắc, âm trầm như nước, tử tịch** — máy thường đặt **thấp, lệch 1/3**, VL đi **chậm đều, không dừng**. Các đoạn DẪN dài → **chia nhiều shot minh hoạ** (không giữ một khung lâu — theo review vòng 01).
 
 ## Mạch (giữ đủ, đúng thứ tự)
@@ -114,23 +114,23 @@ VL đi **trái → phải** suốt tập (về **bắc** = phải); ai cản đ�
 
 #### S53-21 · 4.0s · CẬN trung kỳ nam · MÁY: YÊN
 - Diễn: nhất là thanh niên giữa vùng băng — toả ra **một khí tức vạn vật diệt tuyệt**; ngay người **Trúc Cơ trung kỳ** cũng **tim đập thịt run**; do dự — **quả quyết phất tay**.
-- (trung kỳ): "**Lui!**"
+- TDTK: "**Lui!**"
 
 #### S53-22 · 4.0s · CẬN nữ · MÁY: YÊN
 - Diễn: y định đi — cô gái bỗng nhìn chằm **hạt châu trên đầu VL27A**, ngập ngừng.
-- (nữ): "Sư huynh — hạt châu kia **trông rất quen**……"
+- TDNU: "Sư huynh — hạt châu kia **trông rất quen**……"
 
 #### S53-23 · 5.0s · CẬN nam kia · MÁY: YÊN
-- (nam): "Đây… đây… đây là **hạt châu thuỷ tổ nói**! Không đúng — ngọc giản thuỷ tổ đưa rõ ràng khắc **mây**, mà cái này lại là **lá cây**."
+- TDNA: "Đây… đây… đây là **hạt châu thuỷ tổ nói**! Không đúng — ngọc giản thuỷ tổ đưa rõ ràng khắc **mây**, mà cái này lại là **lá cây**."
 
 #### S53-24 · 6.0s · CẬN trung kỳ · MÁY: YÊN
 - Diễn: y ngẩn, nhìn kỹ — mặt **ngưng trọng**; rồi **một tia tham lam** dâng lên: ngoài hình khắc — **to nhỏ, hình dáng** đều **y hệt** mô tả trong ngọc giản.
 - Hình mờ 1.0s: mây trên trời hoá hình châu (Tập 49) + lời "pháp bảo Anh biến — mười thi luyện Hoá Thần — thăng một cấp".
-- (trung kỳ, quả quyết): "**Bất kể có phải hay không — lấy được trước đã.**"
+- TDTK (quả quyết): "**Bất kể có phải hay không — lấy được trước đã.**"
 
 #### S53-25 · 7.0s · TRUNG 3TD · MÁY: YÊN
 - Diễn: cô gái lập tức lấy **truyền âm phù** định báo — bị trung kỳ **chặn tay**, hạ giọng.
-- (trung kỳ): "Kẻ này tuy quỷ dị — ba ta liều mạng **ắt giết được**. Ngươi mà báo cho người khác — nếu đúng là vật bên trên cần, **công lớn tày trời ấy tuyệt không tới lượt ta**. Còn nếu ta đoán sai — **huy động người** rầm rộ, ắt bị **mắng**. Ngươi **ngốc à**?"
+- TDTK: "Kẻ này tuy quỷ dị — ba ta liều mạng **ắt giết được**. Ngươi mà báo cho người khác — nếu đúng là vật bên trên cần, **công lớn tày trời ấy tuyệt không tới lượt ta**. Còn nếu ta đoán sai — **huy động người** rầm rộ, ắt bị **mắng**. Ngươi **ngốc à**?"
 - Diễn: cô ngẩn, do dự — **cất phù**; ba người lập tức lấy pháp bảo, **cùng tế ra** (ba vệt sáng: kiếm, vòng, chuông).
 
 #### S53-26 · 5.0s · CẬN mắt VL27A · MÁY: đẩy vào 8% — ĐIỂM NHẤN
@@ -260,7 +260,7 @@ VL đi **trái → phải** suốt tập (về **bắc** = phải); ai cản đ�
 
 #### S53-58 · 7.0s · TOÀN minh hoạ tinh cầu · MÁY: YÊN
 - Hình minh hoạ: bảng đếm "1… 2… … **1000** thắng liên tiếp"; liên minh trao **một tinh cầu** (hành tinh xanh tím) cho nước thắng; một người được truyền công sáng rực.
-- DẪN: "Mấy trăm năm một trận **đại chiến vực ngoại**, các bên đều từ cấp bốn trở lên — do **cả liên minh cho phép và thúc đẩy**. Nước nào **thắng liên tiếp quá nghìn trận** — được lên **cấp sáu**, được nhiều vật liệu, công pháp; còn được cử **một đại diện** nhận **liên minh truyền công**, lên thẳng **trên Anh biến**. Phần thưởng khiến các nước cấp năm **phát cuồng** — là được liên minh **tặng một tinh cầu** làm căn cứ."
+- DẪN: "Mấy trăm năm một trận **đại chiến vực ngoại**, các bên đều từ cấp bốn trở lên — do **cả liên minh cho phép và thúc đẩy**. Nước nào **thắng liên tiếp quá nghìn trận** — được lên **cấp sáu**, được nhiều vật liệu, công pháp; còn được cử **một đại diện** nhận **liên minh truyền công**, lên thẳng **trên Anh biến**. Phần thưởng khiến các nước cấp năm **phát cuồng** — là được liên minh **tặng một tinh cầu** làm căn cứ — vì với người tu, **linh khí và thiên tài địa bảo là gốc**."
 
 #### S53-59 · 6.0s · TOÀN minh hoạ · MÁY: YÊN
 - Hình minh hoạ: trên tinh cầu được tặng — phải dựng đủ **năm tầng nước** cấp 1–5 tuần hoàn (vòng tròn năm đốm sáng quanh đốm lớn cấp 6).

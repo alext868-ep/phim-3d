@@ -135,7 +135,8 @@ Trạch: cổng **giữa**, DHN tiến **trái → phải** vào trong; Vương 
 #### S52-23 · 4.0s · TRUNG VT24 · MÁY: YÊN
 - Diễn: VT24 **nhíu mày**, nhìn gia nhân.
 - VT24: "Ngươi tên là **Vương Đào** phải không?"
-- Diễn: y không ngờ được nhớ tên — **phấn chấn hẳn**: "Trác thiếu gia — tiểu nhân **chính là Vương Đào**!"
+- Diễn: y không ngờ được nhớ tên — **phấn chấn hẳn**.
+- VD: "Trác thiếu gia — tiểu nhân **chính là Vương Đào**!"
 
 #### S52-24 · 4.0s · CẬN VT24 · MÁY: YÊN
 - Diễn: VT24 **do dự một chút**, chậm rãi.
@@ -275,7 +276,8 @@ Trạch: cổng **giữa**, DHN tiến **trái → phải** vào trong; Vương 
 #### S52-54 · 5.0s · CẬN VHTT · MÁY: YÊN — ĐIỂM NHẤN
 - Diễn: **một làn khói vàng** bay qua khung, bị cờ hút; VHTT — giọng **khản đặc**:
 - VHTT: "**Không!!**"
-- Diễn: y như **bị một tảng đá lớn đập vào ngực**, **phun một ngụm máu** (vệt đỏ sẫm nhỏ trên đất — không cận); ngây nhìn phía trước, lẩm bẩm: "**Vì sao……vì sao……**"
+- Diễn: y như **bị một tảng đá lớn đập vào ngực**, **phun một ngụm máu** (vệt đỏ sẫm nhỏ trên đất — không cận); ngây nhìn phía trước.
+- VHTT (lẩm bẩm): "**Vì sao……vì sao……**"
 
 #### S52-55 · 3.6s · CẬN DHN · MÁY: YÊN + VA
 - Diễn: DHN lại **chộp một cái** — **mẹ VHTT** bị nhấc lên (bóng ngoài khung); lão **siết tay**; rồi **hất ra sau**.
@@ -288,7 +290,8 @@ Trạch: cổng **giữa**, DHN tiến **trái → phải** vào trong; Vương 
 #### S52-57 · 5.0s · TOÀN trạch · MÁY: lùi 15% — KHỐI (CHẬM 0.6–4.0s)
 - Diễn: DHN mặt âm trầm, **vung ống tay lớn** — cả đại trạch Vương gia trong ánh tím **hoá tro tan sạch**; trên đất còn lại **hơn bốn mươi người** — đều là **tộc nhân Vương gia** — ai nấy **hoảng loạn**, nữ quyến **khóc không kìm được**.
 - HU: nhà hoá tro thành bụi xám (chính).
-- DẪN: "Ngoài người sống — những gì nằm trên đất, đều **đã không còn sự sống**." (khung: **khói bụi che đất**, không lộ gì)
+- Diễn: khung — **khói bụi che đất**, không lộ gì.
+- DẪN: "Ngoài người sống — những gì nằm trên đất, đều **đã không còn sự sống**."
 
 #### S52-58 · 4.0s · TRUNG TTT · MÁY: YÊN
 - Diễn: DHN **cười dữ**, chộp lấy **một ông già** — **Tam thúc của cha VL**, người **vai vế cao nhất** Vương gia hiện tại; giữa tiếng thét của mọi người — lão **rút hồn** ông (khói vàng kéo khỏi trán, ông ngã khuất sau đám người).
@@ -307,7 +310,9 @@ Trạch: cổng **giữa**, DHN tiến **trái → phải** vào trong; Vương 
 - Diễn: KM **"ồ" khẽ**, mắt loé, **đánh giá** hán tử trung niên này.
 
 #### S52-62 · 6.0s · CẬN DHN · MÁY: YÊN + VA ×3
-- DHN: "**Vì sao**?" — hai tay **điểm liền mấy cái** (ngoài khung: mấy tiếng trầm; khói vàng bay lên).
+- DHN: "**Vì sao**?"
+- Diễn: hai tay **điểm liền mấy cái**.
+- ÂT: ngoài khung mấy tiếng trầm; khói vàng bay lên.
 - DHN: "**Vương gia các ngươi sinh ra một nhân vật** đấy — **dám giết huyền tôn của ta** — ta **diệt cả tộc nó**!"
 - Diễn: lão **vỗ tay phải** — mặt đất **ầm** rung lên (khung: bụi bốc, đám người phía sau **đổ khuất**; khói vàng bay lên thành đàn).
 

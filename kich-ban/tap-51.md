@@ -1,7 +1,7 @@
 # Tập 51 — "Ngọc giản hồn phách" (Chương 101–102)
 
 ~7'50" · 84 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật mục "Chương 91–100", "Chương 101–110" trong `VIEC-MAC.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (B76, B75, B80, B81) · tóm tắt `truyen/tom-tat-chuong-101-110.md` (chương 101, 102).
-Mã: VL27A = vuong-lam-27t-ao-den · DTT = da-tu-tai · LS = La Sát (giọng trong người DTT) · MN = moc-nhung · QN = A Ngốc (bị phong, góc hang) · DTR = **do-tran** · HK2 = hai Trúc Cơ hậu kỳ khác (một người **giữ ngọc giản hồn VL**) · NN = nhân ngẫu (đệ tử đờ đẫn) ×~20 + quan tài · TKL = **thi-khoi-long-den** · TNAH = **thanh-nien-ao-hoa** + 3 sư huynh · DHN = dang-hoa-nguyen · KM = **khai-minh** · PK · VK · THT = **thước ngọc xanh** · DP = **độc phong đỏ**.
+Mã: VL27A = vuong-lam-27t-ao-den · TDM1 = nam Trúc Cơ trung kỳ Thiên Đạo Môn (mặt âm trầm) · DTT = da-tu-tai · LS = La Sát (giọng trong người DTT) · MN = moc-nhung · QN = A Ngốc (bị phong, góc hang) · DTR = **do-tran** · HK2 = hai Trúc Cơ hậu kỳ khác (một người **giữ ngọc giản hồn VL**) · NN = nhân ngẫu (đệ tử đờ đẫn) ×~20 + quan tài · TKL = **thi-khoi-long-den** · TNAH = **thanh-nien-ao-hoa** + 3 sư huynh · DHN = dang-hoa-nguyen · KM = **khai-minh** · PK · VK · THT = **thước ngọc xanh** · DP = **độc phong đỏ**.
 Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 **Lưu ý dàn dựng (luật an toàn):** cảnh thi khôi nuốt chủ — thể hiện bằng **khí trắng rút khỏi người**, bóng và tiếng; không máu thịt, không cận vết thương; "máu thịt bay, gió tanh" = **mù đỏ nhạt xa + tiếng**, cắt nhanh đi.
 
@@ -346,7 +346,7 @@ tu luyện thất: **lửa lam lạnh** trong vỏ, hàn lưu trắng → hang D
 
 #### S51-78 · 4.0s · TOÀN · MÁY: YÊN
 - Diễn: cùng lúc — **ba bóng người** lao ra từ rừng: **hai nam một nữ**; một nam **mặt âm trầm** liếc xác trên đất, nghiến răng.
-- (nam Trúc Cơ trung kỳ): "**Đuổi!**"
+- TDM1: "**Đuổi!**"
 
 ## ĐOẠN M — ĐẰNG HOÁ NGUYÊN
 
