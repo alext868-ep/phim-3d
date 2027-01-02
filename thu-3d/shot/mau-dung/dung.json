@@ -124,6 +124,15 @@
   "tu": 15.37,
   "dai": 5
  },
+ "the_td": null,
+ "nen_td": {
+  "shot": "s30",
+  "t": 2.9
+ },
+ "nen_ts": {
+  "shot": "s35",
+  "t": 1.31
+ },
  "tieu_de": "Tiên Nghịch — Tập 46: Ngô Vũ",
  "tap_sau": "Thi Âm Tông",
  "bo_chu_tap_sau": false

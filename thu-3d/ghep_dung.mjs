@@ -23,11 +23,14 @@ export function ghepDung({ FF, FONT, W, H, KD, T, DP, am, card, dst, crf }) {
     const f = manh(`ch-${s.ma}`), h = (hf / 24).toFixed(5);
     if (run(['-i', q.f, '-i', s.f, '-filter_complex', `[0:v]${N},trim=start_frame=${q.n - hf}:end_frame=${q.n},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=${h}[a];[1:v]${N},trim=end_frame=${hf},setpts=PTS-STARTPTS,tpad=start_mode=clone:start_duration=${h}[b];[a][b]xfade=transition=${XF[c.kieu]}:duration=${(2 * hf / 24).toFixed(5)}:offset=0,tpad=stop_mode=clone:stop_duration=1[v]`, '-map', '[v]', '-frames:v', String(2 * hf), ...MA, f], 'chuyển ' + s.ma)) { noi[s.ma] = f; q.cuoi = q.n - hf; s.dau = hf; soCh++; } }
   const ds = [], tieng = []; // ds = danh sách mp4 nối; tieng = [loại, từ, dài]
-  const FB = (['C:/Windows/Fonts/arialbd.ttf', '/System/Library/Fonts/Supplemental/Arial Bold.ttf', '/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf', '/usr/share/fonts/truetype/freefont/FreeSansBold.ttf'].find(f => fs.existsSync(f)) || '').replace(':', '\\:') || FONT;
-  const the = (ten, dai, nen, dong) => { // thẻ chữ trên khung phim đứng yên, nhoè + tối (K10: chữ đậm sáng có viền, không xám mờ trên nền đen)
-    const n = Math.round(dai * 24); const tenF = (y, txt) => { const f = path.join(KD, `${ten}-${y}.txt`); fs.writeFileSync(f, txt); return esc(f); };
-    ds.push(doan(ten, nen, `fps=24,scale=${W}:${H},setsar=1,trim=end_frame=1,loop=loop=${n + 2}:size=1:start=0,setpts=N/24/TB,format=yuv420p,gblur=sigma=${Math.max(6, Math.round(H / 45))},eq=brightness=-0.2:saturation=0.6,vignette=PI/3.5,`
-      + dong.map(([txt, co, y, mau, dam]) => `drawtext=fontfile='${dam ? FB : FONT}':textfile='${tenF(y, txt)}':fontsize=${Math.round(H * co)}:fontcolor=${mau}:borderw=${Math.max(1, Math.round(H * co / 18))}:bordercolor=black@0.55:shadowx=0:shadowy=${Math.max(1, Math.round(H / 360))}:shadowcolor=black@0.6:x=(w-tw)/2:y=h*${y}-th/2:alpha='min(1,min(t/0.35,(${dai}-t)/0.45))'`).join(','), n)); tieng.push(['im', 0, n / 24]); };
+  const FB = (['C:/Windows/Fonts/arialbd.ttf', '/System/Library/Fonts/Supplemental/Arial Bold.ttf', '/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf', '/usr/share/fonts/truetype/freefont/FreeSansBold.ttf', '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'].find(f => fs.existsSync(f)) || '').replace(':', '\\:') || FONT;
+  const theF = (ten, n, nen, dong) => { // thẻ chữ trên khung phim đứng yên, nhoè + tối (K10: chữ đậm sáng có viền, không xám mờ trên nền đen) → mp4 n khung
+    const dai = n / 24; const tenF = (y, txt) => { const f = path.join(KD, `${ten}-${y}.txt`); fs.writeFileSync(f, txt); return esc(f); };
+    return doan(ten, nen, `fps=24,scale=${W}:${H},setsar=1,trim=end_frame=1,loop=loop=${n + 2}:size=1:start=0,setpts=N/24/TB,format=yuv420p,gblur=sigma=${Math.max(6, Math.round(H / 45))},eq=brightness=-0.2:saturation=0.6,vignette=PI/3.5,`
+      + dong.map(([txt, co, y, mau, dam]) => `drawtext=fontfile='${dam ? FB : FONT}':textfile='${tenF(y, txt)}':fontsize=${Math.round(H * co)}:fontcolor=${mau}:borderw=${Math.max(1, Math.round(H * co / 18))}:bordercolor=black@0.55:shadowx=0:shadowy=${Math.max(1, Math.round(H / 360))}:shadowcolor=black@0.6:x=(w-tw)/2:y=h*${y}-th/2:alpha='min(1,min(t/0.35,(${dai}-t)/0.45))'`).join(','), n); };
+  const the = (ten, dai, nen, dong) => { const n = Math.round(dai * 24); ds.push(theF(ten, n, nen, dong)); tieng.push(['im', 0, n / 24]); };
+  // nền thẻ: khung giữa một shot sáng có người (dung.json nen_td/ nen_ts) — khung đầu tập thường đen vì fade_vao (Mac soát T52)
+  const nen = (x, du) => { const s = x && shots.find(q => q.ma === x.shot) || du; const t = x ? Math.min(x.t ?? 0, Math.max(0, s.d - 0.3)) : Math.max(0, Math.min(1.5, s.d / 2)); return ['-ss', t.toFixed(2), '-t', '0.2', '-i', s.f]; };
   const M = DP.moc && DP.moc.dai >= 2 && DP.moc.tu + DP.moc.dai <= L ? DP.moc : null;
   if (M) { let t0 = 0, i0 = 0; while (i0 < shots.length - 1 && t0 + shots[i0].n / 24 <= M.tu) t0 += shots[i0++].n / 24;
     let i1 = i0, t1 = t0; while (i1 < shots.length && t1 < M.tu + M.dai) t1 += shots[i1++].n / 24;
@@ -35,11 +38,15 @@ export function ghepDung({ FF, FONT, W, H, KD, T, DP, am, card, dst, crf }) {
     const n = Math.round(M.dai * 24), d0 = Math.round((M.tu - t0) * 24);
     ds.push(doan('moc', ['-f', 'concat', '-safe', '0', '-i', lf], `${N},trim=start_frame=${d0},setpts=PTS-STARTPTS,fade=t=out:st=${(M.dai - 0.45).toFixed(2)}:d=0.45`, n)); tieng.push(['moc', t0 + d0 / 24, n / 24]); }
   const m = (DP.tieu_de || '').match(/^(.*?)\s*[—-]\s*(Tập\s*\d+)\s*:?\s*(.*)$/); const phim = m ? m[1] : 'Tiên Nghịch', so = m ? m[2] : '', ten = m ? m[3] : (DP.tieu_de || '');
-  the('td', 3.25, ['-t', '0.2', '-i', shots[0].f], [[phim.toUpperCase().split('').join(' '), 0.034, 0.35, '0xf0d890', 1], [so, 0.055, 0.47, 'white', 0], [ten, 0.1, 0.6, 'white', 1]]);
+  const chuTD = [[phim.toUpperCase().split('').join(' '), 0.034, 0.35, '0xf0d890', 1], [so, 0.055, 0.47, 'white', 0], [ten, 0.1, 0.6, 'white', 1]];
+  // thẻ tiêu đề THAY đúng chỗ shot tiêu đề cũ của tập (dung.json the_td, vd s02 đen 2,6 s) → không còn hai thẻ, giữ nguyên thời lượng nên âm vẫn khớp; tập không có shot tiêu đề thì thẻ chen trước thân
+  const sTD = DP.the_td && shots.find(s => s.ma === DP.the_td && !noi[s.ma] && s.dau === 0 && s.cuoi === s.n);
+  if (!sTD) the('td', 3.25, nen(DP.nen_td, shots[0]), chuTD);
   for (const s of shots) { if (noi[s.ma]) ds.push(noi[s.ma]); if (s.cuoi <= s.dau) continue;
+    if (s === sTD) { ds.push(theF('td', s.n, nen(DP.nen_td, shots[Math.min(shots.length - 1, shots.indexOf(s) + 1)]), chuTD)); continue; }
     ds.push(s.dau === 0 && s.cuoi === s.n ? s.f : doan('cat-' + s.ma, ['-i', s.f], `${N},trim=start_frame=${s.dau}:end_frame=${s.cuoi},setpts=PTS-STARTPTS`, s.cuoi - s.dau)); }
   tieng.push(['than', 0, L]);
-  if (DP.tap_sau) the('ts', 3.25, ['-sseof', '-0.6', '-i', shots[shots.length - 1].f], [['TẬP SAU', 0.042, 0.4, '0xf0d890', 1], [DP.tap_sau, 0.085, 0.55, 'white', 1]]);
+  if (DP.tap_sau) the('ts', 3.25, nen(DP.nen_ts, shots[shots.length - 1]), [['TẬP SAU', 0.042, 0.4, '0xf0d890', 1], [DP.tap_sau, 0.085, 0.55, 'white', 1]]);
   ds.push(card); tieng.push(['im', 0, daiVideo(FF, card) ?? 3]);
   if (loi) return false;
   const lf = path.join(KD, 'dung-list.txt'); fs.writeFileSync(lf, ds.map(f => `file '${p(f)}'`).join('\n'));

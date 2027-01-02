@@ -76,4 +76,12 @@ Tệp T52 review chấm được render lúc 13:07Z, **trước** khi dựng v2 
 - Mac đã viết lại `ghep_dung.mjs` thành ghép theo đoạn nhỏ (1370eb1): bản chuỗi xfade cả tập làm ffmpeg 5.1 mất hình cuối tập và ăn > 11 GB RAM. Giữ nguyên bản của Mac.
 - **T53** (75 shot, 13'07", sẵn để Mac render): 64 chỗ "3 cú liền dài bằng nhau", phần lớn do `phuThoai` cắt đều 3,5 s ở độc thoại/ dẫn truyện dài. Thêm 6 cú 13–25 s là cảnh dẫn truyện không người. Thêm bước nhịp lại chuỗi tự chèn và tách cảnh không người. **Lỗi nhịp T53: 80 → 8** (244 cú, TB 3,2 s, không còn cú > 8 s có thoại ngoài 1 cận 8,1 s).
 
+## Lượt 6 (03/01/2027) — Mac render T52 dựng v2 (21:00)
+- `kiem/dung-tap-52.txt`: 171 cú, TB 3,5 s, **0 lỗi nhịp**. Mac sửa tiếp phần ghép: chuỗi xfade làm sai hình từ phút 2. Nay ghép từng đoạn, tự đếm khung, SSIM ≥ 0,993.
+- **Mac báo 3 lỗi dựng, đã sửa ở tầng chung:**
+  1. Hai thẻ tiêu đề: thẻ v2 + shot tiêu đề cũ s02. Nay thẻ v2 thế vào đúng chỗ shot cũ.
+  2. Chớp trắng thừa sau thẻ cũ: chuyển s02 (đen) → s03 (sepia) bị nhận là "vào hồi tưởng". Nay không đặt chuyển cảnh kề shot tiêu đề.
+  3. Nền thẻ đầu đen kịt: nền lấy khung đầu tập, mà đó là lúc mờ vào. Nay lấy giữa shot sáng có người.
+- **T53**: lỗi 79 → 7. **T54** (tập mới, 83 shot): 36 → 5, CV 0,41, không cắt nhảy, không cú > 8 s.
+
 Lưu ý khi chấm: phim-review đếm T51 được 87 cắt trong 10'33" bằng máy dò cảnh trên video, còn số mốc máy trong shot là 163. Chênh nhau có thể vì máy dò không bắt được các cú OTS/ cận cùng tông màu. Vì vậy chấm mặt 10 phải xem cả video lẫn số đo của `dungphim.mjs`.

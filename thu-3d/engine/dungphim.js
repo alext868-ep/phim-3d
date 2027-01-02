@@ -255,7 +255,12 @@ export function kiemNhip(cuts, shots, tong) {
 // chuyen[ma] = {kieu: 'mo-cheo' | 'den' | 'trang' | 'lia', dai} — chuyển VÀO shot ma (đè lên biên shot trước → ma, không đổi tổng thời lượng)
 export function keHoachTap(shots, cuts, tong) {
   const chuyen = {}; const loc = s => /sepia|grayscale/.test(s.S.hk?.loc || '');
-  shots.forEach((s, i) => { if (!i) return; const p = shots[i - 1]; if (s.S.chuyen) { chuyen[s.ma] = typeof s.S.chuyen === 'string' ? { kieu: s.S.chuyen, dai: 0.5 } : s.S.chuyen; return; }
+  // shot tiêu đề cũ của tập (phim-3d: s02 đen 2,6 s chữ "TIÊN NGHỊCH") → thẻ tiêu đề v2 thay vào đúng chỗ đó; không đặt chuyển cảnh kề nó (Mac soát T52: hai thẻ + chớp trắng thừa)
+  const td = shots.find(s => s.t0 < 90 && s.DAI <= 5 && (s.S.chu || []).some(c => c.kieu === 'tieu-de'))?.ma || null;
+  const sang = s => !/sepia|grayscale|brightness\(0(\.[0-3])?\)/.test(s.S.hk?.loc || '') && Object.values(s.S.nv || {}).some(d => !d.nen) && s.DAI >= 2;
+  const iTD = td ? shots.findIndex(s => s.ma === td) : 0; const nTD = shots.slice(iTD + 1).find(sang) || shots.find(sang);
+  const nTS = [...shots].reverse().find(sang);
+  shots.forEach((s, i) => { if (!i) return; const p = shots[i - 1]; if (s.ma === td || p.ma === td) return; if (s.S.chuyen) { chuyen[s.ma] = typeof s.S.chuyen === 'string' ? { kieu: s.S.chuyen, dai: 0.5 } : s.S.chuyen; return; }
     if (p.S.hk?.fade_ra || s.S.hk?.fade_vao) return; // shot đã tự mờ
     const doiNoi = s.S.boicanh !== p.S.boicanh, doiGio = s.S.gio !== p.S.gio;
     if (loc(s) !== loc(p)) { chuyen[s.ma] = { kieu: 'trang', dai: 0.5, ly_do: 'hồi tưởng' }; return; }
@@ -271,5 +276,5 @@ export function keHoachTap(shots, cuts, tong) {
     const L = (s.LINES || []).filter(l => l.text); const d = (s.loai === 'danh' ? 3 : /cang/.test(s.loai) ? 2 : 0) + L.filter(l => /[!?]/.test(l.text)).length + ((s.S.hk?.va || []).length ? 1 : 0) + (s.S.hk?.loe ? 0.5 : 0);
     if (d > 0 && (!tot || d > tot.d)) tot = { d, s }; }
   const moc = tot ? { shot: tot.s.ma, tu: +(tot.s.t0 + Math.max(0, Math.min(tot.s.DAI - 5, 0.2))).toFixed(2), dai: +Math.min(5, Math.max(3, tot.s.DAI)).toFixed(2) } : null;
-  return { chuyen, moc };
+  return { chuyen, moc, the_td: td, nen_td: nTD ? { shot: nTD.ma, t: +(nTD.DAI * 0.5).toFixed(2) } : null, nen_ts: nTS ? { shot: nTS.ma, t: +(nTS.DAI * 0.5).toFixed(2) } : null };
 }

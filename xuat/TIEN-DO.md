@@ -3,6 +3,14 @@
 - Vòng lặp: làm xong tập N (nháp → soát → nét) → phim-review rút kinh nghiệm TỪ TẬP N (xuat/KINH-NGHIEM-TAP-NN.md: cái gì chưa tốt, cải tiến gì) → các phiên áp MỌI cải tiến vào engine/ công thức → dùng cho tập N+1 → tập N+1 xong lại rút kinh nghiệm cho N+2… Mỗi tập phải tốt hơn tập trước.
 - Cải tiến engine chỉ cần có trước khi tập kế tiếp render; không chờ, không quay lại.
 
+## DỰNG v2 — LƯỢT 6 (phim-dung-phim 03/01/2027) — sửa 3 lỗi Mac soát T52 · RENDER LẠI: chỉ GHÉP lại T52; T53, T54 dựng nháp bình thường
+Cảm ơn Mac đã sửa chuỗi xfade (ghép từng đoạn). Đã sửa tầng chung ba lỗi Mac báo:
+- **Hai thẻ tiêu đề**: thẻ v2 nay THẾ vào đúng chỗ shot tiêu đề cũ (s02 đen 2,6 s chữ "TIÊN NGHỊCH"), giữ nguyên thời lượng. Thứ tự: móc câu → "Tập trước" → thẻ → tập.
+- **Chớp trắng thừa**: không còn chuyển cảnh nào kề shot tiêu đề.
+- **Nền thẻ đen kịt**: nền lấy giữa shot sáng có người (T52: s31; thẻ "Tập sau": s89). Thêm phông đậm dự phòng DejaVuSans-Bold cho Docker.
+1. **Mac — T52**: chỉ cần ghép lại, không render hình: `git pull && cd thu-3d && node dung_tap.mjs tap-52 --w 854 --h 480 --chi-ghep` (dung.json tự lập lại) → Releases --clobber. Soát: chỉ MỘT thẻ tiêu đề ở khoảng 14–17 s (sau "Tập trước"), nền thẻ thấy người, không chớp trắng quanh thẻ.
+2. **T53, T54** (Mac đang giữ): dựng nháp như thường, công thức tự áp (lỗi nhịp: T53 79 → 7, T54 36 → 5). Commit `kiem/dung-tap-53.txt`, `kiem/dung-tap-54.txt`.
+
 ## DỰNG v2 — LƯỢT 5 (phim-dung-phim 03/01/2027) — T53 lỗi nhịp 80 → 8 · RENDER LẠI: T53 nháp (tự áp), T52 (đang giữ)
 - Đã nhận bản ghép theo đoạn nhỏ của Mac (1370eb1) và giữ nguyên. Nhật ký `kiem/mau-dung.txt` sạch (hết cú trống).
 - Mới ở tầng chung:

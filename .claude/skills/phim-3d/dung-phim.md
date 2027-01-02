@@ -45,6 +45,8 @@ Ghi tay trong shot: `"chuyen": "den"` hoặc `{"kieu": "khop", "dai": 0.6}` (kh�
 ## 4. Đường cong cả tập (engine tự gán nhịp cho từng CẢNH; cảnh dài > 100 s được chia thành ĐOẠN 50–70 s để có dồn/ lắng ngay trong cảnh thoại dài)
 mở móc câu (15% đầu: dồn) → kể (thường) → lắng (các cảnh êm nhất, 1/3 dưới) → cao trào (cảnh căng nhất ở 50–92%: dồn) → dư âm (cảnh ngay sau cao trào: lắng) → kết treo.
 - **Móc câu**: 3–5 s căng nhất ở 25–85% tập (đòn, câu hỏi, câu thét) chiếu lên trước, mờ ra → **thẻ tiêu đề** (TIÊN NGHỊCH · Tập N · tên tập, 3,2 s) → "Tập trước" → tập.
+- **Thẻ tiêu đề thay đúng chỗ shot tiêu đề cũ** (lượt 6, Mac soát T52 thấy hai thẻ + chớp trắng thừa). Tập có shot tiêu đề trong 90 s đầu (vd s02 đen 2,6 s có chữ `tieu-de`) thì thẻ v2 thế vào đúng khung của shot đó, giữ nguyên thời lượng, âm không lệch. Không đặt chuyển cảnh kề shot này. Tập không có shot tiêu đề thì thẻ chen vào trước thân tập. Thứ tự đầu tập: móc câu → "Tập trước" → thẻ tiêu đề → tập.
+- **Nền thẻ** (lượt 6): khung giữa shot sáng đầu tiên có người, sau shot tiêu đề (`nen_td`). Thẻ "Tập sau" dùng khung giữa shot sáng cuối tập (`nen_ts`). Không lấy khung đầu/ cuối tập vì hay đen do mờ vào/ ra. Phông đậm dự phòng cho Docker: DejaVuSans-Bold (đủ dấu tiếng Việt).
 - **Thẻ chữ** (lượt 3, K10): nền là khung đầu tập (thẻ "Tập sau" thì khung cuối tập) đứng yên, nhoè và tối đi, có viền tối quanh mép. Chữ đậm màu trắng/ vàng nhạt, có viền + bóng, hiện trong 0,35 s rồi tắt trong 0,45 s. Không dùng chữ mảnh trên nền đen.
 - **Kết**: cú cuối giữ lâu → **thẻ "Tập sau · <tên tập sau>"** riêng 3,2 s (chữ "Tập sau" trong shot cuối tự bỏ, hết đè mặt B13) → ghi công.
 
