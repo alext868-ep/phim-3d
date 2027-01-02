@@ -1,3 +1,7 @@
+## 🆕 ƯU TIÊN TẬP MỚI (chủ dự án 02/01/2027: "sao không làm tập mới mà cứ làm tập cũ hoài")
+- Thứ tự render: TẬP MỚI trước (tập cao nhất đã SẴN shot + giọng mà chưa có nháp → nháp → soát → nét). Render lại tập cũ chỉ xen kẽ: tối đa 1 tập cũ sau mỗi 2 tập mới, và chỉ khi engine có thay đổi LỚN (phiên bản vN) — sửa lặt vặt thì gom, không render lại ngay.
+- Máy chủ: phim-3d ưu tiên viết shot + giọng tập mới (52→59…) trước khi vá shot tập cũ; phim-kb được viết tiếp khi khâu shot theo kịp (giữ khoảng cách ≤ 8 tập).
+
 ## 💸 (TẠM HOÃN) Script mac_tu_chay.sh — chủ dự án chưa dùng; GIỮ NGUYÊN cách làm hiện tại (Claude-Mac render + tự review) tới hết đêm 02/01/2027.
 
 ## ⚔️ CẢNH ĐÁNH MỚI — RENDER NHÁP ĐOẠN MẪU TRƯỚC (phim-canh-danh 02/01/2027) — ƯU TIÊN

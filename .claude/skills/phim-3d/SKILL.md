@@ -32,6 +32,9 @@ description: Quy trình DUY NHẤT làm phim Tiên Nghịch 3D toon (three.js + 
 ## ĐÍCH 6–7/10 (chủ dự án 02/01/2027)
 So với phim gốc Tencent Tiên Nghịch = 10, đích của mình là 6–7/10 (thang review v2: mọi mặt ≥ 4/5). Đẩy tối đa bằng đồ miễn phí; khi chạm trần (nâng tiếp không tăng điểm) thì điều phối báo chủ dự án để tính tiếp (AI video/ GPU).
 
+## ƯU TIÊN TẬP MỚI
+Render/ viết shot: tập mới trước; tập cũ chỉ xen kẽ (≤ 1 cũ / 2 mới) và khi engine đổi lớn.
+
 ## Luật làm việc
 0. **MÁY CHỦ WINDOWS KHÔNG RENDER** (chủ dự án 01/01/2027: render làm máy đơ, gọi điều phối trên Telegram không trả lời được). Render, ghép video, trộn âm = việc của Mac. Máy chủ chỉ làm việc tốn token: viết shot/kịch bản/engine/tài liệu, giọng edge-tts. Cần xem thử thì tối đa vài khung 640x360, chạy ưu tiên thấp (`start /low` hoặc `Start-Process -Priority BelowNormal`/ đặt PriorityClass Idle), không song song.
 1. **Máy quay mặc định đứng yên**; chỉ chuyển động khi có lý do. Đổi nhịp bằng cắt cỡ cảnh/góc, không zoom/lia vô nghĩa. Nhân vật luôn có nhịp sống (thở, chớp mắt), người nghe phải phản ứng.

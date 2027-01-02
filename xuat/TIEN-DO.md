@@ -1,3 +1,7 @@
+## 🆕 ƯU TIÊN TẬP MỚI (chủ dự án 02/01/2027: "sao không làm tập mới mà cứ làm tập cũ hoài")
+- Thứ tự render: TẬP MỚI trước (tập cao nhất đã SẴN shot + giọng mà chưa có nháp → nháp → soát → nét). Render lại tập cũ chỉ xen kẽ: tối đa 1 tập cũ sau mỗi 2 tập mới, và chỉ khi engine có thay đổi LỚN (phiên bản vN) — sửa lặt vặt thì gom, không render lại ngay.
+- Máy chủ: phim-3d ưu tiên viết shot + giọng tập mới (52→59…) trước khi vá shot tập cũ; phim-kb được viết tiếp khi khâu shot theo kịp (giữ khoảng cách ≤ 8 tập).
+
 # Tiến độ phim Tiên Nghịch chương 1–10
 
 **Phân công (chủ dự án chốt):** máy chủ Windows = kịch bản, shot, engine, giọng edge-tts. **Mac = render + trộn âm + ghép từng tập + ghép tổng.** Máy chủ KHÔNG render nữa. Hướng dẫn cài/chạy: `VIEC-MAC.md` mục "RENDER TRÊN MAC".
