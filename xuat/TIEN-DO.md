@@ -29,6 +29,13 @@ Hệ thống mới: công thức `shot/tran_dau.py` (6 pha biến nhịp, tự k
 2. **Đạt → RENDER LẠI CÁC TRẬN** (phim-3d viết lại khối đánh bằng `tran_dau`, rồi Mac render nháp → nét), theo số shot đánh hiện có: **T39 (39 shot), T35 (30), T37 (30), T42 (17), T38 (16), T46 (12), T24 (11), T29 (9), T03, T06, T34, T47 (6–7), T02, T13, T20, T25, T28 (5)**, rồi T04, T05, T08, T11, T15, T17, T18, T22, T26, T27, T40 (3–4) và các tập 1–2 shot (T01, T07, T09, T10, T12, T14, T19, T21, T30, T32, T36, T44, T48, T50). Gộp vào đợt render lại v2 cùng kiến trúc/ cầm nắm.
 
 
+## RENDER LẠI VÌ KIẾN TRÚC — lượt 3 (phim-kien-truc 02/01/2027) — gộp đợt render toàn bộ tiếp theo
+Không sửa shot, chỉ render lại:
+- `dai-trach` (Vương gia đại trạch: nhà chính 5 gian đấu củng/ chấn song, cổng 王府 + sư tử đá thật, tường vôi mũ ngói): tập 2, 3, 4, 11
+- `nha-vuong` + `tam_hop` (tam hợp viện nhà ngói mới): tập 30, 31, 32
+- `trung-tam` (quảng trường tượng trăm trượng: điện sập, tường thành, tháp gãy): tập 45, 46 · `ho-to-ong` (quần thể sập quanh hố): tập 44, 45
+Ảnh thử: `xuat/anh-thu/KT-dai-trach-T2-s11.jpg`, `KT-trung-tam-ho-to-ong-T45-T44.jpg`.
+
 ## RENDER LẠI VÌ KIẾN TRÚC — lượt 2 (phim-kien-truc 02/01/2027): đại điện, phế tích, Đằng gia thành — gộp đợt render toàn bộ tiếp theo
 Không sửa shot (mặt bằng/ chỗ ngồi/ đường đi giữ nguyên), chỉ render lại:
 - `dai-dien` (nội thất đại điện chính Hằng Nhạc: tượng tiên hiền, ngai, cột rồng, trần tảo tỉnh, thảm đỏ): tập 6, 17, 18, 19, 28

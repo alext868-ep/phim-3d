@@ -207,7 +207,7 @@ export function phong(parent, o) {
   if (!xa) { const cua = o.cua ?? 0; mesh(new THREE.PlaneGeometry(1.2, 2.1), giaM('cuaP' + (o.sangDen ? 1 : 0), () => toon(0xffffff, texCua(o.sangDen))), g, [cua, hn + 1.05, d / 2 + 0.06], { cast: false }); if (o.mo) box(g, 0.56, 2.0, 0.05, go, [cua - 0.35, hn + 1.05, d / 2 + 0.35], { rot: [0, -1.2, 0] });
     for (const x of o.cuaSo || [-w / 3, w / 3]) { if (Math.abs(x - cua) < 1.0) continue; mesh(new THREE.PlaneGeometry(1.2, 0.95), giaM('soP' + (o.sangDen ? 1 : 0), () => toon(0xffffff, texCua(o.sangDen), o.sangDen ? { emissive: 0x3a2006 } : {})), g, [x, hn + 1.65, d / 2 + 0.06], { cast: false }); box(g, 1.35, 0.1, 0.14, go, [x, hn + 1.12, d / 2 + 0.1], { outline: false }); } }
   maiCong(g, { w: w + 0.2, d: d + (o.hien && !xa ? 1.6 : 0.2), h: o.mai || Math.max(1.2, d * 0.38), kieu: o.kieu || 'hiet', ngoi: o.ngoi || 'xam', cu, reu: o.reu, xa, over: 0.6, lift: o.lift ?? 0.32, sweep: 0.2, nocThu: false, vi: [0, hn + h + 0.12, o.hien && !xa ? 0.7 : 0] });
-  if (o.khoi) g.userData.khoi = g.localToWorld(V(w / 2 - 0.8, h + 1.8, -0.6));
+  if (o.khoi) { g.updateMatrixWorld(true); g.userData.khoi = g.localToWorld(V(w / 2 - 0.8, h + 1.8, -0.6)); }
   return g;
 }
 
@@ -452,5 +452,24 @@ export function tuongThanhDo(parent, a, b, o = {}) {
   const g = new THREE.Group(); g.position.copy(A); g.rotation.y = -Math.atan2(B.z - A.z, B.x - A.x); parent.add(g);
   const sh = new THREE.Shape(); sh.moveTo(0, 0); let x = 0; while (x < L) { const y = r() < 0.25 ? H * (0.1 + r() * 0.3) : H * (0.75 + r() * 0.25); sh.lineTo(x, y); x += 1 + r() * 3; if (y > H * 0.7) { sh.lineTo(x, y); sh.lineTo(x, y + 0.9); x += 1.2; sh.lineTo(x, y + 0.9); sh.lineTo(x, y); } } sh.lineTo(L, H * 0.5); sh.lineTo(L, 0); sh.lineTo(0, 0);
   mesh(new THREE.ExtrudeGeometry(sh, { depth: o.day || 3, bevelEnabled: false }), giaM('thanhDo', () => toon(0x6e665a)), g, [0, 0, 0], { outline: o.xa ? false : 0.02, cast: !o.xa });
+  return g;
+}
+
+// sư tử đá canh cổng: bệ tu di – thân ngồi chồm – bờm xoăn (cụm cầu) – đầu to mắt lồi – miệng há – chân trước đè tú cầu (đực) / sư tử con (cái)
+// o { rot, co, cai (cái: đè sư tử con), mau }
+export function suTuDa(parent, pos, o = {}) {
+  const g = new THREE.Group(); g.position.set(...pos); g.rotation.y = o.rot || 0; g.scale.setScalar(o.co || 1); parent.add(g);
+  const da = giaM('stDa' + (o.mau || 0), () => toon(o.mau || 0x9a968c)), toi = giaM('stToi' + (o.mau || 0), () => toon(new THREE.Color(o.mau || 0x9a968c).multiplyScalar(0.7))), ol = 0.012, sx = o.cai ? -1 : 1;
+  box(g, 1.1, 0.25, 1.3, toi, [0, 0.12, 0], { outline: ol }); box(g, 0.9, 0.45, 1.1, da, [0, 0.47, 0], { outline: ol }); box(g, 1.05, 0.14, 1.25, toi, [0, 0.76, 0], { outline: false }); // bệ
+  mesh(new THREE.SphereGeometry(0.38, 12, 10), da, g, [0, 1.12, -0.18], { scale: [1.0, 0.85, 1.25], outline: ol }); // mông + chân sau
+  mesh(new THREE.CylinderGeometry(0.26, 0.34, 0.75, 10), da, g, [0, 1.42, 0.02], { rot: [0.25, 0, 0], outline: ol }); // ngực
+  for (const s of [-1, 1]) mesh(new THREE.CylinderGeometry(0.09, 0.11, 0.6, 8), da, g, [s * 0.2, 1.1, 0.3], { outline: false }); // chân trước
+  const dau = new THREE.Group(); dau.position.set(0, 1.95, 0.18); g.add(dau);
+  mesh(new THREE.SphereGeometry(0.3, 12, 10), da, dau, [0, 0, 0], { scale: [1.1, 1.0, 0.95], outline: ol });
+  for (let i = 0; i < 14; i++) { const a = i / 14 * Math.PI * 2; mesh(new THREE.SphereGeometry(0.1, 7, 5), toi, dau, [Math.cos(a) * 0.3, Math.sin(a) * 0.3 + 0.02, -0.08], { outline: false }); } // bờm xoăn
+  for (const s of [-1, 1]) mesh(new THREE.SphereGeometry(0.06, 8, 6), toi, dau, [s * 0.11, 0.08, 0.27], { outline: false }); // mắt lồi
+  mesh(new THREE.SphereGeometry(0.13, 10, 8), da, dau, [0, -0.08, 0.27], { scale: [1.3, 0.8, 0.9], outline: false }); mesh(new THREE.BoxGeometry(0.2, 0.05, 0.06), giaM('mieng', () => toon(0x4a3a30)), dau, [0, -0.16, 0.32], { outline: false }); // mõm + miệng há
+  if (o.cai) { mesh(new THREE.SphereGeometry(0.13, 10, 8), da, g, [sx * 0.2, 0.95, 0.45], { outline: false }); mesh(new THREE.SphereGeometry(0.09, 10, 8), da, g, [sx * 0.2, 1.1, 0.52], { outline: false }); }
+  else mesh(new THREE.SphereGeometry(0.16, 12, 10), toi, g, [sx * 0.24, 0.98, 0.45], { outline: 0.006 }); // tú cầu
   return g;
 }
