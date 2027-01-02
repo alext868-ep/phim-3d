@@ -19,7 +19,7 @@ import { NhanVat, datTuThe, daDungTam, ngoiVai } from './engine/nhanvat.js';
 import { tuThe, giaTri } from './engine/hanhdong.js';
 import { BOICANH, anhSang, ghe, banGhe, denDau, khoi, xeNgua, denLong, nguoiDon, bachHo, CHO_NGUOI, chum, coPhuon, dongCui, chauCay, denCot } from './engine/boicanh.js';
 import { phiKiem, vetSang, laBay, buiNang, domSang, camDo, doVat, duong, kiemQuang, truongHong, cuonGio, loeDau, bayMau, loeDiem, vetMau, songKhi, hut, suong, buiNo, tiaLua, haoQuang, vetChem } from './engine/hieuung.js';
-import { datMay, tienCanh, phuMay, phuMayDanh, cuuKhung, NV_MESH } from './engine/mayquay.js';
+import { datMay, tienCanh, phuMay, phuMayDanh, phuThoai, cuuKhung, NV_MESH } from './engine/mayquay.js';
 import { DienAnh, chuThe } from './engine/dienanh.js';
 import { phapTran, kiemKhi, vongChem, vetTay, vaCham, hatLinh } from './engine/hieuung3.js';
 import { taoHo, nguaXe, taoThu } from './engine/thucanh.js';
@@ -142,6 +142,7 @@ await Promise.all(Object.entries(defs).map(async ([id, d]) => {
     k.capNhat.push(t => { const q = nv.root.position, y1 = nv.diem('dau').y, hh = Math.max(0.1, y1 - q.y); k.FX.emit(V(q.x, q.y + hh * 0.6, q.z), hh * 1.5, H, 0.16); for (let i = 0; i < 26; i++) { const ph = (t * 0.35 + i / 26) % 1, a = i * 2.4 + t * 0.8; k.FX.emit(V(q.x + Math.cos(a) * hh * 0.28 * (1 - ph * 0.5), q.y + (ph - 0.15) * hh, q.z + Math.sin(a) * hh * 0.28 * (1 - ph * 0.5)), hh * 0.03, H, 0.6 * (1 - ph)); } }); }
   for (const c of d.cam || []) camDo(k, nv, c[0], c[1] || 'rightHand', c[2] || {});
 }));
+if (S.phu_thoai !== false && Array.isArray(S.may)) S.may = phuThoai(S, LINES, DAI, defs); // phủ thoại tự động: không giữ một góc > 8 s khi có thoại (backlog B4)
 const ctx = { nv: NV, camera: k.camera, seed: (S.ma || 'x').length }; k._ctx = ctx; ctx.defs = defs; ctx.khungTuDong = S.khung_tu_dong; ctx.ongTuDong = S.ong_tu_dong; ctx.mayTho = S.may_tho;
 // ---- quần chúng VRM: chọn ít chỗ trong khung hình (ít mà thật), nhuộm áo khác nhau, nhịp sống nhẹ ----
 {

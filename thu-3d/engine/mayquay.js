@@ -14,6 +14,7 @@ export const ongSangFov = mm => 2 * Math.atan(10.125 / mm) * 180 / Math.PI; // k
 const EM = { sm: x => sm(x), lin: x => clamp(x), vao: x => { x = clamp(x); return x * x * x; }, ra: x => { x = clamp(x); return 1 - Math.pow(1 - x, 3); }, mem: x => { x = clamp(x); return x * x * x * (x * (6 * x - 15) + 10); } };
 const CO = { toan: [2.3, 'hong', 0.05], 'toan-than': [2.3, 'hong', 0.05], trung: [1.15, 'nguc', 0.12], can: [0.62, 'dau', 0.0], 'dac-ta': [0.32, 'dau', -0.02] }; // [cao khung (m), bộ phận nhìn, nâng điểm nhìn]
 const MAC = { // mặc định theo kiểu
+  'qua-vai-diem': { ong: 35, co: 'trung', dof: 0.6 },
   'toan-canh': { ong: 24, co: 'toan', goc: 35, xa: 14, cao: 4.5, khung: 'giua', y: -0.18 },
   'toan-than': { ong: 35, co: 'toan', goc: 30, cao: 0.2 },
   trung: { ong: 50, co: 'trung', goc: 30, cao: 0.0, dof: 0.5 },
@@ -51,6 +52,9 @@ function kieuShot(q, ctx) {
     p = vai.clone().addScaledVector(D, -lui).addScaledVector(benV, 0.42 + (q.rong ?? 0)).add(V(0, 0.1 + (q.cao || 0), 0));
     n = nv.diem(q.co === 'can' ? 'dau' : 'co').add(V(0, q.co === 'can' ? 0 : 0.08, 0));
     xs = q.khung ?? 'tu'; ys = 0.12;
+  } else if (K === 'qua-vai-diem') { // qua vai nv nhìn về điểm q.diem (nguồn tiếng, quầng sáng, vật ở xa); nhìn giữa đầu người và nguồn → cả hai trong khung
+    const N = V3(q.diem || [0, 2, -4]); const D = N.clone().sub(nv.root.position); D.y = 0; D.normalize(); const lat = V(-D.z, 0, D.x).multiplyScalar(q.ben ?? 1);
+    p = nv.diem('co').addScaledVector(D, -(q.xa ?? 1.1)).addScaledVector(lat, 0.45).add(V(0, 0.12 + (q.cao || 0), 0)); n = nv.diem('dau').lerp(N, 0.45); xs = q.khung ?? 0; ys = 0;
   } else if (K === 'hai-nguoi') { // hai người theo chiều sâu: nv gần máy (mép khung), doi sâu phía sau
     const D = doi.root.position.clone().sub(nv.root.position); D.y = 0; const L = D.length(); D.normalize();
     p = nv.diem('co').addScaledVector(D, -(q.xa ?? 1.6)).addScaledVector(benV, 0.9 + (q.rong ?? 0)).add(V(0, q.cao ?? 0.05, 0));
@@ -256,4 +260,29 @@ export function phuMayDanh(cfg, S, dai) {
     moc(t, mau[i % mau.length](i)); i++; t += nhip * (0.8 + 0.4 * ((i * 37) % 10) / 10);
   }
   return out;
+}
+
+// ---------- PHỦ THOẠI TỰ ĐỘNG (backlog B4, phim-my-thuat) ----------
+// Mốc máy nào giữ một góc > gioi_han (8 s) trong khi có thoại → chèn góc phủ mỗi ~3,5 s: OTS/ cận người nói, phản ứng người nghe; người nói không có hình
+// (giọng Tư Đồ Nam trong quầng đỏ, tiếng vọng) → qua vai người nghe nhìn vào nguồn (quang-do/ `nguon`), cận người nghe, cận nguồn, góc thấp người nghe.
+// Tắt cả shot: "phu_thoai": false; một mốc: "phu": false; đổi ngưỡng/ nguồn: "phu_thoai": {"gioi_han": 10, "nguon": [x,y,z]}.
+export function phuThoai(S, LINES, dai, defs) {
+  const cfg = typeof S.phu_thoai === 'object' ? S.phu_thoai : {}; const GH = cfg.gioi_han ?? 8; const L0 = S.may || []; if (!Array.isArray(L0) || !L0.length) return L0;
+  const chinh = Object.keys(defs || {}).filter(id => !defs[id].nen);
+  const qd = (S.hu || []).find(h => h.loai === 'quang-do'); const nguon = cfg.nguon || (qd && (qd.ha_vi || qd.vi)) || null;
+  const out = [];
+  L0.forEach((c, i) => { out.push(c); const t0 = c.t ?? 0, t1 = L0[i + 1]?.t ?? dai; if (t1 - t0 <= GH || c.phu === false) return;
+    const nhip = []; for (const l of LINES) { if (!l.text) continue; const a = Math.max(l.at, t0 + 0.6), b = Math.min(l.at + (l.dur || 2), t1 - 0.8); for (let x = a; x < b - 1; x += 3.5) nhip.push({ t: x, l }); }
+    if (!nhip.length) return; let lan = 0, tCuoi = t0;
+    for (const { t: tc, l } of nhip) { if (tc - tCuoi < 2.2) continue; const noi = chinh.includes(l.nv) ? l.nv : null; const nghe = chinh.find(id => id !== noi) || null;
+      let m = null;
+      if (noi && nghe) m = lan % 3 === 2 ? { kieu: 'can', nv: nghe, doi: noi, ong: 80 } : lan % 2 ? { kieu: 'can', nv: noi, doi: nghe, ong: 80 } : { kieu: 'ots', nv: noi, doi: nghe };
+      else if (noi) m = lan % 2 ? { kieu: 'can', nv: noi, ong: 80, goc: 30 } : { kieu: 'trung', nv: noi, ong: 50, goc: -35 };
+      else if (nghe && nguon) { const N = Array.isArray(nguon) ? nguon : [0, 2, -4]; const k3 = lan % 4;
+        m = k3 === 0 ? { kieu: 'qua-vai-diem', nv: nghe, diem: N, ong: 32 } : k3 === 1 ? { kieu: 'can', nv: nghe, ong: 85, goc: 20 }
+          : k3 === 2 ? { vi: [N[0] * 0.55, Math.max(1.2, N[1] * 0.7), N[2] * 0.55 + 2.2], nhin: N, fov: 46, khung: 'giua' } : { kieu: 'goc-thap', nv: nghe, ong: 28 }; }
+      else if (nghe) m = lan % 2 ? { kieu: 'can', nv: nghe, ong: 85 } : { kieu: 'goc-thap', nv: nghe, ong: 28 };
+      if (!m) continue; out.push({ ...m, t: +(tc - (tc === l.at ? 0.1 : 0)).toFixed(2), tay: 0.15 }); lan++; tCuoi = tc; }
+  });
+  out.sort((a, b) => (a.t ?? 0) - (b.t ?? 0)); const res = []; for (const m of out) { if (res.length && (m.t ?? 0) - (res[res.length - 1].t ?? 0) < 0.9) res[res.length - 1] = m; else res.push(m); } return res;
 }
