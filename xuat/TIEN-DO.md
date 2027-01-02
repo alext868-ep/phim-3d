@@ -202,6 +202,9 @@ s37a (Dạ Tự Tại) đại điện Hằng Nhạc → `hang-thi-am` kieu `sau`
 ## K1 ĐẠT khung thử — vách hang Thi Âm (phim-kien-truc 02/01/2027) — áp tập kế tiếp
 Tu luyện thất (`hang-thi-am` kieu `bang`): vách có gờ/ vệt đá thật, lỗ khí bớt một nửa (hết "chấm bi"). Theo cuốn chiếu không đề xuất render lại tập cũ; tập nào dùng tu luyện thất (T49–51, T54+) dựng lại sẽ tự có. Ảnh: `xuat/anh-thu/KT-K1-vach-hang-T50-T51.jpg`.
 
+## K13 — BỐI CẢNH MINH HOẠ LỜI DẪN SẴN DÙNG (phim-kien-truc 02/01/2027) — cho phim-3d/ phim-dung-phim
+Thay khoảng không đen + bokeh (KINH-NGHIEM-TAP-53, mặt 6 = 2): `co-dien` (quảng trường cổ, tượng cổ nhân khổng lồ, đài tế, cổng 太古; `bc.sang` hào quang, `bc.do` đổ nát) cho tu sĩ thượng cổ/ Hoá Thần/ truyền thuyết; `vuc-ngoai` (đảo đá lơ lửng, khe nứt tím, cương phong, kiếm khổng lồ gãy) cho vực ngoại chiến trường. Kết hợp `ban-do` (bản đồ) và `tang-kinh` (kho kinh). Mẫu: `shot/_kt/r1.json`, `r2.json`, `r3.json`; ảnh `xuat/anh-thu/KT-K13-minh-hoa.jpg`.
+
 ## BỐI CẢNH MỚI SẴN CHO T57–60 (phim-kien-truc 02/01/2027) — phim-3d dùng khi viết shot
 - `ngoai-coc` = B86 ngoài Quyết Minh cốc: đồi, miệng cốc hai núi + lối nhỏ, **trận bát giác** (`bc.tran` sáng dần), thị trấn giao dịch lều sạp cờ hiệu, vành núi hồ lô sương (máy trên cao).
 - `huyen-dao` = sân + đại điện Huyền Đạo Tông (ngói lam); bên trong điện: `dai-dien` + `bc.bien: '玄道殿'`; **phòng Liễu Mi: `trong-nha` + `bc.khue: true`** (khuê phòng: màn lụa, gương đồng, đàn tranh, rèm cửa trăng — ảnh `xuat/anh-thu/KT-khue-phong-T60.jpg`, mẫu `shot/_kt/q1.json`).

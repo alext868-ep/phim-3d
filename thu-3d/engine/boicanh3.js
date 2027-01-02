@@ -201,3 +201,41 @@ BOICANH['huyen-dao'] = (k, o) => {
   nuiXa(k, { lop: [[150, 35, '#7a8aa0', 3], [210, 55, '#98a8bc', 5]] });
   return { dien: [0, 2.0, -9.6], san: [0, 0, 2], cong: [0, 0, 14] };
 };
+
+// ---------- MINH HOẠ LỜI DẪN (K13, KINH-NGHIEM-TAP-53): cảnh thật có ánh sáng thay khoảng không đen ----------
+// co-dien: quảng trường cổ thượng cổ — trục −z: hai hàng tượng cổ nhân khổng lồ (cao ~20 m) tâm x ±18, cột x ±9,5, z 0…−90; cổng đá cổ z −100; đài tế giữa z −40; sàn đá cổ nứt có rêu. Người xem đứng quanh (0, 0, 8).
+//   bc.sang: tượng toả hào quang (0..1); bc.do: sụp đổ một phần (tượng đầu gãy, cột đổ). Giờ hợp: hoang-hon/ chieu/ trang-dem.
+BOICANH['co-dien'] = (k, o) => {
+  const s = k.scene;
+  { const t = texLat('#b8b0a0', 1).clone(); t.needsUpdate = true; t.repeat.set(6, 30); mesh(new THREE.PlaneGeometry(40, 200), new THREE.MeshStandardMaterial({ color: 0x9a9284, map: t, roughness: 0.95 }), s, [0, 0, -50], { rot: [-Math.PI / 2, 0, 0], cast: false }); }
+  mesh(new THREE.PlaneGeometry(500, 500), toon(0x6a6456), s, [0, -0.05, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
+  for (const sx of [-1, 1]) for (let i = 0; i < 7; i++) { const z = -4 - i * 14, gay = o.do && i % 3 === 1; const g = tuongTienHien(s, [sx * 18, 0, z], { rot: -sx * Math.PI / 2, co: 5.6, seed: i * 2 + (sx > 0 ? 1 : 0), mau: i % 2 ? 0x8a8478 : 0x9a9488, haoQuang: !!o.sang });
+    if (gay) { g.rotation.z = sx * 0.12; g.position.y = -0.8; } // tượng nghiêng lún
+    const cot = cotDien(s, [sx * 9.5, 0, z - 7], 12, 0.6); if (o.do && i % 2) { cot.rotation.z = sx * 1.45; cot.position.y = 0.6; } }
+  nenDai(s, { vi: [0, 0, -40], w: 12, d: 12, h: 1.5, mau: 0xb0a898 }); luHuong(s, [0, 1.5, -40], 2.2);
+  baiLau(s, { vi: [0, 0, -100], rong: 28, cao: 22, chu: '太古', ngoi: 'den', da: true });
+  for (let i = 0; i < 10; i++) { const a = (i / 10) * Math.PI - Math.PI / 2 + Math.PI, R = 150; phoiCanhXa(k, nuiDa(s, [Math.sin(a) * R, 0, -60 + Math.cos(a) * R], { r: 18, h: 60 + hash(i, 3) * 40, seed: i + 70, mau: 0x6a6460, co: 0x5a6448, n: 5, xa: true }), 0.45); }
+  if (o.sang) { const pl = new THREE.PointLight(0xffd890, 6 * o.sang, 60, 1.2); pl.position.set(0, 14, -30); s.add(pl); k.capNhat.push(t => { for (let i = 0; i < 40; i++) { const z = -4 - (i % 7) * 14, sx = i % 2 ? 1 : -1, ph = (t * 0.2 + hash(i, 5)) % 1; k.FX.emit(V(sx * 18 + (hash(i, 6) - 0.5) * 3, 14 + ph * 10, z), 0.3, [1, 0.88, 0.6], 0.5 * o.sang * (1 - ph)); } }); }
+  if (k.DUST) k.capNhat.push(t => { for (let i = 0; i < 50; i++) k.DUST.emit(V((hash(i, 1) - 0.5) * 30 + Math.sin(t * 0.1 + i) * 2, 1 + hash(i, 2) * 8, -hash(i, 3) * 100), 5 + hash(i, 4) * 6, [0.85, 0.78, 0.68], 0.18); });
+  nuiXa(k, { lop: [[220, 50, '#6a6a78', 3], [300, 80, '#8a8898', 5]] });
+  return { tam: [0, 0, 8], dai: [0, 1.5, -40], cong: [0, 0, -100] };
+};
+
+// vuc-ngoai: vực ngoại chiến trường — đảo đá lơ lửng nhiều tầng quanh (0, 0, −30), khe nứt tím rạch trời, cương phong (vệt gió sáng quét ngang), kiếm khổng lồ gãy cắm đá, mảnh vỡ trôi. Nền: đảo chính dưới chân (0, 0, 0) r 10 cho người đứng.
+//   bc.nut: độ sáng khe nứt (0..1, mặc định 0.8); bc.gio: cương phong (0..1, mặc định 0.7)
+BOICANH['vuc-ngoai'] = (k, o) => {
+  const s = k.scene, daV = daMat('#5a5260', 0.1, 4);
+  const dao = (x, y, z, r, seed) => { const g = new THREE.IcosahedronGeometry(1, 3), P = g.attributes.position; for (let i = 0; i < P.count; i++) { const v = V(P.getX(i), P.getY(i), P.getZ(i)); const n = 1 + 0.3 * nhieu(v.x * 2 + seed, v.y * 2, v.z * 2 - seed); if (v.y > 0.2) v.y = 0.2 + (v.y - 0.2) * 0.15; else v.y *= 1.6; v.multiplyScalar(n); P.setXYZ(i, v.x, v.y, v.z); } g.computeVertexNormals(); const m = mesh(g, daV, s, [x, y, z], { scale: [r, r, r], cast: false }); return m; };
+  dao(0, -2.2, 0, 10, 1); { const mat = mesh(new THREE.CircleGeometry(9.5, 32), daMat('#6a6270', 0.1, 6), s, [0, 0.02, 0], { rot: [-Math.PI / 2, 0, 0], cast: false }); mat.receiveShadow = true; } // đảo chính (mặt phẳng y 0)
+  for (let i = 0; i < 26; i++) { const a = hash(i, 11) * 6.283, R = 22 + hash(i, 12) * 90, y = -20 + hash(i, 13) * 55, r = 2 + hash(i, 14) * 9; dao(Math.cos(a) * R, y, -30 + Math.sin(a) * R, r, i + 3); }
+  // kiếm khổng lồ gãy cắm trên một đảo xa
+  { const g = new THREE.Group(); g.position.set(-34, 6, -52); g.rotation.set(0.15, 0.6, -0.25); s.add(g); dao(-34, 2, -52, 9, 41); const thep = new THREE.MeshStandardMaterial({ color: 0x8a909a, roughness: 0.4, metalness: 0.6 }); box(g, 2.2, 26, 0.5, thep, [0, 13, 0], { outline: 0.02 }); mesh(new THREE.ConeGeometry(1.6, 4, 4), thep, g, [0.3, 27.5, 0], { rot: [0, Math.PI / 4, 0.3], scale: [1, 1, 0.25], outline: 0.02 }); box(g, 7, 1.2, 1.2, toon(0x5a4a30), [0, 0, 0], { outline: 0.02 }); }
+  // khe nứt tím rạch trời
+  const nut = o.nut ?? 0.8; { const t = canvasTex(1024, 256, (c, w, h) => { c.clearRect(0, 0, w, h); const g0 = c.createLinearGradient(0, 0, 0, h); g0.addColorStop(0, 'rgba(140,60,255,0)'); g0.addColorStop(0.5, 'rgba(230,200,255,1)'); g0.addColorStop(1, 'rgba(140,60,255,0)'); c.fillStyle = g0; c.beginPath(); c.moveTo(0, h / 2); let x = 0; const r = rnd(9); while (x < w) { x += 20 + r() * 40; c.lineTo(x, h / 2 - (6 + r() * 30) * Math.sin(x / w * Math.PI)); } x = w; while (x > 0) { x -= 20 + r() * 40; c.lineTo(x, h / 2 + (6 + r() * 30) * Math.sin(x / w * Math.PI)); } c.fill(); });
+    const m = mesh(new THREE.PlaneGeometry(160, 40), new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: nut, fog: false }), s, [10, 70, -150], { rot: [0.2, 0, -0.35], cast: false }); m.renderOrder = 5;
+    const pl = new THREE.PointLight(0xb070ff, 5 * nut, 260, 1.0); pl.position.set(10, 60, -120); s.add(pl); }
+  // cương phong + mảnh vỡ trôi
+  const gio = o.gio ?? 0.7; k.capNhat.push(t => { for (let i = 0; i < 80 * gio; i++) { const ph = (t * (0.6 + hash(i, 21) * 0.6) + hash(i, 22)) % 1; k.FX.emit(V(-80 + ph * 160, -10 + hash(i, 23) * 60, -20 - hash(i, 24) * 120), 0.25 + hash(i, 25) * 0.4, [0.75, 0.7, 1], 0.35 * gio * Math.sin(ph * Math.PI)); } for (let i = 0; i < 40; i++) k.DUST.emit(V((hash(i, 31) - 0.5) * 100 + Math.sin(t * 0.2 + i) * 4, (hash(i, 32) - 0.2) * 50, -30 + (hash(i, 33) - 0.5) * 120), 0.6 + hash(i, 34), [0.4, 0.36, 0.44], 0.6); });
+  const am = new THREE.AmbientLight(0x6a5a9a, 0.8); s.add(am);
+  return { dao: [0, 0, 0], nut: [10, 70, -150], kiem: [-34, 20, -52] };
+};
