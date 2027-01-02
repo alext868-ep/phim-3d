@@ -14,10 +14,11 @@ const mau = m => (Array.isArray(m) ? m : MAU[m] || MAU.tim);
 
 // ---------- vật liệu năng lượng ----------
 function vatLieu(M) {
-  return new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
-    uniforms: { t: { value: 0 }, mau: { value: new THREE.Vector3(...M) }, hien: { value: 1 }, tan: { value: 0 }, trong: { value: 1 } },
+  return new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide, // alpha nhân sẵn: vừa che nền (đọc rõ giữa trời sáng) vừa cộng sáng
+    blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor, blendEquation: THREE.AddEquation,
+    uniforms: { dac: { value: 0.62 }, t: { value: 0 }, mau: { value: new THREE.Vector3(...M) }, hien: { value: 1 }, tan: { value: 0 }, trong: { value: 1 } },
     vertexShader: `varying vec2 vUv; varying vec3 vN; varying vec3 vV; void main(){ vUv = uv; vec4 w = modelMatrix * vec4(position,1.); vN = normalize(mat3(modelMatrix) * normal); vV = normalize(cameraPosition - w.xyz); gl_Position = projectionMatrix * viewMatrix * w; }`,
-    fragmentShader: `varying vec2 vUv; varying vec3 vN; varying vec3 vV; uniform float t, hien, tan, trong; uniform vec3 mau;
+    fragmentShader: `varying vec2 vUv; varying vec3 vN; varying vec3 vV; uniform float t, hien, tan, trong, dac; uniform vec3 mau;
       float h(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
       float n2(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.-2.*f); return mix(mix(h(i), h(i+vec2(1,0)), f.x), mix(h(i+vec2(0,1)), h(i+vec2(1,1)), f.x), f.y); }
       void main(){
@@ -30,7 +31,7 @@ function vatLieu(M) {
         float mep = smoothstep(hien - 0.06, hien, s) * 1.5;                          // mép đang thành hình sáng rực
         vec3 c = mix(mau * 0.6, mix(mau, vec3(1.), 0.3), fr) + mau * chay * 0.35 + mau * vay + vec3(mep);
         float a = (0.16 + 0.75 * fr + 0.2 * chay + vay * 0.5 + mep) * trong * (1. - tan);
-        gl_FragColor = vec4(c * a, a); }` });
+        float che = clamp(dac + 0.3 * fr, 0., 1.) * trong * (1. - tan); gl_FragColor = vec4(c * a + mau * 0.32 * che * (0.55 + 0.45 * abs(vN.y)), che); }` });
 }
 
 // ---------- đường đầu rồng: Catmull-Rom qua các mốc [t,x,y,z] ----------
@@ -51,15 +52,34 @@ export function linhLong(k, ctx, o) {
   const than = new THREE.Mesh(geo, mat); than.frustumCulled = false; than.renderOrder = 6; than.userData.khongTinh = 1; k.scene.add(than);
   // đầu: sọ + mõm + hàm dưới + hai sừng + bờm gáy — cùng vật liệu năng lượng (uv.x = 0 → luôn hiện cùng đầu)
   const dau = new THREE.Group(); k.scene.add(dau); const mk = (g, p, r, s) => { const uvA = g.attributes.uv; for (let q = 0; q < uvA.count; q++) uvA.setX(q, 0.001); const m = new THREE.Mesh(g, mat); m.position.set(...p); if (r) m.rotation.set(...r); if (s) m.scale.set(...s); m.renderOrder = 6; m.userData.khongTinh = 1; dau.add(m); return m; };
-  const S = R0 * 1.3; // đầu hơi to hơn thân mk(new THREE.SphereGeometry(S, 24, 16), [0, 0, 0], null, [1, 0.8, 1.2]);
-  mk(new THREE.CylinderGeometry(S * 0.22, S * 0.62, S * 1.9, 20, 4), [0, -S * 0.12, S * 1.3], [Math.PI / 2, 0, 0], [1, 1, 0.72]); // mõm thuôn nhiều mặt (không thành mảng phẳng khi cận)
-  const ham = new THREE.Group(); ham.position.set(0, -S * 0.45, S * 0.3); dau.add(ham); { const g = new THREE.CylinderGeometry(S * 0.16, S * 0.46, S * 1.6, 18, 3); const uvA = g.attributes.uv; for (let q = 0; q < uvA.count; q++) uvA.setX(q, 0.001); const m = new THREE.Mesh(g, mat); m.rotation.set(Math.PI / 2, 0, 0); m.position.set(0, 0, S * 1.1); m.scale.set(1, 1, 0.5); m.userData.khongTinh = 1; ham.add(m); }
-  for (const sx of [-1, 1]) mk(new THREE.ConeGeometry(S * 0.1, S * 1.5, 8), [sx * S * 0.5, S * 0.7, -S * 0.5], [-1.1, 0, sx * 0.3]); // sừng nhỏ vuốt ra sau
+  const S = R0 * 1.45; // đầu hơi to hơn thân
+  const ong = (P, r0, r1, n = 14) => { const c = new THREE.CatmullRomCurve3(P.map(q => V(q[0] * S, q[1] * S, q[2] * S))), g = new THREE.TubeGeometry(c, n, 1, 8, false), a = g.attributes.position, q = V(), e = V(); // ống thuôn: sừng, bờm
+    for (let v = 0; v < a.count; v++) { const u = Math.floor(v / 9) / n; c.getPointAt(Math.min(1, u), e); q.fromBufferAttribute(a, v).sub(e).multiplyScalar((r0 + (r1 - r0) * u) * S).add(e); a.setXYZ(v, q.x, q.y, q.z); } return g; };
+  mk(new THREE.SphereGeometry(S, 24, 16), [0, 0, 0], null, [0.92, 0.78, 1.15]); // sọ
+  mk(new THREE.SphereGeometry(S, 24, 16), [0, -S * 0.08, S * 1.35], null, [0.55, 0.4, 1.2]); // mõm
+  mk(new THREE.SphereGeometry(S * 0.23, 14, 10), [0, S * 0.2, S * 2.25], null, [1.5, 0.8, 0.9]); // chóp mũi
+  for (const sx of [-1, 1]) {
+    mk(new THREE.SphereGeometry(S * 0.36, 12, 8), [sx * S * 0.5, S * 0.48, S * 0.6], [0.35, 0, sx * -0.4], [0.9, 0.45, 1.6]); // gờ mày
+    mk(ong([[sx * 0.4, 0.6, -0.1], [sx * 0.75, 1.25, -0.9], [sx * 0.95, 1.45, -1.9], [sx * 0.85, 1.9, -2.8]], 0.17, 0.02), [0, 0, 0]); // sừng cong
+    mk(ong([[sx * 0.78, 1.28, -1.0], [sx * 1.2, 1.75, -1.2], [sx * 1.45, 2.2, -1.7]], 0.09, 0.01, 8), [0, 0, 0]); // nhánh sừng
+    for (let b = 0; b < 5; b++) mk(ong([[sx * 0.75, 0.3 - b * 0.22, -0.35], [sx * (1.35 - b * 0.06), 0.45 - b * 0.34, -1.2], [sx * (1.5 - b * 0.1), 0.35 - b * 0.42, -2.3 + b * 0.12]], 0.15, 0.01, 8), [0, 0, 0]); // bờm má
+    for (let q = 0; q < 4; q++) mk(new THREE.ConeGeometry(S * (q === 3 ? 0.1 : 0.065), S * (q === 3 ? 0.42 : 0.24), 6), [sx * S * (0.44 - q * 0.05), -S * 0.42, S * (1.1 + q * 0.34)], [Math.PI, 0, 0]); // răng trên
+  }
+  const ham = new THREE.Group(); ham.position.set(0, -S * 0.42, S * 0.3); dau.add(ham);
+  const mh = (g, p, r, s) => { const m = mk(g, p, r, s); ham.add(m); return m; };
+  mh(new THREE.SphereGeometry(S, 20, 12), [0, -S * 0.08, S * 0.95], null, [0.46, 0.2, 1.05]); // hàm dưới
+  for (const sx of [-1, 1]) for (let q = 0; q < 3; q++) mh(new THREE.ConeGeometry(S * 0.06, S * 0.24, 6), [sx * S * (0.36 - q * 0.04), S * 0.16, S * (0.9 + q * 0.34)]);
+  mh(ong([[0, -0.2, 1.5], [0, -0.65, 1.4], [0, -1.15, 0.95]], 0.14, 0.01, 8), [0, 0, 0]); // râu cằm
+  // vây lưng răng cưa chạy dọc sống
+  const vg = new THREE.BufferGeometry(), vp = new Float32Array(NS * 6), vn = new Float32Array(NS * 6), vu = new Float32Array(NS * 4), vi = [];
+  for (let i = 0; i < NS; i++) { vu[i * 4] = vu[i * 4 + 2] = i / (NS - 1); vu[i * 4 + 3] = 1; if (i < NS - 1) vi.push(i * 2, i * 2 + 1, i * 2 + 2, i * 2 + 1, i * 2 + 3, i * 2 + 2); }
+  vg.setAttribute('position', new THREE.BufferAttribute(vp, 3)); vg.setAttribute('normal', new THREE.BufferAttribute(vn, 3)); vg.setAttribute('uv', new THREE.BufferAttribute(vu, 2)); vg.setIndex(vi);
+  const vay = new THREE.Mesh(vg, mat); vay.frustumCulled = false; vay.renderOrder = 6; vay.userData.khongTinh = 1; k.scene.add(vay); const lung = V(), tt3 = V();
   const den = o.den !== false ? new THREE.PointLight(new THREE.Color(...M), 0, 14 * co, 1.5) : null; if (den) { den.userData.khongTinh = 1; k.scene.add(den); }
   const tu = o.tu ?? D[0][0], HIEN = o.hien ?? 1.2, tanT = o.tan, TAN = o.tan_dai ?? 0.9;
   const sp = V(), up = V(0, 1, 0), tmp = V(), tmp2 = V(); const bodyPts = [];
   k.capNhat.push((t, frame) => {
-    const on = t >= tu && !(tanT != null && t > tanT + TAN); than.visible = dau.visible = on; if (den) den.intensity = 0; if (!on) return;
+    const on = t >= tu && !(tanT != null && t > tanT + TAN); than.visible = dau.visible = vay.visible = on; if (den) den.intensity = 0; if (!on) return;
     const hienK = clamp((t - tu) / HIEN), tanK = tanT != null ? clamp((t - tanT) / TAN) : 0, xuyen = o.xuyen && t >= o.xuyen[0] && t <= o.xuyen[1] ? 0.45 : 1;
     mat.uniforms.t.value = t; mat.uniforms.hien.value = hienK * 1.08; mat.uniforms.tan.value = tanK; mat.uniforms.trong.value = xuyen;
     // thân: lần ngược đường đầu theo độ dài cung; đường chưa đủ dài (rồng đứng/ vừa ra) → nối tiếp bằng đường cuộn uốn lượn
@@ -73,7 +93,10 @@ export function linhLong(k, ctx, o) {
     for (let i = 0; i < NS; i++) { const s = i / (NS - 1); curve.getPointAt(s, sp); const nn = fr.normals[i], bb = fr.binormals[i];
       const gon = Math.sin(s * 14 - t * 5) * 0.08 * R0; const rr = R0 * (s < 0.08 ? 0.75 + 3 * s : Math.pow(1 - s, 0.55) * (1.02 + 0.08 * Math.sin(s * 30))) + gon; // thuôn đuôi, phồng nhẹ theo nhịp
       for (let j = 0; j < NR; j++) { const a = j / NR * Math.PI * 2, cs = Math.cos(a), sn = Math.sin(a); const q = (i * NR + j) * 3;
-        tmp.set(nn.x * cs + bb.x * sn, nn.y * cs + bb.y * sn, nn.z * cs + bb.z * sn); pos[q] = sp.x + tmp.x * rr; pos[q + 1] = sp.y + tmp.y * rr; pos[q + 2] = sp.z + tmp.z * rr; nor[q] = tmp.x; nor[q + 1] = tmp.y; nor[q + 2] = tmp.z; } }
+        tmp.set(nn.x * cs + bb.x * sn, nn.y * cs + bb.y * sn, nn.z * cs + bb.z * sn); pos[q] = sp.x + tmp.x * rr; pos[q + 1] = sp.y + tmp.y * rr; pos[q + 2] = sp.z + tmp.z * rr; nor[q] = tmp.x; nor[q + 1] = tmp.y; nor[q + 2] = tmp.z; }
+      curve.getTangentAt(s, tt3); lung.copy(up).addScaledVector(tt3, -up.dot(tt3)); if (lung.lengthSq() < 0.02) lung.copy(nn); lung.normalize(); const cao = R0 * (i % 3 === 0 ? 1.0 : 0.3) * Math.min(1, s * 12) * Math.pow(1 - s, 0.4), v = i * 6; // gai vây nghiêng ra sau
+      vp[v] = sp.x + lung.x * rr * 0.9; vp[v + 1] = sp.y + lung.y * rr * 0.9; vp[v + 2] = sp.z + lung.z * rr * 0.9; vp[v + 3] = vp[v] + lung.x * cao + tt3.x * cao * 0.7; vp[v + 4] = vp[v + 1] + lung.y * cao + tt3.y * cao * 0.7; vp[v + 5] = vp[v + 2] + lung.z * cao + tt3.z * cao * 0.7; for (let q = 0; q < 2; q++) { vn[v + q * 3] = lung.x; vn[v + q * 3 + 1] = lung.y; vn[v + q * 3 + 2] = lung.z; } }
+    vg.attributes.position.needsUpdate = true; vg.attributes.normal.needsUpdate = true;
     geo.attributes.position.needsUpdate = true; geo.attributes.normal.needsUpdate = true; geo.computeBoundingSphere();
     // đầu theo hướng tiếp tuyến
     const tg = curve.getTangentAt(0.001, tmp2).negate(); dau.position.copy(H); dau.lookAt(H.clone().add(tg)); dau.scale.setScalar(clamp(hienK * 3, 0.01, 1) * (1 - tanK * 0.3));
@@ -81,7 +104,7 @@ export function linhLong(k, ctx, o) {
     if (den) { den.position.copy(H); den.intensity = (2.5 + 1.5 * Math.sin(t * 4)) * hienK * (1 - tanK) * co; }
     const vis = hienK * (1 - tanK);
     // mắt rực
-    for (const sx of [-1, 1]) { const e = V(sx * S * 0.45, S * 0.25, S * 0.75).applyMatrix4(dau.matrixWorld); k.FX.emit(e, 0.22 * co, [1, 1, 1], vis); k.FX.emit(e, 0.7 * co, M, 0.55 * vis); }
+    for (const sx of [-1, 1]) { const e = V(sx * S * 0.56, S * 0.3, S * 0.85).applyMatrix4(dau.matrixWorld); k.FX.emit(e, 0.22 * co, [1, 1, 1], vis); k.FX.emit(e, 0.7 * co, M, 0.55 * vis); }
     // râu (hai dải hạt từ mõm, uốn theo thân lệch ra hai bên) + bờm/ vây lưng (hạt bốc theo gió linh lực)
     for (const sx of [-1, 1]) for (let j = 0; j < 26; j++) { const s = j / 26 * 0.22; curve.getPointAt(Math.min(1, s), sp); const fi = Math.min(NS - 1, Math.round(s * (NS - 1))); const off = fr.binormals[fi].clone().multiplyScalar(sx * (R0 * 1.2 + s * 6 * co) ).addScaledVector(fr.normals[fi], Math.sin(s * 30 - t * 6) * 0.3 * co);
       k.FX.emit(sp.clone().add(off), 0.07 * co * (1 - j / 26), j % 3 ? M : [1, 1, 1], 0.8 * vis * (1 - j / 30)); }

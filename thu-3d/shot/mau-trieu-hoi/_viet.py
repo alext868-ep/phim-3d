@@ -43,7 +43,7 @@ shot('r2', dai=4.2, **NEN, nv=dict(vlg=VLGD(quyet=[[0, 'song-chuong', dict(mau='
      am=dict(nen=[['gio', 0.4]], nhac='tran-dai', nhac_to=0.5, sfx=[['gam-rong', 0.85, 1.0, 2.6]]))
 
 # 3 — Đằng Hoá Nguyên biến sắc, lùi; rồng lộn mình lao như chớp (3.8 s)
-HEAD3 = [[0.0, VG[0] + 2, CAO_VG + 7.0, VG[1] + 1], [0.5, VG[0] + 3, CAO_VG + 8.2, VG[1] - 1], [0.9, 1.0, CAO_VG + 5.0, -1.0], [1.6, DH[0] - 3.2, 1.8, DH[1] + 0.5], [3.8, DH[0] - 2.2, 1.6, DH[1] + 0.2]]
+HEAD3 = [[0.0, VG[0] + 2, CAO_VG + 7.0, VG[1] + 1], [0.5, VG[0] + 3, CAO_VG + 8.2, VG[1] - 1], [0.85, -3.5, CAO_VG + 3.0, -1.6], [1.2, -1.0, 3.2, -1.7], [1.6, DH[0] - 4.6, 2.7, DH[1] + 0.3], [3.8, DH[0] - 3.4, 2.5, DH[1] + 0.2]]  # bổ xuống rồi lao NGANG tầm ngực (đầu rồng bán kính ~1,7 m: y ≥ 2,4 kẻo cắm vào đất)
 shot('r3', dai=3.8, **NEN, nv=dict(vlg=VLGD(), dhn=DHND(hd=[dict(hd='dung', vi=DH, huong=-80), dict(hd='di', t0=0.8, tu=DH, den=[DH[0] + 1.6, DH[1] - 0.4], t1=1.7, lui=True, huong=-80), dict(hd='dung', t0=1.7, vi=[DH[0] + 1.6, DH[1] - 0.4], huong=-80)], bieucam=[[0.2, dict(surprised=0.9, angry=0.3)]]), **XEM()),
      hu=[RONG(tu=-1, hien=0.01, duong=HEAD3, gam=[1.2])],
      may=[dict(t=0, kieu='can', nv='dhn', goc=-30, ong=80, tay=0.2), dict(t=0.9, vi=[DH[0] + 2, 1.1, DH[1] + 7], nhin=[DH[0] - 3, 2.5, DH[1]], fov=54, tay=0.8)],
@@ -52,11 +52,11 @@ shot('r3', dai=3.8, **NEN, nv=dict(vlg=VLGD(), dhn=DHND(hd=[dict(hd='dung', vi=D
 
 # 4 — hồn phiên: ba vạn du hồn bủa kín rồng, chui xuyên qua; rồng chạm thân lão — tan thành bụi tím (5.6 s)
 DHP = [DH[0] + 1.6, DH[1] - 0.4]; CO = [DHP[0] - 0.6, 2.4, DHP[1]]
-HEAD4 = [[0.0, DH[0] - 2.2, 1.6, DH[1] + 0.2], [3.2, DH[0] - 1.6, 1.7, DH[1]], [4.4, DHP[0] - 0.4, 1.5, DHP[1]]]
+HEAD4 = [[-3.0, -12.0, 8.5, -4.5], [-1.8, -5.0, 4.0, -1.2], [0.0, DH[0] - 3.4, 2.5, DH[1] + 0.2], [3.2, DH[0] - 2.6, 2.5, DH[1]], [4.4, DHP[0] - 1.2, 2.3, DHP[1]]]  # có lịch sử bay → thân nằm ngang sau đầu
 shot('r4', dai=5.6, **NEN, nv=dict(vlg=VLGD(), dhn=DHND(hd=[dict(hd='dung', vi=DHP, huong=-80, tay='chi')], bieucam=[[3.8, dict(surprised=1.0)]]), **XEM()),
      hu=[RONG(tu=-1, hien=0.01, duong=HEAD4, xuyen=[0.6, 4.0], tan=4.45, tan_dai=1.0), dict(loai='dam-hon', tu=0.4, den=3.6, tu_vi=CO, dich=[DH[0] - 6, 3.5, DH[1] + 0.5], n=320, toc=1.1, xuyen=True, r=2.2)],
      may=[dict(t=0, vi=[DHP[0] + 3.5, 1.6, DHP[1] + 4.5], nhin=[DH[0] - 3, 2.4, DH[1]], fov=52, tay=0.3), dict(t=1.8, vi=[DH[0] - 4.5, 2.4, DH[1] + 3.2], nhin=[DH[0] - 5.5, 3.2, DH[1]], fov=40),  # cận thân rồng: hồn chui vào — đầu này vào, đầu kia ra
-          dict(t=3.9, kieu='toan-than', nv='dhn', goc=60, ong=32, tay=0.4)],
+          dict(t=3.9, vi=[DHP[0] - 1.0, 1.7, DHP[1] + 9.5], nhin=[DHP[0] - 1.6, 1.9, DHP[1]], fov=42, tay=0.4)],
      hk=dict(loe=[[4.45, 0.4]], rung=[[4.45, 0.3]], fade_ra=0.6),
      am=dict(nen=[['gio', 0.5]], nhac='tran-du', nhac_to=0.45, sfx=[['whoosh', 0.4, 0.5, 2.5], ['linh-ngan', 4.45, 0.4, 2.0]]))
 
