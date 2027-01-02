@@ -133,4 +133,12 @@ Tệp T52 review chấm được render lúc 13:07Z, **trước** khi dựng v2 
   - Số chỗ J-cut theo kế hoạch: T52 11, T53 2, T54 3, T55 5. L-cut hầu như không có, vì shot nào cũng mở bằng câu ở 0,3 s.
   - Đã thử trên đoạn giả: 551/551 khung, hình cũ đứng thêm 0,42 s trong lúc tiếng mới đã vào.
 
+## Lỗi nặng XOAY VÒNG (02–03/01/2027)
+- Chủ dự án thấy ở `mau-dung`: nhân vật và cảnh quay tít.
+- **Gốc (không phải do dựng):**
+  1. Người nghe xoay về người nói, mà người nói lại ngồi trên vai người nghe → vòng phản hồi 6 vòng/s (Mac a4069a4).
+  2. `tron()`/ `tu_huong` nội suy hướng không theo đường ngắn nhất (phim-dien-xuat 65f237e).
+- **Phần dựng:** soát tĩnh mọi cú máy T45–T55 + mau-dung, không có cú nào xoay > 90°/s; cảnh xoay là do máy bám nhân vật đang quay.
+- **Lưới an toàn thêm vào `shot.html`:** giới hạn quay thân 240°/s; tự kiểm nhân vật > 360°/2 s và máy > 180°/1 s; `dung_tap` chặn đưa lên khi có lỗi. Bằng chứng: `xuat/anh-thu/xoay-vong-mau-dung-s30.jpg`.
+
 Lưu ý khi chấm: phim-review đếm T51 được 87 cắt trong 10'33" bằng máy dò cảnh trên video, còn số mốc máy trong shot là 163. Chênh nhau có thể vì máy dò không bắt được các cú OTS/ cận cùng tông màu. Vì vậy chấm mặt 10 phải xem cả video lẫn số đo của `dungphim.mjs`.

@@ -29,6 +29,12 @@
   - `kiem_xoay.mjs`: thêm luật máy > 90° trong 1 s mà shot không ghi `quay-vong`/ `duong`/ `xoay_may`; thoát mã 1 khi có lỗi.
   - Đã kiểm: dongtac (chỉ chồng nửa trên/ đầu, không đụng hướng thân), máy `quay-vong` (goc nội suy có giới hạn), máy gắn `vi.nv` (đã có `huong_giu`). **Mac: mau-dung dựng nháp lại bằng bản này.** T46 (40 shot có `theo_nv`, chưa có nháp) phải dựng bằng bản này.
 
+## Xoay vòng — phần phim-dung-phim, bổ sung (03/01/2027)
+- **Đính chính mục ✅ của phim-dung-phim:** trong đó tôi ghi "nội suy góc vẫn đúng đường ngắn nhất". Câu này chỉ đúng cho phép xoay người nghe. phim-dien-xuat (65f237e) tìm thêm gốc thứ hai: `tron()` và `tu_huong` nội suy hướng như số thường (đi −179° → đứng 180° quay ngược cả vòng), nay đã sửa. Danh sách tập cần dựng lại lấy theo mục của phim-dien-xuat: mau-dung, T55, T47, T52, T53, T51, T49, T45, T48, T50.
+- **Máy quay (phần được giao cho phim-dung-phim):** soát tĩnh mọi cú máy T45–T55 + mau-dung sau toàn bộ đường ống (kể cả cú do dựng tự chèn, `quay-vong`, `den.goc`, lia). **Không có cú nào xoay > 90°/s.** Cảnh xoay ở mau-dung là do máy kiểu `can`/`ots` bám hướng nhân vật đang quay tít. Đã hết vì nhân vật được sửa và giới hạn 240°/s trong `shot.html`.
+- `dung_tap` nay chặn đưa lên cả khi gặp dòng `XOAY VÒNG … LỖI NẶNG` của `kiemDienXuat`, không chỉ dòng `xoay vòng` của `shot.html` (trước đây regex phân biệt hoa thường).
+- Mac: khi dựng lại các tập trên, nếu `dung_tap` thoát mã 3 thì xem `kiem/xoay-tap-NN/` để biết shot nào.
+
 ## DỰNG v2 — LƯỢT 14 (phim-dung-phim 03/01/2027) — J/L-cut qua biên shot · RENDER LẠI: chỉ GHÉP lại T52–T55 (gộp với lượt 13)
 - Mới: J-cut qua biên shot. Khi shot sau mở bằng câu của người khác, hình shot trước đứng thêm khoảng 0,4–0,75 s trong lúc tiếng người mới đã vào. Chỉ đổi lúc ghép, không render lại hình, tiếng vẫn khớp.
 - Số chỗ J-cut theo kế hoạch: T52 11, T53 2, T54 3, T55 5.

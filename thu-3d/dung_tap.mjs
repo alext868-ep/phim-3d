@@ -31,7 +31,7 @@ function chay(ma, lan = 0) {
       const r = spawnSync(FF, ['-v', 'error', '-framerate', '24', '-i', path.join(out, 'f%04d.jpg'), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-y', path.join(KD, ma + '.mp4')]);
       fs.writeFileSync(path.join(KD, ma + '.tam'), tam);
       const kt = (log.match(/KIEM .*$/mg) || []).map(x => x.replace(/^.*KIEM /, '')); if (kt.length) { fs.mkdirSync(path.join(ROOT, 'kiem'), { recursive: true }); fs.appendFileSync(path.join(ROOT, 'kiem', tap + '.txt'), kt.join('\n') + '\n'); } // báo lỗi lớp/ vị trí đã tự bù → máy chủ đọc để sửa shot
-      { const xv = kt.filter(x => /xoay vòng/.test(x)), dx = path.join(ROOT, 'kiem', 'xoay-' + tap), fx = path.join(dx, ma + '.txt'); if (xv.length) { fs.mkdirSync(dx, { recursive: true }); fs.writeFileSync(fx, xv.join('\n') + '\n'); } else fs.rmSync(fx, { force: true }); } // lỗi XOAY VÒNG theo từng shot (render lại shot đã sửa thì tự xoá) → cuối dung_tap chặn
+      { const xv = kt.filter(x => /xoay vòng|lỗi nặng/i.test(x)) /* cả dòng "XOAY VÒNG … LỖI NẶNG" của kiemDienXuat (phim-dien-xuat) */, dx = path.join(ROOT, 'kiem', 'xoay-' + tap), fx = path.join(dx, ma + '.txt'); if (xv.length) { fs.mkdirSync(dx, { recursive: true }); fs.writeFileSync(fx, xv.join('\n') + '\n'); } else fs.rmSync(fx, { force: true }); } // lỗi XOAY VÒNG theo từng shot (render lại shot đã sửa thì tự xoá) → cuối dung_tap chặn
       console.log(ma, 'xong', ((Date.now() - t0) / 1000).toFixed(0) + 's', r.status === 0 ? '' : 'LỖI MÃ HOÁ', (log.match(/lỗi trang.*$/m) || [''])[0]);
       fs.rmSync(out, { recursive: true, force: true });
       if (r.status !== 0 && lan < 1) { console.log(ma, 'thử lại'); return chay(ma, lan + 1).then(res); } res();
