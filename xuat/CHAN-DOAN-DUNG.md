@@ -146,4 +146,11 @@ Tệp T52 review chấm được render lúc 13:07Z, **trước** khi dựng v2 
 - Thêm **nhịp thở sau câu nặng** (dien-anh.md §7). Bảng kiểm không còn báo nhầm `chuyen` ở biên kề shot tiêu đề.
 - Lỗi nhịp theo tệp shot: T52 2 → 1 · T53 9 · T54 6 → 4 · T55 7.
 
+## Lượt 16 (03/01/2027)
+- Báo cáo `kiem/dung-tap-NN.txt` nay có dòng **"Mốc mặt 10 (theo số đo tệp shot)"**: đối chiếu từng tiêu chí ở §6 (đều, cắt nhảy, CV, đường cong, thiết lập/ chuyển/ kết/ móc, cú > 8 s), kèm số chỗ J/L-cut. Phần phải xem video vẫn để phim-review.
+- Sửa 2 lỗi tầng chung mà dòng này lộ ra:
+  1. Shot thiền/ luyện công một người có hạt linh/ va chạm tự sinh bị nhận nhầm là trận đấu, nên công thức dựng bỏ qua (T55 s83 mất cú thiết lập). Nay trận cần ≥ 2 người.
+  2. Các bước gộp/ nhịp lại/ nhịp thở đôi khi để lại cú > 7,5 s (T53 s71 8,1 s). Thêm lưới cuối tách đôi bằng cú phản ứng; bước nhịp thở không kéo cú trước quá 7,5 s.
+- **Theo số đo tệp shot:** T52 4 · T53 4–5 (còn 2 `dan-dai` chờ phim-3d) · T54 4 · T55 4. Điểm thật chờ review trên bản dựng lại.
+
 Lưu ý khi chấm: phim-review đếm T51 được 87 cắt trong 10'33" bằng máy dò cảnh trên video, còn số mốc máy trong shot là 163. Chênh nhau có thể vì máy dò không bắt được các cú OTS/ cận cùng tông màu. Vì vậy chấm mặt 10 phải xem cả video lẫn số đo của `dungphim.mjs`.

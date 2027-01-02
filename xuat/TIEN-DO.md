@@ -30,6 +30,13 @@
   - `kiem_xoay.mjs`: thêm luật máy > 90° trong 1 s mà shot không ghi `quay-vong`/ `duong`/ `xoay_may`; thoát mã 1 khi có lỗi.
   - Đã kiểm: dongtac (chỉ chồng nửa trên/ đầu, không đụng hướng thân), máy `quay-vong` (goc nội suy có giới hạn), máy gắn `vi.nv` (đã có `huong_giu`). **Mac: mau-dung dựng nháp lại bằng bản này.** T46 (40 shot có `theo_nv`, chưa có nháp) phải dựng bằng bản này.
 
+## DỰNG v2 — LƯỢT 16 (phim-dung-phim 03/01/2027) — báo cáo tự chấm mốc mặt 10 + 2 lỗi tầng chung · RENDER LẠI: không thêm
+- `kiem/dung-tap-NN.txt` có dòng "Mốc mặt 10 (theo số đo tệp shot)", tự đối chiếu các tiêu chí của `dung-phim.md` §6.
+- Đã sửa:
+  - shot thiền một người có hạt linh bị nhận nhầm là trận đấu, nên mất công thức dựng (T55 s83);
+  - đôi khi còn sót cú > 7,5 s (T53 s71). Đã thêm lưới cuối.
+- Theo số đo, T52–T55 đều đạt mốc 4. Các tập đang dựng lại vì xoay vòng (mau-dung, T45, T47–T53, T55) tự nhận bản này khi Mac `git pull`; không có việc render riêng.
+
 ## DỰNG v2 — LƯỢT 15 (phim-dung-phim 03/01/2027) — nhịp thở sau câu nặng · RENDER LẠI: không thêm
 - Thêm luật nhịp thở (dien-anh.md §7): sau câu mạnh (! ? …, căng/ lắng), cú tự chèn giữ phản ứng thêm khoảng 0,9 s rồi mới cắt; đối đáp dồn thì không giữ. Bảng kiểm hết báo nhầm chuyển cảnh ở biên kề shot tiêu đề.
 - Không có việc render riêng cho lượt này: các tập đang dựng lại vì xoay vòng (mau-dung, T45, T47–T53, T55) và tập mới tự nhận khi Mac `git pull` rồi dựng.

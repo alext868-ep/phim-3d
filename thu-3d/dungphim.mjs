@@ -44,7 +44,7 @@ export function catTap(tap, o = {}) {
       cuts.push({ shot: ma, iS, t: +(s.t0 + c.t).toFixed(2), tl: +c.t.toFixed(2), dur: +dur.toFixed(2), co: coCat(c.m, S), kieu: c.m.kieu || (c.m.vi ? 'tay' : '?'), nv: c.m.nv || (c.m.vi && c.m.vi.nv) || null,
         dong: !!(c.m.den || c.m.duong || c.m.kieu === 'quay-vong'), thoai, loai: loaiTheoNhip(loai, o.truoc ? null : NC[iS].nhip), goc: gocMay(c.m, S), nhip: NC[iS].nhip, dau_shot: i === 0, boicanh: S.boicanh, gio: S.gio, tu: c.m._dung || (c.m._tu ? 'tu' : null), ly_do: c.m.ly_do || S.giu_lau || null }); });
   });
-  if (!o.truoc) { const K = keHoachTap(shots, cuts, t0); for (const s of shots) if (K.chuyen[s.ma]) s.chuyen = K.chuyen[s.ma]; // bảng kiểm tính cả chuyển cảnh/ thẻ do kế hoạch dựng tạo
+  if (!o.truoc) { const K = keHoachTap(shots, cuts, t0); shots.ke = K; for (const s of shots) if (K.chuyen[s.ma]) s.chuyen = K.chuyen[s.ma]; // bảng kiểm tính cả chuyển cảnh/ thẻ do kế hoạch dựng tạo
     const n = +(tap.match(/\d+$/) || [0])[0]; if (T.tap_sau || (n && fs.existsSync(path.join(ROOT, 'shot', 'tap-' + String(n + 1).padStart(2, '0'), 'tap.json'))) || (shots[shots.length - 1]?.S.chu || []).some(c => /Tập sau/i.test(c.text || ''))) shots.the_tap_sau = true; }
   return { T, cuts, shots, tong: t0 };
 }
@@ -66,6 +66,14 @@ function bao(tap, R) {
   out.push(`Theo loại: ` + Object.entries(theoLoai).map(([k, v]) => `${k} ${v.n} cú TB ${f1(v.s / v.n)} s (chuẩn ${CONG_THUC[k] ? CONG_THUC[k].join('–') : '?'})`).join(' · '));
   out.push(`Đường cong (s/cú theo phút): ${cong.join(' → ')}`);
   const nhom = {}; for (const l of L) (nhom[l.ma] ||= []).push(l);
+  // đối chiếu mốc chấm mặt 10 (dung-phim.md §6) — phim-review chấm nhanh; phần "xem video" (J/L-cut, móc câu, thẻ) vẫn phải nhìn tận mắt
+  { const n = k => (nhom[k] || []).length; const m = cuts.map(c => c.dur), tbm = m.reduce((a, x) => a + x, 0) / m.length, cv = Math.sqrt(m.reduce((a, x) => a + (x - tbm) ** 2, 0) / m.length) / tbm;
+    const ph = []; for (let a = 0; a + 30 < tong; a += 60) { const c = cuts.filter(x => x.t >= a && x.t < a + 60); if (c.length) ph.push(60 / c.length); } const cao = ph.length ? Math.max(...ph) / Math.min(...ph) : 1;
+    const K = R.shots.ke || null; const jl = K ? Object.keys(K.jl || {}).length : null;
+    const muc4 = [[n('deu') <= 8, `đều ${n('deu')} ≤ 8`], [n('lap-co') <= 1, `cắt nhảy ${n('lap-co')} ≤ 1`], [cv >= 0.4, `CV ${cv.toFixed(2)} ≥ 0,4`], [cao >= 1.5, `đường cong cao/thấp ${cao.toFixed(2)} ≥ 1,5`],
+      [!n('thiet-lap') && !n('chuyen') && !n('ket') && !n('moc'), `thiết lập/ chuyển/ kết/ móc: ${n('thiet-lap') + n('chuyen') + n('ket') + n('moc')} lỗi`], [!n('tinh-dai'), `cú > 8 s không lý do: ${n('tinh-dai')}`]];
+    const muc3 = !n('tinh-dai') && n('deu') <= 20 && n('lap-co') <= 5 && tbm >= 2.5 && tbm <= 4;
+    const dat4 = muc4.every(x => x[0]); out.push(`Mốc mặt 10 (theo số đo tệp shot): **${dat4 ? (cv >= 0.5 ? '5' : '4') : muc3 ? '3' : '2'}** — ` + muc4.map(([ok, s]) => (ok ? '✓ ' : '✗ ') + s).join(' · ') + (jl != null ? ` · J/L-cut qua biên: ${jl}` : '') + ' (cần xem video: phản ứng, J/L, chuyển cảnh, móc câu, thẻ)'); }
   out.push(`Lỗi nhịp: ${L.length} — ` + Object.entries(nhom).map(([k, v]) => `${k} ×${v.length}`).join(' · '));
   for (const l of L.slice(0, 60)) out.push(`- [${l.ma}] ${l.shot || ''} ${l.t != null ? f1(l.t) + ' s' : ''}: ${l.msg}`);
   if (L.length > 60) out.push(`- … còn ${L.length - 60}`);

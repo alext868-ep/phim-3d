@@ -94,7 +94,7 @@ mở móc câu (15% đầu: dồn) → kể (thường) → lắng (các cảnh 
 - **Viết shot mới (phim-3d)**: đừng chia đều mỗi câu một cú. Để công thức lo, hoặc tự viết theo mục 1–2. Cảnh nào cố ý đứng lâu thì ghi `ly_do`.
 
 ## 6. Mốc chấm mặt 10 "Nhịp dựng & chuyển cảnh" (phim-review dùng, thang v2)
-Đo trước bằng `node thu-3d/dungphim.mjs tap-NN` (hoặc đọc `kiem/dung-tap-NN.txt` do Mac ghi), rồi xem video. **Đếm cú theo tệp này, đừng đếm bằng máy dò cảnh.** Máy dò cảnh trên video bỏ sót nhiều cú OTS/ cận trong cảnh tối: T51 hang đêm chỉ bắt được 87/163 cú (53%), T52 ban ngày bắt 120/139 (86%).
+Đo trước bằng `node thu-3d/dungphim.mjs tap-NN` (hoặc đọc `kiem/dung-tap-NN.txt` do Mac ghi), rồi xem video. Báo cáo có dòng **"Mốc mặt 10 (theo số đo tệp shot)"**, tự đối chiếu các tiêu chí số bên dưới; phim-review chỉ cần xem thêm phần hình. **Đếm cú theo tệp này, đừng đếm bằng máy dò cảnh.** Máy dò cảnh trên video bỏ sót nhiều cú OTS/ cận trong cảnh tối: T51 hang đêm chỉ bắt được 87/163 cú (53%), T52 ban ngày bắt 120/139 (86%).
 | Điểm | Số đo | Xem |
 |---|---|---|
 | 2 | có cú > 8 s không lý do; hoặc "đều" > 20/tập; hoặc CV < 0,3 | hội thoại dài một góc/ toàn cận, cắt giật |

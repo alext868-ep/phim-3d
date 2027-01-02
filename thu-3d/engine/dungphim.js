@@ -48,7 +48,8 @@ export function coCat(m, S) {
 }
 const CANG = /giết|chết|máu|cứu|chạy|nguy|không thể|sao có thể|to gan|láo|cút|dừng tay|đứng lại|hừ|tự bạo|mau|nhanh lên|ngươi dám/i;
 const LANG = /cha |mẹ|phụ thân|mẫu thân|nhớ|lặng|buồn|khóc|lệ|mộ |tiễn|cô độc|năm xưa|ngày trước|tuyết rơi|thở dài|tạm biệt|bảo trọng|con trai/i;
-export function laDanh(S) { return !!(S.toc_do || S.tran || S.may?.tu_dong === 'giao-dau' || (S.hk?.va || []).length >= 2 || (S.hu || []).filter(h => FX_DANH.has(h.loai)).length >= 2); }
+export function laDanh(S) { if (S.toc_do || S.tran || S.may?.tu_dong === 'giao-dau') return true; const nguoi = Object.values(S.nv || {}).filter(d => !d.nen && !d.an).length; // trận cần ≥ 2 người: thiền/ luyện công một người có hạt linh/ va chạm tự sinh không phải trận (T55 s83 bị nhận nhầm → mất cú thiết lập)
+  return nguoi >= 2 && ((S.hk?.va || []).length >= 2 || (S.hu || []).filter(h => FX_DANH.has(h.loai)).length >= 2); }
 export function loaiCanh(S, LINES) {
   if (S.loai_canh) return S.loai_canh; if (laDanh(S)) return 'danh';
   const L = (LINES || []).filter(l => l.text); const txt = L.map(l => l.text).join(' ');
@@ -207,13 +208,18 @@ export function dungPhim(S, LINES, DAI, defs, ctx = {}) {
   for (const l of LINES || []) { if (!l.text || !(/[!?…]|\.\.\./.test(l.text) || CANG.test(l.text) || LANG.test(l.text))) continue; const e = l.at + (l.dur || 2);
     for (let i = 1; i < res.length; i++) { const m = res[i], t = m.t ?? 0; if (!(m._tu || m._dung) || m.giu || t <= e - 0.2 || t >= e + 0.6) continue;
       const nt = e + 0.9, sau = res[i + 1]?.t ?? DAI; const sauCau = (LINES || []).find(x => x.text && x.at > e - 0.05 && x.at < nt + 0.3); // câu kế bắt đầu ngay thì không giữ (đối đáp dồn)
-      if (!sauCau && sau - nt >= 1.0) m.t = +nt.toFixed(2); } }
+      if (!sauCau && sau - nt >= 1.0 && nt - (res[i - 1].t ?? 0) <= 7.5) m.t = +nt.toFixed(2); } } // không kéo cú trước quá 7,5 s (T53 s71 từng thành 8,1 s)
   // (4b) nhịp thở cuối cảnh: shot cuối một cảnh (trước chuyển cảnh) giữ cú cuối ≥ 3,5 s — dư âm trước khi sang cảnh khác
   if (ctx.cuoi_canh && res.length >= 2 && !/cang/.test(loai)) { const k = res.length - 1; const dk = DAI - (res[k].t ?? 0);
     if (dk < 3.5 && !res[k].giu && res[k]._dung !== 'gian' && DAI - (res[k - 1].t ?? 0) <= 7.5 && (res[k]._dung || !(LINES || []).some(l => l.text && Math.abs(l.at - (res[k].t ?? 0)) < 0.35))) res.splice(k, 1); }
   // (5) J-cut cho cú tự chia thoại (phuMay/ phuThoai cắt đúng lúc câu bắt đầu → đều như máy): cú thứ 2, 4… vào người nói trễ 0,45 s (tiếng đi trước hình)
   let j = 0; for (let i = 1; i < res.length; i++) { const m = res[i]; if (!m._tu || m._dung) continue; const l = (LINES || []).find(x => x.text && Math.abs(x.at - 0.12 - (m.t ?? 0)) < 0.05 && x.nv === m.nv);
     if (l && j++ % 2 === 1) { const nt = (m.t ?? 0) + 0.55, nx = res[i + 1]?.t ?? DAI; if (nx - nt > mn && nt - (res[i - 1].t ?? 0) > mn) { m.t = +nt.toFixed(2); m._dung = 'J-cut'; } } }
+  // (5b) LƯỚI CUỐI: sau mọi bước gộp/ tách/ nhịp lại, cú tĩnh có thoại > 7,5 s (không giu/ ly_do) → tách đôi bằng cú phản ứng/ góc khác (T53 s71 còn 8,1 s)
+  res.sort((x, y) => (x.t ?? 0) - (y.t ?? 0));
+  for (let i = 0; i < res.length; i++) { const m = res[i], a = m.t ?? 0, b = res[i + 1]?.t ?? DAI; if (b - a <= 7.5 || m.giu || m.ly_do || m.den || m.duong || m.kieu === 'quay-vong') continue;
+    if (!(LINES || []).some(l => l.text && l.at < b && l.at + (l.dur || 2) > a)) continue; const tc = +(a + (b - a) * 0.52).toFixed(2);
+    const moc = chonMoc(loai, tc + 0.05, { defs, LINES, truoc: m, sau: res[i + 1], lan: lan++, S, ben, phan_ung: true }); if (moc) { res.splice(i + 1, 0, { ...moc, t: tc, tay: 0.1, _dung: 'luoi' }); i++; } }
   // (6) cú do dựng tự chèn/ tự chia: ống ≤ 70 mm cận, ≤ 100 mm đặc tả (máy gần hơn, nền ít nhoè). KHÔNG ghi dof — theo mặc định kiểu máy của phim-my-thuat (0f26d40 hạ xoá phông: cận 0,35, trung/ toàn 0, trần 0,45)
   const NHOE = { can: [70, 0.45], 'dac-ta': [100, 0.6], ots: [null, 0.45], trung: [null, 0.3], 'hai-nguoi': [null, 0.25], 'toan-than': [null, 0.15], 'theo-lung': [null, 0.25], 'goc-thap': [null, 0.3] };
   for (const m of res) { if (!(m._dung || m._tu) || m._dung === 've' || !NHOE[m.kieu]) continue; const [o] = NHOE[m.kieu]; if (o && (m.ong ?? 999) > o) m.ong = o; }
