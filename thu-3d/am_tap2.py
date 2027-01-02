@@ -245,9 +245,7 @@ def main(tap, ra=None):
         kd = os.path.join(HERE, 'kiem'); os.makedirs(kd, exist_ok=True)
         tt = [f'ÂM {tap}: {round(tong, 1)} s · thoại {KIEM["thoai_db"]:.1f} dB · nền −{KIEM["nen_duoi_thoai"]:.1f} · nhạc −{KIEM["nhac_duoi_thoai"]:.1f} · tiếng động −{KIEM["tieng_dong_duoi_thoai"]:.1f} dB dưới thoại',
               'NHẠC: ' + ' · '.join(f'{int(a_ // 60)}:{int(a_ % 60):02d} {k}' for a_, _, k, _ in cues)]
-        open(os.path.join(kd, tap + '-am.txt'), 'w', encoding='utf8').write('
-'.join(tt) + '
-')
+        open(os.path.join(kd, tap + '-am.txt'), 'w', encoding='utf8').write(chr(10).join(tt) + chr(10))
     except Exception as e: print('tóm tắt âm bỏ qua:', e)
     print('ok am v2', ra, round(tong, 1), 's', 'nhạc:', ' → '.join(f'{k}' for _, _, k, _ in cues))
 
