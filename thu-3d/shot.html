@@ -21,7 +21,7 @@ import { lamDep } from './engine/lamdep.js';
 import { capNhatDeo } from './engine/deo.js';
 import { taoQuai } from './engine/quaivat.js';
 import { tuThe, giaTri } from './engine/hanhdong.js';
-import { BOICANH, anhSang, ghe, banGhe, denDau, khoi, xeNgua, denLong, nguoiDon, bachHo, CHO_NGUOI, chum, coPhuon, dongCui, chauCay, denCot } from './engine/boicanh.js';
+import { BOICANH, anhSang, ghe, banGhe, denDau, khoi, xeNgua, denLong, nguoiDon, bachHo, CHO_NGUOI, chum, coPhuon, dongCui, chauCay, denCot, batPhuLa } from './engine/boicanh.js'; batPhuLa(new URLSearchParams(location.search).get('phu_la') !== '0'); // V3 chùm lá mép tán (?phu_la=0 tắt)
 import { phiKiem, vetSang, laBay, buiNang, domSang, camDo, doVat, duong, kiemQuang, truongHong, cuonGio, loeDau, bayMau, loeDiem, vetMau, songKhi, hut, suong, buiNo, tiaLua, haoQuang, vetChem } from './engine/hieuung.js';
 import { datMay, tienCanh, phuMay, phuMayDanh, phuThoai, cuuKhung, NV_MESH } from './engine/mayquay.js';
 import { dungPhim } from './engine/dungphim.js';
@@ -48,7 +48,7 @@ import { kiemDienXuat, giuMatMay, kiemMayXoay } from './engine/dienxuat.js'; // 
 const P = new URLSearchParams(location.search);
 const W = +(P.get('w') || 1920), H = +(P.get('h') || 1080), FPS = +(P.get('fps') || 24);
 const shotUrl = '/' + P.get('shot');
-const S = await (await fetch(shotUrl)).json();
+const S = await (await fetch(shotUrl)).json(); if (S.phu_la === false) batPhuLa(false);
 danDoanBay(S); tachNga(S); moRongDau(S); tuAnQuyet(S); tuNhanBang(S); ganSongBang(S); // đoàn bay tự dàn đội hình (B14), người ngã không chồng nhau (B10); công thức đấu pháp 4 nhịp: S.dau → tư thế + hiệu ứng + khung va chạm (backlog B5)
 const tapDir = shotUrl.replace(/\/[^/]+$/, '');
 let G = {}; try { const r = await fetch(tapDir + '/giong.json'); if (r.ok) G = (await r.json())[S.ma] || {}; } catch { }
