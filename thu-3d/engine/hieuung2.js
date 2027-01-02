@@ -681,6 +681,7 @@ export function dayLam(k, o) {
   k.capNhat.push(t => { const sang = o.sang != null && t >= o.sang ? Math.min(1, (t - o.sang) / 0.3) : 0;
     for (let i = 0; i < N; i++) { const u = i / (N - 1), P = diem(u, t, 0), Q = diem(Math.min(1, u + 0.03), t, 0); DOT[i].position.copy(P); DOT[i].lookAt(Q); DOT[i].rotateX(Math.PI / 2); if (i % 2 === 0) k.FX.emit(P.clone().add(V(0, 0.03, 0)), 0.02 + sang * 0.05, [0.3, 0.6, 1], 0.45 + sang * 0.55); }
     if (o.quat != null) { const d = t - o.quat; NH.forEach((arr, q) => { const mo = clamp((d - 0.2 - q * 0.15) / 0.6, 0, 1); arr.forEach((m, i) => { const u = i / 13 * mo; const goc = P0[0]; const a = d < 2.5 ? 1 - clamp((d - 1.5) / 1.0, 0, 1) : 0; const P = goc.clone().add(V(Math.cos(q * 1.6 + u * 3) * u * 1.4, a * u * 1.2 * (0.7 + 0.3 * Math.sin(d * 11 + q)) + 0.04, Math.sin(q * 1.6 + u * 3) * u * 1.4)); m.position.copy(P); m.visible = mo > 0; if (i % 3 === 0 && mo > 0) k.FX.emit(P, 0.02, [0.3, 0.6, 1], 0.5); }); }); } });
+}
 // người cháy thành tro: lửa toon trùm thân từ o.tu, thân biến mất sau o.chay giây, lửa tắt dần còn tro bay. o {nv, tu, chay=0.55, den, to}
 export function chayTan(k, ctx, o) {
   const nv = ctx.nv[o.nv]; if (!nv) return; const g = new THREE.Group(); k.scene.add(g); g.visible = false; luaChay(k, g, { to: o.to ?? 1.9, sang: o.sang ?? 0 });
