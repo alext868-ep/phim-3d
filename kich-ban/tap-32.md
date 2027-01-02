@@ -1,20 +1,22 @@
-# Tập 32 — "Bốn năm" (Chương 71–72, đầu chương 73)
+# Tập 32 — "Bốn năm" (Chương Việt 62 "Lại 4 năm", 63 + đầu Việt 64 · bản cũ)
 
-~5'30" · 71 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` + mục "Chương 71–80" trong `VIEC-MAC.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (B55, B56, B57) · tóm tắt `truyen/tom-tat-chuong-71-80.md` (chương 71, 72, đầu 73 — tới lúc VL bay về tây nam).
-Mã: VL = vuong-lam-20t-ao-do → VL4 = **vuong-lam-24t-toc-dai** (mới) · TDN (giọng) · CHA = cha-gia · ME = me-gia · LH = **lich-hai** (mới) · TP = **tu-phi** (mới) · TSD = **tieu-su-de-hd** (mới) · CP = Cự Phú · dã thú + **tinh thú** (phim-3d).
+~6'00" · 76 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` + mục "Chương 71–80" trong `VIEC-MAC.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (B55, B56, B57) · tóm tắt `truyen/tom-tat-chuong-71-80.md` (chương 71, 72, đầu 73 — tới lúc VL bay về tây nam).
+Mã: VL = vuong-lam-20t-ao-do · (ĐOẠN E, hình nối) LVC · LPN (Vương sư tổ) · LTU = lu-tung · CM · DH · MA · CBK = chu-bang-khoi-loi · nội môn Hằng Nhạc ở Tượng Xà sơn ~10 · đệ tử Huyền Đạo Tông (quần chúng) → VL4 = **vuong-lam-24t-toc-dai** (mới) · TDN (giọng) · CHA = cha-gia · ME = me-gia · LH = **lich-hai** (mới) · TP = **tu-phi** (mới) · TSD = **tieu-su-de-hd** (mới) · CP = Cự Phú · dã thú + **tinh thú** (phim-3d).
 Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
 ## Mạch (chương 71 → đầu 73 — giữ đủ, đúng thứ tự)
 - **Mở (0–12s):** nhắc: về nhà, cơm mẹ, "con nhất định dẫn về một cô con dâu tốt". → tiêu đề.
-- **Đêm ở nhà (12–50s):** VL không buồn ngủ, nhìn trăng, uống một ngụm lớn linh dịch; "Trúc Cơ cần linh khí quá lớn — phải chuẩn bị sương"; TDN hỏi bao giờ tìm vật liệu mộc; VL: tìm chỗ gần bế quan, Trúc Cơ rồi tìm.
+- **Đêm ở nhà (12–50s):** VL không buồn ngủ, nhìn trăng, uống một ngụm lớn linh dịch; "Trúc Cơ cần linh khí quá lớn — phải chuẩn bị sớm"; TDN hỏi bao giờ tìm vật liệu mộc; VL: tìm chỗ gần bế quan, tu tới Trúc Cơ — **đồng thời theo dõi Chu Bằng**; mọi chuyện bình thường thì rời khỏi đây.
 - **Từ biệt (50–80s):** mấy ngày ở bên cha mẹ, **nửa tháng**; cha mẹ tiễn không nỡ; VL hoá trường hồng; lòng bâng khuâng — lần sau về là mấy năm, hay **cả một đời**.
 - **Chọn hang (80–120s):** bỏ hang phong nhãn (cần nguồn nước; quá gần Hằng Nhạc); hang dưới **núi trọc** có **mạch nước ngầm**, phân dã thú; lục soát không lối khác; **dẫn lực thuật điều đá bịt hang** — lần bế quan thứ hai.
-- **Bốn năm (120–140s):** một năm, hai, ba, bốn; đá phủ **dây leo**; dã thú + dị thú tụ lại **hướng hang thổ nạp**.
+- **Bốn năm (120–140s):** một năm, hai, ba, bốn; đá phủ **dây leo**.
+- **Người ta quên VL (140–170s) — bản cũ:** ở **Tượng Xà sơn**, người Hằng Nhạc dần quên VL, tưởng hắn **đã chết ở bên ngoài**; Lưu Văn Cử và Vương sư tổ có chút tiếc; **Lữ Tung mừng nhất — gần như thành đại sư huynh nội môn**; Hoàng Long và các trưởng bối vốn ít tiếp xúc, cũng quên dần. **Năm đầu** VL thường **liên lạc với khôi lỗi Chu Bằng**: Trúc Cơ Huyền Đạo Tông bế quan ở hậu sơn không ra — không ai phát hiện Chu Bằng khác lạ; hắn là đại đệ tử, không ai dám chọc; **âm thầm giải quyết mấy đệ tử có liên quan tới Hằng Nhạc** — chuyện về VL dần bị quên.
+- **Thú tụ (170–180s):** dã thú + dị thú tụ lại **hướng hang thổ nạp**.
 - **Ba người Huyền Đạo Tông (140–200s):** hai trường hồng — LH áo đen mắt như điện, tiểu kiếm xanh; TP (= **Từ sư muội**, nay đẹp hơn xưa) xin chọn **tinh thú** làm kiếm linh cho kỳ thi **vào hậu sơn**; LH ngẩn người; TSD 8–9 tuổi sợ bay nhanh, bị LH mắng "tư chất tuyệt giai mà chút khổ không chịu"; TSD khen TP bốn năm tầng 4 → 7, nhờ che chở khỏi **Lý Sơn**; TP: Liễu Phong sắp tầng 13, Liễu Mi tầng 12, họ gốc Huyền Đạo Tông nên tự vào hậu sơn, cô xuất thân Hằng Nhạc phải thi; LH hừ: nhờ hậu sơn — lão tổ ưng hậu sơn Hằng Nhạc mới lấy; TP hỏi sao thú tụ nhiều.
 - **Thần thức (200–265s):** LH: hai năm trước toả linh khí, trưởng lão kết luận linh huyệt; TSD tiếc; LH chọn bảy tám tinh thú; thú **cùng gầm về vách rêu**; **thần thức khổng lồ** quét — LH tầng 12 như bị nhìn thấu; TP và TSD **rơi**, LH chộp đáp đất, mồ hôi đầm đìa; xưng tên "Lịch Hải", "Từ Phi"; giọng tang thương "Huyền Đạo Tông…"; LH tính **bỏ người tự chạy**; TP rụt rè; "**ngươi họ Từ?**" — thở dài: "**các ngươi đi đi**" — bàn tay vô hình quạt bay; LH kinh, chạy thục mạng.
-- **Bước ra (265–290s):** vách rêu vỡ, **nam tử tóc dài tới eo**, dã thú rên run — **VL bế quan bốn năm**, nhìn về Hằng Nhạc cảm khái.
+- **Bước ra (265–290s):** vách rêu vỡ, **nam tử tóc dài tới lưng**, dã thú rên run — **VL bế quan bốn năm**, nhìn về Hằng Nhạc cảm khái.
 - **Đoạt cơ (290–340s):** Trúc Cơ thử vô số lần không thành; TDN: cách của lão đảm bảo; VL: Trúc Cơ đánh không lại nói gì bắt sống; TDN: có ta, liều thêm lần nữa, tìm kẻ **vừa Trúc Cơ**; VL: **đoạt cơ đại pháp** độc ác, người bị đoạt chắc chết — xem thêm đã; TDN: cá lớn nuốt cá bé… bao giờ tới **Anh biến**; cách khác: **mộc cực phẩm** nâng châu, hoặc **Nguyên Anh** giúp; người khác Trúc Cơ: môn phái có Nguyên Anh giúp; ở nước lão Nguyên Anh như Trúc Cơ ở đây.
-- **Lên đường (340–370s):** năm thứ hai đã **tầng 15 đại viên mãn**, hai năm xung Trúc Cơ; giờ **nhìn như tầng 8**; quyết; **Cự Phú** bay ra lượn một vòng; đạp kiếm hoá trường hồng, thú tản; ngược cương phong; **làng quê hiện — khựng, nhìn một cái, không ngoảnh lại**; mục tiêu **Thiên Thuỷ thành** (cực bắc Triệu quốc → thành lớn nhất phương bắc, mấy chục vạn quân); mơ ước xưa: đỗ thi huyện, lên kinh làm quan đón cha mẹ; mỉm cười bay về tây nam. "Tập sau: Thiên Thuỷ thành".
+- **Lên đường (340–370s):** năm thứ hai đã **tầng 15 đại viên mãn**, hai năm xung Trúc Cơ; giờ **nhìn như tầng 8**; quyết; **Cự Phú** bay ra lượn một vòng; đạp kiếm hoá trường hồng, thú tản; ngược cương phong; **làng quê hiện — khựng, nhìn một cái, không ngoảnh lại**; mục tiêu **Thiên Thuỷ thành** (Hằng Nhạc ở tây bắc Triệu quốc → thành lớn nhất phương bắc, cách cả ngàn dặm, mười vạn quân); mơ ước xưa: đỗ thi huyện, lên kinh làm quan; mỉm cười bay về tây nam. "Tập sau: Thiên Thuỷ thành".
 
 ## Ánh sáng
 đêm nhà tam hợp viện: **trăng trắng** qua cửa sổ → sáng tiễn biệt: nắng sớm vàng, sương → tìm hang: trưa khô, núi trọc xám nâu → trong hang: **tối, chỉ mạch nước lấp lánh** + ánh lục nhạt của châu → bốn năm: nhảy mùa (xuân xanh – hạ nắng – thu vàng – đông tuyết) trên đống đá phủ dây leo → ba người tới: chiều trong, kiếm quang xanh → thần thức quét: **cả thung lũng tối sầm một nhịp** → VL bước ra: ngược sáng chiều, tóc dài bay → bay đi: trên mây, nắng vàng chói trên Cự Phú.
@@ -44,7 +46,7 @@ Hằng Nhạc (nay Huyền Đạo Tông) ở **phải** (như các tập trướ
 - Diễn: VL nhìn **trăng ngoài cửa sổ**; tay phải **lật một cái** — hiện ra **quả hồ lô**; ngửa cổ **uống một ngụm lớn**.
 
 #### S32-05 · 4.0s · TRUNG VL · MÁY: YÊN
-- VL (lẩm bẩm): "Muốn đột phá Ngưng Khí tới **Trúc Cơ** — linh khí cần quá lớn. Phải bắt tay **chuẩn bị sương** rồi."
+- VL (lẩm bẩm): "Muốn đột phá Ngưng Khí tới **Trúc Cơ** — linh khí cần quá lớn. Phải bắt tay **chuẩn bị sớm** một chút."
 
 #### S32-06 · 3.6s · CẬN ngực VL · MÁY: YÊN
 - Diễn: châu dưới áo **ấm lên** (ánh lục mờ qua vải).
@@ -52,7 +54,8 @@ Hằng Nhạc (nay Huyền Đạo Tông) ở **phải** (như các tập trướ
 
 #### S32-07 · 4.6s · TCN VL · MÁY: YÊN
 - Diễn: VL trầm ngâm một lát.
-- VL: "Trước hết tìm một chỗ **gần đây** bế quan, gắng tu tới **Trúc Cơ**. Tới lúc đó — tìm cũng chưa muộn."
+- VL: "Trước hết tìm một chỗ **gần đây** bế quan, gắng tu tới **Trúc Cơ**. **Đồng thời — xem Chu Bằng thế nào.** Mọi chuyện bình thường, chúng ta sẽ rời khỏi đây."
+- Hình mờ 1.0s: CBK mắt ánh lục mờ đứng giữa sân Hằng Nhạc phong (Tập 31).
 
 ## ĐOẠN C — TỪ BIỆT
 
@@ -108,6 +111,26 @@ Hằng Nhạc (nay Huyền Đạo Tông) ở **phải** (như các tập trướ
 - Diễn: cùng một khung — **xuân**: cỏ mọc kẽ đá · **hạ**: dây leo bò lên · **thu**: lá vàng phủ · **đông**: tuyết trắng · rồi xuân nữa — dây leo **dày kín mít**, không còn thấy đá.
 - Chữ nhảy góc: "Năm thứ nhất… thứ hai… thứ ba… **thứ tư**."
 - DẪN: "Thời gian trôi như nước. Một năm, hai năm, ba năm, bốn năm — bất giác, bốn năm đã qua."
+
+#### S32-20a · 5.0s · TOÀN Tượng Xà sơn · MÁY: YÊN — bản cũ
+- Bối cảnh: B54c Tượng Xà sơn (Tập 30) — môn phủ giữa núi trọc xám, gió cát; vài nội môn Hằng Nhạc luyện công trước cửa đá; cuối hàng **một bồ đoàn bỏ trống** (chỗ VL từng ngồi), cát phủ mỏng.
+- DẪN: "Ở Tượng Xà sơn, người Hằng Nhạc dần quên Vương Lâm. Ai cũng nghĩ hắn **đã chết ở bên ngoài**."
+
+#### S32-20b · 4.6s · TRUNG LVC + LPN · MÁY: YÊN
+- Diễn: trong thạch thất bế quan, LVC mở mắt một nhịp nhìn ra cửa, **khẽ lắc đầu**; LPN ngồi cạnh, mặt lạnh, thở ra một hơi dài.
+- DẪN: "Ngay cả Lưu Văn Cử và Vương sư tổ — cũng thấy **có chút tiếc**."
+
+#### S32-20c · 5.0s · TRUNG LTU giữa nội môn · MÁY: YÊN — hài nhẹ
+- Diễn: LTU áo tím đứng đầu hàng nội môn, **ngẩng cằm** nhận cái vái của đám sư đệ, khoé miệng không giấu được cười; xa xa CM, DH, MA đi qua, không ai nhắc tên VL.
+- DẪN: "Cao hứng nhất là **Lữ Tung** — hắn **gần như thành đại sư huynh** của nội môn. Còn Hoàng Long và các trưởng bối — vốn ít tiếp xúc với Vương Lâm, bốn năm không thấy về, cũng dần quên."
+
+#### S32-20d · 6.0s · TRUNG CBK ở Hằng Nhạc phong (nay Huyền Đạo Tông) · MÁY: YÊN — bản cũ
+- Hình nối (năm đầu bế quan): trong hang, VL nhắm mắt, một **sợi sáng lục mờ** (thần thức) kéo ra xa · ở Hằng Nhạc phong, CBK đứng giữa sân, mắt **loé ánh lục**, khẽ gật như nghe lệnh; đệ tử Huyền Đạo Tông đi ngang **cúi chào**, tránh xa.
+- DẪN: "Năm đầu bế quan, Vương Lâm vẫn thường **liên lạc với Chu Bằng**. Cao thủ Trúc Cơ của Huyền Đạo Tông đều bế quan ở hậu sơn, không ra ngoài — nên **không ai phát hiện** Chu Bằng khác lạ. Hắn lại là **đại đệ tử**, không ai dám chọc."
+
+#### S32-20e · 4.6s · TOÀN hành lang đêm · MÁY: YÊN — không máu
+- Diễn: đêm, hành lang đá Hằng Nhạc phong; **bóng hắc bào** của CBK lướt qua cuối hành lang rồi mất; một ngọn đèn lồng **phụt tắt**. Sáng hôm sau, một thẻ tên đệ tử trên vách **bị gỡ xuống** (chỉ thấy bàn tay gỡ).
+- DẪN: "Chu Bằng **âm thầm giải quyết** mấy đệ tử có liên quan tới Hằng Nhạc. Chuyện về Vương Lâm — cũng dần bị người ta quên."
 
 #### S32-21 · 3.6s · TOÀN thung lũng · MÁY: YÊN
 - Diễn: vách rêu phủ dây leo — lại gần cũng **khó nhận ra**; quanh đó **hàng chục dã thú** nằm phục.
@@ -256,7 +279,7 @@ Hằng Nhạc (nay Huyền Đạo Tông) ở **phải** (như các tập trướ
 
 #### S32-57 · 5.0s · TRUNG thấp VL4 · MÁY: YÊN — ĐIỂM NHẤN
 - Ánh sáng: ngược sáng chiều.
-- Diễn: **một nam tử tóc dài tới eo** chậm rãi bước ra — da trắng, **mắt sáng quắc**, thần sắc **lạnh lùng**; tóc dài khẽ bay. Dã thú quanh đó **rên rỉ run rẩy**, mắt van xin.
+- Diễn: **một nam tử tóc dài tới lưng**, trông chừng **hai mươi tuổi**, chậm rãi bước ra — da trắng, **mắt sáng quắc**, thần sắc **lạnh lùng**; tóc dài khẽ bay. Dã thú quanh đó **rên rỉ run rẩy**, mắt van xin.
 - DẪN: "Chính là — **Vương Lâm**, sau bốn năm bế quan."
 
 #### S32-58 · 4.0s · CẬN VL4 · MÁY: YÊN
@@ -311,23 +334,24 @@ Hằng Nhạc (nay Huyền Đạo Tông) ở **phải** (như các tập trướ
 - ÂT: nhạc quê một nốt sáo, tắt.
 
 #### S32-69 · 6.0s · TOÀN bản đồ minh hoạ · MÁY: YÊN
-- Hình minh hoạ: bản đồ Triệu quốc kiểu tranh cổ — chấm **Hằng Nhạc ở góc cực bắc**, làng mạc thưa; một vệt kéo **hơn vạn dặm** về **Thiên Thuỷ thành** (thành lớn, tường dày, cờ quân).
-- DẪN: "Hằng Nhạc ở **góc cực bắc Triệu quốc**, hẻo lánh, toàn làng mạc. Đích đến của Vương Lâm — cách hơn vạn dặm: **Thiên Thuỷ thành**, thành lớn nhất phương bắc Triệu quốc."
+- Hình minh hoạ: bản đồ Triệu quốc kiểu tranh cổ — chấm **Hằng Nhạc ở góc tây bắc**, làng mạc thưa; một vệt kéo **cả ngàn dặm** về **Thiên Thuỷ thành** (thành lớn, tường dày, cờ quân).
+- DẪN: "Hằng Nhạc ở **phía tây bắc Triệu quốc**, hẻo lánh, toàn làng mạc. Đích đến của Vương Lâm — cách cả ngàn dặm: **Thiên Thuỷ thành**, thành lớn nhất phương bắc Triệu quốc."
 - CHÚ THÍCH: "**Thiên Thuỷ thành**".
 
 #### S32-70 · 6.0s · CẬN VL4 · MÁY: YÊN
 - Hình mờ 1.4s (sepia): thầy đồ kể chuyện cho đám trẻ; cậu bé VL mơ màng nhìn xa.
-- DẪN: "Thiên Thuỷ thành — Vương Lâm chỉ nghe thầy đồ kể: rộng lớn vô cùng, đóng **mấy chục vạn đại quân**. Từ nhỏ đã mơ được tới xem. Trước khi bước vào giới tu chân, ước mơ lớn nhất của cậu là **đỗ đạt kỳ thi huyện**, lên kinh làm quan — rồi **đón cha mẹ** theo."
+- DẪN: "Thiên Thuỷ thành — Vương Lâm chỉ nghe người ta kể: rộng lớn vô cùng, nơi **mười vạn quân** Triệu quốc đồn trú. Từ nhỏ đã mơ được tới xem. Trước khi bước vào giới tu chân, ước mơ lớn nhất của cậu là **đỗ đạt kỳ thi huyện**, rồi lên kinh làm quan."
 
 #### S32-71 · 4.0s · TOÀN · MÁY: YÊN — kết tập
 - Diễn: VL4 **mỉm cười**, tốc độ không giảm, Cự Phú vạch vệt vàng **về tây nam**, nhỏ dần giữa biển mây.
 - ÂT: nhạc lên đường → đen. Chữ: "Tập sau: **Thiên Thuỷ thành**".
 
 ---
-**Tổng ≈ 300 s hình + khoảng thở giọng → ~5'30"** (71 shot). Máy chuyển động: S32-11 (ngẩng), S32-15 (lia), S32-49 (đẩy), S32-66 (ngẩng) → **67/71 shot máy yên**.
-**Khối đặc sắc:** S32-04…07 (đêm trăng, hồ lô linh dịch), S32-09…12 (**tiễn biệt — "hay là cả một đời"**), S32-18 (**dẫn lực bịt hang**), S32-20 (**bốn mùa trên đống đá — bốn năm**), S32-22 (dị thú thổ nạp hướng hang), S32-24…35 (ba người Huyền Đạo Tông — **Từ sư muội thành Từ Phi**), S32-41…45 (**thú cùng rống về vách rêu — thần thức khổng lồ — rơi khỏi trời**), S32-50 (Lịch Hải tính bỏ người), S32-52…55 (**"ngươi họ Từ?" — "các ngươi đi đi" — bàn tay vô hình quạt bay**), S32-56/57 (**VL tóc dài tới eo bước ra**), S32-59…62 (**đoạt cơ đại pháp**), S32-65…68 (**Cự Phú — ngược cương phong — lướt qua làng không ngoảnh lại**), S32-69/70 (Thiên Thuỷ thành, mơ ước xưa).
-**Nhân vật cần:** VL 20t (ĐOẠN B–D), **VL4 tóc dài (mới)**, TDN, CHA già, ME già, **LH (mới)**, **TP (mới)**, **TSD (mới)**; minh hoạ: Từ sư muội, Lý Sơn, thầy đồ + trẻ làng. **Bối cảnh:** B55 (đêm + sáng), vách phong nhãn (hồi ức), **B56 núi trọc + hang có mạch nước (mới)**, **B57 thung lũng trước hang — vách rêu phủ dây leo (mới)**, bầu trời mây, bản đồ minh hoạ. **Đạo cụ:** hồ lô, Cự Phú, tiểu kiếm xanh của LH. **Hiệu ứng mới:** đá bay bịt hang, **bốn mùa nhảy cùng khung**, dị thú thổ nạp (hơi trắng), **thần thức khổng lồ quét cả thung lũng**, bàn tay vô hình quạt, vách rêu vỡ, minh hoạ đoạt cơ, minh hoạ màng tu vi.
+**Tổng ≈ 325 s hình + khoảng thở giọng → ~6'00"** (76 shot). Máy chuyển động: S32-11 (ngẩng), S32-15 (lia), S32-49 (đẩy), S32-66 (ngẩng) → **72/76 shot máy yên**.
+**Khối đặc sắc:** S32-04…07 (đêm trăng, hồ lô linh dịch), S32-09…12 (**tiễn biệt — "hay là cả một đời"**), S32-18 (**dẫn lực bịt hang**), S32-20 (**bốn mùa trên đống đá — bốn năm**), S32-20a…20e (**bản cũ: Tượng Xà sơn quên VL, Lữ Tung gần thành đại sư huynh, khôi lỗi Chu Bằng trong Huyền Đạo Tông**), S32-22 (dị thú thổ nạp hướng hang), S32-24…35 (ba người Huyền Đạo Tông — **Từ sư muội thành Từ Phi**), S32-41…45 (**thú cùng rống về vách rêu — thần thức khổng lồ — rơi khỏi trời**), S32-50 (Lịch Hải tính bỏ người), S32-52…55 (**"ngươi họ Từ?" — "các ngươi đi đi" — bàn tay vô hình quạt bay**), S32-56/57 (**VL tóc dài tới lưng bước ra**), S32-59…62 (**đoạt cơ đại pháp**), S32-65…68 (**Cự Phú — ngược cương phong — lướt qua làng không ngoảnh lại**), S32-69/70 (Thiên Thuỷ thành, mơ ước xưa).
+**Nhân vật cần:** VL 20t (ĐOẠN B–D), LVC, LPN, LTU, CM, DH, MA, **CBK** (Tập 31), nội môn Hằng Nhạc, đệ tử Huyền Đạo Tông (quần chúng), **VL4 tóc dài (mới)**, TDN, CHA già, ME già, **LH (mới)**, **TP (mới)**, **TSD (mới)**; minh hoạ: Từ sư muội, Lý Sơn, thầy đồ + trẻ làng. **Bối cảnh:** B55 (đêm + sáng), B54c Tượng Xà sơn (Tập 30), Hằng Nhạc phong — sân + hành lang đêm (có sẵn), vách phong nhãn (hồi ức), **B56 núi trọc + hang có mạch nước (mới)**, **B57 thung lũng trước hang — vách rêu phủ dây leo (mới)**, bầu trời mây, bản đồ minh hoạ. **Đạo cụ:** hồ lô, Cự Phú, tiểu kiếm xanh của LH. **Hiệu ứng mới:** đá bay bịt hang, **bốn mùa nhảy cùng khung**, dị thú thổ nạp (hơi trắng), **thần thức khổng lồ quét cả thung lũng**, bàn tay vô hình quạt, vách rêu vỡ, minh hoạ đoạt cơ, minh hoạ màng tu vi.
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Viết thẳng từ chữ gốc chương 71, 72 và đoạn đầu chương 73 (bản Khởi Điểm hiện hành): đủ theo thứ tự — đêm không ngủ, uống linh dịch, câu về sương; TDN hỏi vật liệu mộc, VL trả lời; nửa tháng ở nhà, tiễn biệt, "mấy năm hay cả một đời"; bỏ hang phong nhãn (nguồn nước, gần Hằng Nhạc); hang núi trọc có mạch nước ngầm, phân thú, không lối khác, dẫn lực bịt đá; bốn năm, dây leo, thú và dị thú thổ nạp; ba người: Lịch Hải áo đen kiếm xanh, Từ Phi xin tinh thú làm kiếm linh cho thi vào hậu sơn (= cô gái họ Từ thầm yêu Vương Trác), Lịch Hải ngẩn người, tiểu sư đệ sợ bay nhanh, bị mắng, khen Từ Phi tầng 4→7, nhờ che chở khỏi Lý Sơn; Liễu Phong sắp 13, Liễu Mi 12, gốc Huyền Đạo Tông tự vào hậu sơn, cô xuất thân Hằng Nhạc phải thi; Lịch Hải: nhờ hậu sơn, lão tổ ưng hậu sơn mới lấy; hỏi vì sao thú tụ; linh khí hai năm trước, trưởng lão kết luận linh huyệt; tiểu sư đệ tiếc; chọn bảy tám tinh thú; thú cùng gầm về vách rêu; thần thức khổng lồ, tầng 12 bị nhìn thấu; hai người rơi, Lịch Hải chộp, mồ hôi; xưng tên; "Huyền Đạo Tông…"; Lịch Hải tính chạy một mình; Từ Phi rụt rè; "ngươi họ Từ?", thở dài, "đi đi", bàn tay vô hình quạt; Lịch Hải chạy thục mạng; vách vỡ, nam tử tóc dài tới eo, thú run — VL; đối thoại đoạt cơ đầy đủ (bắt sống Trúc Cơ, TDN liều một lần, kẻ vừa Trúc Cơ, độc ác — người bị đoạt chắc chết, Anh biến kỳ, mộc cực phẩm hoặc Nguyên Anh, người khác Trúc Cơ thế nào, Nguyên Anh ở nước lão như Trúc Cơ ở đây); năm thứ hai tầng 15, nhìn như tầng 8; Cự Phú; thú tản; ngược cương phong; lướt qua làng không ngoảnh lại; Thiên Thuỷ thành, mấy chục vạn quân, mơ ước thi huyện làm quan đón cha mẹ; bay về tây nam. (Lạc đường mười ngày sau → đầu Tập 33.)
 - Đối chiếu bản dịch Việt (02/01/2027, Vn 62 – 63 + đầu Vn 64): khớp, không thêm; sửa thoại: không. **Không chèn** đoạn chỉ có ở bản CŨ: VL định bế quan gần nhà "đồng thời theo dõi Chu Bằng"; trong bốn năm, người Hằng Nhạc ở Tượng Xà sơn tưởng VL đã chết, Lữ Tung thành đại sư huynh, năm đầu VL liên lạc với khôi lỗi Chu Bằng, Chu Bằng ngầm trừ mấy đệ tử liên quan Hằng Nhạc — phụ thuộc mạch bản cũ Tập 30–31. Giữ khác biệt nhỏ: tóc VL "dài tới lưng" (kịch bản: tới eo); Hằng Nhạc ở "tây bắc" Triệu quốc, Thiên Thuỷ thành cách "cả ngàn dặm", đóng "mười vạn quân" (kịch bản: cực bắc, hơn vạn dặm, mấy chục vạn); Từ Phi gọi "Phong sư huynh" (kịch bản: Liễu Phong sư huynh); ước mơ xưa không nhắc "đón cha mẹ".
+- Soát mạch bản cũ (02/01/2027): đọc lại Việt 62–64 (truyenhoan). Chèn phần chỉ bản cũ có mà lượt trước bỏ: VL định bế quan gần nhà "đồng thời theo dõi Chu Bằng" (S32-07 + hình mờ khôi lỗi); **S32-20a…20e mới** — người Hằng Nhạc ở Tượng Xà sơn tưởng VL đã chết, Lưu Văn Cử và Vương sư tổ tiếc, Lữ Tung gần như thành đại sư huynh, Hoàng Long quên dần; năm đầu VL liên lạc khôi lỗi Chu Bằng (Trúc Cơ Huyền Đạo Tông bế quan hậu sơn nên không ai phát hiện; đại đệ tử không ai dám chọc); Chu Bằng âm thầm giải quyết mấy đệ tử liên quan Hằng Nhạc (diễn bằng bóng + đèn tắt, không máu). Lật các khác biệt nhỏ theo bản Việt: "chuẩn bị sớm" (S32-05, bản Việt không nói "sương"), tóc "dài tới lưng", trông chừng hai mươi tuổi (S32-57; mẫu VL4 giữ mã), Hằng Nhạc ở **tây bắc** Triệu quốc, Thiên Thuỷ thành cách **cả ngàn dặm**, **mười vạn quân**, nghe "người ta" kể, ước mơ xưa không có "đón cha mẹ" (S32-69/70). Giữ "Liễu Phong sư huynh" (bản Việt "Phong sư huynh" — cùng người, gọi đủ cho người xem dễ hiểu).

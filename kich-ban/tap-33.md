@@ -1,4 +1,4 @@
-# Tập 33 — "Thiên Thuỷ thành" (cuối Chương 73 – Chương 74)
+# Tập 33 — "Thiên Thuỷ thành" (cuối Chương 73 – Chương 74 · ≈ Việt 64 phần sau – 65 · bản cũ)
 
 ~5'00" · 60 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật mục "Chương 71–80" trong `VIEC-MAC.md` · bối cảnh `kich-ban/boi-canh-c11-50.md` (B58, B59) · tóm tắt `truyen/tom-tat-chuong-71-80.md` (chương 73 từ "Mười ngày sau", chương 74).
 Mã: VL4 = vuong-lam-24t-toc-dai (tóc dài **buộc gọn sau gáy** khi đi đường — tự quyết) · TDN (giọng) · LT = **lieu-tam** · DS = **duong-sam** · LLN = **luu-lao-ngu** · VTS = **vuong-tien-sinh** · TS = tieu-su (quần chúng ~20, 1 mẫu) · ngựa + xe ngựa (phim-3d).
@@ -7,7 +7,7 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 ## Mạch (giữ đủ, đúng thứ tự)
 - **Mở (0–12s):** nhắc: VL tóc dài bước ra, đạp Cự Phú bay về Thiên Thuỷ thành. → tiêu đề.
 - **Lạc đường (12–45s):** mười ngày sau VL đứng trên quan đạo, nhíu mày; TDN chế: "tưởng ngươi biết đường"; VL: "ông cứ thấy rừng là bắt rẽ trái rẽ phải"; TDN: "tìm thực vật mộc, vì ngươi thôi"; đoàn xe ngựa dài hiện.
-- **Liễu Tam (45–95s):** giới thiệu LT — đại tiêu đầu Uy Vũ tiêu cục, **Khai Sơn chưởng**, chủ nhà kính nể; hàng đỏ gai góc đường xa; hào sảng, lục lâm nể; gặp **Lục Lâm Thập Minh** bày trận thế mà phải rút — tự hào; sắp về, thở phào; DS hỏi chia mấy phần, LLN "một phần mười"; LT trừng "chủ nhà bao giờ bạc đãi"; LLN: "kia có người đứng?"; LT: "hỏi xem, thiếu lộ phí thì cho"; DS thúc ngựa nhanh hơn ra oai; LT nhíu mày — nóng nảy; LLN: cưỡi ngựa giỏi.
+- **Liễu Tam (45–95s):** giới thiệu LT — đại tiêu đầu Uy Vũ tiêu cục, **Khai Sơn chưởng**, chủ nhà kính nể; hàng đỏ gai góc đường xa; hào sảng, lục lâm nể; gặp **Lục Lâm Thập Minh** bày trận thế mà phải rút — tự hào; sắp về, thở phào; DS hỏi chia mấy phần, LLN "ít nhất một phần"; LT trừng "chủ nhà bao giờ bạc đãi"; LLN: "kia có người đứng?"; LT: "hỏi xem, thiếu lộ phí thì cho"; DS thúc ngựa nhanh hơn ra oai; LT nhíu mày — nóng nảy; LLN: cưỡi ngựa giỏi.
 - **Giữa quan đạo (95–140s):** ngựa lao tới — VL bình thản; DS thầm khen, giật cương, **ngựa nhảy sang lướt sát**; xưng tên, hỏi cần giúp; VL hỏi đường; DS để ý tay + thái dương; "không biết võ"; LT tới, hỏi tên — "tiểu khả **Vương Lâm**, lần đầu ra khỏi nhà".
 - **Lên xe (140–190s):** LT "ngươi là thư sinh đi thi?" — "có chút tay nghề, lên thành kiếm sống" (thâm ý rương sách); mời đi cùng; LLN "ngựa của ngươi đâu?" (VL cười khổ lắc đầu); LT chỉ xe: bốn ngày; hơn mười xe **rỗng** (thần thức); DS hỏi hành lý — "gặp cướp"; VL thấy **hai người nấp trong rừng** theo dõi; qua rừng không động tĩnh.
 - **Cắm trại (190–225s):** LT hô nghỉ, mai vào địa phận thành, hứa đi Tân Hồng lâu; xe vòng, lều, lửa, rượu, tuần tra; DS kéo VL tới lửa (cả ngày khoe chuyện áp tiêu).
@@ -79,7 +79,7 @@ Quan đạo chạy **trái ↔ phải**; đoàn xe tới từ **phải** (hướ
 
 #### S33-13 · 3.0s · TRUNG LLN · MÁY: YÊN
 - Diễn: **hán tử mặt đen** sáp ngựa lại, cười.
-- LLN: "Hàng quý thế — ít ra cũng phải **một phần mười** chứ!"
+- LLN: "Hàng quan trọng thế — **ít nhất** cũng phải chia cho mình **một phần** chứ!"
 
 #### S33-14 · 3.6s · CẬN LT · MÁY: YÊN
 - Diễn: LT **trừng mắt**.
@@ -284,3 +284,4 @@ Quan đạo chạy **trái ↔ phải**; đoàn xe tới từ **phải** (hướ
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Viết thẳng từ chữ gốc cuối chương 73 và chương 74 (bản Khởi Điểm hiện hành): đủ theo thứ tự — mười ngày sau lạc đường, TDN chế giễu, "rẽ trái rẽ phải", "tìm mộc vì ngươi"; đoàn xe; Liễu Tam (Khai Sơn chưởng, chủ nhà kính nể, hàng đỏ gai góc, hào sảng, Lục Lâm Thập Minh rút, tự hào, thở phào); Dương Sâm hỏi chia phần, hán tử mặt đen "một phần mười", Liễu Tam trừng; "kia có người"; "thiếu lộ phí thì cho"; Dương Sâm phóng nhanh ra oai, Liễu Tam nhận xét nóng nảy, hán tử khen cưỡi ngựa; VL bình thản, Dương Sâm khen thầm, ngựa nhảy lướt sát; xưng tên; hỏi đường; để ý tay + thái dương; "không biết võ"; Liễu Tam hỏi tên, "lần đầu ra khỏi nhà"; "thư sinh đi thi?" + thâm ý rương sách; mời đi cùng; "biết cưỡi ngựa?"; lên xe bốn ngày; xe rỗng; hành lý — gặp cướp; an ủi; hai người nấp trong rừng; cắm trại, Tân Hồng lâu, vòng xe, tuần tra; Dương Sâm kéo VL tới lửa; Vương tiên sinh, "bản gia", "hoạt thần tiên"; VL khen tướng, tiên sinh "ẩn thế rồng", thầy đồ quê; Lưu Lão Ngũ xin xem nhân duyên, Liễu Tam mắng tốn tinh lực, tiên sinh xem cả Dương Sâm; linh lực dồn lên mắt; lời phán Lưu Lão Ngũ; Dương Sâm, Liễu Tam, tất cả đều huyết quang; nhìn VL, phun máu, "Ngươi…".
 - Đối chiếu bản dịch Việt (02/01/2027): khớp, không thêm (Vn 64–65); sửa thoại S33-36 (hán tử mặt đen hỏi "ngựa của ngươi đâu?" thay "biết cưỡi ngựa không?", thêm VL cười khổ lắc đầu). Giữ khác biệt nhỏ: "một phần mười" (bản Việt "ít nhất một phần"), "bốn ngày" (bản Việt "ba bốn ngày").
+- Soát mạch bản cũ (02/01/2027): đọc lại Việt 64–65 (truyenhoan). Không có chỗ mâu thuẫn mạch bản cũ: tập không nhắc Trương Cuồng, Chu Bằng, Vương Hạo hay địa vị VL ở Hằng Nhạc; "lần đầu ra khỏi nhà" là lời VL nói dối với tiêu cục (bản Việt "lần đầu tiên xuất môn") — giữ. Lật theo bản Việt: hán tử mặt đen "ít nhất một phần" (thay "một phần mười", S33-13 — tạo lại giọng). Giữ "Lục Lâm Thập Minh" (bản Việt chỉ nói "đám lục lâm bằng hữu" — tên lấy từ bản Trung, không mâu thuẫn) và "bốn ngày" (bản truyenhoan lần này không nêu số ngày). Không thêm/ bớt shot.
