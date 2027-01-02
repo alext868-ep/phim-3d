@@ -24,7 +24,7 @@ import { DienAnh, chuThe } from './engine/dienanh.js';
 import { phapTran, kiemKhi, vongChem, vetTay, vaCham, hatLinh } from './engine/hieuung3.js';
 import { taoHo, nguaXe, taoThu } from './engine/thucanh.js';
 import './engine/boicanh2.js'; // bối cảnh chương 11–20 (tự đăng ký vào BOICANH)
-import { thoNap, mayBay, phuChan, camChe, hutNuoc, suongGia, thanThuc, phuBay, mua, muaHut, toLinhKhi, noiCong, linhDich, tanCong, ganXanh, ranKinh, kienBo, tapChat, quangBac, luaNgon, vetNut, danLuc, banTayKhi, nuocDen, soiKhi, vatBay, hutTui, tuyet, rongTuyet, hoaCau, hoiNuoc, suongDen, maTroi, ngocGian, damBong, manSang, manChan, retKhong, rongTim, songCamChe, khiDen, quangDo, nguHanh, daoTang, senKiem, thuyMac, mangXa, nuiDen, phunKhi, suongMau } from './engine/hieuung2.js';
+import { thoNap, mayBay, phuChan, camChe, hutNuoc, suongGia, thanThuc, phuBay, mua, muaHut, toLinhKhi, noiCong, linhDich, tanCong, ganXanh, ranKinh, kienBo, tapChat, quangBac, luaNgon, luaChay, vetNut, danLuc, banTayKhi, nuocDen, soiKhi, vatBay, hutTui, tuyet, rongTuyet, hoaCau, hoiNuoc, suongDen, maTroi, ngocGian, damBong, manSang, manChan, retKhong, rongTim, songCamChe, khiDen, quangDo, nguHanh, daoTang, senKiem, thuyMac, mangXa, nuiDen, phunKhi, suongMau } from './engine/hieuung2.js';
 import { gianHoLo, bongNguoi } from './engine/boicanh2.js';
 import { chiaPhuDe } from './engine/phude.js';
 import * as kiemTra from './engine/kiemtra.js';
@@ -60,7 +60,7 @@ for (const [i, h] of (S.hu || []).entries()) {
   else if (h.loai === 'ban') banGhe(k.scene, h.vi, deg(h.huong || 0), h);
   else if (h.loai === 'den-dau') denDau(k, k.scene, h.vi);
   else if (h.loai === 'den-long') denLong(k, k.scene, h.vi, h.co || 1);
-  else if (h.loai === 'vat') { const o = doVat(h.ten); o.position.set(...h.vi); if (h.rot) o.rotation.set(...h.rot); if (h.co) o.scale.setScalar(h.co); k.scene.add(o); if (o.userData.lua) k.capNhat.push(t => { const p = o.localToWorld(V(0, 0.3, 0)); for (let i = 0; i < 16; i++) { const ph = (t * 1.5 + hash(i, 1)) % 1; k.FX.emit(p.clone().add(V((hash(i, 2) - 0.5) * 0.22 * (1 - ph), ph * 0.55, (hash(i, 3) - 0.5) * 0.22 * (1 - ph))), 0.14 * (1 - ph) + 0.03, [1, 0.5 + 0.35 * (1 - ph), 0.18], 0.85 * (1 - ph)); } }); if (h.tu != null) k.capNhat.push(t => { o.visible = t >= h.tu; }); }
+  else if (h.loai === 'vat') { const o = doVat(h.ten); o.position.set(...h.vi); if (h.rot) o.rotation.set(...h.rot); if (h.co) o.scale.setScalar(h.co); k.scene.add(o); if (o.userData.lua) luaChay(k, o, { to: h.to ?? (S.bc?.trai ? 0.78 : 0.55), sang: h.sang ?? (S.bc?.trai ? (S.gio === 'dem' ? 26 : 9) : null) }); if (h.tu != null) k.capNhat.push(t => { o.visible = t >= h.tu; }); }
   else if (h.loai === 'xe-ngua') {
     const pts = h.duong; const dfn = t => { const p = duong(pts.map(q => [q[0], q[1], 0, q[2]]), t); const a = duong(pts.map(q => [q[0], q[3], 0, 0]), t); return { pos: p, huong: deg(a.x) }; };
     xe[h.ten || 'xe'] = xeNgua(k, k.scene, { ...h, duong: dfn });
@@ -202,6 +202,7 @@ for (const h of (S.hu || [])) { if (h.loai === 'loe-dau') loeDau(k, ctx, h); if 
 // ---- chống cháy sáng mặt: ước lượng ánh sáng tới đầu từng nhân vật chính, vượt ngưỡng thì hạ các đèn điểm/ đèn rọi ----
 const EMAX = S.sang_toi_da ?? 4.2; let DEN = null;
 const sangMat = () => {
+  if (!DEN && S.bc?.trai && S.gio === 'dem') k.scene.traverse(o => { if (o.userData.khongTinh) return; if (o.isDirectionalLight || o.isHemisphereLight) o.intensity *= 0.4; }); // đêm bên lửa trại: trăng yếu đi để lửa cam làm nguồn sáng chính trên mặt
   if (!DEN) { DEN = { loc: [], nen: 0 }; k.scene.traverse(o => { if (o.userData.khongTinh) return; if (o.isPointLight || o.isSpotLight) DEN.loc.push({ l: o, I: o.intensity }); else if ((o.isDirectionalLight || o.isHemisphereLight) && !o.userData.khongTinh) DEN.nen += o.intensity; }); }
   let Emax = 0; const p = V(), dl = V();
   for (const [id, d] of Object.entries(defs)) { if (d.nen) continue; const nv = NV[id]; if (!nv.vrm.scene.visible) continue; const h = nv.diem('dau');
