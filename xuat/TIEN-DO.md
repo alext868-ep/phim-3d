@@ -225,7 +225,7 @@ s37a (Dạ Tự Tại) đại điện Hằng Nhạc → `hang-thi-am` kieu `sau`
 Tu luyện thất (`hang-thi-am` kieu `bang`): vách có gờ/ vệt đá thật, lỗ khí bớt một nửa (hết "chấm bi"). Theo cuốn chiếu không đề xuất render lại tập cũ; tập nào dùng tu luyện thất (T49–51, T54+) dựng lại sẽ tự có. Ảnh: `xuat/anh-thu/KT-K1-vach-hang-T50-T51.jpg`.
 
 ## BỐI CẢNH MỚI CHO TẬP VIẾT LẠI 25c–28 (phim-kien-truc 02/01/2027) — phim-3d dùng khi dựng lại shot
-- B42 đan phòng trong (T25c) → `dan-phong` · B47n nội điện (T25c, T26) → `noi-dien` · B52c cấm địa + B52t Tàng Kinh Các mặt ngoài (T27, T28) → `cam-dia` · B52t bên trong (T28): tầng một giá ngọc giản → `tang-kinh` + `bc.ngoc`, tầng hai ngọc giản lơ lửng → thêm `bc.lo`.
+- B42 đan phòng trong (T25c) → `dan-phong` · B47n nội điện (T25c, T26) → `noi-dien` · B52c cấm địa + B52t Tàng Kinh Các mặt ngoài (T27, T28) → `cam-dia` · B52t bên trong (T28): tầng một giá ngọc giản → `tang-kinh` + `bc.ngoc`, tầng hai ngọc giản lơ lửng → thêm `bc.lo`. · B34 vườn thuốc bàn đá tròn + hai ghế đá (T26, T27) → `vuon-thuoc` + `bc.banDa: true` (ảnh `xuat/anh-thu/KT-vuon-thuoc-ban-da.jpg`, mẫu `shot/_kt/w1.json`).
 Toạ độ: `thu-3d/ENGINE.md` lượt 18; mẫu `shot/_kt/v1–v4.json`; ảnh `xuat/anh-thu/KT-moi-T25c-T28.jpg`.
 
 ## K13 — BỐI CẢNH MINH HOẠ LỜI DẪN SẴN DÙNG (phim-kien-truc 02/01/2027) — cho phim-3d/ phim-dung-phim

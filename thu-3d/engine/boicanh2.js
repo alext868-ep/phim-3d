@@ -67,13 +67,18 @@ BOICANH['vuon-thuoc'] = (k, o) => {
   // lối đá giữa, rào quanh, cổng phía tây (x = -5) có khung cấm chế
   for (let i = 0; i < 12; i++) box(s, 0.7, 0.04, 0.6, daMat('#8a8478', 0.1, 1), [-4.6 + i * 0.75, 0.02, 4.0], { outline: false, cast: false });
   hangRao(s, [-5, -5], [6, -5]); hangRao(s, [6, -5], [6, 5]); hangRao(s, [-5, 5], [6, 5]); hangRao(s, [-5, -5], [-5, 2.6]);
-  const cg = new THREE.Group(); cg.position.set(-5, 0, 3.8); s.add(cg); const go = toon(0x6a3a22); for (const z of [-1.1, 1.1]) box(cg, 0.25, 2.6, 0.25, go, [0, 1.3, z]); box(cg, 0.35, 0.3, 2.7, go, [0, 2.6, 0]); maiCong(cg, 0.9, 3.0, 0.6, [0, 2.75, 0], { rot: Math.PI / 2, lift: 0.25, over: 0.3 });
+  const cg = new THREE.Group(); cg.position.set(-5, 0, 3.8); s.add(cg); const go = toon(0x6a3a22); for (const z of [-1.1, 1.1]) box(cg, 0.25, 2.6, 0.25, go, [0, 1.3, z]); box(cg, 0.35, 0.3, 2.7, go, [0, 2.6, 0]); KT.maiCong(cg, { w: 3.0, d: 0.9, h: 0.55, kieu: 'hiet', ngoi: 'luc', over: 0.35, lift: 0.22, sweep: 0.12, nocThu: false, rot: Math.PI / 2, vi: [0, 2.75, 0] }); // mái cổng ngói lưu ly
   k.congVuon = V(-5, 1.2, 3.8);
   KT.phong(s, { vi: [4.5, 0, -6.6], w: 3.6, d: 3, h: 2.4, cuaSo: [0.9], ngoi: 'luc', cu: 0.2, nen: 0.25 }); // gian nhà góc vườn (Tôn trưởng lão)
+  if (/chang|dem|hoang/.test(k.gio || '')) for (const x of [3.6, 5.4]) { box(s, 0.01, 0.3, 0.01, toon(0x3a2a1a), [x, 2.55, -4.95], { outline: false }); mesh(new THREE.SphereGeometry(0.17, 10, 8), toon(0xd83a22, null, { emissive: 0x6a1a08 }), s, [x, 2.25, -4.95], { scale: [1, 1.2, 1], outline: 0.005 }); const pl = new THREE.PointLight(0xffa060, 1.4, 5, 1.6); pl.position.set(x, 2.1, -4.7); s.add(pl); } // đèn lồng hiên nhà Tôn (chập tối)
+  if (o.banDa) { const [bx, bz] = o.banDa === true ? [5.1, 0.8] : o.banDa, dm = KT.mT(0xb8b2a6, 'da'), g = new THREE.Group(); g.position.set(bx, 0, bz); s.add(g); // bc.banDa: bàn đá tròn + hai ghế đá + ấm chén sứ trắng (T26/ T27 bản viết lại)
+    mesh(new THREE.CylinderGeometry(0.5, 0.5, 0.08, 24), dm, g, [0, 0.74, 0], { outline: 0.006 }); mesh(new THREE.CylinderGeometry(0.16, 0.26, 0.7, 14), dm, g, [0, 0.35, 0], { outline: 0.005 });
+    for (const sz of [-1, 1]) { mesh(new THREE.CylinderGeometry(0.2, 0.24, 0.42, 14), dm, g, [0, 0.21, sz * 0.85], { outline: 0.005 }); }
+    const su = toon(0xf2f0ea); for (const sz of [-1, 1]) mesh(new THREE.CylinderGeometry(0.045, 0.035, 0.06, 12), su, g, [0.12, 0.81, sz * 0.2], { outline: 0.003 }); mesh(new THREE.SphereGeometry(0.09, 12, 10), su, g, [-0.15, 0.86, 0], { scale: [1, 0.8, 1], outline: 0.004 }); mesh(new THREE.CylinderGeometry(0.012, 0.02, 0.1, 6), su, g, [-0.05, 0.88, 0], { rot: [0, 0, -1.0], outline: false }); }
   for (const [x, z] of [[7.5, -3], [7.8, 3], [-7, -4]]) cay(s, [x, 0, z], 1.5, x * 3 | 0);
   chum(s, [5.4, 0, -4.2], 0.8); chauCay(s, [3.4, 0, -4.6], 1.2);
   k.capNhat.push(t => { for (let i = 0; i < 30; i++) { const x = -3 + hash(i, 51) * 7, z = -4 + hash(i, 52) * 7; k.FX.emit(V(x, 0.5 + ((t * 0.15 + hash(i, 53)) % 1) * 1.5, z), 0.03, [0.7, 1, 0.75], 0.3); } }); // linh khí lãng đãng trên vườn
-  nuiXa(k); return { cong: [-5, 0, 3.8], nhaGoc: [4.5, 0, -5] };
+  nuiXa(k); return { cong: [-5, 0, 3.8], nhaGoc: [4.5, 0, -5], banDa: o.banDa ? (o.banDa === true ? [5.1, 0, 0.8] : [o.banDa[0], 0, o.banDa[1]]) : null };
 };
 
 // ---------- Chính Viện: tường trắng mái ngói, cổng lớn có biển, sân lát đá, cây cổ thụ (thanh niên áo trắng ngồi trên cành), đan phòng ----------
