@@ -260,3 +260,13 @@ Quy tắc tỉ lệ/ màu: `.claude/skills/phim-3d/kien-truc.md`. Import: `impor
   | nhà giàu/ trưởng bối (Vương Trác, Vương Hạo…) | `ngoc-boi` (trước trái) | — |
   | người mang bùa (đạo sĩ, Thi Âm Tông) | `bua-vang` (ngực trái), `lenh-bai` | — |
 - Đồ mang lớn: `quan-tai-nho` (cam "spine" cũ hoặc `"deo": ["quan-tai-nho"]`) → đeo lưng bằng hai đai + quai vai, mặt quan tài áp lưng, đỉnh cao hơn đầu ~0,3 m (T47 trước lơ lửng cạnh người). Thêm đồ mang lưng khác: mục DO_DEO với `diem: ['lung']`, `treo` = điểm áp trên mặt đồ, `dai: [y…]` vị trí đai.
+
+
+## CẢNH ĐÁNH — `engine/trandau.js` + `shot/tran_dau.py` (phim-canh-danh 02/01/2027)
+Luật + công thức đầy đủ: `.claude/skills/phim-3d/canh-danh.md`. Trận mới: `S += tran_dau('s30', a=…, b=…, chieu_thuc=…, cuong_do=2, thoi_luong=26, nen=…, cao=…)` → 6 shot (dạo đầu · thăm dò · dồn dập · khựng · đại chiêu · dư âm), `kiem_nhip(S)` phải rỗng. Mẫu: `shot/mau-canh-danh/`.
+- **Thời gian**: `"toc_do": [[giây thật, tốc], …]` speed ramp (nội suy); `"hk": {"va": [[giây, mạnh, khung_khựng, kiểu]]}` — khung_khựng 2–4 = hit-stop (cảnh đứng hình tốc 0,03), kiểu `nhe|nang|kiem|no` chọn tiếng va (am_tap). Máy/ hành động/ hiệu ứng chạy thời gian cảnh; phụ đề/ hk/ âm giây thật. Shot không có `toc_do` và va không khựng → giữ cách tính `cham` cũ.
+- **Khớp đỉnh đòn clip**: `"clip": {"id": "chem-ra", "khop": 0.45, "tu0": 0, "toc_sau": 0.85, "chuan_bi": 0.7}` → đỉnh đòn (tự dò: lúc xương tay/ chân quay nhanh nhất) rơi đúng `khop` giây sau t0 − tu0; trước đó clip chậm dần (thế chuẩn bị), sau đó quán tính.
+- **Đổi màu khung**: `"hk": {"doi_mau": [[tu, den, "#rrggbb", mạnh, "overlay"]]}` (giây thật, vào/ ra 0,25 s).
+- **Xung nhịp tim**: `hao-quang` `"xung": bpm`.
+- `bi-day` nhận `san` (m): bay lùi rồi đáp xuống sàn cao (đài đấu), không rơi xuống đất.
+- Âm: sfx `whoosh` `kiem-rung` `tu-luc` `hut` `song-xung` `da-vo` `tho-doc` `va-nhe|nang|kiem|no`; `am.lang: [[tu, den]]` khoảng lặng (nhạc + nền 8%); nhạc `tran-dao|tran-don|tran-dai|tran-du`.

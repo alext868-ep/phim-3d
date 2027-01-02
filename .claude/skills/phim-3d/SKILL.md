@@ -19,6 +19,7 @@ description: Quy trình DUY NHẤT làm phim Tiên Nghịch 3D toon (three.js + 
 - Nội dung: `00-tom-tat-chuong.md`, `02-tap01-kich-ban.md` (mạch truyện + thoại đã duyệt), `SO-TAY-DAO-DIEN.md` (luật máy quay/dàn cảnh/diễn xuất — áp dụng cho 3D), `DAN-CANH-TAP01.md`, `02-tap01-kich-ban-ky-thuat.md` (viết cho 2D; lấy ý dàn cảnh/thoại, bỏ phần kỹ thuật 2D).
 
 ## Tài liệu chuyên môn (đọc khi làm phần tương ứng)
+- `canh-danh.md` — **HỆ THỐNG CẢNH ĐÁNH** (phim-canh-danh 02/01/2027): công thức `tran_dau()` 6 pha biến nhịp, luật cử động/ hiệu ứng/ máy/ âm, kiểm nhịp `kiem_nhip`. Mọi trận mới PHẢI dùng.
 - `dien-anh.md` — cỡ cảnh/ ống kính, trục 180°, phủ cảnh thoại + cảnh đánh (4 nhịp, hit-stop), bố cục, nhịp dựng, J/L-cut.
 - `tu-the.md` — tư thế đẹp, 12 nguyên lý hoạt hình, nhịp anime "đánh trên hai", tay kết ấn, nguồn mocap cho thương mại.
 - `anh-sang.md` — ánh sáng toon kể chuyện, bóng đổ three.js (bias, hộp bóng), AO N8AO, thứ tự hậu kỳ.
@@ -64,7 +65,7 @@ Chuẩn so sánh: **khán giả YouTube xem donghua tiên hiệp 3D**. Điểm 3
 | 8 | Màu & tương phản | một tông xám/ be/ đỏ suốt cảnh | hợp giờ/ nơi, nhân vật tách nền | bảng màu có chủ đích, tách nóng–lạnh, điểm nhấn màu | màu dẫn cảm xúc theo mạch tập |
 | 9 | Máy quay & bố cục | chính diện ngang mắt mọi cú, cắt đầu, khung trống, lối truyện tranh | đổi cỡ cảnh + góc theo nhịp | ngôn ngữ điện ảnh: 1/3, tiền cảnh, OTS giữ trục, góc thấp/ cao có lý do, máy chạy có động cơ | cú máy đáng nhớ (theo kiếm, xoáy quanh đòn, lộ cảnh) |
 | 10 | Nhịp dựng & chuyển cảnh | một góc > 8 s khi thoại, hội thoại dài toàn cận, cắt giật | cắt theo câu thoại, 3–6 s/shot | đổi nhịp theo cảm xúc, J/L-cut, chuyển cảnh có ý, không đoạn nào dài lê | nhịp tạo hồi hộp/ dư âm rõ |
-| 11 | FX tiên hiệp & đánh | đấm đá võ thường, FX che mặt, vật pháp bảo là tấm dẹt | có pháp thuật, có màu linh lực | đủ 4 nhịp (chuẩn bị – ra chiêu – va chạm – dư âm), hit-stop, pháp bảo có khối, nhiều góc | khối đánh đặc sắc, quay chậm khoảnh khắc đinh, linh áp lên môi trường |
+| 11 | FX tiên hiệp & đánh (luật: `canh-danh.md`) | đấm đá võ thường, FX che mặt/ phủ trắng khung, pháp bảo tấm dẹt; **nhịp đều** (shot đánh dài bằng nhau ~4 s, một góc tĩnh, quay chậm tràn lan), đứng im ra chiêu | có pháp thuật, màu linh lực, có va chạm loé + rung; có ít nhất một cú < 1 s | **nhịp có dồn/ nghỉ rõ** (dạo đầu dài – dồn dập 0,3–0,8 s – khựng – đại chiêu – dư âm), **không 2 cú liền cùng độ dài/ cỡ/ góc** (`kiem_nhip` không lỗi), **mỗi đòn có chuẩn bị – va chạm – dư âm** (hit-stop 2–4 khung, người nhận bật lùi/ trượt bụi), tiếng va chạm nặng/ nhẹ khác nhau | khối đánh đặc sắc: speed ramp ở khoảnh khắc đinh, khoảng lặng trước đòn quyết định, đại chiêu tụ lực có âm dâng + đổi màu khung, toàn cảnh thấy quy mô vụ nổ, linh áp lên môi trường (bụi, nứt đất, tóc áo) |
 | 12 | Giọng, tiếng, nhạc | giọng máy đều đều, sai vai, quá nhỏ/ vỡ | đúng giới/ tuổi, chuẩn −14 LUFS | giọng phân biệt vai + có cảm xúc (giận, sợ, thì thầm), tiếng động khớp hành động, nhạc theo cảnh | diễn giọng tốt, thiết kế âm làm cảnh lớn lên |
 | 13 | Phụ đề & chữ | > 2 dòng, che mặt, lỗi chữ | ≤ 2 dòng, dễ đọc | chú thích tên/ chiêu/ địa danh gọn đẹp, không đè mặt, khớp giọng | chữ thiết kế theo phong cách phim |
 | 14 | Lỗi kỹ thuật | khung trống/ đen, lơ lửng, nhấp nháy, máy trong vật, lẫn shot cũ–mới | lỗi lẻ tẻ | không lỗi nào khán giả nhận ra cả tập | — |

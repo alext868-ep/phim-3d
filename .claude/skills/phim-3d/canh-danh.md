@@ -1,0 +1,70 @@
+# HỆ THỐNG CẢNH ĐÁNH (phim-canh-danh, 02/01/2027)
+
+Chủ dự án xem tới Tập 24: *"Đánh nhau tệ quá. Hiệu ứng, cử động. Nhịp độ đều chối tỉ. Chán."* → chẩn đoán `xuat/CHAN-DOAN-CANH-DANH.md`.
+Luật này áp cho **mọi trận** (tập mới + đợt render lại). Viết trận = gọi công thức, không tự dựng shot đánh bằng tay.
+
+## 1. Công thức: `thu-3d/shot/tran_dau.py`
+```python
+import sys, os; sys.path.insert(0, os.path.join(D, '..')); from tran_dau import tran_dau, kiem_nhip
+S += tran_dau('s30',                                   # tiền tố mã shot → s30a … s30f (6 pha = 6 shot, nhiều cú cắt trong mỗi shot)
+    a=dict(id='tl', ma=TL, vi=[-1.8, 0], mau='luc'),   # người A (vi = [x, z] lúc bắt đầu; mau = màu công pháp)
+    b=dict(id='lp', ma=LP, vi=[1.8, 0], mau='lam'),
+    chieu_thuc=dict(a=['chi', 'can'], b=['chuong', 'can'],          # chiêu thường: chi (kiếm chỉ/ kiếm khí) · chuong · can (cận chiến) · phi-kiem
+                    dai=dict(ai='a', loai='sen-kiem', dap='phan')),  # đại chiêu: loai kiem-khi|chuong|sen-kiem|phi-kiem; dap trung|do|phan
+    cuong_do=2,            # 1–3: số đòn dồn dập 4/6/8, lực hất, số kiếm khí đại chiêu
+    thoi_luong=26,         # giây (≥ 19); chia 18/16/20/9/23/14 % cho 6 pha
+    nen=dict(boicanh=..., gio=..., bc=..., dienanh=..., hu=[đám người…]),  # bối cảnh chung mọi pha
+    cao=0.6,               # mặt sàn (đài đấu); người bị hất vẫn đáp trên sàn này
+    thang='b',             # người thắng (đòn khựng do người thắng đánh)
+    xem=dict(cm=..., ad=...), xem_phan_ung=['cm', 'ad'],  # người xem (nhân vật đủ hd) + ai được cắt phản ứng ở dư âm
+    seed=24, ben=1)        # ben = phía trục 180° của máy (giữ cả trận)
+loi, so = kiem_nhip(S)    # PHẢI rỗng trước khi giao Mac
+```
+Thoại/ dẫn chuyện trong trận: thêm `thoai` vào shot pha tương ứng sau khi sinh (vd `S[1]['thoai'] = [...]`), ưu tiên pha dạo đầu/ dư âm; giọng bình luận của người xem đặt **đè lên hình đánh** (J/L-cut), KHÔNG cắt sang cận mặt người nói giữa pha dồn dập.
+Trung thành nguyên tác: chiêu thức, ai thắng, thứ tự biến cố lấy từ truyện; pha thăm dò/ dồn dập dùng chiêu đã có của nhân vật, không bịa chiêu đổi kết cục. Trận dài nhiều biến cố (ném phù, đổi pháp bảo…) = gọi `tran_dau` nhiều lần liền nhau, hoặc chèn shot biến cố giữa các pha.
+
+### 6 pha (biến nhịp — quan trọng nhất)
+| pha | thời lượng | cắt | nội dung | âm |
+|---|---|---|---|---|
+| 1 dạo đầu | ~18% | cú mở ≥ 2 s rồi 0,5–1,3 s | toàn cảnh đối mặt (đẩy máy chậm, tiền cảnh đá) → đặc tả mắt → OTS → cận; linh áp xung nhịp tim, bụi đè xuống nền, gió tóc áo | gần lặng, gió, tim đập, kiếm ngân; nhạc `tran-dao` |
+| 2 thăm dò | ~16% | 1–1,6 s | 2–3 đòn nhẹ từ xa, né/ đỡ; mỗi đòn: góc người ra đòn → cắt đúng lúc trúng sang người nhận | whoosh nhẹ, va `kiem`/`nhe` |
+| 3 dồn dập | ~20% | 0,3–0,8 s, không đều | lao vào (tàn ảnh + vệt sáng), 4–8 đòn cận chiến; **mỗi đòn một góc**, cắt ngay khoảnh khắc trúng, lia nhanh (quay-vong + vệt tốc độ); nhịp anime 2; mỗi đòn hãm 0,55 rồi tăng tốc 1,08 (ramp vi mô) + khựng 2 khung | trống `tran-don`, whoosh theo tốc độ |
+| 4 khựng | ~9% | 3 cú | đặc tả người thắng → **khoảng lặng + hút khí** → đòn quyết định: khựng 4 khung, **speed ramp 1 → 0,2 (~0,9 s) → 1**, bật lùi trượt bụi, sóng méo | lặng hẳn (`am.lang`), rồi va `nang` |
+| 5 đại chiêu | ~23% | 0,8–1,7 s rồi nhanh dần | tụ lực: pháp trận + hào quang xung 110 bpm + hạt linh khí + **đổi màu toàn khung** → cận tay kết ấn → cận người nhận → theo lưng ra chiêu → (phản xạ) → **toàn cảnh quy mô vụ nổ**: va-cham đá vỡ, bụi, vết nứt, sóng xung kích, rung mạnh-ngắn, ramp 0,35 | `tu-luc` dâng, lặng 0,25 s trước khi bung, `song-xung`, va `no` + đá vụn; nhạc `tran-dai` |
+| 6 dư âm | ~14% | cú mở dài ≥ 1,5 s | toàn cảnh bụi lắng, người thua nằm, cận người thắng thở dốc, phản ứng người xem | `tho-doc`, đá vụn, nhạc `tran-du` |
+
+**Luật cắt (kiểm tự động `kiem_nhip`)**: không 2 cú liền lệch độ dài < 0,1 s; không 2 cú liền cùng kiểu máy hoặc cùng cỡ cảnh (W toàn cảnh/ góc cao · F toàn thân/ hai người/ góc thấp/ quay vòng · M trung/ OTS/ theo lưng · C cận · E đặc tả); khối đánh phải có cú < 0,9 s và cú ≥ 2 s; không cú > 5 s; quay chậm ≤ 20% khối; va chạm phải có khựng; ≥ 3 va chạm thì tiếng phải ≥ 2 loại. `tran_dau` tự sửa (đổi kiểu máy, dời ranh cắt ±0,15–0,3 s, bỏ cú < 0,28 s).
+Shot đánh viết tay cũ: chạy `kiem_nhip([shot…], giong)` để soát (review mặt 11).
+
+## 2. Cử động
+- Mỗi đòn = **chuẩn bị** (0,16–0,6 s: rút tay, xoay hông ngược, hạ trọng tâm `drop` 0,16) → **ra đòn** (bật nhanh, xoay hông về đối thủ) → **quán tính** (tay đi quá đích, thân nghiêng theo) → **hồi** về thế chờ (0,3–0,55 s). Người nhận: đỡ (tay lên trước 0,16 s, trượt lùi 0,25 m + bụi), né (clip né xoay, dạt ngang 0,75 m), trúng (giật thân ra sau, trượt lùi 0,6 m), bay (bi-day: bay lùi 1,5–4 m, đáp xuống sàn `san`, vệt bụi dọc đường, vết nứt, đá vụn).
+- Clip OpenGame (Mac có `tai-ve/opengame/`): `"clip": {"id": "chem-ra", "khop": 0.45}` → engine dò **đỉnh đòn** của clip (xương tay/ chân quay nhanh nhất) và đặt nó đúng lúc va chạm; trước đó clip chạy chậm dần thành thế chuẩn bị (x^2,2), sau đỉnh chạy 0,85× = quán tính. Các mục hd nối tiếp của cùng đòn mang cùng clip + `tu0` (âm) để không giật. Không có clip → tư thế dự phòng `P` trong tran_dau.py (chuan_bi/ ra/ quan_tinh/ do/ trung/ ne/ ket_an/ tho).
+- Tóc áo giật theo hướng đòn (`gio_toc` tự thêm cho người nhận), biểu cảm gồng/ đau (`bieucam` surprised/ angry/ sad) lúc trúng.
+- Tiên hiệp: bắt quyết rõ tay (cận tay kết ấn ở đại chiêu), kiếm chỉ phóng kiếm khí (vệt tay + kiếm khí lõi trắng viền màu công pháp), phi kiếm bay cong Bezier tăng tốc dần (`duong_cong`), đạp không lao tới có tàn ảnh + vệt sáng, không đấm đá võ thường.
+
+## 3. Hiệu ứng
+- Va chạm: khung âm bản 2 khung (`hk.va`) + khựng 2–4 khung + tia lửa (`tia-lua`, màu công pháp) + khiên sáng khi đỡ mạnh + `va-cham` (vòng sóng, đá vụn) khi trúng; méo không gian `hk.song` ở đòn nặng.
+- Kiếm khí: `kiem-khi` lõi trắng + viền màu, rộng theo lực, cong nhẹ ngẫu nhiên; đại chiêu 4–6 luồng so le.
+- Linh lực xung nhịp tim: `hao-quang` có `"xung": 64–110` (bpm) — dạo đầu chậm, tụ lực nhanh.
+- Đổi màu toàn khung khi đại chiêu: `"hk": {"doi_mau": [[tu, den, "#2bd67a", 0.28, "overlay"]]}`.
+- Rung máy: tự theo lực va (`hk.va` mạnh), đòn nặng thêm `hk.rung` — mạnh nhưng tắt nhanh.
+- **Không phủ trắng khung**: loé ≤ 0,45, va-cham co ≤ 1,6; màn nước/ khiên tắt ngay sau khi hết tác dụng; cận người đứng sau màn hiệu ứng thì đặt máy góc ngang (±65°).
+
+## 4. Máy quay
+- Cận chiến (hai người < 1,5 m): cận/ trung/ đặc tả đặt **góc ngang trục ±65–80°** (góc 30° mặc định chui vào người đối diện); OTS qua vai người nhận nhìn người ra đòn; quay-vong xa 3,2 + `den.goc` ±75° `em: 'vao'` = lia theo đòn (whip).
+- Góc thấp khi ra chiêu/ người thắng thế; góc cao người thua; toàn cảnh (24 mm, xa ≥ 11 m) cho quy mô vụ nổ; cận tay kết ấn (`dac-ta` `bo: 'tayP'`); cận mắt ở dạo đầu.
+- Cắt trên hành động: cú mới bắt đầu đúng khung va chạm (khung âm bản rơi vào cú mới).
+- `may.tu_dong: 'giao-dau'` cũ vẫn chạy cho cảnh ngắn một đòn; trận thật dùng `tran_dau`.
+
+## 5. Âm thanh (am_tap.py/ am_thanh.py)
+- `hk.va[i] = [giây, mạnh, khung_khựng, kiểu]`, kiểu `nhe` (gọn) · `nang` (trầm dày) · `kiem` (kim loại ngân) · `no` (nổ + đá vụn) → am_tap tự trộn đúng tiếng.
+- sfx mới: `whoosh` (d ngắn = đòn nhanh, cao sắc; d dài = nặng, trầm), `kiem-rung`, `tu-luc` (âm dâng), `hut` (hút khí ngược), `song-xung`, `da-vo`, `tho-doc`, `va-nhe/ va-nang/ va-kiem/ va-no`.
+- `am.lang: [[tu, den]]` khoảng lặng: nhạc + nền xuống 8% (tiếng động giữ) — dùng trước đòn quyết định và trước khi đại chiêu bung.
+- Nhạc trận theo pha: `tran-dao` (trầm + trống tim thưa) · `tran-don` (trống 150 bpm + đàn gảy) · `tran-dai` (dâng, trống dày dần) · `tran-du` (nền thấp + chuông xa); pha khựng `im`.
+
+## 6. Thời gian (engine/trandau.js)
+- `toc_do: [[giây thật, tốc], …]` nội suy tuyến tính (speed ramp); `hk.va[2]` khựng N khung (tốc 0,03); `cham` cũ vẫn nhân vào.
+- Máy quay, hành động, hiệu ứng dùng **thời gian cảnh**; phụ đề, hk, âm dùng **giây thật**. tran_dau.py lên kế hoạch bằng giây thật rồi đổi bằng `bang_tg` (giống hệt JS) — viết tay thì nhớ điều này.
+
+## 7. Đoạn mẫu
+`thu-3d/shot/mau-canh-danh/` (Triệu Long vs Liễu Phong, Tập 24, 26 s, 28 cú cắt, TB 0,93 s/cú, ngắn nhất 0,5 s, dài nhất 2,15 s). Sinh: `python shot/mau-canh-danh/_viet.py`. Mac: `node opengame_tai.mjs` (nếu chưa) → `node dung_tap.mjs mau-canh-danh --w 854 --h 480`.
