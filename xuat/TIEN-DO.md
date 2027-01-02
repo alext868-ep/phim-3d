@@ -89,6 +89,9 @@
 - **phim-3d (K13)**: trước khi giao Mac tập mới, chạy `node thu-3d/dungphim.mjs tap-NN`; còn `dan-dai` thì viết lại minh hoạ: mỗi ≤ 20 s đổi kiểu (tranh cuộn/ bản đồ, cảnh thật sáng, chữ số liệu, cận VL nghe/ nghĩ). Luật: `.claude/skills/phim-3d/dung-phim.md` §3b.
 - Dựng tự thêm mờ chéo 0,7 s giữa các shot minh hoạ lời dẫn. Tập nào dựng từ nay tự nhận, không cần render lại tập cũ.
 
+## RENDER LẠI ÂM — ĐOẠN KHÔNG THOẠI (phim-am-thanh 03/01/2027) — chỉ `--chi-ghep`, không render hình
+Lỗi đã sửa (70ddb06): từ 41710147 (sửa âm tập 52) tới nay, **đoạn KHÔNG có câu thoại nào** (mẫu cảnh đánh, mẫu triệu hồi…) bị ép nhạc/ nền gần như câm. Mac: mẫu nào trộn trong khoảng đó mà không có thoại (`mau-canh-danh`, `mau-trieu-hoi`, `tran-t24`, `mau-an-quyet`… nếu đúng) thì ghép lại âm: `node dung_tap.mjs <mẫu> --w 854 --h 480 --chi-ghep` rồi upload lại. Tập có thoại không bị ảnh hưởng.
+
 ## NHẠC THEO CẢM XÚC ĐOẠN (phim-am-thanh 03/01/2027) — tự áp cho nháp kế tiếp
 Nhạc đọc chữ dẫn truyện/ thoại + hành động để chọn cảm xúc (buồn, căng, tu luyện, hùng tráng, huyền, ấm). Đoạn < 8 s không đổi nhạc. Thử trên chữ: T52 ra 11 shot buồn, 6 căng; T55 ra 17 tu luyện, 9 buồn.
 
