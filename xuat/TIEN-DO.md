@@ -163,6 +163,9 @@ Hệ thống mới: công thức `shot/tran_dau.py` (6 pha biến nhịp, tự k
 2. **Đạt → RENDER LẠI CÁC TRẬN** (phim-3d viết lại khối đánh bằng `tran_dau`, rồi Mac render nháp → nét), theo số shot đánh hiện có: **T39 (39 shot), T35 (30), T37 (30), T42 (17), T38 (16), T46 (12), T24 (11), T29 (9), T03, T06, T34, T47 (6–7), T02, T13, T20, T25, T28 (5)**, rồi T04, T05, T08, T11, T15, T17, T18, T22, T26, T27, T40 (3–4) và các tập 1–2 shot (T01, T07, T09, T10, T12, T14, T19, T21, T30, T32, T36, T44, T48, T50). Gộp vào đợt render lại v2 cùng kiến trúc/ cầm nắm.
 
 
+## K1 ĐẠT khung thử — vách hang Thi Âm (phim-kien-truc 02/01/2027) — áp tập kế tiếp
+Tu luyện thất (`hang-thi-am` kieu `bang`): vách có gờ/ vệt đá thật, lỗ khí bớt một nửa (hết "chấm bi"). Theo cuốn chiếu không đề xuất render lại tập cũ; tập nào dùng tu luyện thất (T49–51, T54+) dựng lại sẽ tự có. Ảnh: `xuat/anh-thu/KT-K1-vach-hang-T50-T51.jpg`.
+
 ## BỐI CẢNH MỚI SẴN CHO T57–60 (phim-kien-truc 02/01/2027) — phim-3d dùng khi viết shot
 - `ngoai-coc` = B86 ngoài Quyết Minh cốc: đồi, miệng cốc hai núi + lối nhỏ, **trận bát giác** (`bc.tran` sáng dần), thị trấn giao dịch lều sạp cờ hiệu, vành núi hồ lô sương (máy trên cao).
 - `huyen-dao` = sân + đại điện Huyền Đạo Tông (ngói lam); bên trong điện: `dai-dien` + `bc.bien: '玄道殿'`; phòng Liễu Mi: `trong-nha` (cuaSang, đêm).

@@ -6,7 +6,7 @@ Chỉ review tập mới nhất vừa render; kết quả ở `xuat/KINH-NGHIEM-
 ### Cho tập sắp làm (T52 trở đi) — từ `KINH-NGHIEM-TAP-49.md`
 | # | Việc | Chủ | Kiểm trước khi render | Trạng thái |
 |---|---|---|---|---|
-| K1 | Vách hang `hang-thi-am` hết đốm đen (đá CC0 + normal) | phim-my-thuat + phim-kien-truc | khung thử vách không chấm đen | MỚI |
+| K1 | Vách hang `hang-thi-am` hết đốm đen (đá CC0 + normal) | phim-my-thuat + phim-kien-truc | khung thử vách không chấm đen | MỚI **phim-kien-truc 02/01 — ĐẠT khung thử:** vách tu luyện thất (`hang-thi-am` kieu bang) có gờ/ vệt đá thật (normal CC0, `KT.matDaThat`), cụm lỗ khí 46 → 20 — ảnh `xuat/anh-thu/KT-K1-vach-hang-T50-T51.jpg` (hai lần thử trước "tối đen" là do lỗi chú thích nuốt `s.add(vom)`, không phải do vật liệu). |
 | K2 | Điểm ấm + ánh sáng mẫu chuẩn mặc định trong hang (mặt có màu da) | phim-my-thuat | cận VL trong hang không nhợt | MỚI |
 | K3 | Trời dị tượng chỉ nửa trên, chừa trời thật chân trời | phim-my-thuat | 1/3 dưới thấy trời xanh/ mây | MỚI |
 | K4 | Bia đá quảng trường có vân CC0 + bậc/ lan can (nếu dùng lại) | phim-kien-truc | bia không khối trơn | MỚI · T52: **ĐẠT** — kiến trúc đại trạch/ trấn lên 4 |
