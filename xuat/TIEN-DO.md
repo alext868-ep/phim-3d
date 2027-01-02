@@ -854,3 +854,7 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - 03/01 phim-my-thuat: K12 tóc không quất qua mặt khi có gió/ quay đầu (engine, tự áp) — Mac không cần render lại riêng; T56 trở đi tự có.
 - 03/01 phim-my-thuat: K3 trời dị tượng (troi-7/ may7) chỉ nửa trên, chân trời thấy trời thật — engine tự áp; Mac dùng cho nháp tập kế (T49 nếu có lượt dựng lại thì tự có).
 - 03/01 phim-my-thuat: V3 khối đá hộp (giường đá hang, bệ, tảng kê, cột đá thô — mọi box dùng daMat) tự vát tròn mép + gồ ghề — engine tự áp; Mac dùng cho nháp tập kế (T46 trở đi), không render lại tập cũ riêng.
+- Tập 56: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-56.md, chương 111–112 "Tế kiếm") · bối cảnh mới B85 mộng cảnh; nhân vật mới nguyên anh TDN
+- Tập 57: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-57.md, chương 113–114 "Cốc mở") · bối cảnh mới B86; đối chiếu bản dịch Việt 96–97 (khớp), tên theo TU-DIEN-TEN
+- Tập 58: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-58.md, chương 115–116 "Thiên Huyễn Biến") · hết phần miễn phí Khởi Điểm; từ Tập 59 đọc bản dịch Việt (truyenhoan)
+- Tập 64: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-64.md, Việt 105 ≈ Trung 122 "Đi giết hắn"; đối chiếu kich-ban/DOI-CHIEU/chuong-122.md) · bối cảnh mới B90 truyền tống trận vực ngoại
