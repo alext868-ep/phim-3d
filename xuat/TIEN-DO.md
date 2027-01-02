@@ -1,3 +1,5 @@
+⚠️ **02/01/2027 — Chủ dự án xem tập 52 nháp: TIẾNG MÉO, NHIỀU TẠP ÂM, XOÁ PHÔNG QUÁ ĐÀ.** phim-am-thanh + phim-my-thuat đang sửa tầng chung. Mac: tập đang dựng dở cứ xong; TẬP KẾ TIẾP chỉ dựng nháp SAU khi thấy dòng 'ĐÃ SỬA (âm méo/ xoá phông)' ở tệp này.
+
 ## 🔁 QUY TRÌNH CUỐN CHIẾU (chủ dự án chốt 02/01/2027 — thay mọi luật render lại cũ)
 - TẬP CŨ ĐÃ XONG THÌ GÁC LẠI, KHÔNG BAO GIỜ RENDER LẠI. Bỏ hết các mục "RENDER LẠI", "render lại toàn bộ vN", "Mac render lại tap-NN" còn treo.
 - Vòng lặp: làm xong tập N (nháp → soát → nét) → phim-review rút kinh nghiệm TỪ TẬP N (xuat/KINH-NGHIEM-TAP-NN.md: cái gì chưa tốt, cải tiến gì) → các phiên áp MỌI cải tiến vào engine/ công thức → dùng cho tập N+1 → tập N+1 xong lại rút kinh nghiệm cho N+2… Mỗi tập phải tốt hơn tập trước.
