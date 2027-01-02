@@ -1,0 +1,213 @@
+{
+ "dai": 9.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "sau"
+ },
+ "nv": {
+  "dt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": 0,
+     "cao": 0.55
+    }
+   ],
+   "bieucam_co": {
+    "blink": 0.6,
+    "sad": 0.3
+   }
+  },
+  "ls": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.3999999999999999,
+      0.7
+     ],
+     "huong": -40,
+     "tay": "sau",
+     "cao": 0.4
+    }
+   ],
+   "mau": [
+    0.42,
+    0.42,
+    0.46
+   ],
+   "hon": [
+    0.62,
+    0.62,
+    0.68
+   ],
+   "hon_mo": 0.5,
+   "nhin": [
+    [
+     0,
+     "nv:dt"
+    ]
+   ]
+  },
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      0.2
+     ],
+     "huong": 30,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.0,
+       0.05,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.6,
+    "relaxed": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dt",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.7
+   },
+   "nhin": {
+    "nv": "dt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dtt2",
+   "text": "A Ngốc không phải lựa chọn duy nhất của ta. Tính cả Vương Lâm — ta có mấy người. Ai làm túc chủ, ai làm thi khôi — chưa quyết. Chưa tới Kết Đan, ta không thu hồn chúng. Bằng không hồn một khi phong vào ngọc giản — là thành đệ tử có ghi sổ của Thi Âm Tông; nếu bị người khác cướp mất — ta chẳng phải thiệt sao.",
+   "at": 0.3,
+   "nv": "dt"
+  },
+  {
+   "vai": "dan",
+   "text": "Lão không ngại nói thật với La Sát — làm vậy là lão đang tìm đường lui cho mình; mặt khác — cũng coi như ngầm chấp nhận bị nuốt."
+  }
+ ],
+ "ma": "s56"
+}

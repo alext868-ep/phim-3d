@@ -33,6 +33,8 @@ VAI = {
     'tdd': ('vi-VN-NamMinhNeural', '+26%', '+8Hz', '+0%'),  # thanh niên dẫn đường: lắm lời, nhanh
     'mn': ('vi-VN-NamMinhNeural', '+4%', '-12Hz', '+0%'),  # Mộc Nhũng: tóc hạc mặt trẻ, lanh lợi
     'dtt': ('vi-VN-NamMinhNeural', '-20%', '-44Hz', '+5%'),  # Dạ Tự Tại (bóng khói): âm u, chậm, uy
+    'dtt2': ('vi-VN-NamMinhNeural', '-8%', '-24Hz', '+0%'),  # Dạ Tự Tại hiện người: trầm, ưu hoài
+    'ls': ('vi-VN-NamMinhNeural', '-6%', '+22Hz', '+0%'),  # La Sát: the thé, khàn như sắt cọ
     'dhn': ('vi-VN-NamMinhNeural', '-10%', '-38Hz', '+5%'),  # Đằng Hoá Nguyên: lão tổ, trầm, uy, sát khí
     'na': ('vi-VN-NamMinhNeural', '-6%', '-30Hz', '+5%'),  # nguyên anh Đằng Hoá Nguyên: nhỏ, gắt
     'dl': ('vi-VN-NamMinhNeural', '+6%', '-2Hz', '+0%'), 'dga': ('vi-VN-NamMinhNeural', '-8%', '-28Hz', '+0%'), 'css': ('vi-VN-NamMinhNeural', '-10%', '-14Hz', '-5%'), 'ddg': ('vi-VN-NamMinhNeural', '+8%', '-6Hz', '+0%'),  # Đằng Lệ, Đằng Giáp/Ất, chủ sạp sách, đệ tử Đằng gia

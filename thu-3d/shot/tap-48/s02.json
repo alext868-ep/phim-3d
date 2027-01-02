@@ -1,0 +1,53 @@
+{
+ "dai": 2.6,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "sau"
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.6,
+    4
+   ],
+   "nhin": [
+    0,
+    0.8,
+    -1
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0)"
+ },
+ "chu": [
+  {
+   "text": "TIÊN NGHỊCH",
+   "phu": "Tập 48: Lô đỉnh",
+   "kieu": "tieu-de",
+   "tu": 0.2,
+   "den": 2.4
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "trong",
+    0.2,
+    0.6
+   ],
+   [
+    "chuong",
+    0.3,
+    0.3,
+    2.5
+   ]
+  ],
+  "nhac": "im"
+ },
+ "ma": "s02"
+}

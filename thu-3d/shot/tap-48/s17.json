@@ -1,0 +1,244 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "nam-cot"
+ },
+ "hu": [
+  {
+   "loai": "man-sang",
+   "vi": [
+    2.2,
+    3.2,
+    -1
+   ],
+   "r": 2.2,
+   "tu": -3,
+   "mau": 8431816
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      -0.8
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "cao": 3.2
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:dt"
+    ]
+   ]
+  },
+  "dt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      2.6,
+      -1.1
+     ],
+     "huong": -90,
+     "p": {
+      "cao": 3.2,
+      "head": [
+       0.25,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      2.6,
+      -1.1
+     ],
+     "huong": -90,
+     "tay": "sau",
+     "cao": 3.2,
+     "t0": 0.5
+    }
+   ]
+  },
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.0,
+      0.0
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.0,
+       0.05,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dt",
+    "bo": "dau",
+    "goc": -35,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "chu": [
+  {
+   "text": "đệ tử đời thứ hai",
+   "kieu": "goc",
+   "tu": 2.6,
+   "den": 4.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dtt2",
+   "text": "Thôi được — ngươi đã có duyên gặp sư đệ Ngô Vũ, thì làm đệ tử của hắn thật đi. Từ nay về sau — ngươi là đệ tử đời thứ hai của Thi Âm Tông.",
+   "at": 0.6,
+   "nv": "dt"
+  }
+ ],
+ "ma": "s17"
+}

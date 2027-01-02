@@ -1,0 +1,218 @@
+{
+ "dai": 7.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.0,
+    3.6,
+    -3
+   ],
+   "tu": 0.4,
+   "mau": "do",
+   "co": 0.3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.45,
+    2.8,
+    -3
+   ],
+   "tu": 0.9,
+   "mau": "do",
+   "co": 0.3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.45,
+    2.8,
+    -3
+   ],
+   "tu": 0.9,
+   "mau": "do",
+   "co": 0.3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.9,
+    2.0,
+    -3
+   ],
+   "tu": 1.4,
+   "mau": "do",
+   "co": 0.3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.0,
+    2.0,
+    -3
+   ],
+   "tu": 1.4,
+   "mau": "do",
+   "co": 0.3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.9,
+    2.0,
+    -3
+   ],
+   "tu": 1.4,
+   "mau": "do",
+   "co": 0.3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -1.35,
+    1.1999999999999997,
+    -3
+   ],
+   "tu": 1.9,
+   "mau": "do",
+   "co": 0.3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.45,
+    1.1999999999999997,
+    -3
+   ],
+   "tu": 1.9,
+   "mau": "do",
+   "co": 0.3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.45,
+    1.1999999999999997,
+    -3
+   ],
+   "tu": 1.9,
+   "mau": "do",
+   "co": 0.3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    1.35,
+    1.1999999999999997,
+    -3
+   ],
+   "tu": 1.9,
+   "mau": "do",
+   "co": 0.3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -1.8,
+    0.3999999999999999,
+    -3
+   ],
+   "tu": 2.4,
+   "mau": "do",
+   "co": 0.3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.9,
+    0.3999999999999999,
+    -3
+   ],
+   "tu": 2.4,
+   "mau": "do",
+   "co": 0.3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.0,
+    0.3999999999999999,
+    -3
+   ],
+   "tu": 2.4,
+   "mau": "do",
+   "co": 0.3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.9,
+    0.3999999999999999,
+    -3
+   ],
+   "tu": 2.4,
+   "mau": "do",
+   "co": 0.3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    1.8,
+    0.3999999999999999,
+    -3
+   ],
+   "tu": 2.4,
+   "mau": "do",
+   "co": 0.3
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.2,
+    3.4
+   ],
+   "nhin": [
+    0,
+    2.2,
+    -3
+   ],
+   "fov": 56,
+   "den": {
+    "vi": [
+     0,
+     2.2,
+     4.2
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.5) hue-rotate(-25deg) saturate(1.4) brightness(0.8) contrast(1.15)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "chu": [
+  {
+   "text": "Cấp 5 → 4 → 3 → 2 → 1",
+   "kieu": "goc",
+   "tu": 0.6,
+   "den": 6.4
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Thi Âm Tông là một môn phái khổng lồ — theo Dạ Tự Tại biết, tầng cao nhất ở tu chân quốc cấp năm. Từ cấp năm trở xuống — như một hình thang — rải rác vô số nhánh. Nhánh nào cũng có chế độ nghiêm ngặt, ép đệ tử tu luyện điên cuồng, bất chấp tất cả — giống như nuôi gia súc. Đó là cảm giác đầu tiên dâng lên trong lòng Dạ Tự Tại, khi lão biết được sự thật.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s46"
+}

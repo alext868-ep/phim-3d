@@ -1,0 +1,120 @@
+{
+ "dai": 9.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "qua-cau",
+   "duong": [
+    [
+     0.6,
+     0,
+     2,
+     -2
+    ],
+    [
+     2.4,
+     0,
+     1.5,
+     -1
+    ]
+   ],
+   "r": 0.08,
+   "mau": [
+    0.9,
+    0.95,
+    1
+   ]
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -1.8,
+    2.8,
+    -2.5
+   ],
+   "tu": 3.0,
+   "mau": "vang2",
+   "co": 0.5
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    1.8,
+    1.2,
+    -2.5
+   ],
+   "tu": 3.4,
+   "mau": "do",
+   "co": 0.5
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "bieucam": [
+    [
+     2.4,
+     {
+      "surprised": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.8,
+    4.6
+   ],
+   "nhin": [
+    0,
+    1.6,
+    -1.5
+   ],
+   "fov": 54
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.5) hue-rotate(-25deg) saturate(1.4) brightness(0.8) contrast(1.15)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "chu": [
+  {
+   "text": "Hoá Thần → trưởng lão cấp bốn, nghìn năm",
+   "kieu": "goc",
+   "tu": 3.0,
+   "den": 6.0
+  },
+  {
+   "text": "không → vực ngoại chiến trường",
+   "kieu": "goc",
+   "tu": 6.0,
+   "den": 8.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Chế độ của Thi Âm Tông còn một điều: đệ tử tới Nguyên Anh — dù bị đoạt nhục thân — cũng được xếp một lần đi đoạt xá người khác. Như Dạ Tự Tại: đợi lão bị thi khôi nuốt trọn, nguyên anh khó thoát — nhưng linh hồn thần thức sẽ được rút ra, đưa vào nhánh khác — như người ta đoạt lão, lão đi đoạt người. Nhưng chỉ một lần: nếu cuối cùng không phá Nguyên Anh vào Hoá Thần — kết cục chỉ có bị đưa lên vực ngoại chiến trường làm bia đỡ đạn. Nếu tu tới Hoá Thần — được thăng lên nước cấp bốn làm trưởng lão nghìn năm; nghìn năm chưa tới Anh biến — kết cục vẫn như cũ.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s51"
+}

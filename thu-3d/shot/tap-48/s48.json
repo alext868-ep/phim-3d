@@ -1,0 +1,241 @@
+{
+ "dai": 9.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "va-cham",
+   "vi": [
+    -2,
+    2,
+    -2
+   ],
+   "tu": 0.4,
+   "co": 0.8,
+   "mau": "do"
+  },
+  {
+   "loai": "va-cham",
+   "vi": [
+    -1,
+    3,
+    -2
+   ],
+   "tu": 1.0,
+   "co": 0.8,
+   "mau": "vang"
+  },
+  {
+   "loai": "va-cham",
+   "vi": [
+    0,
+    2,
+    -2
+   ],
+   "tu": 1.6,
+   "co": 0.8,
+   "mau": "tim"
+  },
+  {
+   "loai": "va-cham",
+   "vi": [
+    1,
+    3,
+    -2
+   ],
+   "tu": 2.1999999999999997,
+   "co": 0.8,
+   "mau": "do"
+  },
+  {
+   "loai": "va-cham",
+   "vi": [
+    2,
+    2,
+    -2
+   ],
+   "tu": 2.8,
+   "co": 0.8,
+   "mau": "vang"
+  },
+  {
+   "loai": "qua-cau",
+   "duong": [
+    [
+     2.6,
+     -2,
+     2.2,
+     -2
+    ],
+    [
+     6,
+     2.5,
+     0.8,
+     1.2
+    ]
+   ],
+   "r": 0.06,
+   "mau": [
+    1,
+    0.9,
+    0.6
+   ],
+   "tu": 2.6
+  },
+  {
+   "loai": "qua-cau",
+   "duong": [
+    [
+     2.9,
+     -1,
+     2.2,
+     -2
+    ],
+    [
+     6,
+     2.5,
+     0.8,
+     1.2
+    ]
+   ],
+   "r": 0.06,
+   "mau": [
+    1,
+    0.9,
+    0.6
+   ],
+   "tu": 2.9
+  },
+  {
+   "loai": "qua-cau",
+   "duong": [
+    [
+     3.2,
+     0,
+     2.2,
+     -2
+    ],
+    [
+     6,
+     2.5,
+     0.8,
+     1.2
+    ]
+   ],
+   "r": 0.06,
+   "mau": [
+    1,
+    0.9,
+    0.6
+   ],
+   "tu": 3.2
+  },
+  {
+   "loai": "qua-cau",
+   "duong": [
+    [
+     3.5,
+     1,
+     2.2,
+     -2
+    ],
+    [
+     6,
+     2.5,
+     0.8,
+     1.2
+    ]
+   ],
+   "r": 0.06,
+   "mau": [
+    1,
+    0.9,
+    0.6
+   ],
+   "tu": 3.5
+  }
+ ],
+ "nv": {
+  "q0": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "nam",
+     "vi": [
+      2.0,
+      1.4
+     ],
+     "huong": 90,
+     "cao": 0.05
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  },
+  "q1": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "nam",
+     "vi": [
+      2.7,
+      1.4
+     ],
+     "huong": 90,
+     "cao": 0.05
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  },
+  "q2": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "nam",
+     "vi": [
+      3.4,
+      1.4
+     ],
+     "huong": 90,
+     "cao": 0.05
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2,
+    6
+   ],
+   "nhin": [
+    0.5,
+    1.4,
+    -0.5
+   ],
+   "fov": 58
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.5) hue-rotate(-25deg) saturate(1.4) brightness(0.8) contrast(1.15)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Nói trắng ra — Thi Âm Tông là môn phái cung cấp đoạt xá lớn nhất ở tu chân quốc cấp năm. Ở các nước cấp bốn trở lên, mỗi năm có mấy trận đại chiến — nhất là cuộc tranh đoạt vực ngoại tinh — chết chóc khó tránh. Mà tới Nguyên Anh trở lên, cẩn thận một chút thì vẫn giữ được nguyên anh chạy thoát. Thế là — Thi Âm Tông phát huy tác dụng: vô số tu sĩ mất nhục thân, hay chuẩn bị đoạt xá — mọi giao dịch dính tới nhục thân, đều diễn ra ở Thi Âm Tông.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s48"
+}

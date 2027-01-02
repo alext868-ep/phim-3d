@@ -34,7 +34,7 @@ NEN = {'suoi': lambda d: 0.6 * A.vut(d, 1, 1500, 6000)[:int(d * A.SR)] if d > 0.
 NHOM_GIONG = {
     'gia': {'gia', 'ton', 'alg', 'tdn', 'pnt', 'bc', 'lln', 'dga', 'dhn', 'nvu'},      # lão nhân: run nhẹ, tối, hơi khàn
     'phan': {'tam', 'tsh', 'vt', 'bd', 'bd2', 'bd3', 'bt', 'lt', 'dhn'},         # phản diện: dày trầm, vang lạnh
-    'quai': {'tm', 'qn', 'qt', 'tk', 'na', 'bdvl', 'dtt'},                             # quái/ thi khôi/ quan tài: đục, méo nhẹ, vang hang
+    'quai': {'tm', 'qn', 'qt', 'tk', 'na', 'bdvl', 'dtt', 'ls'},                             # quái/ thi khôi/ quan tài: đục, méo nhẹ, vang hang
     'nu_gia': {'lpn'},                                                          # nữ lớn tuổi: run nhẹ, tối
     'thieu': {'vl', 'vh', 'tsd', 'tl', 'ldx'},                                         # thiếu niên: sáng, gọn
 }

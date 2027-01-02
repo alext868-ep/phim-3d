@@ -1,0 +1,101 @@
+{
+ "dai": 5.0,
+ "boicanh": "cho-huyen",
+ "gio": "dem",
+ "bc": {},
+ "nv": {
+  "a": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -3,
+      1
+     ],
+     "den": [
+      -0.6,
+      0.4
+     ],
+     "t0": 0,
+     "t1": 2.4
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -0.6,
+      0.4
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "t0": 2.4
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ]
+  },
+  "b": {
+   "ma": "dan-lang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      0.4
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ],
+   "co": 0.8,
+   "bieucam": [
+    [
+     2.6,
+     {
+      "surprised": 0.8
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.5,
+    4.2
+   ],
+   "nhin": [
+    0,
+    1.0,
+    0.4
+   ],
+   "fov": 48
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.55) brightness(0.9) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Cũng mỗi năm — có vài đệ tử được phái ra ngoài tìm phàm nhân căn cốt tốt; dùng mọi cách, bắt bằng được về tông — bù số đệ tử đã mất.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s31"
+}

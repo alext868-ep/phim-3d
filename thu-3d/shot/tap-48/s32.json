@@ -1,0 +1,159 @@
+{
+ "dai": 7.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "duong"
+ },
+ "hu": [
+  {
+   "loai": "phun-khi",
+   "tu_vi": [
+    0,
+    1.55,
+    0.6
+   ],
+   "den_vi": [
+    0.6,
+    1.2,
+    0.2
+   ],
+   "tu": 1.0,
+   "den": 2.6,
+   "mau": [
+    1,
+    1,
+    1
+   ],
+   "day": 0.015
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0.6,
+    1.2,
+    0.2
+   ],
+   "r": 0.06,
+   "mau": [
+    0.9,
+    0.95,
+    1
+   ],
+   "hinh": "thoi",
+   "tu": 2.4
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    3.5,
+    0.6,
+    -0.6
+   ],
+   "r": 0.08,
+   "mau": [
+    0.95,
+    0.95,
+    0.95
+   ],
+   "hinh": "thoi",
+   "tu": 3.6
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    4.0,
+    0.95,
+    -0.6
+   ],
+   "r": 0.08,
+   "mau": [
+    0.5,
+    0.75,
+    1.0
+   ],
+   "hinh": "thoi",
+   "tu": 3.6
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    4.5,
+    1.2999999999999998,
+    -0.6
+   ],
+   "r": 0.08,
+   "mau": [
+    0.15,
+    0.3,
+    0.8
+   ],
+   "hinh": "thoi",
+   "tu": 3.6
+  },
+  {
+   "loai": "qua-cau",
+   "vi": [
+    5.0,
+    1.65,
+    -0.6
+   ],
+   "r": 0.08,
+   "mau": [
+    0.3,
+    0.9,
+    0.5
+   ],
+   "hinh": "thoi",
+   "tu": 3.6
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      0,
+      0.6
+     ],
+     "huong": 180
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.7,
+    "blink": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    1.4,
+    2.8
+   ],
+   "nhin": [
+    1.2,
+    1.1,
+    0
+   ],
+   "fov": 52
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.55) brightness(0.9) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Không phải không có đệ tử muốn phản kháng — nhưng mọi đệ tử trước khi nhập môn đều bị rút một tia hồn phách phong trong ngọc giản. Ngọc giản xanh của thuỷ tổ khống chế được mọi đệ tử môn hạ; ngọc giản lam thẫm của sư tổ cũng vậy; rồi tới ngọc giản lam nhạt của trưởng lão — khống chế tầng tầng lớp lớp — không ai dám phản.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s32"
+}

@@ -1,0 +1,68 @@
+{
+ "dai": 3.2,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "nam-cot",
+  "toi": -3
+ },
+ "nv": {
+  "bong": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2,
+      -1.4
+     ],
+     "huong": -90,
+     "tay": "sau",
+     "cao": 4.1000000000000005
+    }
+   ],
+   "mau": [
+    0.2,
+    0.5,
+    0.42
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -5,
+    3.6,
+    5
+   ],
+   "nhin": [
+    2,
+    3.6,
+    -1
+   ],
+   "fov": 58
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.6) brightness(0.9)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Lâm nói mình là đệ tử Ngô Vũ, vào được Thi Âm Tông. Thuỷ tổ Dạ Tự Tại hiện thân.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

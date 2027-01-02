@@ -1,0 +1,244 @@
+{
+ "dai": 7.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "sau"
+ },
+ "hu": [
+  {
+   "loai": "khoi",
+   "vi": [
+    0.3999999999999999,
+    1.3,
+    0.7
+   ],
+   "cao": 1.8,
+   "n": 16,
+   "co": 0.35,
+   "a": 0.45,
+   "mau": [
+    0.35,
+    0.35,
+    0.4
+   ],
+   "tu": 0
+  }
+ ],
+ "nv": {
+  "dt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": 0,
+     "cao": 0.55
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ls"
+    ]
+   ]
+  },
+  "ls": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.3999999999999999,
+      0.7
+     ],
+     "huong": -40,
+     "tay": "sau",
+     "cao": 0.4
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.3999999999999999,
+      0.7
+     ],
+     "huong": -40,
+     "p": {
+      "cao": 0.6,
+      "handR": [
+       -0.15,
+       1.2,
+       0.2
+      ],
+      "handL": [
+       0.15,
+       1.15,
+       0.22
+      ],
+      "fingR": "om",
+      "fingL": "om"
+     },
+     "t0": 0.6
+    }
+   ],
+   "mau": [
+    0.42,
+    0.42,
+    0.46
+   ],
+   "hon": [
+    0.62,
+    0.62,
+    0.68
+   ],
+   "hon_mo": 0.5
+  },
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      0.2
+     ],
+     "huong": 30,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.0,
+       0.05,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.6,
+    "relaxed": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "ls",
+    "bo": "nguc",
+    "goc": -25,
+    "xa": 1.6
+   },
+   "nhin": {
+    "nv": "ls",
+    "bo": "nguc"
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ls",
+   "text": "Thằng Vương Lâm kia — công pháp nó tu khá kỳ lạ, có chút khí tức chính tông Hoàng Tuyền Đạo của ta. Bất kể nó tu thế nào — đó là lô đỉnh tuyệt hảo. Dạ Tự Tại — ngươi vẫn chưa trả lời ta: sao lúc nãy không phong hồn phách nó?",
+   "at": 0.3,
+   "nv": "ls"
+  }
+ ],
+ "ma": "s55"
+}

@@ -1,0 +1,303 @@
+{
+ "dai": 8.0,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 0.8,
+  "quan_tai": {
+   "vi": [
+    0,
+    -1
+   ],
+   "mo": -3
+  }
+ },
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -2.4,
+    2.6,
+    -1
+   ],
+   "tu": 0.6,
+   "mau": "vang",
+   "co": 0.4
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.0,
+    2.6,
+    -1
+   ],
+   "tu": 1.7999999999999998,
+   "mau": "vang",
+   "co": 0.4
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    2.4,
+    2.6,
+    -1
+   ],
+   "tu": 3.0,
+   "mau": "vang",
+   "co": 0.4
+  }
+ ],
+ "nv": {
+  "bi": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "nam-ngat",
+     "vi": [
+      0,
+      0.8
+     ],
+     "huong": 90
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  },
+  "x0": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.0,
+      3.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.6,
+    "surprised": 0.3
+   }
+  },
+  "x1": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.8,
+      3.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.6,
+    "surprised": 0.3
+   }
+  },
+  "x2": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.6000000000000001,
+      3.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.6,
+    "surprised": 0.3
+   }
+  },
+  "x3": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.5999999999999996,
+      3.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.6,
+    "surprised": 0.3
+   }
+  },
+  "x4": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.7999999999999998,
+      3.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.6,
+    "surprised": 0.3
+   }
+  },
+  "x5": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      3.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.6,
+    "surprised": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.6,
+    5.2,
+    7.6
+   ],
+   "nhin": [
+    0,
+    0.5,
+    0
+   ],
+   "fov": 54
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.5) hue-rotate(-25deg) saturate(1.4) brightness(0.8) contrast(1.15)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "chu": [
+  {
+   "text": "10 năm → tầng 10",
+   "kieu": "goc",
+   "tu": 0.6,
+   "den": 1.7
+  },
+  {
+   "text": "30 năm → Trúc Cơ",
+   "kieu": "goc",
+   "tu": 1.7999999999999998,
+   "den": 2.9
+  },
+  {
+   "text": "100 năm → Kết Đan",
+   "kieu": "goc",
+   "tu": 3.0,
+   "den": 4.1
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vì sao ai cũng tu luyện điên cuồng? Vì một loạt chế độ tàn khốc: mười năm chưa tới Ngưng Khí tầng mười; ba mươi năm chưa tới Trúc Cơ; trăm năm chưa tới Kết Đan — đều sẽ bị luyện thành thi khôi. Chế độ máu tanh ấy như một ngọn roi quất lên mọi đệ tử. Mỗi năm đều có vài người bị luyện — lúc luyện, mọi đệ tử phải tới xem lễ, lấy làm răn.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s30"
+}

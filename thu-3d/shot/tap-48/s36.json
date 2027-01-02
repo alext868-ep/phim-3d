@@ -1,0 +1,59 @@
+{
+ "dai": 4.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "sau"
+ },
+ "nv": {
+  "dt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      1.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dt",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "ls",
+   "text": "Sao ngươi không rút hồn nó phong vào ngọc giản?",
+   "vong": true,
+   "at": 0.4,
+   "nv": "ls"
+  }
+ ],
+ "ma": "s36"
+}

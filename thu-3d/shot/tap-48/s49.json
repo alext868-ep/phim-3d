@@ -1,0 +1,73 @@
+{
+ "dai": 8.0,
+ "boicanh": "ban-do",
+ "gio": "sang",
+ "bc": {
+  "diem": [
+   [
+    "Cấp 5",
+    0.5,
+    0.2,
+    1.3
+   ],
+   [
+    "Cấp 4",
+    0.3,
+    0.42,
+    1.1
+   ],
+   [
+    "Cấp 4",
+    0.7,
+    0.42,
+    1.1
+   ],
+   [
+    "Triệu quốc — Hoàng Tuyền Đạo",
+    0.5,
+    0.72,
+    1.2
+   ]
+  ],
+  "tu": 0.6,
+  "lau": 4
+ },
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.4,
+    3.4
+   ],
+   "nhin": [
+    0,
+    1.2,
+    0
+   ],
+   "fov": 52
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.5) hue-rotate(-25deg) saturate(1.4) brightness(0.8) contrast(1.15)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "chu": [
+  {
+   "text": "Hoàng Tuyền Đạo",
+   "kieu": "goc",
+   "tu": 4.6,
+   "den": 7.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Nhục thân Thi Âm Tông cung cấp — phần lớn tư chất bất phàm, lại từ nhỏ tu công pháp nâng cấp. Các phái cấp bốn, cấp năm giao thiệp với Thi Âm Tông — để đoạt xá nhanh hơn, đã ký một loạt điều ước: một điều là nộp công pháp cơ bản của phái mình; Thi Âm Tông lập riêng một nhánh tu công pháp ấy — thành bãi thịt riêng của phái đó. Thi Âm Tông Triệu quốc — tu công pháp của một tông ma đạo nước cấp năm, tên là Hoàng Tuyền Đạo.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s49"
+}

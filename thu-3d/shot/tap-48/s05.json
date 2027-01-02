@@ -1,0 +1,131 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "nam-cot",
+  "toi": -3
+ },
+ "hu": [
+  {
+   "loai": "khoi",
+   "vi": [
+    2.6,
+    4.0,
+    -1.1
+   ],
+   "cao": 2,
+   "n": 14,
+   "co": 0.3,
+   "a": 0.5,
+   "mau": [
+    0.1,
+    0.35,
+    0.28
+   ],
+   "den": 2.6
+  }
+ ],
+ "nv": {
+  "dt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.6,
+      -1.1
+     ],
+     "huong": -90,
+     "tay": "sau",
+     "cao": 3.2
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      -0.8
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "cao": 3.2
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  },
+  "mn": {
+   "ma": "moc-nhung",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      1.8,
+      0.3999999999999999
+     ],
+     "huong": -120,
+     "cao": 3.2,
+     "lay": 0.4
+    }
+   ]
+  }
+ },
+ "cham": [
+  [
+   0.6,
+   3.6,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dt",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30,
+   "den": {
+    "fov": 27
+   }
+  }
+ ],
+ "chu": [
+  {
+   "text": "Dạ Tự Tại — thuỷ tổ Thi Âm Tông",
+   "kieu": "goc",
+   "tu": 2.0,
+   "den": 4.6
+  }
+ ],
+ "ma": "s05"
+}

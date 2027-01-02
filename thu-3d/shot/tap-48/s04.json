@@ -1,0 +1,136 @@
+{
+ "dai": 3.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "nam-cot",
+  "toi": -3
+ },
+ "nv": {
+  "dt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.6,
+      -1.1
+     ],
+     "huong": -90,
+     "tay": "sau",
+     "cao": 3.2
+    }
+   ],
+   "mau": [
+    0.2,
+    0.5,
+    0.42
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      -0.8
+     ],
+     "huong": 90,
+     "tay": "chap",
+     "cao": 3.2
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.0,
+      -0.8
+     ],
+     "huong": 90,
+     "p": {
+      "cao": 3.2,
+      "spine": [
+       0.25,
+       0,
+       0
+      ],
+      "handR": [
+       -0.05,
+       1.2,
+       0.3
+      ],
+      "handL": [
+       0.05,
+       1.2,
+       0.3
+      ],
+      "fingR": "om",
+      "fingL": "om"
+     },
+     "t0": 0.2
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  },
+  "mn": {
+   "ma": "moc-nhung",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      1.8,
+      0.3999999999999999
+     ],
+     "huong": -120,
+     "cao": 3.2,
+     "lay": 0.4
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": -30,
+    "xa": 1.4,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Bái kiến Dạ tiền bối.",
+   "to": 0.9,
+   "at": 0.4,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s04"
+}

@@ -1,0 +1,88 @@
+{
+ "dai": 2.4,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0,
+    1.5,
+    0
+   ],
+   "r": 1.6,
+   "cao": 2.4,
+   "n": 120,
+   "mau": "do"
+  },
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    1.2,
+    0
+   ],
+   "r": 2.4,
+   "tu": 0,
+   "mau": [
+    1,
+    0.3,
+    0.1
+   ]
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.6,
+    4
+   ],
+   "nhin": [
+    0,
+    1.4,
+    0
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.55) brightness(0.9) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "chu": [
+  {
+   "text": "Thiên Đạo Môn",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 2.2
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Nói Thi Âm Tông là ma đạo — kỳ thật không hẳn hợp. So với Thiên Đạo Môn ma diễm ngút trời, Hợp Hoan Tông âm tà, Vô Phong Cốc sát khí tung hoành — Thi Âm Tông tuy có thi khôi theo bên mình, nhưng phần nhiều lại là những kẻ cuồng tu luyện.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s29a"
+}

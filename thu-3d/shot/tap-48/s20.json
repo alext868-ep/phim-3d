@@ -1,0 +1,107 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "nam-cot"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.0,
+      -0.8
+     ],
+     "huong": 90,
+     "p": {
+      "cao": 3.2,
+      "handR": [
+       -0.05,
+       1.2,
+       0.35
+      ],
+      "fingR": "cam",
+      "head": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "ngoc-gian",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.03
+      ]
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     1.6,
+     {
+      "surprised": 0.3,
+      "happy": 0.2
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "tayP",
+    "goc": -30,
+    "xa": 0.6,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "tayP",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Trong ngọc giản chỉ có vài pháp thuật đơn giản — về công pháp tu luyện của Thi Âm Tông, nửa chữ cũng không có.",
+   "at": 0.3
+  },
+  {
+   "vai": "vl4",
+   "text": "Là người ta chưa yên tâm về ta.",
+   "nghi": true,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s20"
+}

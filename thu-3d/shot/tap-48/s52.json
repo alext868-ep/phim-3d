@@ -1,0 +1,269 @@
+{
+ "dai": 6.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "sau"
+ },
+ "hu": [
+  {
+   "loai": "hao-quang",
+   "nv": "dt",
+   "tu": 2.4,
+   "mau": "lam"
+  },
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    0.5,
+    -1
+   ],
+   "r": 2.6,
+   "tu": 2.4,
+   "khu": 3.6,
+   "mau": 6328528
+  }
+ ],
+ "nv": {
+  "dt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": 0,
+     "cao": 0.55
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:ls"
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.5,
+      "sad": 0.4,
+      "surprised": 0.2
+     }
+    ],
+    [
+     2.4,
+     {
+      "angry": 0.8,
+      "surprised": 0.5
+     }
+    ]
+   ]
+  },
+  "ls": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.3999999999999999,
+      0.7
+     ],
+     "huong": -40,
+     "tay": "sau",
+     "cao": 0.4
+    }
+   ],
+   "mau": [
+    0.42,
+    0.42,
+    0.46
+   ],
+   "hon": [
+    0.62,
+    0.62,
+    0.68
+   ],
+   "hon_mo": 0.5,
+   "nhin": [
+    [
+     0,
+     "nv:dt"
+    ]
+   ]
+  },
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      0.2
+     ],
+     "huong": 30,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.0,
+       0.05,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 0.6,
+    "relaxed": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dt",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.7
+   },
+   "nhin": {
+    "nv": "dt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "va": [
+   [
+    2.4,
+    0.15
+   ]
+  ],
+  "rung": [
+   [
+    2.4,
+    0.5
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dtt2",
+   "text": "A Ngốc chưa tới Kết Đan — liên quan gì tới ngươi. Nó là đệ tử sư đệ ta chỉ định. Ta còn một ngày — thì phải bảo nó bình an.",
+   "at": 0.3,
+   "nv": "dt"
+  },
+  {
+   "vai": "dtt2",
+   "text": "Ta không cho phép bất kỳ ai hại nó! Bất kỳ ai!",
+   "to": 1.15,
+   "nv": "dt"
+  }
+ ],
+ "ma": "s52"
+}

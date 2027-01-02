@@ -1,0 +1,181 @@
+{
+ "dai": 8.0,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 0.6,
+  "quan_tai": {
+   "vi": [
+    1.2,
+    -0.6
+   ],
+   "mo": -3
+  }
+ },
+ "hu": [
+  {
+   "loai": "phap-tran",
+   "vi": [
+    0,
+    0.02,
+    0
+   ],
+   "co": 2.4,
+   "mau": "do",
+   "tu": 0
+  },
+  {
+   "loai": "phun-khi",
+   "tu_vi": [
+    0,
+    12,
+    -4
+   ],
+   "den_vi": [
+    1.2,
+    1.5,
+    -0.6
+   ],
+   "tu": 2.6,
+   "den": 4.6,
+   "mau": [
+    1,
+    1,
+    1
+   ],
+   "day": 0.02
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "nam",
+     "vi": [
+      -0.8,
+      0
+     ],
+     "huong": 90,
+     "cao": 0.05
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  },
+  "x0": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.7478167134979983,
+      3.819049192667863
+     ],
+     "huong": 155,
+     "tay": "buong"
+    }
+   ]
+  },
+  "x1": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.5989327641495787,
+      2.1651057616501497
+     ],
+     "huong": 121,
+     "tay": "buong"
+    }
+   ]
+  },
+  "x2": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.192838058337963,
+      -0.24517140239583637
+     ],
+     "huong": 87,
+     "tay": "buong"
+    }
+   ]
+  },
+  "x3": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.3220643900405507,
+      -2.5698031419594196
+     ],
+     "huong": 52,
+     "tay": "buong"
+    }
+   ]
+  },
+  "x4": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.2907980539093613,
+      -3.996728710335968
+     ],
+     "huong": 18,
+     "tay": "buong"
+    }
+   ]
+  },
+  "x5": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.1913811789455502,
+      -4.027481953585181
+     ],
+     "huong": -16,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    3.5,
+    3,
+    5
+   ],
+   "nhin": [
+    0,
+    0.6,
+    0
+   ],
+   "fov": 54
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.5) hue-rotate(-25deg) saturate(1.4) brightness(0.8) contrast(1.15)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Gia súc lớn tới Kết Đan — là lúc tổ chức một lễ luyện thi khôi long trọng. Thần thức thể từ tông quốc cấp năm — chính lúc ấy, dưới vỏ bọc của nghi lễ, lặng lẽ chui vào thân thi khôi.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s47"
+}

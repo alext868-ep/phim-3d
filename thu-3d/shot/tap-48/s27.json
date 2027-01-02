@@ -1,0 +1,100 @@
+{
+ "dai": 4.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "duong"
+ },
+ "nv": {
+  "mn": {
+   "ma": "moc-nhung",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       0,
+       0.4,
+       0
+      ],
+      [
+       4,
+       12,
+       0.4,
+       0
+      ]
+     ],
+     "lech": 90
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -1.6,
+       0.4,
+       0.3
+      ],
+      [
+       4,
+       10.4,
+       0.4,
+       0.3
+      ]
+     ],
+     "lech": 90
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1,
+    1.5,
+    1.6
+   ],
+   "nhin": {
+    "nv": "mn",
+    "bo": "nguc"
+   },
+   "fov": 52,
+   "den": {
+    "vi": [
+     9,
+     1.5,
+     1.6
+    ]
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Dọc đường, Mộc Nhũng giới thiệu sơ về Thi Âm Tông — cộng với những lời của thanh niên ở trận pháp — Vương Lâm đã hiểu được kha khá.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s27"
+}

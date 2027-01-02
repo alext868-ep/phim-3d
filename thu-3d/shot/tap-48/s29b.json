@@ -1,0 +1,88 @@
+{
+ "dai": 2.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0,
+    1.2,
+    0
+   ],
+   "r": 1.6,
+   "cao": 2,
+   "n": 100,
+   "mau": "do2"
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    0,
+    0.5,
+    0
+   ],
+   "cao": 2,
+   "n": 14,
+   "co": 0.6,
+   "a": 0.4,
+   "mau": [
+    0.8,
+    0.4,
+    0.5
+   ]
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "dan-lang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 20,
+     "tay": "buong"
+    }
+   ],
+   "mau": [
+    0.7,
+    0.3,
+    0.45
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.6,
+    4
+   ],
+   "nhin": [
+    0,
+    1.4,
+    0
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.55) brightness(0.9) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "chu": [
+  {
+   "text": "Hợp Hoan Tông",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 1.8
+  }
+ ],
+ "ma": "s29b"
+}

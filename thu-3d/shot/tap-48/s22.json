@@ -1,0 +1,110 @@
+{
+ "dai": 3.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "nam-cot"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.0,
+      -0.8
+     ],
+     "huong": 90,
+     "p": {
+      "cao": 3.2,
+      "handR": [
+       -0.05,
+       1.2,
+       0.35
+      ],
+      "fingR": "cam",
+      "head": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "ngoc-gian",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.03
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  },
+  "mn": {
+   "ma": "moc-nhung",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      2.6999999999999997,
+      -0.4
+     ],
+     "huong": -100,
+     "cao": 3.2
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Mộc huynh đừng thế. Màu của ngọc giản này — có ý nghĩa gì sao?",
+   "at": 0.4,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s22"
+}

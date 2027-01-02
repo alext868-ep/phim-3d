@@ -1,0 +1,128 @@
+{
+ "dai": 8.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "nam-cot"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      -0.8
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "cao": 3.2
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  },
+  "mn": {
+   "ma": "moc-nhung",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.6999999999999997,
+      -0.4
+     ],
+     "huong": -100,
+     "tay": "buong",
+     "cao": 3.2
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      2.6999999999999997,
+      -0.4
+     ],
+     "huong": -100,
+     "p": {
+      "cao": 3.2,
+      "handR": [
+       -0.1,
+       1.25,
+       0.35
+      ],
+      "fingR": "cam"
+     },
+     "t0": 1.2
+    }
+   ],
+   "cam": [
+    [
+     "ngoc-gian",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.03
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.3,
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "mn",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "mn",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "chu": [
+  {
+   "text": "Xanh — thuỷ tổ · Lam thẫm — sư tổ · Lam nhạt — trưởng lão · Trắng — đệ tử",
+   "kieu": "goc",
+   "tu": 4.0,
+   "den": 7.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "mn",
+   "text": "Sư tổ — lúc nãy ngài chưa có ngọc giản, ta với ngài xưng ngang vai không sao. Giờ ngài có rồi — môn quy Thi Âm Tông nghiêm ngặt, ta sao dám gọi Vương huynh nữa…… Ngài xem màu ngọc giản của ta — ngọc giản là bằng chứng thân phận duy nhất của Thi Âm Tông: thuỷ tổ màu xanh, sư tổ lam thẫm, trưởng lão lam nhạt; còn lại đệ tử — đều màu trắng.",
+   "at": 0.3,
+   "nv": "mn"
+  }
+ ],
+ "ma": "s23"
+}
