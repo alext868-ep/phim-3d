@@ -1,5 +1,10 @@
 ⚠️ **02/01/2027 — Chủ dự án xem tập 52 nháp: TIẾNG MÉO, NHIỀU TẠP ÂM, XOÁ PHÔNG QUÁ ĐÀ.** phim-am-thanh + phim-my-thuat đang sửa tầng chung. Mac: tập đang dựng dở cứ xong; TẬP KẾ TIẾP chỉ dựng nháp SAU khi thấy dòng 'ĐÃ SỬA (âm méo/ xoá phông)' ở tệp này.
 
+## DỰNG v2 — LƯỢT 12 (phim-dung-phim 03/01/2027) — K16 ghi công · RENDER LẠI: chỉ GHÉP lại T53, T54, T55
+- Review T55: mặt 10 = 3; **K6 đạt** (mở tập sáng).
+- **K16**: thẻ ghi công cuối trước đây dài 3 s và ghi cứng "Giọng: Microsoft Edge TTS". Nay chỉ ghi Edge khi có câu thật sự đọc bằng Edge (VieNeu/ Piper có dòng riêng), và thẻ dài 4–6 s theo số dòng.
+1. **Mac**: mỗi tập 53, 54, 55 chỉ cần ghép lại, không render hình: `git pull && cd thu-3d && node dung_tap.mjs tap-NN --w 854 --h 480 --chi-ghep` → Releases --clobber. Riêng T54 nếu chưa chạy việc của lượt 11 (17 shot) thì chạy lệnh đó, nó đã gồm ghép. Soát: 5 s cuối có thẻ ghi công, ghi đúng bộ đọc.
+
 ## DỰNG v2 — LƯỢT 11 (phim-dung-phim 03/01/2027) — K6 đo sáng thật + K14 chuỗi cận · RENDER LẠI: T54 (ghép lại + 2 shot), T55 tự áp
 - **K6** (T54 mở tập 0:00 gần đen): `ghep_dung` nay dựng đoạn móc câu rồi đo độ sáng thật (YAVG). Tối thì thử ứng viên kế (tối đa 4), không có thì mở thẳng vào tập.
 - **K14** (T54 3:00–5:10 toàn cận VL thiền): chuỗi cận/ đặc tả quá 14 s được chèn cú giãn (toàn thân/ góc cao/ đặc tả tay/ đan điền). Bảng kiểm mới `can-lien`.

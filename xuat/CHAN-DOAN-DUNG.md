@@ -117,4 +117,10 @@ Tệp T52 review chấm được render lúc 13:07Z, **trước** khi dựng v2 
 - **K14** (3:00–5:10 toàn cận VL ngồi thiền). Thêm bước phá chuỗi cận: T54 s40 và s44 nay có cú toàn thân chen vào. Thêm bảng kiểm `can-lien`.
 - Theo tệp shot: T53 9 · T54 6 · T55 7.
 
+## Lượt 12 (03/01/2027) — review T55 (KINH-NGHIEM-TAP-55)
+- **Mặt 10 = 3** (3,6 s/shot, "nhanh, đổi cỡ đều"). **K6 đạt**: độ sáng trung bình 5 s đầu 118/255.
+- **K16** (phim-dung-phim + Mac): review không thấy khung ghi công cuối, mà dòng đầu vẫn ghi cứng "Microsoft Edge TTS" dù T53–55 đọc bằng VieNeu/ Piper.
+  - Nay chỉ ghi Edge khi có câu thật sự dùng Edge.
+  - Thẻ ghi công ở dựng v2 dài 4–6 s theo số dòng.
+
 Lưu ý khi chấm: phim-review đếm T51 được 87 cắt trong 10'33" bằng máy dò cảnh trên video, còn số mốc máy trong shot là 163. Chênh nhau có thể vì máy dò không bắt được các cú OTS/ cận cùng tông màu. Vì vậy chấm mặt 10 phải xem cả video lẫn số đo của `dungphim.mjs`.

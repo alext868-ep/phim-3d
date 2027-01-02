@@ -43,7 +43,7 @@ if (chi && !A.ghep) process.exit(0);
 spawnSync(process.platform === 'win32' ? 'python' : 'python3', [path.join(ROOT, 'am_tap.py'), tap], { stdio: 'inherit' });
 // thẻ ghi công cuối
 const tam = new Set(T.shots.flatMap(m => (fs.existsSync(path.join(KD, m + '.tam')) ? fs.readFileSync(path.join(KD, m + '.tam'), 'utf8') : '').split(',').map(s => s.replace(/"/g, '')).filter(Boolean)));
-const credit = [T.tieu_de || tap, 'Dựng 3D: three.js + @pixiv/three-vrm · Giọng: Microsoft Edge TTS · Nhạc, tiếng động tự tạo'];
+const credit = [T.tieu_de || tap, 'Dựng 3D: three.js + @pixiv/three-vrm' + (new Set(Object.values(G).flatMap(v => (v.thoai || []).filter(l => l.text).map(l => l.may || 'edge'))).has('edge') ? ' · Giọng: Microsoft Edge TTS' : '') + ' · Nhạc, tiếng động tự tạo']; // K16: chỉ ghi Edge khi có câu thật sự đọc bằng Edge (VieNeu/ Piper có dòng riêng bên dưới)
 { const may = new Set(Object.values(G).flatMap(v => (v.thoai || []).map(l => l.may || 'edge'))); if (may.has('vieneu')) credit.push('Giọng: VieNeu-TTS (Pham Nguyen Ngoc Bao, Apache-2.0)'); if (may.has('piper')) credit.push('Giọng nữ: Piper vi_VN-vais1000 (dữ liệu VAIS-1000, CC BY 4.0; nền Hi-Fi TTS, CC BY 4.0)'); } // giọng mới (phim-am-thanh)
 credit.push('Nhân vật Vương Lâm: VRoid Studio (phim-3d)');
 { const hu = T.shots.flatMap(m => { try { return JSON.parse(fs.readFileSync(path.join(SD, m + '.json'), 'utf8')).hu || []; } catch { return []; } });
@@ -54,7 +54,7 @@ fs.writeFileSync(path.join(KD, 'credit.txt'), credit.join('\n'));
 // phông chữ: Windows / Mac / Docker Linux
 const FONT = ['C:/Windows/Fonts/arial.ttf', '/System/Library/Fonts/Supplemental/Arial.ttf', '/usr/share/fonts/truetype/freefont/FreeSans.ttf', '/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf'].find(f => fs.existsSync(f)).replace(':', '\\:');
 const card = path.join(KD, 'credit.mp4');
-spawnSync(FF, ['-v', 'error', '-f', 'lavfi', '-i', `color=c=black:s=${W}x${H}:d=${T.them_cuoi || 3}:r=24`, '-vf', `drawtext=fontfile='${FONT}':textfile='${path.join(KD, 'credit.txt').replace(/\\/g, '/').replace(':', '\\:')}':fontsize=${Math.round(H * 0.042)}:fontcolor=white:line_spacing=${Math.round(H * 0.02)}:x=(w-tw)/2:y=(h-th)/2,fade=t=in:st=0:d=0.5`, '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-y', card]);
+spawnSync(FF, ['-v', 'error', '-f', 'lavfi', '-i', `color=c=black:s=${W}x${H}:d=${DP ? Math.min(6, Math.max(T.them_cuoi || 3, 3 + 0.35 * credit.length)).toFixed(2) : (T.them_cuoi || 3)}:r=24`, '-vf', `drawtext=fontfile='${FONT}':textfile='${path.join(KD, 'credit.txt').replace(/\\/g, '/').replace(':', '\\:')}':fontsize=${Math.round(H * 0.042)}:fontcolor=white:line_spacing=${Math.round(H * 0.02)}:x=(w-tw)/2:y=(h-th)/2,fade=t=in:st=0:d=0.5`, '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-y', card]); // dựng v2: thẻ ghi công dài theo số dòng (4–6 s) — review lấy khung mỗi 10 s từng không thấy thẻ 3 s (K16)
 const list = path.join(KD, 'list.txt'); fs.writeFileSync(list, [...T.shots.map(m => `file '${path.join(KD, m + '.mp4').replace(/\\/g, '/')}'`), `file '${card.replace(/\\/g, '/')}'`].join('\n'));
 const XD = path.join(ROOT, '..', 'xuat'); fs.mkdirSync(XD, { recursive: true });
 const dst = path.join(XD, tap + (NHAP ? '-nhap' : '') + '.mp4');

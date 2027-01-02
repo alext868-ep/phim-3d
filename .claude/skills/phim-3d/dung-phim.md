@@ -72,6 +72,9 @@ mở móc câu (15% đầu: dồn) → kể (thường) → lắng (các cảnh 
 - **Thẻ tiêu đề thay đúng chỗ shot tiêu đề cũ** (lượt 6, Mac soát T52 thấy hai thẻ + chớp trắng thừa). Tập có shot tiêu đề trong 90 s đầu (vd s02 đen 2,6 s có chữ `tieu-de`) thì thẻ v2 thế vào đúng khung của shot đó, giữ nguyên thời lượng, âm không lệch. Không đặt chuyển cảnh kề shot này. Tập không có shot tiêu đề thì thẻ chen vào trước thân tập. Thứ tự đầu tập: móc câu → "Tập trước" → thẻ tiêu đề → tập.
 - **Nền thẻ** (lượt 6): khung giữa shot sáng đầu tiên có người, sau shot tiêu đề (`nen_td`). Thẻ "Tập sau" dùng khung giữa shot sáng cuối tập (`nen_ts`). Không lấy khung đầu/ cuối tập vì hay đen do mờ vào/ ra. Phông đậm dự phòng cho Docker: DejaVuSans-Bold (đủ dấu tiếng Việt).
 - **Thẻ chữ** (lượt 3, K10): nền là khung đầu tập (thẻ "Tập sau" thì khung cuối tập) đứng yên, nhoè và tối đi, có viền tối quanh mép. Chữ đậm màu trắng/ vàng nhạt, có viền + bóng, hiện trong 0,35 s rồi tắt trong 0,45 s. Không dùng chữ mảnh trên nền đen.
+- **Ghi công cuối** (K16, lượt 12):
+  - Dòng đầu chỉ ghi "Giọng: Microsoft Edge TTS" khi có câu thật sự đọc bằng Edge. VieNeu/ Piper có dòng riêng, dò theo `may` trong giong.json.
+  - Ở dựng v2, thẻ dài 3 + 0,35 s mỗi dòng, trong khoảng 4–6 s. Thẻ 3 s từng lọt qua khi review lấy khung mỗi 10 s.
 - **Kết**: cú cuối giữ lâu → **thẻ "Tập sau · <tên tập sau>"** riêng 3,2 s (chữ "Tập sau" trong shot cuối tự bỏ, hết đè mặt B13) → ghi công.
 
 ## 5. Công cụ
