@@ -1,6 +1,6 @@
 {
  "dai": 3.6,
- "boicanh": "hang-da",
+ "boicanh": "hoc-cay",
  "gio": "dem",
  "bc": {},
  "hu": [
@@ -8,25 +8,47 @@
    "loai": "hat-linh",
    "tam": [
     0,
-    1.2,
-    -0.05
+    0.95,
+    0.05
    ],
-   "r": 0.35,
+   "r": 0.32,
    "cao": 0.3,
-   "n": 90,
+   "n": 100,
    "mau": "lam2",
    "tu": 0
+  },
+  {
+   "loai": "phun-khi",
+   "tu_vi": [
+    0,
+    0.95,
+    0.0
+   ],
+   "den_vi": [
+    0,
+    0.85,
+    -0.55
+   ],
+   "tu": 0.8,
+   "den": 3.6,
+   "mau": [
+    0.5,
+    0.8,
+    1.0
+   ],
+   "day": 0.06,
+   "xoan": 2
   },
   {
    "loai": "loe-diem",
    "vi": [
     0,
-    1.2,
-    0.35
+    0.85,
+    -0.55
    ],
-   "tu": 1.2,
+   "tu": 1.4,
    "mau": "lam2",
-   "co": 0.15
+   "co": 0.35
   }
  ],
  "nv": {
@@ -37,19 +59,20 @@
      "hd": "toa-thien",
      "vi": [
       0,
-      0.5
+      0.75
      ],
      "huong": 180,
+     "mo_mat": true,
      "p": {
       "handR": [
-       -0.1,
-       1.05,
-       0.38
+       -0.06,
+       0.66,
+       0.28
       ],
       "handL": [
-       0.1,
-       1.05,
-       0.38
+       0.06,
+       0.62,
+       0.26
       ],
       "fingR": "chi",
       "fingL": "chi"
@@ -69,63 +92,67 @@
       "scale": 0.6
      }
     ]
-   ]
+   ],
+   "khong_chop": true
   },
   "dlt": {
    "ma": "dang-le-tham-hai",
    "mau": [
-    0.35,
-    0.35,
-    0.4
+    0.6,
+    0.72,
+    0.9
    ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 1,
+    "sad": 0.8
+   },
    "hd": [
     {
-     "hd": "ngoi-bet",
+     "hd": "toa-thien",
      "vi": [
       0,
-      -0.55
-     ],
-     "huong": 0
-    },
-    {
-     "hd": "tu-the",
-     "vi": [
-      0,
-      -0.55
+      -0.65
      ],
      "huong": 0,
-     "p": {
-      "cao": 0.35,
-      "spine": [
-       -0.1,
-       0,
-       0
-      ]
-     },
-     "t0": 0.6
+     "cao": 0.28,
+     "mo_mat": true
     }
-   ],
-   "khong_chop": true
+   ]
   }
  },
  "may": [
   {
    "t": 0,
    "vi": [
-    -1.2,
-    1.2,
-    0.2
+    -0.85,
+    1.4,
+    2.0
    ],
    "nhin": [
-    0.2,
-    1.2,
-    -0.4
+    0.08,
+    1.15,
+    -0.45
    ],
-   "fov": 48
+   "fov": 44,
+   "den": {
+    "vi": [
+     -0.68,
+     1.38,
+     1.85
+    ],
+    "nhin": [
+     0.08,
+     1.15,
+     -0.45
+    ],
+    "fov": 44
+   }
   }
  ],
  "hk": {
-  "loc": "sepia(0.45) brightness(0.75) saturate(1.2)"
+  "loc": "saturate(1.08) brightness(1.08)"
  },
- "ma": "s09"
+ "ma": "s09",
+ "cuu_khung": false
 }

@@ -1,6 +1,6 @@
 {
  "dai": 4.0,
- "boicanh": "hang-da",
+ "boicanh": "hoc-cay",
  "gio": "dem",
  "bc": {},
  "hu": [
@@ -8,20 +8,36 @@
    "loai": "kim-giao",
    "tam": [
     0,
-    1.3,
-    -0.2
+    1.05,
+    0.0
    ],
-   "r": 0.3,
+   "r": 0.34,
    "toc": 1.2,
+   "mau": [
+    1,
+    0.8,
+    0.35
+   ],
    "doi": [
     [
      0.6,
      0,
-     1.3,
-     0.35
+     0.72,
+     0.62
     ]
    ],
-   "den": 1.2
+   "den": 1.3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    0.75,
+    0.6
+   ],
+   "tu": 1.2,
+   "mau": "vang2",
+   "co": 1.0
   },
   {
    "loai": "hao-quang",
@@ -38,16 +54,23 @@
      "hd": "toa-thien",
      "vi": [
       0,
-      0.5
+      0.75
      ],
      "huong": 180,
+     "mo_mat": true,
      "p": {
       "handR": [
-       -0.05,
-       1.3,
-       0.55
+       -0.06,
+       0.66,
+       0.28
       ],
-      "fingR": "palm"
+      "handL": [
+       0.06,
+       0.62,
+       0.26
+      ],
+      "fingR": "chi",
+      "fingL": "chi"
      }
     }
    ],
@@ -65,48 +88,53 @@
      }
     ]
    ],
+   "khong_chop": true,
    "bieucam": [
     [
-     1.4,
+     1.2,
      {
-      "happy": 0.3,
-      "surprised": 0.3
+      "happy": 0.4
      }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -1.5009187204449175,
+      1.1,
+      -8.123964333634545
+     ]
     ]
    ]
   }
  },
- "cham": [
-  [
-   0.6,
-   3.0,
-   0.5
-  ]
- ],
+ "cham": null,
  "may": [
   {
    "t": 0,
    "vi": {
     "nv": "vl",
-    "bo": "nguc",
-    "goc": 20,
-    "xa": 1.0,
+    "bo": "dau",
+    "goc": 24,
+    "xa": 1.25,
     "cao": 0
    },
    "nhin": {
     "nv": "vl",
-    "bo": "nguc",
+    "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.16,
      0
     ]
    },
-   "fov": 32
+   "fov": 38
   }
  ],
  "hk": {
-  "loc": "sepia(0.45) brightness(0.75) saturate(1.2)"
+  "loc": "saturate(1.08) brightness(1.08)"
  },
- "ma": "s67"
+ "ma": "s67",
+ "cuu_khung": false
 }

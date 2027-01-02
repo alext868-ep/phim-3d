@@ -1,6 +1,6 @@
 {
  "dai": 4.0,
- "boicanh": "hang-da",
+ "boicanh": "hoc-cay",
  "gio": "dem",
  "bc": {},
  "hu": [
@@ -8,16 +8,16 @@
    "loai": "phun-khi",
    "tu_vi": [
     0,
-    1.2,
-    -0.05
+    0.95,
+    0.05
    ],
    "den_vi": [
     0,
-    1.55,
-    -0.45
+    0.85,
+    -0.55
    ],
-   "tu": 0.2,
-   "den": 3.2,
+   "tu": 0.0,
+   "den": 3.4,
    "mau": [
     0.5,
     0.8,
@@ -31,58 +31,128 @@
   "dlt": {
    "ma": "dang-le-tham-hai",
    "mau": [
-    0.35,
-    0.35,
-    0.4
+    0.62,
+    0.66,
+    0.74
    ],
    "hd": [
     {
-     "hd": "tu-the",
+     "hd": "toa-thien",
      "vi": [
       0,
-      -0.55
+      -0.65
      ],
      "huong": 0,
+     "cao": 0.28,
      "p": {
-      "cao": 0.35,
+      "head": [
+       0.42,
+       0,
+       0.12
+      ],
       "spine": [
-       -0.1,
+       0.1,
        0,
        0
       ],
-      "head": [
+      "handR": [
+       -0.24,
        0.2,
-       0,
-       0
-      ]
+       0.1
+      ],
+      "handL": [
+       0.24,
+       0.2,
+       0.1
+      ],
+      "fingR": "relax",
+      "fingL": "relax"
      }
     }
    ],
-   "khong_chop": true,
    "bieucam_co": {
     "blink": 1,
     "sad": 1
-   }
+   },
+   "nhin": [
+    [
+     0,
+     [
+      -1.7481091609797481,
+      1.3800000000000001,
+      8.178596398142723
+     ]
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0.75
+     ],
+     "huong": 180,
+     "mo_mat": true,
+     "p": {
+      "handR": [
+       -0.06,
+       0.66,
+       0.28
+      ],
+      "handL": [
+       0.06,
+       0.62,
+       0.26
+      ],
+      "fingR": "chi",
+      "fingL": "chi"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true
   }
  },
  "may": [
   {
    "t": 0,
-   "vi": [
-    -1.2,
-    1.2,
-    0.2
-   ],
-   "nhin": [
-    0.2,
-    1.2,
-    -0.4
-   ],
-   "fov": 48
+   "vi": {
+    "nv": "dlt",
+    "bo": "dau",
+    "goc": -28,
+    "xa": 1.15,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dlt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.06,
+     0
+    ]
+   },
+   "fov": 34
   }
  ],
  "hk": {
-  "loc": "sepia(0.45) brightness(0.75) saturate(1.2)",
+  "loc": "saturate(1.08) brightness(1.08)",
   "rung": [
    [
     1.0,
@@ -90,5 +160,6 @@
    ]
   ]
  },
- "ma": "s10"
+ "ma": "s10",
+ "cuu_khung": false
 }

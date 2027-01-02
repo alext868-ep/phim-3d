@@ -65,3 +65,34 @@ s06: khung trống (không thấy nhân vật nào) t=2.5
 s06: khung trống (không thấy nhân vật nào) t=3.0
 s06: khung trống (không thấy nhân vật nào) t=3.5
 s09: tay pnt che mặt t=1.6 → engine hạ tay (sửa shot cho gọn)
+s13: tay tc6 che mặt t=0.5 → engine hạ tay (sửa shot cho gọn)
+s13: tay tc1 che mặt t=0.6 → engine hạ tay (sửa shot cho gọn)
+s17: qc7 chìm 0.30m → bù
+s24: máy mốc 0 cắt đầu → ngóc máy (lpn, t=2.8)
+s26: tay pnt che mặt t=2.6 → engine hạ tay (sửa shot cho gọn)
+s31: tay tc2 che mặt t=0.8 → engine hạ tay (sửa shot cho gọn)
+s32: tay tc4 che mặt t=2.4 → engine hạ tay (sửa shot cho gọn)
+s38: khung trống (không thấy nhân vật nào) t=2.0
+s38: khung trống (không thấy nhân vật nào) t=2.5
+s39: lvc chìm 0.60m → bù; lpn chìm 0.60m → bù
+s40: lvc chìm 0.60m → bù; lpn chìm 0.60m → bù
+s40: tay pnt che mặt t=0.8 → engine hạ tay (sửa shot cho gọn)
+s42: lvc chìm 0.60m → bù
+s44: lpn chìm 0.60m → bù; lvc chìm 0.60m → bù
+s45: lvc chìm 0.60m → bù
+s47: qc0 chìm 0.30m → bù; qc2 chìm 0.30m → bù
+s47: khung trống (không thấy nhân vật nào) t=3.0
+s47: khung trống (không thấy nhân vật nào) t=3.5
+s49: cm chìm 0.30m → bù
+s49: tay pnt che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s50: cm chìm 0.30m → bù
+s51: lvc chìm 0.60m → bù; lpn chìm 0.60m → bù
+s52: cm chìm 0.30m → bù
+s54: máy mốc 0 bị vật chắn → tiến qua  (pnt, t=0.0)
+s54: khung trống (không thấy nhân vật nào) t=0.5
+s54: khung trống (không thấy nhân vật nào) t=1.0
+s54: khung trống (không thấy nhân vật nào) t=1.5
+s54: khung trống (không thấy nhân vật nào) t=2.0
+s54: khung trống (không thấy nhân vật nào) t=2.5
+s54: khung trống (không thấy nhân vật nào) t=3.0
+s54: khung trống (không thấy nhân vật nào) t=3.5

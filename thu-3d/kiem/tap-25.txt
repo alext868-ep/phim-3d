@@ -95,3 +95,4 @@ s66: tnb chìm 0.30m → bù; qc9 chìm 0.30m → bù
 s52: tay ltu che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
 s52: tay ltu che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
 s54: tay ltu che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s55: hm lọt vào đồ vật → đẩy ra 0.39m

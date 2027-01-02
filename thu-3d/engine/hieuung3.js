@@ -12,7 +12,7 @@ const mau = m => Array.isArray(m) ? m : (MAU[m] || MAU.lam);
 const danhDau = m => { m.userData._tt = 1; return m; }; // đã ghi màu tuyến tính HDR, hậu kỳ khỏi đổi
 
 // ---------- pháp trận ----------
-const FS_TRAN = `uniform float t, mo, xoay; uniform vec3 mau; varying vec2 vUv;
+const FS_TRAN = `uniform float sang; uniform float t, mo, xoay; uniform vec3 mau; varying vec2 vUv;
 float h(float x){ return fract(sin(x*91.3)*43758.5); }
 float vong(float r, float r0, float w){ return smoothstep(w, 0., abs(r - r0)); }
 void main(){ vec2 p = vUv*2. - 1.; float r = length(p); if (r > 1.) discard; float a = atan(p.y, p.x);
@@ -30,18 +30,18 @@ void main(){ vec2 p = vUv*2. - 1.; float r = length(p); if (r > 1.) discard; flo
   float glow = exp(-abs(r - .62)*8.)*.15 + exp(-r*3.)*.25;
   float mo2 = smoothstep(0., 1., clamp(mo*1.4 - r*.4, 0., 1.)); // mở từ tâm ra
   vec3 c = mau*(v*3.2 + glow*2.) + vec3(1.)*v*v*.8;
-  gl_FragColor = vec4(c*mo2, 1.); }`;
+  gl_FragColor = vec4(c*mo2*sang, 1.); }`;
 export function phapTran(k, o) {
   const co = o.co || 1.6; const g = new THREE.PlaneGeometry(co * 2, co * 2);
   const m = danhDau(new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
-    uniforms: { t: { value: 0 }, mo: { value: 0 }, xoay: { value: o.xoay ?? 0.6 }, mau: { value: new THREE.Vector3(...mau(o.mau)) } },
+    uniforms: { t: { value: 0 }, mo: { value: 0 }, xoay: { value: o.xoay ?? 0.6 }, sang: { value: o.sang ?? 1 }, mau: { value: new THREE.Vector3(...mau(o.mau)) } },
     vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }`, fragmentShader: FS_TRAN }));
   const me = new THREE.Mesh(g, m); me.renderOrder = 8; me.frustumCulled = false; k.scene.add(me);
   const den = new THREE.PointLight(new THREE.Color(...mau(o.mau)), 0, co * 4, 1.5); den.userData.khongTinh = 1; k.scene.add(den);
   const ctxNv = () => o.nv && k._ctx?.nv[o.nv];
   k.capNhat.push(t => {
     const tu = o.tu ?? 0, het = o.den ?? 1e9; const a = clamp((t - tu) / (o.mo ?? 0.6)) * (1 - clamp((t - het) / 0.5));
-    me.visible = a > 0.001; den.intensity = 1.8 * a;
+    me.visible = a > 0.001; den.intensity = 1.8 * a * (o.sang ?? 1);
     m.uniforms.t.value = t; m.uniforms.mo.value = a;
     const nv = ctxNv(); const P = nv ? nv.root.position.clone() : V3(o.vi || [0, 0, 0]);
     if (o.dung) { me.position.copy(P); if (nv && !o.vi) me.position.y += 1.2; me.rotation.set(0, Math.atan2(o.dung[0], o.dung[1]), 0); }

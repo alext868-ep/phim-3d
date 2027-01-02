@@ -1,6 +1,6 @@
 {
  "dai": 2.6,
- "boicanh": "hang-da",
+ "boicanh": "hoc-cay",
  "gio": "dem",
  "bc": {},
  "may": [
@@ -47,5 +47,6 @@
   ],
   "nhac": "im"
  },
- "ma": "s02"
+ "ma": "s02",
+ "hu": []
 }

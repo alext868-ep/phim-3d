@@ -1,49 +1,43 @@
 {
  "dai": 3.6,
- "boicanh": "hang-da",
+ "boicanh": "hoc-cay",
  "gio": "dem",
  "bc": {},
  "hu": [
   {
-   "loai": "hat-linh",
-   "tam": [
-    0,
-    1.2,
-    -0.05
-   ],
-   "r": 0.3,
-   "cao": 0.3,
-   "n": 50,
-   "mau": "lam2",
-   "tu": 0.6
-  },
-  {
    "loai": "phun-khi",
-   "nv": "vl",
+   "tu_vi": [
+    0,
+    0.93,
+    0.6
+   ],
    "den_vi": [
     0,
-    1.2,
-    -0.05
+    1.0,
+    0.05
    ],
-   "tu": 0.4,
-   "den": 1.0,
+   "tu": 0.5,
+   "den": 2.6,
    "mau": [
     0.5,
     0.8,
     1.0
    ],
-   "day": 0.05
+   "day": 0.05,
+   "xoan": 2
   },
   {
-   "loai": "loe-diem",
-   "vi": [
+   "loai": "hat-linh",
+   "tam": [
     0,
-    1.2,
-    -0.05
+    0.95,
+    0.05
    ],
-   "tu": 1.6,
+   "r": 0.32,
+   "cao": 0.3,
+   "n": 70,
    "mau": "lam2",
-   "co": 0.2
+   "tu": 1.0
   }
  ],
  "nv": {
@@ -54,29 +48,20 @@
      "hd": "toa-thien",
      "vi": [
       0,
-      0.5
+      0.75
      ],
      "huong": 180,
-     "p": null
-    },
-    {
-     "hd": "toa-thien",
-     "vi": [
-      0,
-      0.5
-     ],
-     "huong": 180,
-     "t0": 1.4,
+     "mo_mat": true,
      "p": {
       "handR": [
-       -0.1,
-       1.05,
-       0.38
+       -0.06,
+       0.66,
+       0.28
       ],
       "handL": [
-       0.1,
-       1.05,
-       0.38
+       0.06,
+       0.62,
+       0.26
       ],
       "fingR": "chi",
       "fingL": "chi"
@@ -97,11 +82,18 @@
      }
     ]
    ],
+   "khong_chop": true,
    "bieucam": [
     [
      0.3,
      {
       "aa": 0.6
+     }
+    ],
+    [
+     1.5,
+     {
+      "angry": 0.3
      }
     ]
    ]
@@ -109,53 +101,62 @@
   "dlt": {
    "ma": "dang-le-tham-hai",
    "mau": [
-    0.62,
-    0.82,
+    0.5,
+    0.76,
     1.0
    ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 1,
+    "sad": 0.8
+   },
    "hd": [
     {
-     "hd": "ngoi-bet",
+     "hd": "toa-thien",
      "vi": [
       0,
-      -0.55
+      -0.65
      ],
-     "huong": 0
+     "huong": 0,
+     "cao": 0.28,
+     "mo_mat": true
     }
    ]
   }
  },
- "cham": [
-  [
-   0.6,
-   2.8,
-   0.5
-  ]
- ],
+ "cham": null,
  "may": [
   {
    "t": 0,
-   "vi": {
-    "nv": "vl",
-    "bo": "dau",
-    "goc": -40,
-    "xa": 1.3,
-    "cao": 0
-   },
-   "nhin": {
-    "nv": "vl",
-    "bo": "dau",
-    "lech": [
+   "vi": [
+    -2.35,
+    1.3,
+    0.25
+   ],
+   "nhin": [
+    0,
+    1.0,
+    0.02
+   ],
+   "fov": 50,
+   "den": {
+    "vi": [
+     -2.115,
+     1.261,
+     0.43
+    ],
+    "nhin": [
      0,
-     -0.04,
-     0
-    ]
-   },
-   "fov": 34
+     1.0,
+     0.02
+    ],
+    "fov": 50
+   }
   }
  ],
  "hk": {
-  "loc": "sepia(0.45) brightness(0.75) saturate(1.2)"
+  "loc": "saturate(1.08) brightness(1.08)"
  },
- "ma": "s07"
+ "ma": "s07",
+ "cuu_khung": false
 }

@@ -137,6 +137,8 @@ const NV = {}; const defs = S.nv || {};
 await Promise.all(Object.entries(defs).map(async ([id, d]) => {
   const nv = await NhanVat.nap(k.scene, d.ma || id, { tam: d.tam || (d.mau ? { cloth: d.mau } : undefined), batTam: d.batTam, nhuom: !!d.mau, scale: d.co }); NV[id] = nv; nv.id = id; // d.mau = nhuộm áo riêng (vd bảng màu áo môn phái)
   if (d.toi) nv.vrm.scene.traverse(m => { if (m.isMesh) { const ms = Array.isArray(m.material) ? m.material : [m.material]; ms.forEach(x => { x.color?.multiplyScalar(d.toi); x.shadeColorFactor?.multiplyScalar(d.toi); }); } });
+  if (d.hon) { const H = d.hon === true ? [0.7, 0.85, 1] : d.hon; nv.vrm.scene.traverse(m => { if (!m.isMesh) return; (Array.isArray(m.material) ? m.material : [m.material]).forEach(x => { if (x.isOutline) { x.visible = false; return; } x.transparent = true; x.opacity = d.hon_mo ?? 0.55; if (x.uniforms?.opacity) x.uniforms.opacity.value = d.hon_mo ?? 0.55; x.depthWrite = true; x.emissive?.setRGB(H[0] * 0.42, H[1] * 0.42, H[2] * 0.42); if (x.emissiveMap !== undefined) x.emissiveMap = x.map; x.color?.setRGB(H[0], H[1], H[2]); x.shadeColorFactor?.setRGB(H[0] * 0.6, H[1] * 0.6, H[2] * 0.7); x.needsUpdate = true; }); m.castShadow = false; }); // hồn phách/ nguyên anh: thân trong mờ tự phát sáng, d.hon [r,g,b], d.hon_mo độ đặc
+    k.capNhat.push(t => { const q = nv.root.position, y1 = nv.diem('dau').y, hh = Math.max(0.1, y1 - q.y); k.FX.emit(V(q.x, q.y + hh * 0.6, q.z), hh * 1.5, H, 0.16); for (let i = 0; i < 26; i++) { const ph = (t * 0.35 + i / 26) % 1, a = i * 2.4 + t * 0.8; k.FX.emit(V(q.x + Math.cos(a) * hh * 0.28 * (1 - ph * 0.5), q.y + (ph - 0.15) * hh, q.z + Math.sin(a) * hh * 0.28 * (1 - ph * 0.5)), hh * 0.03, H, 0.6 * (1 - ph)); } }); }
   for (const c of d.cam || []) camDo(k, nv, c[0], c[1] || 'rightHand', c[2] || {});
 }));
 const ctx = { nv: NV, camera: k.camera, seed: (S.ma || 'x').length }; k._ctx = ctx; ctx.defs = defs; ctx.khungTuDong = S.khung_tu_dong; ctx.ongTuDong = S.ong_tu_dong; ctx.mayTho = S.may_tho;
@@ -178,7 +180,7 @@ if (S.bui_bay !== false && (S.bui_bay || /trong-nha|trong-xe|hang|dai-dien|lo-re
 const gioTai = (pos, t) => { const w = GIO_NHA ? V(0, 0, 0) : V(-0.35, 0, 0.22).multiplyScalar((S.gio_nen ?? 1) * (0.55 + 0.35 * Math.sin(t * 1.1 + pos.x) + 0.2 * Math.sin(t * 2.9 + pos.z)));
   for (const h of S.hu || []) {
     let c = null, t0 = h.tu ?? 0, m = 0, xoay = false;
-    if (h.loai === 'bui-no' || h.loai === 'song-khi') { c = h.vi; m = 4 * (h.co || 1); }
+    if (h.loai === 'bui-no' || h.loai === 'song-khi') { c = h.vi; m = 4 * (h.co || 1) * (h.gio ?? 1); } // gio: 0..1 = sức gió thổi tóc áo (đứng giữa đám bụi thì để ~0.15, không thì tóc dựng ngược)
     else if (h.loai === 'kiem-quang' || h.loai === 'truong-hong') { c = h.b; t0 = h.den ?? 0; m = 3.5 * (h.co || 1); }
     else if (h.loai === 'cuon-gio') { c = h.tam; m = 3; xoay = true; }
     if (!c) continue; const C = V(c[0], 0, c.length > 2 ? c[2] : c[1]); if (h.loai === 'song-khi' && c.length === 3) C.set(c[0], 0, c[2]);

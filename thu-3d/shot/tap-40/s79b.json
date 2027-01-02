@@ -83,7 +83,7 @@
  "hk": {
   "fade_vao": 0.25,
   "fade_ra": 0.25,
-  "loc": "sepia(0.6) brightness(0.9)"
+  "loc": "sepia(0.55) brightness(0.95)"
  },
  "ma": "s79b"
 }
