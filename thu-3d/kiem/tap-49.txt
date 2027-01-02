@@ -279,3 +279,4 @@ s45: người đang nói (p) mất đầu khỏi khung t=6.0
 s45: người đang nói (p) mất đầu khỏi khung t=6.5
 s45: người đang nói (p) mất đầu khỏi khung t=7.0
 s47: tay sg che mặt t=24.1 → engine hạ tay (sửa shot cho gọn)
+s03: đèn quá mạnh ở mặt → đã hạ đèn còn 30%

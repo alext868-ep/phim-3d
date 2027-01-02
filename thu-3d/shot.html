@@ -145,7 +145,7 @@ const THU_OK = (await Promise.all(THU)).filter(x => x && x.g); // thú có xươ
 const KT = kiemTra.lap(k);  // chống z-fighting cho tấm phẳng sát đất + danh sách mặt đất/ đồ vật
 // ---- rải chi tiết mặt đất (cỏ, sỏi, lá khô, đất loang) cho cảnh ngoài trời ----
 if (S.rai_dat !== false && (S.rai_dat || (nenRai(S.boicanh, k.gio) && !S.bc?.tuyet))) { try {
-  const vt = Object.values(S.nv || {}).map(d => { const a = (d.hd || [])[0] || {}; const v = a.vi || a.tu || (a.ghe ? [a.ghe[0], a.ghe[2]] : null); return v ? [v[0], v.length > 2 && a.hd !== 'dung' ? v[2] : v[1]] : null; }).filter(Boolean);
+  const vt = Object.values(S.nv || {}).map(d => { const a = (d.hd || []).find(h => { const q = h.vi || h.tu; return !q || Math.abs(q[0]) < 80; }) /* người giấu ngoài khung ở (200, 200) rồi mới xuất hiện → lấy chỗ xuất hiện */ || (d.hd || [])[0] || {}; const v = a.vi || a.tu || (a.ghe ? [a.ghe[0], a.ghe[2]] : null); return v ? [v[0], v.length > 2 && a.hd !== 'dung' ? v[2] : v[1]] : null; }).filter(Boolean);
   const tam = (S.rai_dat && S.rai_dat.tam) || (vt.length ? [vt.reduce((a, b) => a + b[0], 0) / vt.length, vt.reduce((a, b) => a + b[1], 0) / vt.length] : [0, 0]);
   raiDat(k, { ...(typeof S.rai_dat === 'object' ? S.rai_dat : {}), tam }, vt); } catch (e) { console.warn('KIEM ' + S.ma + ': rải đất lỗi ' + e.message); } }
 // nhân vật
