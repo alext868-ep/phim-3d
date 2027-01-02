@@ -871,8 +871,7 @@ BOICANH['thong-thien'] = (k, o) => {
   const s = k.scene; const dat = texThao('#6f7a50', [[86, 102, 58], [122, 126, 84], [134, 122, 86], [70, 86, 50], [104, 116, 68]], 75); mesh(new THREE.PlaneGeometry(600, 600), toon(0xffffff, dat), s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
   const TV = V(0, 0, -20), H = 70; const da = daMat('#8a8478', 0.3, 4), vang = toon(0xd8c890);
   const thap = new THREE.Group(); thap.position.copy(TV); s.add(thap);
-  for (let i = 0; i < 9; i++) { const r = 4.4 - i * 0.38, h = H / 9; const m = new THREE.Mesh(new THREE.CylinderGeometry(r - 0.2, r, h, 8), da); m.position.y = h * (i + 0.5); thap.add(m); const mai = new THREE.Mesh(new THREE.CylinderGeometry(r + 0.7, r + 0.9, 0.5, 8), vang); mai.position.y = h * (i + 1); thap.add(mai); }
-  const chop = new THREE.Mesh(new THREE.ConeGeometry(1.2, 6, 8), vang); chop.position.y = H + 3; thap.add(chop);
+  KT.thap(thap, { vi: [0, -1.0, 0], r: 5.5, tang: 9, hT: 7.75, ngoi: 'vang', mau: 0x9a948a }); // B77 tháp bát giác 9 tầng đá, mái cong ngói vàng từng tầng, hồ lô đỉnh, nền lan can (review v18: trước là khối trụ + đĩa vàng)
   box(thap, 2.2, 3.2, 0.3, toon(0x5e4a34), [0, 1.6, 4.35], { outline: 0.004 }); for (const x of [-0.55, 0.55]) { box(thap, 0.98, 2.9, 0.06, toon(0x74593c), [x, 1.55, 4.52], { outline: 0.004 }); box(thap, 0.98, 0.09, 0.05, vang, [x, 2.2, 4.57], { outline: false }); box(thap, 0.98, 0.09, 0.05, vang, [x, 0.8, 4.57], { outline: false }); } /* cửa gỗ hai cánh nẹp đồng, hết mảng đen */
   const CHOP = V(0, H + 6, -20), HO = V(0, 160, -20);
   // mây bảy sắc

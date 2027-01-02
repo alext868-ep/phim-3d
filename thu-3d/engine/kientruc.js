@@ -76,7 +76,7 @@ export function maiCong(parent, o) {
   const dg = kieu === 'hiet' ? 0.42 : 1, dMax = kieu === 'vanh' ? (o.dv ?? 0.4) : 1;
   const y = d => H * Math.pow(d, 1.55); // lõm: thoải ở mép, dốc ở nóc
   const e = u => Math.pow(Math.abs(2 * u - 1), 3); // 0 giữa → 1 góc
-  const nu = xa ? 10 : 22, nv = xa ? 5 : 10, mat = matNgoi(o.ngoi || 'luc', o.cu || 0, o.reu || 0), duoi = giaM('duoi' + (o.duoi || 0), () => toon(o.duoi || 0x3a1a14, null, { side: THREE.DoubleSide }));
+  const nu = xa ? 10 : 22, nv = xa ? 5 : 10, mat = matNgoi(o.ngoi || 'luc', o.cu || 0, o.reu || 0), duoi = giaM('duoi' + (o.duoi || 0), () => toon(o.duoi || 0x4e2216, null, { side: THREE.DoubleSide }));
   // điểm trên mặt trước (sg=+1 trước, −1 sau) hoặc mặt hồi (trục x): tham số (u dọc mép, d từ mép lên nóc)
   const P = (mat_, u, d) => { // mat_: 0 trước, 1 sau, 2 hồi +x, 3 hồi −x
     const hip = Math.min(d, dg) / dg, lu = lift * e(u) * Math.pow(1 - d, 2), sp = sw * e(u) * (1 - d);
@@ -119,7 +119,7 @@ export function maiChop(parent, o) {
   const bo = giaM('bo' + o.ngoi, () => toon(new THREE.Color((NGOI[o.ngoi || 'luc'] || NGOI.luc)[2]).lerp(new THREE.Color(0x888070), 0.25)));
   for (let i = 0; i < n; i++) { const geo = new THREE.PlaneGeometry(1, 1, nu, nv), Q = geo.attributes.position, U = geo.attributes.uv; const L = 2 * R * Math.sin(Math.PI / n);
     for (let j = 0; j < Q.count; j++) { const u = U.getX(j), d = (1 - U.getY(j)) * 0.985; Q.setXYZ(j, ...P(i, u, d)); U.setXY(j, u * L / 1.1, d * (R + H) / 1.6); } geo.computeVertexNormals();
-    const m = new THREE.Mesh(geo, mat); m.castShadow = !xa; g.add(m); const un = new THREE.Mesh(geo, giaM('duoi0', () => toon(0x3a1a14, null, { side: THREE.DoubleSide }))); un.position.y = -0.07; g.add(un);
+    const m = new THREE.Mesh(geo, mat); m.castShadow = !xa; g.add(m); const un = new THREE.Mesh(geo, giaM('duoi0', () => toon(0x6a2e1c, null, { side: THREE.DoubleSide })) /* mặt dưới mái: rui son sẫm (nhìn ngược lên không đen kịt) */); un.position.y = -0.07; g.add(un);
     const pts = []; for (let q = 0; q <= nu; q++) pts.push(V(...P(i, q / nu, 0))); g.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), nu, 0.06 + 0.01 * R, 5), bo));
     const rp = []; for (let q = 0; q <= 8; q++) rp.push(V(...P(i, 0, q / 8 * 0.985)).add(V(0, 0.06, 0))); const t0 = rp[0].clone(); rp.unshift(t0.clone().add(V(t0.x * 0.08, 0.3 + 0.05 * R, t0.z * 0.08))); g.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(rp), 12, 0.06 + 0.008 * R, 5), bo)); }
   if (o.hoLo !== false) { const vg = giaM('vangT', () => toon(C.vang)); const c = 0.35 + 0.1 * R; mesh(new THREE.CylinderGeometry(0.08 * c, 0.2 * c, 0.5 * c, 8), vg, g, [0, H + 0.2 * c, 0], { outline: false }); mesh(new THREE.SphereGeometry(0.28 * c, 10, 8), vg, g, [0, H + 0.6 * c, 0], { outline: xa ? false : 0.01 }); mesh(new THREE.SphereGeometry(0.18 * c, 10, 8), vg, g, [0, H + 0.98 * c, 0], { outline: false }); mesh(new THREE.ConeGeometry(0.06 * c, 0.4 * c, 6), vg, g, [0, H + 1.3 * c, 0], { outline: false }); }
@@ -250,7 +250,7 @@ export function lauCac(parent, o) {
 // ---------- THÁP nhiều tầng (bát giác) ----------
 export function thap(parent, o) {
   const g = new THREE.Group(); g.position.set(...o.vi); parent.add(g);
-  const n = o.tang || 7, xa = o.xa; let r = o.r || 4, y = 0; const hT = o.hT || r * 0.9; const tuong = giaM('thapT' + (o.mau || ''), () => toon(o.mau || 0xe6dfcf)), cot = giaM('cot0', () => mT(C.cot, 'go'));
+  const n = o.tang || 7, xa = o.xa; let r = o.r || 4, y = 0; const hT = o.hT || r * 0.9; const tuong = giaM('thapT' + (o.mau || ''), () => mT(o.mau || 0xe6dfcf, 'da')), cot = giaM('cot0', () => mT(C.cot, 'go'));
   nenDai(g, { w: r * 2.4, d: r * 2.4, h: 1.0, xa, lanCan: !xa }); y = 1.0;
   for (let i = 0; i < n; i++) { const h = hT * (i === 0 ? 1.3 : 1) * (1 - i * 0.03); mesh(new THREE.CylinderGeometry(r * 0.78, r * 0.8, h, 8), tuong, g, [0, y + h / 2, 0], { rot: [0, Math.PI / 8, 0], outline: xa ? false : 0.01, cast: !xa });
     if (!xa) for (let q = 0; q < 8; q++) { const a = q / 8 * Math.PI * 2 + Math.PI / 8; mesh(new THREE.BoxGeometry(0.2, h, 0.2), cot, g, [Math.cos(a) * r * 0.8, y + h / 2, Math.sin(a) * r * 0.8], { outline: false }); if (q % 2 === 0) { const b = q / 8 * Math.PI * 2; const cm = mesh(new THREE.PlaneGeometry(r * 0.35, h * 0.45), giaM('lothap', () => new THREE.MeshBasicMaterial({ color: 0x2a1a10 })), g, [Math.cos(b) * r * 0.735, y + h * 0.45, Math.sin(b) * r * 0.735], { cast: false }); cm.rotation.y = -b + Math.PI / 2; } }
