@@ -198,8 +198,9 @@ export function thanDX(nv, d, t, ctx, p, ex, o) {
     const moi = chon(kh), cu = chon(kh - 1); const tS = kh > 0 ? moc[kh - 1] : -9; const k = kh > 0 && moi !== cu ? seg(T, tS, tS + 0.7) : 1;
     const ap = (ten, w) => { if (!ten || ten === 'buong' || !o.TAY[ten] || w <= 0) return; const q = o.TAY[ten](t); for (const key of Object.keys(q)) { const x = p[key], y = q[key]; p[key] = y?.isVector3 && x?.isVector3 ? x.clone().lerp(y, w) : (w > 0.5 ? y : x); } };
     if (k < 1) { const h0 = { ...p }; ap(cu, 1); const pa = { handL: p.handL, handR: p.handR }; Object.assign(p, { handL: h0.handL, handR: h0.handR, elbowL: h0.elbowL, elbowR: h0.elbowR }); ap(moi, 1); p.handL = pa.handL.clone().lerp(p.handL, k); p.handR = pa.handR.clone().lerp(p.handR, k);
-      const bk = xung(T - tS - 0.1, 0.45); if (p.footL?.isVector3) p.footL = p.footL.clone().add(V(0, 0.035 * bk, 0.02 * bk)); }
+    }
     else ap(moi, 1);
+    if (kh > 0) { const bk = xung(T - tS - 0.1, 0.45), sg = kh % 2 ? 1 : -1, dd = seg(T, tS, tS + 0.6); if (p.footL?.isVector3) p.footL = p.footL.clone().add(V(0, 0.035 * bk, 0.02 * bk)); p.hipX = (p.hipX || 0) + 0.02 * sg * dd; p.hipRoll = (p.hipRoll || 0) + 0.035 * sg * dd; } // mỗi mốc: nhích chân + dồn trọng tâm sang bên kia
     if (k >= 1 ? moi && moi !== 'buong' : true) { p.dangNoi = 1; curT = { ...cur, tay: k < 0.5 ? cu : moi }; } }
   const rR = tayRanh(nv, d, p, 'R', curT), rL = tayRanh(nv, d, p, 'L', curT);
   const L0 = cauCua(ctx, id, T); let noiK = 0;
@@ -286,7 +287,7 @@ export function thanDX(nv, d, t, ctx, p, ex, o) {
 function chopNen(T, id, hs, mul) { const per = hs.chop * mul; const n = Math.floor(T / per); let c = 0;
   for (const m of [n - 1, n]) { const s = m * per + hash(m * 3 + id.length, 41) * per * 0.6; c = Math.max(c, xung(T - s, 0.15)); if (hash(m + id.length, 43) < 0.15) c = Math.max(c, xung(T - s - 0.3, 0.13)); } return c; }
 // thế tay nghỉ luân phiên theo tính cách (null = buông); không dùng chống nạnh (B6)
-const THE = { thuong: [null, 'sau', null, null], tram: [null, 'sau', null, 'sau'], lanh: ['sau', null, 'sau'], kieu: ['sau', 'sau', null, 'sau'], lao: ['mot-tay-sau', 'sau', 'mot-tay-sau', null], nu: [null], nhat: [null] }; // khoanh: IK bẻ một tay chìa ra; một-tay-sau nhìn nghiêng như chống nạnh → chỉ lão giả dùng
+const THE = { thuong: [null], tram: [null, 'sau', null, 'sau'], lanh: ['sau', null, 'sau'], kieu: ['sau', 'sau', null, 'sau'], lao: ['mot-tay-sau', 'sau', 'mot-tay-sau', null], nu: [null], nhat: [null] }; // khoanh: IK bẻ một tay chìa ra; một-tay-sau nhìn nghiêng như chống nạnh → chỉ lão giả dùng
 const KHOA = new Set(['chap', 'om-quyen', 'khoanh', 'om-sach', 'trao', 'om-nguc', 'ket-an']); // tư thế tay hai tay liền nhau: cả cụm nhấn theo nhịp
 function tayRanh(nv, d, p, s, cur) { const key = 'hand' + s; if (!p[key] || p[key].isWorld) return false; if (nv.camTay?.[s === 'R' ? 'right' : 'left']?.obj?.visible) return false;
   if ((d.cam || []).some(c => c[1] === (s === 'R' ? 'rightHand' : 'leftHand'))) return false; const tay = cur.tay; const hd = cur.hd || 'dung';
