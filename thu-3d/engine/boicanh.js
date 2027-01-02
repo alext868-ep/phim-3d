@@ -548,7 +548,7 @@ export const BOICANH = {
     const m = M(); const s = k.scene;
     mesh(new THREE.PlaneGeometry(300, 300), m.co, s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
     const nui = (x, z, r, h, c, seed) => { const pts = []; for (let i = 0; i <= 12; i++) { const y = i / 12; pts.push(new THREE.Vector2(r * Math.pow(1 - y, 1.3) * (0.85 + 0.15 * Math.sin(i * 2.3 + seed)) + 0.6, y * h)); } const g = new THREE.LatheGeometry(pts, 14); const me = mesh(g, toon(c), s, [x, 0, z], { outline: 0.2, cast: false }); return me; };
-    const NX = 38, NZ = -70, NH = 70; nui(NX, NZ, 26, NH, 0x5a7a5a, 1); nui(-35, -95, 30, 48, 0x6a7a8a, 2); nui(80, -60, 22, 55, 0x6a8070, 3); nui(10, -120, 40, 40, 0x7a8898, 4);
+    const NX = 38, NZ = -70, NH = 70; nui(NX, NZ, 26, NH, 0x5a7a5a, 1).material = KT.mT(0x5a7a5a, 'nui'); for (const [x, z, r, h, c] of [[-35, -95, 26, 48, 0x6a7a8a], [80, -60, 19, 55, 0x6a8070], [10, -120, 34, 40, 0x7a8898]]) KT.phoiCanhXa(k, KT.nuiDa(s, [x, 0, z], { r, h, seed: x + z, mau: c, co: 0x5a7a4c, n: 6, xa: true }), 0.2); // núi chính giữ dáng (bậc xoắn bám theo), có vân đá; núi phụ thành cột đá tiên sơn
     // bậc đá xoắn từ chân núi lên đỉnh
     const bac = []; const N = 160; for (let i = 0; i < N; i++) { const u = i / N; const ang = -2.2 + u * 7.5; const y = u * (NH - 2); const r = 26 * Math.pow(1 - y / NH, 1.3) * 0.92 + 1.2; bac.push(V(NX + Math.cos(ang) * r, y, NZ + Math.sin(ang) * r)); }
     const lead = []; for (let i = 0; i < 30; i++) { const u = i / 30; lead.push(V(lerp(14, bac[0].x, u), 0.02, lerp(-14, bac[0].z, u))); }
@@ -687,7 +687,7 @@ export const BOICANH = {
     for (let i = 0; i < 30; i++) daKhoi(s, [(hash(i, 3) - 0.5) * 30, -40, 2 + hash(i, 4) * 20], 0.9 + hash(i, 1) * 1.6, i + 5, { cao: 1.1, reu: 0.6 });
     { const mau = k.gio === 'chieu' ? [0.95, 0.8, 0.66] : k.gio === 'dem' ? [0.3, 0.35, 0.5] : [0.9, 0.93, 0.96]; manSuong(k, s, mau, -26); // nhìn ra ngoài vực: núi đối diện nhô khỏi mây (trước là nền phẳng)
       const q = rnd(33), cl = []; for (let i = 0; i < 90; i++) cl.push([(q() - 0.5) * 110, -22 - q() * 12, 24 + q() * 60, 8 + q() * 12]); k.capNhat.push(t => { for (const [x, y, z, c] of cl) k.DUST.emit(V(x + Math.sin(t * 0.1 + z) * 2, y, z), c, mau, 0.28); });
-      for (const [x, z, r, h] of [[-34, 52, 13, 40], [-12, 66, 16, 50], [14, 58, 12, 36], [38, 50, 14, 44], [-58, 34, 12, 38], [60, 30, 12, 40]]) { const pts = []; for (let i = 0; i <= 9; i++) { const y = i / 9; pts.push(new THREE.Vector2(r * Math.pow(1 - y, 1.1) + 0.3, y * h)); } const g = new THREE.LatheGeometry(pts, 12), P = g.attributes.position; for (let i = 0; i < P.count; i++) { const n = 1 + 0.3 * nhieu(P.getX(i) * 0.25, P.getY(i) * 0.25, P.getZ(i) * 0.25 + x); P.setX(i, P.getX(i) * n); P.setZ(i, P.getZ(i) * n); } g.computeVertexNormals(); mesh(g, toon(k.gio === 'chieu' ? 0x8a7468 : 0x6c7d8a), s, [x, -42, z], { cast: false }); } }
+      for (const [x, z, r, h] of [[-34, 52, 13, 40], [-12, 66, 16, 50], [14, 58, 12, 36], [38, 50, 14, 44], [-58, 34, 12, 38], [60, 30, 12, 40]]) KT.nuiDa(s, [x, -42, z], { r: r * 0.85, h, seed: x * 3 + z, mau: k.gio === 'chieu' ? 0x8a7468 : 0x6c7d8a, co: 0x5a7450, n: 5, xa: true }); } // cột đá tiên sơn (trước: nón)
     nuiXa(k); return {};
   },
   'hang'(k, o) { // B22 hang ~4x3 m cao 2.5: miệng hang TRÁI (x=-2), phong nhãn ở vách PHẢI-sau (1.8, 1.2, -1.3), đầy xương, góc an toàn trái-trước

@@ -29,6 +29,8 @@ const banTaThuc = () => typeof window === 'undefined' || !/kt_toon=1/.test(locat
 function vl(mau, map, o = {}) { if (!banTaThuc()) return toon(mau, map, o); const c = new THREE.Color(mau).multiplyScalar(1.3); const m = new THREE.MeshStandardMaterial({ color: c, map: map || null, roughness: o.roughness ?? 0.82, metalness: 0, emissive: c.clone().multiplyScalar(0.06), ...o }); if (map) m.emissiveMap = map; return m; } // bù sáng ~ toon (toon bậc giữa 0,69)
 function mT(mau, kieu, o = {}) { if (!dungTex()) return toon(mau, null, o); const [c, n, r, k] = BO[kieu]; return vl(mau, c ? anh(c, r) : null, { normalMap: anh(n, r, false), normalScale: new THREE.Vector2(k, k), ...o }); }
 export { mT };
+// đá dùng chung (chatlieu.daMat): giữ ảnh màu vân canvas của cảnh, thêm normal đá thật CC0 + đổ bóng bán tả thực; rep = lặp của ảnh màu
+export function matDaThat(map, rep = 2, o = {}) { if (!dungTex()) return toon(0xffffff, map, o); const n = anh('rock063_normalgl', [1, 1], false).clone(); n.needsUpdate = true; n.repeat.set(rep * 1.5, rep * 1.5); return vl(0xffffff, map, { normalMap: n, normalScale: new THREE.Vector2(1.1, 1.1), roughness: 0.9, ...o }); }
 
 // ngói: ống ngói dọc theo dốc (u ngang, v dọc dốc), có hàng mép; màu bóng lưu ly = vệt sáng giữa ống
 function texNgoi(mau, cu = 0, reu = 0) {

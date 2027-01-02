@@ -73,6 +73,9 @@ Hệ thống mới: công thức `shot/tran_dau.py` (6 pha biến nhịp, tự k
 2. **Đạt → RENDER LẠI CÁC TRẬN** (phim-3d viết lại khối đánh bằng `tran_dau`, rồi Mac render nháp → nét), theo số shot đánh hiện có: **T39 (39 shot), T35 (30), T37 (30), T42 (17), T38 (16), T46 (12), T24 (11), T29 (9), T03, T06, T34, T47 (6–7), T02, T13, T20, T25, T28 (5)**, rồi T04, T05, T08, T11, T15, T17, T18, T22, T26, T27, T40 (3–4) và các tập 1–2 shot (T01, T07, T09, T10, T12, T14, T19, T21, T30, T32, T36, T44, T48, T50). Gộp vào đợt render lại v2 cùng kiến trúc/ cầm nắm.
 
 
+## RENDER LẠI VÌ KIẾN TRÚC — lượt 9 (phim-kien-truc 02/01/2027, review v19): đá thật + núi đá — gộp đợt render toàn bộ tiếp theo
+`daMat` (đá dùng chung) có normal CC0 + đổ bóng bán tả thực → **mọi tập có vách/ tảng/ bậc đá đổi khi render lại** (không cần đợt riêng; tập nào render lại vì lý do khác sẽ tự có). Riêng núi: `bai-khao-hach` tập 2, 4, 10, 11, 34 · `vach-vuc` tập 5 (B21). Ảnh: `xuat/anh-thu/KT-da-that-T3-s01.jpg`.
+
 ## RENDER LẠI VÌ KIẾN TRÚC — lượt 8 (phim-kien-truc 02/01/2027): tháp Thông Thiên (review v18) — gộp đợt render toàn bộ tiếp theo
 `thong-thien`: tháp khối trụ + đĩa vàng → tháp bát giác 9 tầng mái cong ngói vàng. Không sửa shot, render lại: tập 49, 50, 51 (shot `thong-thien`). Ảnh: `xuat/anh-thu/KT-thong-thien-thap-T49-s23.jpg`.
 

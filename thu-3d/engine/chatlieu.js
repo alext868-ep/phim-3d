@@ -1,5 +1,6 @@
 // Chất liệu + đạo cụ có hình khối thật (review thẩm mỹ 01/01/2027): đá vân nứt, khối đá lồi lõm, nhũ đá, xương/ sọ, lá thư có chữ + nếp gấp, tia sáng lọt khe
 import { THREE, V, V3, clamp, lerp, rnd, hash, toon, mesh, canvasTex } from './core.js';
+import { matDaThat } from './kientruc.js'; // V11: đá có normal thật CC0 (phim-kien-truc)
 
 // nhiễu 3D rẻ (tổng sin) — đủ cho đá lồi lõm, không cần thư viện
 export const nhieu = (x, y, z, s = 1) => (Math.sin(x * 1.7 * s + Math.sin(z * 2.3 * s)) * Math.cos(y * 1.9 * s + Math.sin(x * 1.3 * s)) + 0.5 * Math.sin((x + y) * 3.7 * s + z * 2.9 * s) * Math.cos(z * 4.1 * s - x * 1.1 * s) + 0.25 * Math.sin(x * 7.3 * s - y * 6.1 * s + z * 5.3 * s)) / 1.75;
@@ -15,7 +16,7 @@ export function vanDa(mau = '#6a6258', reu = 0, seed = 1) {
     if (reu) for (let i = 0; i < 260 * reu; i++) { g.fillStyle = `rgba(${70 + r() * 30 | 0},${95 + r() * 40 | 0},${40 + r() * 20 | 0},${0.15 + r() * 0.25})`; const s = 3 + r() * 18; g.beginPath(); g.arc(r() * w, r() * h * 0.6, s, 0, 6.3); g.fill(); }
   }); t.wrapS = t.wrapT = THREE.RepeatWrapping; _tex[key] = t; return t;
 }
-export const daMat = (mau, reu, rep = 2, o = {}) => { const t = vanDa(mau, reu).clone(); t.needsUpdate = true; t.repeat.set(rep, rep); return toon(0xffffff, t, o); };
+export const daMat = (mau, reu, rep = 2, o = {}) => { const t = vanDa(mau, reu).clone(); t.needsUpdate = true; t.repeat.set(rep, rep); return matDaThat(t, rep, o); }; // màu vân canvas + normal đá CC0, bán tả thực (?kt_tex=0 / ?kt_toon=1: như cũ)
 
 // khối đá lồi lõm (thay hình nón/ hộp trơn)
 export function daKhoi(parent, pos, s = 0.5, seed = 1, o = {}) {
