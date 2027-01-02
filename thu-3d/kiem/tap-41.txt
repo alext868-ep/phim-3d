@@ -56,3 +56,4 @@ s36: khung trống (không thấy nhân vật nào) t=19.5 — đang có thoại
 s36: khung trống (không thấy nhân vật nào) t=20.0
 s54: vl lọt vào đồ vật → đẩy ra 0.60m
 s55: vl lọt vào đồ vật → đẩy ra 0.60m
+s56: vl lọt vào đồ vật → đẩy ra 0.60m

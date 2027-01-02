@@ -38,6 +38,18 @@
    "tu": 0.4,
    "mau": "trang",
    "co": 0.03
+  },
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    -0.9,
+    0,
+    -1.5
+   ],
+   "co": 0.7,
+   "to": 0.5,
+   "sang": 9
   }
  ],
  "nv": {},
@@ -58,7 +70,7 @@
   }
  ],
  "hk": {
-  "loc": "brightness(0.7) saturate(0.6) contrast(1.2) hue-rotate(-10deg)"
+  "loc": "brightness(0.95) saturate(0.7) contrast(1.1)"
  },
  "thoai": [
   {
@@ -67,5 +79,6 @@
    "at": 0.3
   }
  ],
- "ma": "s30"
+ "ma": "s30",
+ "cham": null
 }

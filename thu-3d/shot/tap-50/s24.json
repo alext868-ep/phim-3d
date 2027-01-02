@@ -13,23 +13,13 @@
      "hd": "toa-thien",
      "vi": [
       3,
-      0
+      -0.3
      ],
-     "huong": -90
+     "huong": -80
     }
    ],
-   "cam": [
-    [
-     "quan-tai-nho",
-     "spine",
-     {
-      "pos": [
-       0,
-       0.1,
-       -0.55
-      ]
-     }
-    ]
+   "deo": [
+    "quan-tai-nho"
    ],
    "nhin": [
     [
@@ -37,9 +27,16 @@
      "nv:vl"
     ]
    ],
-   "bieucam_co": {
-    "angry": 0.3
-   }
+   "bieucam": [
+    [
+     0,
+     {
+      "blink": 0,
+      "angry": 0.3
+     }
+    ]
+   ],
+   "khong_chop": true
   },
   "vl": {
    "ma": "vuong-lam-27t-ao-den",
@@ -47,24 +44,24 @@
     {
      "hd": "dung",
      "vi": [
-      1.2,
-      0.3
+      1.1,
+      0.35
      ],
-     "huong": 90,
+     "huong": 100,
      "tay": "buong"
     },
     {
      "hd": "di",
      "tu": [
-      1.2,
-      0.3
+      1.1,
+      0.35
      ],
      "den": [
       -3,
-      0.3
+      0.35
      ],
-     "t0": 1.2,
-     "t1": 3.6
+     "t0": 1.9,
+     "t1": 4.2
     }
    ],
    "cam": [
@@ -81,21 +78,36 @@
      }
     ]
    ],
-   "khong_chop": true,
+   "deo": [
+    "tui"
+   ],
    "bieucam_co": {
-    "angry": 0.3,
-    "surprised": 0.3
-   }
+    "nhiu-may": 0.45
+   },
+   "khong_chop": true,
+   "nhin": [
+    [
+     0,
+     "nv:a"
+    ],
+    [
+     1.8,
+     [
+      -5,
+      1.2,
+      0.3
+     ]
+    ]
+   ]
   }
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "vl",
     "bo": "dau",
-    "goc": -30,
-    "xa": 0.8,
+    "goc": -26,
+    "xa": 1.05,
     "cao": 0
    },
    "nhin": {
@@ -103,11 +115,26 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 28
+   "fov": 33,
+   "t": 0
+  },
+  {
+   "vi": [
+    3.9,
+    1.5,
+    0.7
+   ],
+   "nhin": [
+    0,
+    1.1,
+    0.2
+   ],
+   "fov": 46,
+   "t": 1.9
   }
  ],
  "thoai": [
@@ -119,5 +146,10 @@
    "nv": "vl"
   }
  ],
- "ma": "s24"
+ "ma": "s24",
+ "hk": {},
+ "hu": [],
+ "cham": null,
+ "cuu_khung": false,
+ "phu_thoai": false
 }
