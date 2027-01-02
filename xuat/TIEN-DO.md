@@ -251,3 +251,5 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 37: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-37.md, phần còn lại chương 79 – 80 "Huyết luyện") · **hết lô chương 71–80**
 - Tập 38: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-38.md, chương 81–82 "Đoạt cơ") · bắt đầu lô chương 81–90 (tóm tắt: truyen/tom-tat-chuong-81-90.md)
 - Tập 39: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-39.md, chương 83 – giữa 84 "Thi mị")
+- Tập 34: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-34.md, chương 75 – giữa 76 "Gặp lại cố nhân")
+- Tập 40: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-40.md, cuối chương 84 – 85 – đầu 86 "Lời nguyền")
