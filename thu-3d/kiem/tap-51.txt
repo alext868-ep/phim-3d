@@ -1,3 +1,12 @@
 s06: máy mốc 0 bị vật chắn → tiến qua cắt đầu → ngóc máy (dt, t=0.0)
 s06: tay dt che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
 s06: máy mốc 0 bị vật chắn → tiến qua  (dt, t=0.3)
+s05: tay vl che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s10: khung trống (không thấy nhân vật nào) t=0.0
+s10: tay dt che mặt t=0.6 → engine hạ tay (sửa shot cho gọn)
+s10: máy mốc 0 cắt đầu → ngóc máy (dt, t=4.5)
+s10: người đang nói (dt) mất đầu khỏi khung t=5.0
+s10: người đang nói (dt) mất đầu khỏi khung t=5.5
+s10: người đang nói (dt) mất đầu khỏi khung t=6.0
+s18: tay vl che mặt t=1.0 → engine hạ tay (sửa shot cho gọn)
+s20: máy mốc 0 bị vật chắn → tiến qua  (vl, t=1.9)

@@ -274,13 +274,18 @@ export function phuThoai(S, LINES, dai, defs) {
   const cfg = typeof S.phu_thoai === 'object' ? S.phu_thoai : {}; const GH = cfg.gioi_han ?? 8; const L0 = S.may || []; if (!Array.isArray(L0) || !L0.length) return L0;
   const chinh = Object.keys(defs || {}).filter(id => !defs[id].nen);
   const qd = (S.hu || []).find(h => h.loai === 'quang-do'); const nguon = cfg.nguon || (qd && (qd.ha_vi || qd.vi)) || null;
+  // a có quay mặt về phía b lúc t? Cả nhóm cùng nhìn một hướng (đứng trên vách, hành lễ với hang) mà đặt máy từ phía b thì chỉ thấy LƯNG người đang nói (Mac: T32 s27/s34/s36) → bỏ doi, lấy góc trước mặt
+  const the = (id, t) => { let r = null; for (const h of defs[id].hd || []) { if (r && (h.t0 ?? 0) > t) break; r = h; } return r; };
+  const quayVe = (a, b, t) => { const A = the(a, t), B = the(b, t); const p = A && (A.den && (A.t1 ?? 0) <= t ? A.den : A.vi || A.tu), q = B && (B.den && (B.t1 ?? 0) <= t ? B.den : B.vi || B.tu);
+    if (!Array.isArray(p) || !Array.isArray(q) || A.huong == null) return true; const dx = q[0] - p[0], dz = q[q.length - 1] - p[p.length - 1], L = Math.hypot(dx, dz); if (L < 0.05) return true; const g = A.huong * Math.PI / 180; return (Math.sin(g) * dx + Math.cos(g) * dz) / L > -0.3; };
   const out = [];
   L0.forEach((c, i) => { out.push(c); const t0 = c.t ?? 0, t1 = L0[i + 1]?.t ?? dai; if (t1 - t0 <= GH || c.phu === false) return;
     const nhip = []; for (const l of LINES) { if (!l.text) continue; const a = Math.max(l.at, t0 + 0.6), b = Math.min(l.at + (l.dur || 2), t1 - 0.8); for (let x = a; x < b - 1; x += 3.5) nhip.push({ t: x, l }); }
     if (!nhip.length) return; let lan = 0, tCuoi = t0;
     for (const { t: tc, l } of nhip) { if (tc - tCuoi < 2.2) continue; const noi = chinh.includes(l.nv) ? l.nv : null; const nghe = chinh.find(id => id !== noi) || null;
       let m = null;
-      if (noi && nghe) m = lan % 3 === 2 ? { kieu: 'can', nv: nghe, doi: noi, ong: 80 } : lan % 2 ? { kieu: 'can', nv: noi, doi: nghe, ong: 80 } : { kieu: 'ots', nv: noi, doi: nghe };
+      if (noi && nghe && !quayVe(noi, nghe, tc)) m = lan % 2 ? { kieu: 'can', nv: noi, ong: 80, goc: 32 } : { kieu: 'trung', nv: noi, ong: 50, goc: -38 };
+      else if (noi && nghe) m = lan % 3 === 2 ? { kieu: 'can', nv: nghe, doi: noi, ong: 80 } : lan % 2 ? { kieu: 'can', nv: noi, doi: nghe, ong: 80 } : { kieu: 'ots', nv: noi, doi: nghe };
       else if (noi) m = lan % 2 ? { kieu: 'can', nv: noi, ong: 80, goc: 30 } : { kieu: 'trung', nv: noi, ong: 50, goc: -35 };
       else if (nghe && nguon) { const N = Array.isArray(nguon) ? nguon : [0, 2, -4]; const k3 = lan % 4;
         m = k3 === 0 ? { kieu: 'qua-vai-diem', nv: nghe, diem: N, ong: 32 } : k3 === 1 ? { kieu: 'can', nv: nghe, ong: 85, goc: 20 }

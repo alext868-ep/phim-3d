@@ -38,7 +38,13 @@
    "bieucam_co": {
     "sad": 0.8,
     "surprised": 0.4
-   }
+   },
+   "nhin": [
+    [
+     0,
+     "nv:lh"
+    ]
+   ]
   },
   "tsd": {
    "ma": "tieu-su-de-hd",
@@ -72,8 +78,8 @@
    "vi": {
     "nv": "tp",
     "bo": "dau",
-    "goc": 25,
-    "xa": 0.8,
+    "goc": -52,
+    "xa": 1.0,
     "cao": 0
    },
    "nhin": {
@@ -81,11 +87,11 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.05,
      0
     ]
    },
-   "fov": 28
+   "fov": 32
   }
  ],
  "thoai": [
@@ -97,5 +103,6 @@
    "nv": "tp"
   }
  ],
- "ma": "s51"
+ "ma": "s51",
+ "cuu_khung": false
 }

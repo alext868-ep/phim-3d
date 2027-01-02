@@ -20,7 +20,7 @@ def mac(S):
     may('s18', (0, [1.8, 1.7, 2.6], [0, 1.35, -4.2], 46))
     s['s19']['hk']['loc'] = 'brightness(0.9)'
     truoc = [2, 9.9, -1.1]
-    can('s25', 'tp', -22, 1.05, nhin='nv:lh'); can('s26', 'tp', 20, 0.95, 28, truoc); can('s31', 'tp', -20, 1.1, 30, 'nv:lh'); can('s33', 'tp', -25, 1.05, 30, 'nv:lh')
+    can('s25', 'tp', -22, 1.05, nhin='nv:lh'); can('s26', 'tp', 20, 0.95, 28, truoc); can('s31', 'tp', 58, 1.05, 32, 'nv:lh'); can('s33', 'tp', -25, 1.05, 30, 'nv:lh')
     can('s29', 'tp', 62, 1.1, 32)
     for ma, g in (('s28', 24), ('s32', 20), ('s37', 20)): can(ma, 'tsd', g, 1.0, 30, 'nv:lh')
     for ma, g in (('s27', -24), ('s34', -20), ('s38', 22), ('s43', -15)): can(ma, 'lh', g, 1.0, 30, truoc)
@@ -35,3 +35,4 @@ def mac(S):
     # v3 (02/01/2027): bay trên kiếm buông tay, không chạm thái dương
     for x in S:
         if x['ma'] == 's12': x['nv']['vl']['hd'][0]['p'] = dict(handR=[-0.22, 0.86, 0.02], handL=[0.22, 0.86, 0.02], fingR='relax', fingL='relax'); x['nv']['vl'].pop('nhin', None); x['may'] = [dict(t=0, vi=dict(nv='vl', bo='dau', goc=-24, xa=1.25, cao=0), nhin=dict(nv='vl', bo='dau', lech=[0, -0.05, 0]), fov=32)]
+    can('s51', 'tp', -52, 1.0, 32, 'nv:lh'); s['s65']['hu'][0]['co'] = 0.75; can('s64', 'vl', -15, 0.8, 28)  # s31, s51: Lịch Hải đứng ngay trước mặt Từ Phỉ → máy lệch hẳn sang bên; s64: cận quá mất cằm
