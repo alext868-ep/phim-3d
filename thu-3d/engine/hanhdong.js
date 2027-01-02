@@ -406,7 +406,10 @@ export function tuThe(nv, d, t, ctx) {
       nv.root.updateMatrixWorld(true);
       const head = nv.diem('dau'); const loc = tgt.clone().sub(head).applyQuaternion(nv.root.getWorldQuaternion(new THREE.Quaternion()).invert());
       let yaw = Math.atan2(loc.x, loc.z), pitch = -Math.atan2(loc.y, Math.hypot(loc.x, loc.z));
+      // (Mac) đầu không lật trong một khung: đích sau lưng (±180°) giữ nguyên bên đang quay; quay đầu tối đa 7 rad/s. Khung nhảy cóc (soát trước, đầu shot) thì lấy thẳng đích
+      const dtq = t - (nv._yawT ?? -9), lien = dtq >= 0 && dtq < 0.1; if (lien && Math.abs(yaw) > 2.5 && nv._yawCu) yaw = Math.abs(yaw) * Math.sign(nv._yawCu);
       yaw = clamp(yaw, -1.2, 1.2); pitch = clamp(pitch, -0.6, 0.5);
+      if (lien) { const b = 7 * dtq; yaw = clamp(yaw, nv._yawCu - b, nv._yawCu + b); pitch = clamp(pitch, nv._pitCu - b, nv._pitCu + b); } nv._yawT = t; nv._yawCu = yaw; nv._pitCu = pitch;
       const kk = d._lookK ?? 1; // mượt do khung trước
       p.neck[1] += yaw * 0.4; p.head[1] += yaw * 0.5; p.chest[1] += yaw * 0.12; p.neck[0] += pitch * 0.4; p.head[0] += pitch * 0.5;
       nv._lookTgt = DX ? DX.mat : (d.nhin && batDX(d, ctx) ? matLiec(nv, d, t, ctx, tgt) : tgt); // mắt đi trước đầu + liếc nhỏ; shot ghi nhin chỗ khác → mắt liếc người đang nói

@@ -401,6 +401,8 @@ window.renderFrame = (frame) => {
   let t = tt, rate = 1; if (TG) [t, rate] = TG(tt); else if (S.cham) { t = 0; let p0 = 0; for (const [a, b, r] of S.cham) { if (tt <= a) break; t += a - p0; const e = Math.min(tt, b); t += (e - a) * r; p0 = b; if (tt < b) { rate = r; p0 = tt; break; } } if (tt > p0) t += tt - p0; }
   if (S.dong_bang != null) { t = S.dong_bang; rate = 0; }
   const dt = rate / FPS;
+  if (lastFrame < 0) for (let q = 0; q < 2; q++) for (const [id, d] of Object.entries(defs)) { const nv = NV[id]; if (!nv) continue; try { // khung đầu: đặt mọi người vào chỗ trước rồi mới tính hướng nhìn (không thì khung 0 nhìn nhầm chỗ, khung 1 đầu giật ~80°) (Mac)
+    ctx.tt = tt; const p = tuThe(nv, d, t, ctx); const o = d.theo_nv && NV[d.theo_nv.nv]; if (o) { o.root.updateMatrixWorld(true); p.pos = o.root.localToWorld(V3(d.theo_nv.lech || [0, 0, 0])); p.heading += o.root.rotation.y; } datTuThe(nv, p); nv._yawT = -9; } catch (e) { /* vòng chính sẽ báo */ } }
   for (const [id, d] of Object.entries(defs)) {
     const nv = NV[id]; if (!nv) { if (!window._thieuNV) { window._thieuNV = 1; console.warn('KIEM ' + S.ma + ': thiếu nhân vật ' + id + ' (' + (d.ma || id) + ') trong NV — bỏ qua'); } continue; }
     const nh = d.nhip ?? S.nhip ?? 1; const tn = nh > 1 ? tAt(Math.floor(frame / nh) * nh / FPS)[0] : t; // nhịp anime: tư thế đổi mỗi nh khung

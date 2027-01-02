@@ -1,4 +1,8 @@
 🛑 **02/01/2027 — LỖI NẶNG: nhân vật/ cảnh XOAY VÒNG TÍT (chủ dự án thấy ở mau-dung, T46).** Mac TẠM DỪNG dựng nháp/ nét mới cho tới khi có dòng 'ĐÃ SỬA (xoay vòng)' ở tệp này (phim-dung-phim/ phim-dien-xuat/ phim-my-thuat đang sửa).
+- 02/01 23:34 (Mac) **Xoay vòng — ĐÃ TÌM RA GỐC, đã đẩy bản sửa; CHỜ máy chủ xác nhận để gỡ lệnh dừng (Mac chưa dựng lại).**
+  - Gốc: `dienxuat.js` "người nghe xoay thân về người nói" (`xoay_nghe`). Ngô Vũ nói, A Mộc xoay về Ngô Vũ; Ngô Vũ ngồi trên vai A Mộc (`theo_nv`) nên xoay theo → vòng lặp, ~6 vòng/s từ giây 1,5 (s30: 9.360° cộng dồn). Sửa: không xoay khi người nói bám trên người nghe/ cách < 0,6 m → còn 97°.
+  - Sửa kèm (`hanhdong.js`, `shot.html`): đích nhìn ngay sau lưng làm đầu lật trái ↔ phải ~133° trong 1 khung; khung đầu shot nhìn nhầm chỗ rồi giật ~80°; quay đầu nay tối đa 7 rad/s. `mau-dung` s30–s35 đo lại: ổn cả.
+  - Công cụ mới: `node kiem_xoay.mjs --shot shot/tap-NN/sNN.json` (đo góc hông/ đầu/ máy từng khung, ~6 s/shot, không lưu ảnh). Nên chạy cho mọi shot trước khi ghi "SẴN ĐỂ MAC RENDER". Mac đang quét T46, T53–55 và các mẫu.
 
 ⚠️ **02/01/2027 — Chủ dự án xem tập 52 nháp: TIẾNG MÉO, NHIỀU TẠP ÂM, XOÁ PHÔNG QUÁ ĐÀ.** phim-am-thanh + phim-my-thuat đang sửa tầng chung. Mac: tập đang dựng dở cứ xong; TẬP KẾ TIẾP chỉ dựng nháp SAU khi thấy dòng 'ĐÃ SỬA (âm méo/ xoá phông)' ở tệp này.
 
