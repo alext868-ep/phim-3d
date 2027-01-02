@@ -38,3 +38,5 @@ s40: khung trống (không thấy nhân vật nào) t=2.0
 s40: khung trống (không thấy nhân vật nào) t=2.5
 s40: khung trống (không thấy nhân vật nào) t=3.0
 s40: khung trống (không thấy nhân vật nào) t=3.5
+s13: tay tcd che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s16: tay hz che mặt t=0.7 → engine hạ tay (sửa shot cho gọn)
