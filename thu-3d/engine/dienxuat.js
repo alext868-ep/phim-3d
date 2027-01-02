@@ -147,6 +147,13 @@ export function nhinDX(nv, d, t, ctx) {
       const tre = clamp((0.3 + 0.5 * hash(id.length * 13 + Math.round(L.at * 10), 4)) * hs.tre, 0.25, 0.95); const u = T - L.at;
       const S = dau(ctx, L.nv); const pv = nguoiTruoc(ctx, L, L.nv); const Pv = (pv && pv !== id && ds.includes(pv) ? dau(ctx, pv) : null) || S;
       P = Pv.clone().lerp(S, seg(u, tre, tre + 0.45 / hs.toc)); M = Pv.clone().lerp(S, seg(u, tre - 0.14, tre + 0.04));
+    } else if (dangDi(d, T)) { // ĐANG ĐI/ CHẠY (im lặng): nhìn đường phía trước về đích, 0,8 s cuối chuyển sang người/ điểm gần đích; thỉnh thoảng liếc sang bên
+      const a = dangDi(d, T), dich = V(a.den[0], me.y, a.den[1]), huongDi = dich.clone().sub(V(a.tu[0], me.y, a.tu[1])); if (huongDi.lengthSq() < 1e-4) huongDi.copy(truoc); huongDi.normalize();
+      const xa = me.clone().addScaledVector(huongDi, 6).add(V(0, -0.35, 0)); const conLai = (a.t1 ?? 3) - T; let toi = null;
+      if (conLai < 0.9) { const gd = ds.map(k => [k, ctx.nv[k].root.position.distanceTo(dich)]).sort((x, y) => x[1] - y[1])[0]; toi = gd && gd[1] < 3 ? dau(ctx, gd[0]) : dich.clone().addScaledVector(huongDi, 2); }
+      const per = 2.6 + hash(id.length, 85), n = Math.floor(T / per), x = T - n * per; const liec = hash(n + id.length, 87) < 0.3 * hs.liec ? xung(x - 0.4, 0.9) : 0;
+      const ben = me.clone().addScaledVector(huongDi, 3).add(V(huongDi.z * 2.5 * (hash(n, 88) < 0.5 ? 1 : -1), -0.3, -huongDi.x * 2.5 * (hash(n, 88) < 0.5 ? 1 : -1)));
+      P = xa.clone().lerp(ben, liec * 0.6); if (toi) P.lerp(toi, seg(conLai, 0.9, 0.3)); M = xa.clone().lerp(ben, liec); if (toi) M.lerp(toi, seg(conLai, 1.0, 0.5));
     } else { // im lặng: nhìn người vừa nói/ người gần, thỉnh thoảng đưa mắt đi chỗ khác (không nhìn vô định)
       const ban = ds.length ? (lastNoi(ctx, T, id) || gan(ctx, nv, ds)) : null; const per = 5 + 2 * hash(id.length, 8), n = Math.floor((T + 3 * hash(id.length, 9)) / per), x = (T + 3 * hash(id.length, 9)) % per;
       const di = hash(n * 3 + id.length, 6) < 0.35 * hs.liec; const k = di ? seg(x, 0.3, 0.7) * (1 - seg(x, 1.9, 2.3)) : 0;
@@ -170,6 +177,7 @@ function suKien(ctx) { if (ctx._sk) return ctx._sk; const o = [];
     o.push([h.tu, { vi, nv: vi ? null : nvId, ai: h.nv || h.a || null }, SK_LON.has(h.loai)]); }
   return (ctx._sk = o.sort((a, b) => a[0] - b[0]).filter((x, i, A) => !i || x[0] - A[i - 1][0] > 0.8)); }
 function doCam(o) { if (!o?.camTay) return null; for (const c of Object.values(o.camTay)) if (c.obj?.visible) { c.obj.updateMatrixWorld(true); return c.obj.getWorldPosition(V()); } return null; }
+function dangDi(d, T) { let c = null; for (const x of d.hd || []) if ((x.t0 ?? 0) <= T) c = x; return c && c.hd === 'di' && c.tu && c.den && T < (c.t1 ?? 3) ? c : null; }
 function gan(ctx, nv, ds) { const me = nv.root.position; let b = null, bd = 1e9; for (const k of ds) { const dd = ctx.nv[k].root.position.distanceTo(me); if (dd < bd) { bd = dd; b = k; } } return b; }
 function lastNoi(ctx, T, tru) { let b = null; for (const l of ctx.thoai || []) if (l.nv && l.nv !== tru && ctx.nv[l.nv] && l.at + (l.dur || 0) <= T && l.at + (l.dur || 0) > T - 6 && (!b || l.at > b.at)) b = l; return b?.nv || null; }
 
