@@ -220,7 +220,8 @@ def main(tap, ra=None):
     def ep(Lx, Rx, d_, tr_db, ng_db):  # hệ số để lớp ≤ thoại + tr_db (lúc có lời) và ≤ thoại + ng_db (ngoài lời)
         a = r_((Lx + Rx) / 2 * d_, sp); b = r_((Lx + Rx) / 2, khong)
         return min(1.0, vt * 10 ** (tr_db / 20) / a, vt * 10 ** (ng_db / 20) / b)
-    kn = ep(NL, NR, dn, -18, -14); km = ep(ML, MR, dm, -12, -6); kx = ep(XLb, XR, dx, -12, +2); kw = min(1.0, vt * 10 ** (-20 / 20) / r_((WL + WR) / 2, sp))
+    if sp.any(): kn = ep(NL, NR, dn, -18, -14); km = ep(ML, MR, dm, -12, -6); kx = ep(XLb, XR, dx, -12, +2); kw = min(1.0, vt * 10 ** (-20 / 20) / r_((WL + WR) / 2, sp))
+    else: kn = km = kx = kw = 1.0  # đoạn KHÔNG có thoại (mẫu cảnh đánh…): giữ nguyên mức, không ép theo thoại (trước đây ra hệ số 0 → câm)
     NL, NR, ML, MR, XLb, XR, WL, WR = NL * kn, NR * kn, ML * km, MR * km, XLb * kx, XR * kx, WL * kw, WR * kw
     KIEM = {'thoai_db': 20 * np.log10(vt), 'nen_duoi_thoai': 20 * np.log10(vt / r_((NL + NR) / 2 * dn, sp)), 'nhac_duoi_thoai': 20 * np.log10(vt / r_((ML + MR) / 2 * dm, sp)),
             'tieng_dong_duoi_thoai': min(60.0, 20 * np.log10(vt / r_((XLb + XR) / 2 * dx, sp))), 'vang_duoi_thoai': 20 * np.log10(vt / r_((WL + WR) / 2, sp)), 'he_so': [kn, km, kx, kw]}
@@ -240,11 +241,12 @@ def main(tap, ra=None):
     except Exception: af = LN
     giua_ = os.path.join(od, 'am_giua.wav'); subprocess.run([FF, '-v', 'error', '-i', tho, '-af', af, '-ar', '48000', '-ac', '2', '-y', giua_], check=True)  # hai bước: tránh lỗi 'reinitializing filters' (như am_tap.py)
     subprocess.run([FF, '-v', 'error', '-i', giua_, '-af', 'aresample=192000,aformat=sample_fmts=dbl:channel_layouts=stereo,alimiter=limit=0.84:attack=5:release=50:level=false', '-ar', '48000', '-ac', '2', '-y', ra], check=True); os.remove(tho); os.remove(giua_)
+    if not sp.any(): KIEM = {'khong_thoai': 1.0, 'he_so': KIEM['he_so']}  # không có tỉ lệ dưới thoại để kiểm
     json.dump({k: (round(v, 2) if isinstance(v, float) else [round(float(q), 3) for q in v]) for k, v in KIEM.items()}, open(os.path.join(od, 'am-kiem.json'), 'w'), ensure_ascii=False)
     try:  # 03/01: nguồn âm cho thẻ ghi công + tóm tắt âm thanh cho phiên review (kiem/tap-NN-am.txt)
         json.dump({'nhac_tu_soan': bool(SO.co_san() and not os.environ.get('NHAC_CU')), 'tieng_that': bool(KH.ds('keng-va') or KH.ds('buoc-da'))}, open(os.path.join(od, 'am-nguon.json'), 'w'))
         kd = os.path.join(HERE, 'kiem'); os.makedirs(kd, exist_ok=True)
-        tt = [f'ÂM {tap}: không có thoại' if 'khong_thoai' in KIEM else f'ÂM {tap}: {round(tong, 1)} s · thoại {KIEM["thoai_db"]:.1f} dB · nền −{KIEM["nen_duoi_thoai"]:.1f} · nhạc −{KIEM["nhac_duoi_thoai"]:.1f} · tiếng động −{KIEM["tieng_dong_duoi_thoai"]:.1f} dB dưới thoại',
+        tt = [f'ÂM {tap}: không có thoại' if 'khong_thoai' in KIEM else f'ÂM {tap}: không có thoại' if 'khong_thoai' in KIEM else f'ÂM {tap}: {round(tong, 1)} s · thoại {KIEM["thoai_db"]:.1f} dB · nền −{KIEM["nen_duoi_thoai"]:.1f} · nhạc −{KIEM["nhac_duoi_thoai"]:.1f} · tiếng động −{KIEM["tieng_dong_duoi_thoai"]:.1f} dB dưới thoại',
               'NHẠC: ' + ' · '.join(f'{int(a_ // 60)}:{int(a_ % 60):02d} {k}' for a_, _, k, _ in cues)]
         open(os.path.join(kd, tap + '-am.txt'), 'w', encoding='utf8').write(chr(10).join(tt) + chr(10))
     except Exception as e: print('tóm tắt âm bỏ qua:', e)
