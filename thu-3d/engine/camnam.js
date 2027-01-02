@@ -22,8 +22,8 @@ export const GRIP = {
   'hoa-vang': { kieu: 'nam', y: 'cai', z: 'long', diem: [0, 0.04, 0] },
   quat: { kieu: 'nam', y: 'cai', z: 'long', diem: [0, 0, 0] },
   'ho-lo': { kieu: 'nam', y: 'cai', z: 'long', diem: [0, 0.15, 0] }, 'ho-lo-kho': { kieu: 'nam', y: 'cai', z: 'long', diem: [0, 0.15, 0] }, 'ho-lo-tia': { kieu: 'nam', y: 'cai', z: 'long', diem: [0, 0.15, 0] },
-  sach: { kieu: 'sach', y: '-long', z: 'ngon', diem: [0, -0.0125, 0] },
-  'hai-sach': { kieu: 'sach', y: '-long', z: 'ngon', diem: [0, -0.0125, 0], hai: [0, -0.0125, 0.09] },
+  sach: { kieu: 'sach', y: '-long', z: 'ngon', diem: [0, -0.0125, 0], thang: true },
+  'hai-sach': { kieu: 'sach', y: '-long', z: 'ngon', diem: [0, -0.0125, 0], hai: [0, -0.0125, 0.09], thang: true },
   'hop-ngoc': { kieu: 'do', y: '-long', z: 'ngon', diem: [0, -0.045, 0], hai: [0.1, -0.045, 0] , thang: true },
   qua: { kieu: 'do', y: '-long', z: 'ngon', diem: [0, -0.09, 0], hai: [0.12, -0.09, 0] , thang: true },
   'ao-xam': { kieu: 'do', y: '-long', z: 'ngon', diem: [0, -0.04, 0] , thang: true },
@@ -103,6 +103,7 @@ export function capNhatCam(nv) {
     if (!c.g.thang) continue;
     c.obj.parent.updateMatrixWorld(true); c.obj.parent.getWorldQuaternion(_qP);
     const up = c.long.clone().applyQuaternion(_qP); // pháp tuyến lòng bàn tay trong thế giới
+    if (c.kieu === 'sach' && up.y < 0.2) { c.obj.quaternion.copy(c.q0); c.obj.position.copy(c.P).sub(c.diem.clone().applyQuaternion(c.q0)); continue; } // sách: tay buông/ úp → kẹp dọc theo bàn tay như cặp sách
     _qY.setFromAxisAngle(_Y, nv.root.rotation.y + (c.g.yaw || 0)); const loc = _qP.clone().invert().multiply(_qY);
     const diem = (c.kieu === 'do' && up.y < -0.2) ? c.vanh : c.diem; // lòng tay úp: cầm miệng/ vành, đồ treo dưới tay; lòng tay ngửa: đáy đặt lên lòng tay
     c.obj.quaternion.copy(loc); c.obj.position.copy(c.P).sub(diem.clone().applyQuaternion(loc)); c.obj.updateMatrixWorld(true); }
