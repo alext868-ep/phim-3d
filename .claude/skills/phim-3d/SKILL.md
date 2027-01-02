@@ -71,6 +71,9 @@ Chuẩn so sánh: **khán giả YouTube xem donghua tiên hiệp 3D**. Điểm 3
 | 13 | Phụ đề & chữ | > 2 dòng, che mặt, lỗi chữ | ≤ 2 dòng, dễ đọc | chú thích tên/ chiêu/ địa danh gọn đẹp, không đè mặt, khớp giọng | chữ thiết kế theo phong cách phim |
 | 14 | Lỗi kỹ thuật | khung trống/ đen, lơ lửng, nhấp nháy, máy trong vật, lẫn shot cũ–mới | lỗi lẻ tẻ | không lỗi nào khán giả nhận ra cả tập | — |
 | 15 | **Đồ đeo** (kiếm hông, túi trữ vật, hồ lô, ngọc bội, hộp/ kiếm lưng, vòng tay, túi gấm…) | thiếu đồ truyện có, che khung, xuyên thân, sai chỗ | có đúng đồ, đúng chỗ khi đứng | đúng vị trí theo giải phẫu + trang phục, lắc theo người, không xuyên khi đi/ chạy/ ngồi, rút/ cất chuyển tay mượt | đồ đeo kể chuyện (lộ ra đúng lúc, phát sáng khi dùng) |
+| 16 | **Chất lượng hình tổng thể** (so bản Tiên Nghịch gốc Tencent) | toon phẳng 2 cấp, khối low-poly màu trơn, không vân, không bóng mềm | da/ tóc có bóng mềm, vài vật liệu có vân, ánh sáng có hướng | đổ bóng bán tả thực (da tán xạ, tóc ánh sợi), vật liệu có vân + normal (đá, gỗ, vải, ngói), bóng mềm + AO, khí quyển — người xem không thấy "đồ hoạ game rẻ" | ngang bản gốc |
+
+**Mặt 16 (thêm 02/01/2027 18:30)**: chủ dự án chấm nháp T49 **1/10 so với bản gốc Tencent** — khoảng lệch nằm ở chất lượng hình tổng thể, trước đây bị rải vào mặt 2/6/7 nên điểm 15 mặt (~3.2) cao hơn cảm nhận. Mặt 16 chấm chặt theo bản gốc; kế hoạch nâng: `xuat/BUOC-NHAY-LON.md`.
 
 **Luật render (thang v2):** không render bản nét nếu có mặt < 3; tập mới phải ≥ 3 mọi mặt và có ít nhất một nửa số mặt ≥ 4. Thang cũ 13 tiêu chí (trước 02/01 chiều) bỏ; điểm cũ không so trực tiếp với thang v2.
 
