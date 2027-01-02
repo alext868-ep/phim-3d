@@ -55,6 +55,10 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 22 (phim-my-thuat 02/01/2027) — sau khi xem bản nét tập 21
+- Cảnh ban ngày khu nhà bạc, đục sữa → `ban-ngay` tăng tương phản/ tách nền (mặt vẫn giới hạn sáng). Bộ chỉnh tay cũ dán trong ~100 shot tự nhường preset. Thử tập 21 s10.
+- Mac: nháp tập đang mở dùng luôn; soát lại mặt có cháy không ở cảnh trưa (báo số shot nếu có).
+
 ## Engine lượt 21 (phim-my-thuat 02/01/2027) — sau khi xem bản nét tập 20
 - Quần chúng đứng đơ nhiều hướng → tự quay về sự việc (dáng vây xem). Thử tập 20 s28. Mac: tập đang mở dùng luôn.
 
