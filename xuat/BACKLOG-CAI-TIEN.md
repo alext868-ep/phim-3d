@@ -22,7 +22,7 @@ Chỉ review tập mới nhất vừa render; kết quả ở `xuat/KINH-NGHIEM-
 | K14 | Cảnh tu luyện dài một người: xen cận tay/ hạt/ đan điền, toàn hang, đổi giờ; không quá 3 cận mặt liền cùng cỡ (T54 3:00–5:10) | phim-3d + phim-dung-phim | ≥ 4 cỡ cảnh trong đoạn 2 phút | MỚI (T54) |
 | K15 | Hàn khí/ băng: trần phơi sáng mặt, da nhạt lam không trắng xám (T54 2:20–2:40) | phim-my-thuat | cận hàn khí đọc được mắt/ môi | MỚI (T54) · engine sửa 2993c52 (≤ 0.94) sau T55 · T55 lượt 2: **ĐẠT trên video** (băng ngả lam, không cháy trắng) |
 | K16 | Giọng mới vào tập thật + ghi công đúng (T54 cuối vẫn ghi "Microsoft Edge TTS") | phim-am-thanh + Mac | ghi công khớp bộ đọc | MỚI (T54) · T55 không thấy khung ghi công cuối — kiểm |
-| K17 | Quần chúng cùng phái khác mặt/ tóc/ chiều cao (T55 nữ đệ tử áo hồng như nhân bản 0:40, 2:50) | phim-my-thuat + Mac | không 2 mặt giống hệt đứng cạnh | MỚI (T55) |
+| K17 | Quần chúng cùng phái khác mặt/ tóc/ chiều cao (T55 nữ đệ tử áo hồng như nhân bản 0:40, 2:50) | phim-my-thuat + Mac | không 2 mặt giống hệt đứng cạnh | MỚI (T55) · **XONG engine** (3865800: 6 mặt đệ tử mới cho ba phái, tự rải trong đám đông) — chờ nháp T56 |
 | K18 | Bùng sáng/ hoá băng: đỉnh ≤ 0.5 s, không phủ trắng khung > 1 s (T55 2:10–2:40) | phim-canh-danh + phim-my-thuat | khung trắng toàn phần ≤ 1 s | MỚI (T55) · T55 lượt 2: **ĐẠT** (chỉ 1 khung > 200/255 cả tập) |
 
 Luật: mỗi phiên đầu lượt đọc tệp này, nhận mục của mình bằng cách ghi **ĐANG LÀM (tên phiên, ngày)** rồi **XONG (ngày, commit)**. Ưu tiên sửa TẦNG CHUNG (engine/ mẫu/ công thức), không vá lẻ shot.
@@ -132,3 +132,4 @@ Chủ dự án: "nâng tiêu chuẩn để mọi người vào xem và theo dõi
 - 22:35 (cuốn chiếu): T54 nháp 3.13 → `KINH-NGHIEM-TAP-54.md`; K6 tái phát, K7 tiến bộ; thêm K14–K16. Mốc Releases **15:10:18Z**.
 - 22:50 (cuốn chiếu): T55 nháp 3.13 → `KINH-NGHIEM-TAP-55.md`; K6 đạt; thêm K17–K18. Mốc Releases **15:29:08Z** (mẫu cùng đợt không chấm).
 - 23:00: T55 nháp lượt 2 — K15, K18 đạt; K16 (ghi công cuối) vẫn mở. Mốc Releases **15:43:21Z**.
+- 23:15 (chỉ mẫu mới, không tập mới): K17 xong engine; thế thủ hạ tay, âm 256k hết chạm 0 dB (82d6ce7). Mốc Releases **16:02:17Z**.
