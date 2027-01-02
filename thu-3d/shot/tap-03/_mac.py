@@ -44,3 +44,14 @@ def mac(S):
     s['s23']['nv']['vl']['hd'][1].update(vi=[40.0, 0.45], cao=16.08)
     s['s23']['may'].append(dict(t=1.75, vi=[38.3, 17.45, 1.3], nhin=[40.0, 16.3, -0.2], fov=42))
     s['s15']['may'] = [dict(t=0, vi={'nv': 'mv', 'bo': 'dau', 'goc': 48, 'xa': 0.95, 'cao': -0.22}, nhin={'nv': 'mv', 'bo': 'dau'}, fov=32)]  # trước chỉ thấy gáy người trung niên
+    # --- v3 (soát nháp 02/01) --- bò kiệt sức nhưng phải thấy MẶT: ngước nhìn đỉnh núi, máy thấp trước mặt
+    def C(n, goc, xa=1.15, fov=34, cao=0.03, lech=-0.1): return dict(vi=dict(nv=n, bo='dau', goc=goc, xa=xa, cao=cao), nhin=dict(nv=n, bo='dau', lech=[0, lech, 0]), fov=fov)
+    def cat(m, *L): s[m]['may'] = [dict(d, t=t) for t, d in L]; s[m]['cuu_khung'] = False; s[m]['phu_thoai'] = False
+    for m, x, y in (('s17b', 27.2, 11.1), ('s21', 39.7, 16.1), ('s22b', 39.8, 16.2)):
+        s[m]['nv']['vl']['hd'][0]['ngang'] = 1
+    cat('s17b', (0, C('vl', -66, 0.95, 34, 0.02, -0.03)))
+    cat('s21', (0, C('vl', -62, 0.95, 32, 0.0, -0.03)))
+    cat('s22b', (0, C('vl', -70, 0.85, 30, 0.02, -0.02)))
+    cat('s16', (0, dict(vi=[28.6, 12.3, 2.5], nhin=[26.65, 11.75, -0.2], fov=42)), (1.1, C('mv', 34, 1.05, 34, -0.15)), (4.6, s['s16']['may'][0]))  # người nói mất đầu
+    cat('s27c', (0, s['s27c']['may'][0]), (2.1, C('ndt', 56, 1.25)), (6.3, C('vl', -30, 1.2)))  # mặt trời cháy trắng khung
+    s['s19']['nv']['vl']['hd'][0]['ngang'] = 0.8; cat('s19', (0, C('vl', -58, 1.25, 34, 0.04, -0.06)))

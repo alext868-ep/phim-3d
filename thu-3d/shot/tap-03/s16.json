@@ -69,7 +69,41 @@
  ],
  "may": [
   {
-   "t": 0,
+   "vi": [
+    28.6,
+    12.3,
+    2.5
+   ],
+   "nhin": [
+    26.65,
+    11.75,
+    -0.2
+   ],
+   "fov": 42,
+   "t": 0
+  },
+  {
+   "vi": {
+    "nv": "mv",
+    "bo": "dau",
+    "goc": 34,
+    "xa": 1.05,
+    "cao": -0.15
+   },
+   "nhin": {
+    "nv": "mv",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 34,
+   "t": 1.1
+  },
+  {
+   "t": 4.6,
    "vi": [
     26.2,
     12.9,
@@ -91,5 +125,7 @@
    "text": "Nghị lực tuyệt hảo… đáng tiếc tư chất quá tầm thường. Vô duyên… vô duyên thôi."
   }
  ],
- "ma": "s16"
+ "ma": "s16",
+ "cuu_khung": false,
+ "phu_thoai": false
 }

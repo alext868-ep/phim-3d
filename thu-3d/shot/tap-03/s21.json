@@ -20,7 +20,8 @@
      ],
      "t0": 0,
      "t1": 1.6,
-     "met": true
+     "met": true,
+     "ngang": 1
     }
    ],
    "bieucam": [
@@ -36,13 +37,12 @@
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "vl",
     "bo": "dau",
-    "goc": -32,
+    "goc": -62,
     "xa": 0.95,
-    "cao": -0.22
+    "cao": 0.0
    },
    "nhin": {
     "nv": "vl",
@@ -53,8 +53,11 @@
      0
     ]
    },
-   "fov": 32
+   "fov": 32,
+   "t": 0
   }
  ],
- "ma": "s21"
+ "ma": "s21",
+ "cuu_khung": false,
+ "phu_thoai": false
 }

@@ -20,7 +20,8 @@
      ],
      "t0": 0,
      "t1": 5.0,
-     "met": true
+     "met": true,
+     "ngang": 1
     }
    ],
    "khong_chop": true,
@@ -32,24 +33,24 @@
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "vl",
     "bo": "dau",
-    "goc": -28,
-    "xa": 0.9,
-    "cao": -0.22
+    "goc": -70,
+    "xa": 0.85,
+    "cao": 0.02
    },
    "nhin": {
     "nv": "vl",
     "bo": "dau",
     "lech": [
      0,
-     -0.03,
+     -0.02,
      0
     ]
    },
-   "fov": 32
+   "fov": 30,
+   "t": 0
   }
  ],
  "hk": {
@@ -66,5 +67,7 @@
   ],
   "nhac": "im"
  },
- "ma": "s22b"
+ "ma": "s22b",
+ "cuu_khung": false,
+ "phu_thoai": false
 }

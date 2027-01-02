@@ -222,7 +222,7 @@ export const HD = {
     const p = HD.quy(nv, 9, { ...a, vi: [0, 0], quy: 0.01, lay: 0, giu: 99 }); p.pos = A.clone().lerp(Bp, x); p.heading = Math.abs(Bp.x - A.x) + Math.abs(Bp.z - A.z) > 0.02 ? Math.atan2(Bp.x - A.x, Bp.z - A.z) : deg(a.huong ?? 90);
     const w = Math.sin(u * (a.nhip || 1.2) * 2 * Math.PI);
     p.rootX = -0.36; p.pos.y += 0.04; p.handL = V(0.13, 0.1 + 0.06 * Math.max(0, w), 0.45 + 0.05 * w); p.handR = V(-0.13, 0.1 + 0.06 * Math.max(0, -w), 0.45 - 0.05 * w);
-    p.head = [-0.1, 0, 0]; p.spine = [0.45, 0, 0.04 * w];
+    const ng = a.ngang || 0; p.head = [-0.1 - 0.75 * ng, 0, 0]; p.spine = [0.45 - 0.2 * ng, 0, 0.04 * w]; /* ngang 0..1: ngẩng đầu để cận cảnh thấy mặt */
     if (a.met) p.expr = { sad: 0.5, blink: 0.35 }; return p;
   },
   'roi'(nv, u, a) { // rơi khỏi mép: a.tu [x,y,z], bay theo hướng a.huong_roi (độ), xoay người, tay quơ

@@ -21,7 +21,8 @@
      "t0": 0,
      "t1": 2.6,
      "met": true,
-     "nhip": 0.6
+     "nhip": 0.6,
+     "ngang": 0.8
     }
    ],
    "bieucam_co": {
@@ -32,24 +33,24 @@
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "vl",
     "bo": "dau",
-    "goc": -35,
-    "xa": 1.5,
-    "cao": 0.12
+    "goc": -58,
+    "xa": 1.25,
+    "cao": 0.04
    },
    "nhin": {
     "nv": "vl",
     "bo": "dau",
     "lech": [
      0,
-     -0.08,
+     -0.06,
      0
     ]
    },
-   "fov": 32
+   "fov": 34,
+   "t": 0
   }
  ],
  "thoai": [
@@ -61,5 +62,7 @@
    "text": "…leo… lên…"
   }
  ],
- "ma": "s19"
+ "ma": "s19",
+ "cuu_khung": false,
+ "phu_thoai": false
 }

@@ -20,7 +20,8 @@
      ],
      "t0": 0,
      "t1": 6.0,
-     "met": true
+     "met": true,
+     "ngang": 1
     }
    ],
    "bieucam_co": {
@@ -45,19 +46,24 @@
  ],
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "vl",
     "bo": "dau",
-    "goc": -50,
-    "xa": 1.0,
-    "cao": 0.1
+    "goc": -66,
+    "xa": 0.95,
+    "cao": 0.02
    },
    "nhin": {
     "nv": "vl",
-    "bo": "dau"
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.03,
+     0
+    ]
    },
-   "fov": 32
+   "fov": 34,
+   "t": 0
   }
  ],
  "thoai": [
@@ -85,5 +91,7 @@
    ]
   ]
  },
- "ma": "s17b"
+ "ma": "s17b",
+ "cuu_khung": false,
+ "phu_thoai": false
 }

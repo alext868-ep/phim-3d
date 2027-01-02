@@ -70,6 +70,46 @@
     2.9
    ],
    "fov": 40
+  },
+  {
+   "vi": {
+    "nv": "ndt",
+    "bo": "dau",
+    "goc": 56,
+    "xa": 1.25,
+    "cao": 0.03
+   },
+   "nhin": {
+    "nv": "ndt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 34,
+   "t": 2.1
+  },
+  {
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.2,
+    "cao": 0.03
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 34,
+   "t": 6.3
   }
  ],
  "thoai": [
@@ -85,5 +125,7 @@
    "text": "Ba ngày nữa tới Kiếm Linh Các. Trong đó có kiếm linh — kiếm linh chịu ai, người đó ở lại. Không chịu… thì về."
   }
  ],
- "ma": "s27c"
+ "ma": "s27c",
+ "cuu_khung": false,
+ "phu_thoai": false
 }
