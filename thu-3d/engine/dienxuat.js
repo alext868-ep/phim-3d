@@ -228,6 +228,12 @@ export function thanDX(nv, d, t, ctx, p, ex, o) {
     if (A.hoi) { const k = seg(u, A.dur - 0.7, A.dur - 0.2) * (1 - seg(u, A.dur + 0.5, A.dur + 1.2)); p.head[2] += 0.07 * k; p.head[0] -= 0.03 * k; addM({ surprised: 0.2 }, k); }
     const sd = hash((nv.ma || '').length, 13) * 6, sg = Math.min(1, hs.nang + 0.25) * noiK;
     p.head[0] += (0.03 * Math.sin(t * 4.3 * hs.toc + sd) + 0.02 * Math.sin(t * 1.7)) * sg; p.spine[1] = (p.spine[1] || 0) + 0.04 * Math.sin(t * 0.9 + sd) * sg; p.head[2] += 0.03 * Math.sin(t * 0.7 + sd) * sg;
+    // DIỄN BẰNG CẢ THÂN: giận/ quát → nửa bước tới người nghe; sợ/ ngạc nhiên → lùi nửa bước; buồn/ nghẹn → chùng người (hông hạ, gối khuỵu nhẹ)
+    if (dung && tuDo && p.pos && !L0.nghi && d.buoc_cam !== false) { const bc = { gian: 0.1, het: 0.16, so: -0.1, ngac: -0.07 }[A.cam] || 0;
+      const ai2 = gan(ctx, nv, chinhCua(ctx, id)), gd = ai2 ? ctx.nv[ai2].root.position.distanceTo(p.pos) : 9; const du = bc > 0 ? clamp((gd - 0.9) / 0.6) : 1; // đứng gần rồi thì không bước tới nữa
+      if (bc && du > 0) { const kb = seg(u, -0.15, 0.3) * (1 - seg(u, A.dur + 0.8, A.dur + 1.6)) * Math.min(1, hs.nang + 0.3) * du; const hh = p.heading; p.pos = p.pos.clone().add(V(Math.sin(hh), 0, Math.cos(hh)).multiplyScalar(bc * kb * (nv.root.scale.x || 1)));
+        const st = xung(u + 0.1, 0.4) + xung(u - A.dur - 0.9, 0.4); const chan = bc > 0 ? 'footR' : 'footL'; if (p[chan]?.isVector3) p[chan] = p[chan].clone().add(V(0, 0.04 * st, 0)); }
+      if (A.cam === 'buon' || A.cam === 'nghen') { const kb = seg(u, -0.2, 0.6) * (1 - seg(u, A.dur + 0.5, A.dur + 1.5)); p.drop = (p.drop || 0) + 0.02 * kb; p.chest[0] += 0.04 * kb; } }
     // thân theo cảm xúc
     if (tuDo && (dung || ngoi)) { p.spine[0] += th[0] * w; p.head[0] += th[1] * w; }
     // lấy hơi trước câu: ngực nhô, hé môi
@@ -239,7 +245,8 @@ export function thanDX(nv, d, t, ctx, p, ex, o) {
     // nhịp nghĩ: mỗi lần đổi điểm nhìn thì nghiêng đầu khác đi, thở ra nhẹ, chớp
     if (L0.nghi && A.dur > 4) { const n = nhipNghi(A, u); const lech = (hash(A.seed + n.i, 55) - 0.5) * 0.1, truocL = (hash(A.seed + n.i - 1, 55) - 0.5) * 0.1; p.head[2] += lerp(truocL, lech, seg(n.x, 0, 0.8)) * seg(u, 0, 0.5) * (1 - seg(u, A.dur, A.dur + 0.8)); const k = xung(n.x - 0.1, 1.2) * (n.i ? 1 : 0); p.chest[0] += 0.015 * k; p.spine[0] += 0.012 * k; blinkAt(n.x - (n.d - 0.8)); }
     // cử chỉ tay theo cụm câu (không cử chỉ khi độc thoại nội tâm)
-    if (!L0.nghi && (dung || ngoi) && (rR || rL)) cuChi(p, A, u, nang, hs, rR, rL, ngoi, o.TAY);
+    if (!L0.nghi && (dung || ngoi) && (rR || rL)) { const ai3 = gan(ctx, nv, chinhCua(ctx, id)); const gan3 = ai3 && p.pos && ctx.nv[ai3].root.position.distanceTo(p.pos) < 1.15; // đứng sát: chỉ tay → nắm tay (không chọc vào mặt)
+      cuChi(p, gan3 ? { ...A, cum: A.cum.map(c => c[2] === 'chi' ? [c[0], c[1], 'nam'] : c) } : A, u, nang, hs, rR, rL, ngoi, o.TAY); }
     // TAY KHOÁ (chắp/ bão quyền/ khoanh/ hai tay trước bụng): cả cụm tay nhấn theo âm nhấn + nhấc nhẹ theo cụm câu → không đứng im suốt câu dài
     if (!L0.nghi && !rR && !rL && (dung || ngoi) && KHOA.has(curT.tay || '') && p.handR && p.handL && !p.handR.isWorld && !p.handL.isWorld) {
       let b2 = 0; for (const [tb, e] of A.nhan) b2 = Math.max(b2, nay((u - tb + 0.06) * hs.toc, 0.07, 0.25) * e);
@@ -265,6 +272,7 @@ export function thanDX(nv, d, t, ctx, p, ex, o) {
       const thu = (d.phan_ung || []).filter(([tp]) => T >= tp - 0.05 && T < tp + 3).pop(); // phản ứng viết tay
       const loai = thu ? thu[1] : chonPU(A.cam, hs, A); const R = PU[loai] || PU.gat; const k0 = thu ? T - thu[0] : u - (R.kieu === 'giat' ? tre * 0.55 : tre);
       const giu = seg(k0, 0, 0.35 / hs.toc) * (1 - seg(u, A.dur + 0.6, A.dur + 1.8)); const phan = hs.phan;
+      if (R.kieu === 'giat' && dung && tuDo && p.pos && d.buoc_cam !== false) { const kl = seg(k0, 0, 0.25) * (1 - seg(u, A.dur + 1.0, A.dur + 1.8)) * phan; const S2 = ctx.nv[L.nv]?.root.position; if (S2 && S2.distanceTo(p.pos) < 3.5) { const dx = p.pos.x - S2.x, dz = p.pos.z - S2.z, n = Math.hypot(dx, dz) || 1; p.pos = p.pos.clone().add(V(dx / n, 0, dz / n).multiplyScalar(0.09 * kl * (nv.root.scale.x || 1))); if (p.footL?.isVector3) p.footL = p.footL.clone().add(V(0, 0.04 * xung(k0, 0.35), 0)); } } // giật mình khi bị quát gần: lùi nửa bước
       if (R.kieu === 'giat') { const k = nay(k0, 0.07, 0.6); p.head[0] += R.dau[0] * k * phan; p.head[2] += R.dau[2] * k * phan; p.spine[0] -= 0.07 * k * phan; p.hipZ = (p.hipZ || 0) - 0.02 * k * phan; addM(R.mat, Math.max(k, 0.35 * giu) * phan); blinkAt(k0 - 0.35); chuKy = 0.6; }
       else if (R.kieu === 'gat') { const x = k0 * hs.toc; p.head[0] += 0.09 * phan * (xung(x, 0.45) + (hs.loai === 'nhat' ? 0.7 * xung(x - 0.5, 0.4) : 0)); addM(R.mat, giu); blinkAt(x - 0.05); }
       else if (R.kieu === 'quay') { const k = seg(u, A.dur - 0.2, A.dur + 0.4) * (1 - seg(u, A.dur + 1.8, A.dur + 2.2)); p.head[1] += 0.45 * k * (hash(id.length, 2) < 0.5 ? 1 : -1); p.neck[1] += 0.15 * k; addM(R.mat, Math.max(k, giu)); nv._dxCoY = k > 0.2; }
