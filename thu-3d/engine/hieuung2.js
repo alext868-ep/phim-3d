@@ -233,7 +233,7 @@ export function vatBay(k, o, doVat) {
   const obj = doVat(o.ten); if (o.co) obj.scale.setScalar(o.co); if (o.mau) obj.traverse(m => { if (m.isMesh && m.material && m.material.color) { m.material = m.material.clone(); m.material.color.setRGB(...o.mau); } }); k.scene.add(obj); const D = o.duong;
   k.capNhat.push(t => { let i = 0; while (i < D.length - 2 && t > D[i + 1][0]) i++; const a = D[i], b = D[i + 1] || a; const u = clamp((t - a[0]) / ((b[0] - a[0]) || 1), 0, 1);
     obj.position.set(lerp(a[1], b[1], u), lerp(a[2], b[2], u) + (o.cung ?? 0.6) * Math.sin(Math.PI * u) * (i < (o.cung_doan ?? 1) ? 1 : 0), lerp(a[3], b[3], u)); const bay = t >= D[0][0] && t <= D[D.length - 1][0];
-    if (bay) obj.rotation.set(t * (o.xoay ?? 5), t * (o.xoay ?? 5) * 0.7, 0); obj.visible = t >= (o.hien ?? -1) && t < (o.den ?? 1e9); });
+    if (bay) obj.rotation.set(t * (o.xoay ?? 5), t * (o.xoay ?? 5) * 0.7, 0); obj.visible = t >= (o.hien ?? o.tu ?? -1) && t < (o.den ?? 1e9); });
 }
 // túi trữ vật hút đồ: luồng sáng xám xoáy từ vùng o.tu_vi (tâm, bán kính o.r) vào miệng túi (o.nv tay trái, hoặc o.vao): o {nv, tay, tu_vi, r, tu, den}
 export function hutTui(k, ctx, o) {

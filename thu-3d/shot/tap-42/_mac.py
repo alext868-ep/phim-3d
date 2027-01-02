@@ -178,3 +178,25 @@ def mac(S):
     nv('s80', vl=VLc(bieucam_co=dict(happy=0.2))); cat('s80', (0, mat(25, 1.1, 31)), (4.6, canh([-2.2, 1.45, -0.9], [0.3, 1.15, 1.3], 44, [-2.0, 1.4, -0.7])), (9.2, mat(-24, 1.05, 30)))
     for c in s['s81']['chu']: c.update(tu=8.6, den=11.0)
     import os, sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); import luot_may; luot_may.luot(S)
+    # v3 (soát nháp 02/01/2027): uống sương quay từ phía tay trái (tay áo hết che mặt), cầm hạt châu thấp và sát ngực, hết khung trống / tay lơ lửng
+    def doi(ma, k, **p):
+        for h in s[ma]['nv'][k]['hd']:
+            if 'p' in h: h['p'].update(p)
+    for m, g in (('s09', 30), ('s20', 30), ('s10a', 28)):
+        for c in s[m]['may']:
+            if isinstance(c['vi'], dict) and c['vi']['goc'] < 0: c['vi']['goc'] = g
+    s['s09']['may'][2]['vi']['goc'] = -22
+    for m in ('s71', 's72', 's73', 's74', 's75', 's76', 's77', 's78', 's79', 's80'): doi(m, 'vl', handR=[-0.15, 0.98, 0.25])
+    doi('s47', 'qn', handR=[-0.24, 1.0, 0.28]); doi('s67', 'qn', handR=[-0.24, 1.02, 0.3]); s['s67']['nv']['qn']['hd'][-1]['p']['handR'] = [-0.2, 1.14, 0.46]
+    for m in ('s47', 's67'): s[m]['may'][0]['vi']['goc'] = 26; s[m]['cuu_khung'] = False; s[m]['phu_thoai'] = False
+    s['s73']['may'] = [dict(vi=[-0.75, 1.5, -0.55], nhin=[0.3, 1.36, 1.1], fov=42, den=dict(vi=[-0.6, 1.5, -0.35], nhin=[0.3, 1.36, 1.3], fov=40), t=0)]; s['s73']['phu_thoai'] = False
+    s['s74']['may'] = [dict(vi=[-0.9, 1.3, 1.35], nhin=[0.3, 1.55, -1.4], fov=44, den=dict(vi=[-0.75, 1.25, 0.9], nhin=[0.3, 1.85, -1.4], fov=44), t=0)]; s['s74']['phu_thoai'] = False
+    for m in ('s69', 's70'):
+        h = s[m]['nv']['vl']['hd'][-1]; h['p'] = dict(handR=[-0.06, 0.62, 0.36], handL=[0.16, 0.56, 0.3], fingR='palm', fingL='relax')
+    for m in ('s69', 's70'): s[m]['nv']['vl']['hd'][-1]['p'].update(elbowL=[0.25, -0.6, -0.1], elbowR=[-0.25, -0.6, -0.1])
+    for m in ('s47', 's67'):
+        for h in s[m]['nv']['qn']['hd']:
+            if 'p' in h: h['p']['elbowR'] = [-0.2, -0.7, -0.1]
+    s['s67']['hu'][0]['tu'] = 3.2
+    s['s74']['nv']['alg']['hd'] = [dict(hd='dung', vi=[0.3, -1.4], huong=0, tay='sau', cao=0), dict(hd='dung', vi=[0.3, -1.4], huong=0, tay='sau', cao=0.6, t0=0.7)]
+    s['s69']['nv']['vl']['hd'][-1]['p'].update(handR=[-0.06, 0.2, 0.5], handL=[0.18, 0.4, 0.34]); s['s70']['nv']['vl']['hd'][-1]['p'].update(handR=[-0.06, 0.34, 0.5], handL=[0.18, 0.4, 0.34])

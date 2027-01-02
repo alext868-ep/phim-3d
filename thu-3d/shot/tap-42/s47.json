@@ -72,9 +72,9 @@
      "huong": 0,
      "p": {
       "handR": [
-       -0.12,
-       1.12,
-       0.34
+       -0.24,
+       1.0,
+       0.28
       ],
       "handL": [
        0.2,
@@ -82,7 +82,12 @@
        0.1
       ],
       "fingR": "cam",
-      "fingL": "relax"
+      "fingL": "relax",
+      "elbowR": [
+       -0.2,
+       -0.7,
+       -0.1
+      ]
      },
      "t0": 0.7
     }
@@ -122,7 +127,7 @@
    "vi": {
     "nv": "qn",
     "bo": "dau",
-    "goc": -24,
+    "goc": 26,
     "xa": 1.45,
     "cao": 0
    },
@@ -143,5 +148,6 @@
   "loc": "saturate(0.95) brightness(1.14)"
  },
  "ma": "s47",
- "cuu_khung": false
+ "cuu_khung": false,
+ "phu_thoai": false
 }

@@ -65,3 +65,26 @@ s62: hz chìm 0.06m → bù
 s63: hz chìm 0.06m → bù
 s13: tay tcd che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
 s16: tay hz che mặt t=0.7 → engine hạ tay (sửa shot cho gọn)
+s29: khung trống (không thấy nhân vật nào) t=0.0
+s29: khung trống (không thấy nhân vật nào) t=0.5
+s29: khung trống (không thấy nhân vật nào) t=1.0
+s29: khung trống (không thấy nhân vật nào) t=1.5
+s29: khung trống (không thấy nhân vật nào) t=2.0
+s29: khung trống (không thấy nhân vật nào) t=2.5
+s29: khung trống (không thấy nhân vật nào) t=3.0
+s29: khung trống (không thấy nhân vật nào) t=3.5
+s30: khung trống (không thấy nhân vật nào) t=0.0
+s30: khung trống (không thấy nhân vật nào) t=0.5
+s30: khung trống (không thấy nhân vật nào) t=1.0
+s30: khung trống (không thấy nhân vật nào) t=1.5
+s30: khung trống (không thấy nhân vật nào) t=2.0
+s30: khung trống (không thấy nhân vật nào) t=2.5
+s41: hz chìm 0.06m → bù
+s43: hz chìm 0.06m → bù
+s57: hz chìm 0.06m → bù
+s58: hz chìm 0.06m → bù
+s59: hz chìm 0.06m → bù
+s60: hz chìm 0.06m → bù
+s61: hz chìm 0.06m → bù
+s63: hz chìm 0.06m → bù
+s62: hz chìm 0.06m → bù

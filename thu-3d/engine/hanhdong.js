@@ -289,7 +289,8 @@ export const HD = {
   },
   'ngoi-xom'(nv, u, a) { // ngồi xổm (vd Tôn trưởng lão rình trên cành): a.vi [x,z], a.cao = chỗ đặt chân
     const p = coBan(a); p.drop = 0.42; p.footL = V(0.14, F, 0.08); p.footR = V(-0.14, F, 0.02); p.kneeL = V(0.3, 0, 1); p.kneeR = V(-0.3, 0, 1); p.hipPitch = 0.5; p.spine = [0.45, 0, 0]; p.head = [-0.35, 0, 0];
-    p.handL = V(0.2, 0.55, 0.32); p.handR = V(-0.2, 0.55, 0.32); p.elbowL = V(0.6, 0, 0); p.elbowR = V(-0.6, 0, 0); p.fingL = p.fingR = 'relax'; return p;
+    p.handL = V(0.2, 0.55, 0.32); p.handR = V(-0.2, 0.55, 0.32); p.elbowL = V(0.6, 0, 0); p.elbowR = V(-0.6, 0, 0); p.fingL = p.fingR = 'relax';
+    for (const [key, v] of Object.entries(a.p || {})) p[key] = (Array.isArray(v) && /^(hand|foot|elbow|knee)/.test(key)) ? V(...v) : v; /* a.p: đè tay/đầu khi ngồi xổm */ return p;
   },
   'mu-nuoc'(nv, u, a) { // quỳ bên suối múc nước bằng thùng/ vốc nước: a.vi, a.huong; tay chìa ra trước, lên xuống theo nhịp
     const p = HD.quy(nv, 9, { ...a, quy: 0.01 }); const w = 0.5 - 0.5 * Math.cos(u * 2 * Math.PI / (a.chuky || 2.2));
