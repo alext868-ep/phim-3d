@@ -35,9 +35,9 @@ export function hoaBang(k, ctx, S) {
       for (const g of G) { const x = g.x; // vật liệu: pha về băng lam trong (giữ chút sắc gốc), bóng lạnh, viền sáng
         if (g.c && x.color) x.color.setRGB(g.c.r + (M[0] - g.c.r) * kk, g.c.g + (M[1] - g.c.g) * kk, g.c.b + (M[2] - g.c.b) * kk); // màu MToon NHÂN với texture → áo đen vẫn đen: phần nâng do emissive dưới
         if (g.s && x.shadeColorFactor) x.shadeColorFactor.setRGB(g.s.r + (M[0] * 0.7 - g.s.r) * kk, g.s.g + (M[1] * 0.78 - g.s.g) * kk, g.s.b + (M[2] * 0.92 - g.s.b) * kk);
-        if (g.e && x.emissive) x.emissive.setRGB(g.e.r + (M[0] * 0.34 - g.e.r) * kk, g.e.g + (M[1] * 0.4 - g.e.g) * kk, g.e.b + (M[2] * 0.5 - g.e.b) * kk); // phát sáng lam phẳng: nâng vùng tối (áo đen, tóc đen) thành băng
+        if (g.e && x.emissive) x.emissive.setRGB(g.e.r + (M[0] * 0.24 - g.e.r) * kk, g.e.g + (M[1] * 0.3 - g.e.g) * kk, g.e.b + (M[2] * 0.38 - g.e.b) * kk); // phát sáng lam phẳng: nâng vùng tối (áo đen, tóc đen) thành băng
         if (g.r && x.parametricRimColorFactor) { x.parametricRimColorFactor.setRGB(g.r.r + (0.75 - g.r.r) * kk, g.r.g + (0.9 - g.r.g) * kk, g.r.b + (1 - g.r.b) * kk); if (g.rf != null) x.parametricRimFresnelPowerFactor = g.rf + (2.2 - g.rf) * kk; if (g.rl != null) x.rimLightingMixFactor = g.rl + (1 - g.rl) * kk; } }
-      const VB = voBang(nv, M); VB.mat.opacity = 0.5 * kk; VB.mat.color.setRGB(M[0] * 0.85, M[1] * 0.95, M[2]);
+      const VB = voBang(nv, M); VB.mat.opacity = 0.38 * kk; VB.mat.color.setRGB(M[0] * 0.85, M[1] * 0.95, M[2]);
       if (t < Math.max(0, d.bang)) continue;
       const vo = d.bang_vo != null && t >= d.bang_vo;
       if (!vo) { nv.vrm.scene.visible = true;
@@ -57,12 +57,20 @@ export function hoaBang(k, ctx, S) {
 }
 
 // ---------- SÓNG BĂNG (song-bang): vòng sóng lam thẫm lan trên mặt đất, ai trong bán kính hoá băng đúng lúc sóng chạm tới ----------
-// hu: {"loai": "song-bang", "tam": [x,y,z], "tu": t, "toc": 14 (m/s, thời gian cảnh), "r": 40 (bán kính tối đa), "mau": [r,g,b], "mua": [t0, t1] (mưa tinh thể rơi — "gió hoá tinh thể"), "khong_bang": ["vl"] (ai không bị đóng băng)}
+// hu: {"loai": "song-bang", "tam": [x,y,z], "tu": t, "toc": 14 (m/s, thời gian cảnh), "r": 40 (bán kính tối đa), "mau": [r,g,b], "mua": [t0, t1] (mưa tinh thể rơi — "gió hoá tinh thể"), "khong_bang": ["vl"] (ai không bị đóng băng), "dang": false (không tự đổi dáng hoảng)}
 // Người (nhân vật chính + người xem có trong shot) chưa có `bang` → tự gán bang = tu + khoảng cách/ toc. Tượng băng ở shot sau: ghi "bang": -1 (hoặc khong_chop + mau lam như cũ).
 export function ganSongBang(S) {
   for (const h of S.hu || []) { if (h.loai !== 'song-bang') continue; const C = h.tam || h.vi || [0, 0, 0], toc = h.toc ?? 14, R = h.r ?? 40, tru = new Set(h.khong_bang || []);
     for (const [id, d] of Object.entries(S.nv || {})) { if (d.bang != null || tru.has(id) || d.nen) continue; const v = ((d.hd || [])[0] || {}).vi; if (!v) continue;
-      const dist = Math.hypot(v[0] - C[0], (v.length > 2 ? v[2] : v[1]) - C[2]); if (dist <= R) d.bang = +((h.tu ?? 0) + dist / toc).toFixed(3); } }
+      const dist = Math.hypot(v[0] - C[0], (v.length > 2 ? v[2] : v[1]) - C[2]); if (dist > R) continue; d.bang = +((h.tu ?? 0) + dist / toc).toFixed(3);
+      // mỗi người một dáng hoảng trước khi đóng băng (kịch bản T55: "đang lùi, quay lưng chạy, giơ tay che mặt") — chỉ người đang đứng thường, không có tư thế riêng; sóng tới trong 0,2 s đầu thì chưa kịp phản ứng
+      const h0 = (d.hd || [])[0]; if (h.dang !== false && d.bang - (h.tu ?? 0) > 0.2 && d.hd?.length === 1 && h0.hd === 'dung' && !h0.p) { const z = v.length > 2 ? v[2] : v[1], k = Math.floor(hashId(id) * 3), t0 = Math.max(0, d.bang - 0.45);
+        const veNo = Math.atan2(C[0] - v[0], C[2] - z) * 180 / Math.PI; const D = [
+          { huong: veNo, p: { handR: [-0.06, 1.42, 0.24], handL: [0.1, 1.34, 0.2], fingR: 'chuong', fingL: 'chuong', spine: [-0.18, 0.1, 0], head: [-0.2, 0.3, 0] } },            // giơ tay che mặt
+          { huong: veNo, p: { handR: [-0.22, 1.12, 0.32], handL: [0.22, 1.08, 0.3], fingR: 'chuong', fingL: 'chuong', spine: [-0.3, 0, 0.05], drop: 0.12, footR: [-0.12, 0.1, -0.28] } }, // lùi thủ
+          { huong: veNo + 160, p: { handR: [-0.25, 1.0, -0.2], handL: [0.24, 1.05, 0.25], spine: [0.35, 0, 0], head: [0.1, -0.6, 0], footL: [0.1, 0.12, 0.32], footR: [-0.1, 0.06, -0.3] } }][k]; // quay lưng bỏ chạy, ngoái lại
+        d.hd = [h0, { hd: 'tu-the', t0, vi: h0.vi, cao: h0.cao, huong: D.huong, p: D.p, tron: 0.35 }]; } } }
+function hashId(s) { let x = 7; for (const c of String(s)) x = (x * 131 + c.charCodeAt(0) * 7919) % 100003; const y = Math.sin(x * 12.9898) * 43758.5453; return y - Math.floor(y); }
 }
 export function songBang(k, S) {
   for (const h of S.hu || []) { if (h.loai !== 'song-bang') continue; const C = V(...(h.tam || h.vi || [0, 0, 0])), toc = h.toc ?? 14, R = h.r ?? 40, M = h.mau || [0.35, 0.55, 1.0];
