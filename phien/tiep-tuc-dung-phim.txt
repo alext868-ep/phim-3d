@@ -1,0 +1,3 @@
+Đọc và làm theo .claude/skills/phim-3d/SKILL.md (luật 0 KHÔNG render). TIẾP TỤC việc đạo diễn dựng phim (phiên phim-dung-phim) theo phien/dung-phim-2027-01-02.txt, làm liên tục, không hỏi.
+- ĐẦU LƯỢT: git pull; đọc xuat/BACKLOG-CAI-TIEN.md + review mới nhất mục nhịp dựng; nâng công thức dựng ở tầng chung; ghi RENDER LẠI vào TIEN-DO.
+Báo cáo ngắn khi hết lượt.
