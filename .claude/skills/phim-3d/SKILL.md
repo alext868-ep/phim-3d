@@ -35,6 +35,8 @@ So với phim gốc Tencent Tiên Nghịch = 10, đích của mình là 6–7/10
 ## QUY TRÌNH CUỐN CHIẾU (thay luật render lại)
 Tập cũ xong là gác, KHÔNG render lại. Tập N xong → rút kinh nghiệm (xuat/KINH-NGHIEM-TAP-NN.md) → áp mọi cải tiến vào engine/ công thức → tập N+1 → lặp lại. Mọi chỗ khác trong tài liệu nói 'render lại toàn bộ/ tập cũ' coi như BỎ.
 
+**TƯƠNG THÍCH NGƯỢC (để sau này render lại hàng loạt chỉ tốn thời gian máy):** mọi nâng cấp engine phải tự áp được cho shot cũ (thư viện/ mặc định chung, tự suy từ giong.json + cảm xúc), KHÔNG phá định dạng shot cũ. Khi đổi định dạng phải kèm script nâng cấp tự động shot cũ. Tới mốc (vd Tập 100) chủ dự án quyết thì render lại Tập 1→N bằng engine mới nhất.
+
 ## ƯU TIÊN TẬP MỚI
 Render/ viết shot: tập mới trước; tập cũ chỉ xen kẽ (≤ 1 cũ / 2 mới) và khi engine đổi lớn.
 
