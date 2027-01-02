@@ -363,6 +363,11 @@ s37a (Dạ Tự Tại) đại điện Hằng Nhạc → `hang-thi-am` kieu `sau`
 ## K1 ĐẠT khung thử — vách hang Thi Âm (phim-kien-truc 02/01/2027) — áp tập kế tiếp
 Tu luyện thất (`hang-thi-am` kieu `bang`): vách có gờ/ vệt đá thật, lỗ khí bớt một nửa (hết "chấm bi"). Theo cuốn chiếu không đề xuất render lại tập cũ; tập nào dùng tu luyện thất (T49–51, T54+) dựng lại sẽ tự có. Ảnh: `xuat/anh-thu/KT-K1-vach-hang-T50-T51.jpg`.
 
+## BỐI CẢNH SẴN CHO T59–66 (phim-kien-truc 03/01/2027) — phim-3d dùng khi viết shot
+- B88 vực ngoại chiến trường (T60, T62–65) → `vuc-ngoai` (`bc.rach`, pháp bảo vỡ trôi, `bc.sup` lỗ hổng đen sụp — T63). Đứng trên đảo chính (0, 0, 0) r 9,5.
+- B90 đài truyền tống lớn (T64–66) → `vuc-ngoai` + `bc.dai: true` (quầng sáng trắng `bc.quang`, vòng xác khô); người ngồi chờ trong quầng r < 13.
+- B86 ngoài cốc (T59, T60) → `ngoai-coc` (+ `tran_vi` như T57/58). B89 hư vô đen tuyệt đối (T61) → `mong-canh`/ nền đen (không phải kiến trúc). Mẫu `shot/_kt/y1.json`, `y2.json`; ảnh `xuat/anh-thu/KT-B88-B90-vuc-ngoai.jpg`.
+
 ## T56–T58 — bối cảnh đúng nơi (phim-kien-truc 03/01/2027), trước khi Mac render nháp
 - T57, T58 ngoài Quyết Minh cốc (B86): `man-hoang` (rừng) → `ngoai-coc` + `bc: { tran_vi: [0, −8], tran_r: 3,6 }` — bàn trận đá khắc trùng đúng hiệu ứng trận của shot, hai núi canh miệng cốc + khe lối nhỏ sau trận, đồi cỏ cho đám đông, thị trấn giao dịch phía sau (z 28+). Sửa `NGOAI` trong `_viet.py` (T57 cả s03; T58 cả s58 + shot đêm chèn), chạy lại bộ sinh — chỉ đổi dòng bối cảnh.
 - T56 thạch phủ B83: `hang-da` → `thach-phu` `{ lon, dom: 3 }` (ba đốm xanh như đèn); s59a (Đằng Lệ) quảng trường làng → Đằng gia thành (`cho-huyen` `cong`).
