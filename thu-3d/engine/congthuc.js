@@ -33,3 +33,28 @@ export function moRongDau(S) {
     B.bieucam = (B.bieucam || []).concat([[t3, { angry: 0.2, surprised: 0.7 }]]);
   }
 }
+
+// ---------- ĐOÀN BAY (backlog B14): nhiều người ngự kiếm cùng đích → tự dàn đội hình, không xếp cột/ chuỗi hạt ----------
+// dàn ngang vuông góc hướng bay (cách ≥ 1,4 m), lệch cao ±0,6 m, so le trước sau, điểm giữa đường lệch ngẫu nhiên, góc đứng trên kiếm khác nhau.
+// Tắt: "doan_bay": false.
+const hs = (i, k) => { const x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x); };
+export function danDoanBay(S) {
+  if (S.doan_bay === false || !S.nv) return; const bay = [];
+  for (const [id, d] of Object.entries(S.nv)) for (const h of d.hd || []) if (h.hd === 'dung-kiem' && Array.isArray(h.duong) && h.duong.length >= 2) bay.push({ id, h });
+  if (bay.length < 2) return;
+  // gom theo hướng bay gần giống nhau
+  const dir = b => { const a = b.h.duong[0], z = b.h.duong[b.h.duong.length - 1]; const dx = z[1] - a[1], dz = z[3] - a[3], L = Math.hypot(dx, dz) || 1; return [dx / L, dz / L]; };
+  const nhom = []; for (const b of bay) { const d0 = dir(b); const g = nhom.find(n => n.d[0] * d0[0] + n.d[1] * d0[1] > 0.85); if (g) g.ds.push(b); else nhom.push({ d: d0, ds: [b] }); }
+  for (const g of nhom) { if (g.ds.length < 2) continue; const [ux, uz] = g.d, px = -uz, pz = ux, n = g.ds.length;
+    g.ds.forEach((b, r) => { const k = r - (n - 1) / 2, lat = k * 1.5 + (hs(r, 3) - 0.5) * 0.5, cao = (r % 2 ? 0.5 : -0.3) + (hs(r, 4) - 0.5) * 0.5, sole = (hs(r, 5) - 0.5) * 1.6;
+      b.h.duong = b.h.duong.map((q, i) => { if (i === 0) return q; const u = i / (b.h.duong.length - 1); const w = Math.sin(Math.PI * Math.min(1, u * 1.2)) * (hs(r, 6 + i) - 0.5) * 1.2; // lệch dần theo đường bay
+        return [q[0], q[1] + (px * lat + ux * sole) * u + px * w, q[2] + cao * u, q[3] + (pz * lat + uz * sole) * u + pz * w]; });
+      b.h.lech = (b.h.lech ?? 60) + (hs(r, 9) - 0.5) * 30; }); }
+}
+// ---------- TÁCH NGƯỜI NGÃ/ NẰM (backlog B10): điểm ngã/ nằm của hai người quá gần (< 1 m) → đẩy người sau ra, không quấn/ xuyên nhau ----------
+export function tachNga(S) {
+  if (S.tach_nga === false || !S.nv) return; const ds = [];
+  for (const [id, d] of Object.entries(S.nv)) for (const h of d.hd || []) { if (h.hd === 'bi-day' || h.hd === 'nga') ds.push({ h, k: 'den', p: h.den || h.vi }); else if (h.hd === 'nam' || h.hd === 'nam-ngat') ds.push({ h, k: 'vi', p: h.vi }); }
+  for (let i = 0; i < ds.length; i++) for (let j = 0; j < i; j++) { const a = ds[j].p, b = ds[i].p; if (!a || !b) continue; const dx = b[0] - a[0], dz = b[1] - a[1], L = Math.hypot(dx, dz);
+    if (L < 1.0) { const ux = L > 0.01 ? dx / L : 1, uz = L > 0.01 ? dz / L : 0; const day = 1.05 - L; const moi = [b[0] + ux * day, b[1] + uz * day]; ds[i].h[ds[i].k] = moi; ds[i].p = moi; } }
+}
