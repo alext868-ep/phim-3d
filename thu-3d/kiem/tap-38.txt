@@ -128,3 +128,6 @@ s34: khung trống (không thấy nhân vật nào) t=3.5
 s41: khung trống (không thấy nhân vật nào) t=0.0
 s49: tay dl che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
 s56: tay vl che mặt t=2.0 → engine hạ tay (sửa shot cho gọn)
+s60: người đang nói (vl) mất đầu khỏi khung t=0.5
+s60: người đang nói (vl) mất đầu khỏi khung t=1.0
+s60: người đang nói (vl) mất đầu khỏi khung t=1.5
