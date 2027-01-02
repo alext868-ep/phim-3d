@@ -237,6 +237,20 @@ Mô tả: `truyen/tom-tat-chuong-91-100.md`.
 - Tập 49 cần: **phac-nam-tu-ao-xam**, **lam-dich-su-gia**, **tran-hoan**, **tran-nghien**, **dao-nhan-toc-trang**, **lao-gay-thien-dao** (Mac đã làm) + Nguyên Anh khác nhân bản đổi áo. Phim-3d lo: mây bảy sắc che trời, **B77 Thông Thiên tháp** + bảy luồng màu + cột sáng xoáy + hố đen, **đầu/ tay khổng lồ Cự Ma tộc**, bảy lệnh bài, mây hoá hình hạt châu.
 - Tập 50 (nhân vật đã có; thêm biến thể **de-tu-thi-am** già hơn cho người Trúc Cơ hậu kỳ canh lối). Phim-3d lo: châu đọng dịch + hình lá 2/3, hồ lô lam thẫm u quang, **sợi thần thức trong ống đá**, **B78 quan tài nguồn hàn khí**, **B79 xác nam khổng lồ + cây tím xanh ngọ nguậy**, máu đông băng, hình năm cánh trên vỏ kiếm, hàn đan tan thành dịch lam.
 
+## Chương 101–110 (lô mới — Tập 51 →)
+Mô tả: `truyen/tom-tat-chuong-101-110.md`. **Chương 103–104 có cảnh tàn sát Vương gia — dựng không máu me.**
+- [ ] do-tran — **Đỗ Trần** (Thi Âm Tông, Trúc Cơ hậu kỳ giả đan): trung niên **áo đen**, mặt vuông lạnh (dùng de-tu-thi-am biến thể già) + 2 hậu kỳ khác (nhân bản)
+- [ ] thi-khoi-long-den — thi khôi **xác khô lông đen dài, mắt xanh lè** (phá quan tài nuốt chủ) — sau khi nuốt **đổi giống hệt chủ** (dùng mẫu đệ tử)
+- [ ] thanh-nien-ao-hoa — đệ tử Thiên Đạo Môn **áo hoa**, cười cợt + ba sư huynh (hai nam một nữ, áo đen đỏ Thiên Đạo Môn)
+- [ ] khai-minh — **Khải Minh**: lão tu sĩ **tiên phong đạo cốt**, mặt nhiều nếp nhăn mà phiêu dật, **đạo bào trắng xám**, tay cầm **cổ kính**
+- [ ] vuong-dao + em gái — gia nhân gác cổng **áo vải xanh** ướt mồ hôi + tì nữ cầm bát sứ xanh
+- [ ] vuong-trac-24t — **Vương Trác** ~24: **áo kình đen**, kiếm sau lưng tua bay, tuấn tú, khoé mắt vết nhăn, vẻ tang thương (biến thể vuong-trac-21t)
+- [ ] vuong-hao-truong-thanh — **Vương Hạo**: **lưng hổ eo gấu**, đường hoàng, áo phú hộ nâu (biến thể)
+- [ ] tam-thuc / tam-tham / tu-thuc / cha-vuong-trac / tam-thuc-to — tộc nhân Vương gia (dùng mẫu dân làng/ cha-me đổi áo phú hộ, thêm râu tóc)
+- [ ] chu-quyen — **Chu Quyền** (Nguyên Thiên phái): thanh niên **áo trắng** · [ ] lao-gia-dan-vo-phong — lão ~70 Vô Phong Cốc **giả đan**, mắt tinh, + 17 đệ tử áo đỏ thẫm (nhân bản) · [ ] nu-de-tu-hop-hoan — nữ dẫn đầu Hợp Hoan Tông (áo hồng) · [ ] dao-nhan-phieu-mieu-truc-co — thanh niên áo trắng Phiêu Miểu Tông
+- [ ] lieu-mi-truc-co — **Liễu Mi** Trúc Cơ + **phất trần sợi như tóc trắng, cán như ngọc đen** (biến thể lieu-mi) · [ ] lieu-phong-30t — Liễu Phong ~30 · [ ] ma-su-huynh — lão **Mã sư huynh** Huyền Đạo Tông (Trúc Cơ trung kỳ, mặt âm)
+- Phim-3d lo: **hàn hoả** lam lạnh trong vỏ kiếm, hang 16 cột + cầu lửa, **cửa tròn truyền tống**, **Quyết Minh cốc** (sương, rừng, suối, vách bắc), **khói hồng** từ ngọc giản hồn, quan tài vỡ + thi khôi nuốt chủ (**không máu**: khí trắng rút khỏi người), thước ngọc xanh + linh chi đen + **độc phong đỏ**, **cổ kính** lớn thành cửa, **đại trạch Vương gia** + màn tím bao trạch + **hồn kỳ đen** có mặt người, cực cảnh (băng lam lan mấy chục trượng, tia sét bị đóng băng), **hạt gạo xanh** nổ vòng băng 300/1000 trượng, **Thiên Lôi Phong Hoả Tán**, cột sáng trận Huyền Đạo Tông.
+
 ## Ghi chú từ phim-3d (01/01/2027)
 - [x] (Mac đã xuất lại, giấy phép mới: thương mại doanh nghiệp + cho sửa/phân phối lại + ai cũng dùng được) vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.
 
