@@ -656,3 +656,51 @@ BOICANH['trung-tam'] = (k, o) => {
   });
   nuiXa(k); if (o.in_dau) console.warn('KIEM dauRong ' + [DAU.x, DAU.y, DAU.z].map(x => x.toFixed(2))); return { dau_rong: [DAU.x, DAU.y, DAU.z] };
 };
+
+// ===== chương 93–94 =====
+// B70b trong pho tượng: hư không tối xanh tím, tinh thể trắng lơ lửng; giữa trên: thạch nhân đen ngồi xếp bằng ở (0, 2.2, −2) với dải sáng tím nối vách;
+//   màn sáng (cảnh ngoài: trời đen, quan tài, thi khôi) ở phải sau (3.2, 1.8, −3.4) quay về camera.
+//   o.man [t0, t1] màn sáng hiện; o.nut t vết nứt lan trên vách; o.rung [[t0, t1, mạnh]]; o.vo t: vỡ nát — vách tan, trời đen ập vào.
+BOICANH['trong-tuong'] = (k, o) => {
+  const s = k.scene; s.background = new THREE.Color(0x07050d); s.fog = new THREE.FogExp2(0x0b0816, 0.05);
+  const vachTex = canvasTex(1024, 512, (g, w, h) => { g.fillStyle = '#1a1424'; g.fillRect(0, 0, w, h); const r = rnd(41); for (let i = 0; i < 1800; i++) { g.fillStyle = `rgba(${[[44, 34, 60], [26, 20, 36], [60, 48, 78]][i % 3].join(',')},${0.3 + r() * 0.4})`; g.fillRect(r() * w, r() * h, 2 + r() * 18, 2 + r() * 12); } });
+  const vach = new THREE.Mesh(new THREE.SphereGeometry(9, 40, 24, 0, Math.PI * 2, 0, Math.PI * 0.62), toon(0xffffff, vachTex)); vach.material.side = THREE.BackSide; vach.position.y = -1.5; s.add(vach);
+  const san = new THREE.Mesh(new THREE.CircleGeometry(8, 48), toon(0x231b2e)); san.rotation.x = -Math.PI / 2; san.receiveShadow = true; s.add(san);
+  const nutTex = canvasTex(1024, 512, (g, w, h) => { g.clearRect(0, 0, w, h); g.strokeStyle = 'rgba(210,190,255,0.95)'; g.lineWidth = 3; const r = rnd(43); for (let i = 0; i < 40; i++) { let x = r() * w, y = r() * h; g.beginPath(); g.moveTo(x, y); for (let j = 0; j < 8; j++) { x += (r() - 0.5) * 90; y += (r() - 0.3) * 60; g.lineTo(x, y); } g.stroke(); } });
+  const nut = new THREE.Mesh(new THREE.SphereGeometry(8.95, 40, 24, 0, Math.PI * 2, 0, Math.PI * 0.62), new THREE.MeshBasicMaterial({ map: nutTex, transparent: true, opacity: 0, side: THREE.BackSide, depthWrite: false, blending: THREE.AdditiveBlending })); nut.position.y = -1.5; s.add(nut);
+  // tinh thể trắng lơ lửng
+  const TT = []; const ttM = new THREE.MeshBasicMaterial({ color: 0xe8ecff }); for (let i = 0; i < 46; i++) { const m = new THREE.Mesh(new THREE.OctahedronGeometry(0.05 + hash(i, 1) * 0.09, 0), ttM); const a = hash(i, 2) * 6.283, r = 2 + hash(i, 3) * 5.5; m.position.set(Math.cos(a) * r, 0.6 + hash(i, 4) * 4.5, Math.sin(a) * r); m.scale.y = 1.8; s.add(m); TT.push([m, m.position.clone(), hash(i, 5) * 6]); }
+  // thạch nhân đen ngồi xếp bằng
+  const den = toon(0x18161c), TN = new THREE.Group(); TN.position.set(0, 2.2, -2); s.add(TN);
+  const gap = new THREE.Mesh(new THREE.CylinderGeometry(0.55, 0.6, 0.28, 14), den); gap.scale.z = 0.7; TN.add(gap); const than = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.32, 0.6, 12), den); than.position.y = 0.42; TN.add(than);
+  const dau = new THREE.Mesh(new THREE.SphereGeometry(0.15, 14, 10), den); dau.position.y = 0.86; TN.add(dau); const toc = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.22, 0.42, 12, 1, true), den); toc.material.side = THREE.DoubleSide; toc.position.set(0, 0.72, -0.04); TN.add(toc);
+  for (const sx of [-1, 1]) { const tay = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.05, 0.42, 8), den); tay.position.set(sx * 0.27, 0.36, 0.1); tay.rotation.x = -0.9; TN.add(tay); }
+  const DIEM = [V(-6, 3.5, -5), V(5.5, 4.2, -4.5), V(-4, 5.5, 2), V(4.5, 2.5, 3), V(0, 6.2, -6)];
+  // màn sáng: tranh vẽ trời đen, quan tài, thi khôi
+  const manTex = canvasTex(512, 320, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#05040a'); gr.addColorStop(1, '#1c1828'); g.fillStyle = gr; g.fillRect(0, 0, w, h); const r = rnd(47); for (let i = 0; i < 30; i++) { g.fillStyle = `rgba(20,16,26,${0.5 + r() * 0.4})`; g.beginPath(); g.arc(r() * w, r() * h * 0.6, 20 + r() * 50, 0, 6.283); g.fill(); }
+    g.fillStyle = '#0c0a10'; g.fillRect(w * 0.55, h * 0.34, w * 0.3, h * 0.1); g.fillStyle = '#2a2230'; g.fillRect(w * 0.53, h * 0.32, w * 0.34, h * 0.03);
+    g.fillStyle = '#3a3440'; g.fillRect(w * 0.68, h * 0.14, w * 0.035, h * 0.19); g.beginPath(); g.arc(w * 0.697, h * 0.12, w * 0.02, 0, 6.283); g.fill(); g.fillStyle = '#2e2a26'; g.fillRect(w * 0.62, h * 0.2, w * 0.025, h * 0.13);
+    g.fillStyle = '#4a4238'; g.beginPath(); g.moveTo(w * 0.05, h); g.lineTo(w * 0.2, h * 0.55); g.lineTo(w * 0.35, h); g.fill(); });
+  const man = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 2.0), new THREE.MeshBasicMaterial({ map: manTex, transparent: true, opacity: 0, depthWrite: false })); man.position.set(3.2, 1.9, -3.4); man.rotation.y = -0.55; s.add(man);
+  const vien = new THREE.Mesh(new THREE.PlaneGeometry(3.4, 2.2), new THREE.MeshBasicMaterial({ color: 0x8aa8ff, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending })); vien.position.copy(man.position).add(V(0.02, 0, -0.03)); vien.rotation.y = -0.55; s.add(vien);
+  const am = new THREE.AmbientLight(0x6a5a90, 0.55); s.add(am); const tim = new THREE.PointLight(0xa070ff, 6, 14, 1.6); tim.position.set(0, 3, -1.5); s.add(tim);
+  k.capNhat.push(t => { const v = o.vo != null && t >= o.vo; vach.visible = nut.visible = !v; if (v) { s.background = new THREE.Color(0x020204); }
+    TT.forEach(([m, P, ph]) => { m.position.y = P.y + Math.sin(t * 0.6 + ph) * 0.12; m.rotation.y = t * 0.4 + ph; });
+    let rg = 0; for (const [a, b, mm] of (o.rung || [])) if (t >= a && t <= b) rg = Math.max(rg, mm ?? 1); vach.position.x = nut.position.x = Math.sin(t * 47) * 0.04 * rg; TT.forEach(([m]) => { m.position.x += Math.sin(t * 53 + m.id) * 0.01 * rg; });
+    nut.material.opacity = o.nut != null ? clamp((t - o.nut) / 1.5, 0, 1) * (0.7 + 0.3 * Math.sin(t * 9)) : 0;
+    const mn = o.man ? clamp(Math.min((t - o.man[0]) / 0.8, (o.man[1] - t) / 0.5), 0, 1) : 0; man.material.opacity = mn * (0.85 + 0.1 * Math.sin(t * 7)); vien.material.opacity = mn * 0.25;
+    if (!v) { const C = TN.position.clone().add(V(0, 0.5, 0)); DIEM.forEach((D, j) => { for (let i = 0; i < 26; i++) { const u = (i / 26 + t * 0.12 + j * 0.2) % 1; k.FX.emit(C.clone().lerp(D, u), 0.06, [0.62, 0.35, 1], 0.6 * Math.sin(Math.PI * u)); } }); k.FX.emit(C, 0.7, [0.55, 0.3, 0.95], 0.25); } });
+  return { thach_nhan: [0, 2.2, -2], man: [3.2, 1.9, -3.4] };
+};
+// ống truyền tống: đường ống tròn vô tận dọc trục +x, sao trắng vụt qua; o.sang t: cuối ống loé trắng lớn dần, nuốt trọn khung.
+BOICANH['ong-sao'] = (k, o) => {
+  const s = k.scene; s.background = new THREE.Color(0x010104); s.fog = null;
+  const ong = new THREE.Mesh(new THREE.CylinderGeometry(4, 4, 400, 32, 20, true), new THREE.MeshBasicMaterial({ color: 0x0a0c1c, side: THREE.BackSide })); ong.rotation.z = Math.PI / 2; s.add(ong);
+  const vong = []; for (let i = 0; i < 24; i++) { const m = new THREE.Mesh(new THREE.TorusGeometry(3.9, 0.02, 6, 48), new THREE.MeshBasicMaterial({ color: 0x5a70c0, transparent: true, opacity: 0.35 })); m.rotation.y = Math.PI / 2; s.add(m); vong.push(m); }
+  const cuoi = new THREE.Mesh(new THREE.CircleGeometry(3.9, 48), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.0 })); cuoi.rotation.y = -Math.PI / 2; s.add(cuoi);
+  const am = new THREE.AmbientLight(0x8090c0, 0.9); s.add(am);
+  k.capNhat.push(t => { vong.forEach((m, i) => { m.position.x = ((i * 8 - t * 30) % 192 + 192) % 192 - 60; });
+    for (let i = 0; i < 260; i++) { const a = hash(i, 1) * 6.283, r = 1.2 + hash(i, 2) * 2.6; const x = ((hash(i, 3) * 120 - t * (30 + hash(i, 4) * 40)) % 120 + 120) % 120 - 40; k.FX.emit(V(x, Math.cos(a) * r, Math.sin(a) * r), 0.03 + hash(i, 5) * 0.05, [0.9, 0.93, 1], 0.9); }
+    const sg = o.sang != null ? clamp((t - o.sang) / 2.2, 0, 1) : 0; cuoi.position.x = lerp(80, 6, sg * sg); cuoi.material.opacity = 0.3 + 0.7 * sg; cuoi.scale.setScalar(0.3 + sg * 1.2); if (sg > 0) k.FX.emit(V(cuoi.position.x, 0, 0), 2 + sg * 14, [1, 1, 1], 0.6 * sg); });
+  return {};
+};

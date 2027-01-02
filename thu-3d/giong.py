@@ -27,6 +27,7 @@ VAI = {
     'alg': ('vi-VN-NamMinhNeural', '-14%', '-36Hz', '+5%'),  # ảo ảnh lão giả: trầm, uy
     'qt': ('vi-VN-NamMinhNeural', '-22%', '-60Hz', '+0%'),  # giọng trong quan tài: khàn đục, lạnh
     'tk': ('vi-VN-NamMinhNeural', '-24%', '-55Hz', '+0%'),  # thi khôi A Mộc: chậm rãi, khàn, âm u
+    'nvu': ('vi-VN-NamMinhNeural', '-4%', '+16Hz', '-5%'),  # Ngô Vũ (nguyên anh tiểu nhân): giọng già trong thân đồng tử, yếu
     'dhn': ('vi-VN-NamMinhNeural', '-10%', '-38Hz', '+5%'),  # Đằng Hoá Nguyên: lão tổ, trầm, uy, sát khí
     'na': ('vi-VN-NamMinhNeural', '-6%', '-30Hz', '+5%'),  # nguyên anh Đằng Hoá Nguyên: nhỏ, gắt
     'dl': ('vi-VN-NamMinhNeural', '+6%', '-2Hz', '+0%'), 'dga': ('vi-VN-NamMinhNeural', '-8%', '-28Hz', '+0%'), 'css': ('vi-VN-NamMinhNeural', '-10%', '-14Hz', '-5%'), 'ddg': ('vi-VN-NamMinhNeural', '+8%', '-6Hz', '+0%'),  # Đằng Lệ, Đằng Giáp/Ất, chủ sạp sách, đệ tử Đằng gia

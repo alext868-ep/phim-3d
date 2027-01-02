@@ -1,0 +1,63 @@
+{
+ "dai": 3.2,
+ "boicanh": "trung-tam",
+ "gio": "dem",
+ "bc": {
+  "cot8": -3,
+  "quan_troi": -9
+ },
+ "nv": {
+  "tk": {
+   "ma": "thi-khoi-a-moc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      20,
+      -22
+     ],
+     "huong": -120,
+     "tay": "sau",
+     "cao": 35.8
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -26,
+    3,
+    2
+   ],
+   "nhin": [
+    10,
+    26,
+    -16
+   ],
+   "fov": 62
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.5) brightness(0.8)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Quái nhân da lam đưa Vương Lâm tới pho tượng trăm trượng ở trung tâm phế tích. Vương Lâm tu xong tầng năm — thì thi khôi Nguyên Anh đứng trên cỗ quan tài mây đen tìm tới.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

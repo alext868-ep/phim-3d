@@ -1,0 +1,86 @@
+{
+ "dai": 3.6,
+ "boicanh": "trung-tam",
+ "gio": "dem",
+ "bc": {
+  "cot8": -3,
+  "quan_troi": -9
+ },
+ "hu": [
+  {
+   "loai": "bui-no",
+   "vi": [
+    -6,
+    2,
+    -12
+   ],
+   "tu": 0,
+   "co": 3
+  }
+ ],
+ "nv": {
+  "tk": {
+   "ma": "thi-khoi-a-moc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      20,
+      -22
+     ],
+     "huong": -120,
+     "tay": "sau",
+     "cao": 35.8
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3,
+    "angry": 0.5
+   },
+   "nhin": [
+    [
+     0,
+     [
+      -6,
+      2,
+      -12
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "tk",
+    "bo": "dau",
+    "goc": -35,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "tk",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.75) saturate(0.6)"
+ },
+ "thoai": [
+  {
+   "vai": "tk",
+   "text": "Chủ nhân — lần này xem ngươi chạy đi đâu.",
+   "at": 0.4,
+   "nv": "tk"
+  }
+ ],
+ "ma": "s68"
+}
