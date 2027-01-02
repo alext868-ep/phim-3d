@@ -288,7 +288,7 @@ export function thanDX(nv, d, t, ctx, p, ex, o) {
       blinkAt(u - tre + 0.06); // chớp khi đảo mắt sang người nói
       // người nói ở sau lưng/ bên hông (> 60°): xoay người về phía họ (nhích hai chân), không chỉ vặn cổ — T52: quần chúng quay lưng người nói
       if (dung && tuDo && d.xoay_nghe !== false && ctx.nv[L.nv] && p.pos) { const sp = ctx.nv[L.nv].root.position; let lech = Math.atan2(sp.x - p.pos.x, sp.z - p.pos.z) - p.heading; lech = Math.atan2(Math.sin(lech), Math.cos(lech));
-        if (Math.abs(lech) > 1.05) { const kx = seg(u, tre + 0.1, tre + 0.8 / hs.toc) * (1 - seg(u, A.dur + 1.4, A.dur + 2.2)); p.heading += (Math.abs(lech) - 0.7) * Math.sign(lech) * kx;
+        if (Math.abs(lech) > 1.05) { const kx = seg(u, tre + 0.1, tre + 0.1 + Math.max(0.7 / hs.toc, (Math.abs(lech) - 0.7) / Math.PI * 1.5)) * (1 - seg(u, A.dur + 1.4, A.dur + 2.2)); p.heading += (Math.abs(lech) - 0.7) * Math.sign(lech) * kx;
           const b1 = xung(u - tre - 0.1, 0.35), b2 = xung(u - tre - 0.42, 0.35); if (p.footR?.isVector3) p.footR = p.footR.clone().add(V(0, 0.04 * b1, 0)); if (p.footL?.isVector3) p.footL = p.footL.clone().add(V(0, 0.04 * b2, 0)); } }
       // gật đệm theo nhịp nhấn người nói (trễ 0,35 s)
       if (!['giat', 'quay', 'khinh'].includes(loai)) for (let i = 0; i < A.nhan.length; i++) { if (hash(i * 7 + A.seed + id.length, 17) > hs.gat) continue; p.head[0] += 0.045 * phan * xung((u - A.nhan[i][0] - 0.35) * hs.toc, 0.4); }
@@ -349,7 +349,7 @@ function cuChi(p, A, u, nang, hs, rR, rL, ngoi, TAY) {
 }
 
 // ---------- KIỂM TRA TỰ ĐỘNG mỗi khung (shot.html gọi sau khi đặt tư thế mọi nhân vật) ----------
-const KD = { im: {}, truot: {}, mat: {}, bao: new Set() };
+const KD = { im: {}, truot: {}, mat: {}, xoay: {}, bao: new Set() };
 export function kiemDienXuat(NV, defs, ctx, tt, frame, fps, S) {
   if (S.dien_xuat === false || S.kiem_dien_xuat === false) return;
   const bao = (key, s) => { if (KD.bao.has(key)) return; KD.bao.add(key); const m = 'KIEM ' + (S.ma || '') + ': diễn xuất — ' + s; console.warn(m); (window._kiemDX ||= []).push(m); };
@@ -370,6 +370,9 @@ export function kiemDienXuat(NV, defs, ctx, tt, frame, fps, S) {
         if (tr && tr.f === frame - 1 && sat && tr.sat && tr.tru === tru) { const v = Math.hypot(f.x - tr.x, f.z - tr.z) * fps; if (v > 0.45 && v < 6) { tr.n = (tr.n || 0) + 1; tr.vmax = Math.max(tr.vmax || 0, v); }
           if (tr.n > fps * 0.5) bao('tr' + id, `${id} (${nv.ma}) trượt chân (${tr.vmax.toFixed(2)} m/s, t≈${tt.toFixed(1)}) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)`); }
         KD.truot[k] = { f: frame, x: f.x, z: f.z, sat, tru, n: tr?.n || 0, vmax: tr?.vmax || 0 }; } }
+    // 4) XOAY VÒNG: hướng người (root) quay cộng dồn > 360° trong 2 s ⇒ lỗi nặng (T46 A Mộc quay 6 vòng/ s)
+    { const h = nv.root.rotation.y; const x = (KD.xoay[id] ||= { h, f: frame, q: [] }); if (x.f === frame - 1) { let dh = h - x.h; dh = Math.atan2(Math.sin(dh), Math.cos(dh)); x.q.push([tt, Math.abs(dh)]); } else x.q.length = 0; x.h = h; x.f = frame;
+      while (x.q.length && tt - x.q[0][0] > 2) x.q.shift(); const tong = x.q.reduce((a, b) => a + b[1], 0); if (tong > 2 * Math.PI) { bao('xoay' + id, `${id} (${nv.ma}) XOAY VÒNG: quay ${(tong * 57.3).toFixed(0)}° trong 2 s (t≈${tt.toFixed(1)}) — LỖI NẶNG, không upload`); (window._loiNang ||= []).push('xoay ' + id); } }
     // 3) mắt: người nghe không hướng về người nói > 1,5 s (trừ phản ứng quay đi có chủ ý)
     const L = (ctx.thoai || []).find(l => l.nv && l.nv !== id && NV[l.nv] && !l.nghi && tt >= l.at + 1.0 && tt < l.at + (l.dur || 0));
     const m = (KD.mat[id] ||= { n: 0 }); if (L && !d.nhin && !nv._dxCoY && !(ctx.thoai || []).some(l => l.nv === id && tt >= l.at && tt < l.at + (l.dur || 0))) { const H = nv.diem('dau'), S2 = NV[L.nv].diem('dau'), tg = nv._lookTgt;

@@ -57,7 +57,7 @@ const tron = (a, b, k) => { // trộn hai tư thế (số, mảng, Vector3)
   if (k <= 0) return a; if (k >= 1) return b; const o = { ...a };
   for (const key of Object.keys(b)) {
     const x = a[key], y = b[key];
-    if (typeof y === 'number') o[key] = lerp(typeof x === 'number' ? x : 0, y, k);
+    if (typeof y === 'number') o[key] = key === 'heading' && typeof x === 'number' ? x + Math.atan2(Math.sin(y - x), Math.cos(y - x)) * k : lerp(typeof x === 'number' ? x : 0, y, k); // hướng người: đường ngắn nhất (trước: đi −179° → đứng 180° quay gần cả vòng tại chỗ)
     else if (y?.isVector3) o[key] = x?.isVector3 ? x.clone().lerp(y, k) : y;
     else if (Array.isArray(y) && typeof y[0] === 'number') o[key] = y.map((v, i) => lerp(x?.[i] ?? 0, v, k));
     else o[key] = k > 0.5 ? y : (x ?? y);
@@ -77,7 +77,7 @@ export const HD = {
   dung(nv, u, a) {
     const p = coBan(a); tayPose(p, a.tay, u);
     if (a.tu_huong != null) { // xoay người tại chỗ (nhích chân)
-      const k = seg(u, 0, a.xoay || 0.6); p.heading = lerp(deg(a.tu_huong), deg(a.huong ?? 0), k);
+      const k = seg(u, 0, a.xoay || 0.6); const h0 = deg(a.tu_huong), h1 = deg(a.huong ?? 0); p.heading = h0 + Math.atan2(Math.sin(h1 - h0), Math.cos(h1 - h0)) * k; // xoay tại chỗ theo đường ngắn nhất (≤ 180°)
       const st = clamp(u / (a.xoay || 0.6)); p.footL.y += 0.05 * Math.max(0, Math.sin(Math.PI * clamp(st * 2))); p.footR.y += 0.05 * Math.max(0, Math.sin(Math.PI * clamp(st * 2 - 1)));
     }
     if (a.cui) { p.spine[0] += a.cui; p.hipPitch = a.cui * 0.3; }
