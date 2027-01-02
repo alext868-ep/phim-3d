@@ -1,0 +1,38 @@
+{
+ "dai": 3.0,
+ "boicanh": "nha-vuong",
+ "gio": "chang-vang",
+ "bc": {},
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.8,
+    14
+   ],
+   "nhin": [
+    0,
+    1.6,
+    4
+   ],
+   "fov": 42
+  }
+ ],
+ "hk": {
+  "loc": "hue-rotate(-25deg) saturate(0.8) brightness(0.8) contrast(1.1)"
+ },
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.4,
+  "sfx": [
+   [
+    "go",
+    1.8,
+    0.5
+   ]
+  ]
+ },
+ "ma": "s79"
+}

@@ -1,0 +1,41 @@
+{
+ "dai": 6.0,
+ "boicanh": "cho-huyen",
+ "gio": "sang",
+ "bc": {},
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    14,
+    22
+   ],
+   "nhin": [
+    0,
+    1,
+    0
+   ],
+   "fov": 58,
+   "den": {
+    "vi": [
+     0,
+     9,
+     16
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.25) saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Cách đó trăm dặm có một trấn nhỏ. Vương gia — trong mười dặm tám làng là vọng tộc nhất nhì. Nghe đồn trong tộc có mấy người đã bái vào môn phái tiên nhân — ở trấn hẻo lánh này, ai ai cũng biết.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s11"
+}

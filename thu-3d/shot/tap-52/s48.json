@@ -1,0 +1,91 @@
+{
+ "dai": 4.0,
+ "boicanh": "dai-trach",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    0,
+    -1
+   ],
+   "r": 14,
+   "tu": -3,
+   "mau": 9461952
+  }
+ ],
+ "nv": {
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.2,
+      4.2
+     ],
+     "huong": 120,
+     "tay": "sau"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      0.2,
+      4.2
+     ],
+     "den": [
+      4.699999999999999,
+      0.0
+     ],
+     "t0": 1.6,
+     "t1": 4.0
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.8,
+    "sad": 0.4
+   },
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dh",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7) saturate(0.55) hue-rotate(-15deg) contrast(1.15)"
+ },
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.4
+ },
+ "thoai": [
+  {
+   "vai": "dhn",
+   "text": "Lệ nhi — kẻ ấy giết con, ta giết cả tộc nó báo thù cho con.",
+   "at": 0.3,
+   "nv": "dh"
+  }
+ ],
+ "ma": "s48"
+}

@@ -1,0 +1,82 @@
+{
+ "dai": 3.2,
+ "boicanh": "cho-huyen",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.7,
+      1.6
+     ],
+     "huong": 90,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.9
+   }
+  },
+  "km": {
+   "ma": "khai-minh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      1.6
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dh",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.35) saturate(0.8) brightness(1.05)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Lâm thoát khỏi bẫy nhân khôi của Thi Âm Tông ở Quyết Minh cốc. Còn Đằng Hoá Nguyên — nhờ tu sĩ Khải Minh đi tìm chí thân của kẻ đã giết cháu mình.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

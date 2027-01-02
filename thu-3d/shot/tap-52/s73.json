@@ -1,0 +1,96 @@
+{
+ "dai": 6.0,
+ "boicanh": "phe-tich",
+ "gio": "chang-vang",
+ "bc": {
+  "han": 0.2
+ },
+ "hu": [
+  {
+   "loai": "khoi",
+   "vi": [
+    0,
+    0.2,
+    0
+   ],
+   "cao": 0.8,
+   "n": 16,
+   "co": 2,
+   "a": 0.3,
+   "mau": [
+    0.5,
+    0.48,
+    0.45
+   ]
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    0.4,
+    1.55
+   ],
+   "tu": 3.0,
+   "mau": "do",
+   "co": 0.03
+  }
+ ],
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac-24t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      0,
+      2
+     ],
+     "huong": 180,
+     "t0": 1.6,
+     "lay": 2.2
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "angry": 0.8
+   },
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vt",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.4
+ },
+ "ma": "s73"
+}

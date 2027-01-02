@@ -1,0 +1,92 @@
+{
+ "dai": 6.0,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "vd": {
+   "ma": "vuong-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      8.6
+     ],
+     "huong": 110,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quat",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.04
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  },
+  "em": {
+   "ma": "vuong-dao-muoi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.4,
+      8.2
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vd"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vd",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.85,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vd",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.25) saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "vd",
+   "text": "Đúng đấy — Hạo thiếu gia là tiên nhân mà, sao chấp nhặt bọn mình. Em à — phải thể hiện nhiều vào; mà được Hạo thiếu gia ưng nạp làm thiếp — thì anh mày coi như ngóc đầu lên được; cho anh làm cái chấp sự là anh mãn nguyện rồi.",
+   "at": 0.3,
+   "nv": "vd"
+  }
+ ],
+ "ma": "s17"
+}

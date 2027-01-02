@@ -1,0 +1,353 @@
+{
+ "dai": 5.0,
+ "boicanh": "dai-trach",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    0,
+    -1
+   ],
+   "r": 14,
+   "tu": -3,
+   "mau": 9461952
+  },
+  {
+   "loai": "bui-no",
+   "vi": [
+    0,
+    1.5,
+    -9
+   ],
+   "tu": 1.0,
+   "co": 3
+  },
+  {
+   "loai": "bui-no",
+   "vi": [
+    -7,
+    1.5,
+    -2
+   ],
+   "tu": 1.1,
+   "co": 3
+  },
+  {
+   "loai": "bui-no",
+   "vi": [
+    7,
+    1.5,
+    -2
+   ],
+   "tu": 1.2,
+   "co": 3
+  },
+  {
+   "loai": "bui-no",
+   "vi": [
+    -7,
+    1.5,
+    3
+   ],
+   "tu": 1.3,
+   "co": 3
+  },
+  {
+   "loai": "bui-no",
+   "vi": [
+    7,
+    1.5,
+    3
+   ],
+   "tu": 1.4,
+   "co": 3
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    0,
+    0.2,
+    0
+   ],
+   "cao": 0.8,
+   "n": 20,
+   "co": 2.2,
+   "a": 0.45,
+   "mau": [
+    0.55,
+    0.52,
+    0.5
+   ],
+   "tu": 1.8
+  }
+ ],
+ "nv": {
+  "x0": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      0.6
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   }
+  },
+  "x1": {
+   "ma": "dan-lang-2",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.9,
+      0.6
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   }
+  },
+  "x2": {
+   "ma": "cha-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.8,
+      0.6
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   }
+  },
+  "x3": {
+   "ma": "me-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.7,
+      0.6
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   }
+  },
+  "x4": {
+   "ma": "tam-thuc-to",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.6,
+      0.6
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   }
+  },
+  "x5": {
+   "ma": "cha-vuong-trac",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      1.5
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   }
+  },
+  "x6": {
+   "ma": "tu-thuc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.9,
+      1.5
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   }
+  },
+  "x7": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.8,
+      1.5
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   }
+  },
+  "x8": {
+   "ma": "dan-lang-2",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.7,
+      1.5
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   }
+  },
+  "x9": {
+   "ma": "me-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.6,
+      1.5
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   }
+  },
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.2,
+      4.2
+     ],
+     "huong": -60,
+     "p": {
+      "handR": [
+       -0.7,
+       1.4,
+       0.0
+      ],
+      "fingR": "palm"
+     },
+     "t0": 0.6
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  }
+ },
+ "cham": [
+  [
+   0.6,
+   4.0,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -8,
+    6,
+    16
+   ],
+   "nhin": [
+    2,
+    1,
+    0
+   ],
+   "fov": 60,
+   "den": {
+    "vi": [
+     -10,
+     8,
+     20
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7) saturate(0.55) hue-rotate(-15deg) contrast(1.15)",
+  "rung": [
+   [
+    1.0,
+    0.6
+   ]
+  ]
+ },
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.4,
+  "sfx": [
+   [
+    "go-duc",
+    1.0,
+    0.6,
+    2
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ngoài người sống — những gì nằm trên đất, đều đã không còn sự sống.",
+   "at": 2.6
+  }
+ ],
+ "ma": "s57"
+}

@@ -1,0 +1,99 @@
+{
+ "dai": 5.0,
+ "boicanh": "cho-huyen",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.7,
+      1.6
+     ],
+     "huong": 90,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   },
+   "khong_chop": true,
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.8,
+      "happy": 0.3
+     }
+    ],
+    [
+     2.0,
+     {
+      "sad": 0.6,
+      "angry": 0.7
+     }
+    ]
+   ]
+  },
+  "km": {
+   "ma": "khai-minh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      1.6
+     ],
+     "huong": 180,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dh",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35) saturate(0.8) brightness(1.05)"
+ },
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.4
+ },
+ "thoai": [
+  {
+   "vai": "dhn",
+   "text": "Lệ nhi — thái gia gia tới báo thù cho con.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "dh"
+  },
+  {
+   "vai": "dan",
+   "text": "Nghĩ tới Đằng Lệ, lão không kìm được bi thương: hậu bối đời thứ tư nổi bật nhất Đằng gia, thiên tư tuyệt giai — cứ thế đột ngột bị người giết. Sau khi Đằng Lệ chết, lão đã điều tra kỹ, hiểu rõ đầu đuôi — ngoài Vương Lâm ra, lão ghi hận tất cả những kẻ liên quan tới cái chết ấy."
+  }
+ ],
+ "ma": "s03"
+}

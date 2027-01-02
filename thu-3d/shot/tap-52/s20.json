@@ -1,0 +1,141 @@
+{
+ "dai": 4.0,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "vet-sang",
+   "a": [
+    -40,
+    40,
+    40
+   ],
+   "b": [
+    -1.6,
+    0.6,
+    10.4
+   ],
+   "tu": 0.4,
+   "den": 1.6,
+   "mau": "trang"
+  }
+ ],
+ "nv": {
+  "vd": {
+   "ma": "vuong-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      8.6
+     ],
+     "huong": 110,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quat",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.04
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:em"
+    ]
+   ]
+  },
+  "em": {
+   "ma": "vuong-dao-muoi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.4,
+      8.2
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vd"
+    ]
+   ]
+  },
+  "vt": {
+   "ma": "vuong-trac-24t",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0.4,
+       -40,
+       40,
+       40
+      ],
+      [
+       1.6,
+       -1.6,
+       0,
+       10.4
+      ]
+     ],
+     "lech": 120
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      10.4
+     ],
+     "huong": 120,
+     "tay": "buong",
+     "t0": 1.6
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    4,
+    1.6,
+    14
+   ],
+   "nhin": [
+    -1,
+    3,
+    9
+   ],
+   "fov": 60
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.25) saturate(1.15) brightness(1.08) contrast(1.05)",
+  "va": [
+   [
+    1.6,
+    0.1
+   ]
+  ]
+ },
+ "ma": "s20"
+}

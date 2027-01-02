@@ -1,0 +1,133 @@
+{
+ "dai": 5.0,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "vd": {
+   "ma": "vuong-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      8.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": []
+  },
+  "em": {
+   "ma": "vuong-dao-muoi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      8.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vt": {
+   "ma": "vuong-trac-24t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      10.4
+     ],
+     "huong": 120,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.3
+   },
+   "nhin": [
+    [
+     0,
+     "nv:vd"
+    ]
+   ]
+  },
+  "vh": {
+   "ma": "vuong-hao-truong-thanh",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -2,
+      3
+     ],
+     "den": [
+      -2.0,
+      6.4
+     ],
+     "t0": 0,
+     "t1": 2.4
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -2.0,
+      6.4
+     ],
+     "huong": 10,
+     "tay": "buong",
+     "t0": 2.4
+    }
+   ],
+   "nhin": [
+    [
+     2.4,
+     "nv:vt"
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.5,
+    1.6,
+    12.5
+   ],
+   "nhin": [
+    -1.8,
+    1.4,
+    7.5
+   ],
+   "fov": 48
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.25) saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "chu": [
+  {
+   "text": "Vương Hạo",
+   "kieu": "goc",
+   "tu": 2.6,
+   "den": 4.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vhtt",
+   "text": "Vương Trác — lâu không gặp.",
+   "at": 2.6,
+   "nv": "vh"
+  }
+ ],
+ "ma": "s27"
+}

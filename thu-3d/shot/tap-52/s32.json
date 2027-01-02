@@ -1,0 +1,165 @@
+{
+ "dai": 4.0,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "vd": {
+   "ma": "vuong-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      8.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": []
+  },
+  "em": {
+   "ma": "vuong-dao-muoi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      8.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vt": {
+   "ma": "vuong-trac-24t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      10.4
+     ],
+     "huong": 60,
+     "tay": "chap"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.6,
+      10.4
+     ],
+     "huong": 60,
+     "p": {
+      "spine": [
+       0.3,
+       0,
+       0
+      ],
+      "handR": [
+       -0.05,
+       1.2,
+       0.3
+      ],
+      "handL": [
+       0.05,
+       1.2,
+       0.3
+      ],
+      "fingR": "om",
+      "fingL": "om"
+     },
+     "t0": 0.3
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.5,
+    "sad": 0.4
+   }
+  },
+  "vh": {
+   "ma": "vuong-hao-truong-thanh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.2,
+      8.4
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.6
+   }
+  },
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.2,
+      10.8
+     ],
+     "huong": -100,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  },
+  "km": {
+   "ma": "khai-minh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.4,
+      11.6
+     ],
+     "huong": -100,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vt",
+    "bo": "nguc",
+    "goc": -40,
+    "xa": 1.5,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vt",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7) saturate(0.55) hue-rotate(-15deg) contrast(1.15)"
+ },
+ "thoai": [
+  {
+   "vai": "vt24",
+   "text": "Vãn bối Vương Trác của Huyền Đạo Tông — bái kiến hai vị tiền bối.",
+   "at": 0.6,
+   "nv": "vt"
+  }
+ ],
+ "ma": "s32"
+}

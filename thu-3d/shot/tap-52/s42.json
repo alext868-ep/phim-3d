@@ -1,0 +1,170 @@
+{
+ "dai": 5.0,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    0.8999999999999999,
+    0.05,
+    8.4
+   ],
+   "rot": [
+    1.4,
+    0,
+    0.5
+   ],
+   "co": 1.0
+  },
+  {
+   "loai": "co-phuon",
+   "vi": [
+    2.6,
+    0,
+    10.3
+   ],
+   "mau": 1315350,
+   "cao": 2.4,
+   "huong": 90
+  }
+ ],
+ "nv": {
+  "vd": {
+   "ma": "vuong-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      200,
+      200
+     ],
+     "huong": 0
+    }
+   ]
+  },
+  "em": {
+   "ma": "vuong-dao-muoi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      200,
+      200
+     ],
+     "huong": 0
+    }
+   ]
+  },
+  "vt": {
+   "ma": "vuong-trac-24t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      10.4
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.8,
+    "sad": 0.9
+   },
+   "khong_chop": true
+  },
+  "vh": {
+   "ma": "vuong-hao-truong-thanh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.2,
+      8.4
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.8,
+    "sad": 0.9
+   }
+  },
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      200,
+      200
+     ],
+     "huong": 0
+    }
+   ]
+  },
+  "km": {
+   "ma": "khai-minh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.4,
+      11.6
+     ],
+     "huong": -100,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.4,
+    0.5,
+    7.8
+   ],
+   "nhin": [
+    0.8999999999999999,
+    0.1,
+    8.4
+   ],
+   "fov": 44,
+   "den": {
+    "vi": [
+     -0.6,
+     1.5,
+     7.6
+    ],
+    "nhin": [
+     -1.8,
+     1.5,
+     9.2
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7) saturate(0.55) hue-rotate(-15deg) contrast(1.15)"
+ },
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.4
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Sợ hãi — bất lực — là ý nghĩ duy nhất còn lại trong lòng hai người.",
+   "at": 1.8
+  }
+ ],
+ "ma": "s42"
+}

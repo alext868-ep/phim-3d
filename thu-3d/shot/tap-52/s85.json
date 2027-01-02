@@ -1,0 +1,75 @@
+{
+ "dai": 5.0,
+ "boicanh": "nha-vuong",
+ "gio": "chieu",
+ "bc": {},
+ "nv": {
+  "cha": {
+   "ma": "cha",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.6,
+      1.2
+     ],
+     "huong": 30,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.8
+   }
+  },
+  "me": {
+   "ma": "me",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      1.2
+     ],
+     "huong": -30,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.8
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.5,
+    4.2
+   ],
+   "nhin": [
+    0,
+    1.4,
+    1.2
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.75) brightness(1.05) blur(0.6px)",
+  "fade_vao": 0.4,
+  "fade_ra": 0.4
+ },
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.4
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Trong đầu cậu — bất giác hiện lên gương mặt hiền từ của cha mẹ.",
+   "at": 0.4
+  }
+ ],
+ "ma": "s85"
+}

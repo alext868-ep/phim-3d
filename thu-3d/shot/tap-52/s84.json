@@ -1,0 +1,85 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      4,
+      -1
+     ],
+     "huong": 90
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "sad": 1,
+    "aa": 0.6,
+    "angry": 0.5
+   }
+  }
+ },
+ "cham": [
+  [
+   0,
+   5,
+   0.6
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.4
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Đau! Đau không thể tưởng! Đau không thể tả! Cơn đau như thuỷ triều nhấn chìm Vương Lâm. Người tu tiên — ở một số mặt, cảm giác cực kỳ nhạy bén. Khoảnh khắc ấy, lòng cậu trào lên một nỗi hoảng loạn chưa từng có.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s84"
+}

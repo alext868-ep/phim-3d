@@ -1,0 +1,120 @@
+{
+ "dai": 6.0,
+ "boicanh": "nha-vuong",
+ "gio": "chang-vang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "co-phuon",
+   "vi": [
+    -4,
+    16,
+    -6
+   ],
+   "mau": 1315350,
+   "cao": 3.2,
+   "huong": 90
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    -4,
+    18.6,
+    -6
+   ],
+   "r": 1.2,
+   "cao": 1.6,
+   "n": 60,
+   "mau": "vang"
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    -4,
+    18.4,
+    -6
+   ],
+   "cao": 1.4,
+   "n": 12,
+   "co": 0.5,
+   "a": 0.35,
+   "mau": [
+    0.2,
+    0.18,
+    0.22
+   ]
+  }
+ ],
+ "nv": {
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -30,
+       20,
+       -30
+      ],
+      [
+       6,
+       -4,
+       16,
+       -6
+      ]
+     ],
+     "lech": 45
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    6,
+    2,
+    12
+   ],
+   "nhin": [
+    -4,
+    14,
+    -6
+   ],
+   "fov": 58
+  }
+ ],
+ "hk": {
+  "loc": "hue-rotate(-25deg) saturate(0.8) brightness(0.8) contrast(1.1)"
+ },
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.4,
+  "sfx": [
+   [
+    "gio-manh",
+    0.2,
+    0.5,
+    5.6
+   ],
+   [
+    "gam",
+    2.0,
+    0.2
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Sau lưng lão, lá cờ đen bay phần phật — trên đó hơn trăm hồn người Vương gia bị phong; gương mặt nào cũng đau đớn; tiếng rên thảm từ cờ vọng ra — gió âm từng hồi.",
+   "at": 0.4
+  }
+ ],
+ "ma": "s77"
+}

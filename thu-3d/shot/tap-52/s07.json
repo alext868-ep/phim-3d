@@ -1,0 +1,139 @@
+{
+ "dai": 5.0,
+ "boicanh": "cho-huyen",
+ "gio": "sang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "phap-tran",
+   "vi": [
+    0.1,
+    2.6,
+    0.6
+   ],
+   "co": 0.9,
+   "mau": "trang",
+   "tu": -3,
+   "dung": [
+    1,
+    0
+   ],
+   "xoay": 0.3,
+   "sang": 0.6
+  },
+  {
+   "loai": "man-sang",
+   "vi": [
+    0.1,
+    1.7000000000000002,
+    0.6
+   ],
+   "r": 0.81,
+   "tu": -3,
+   "mau": 14213352
+  },
+  {
+   "loai": "phun-khi",
+   "nv": "dh",
+   "den_vi": [
+    0.1,
+    2.6,
+    0.6
+   ],
+   "tu": 0.6,
+   "den": 4.0,
+   "mau": [
+    0.1,
+    0.08,
+    0.12
+   ],
+   "day": 0.02,
+   "xoan": 0.4
+  }
+ ],
+ "nv": {
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.7,
+      1.6
+     ],
+     "huong": 90,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.6
+   }
+  },
+  "km": {
+   "ma": "khai-minh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      1.6
+     ],
+     "huong": -90,
+     "tay": "sau"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.6,
+      1.6
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.3,
+       1.5,
+       0.5
+      ],
+      "fingR": "palm"
+     },
+     "t0": 0.2
+    }
+   ]
+  }
+ },
+ "cham": [
+  [
+   0.6,
+   4.0,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3,
+    1.8,
+    4.4
+   ],
+   "nhin": [
+    -0.3,
+    1.8,
+    1
+   ],
+   "fov": 52
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35) saturate(0.8) brightness(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "km",
+   "text": "Đằng đạo hữu đừng kinh — gương cổ của lão phu cần hút khí nguyền rủa giữa ngươi và người ấy.",
+   "at": 0.2,
+   "nv": "km"
+  }
+ ],
+ "ma": "s07"
+}

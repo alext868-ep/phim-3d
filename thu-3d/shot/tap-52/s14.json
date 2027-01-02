@@ -1,0 +1,112 @@
+{
+ "dai": 5.0,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "em": {
+   "ma": "vuong-dao-muoi",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -3,
+      2
+     ],
+     "den": [
+      1.4,
+      8.2
+     ],
+     "t0": 0,
+     "t1": 3.6
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      1.4,
+      8.2
+     ],
+     "huong": -110,
+     "tay": "buong",
+     "t0": 3.6
+    }
+   ],
+   "cam": [
+    [
+     "bat",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.04
+      ]
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     3.6,
+     {
+      "happy": 0.7
+     }
+    ]
+   ]
+  },
+  "vd": {
+   "ma": "vuong-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      8.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quat",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.04
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    3,
+    2.2,
+    12
+   ],
+   "nhin": [
+    0,
+    1.2,
+    5
+   ],
+   "fov": 54
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.25) saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "evd",
+   "text": "Anh — uống bát nước mơ chua giải nhiệt đi.",
+   "at": 3.8,
+   "nv": "em"
+  }
+ ],
+ "ma": "s14"
+}

@@ -1,0 +1,112 @@
+{
+ "dai": 6.0,
+ "boicanh": "phe-tich",
+ "gio": "chang-vang",
+ "bc": {
+  "han": 0.2
+ },
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    2.6,
+    1.2,
+    0.6
+   ],
+   "tu": 4.8,
+   "mau": "trang",
+   "co": 0.6
+  }
+ ],
+ "nv": {
+  "km": {
+   "ma": "khai-minh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.2,
+      0.6
+     ],
+     "huong": 200,
+     "tay": "sau"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      200,
+      200
+     ],
+     "huong": 0,
+     "t0": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6,
+    "blink": 0.4
+   }
+  },
+  "x6": {
+   "ma": "tu-thuc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      0.6
+     ],
+     "huong": 200,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      200,
+      200
+     ],
+     "huong": 0,
+     "t0": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "km",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "km",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.4
+ },
+ "thoai": [
+  {
+   "vai": "km",
+   "text": "Tạo nghiệt thật… Chuyện này ta làm — không biết là đúng hay sai… Nhưng hán tử trung niên này gan dạ bất phàm — cứu được một người, thì cứu một người.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "km"
+  }
+ ],
+ "ma": "s76"
+}

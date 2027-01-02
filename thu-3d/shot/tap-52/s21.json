@@ -1,0 +1,78 @@
+{
+ "dai": 6.0,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac-24t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      10.4
+     ],
+     "huong": 120,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.5,
+    "blink": 0.2
+   },
+   "cam": [
+    [
+     "kiem-bac",
+     "spine",
+     {
+      "pos": [
+       0.05,
+       0.2,
+       -0.15
+      ],
+      "rot": [
+       0,
+       0,
+       0.5
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vt",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.25) saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "chu": [
+  {
+   "text": "Vương Trác",
+   "kieu": "goc",
+   "tu": 2.0,
+   "den": 5.0
+  }
+ ],
+ "ma": "s21"
+}

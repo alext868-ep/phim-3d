@@ -1,0 +1,69 @@
+{
+ "ma": "s82b",
+ "dai": 2.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -6,
+       1.2,
+       0
+      ],
+      [
+       2,
+       0,
+       1.2,
+       0
+      ]
+     ],
+     "lech": 90
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4,
+    2,
+    5
+   ],
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc"
+   },
+   "fov": 50
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.3) hue-rotate(60deg) saturate(0.6) brightness(0.85)",
+  "fade_vao": 0.2,
+  "fade_ra": 0.2
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "dai": 5.0,
+ "boicanh": "dai-trach",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    0,
+    -1
+   ],
+   "r": 14,
+   "tu": -3,
+   "mau": 9461952
+  }
+ ],
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac-24t",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -3.4,
+      4.2
+     ],
+     "den": [
+      -2.9,
+      4.2
+     ],
+     "t0": 0.2,
+     "t1": 0.8
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -2.9,
+      4.2
+     ],
+     "huong": 90,
+     "p": {
+      "spine": [
+       0.5,
+       0,
+       0
+      ],
+      "handR": [
+       -0.1,
+       0.8,
+       0.4
+      ],
+      "handL": [
+       0.1,
+       0.8,
+       0.4
+      ],
+      "fingR": "fist",
+      "fingL": "fist"
+     },
+     "t0": 0.8
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "angry": 0.5
+   }
+  },
+  "vh": {
+   "ma": "vuong-hao-truong-thanh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.0,
+      3.6
+     ],
+     "huong": 90,
+     "tay": "buong"
+    },
+    {
+     "hd": "bi-day",
+     "vi": [
+      -2.0,
+      3.6
+     ],
+     "huong": 90,
+     "den": [
+      -2.6,
+      3.9
+     ],
+     "bay": 0.4,
+     "t0": 0.8
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      -2.6,
+      3.9
+     ],
+     "huong": 90,
+     "t0": 1.2
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 1,
+    "sad": 1
+   }
+  },
+  "km": {
+   "ma": "khai-minh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.4,
+      6.4
+     ],
+     "huong": 60,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.0,
+    1.2,
+    5.2
+   ],
+   "nhin": [
+    -2.7,
+    0.9,
+    4.0
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7) saturate(0.55) hue-rotate(-15deg) contrast(1.15)"
+ },
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.4
+ },
+ "thoai": [
+  {
+   "vai": "vt24",
+   "text": "Vương Hạo — đừng xúc động! Đối phương là lão quái Nguyên Anh!",
+   "to": 0.9,
+   "at": 1.4,
+   "nv": "vt"
+  }
+ ],
+ "ma": "s52"
+}

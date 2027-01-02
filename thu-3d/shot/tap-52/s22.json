@@ -1,0 +1,137 @@
+{
+ "dai": 3.0,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "vd": {
+   "ma": "vuong-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      8.6
+     ],
+     "huong": 180,
+     "tay": "chap"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.6,
+      8.6
+     ],
+     "huong": 180,
+     "p": {
+      "spine": [
+       0.45,
+       0,
+       0
+      ],
+      "handR": [
+       -0.05,
+       1.0,
+       0.3
+      ],
+      "handL": [
+       0.05,
+       1.0,
+       0.3
+      ],
+      "fingR": "om",
+      "fingL": "om"
+     },
+     "t0": 0.2
+    }
+   ],
+   "cam": [],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "em": {
+   "ma": "vuong-dao-muoi",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      1.4,
+      8.2
+     ],
+     "den": [
+      1.0,
+      8.0
+     ],
+     "t0": 0.2,
+     "t1": 0.8
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      8.0
+     ],
+     "huong": 180,
+     "tay": "buong",
+     "t0": 0.8
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.8,
+    "sad": 0.4
+   }
+  },
+  "vt": {
+   "ma": "vuong-trac-24t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      10.4
+     ],
+     "huong": 120,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vd",
+    "bo": "nguc",
+    "goc": -40,
+    "xa": 1.5,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vd",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.25) saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "vd",
+   "text": "Trác… Trác thiếu gia!",
+   "at": 0.2,
+   "nv": "vd"
+  }
+ ],
+ "ma": "s22"
+}

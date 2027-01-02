@@ -1,0 +1,94 @@
+{
+ "dai": 4.0,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "vd": {
+   "ma": "vuong-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      8.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": []
+  },
+  "em": {
+   "ma": "vuong-dao-muoi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      8.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vt": {
+   "ma": "vuong-trac-24t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      10.4
+     ],
+     "huong": 120,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.3
+   },
+   "nhin": [
+    [
+     0,
+     "nv:vd"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vt",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.25) saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "vt24",
+   "text": "Vương Đào — chuyện về Vương Lâm, ai nói với ngươi? Nói thế nào?",
+   "at": 0.6,
+   "nv": "vt"
+  }
+ ],
+ "ma": "s24"
+}

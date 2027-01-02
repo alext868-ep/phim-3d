@@ -1,0 +1,424 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "chieu",
+ "bc": {
+  "han": 0
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    0,
+    -1
+   ],
+   "r": 14,
+   "tu": -3,
+   "mau": 9461952
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    0,
+    0.2,
+    0
+   ],
+   "cao": 0.6,
+   "n": 18,
+   "co": 2.2,
+   "a": 0.4,
+   "mau": [
+    0.55,
+    0.52,
+    0.5
+   ]
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    -6,
+    0.1,
+    -4
+   ],
+   "cao": 0.4,
+   "n": 8,
+   "co": 1.6,
+   "a": 0.3,
+   "mau": [
+    0.45,
+    0.43,
+    0.42
+   ]
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    6,
+    0.1,
+    -5
+   ],
+   "cao": 0.4,
+   "n": 8,
+   "co": 1.6,
+   "a": 0.3,
+   "mau": [
+    0.45,
+    0.43,
+    0.42
+   ]
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    -5,
+    0.1,
+    5
+   ],
+   "cao": 0.4,
+   "n": 8,
+   "co": 1.6,
+   "a": 0.3,
+   "mau": [
+    0.45,
+    0.43,
+    0.42
+   ]
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    5,
+    0.1,
+    5
+   ],
+   "cao": 0.4,
+   "n": 8,
+   "co": 1.6,
+   "a": 0.3,
+   "mau": [
+    0.45,
+    0.43,
+    0.42
+   ]
+  }
+ ],
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac-24t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.4,
+      4.2
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   },
+   "nhin": [
+    [
+     0,
+     "nv:dh"
+    ]
+   ],
+   "khong_chop": true
+  },
+  "vh": {
+   "ma": "vuong-hao-truong-thanh",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -2.6,
+      3.9
+     ],
+     "huong": 90
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "sad": 1,
+    "blink": 0.4
+   }
+  },
+  "km": {
+   "ma": "khai-minh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.4,
+      6.4
+     ],
+     "huong": 60,
+     "tay": "sau"
+    }
+   ]
+  },
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.2,
+      4.2
+     ],
+     "huong": -60,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  },
+  "x0": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      0.6
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   }
+  },
+  "x1": {
+   "ma": "dan-lang-2",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.9,
+      0.6
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   }
+  },
+  "x2": {
+   "ma": "cha-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.8,
+      0.6
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   }
+  },
+  "x3": {
+   "ma": "me-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.7,
+      0.6
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   }
+  },
+  "x4": {
+   "ma": "tam-thuc-to",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.6,
+      0.6
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   }
+  },
+  "x5": {
+   "ma": "cha-vuong-trac",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      1.5
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   }
+  },
+  "x6": {
+   "ma": "tu-thuc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.3,
+      1.8
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:dh"
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.7,
+    "sad": 0.5
+   },
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.8,
+      "happy": 0.4
+     }
+    ],
+    [
+     3.4,
+     {
+      "surprised": 0.8
+     }
+    ]
+   ]
+  },
+  "x7": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.8,
+      1.5
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   }
+  },
+  "x8": {
+   "ma": "dan-lang-2",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.7,
+      1.5
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   }
+  },
+  "x9": {
+   "ma": "me-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.6,
+      1.5
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "x6",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "x6",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7) saturate(0.55) hue-rotate(-15deg) contrast(1.15)"
+ },
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.4
+ },
+ "thoai": [
+  {
+   "vai": "ttu",
+   "text": "Thượng tiên — Vương gia ta sao có người giết được huyền tôn ngài? Mấy trăm năm nay — Vương gia chỉ có ba người tu tiên……",
+   "at": 0.3,
+   "nv": "x6"
+  }
+ ],
+ "ma": "s64"
+}

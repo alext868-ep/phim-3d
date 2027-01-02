@@ -1,0 +1,174 @@
+{
+ "dai": 4.0,
+ "boicanh": "dai-trach",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    0,
+    -1
+   ],
+   "r": 14,
+   "tu": -3,
+   "mau": 9461952
+  },
+  {
+   "loai": "man-sang",
+   "vi": [
+    6.3,
+    0,
+    -1
+   ],
+   "r": 2.0,
+   "tu": -3,
+   "den": 1.2,
+   "mau": 9461952
+  },
+  {
+   "loai": "bui-no",
+   "vi": [
+    6.3,
+    1.0,
+    -1
+   ],
+   "tu": 1.2,
+   "co": 1.6,
+   "mau": [
+    0.6,
+    0.55,
+    0.5
+   ]
+  }
+ ],
+ "nv": {
+  "p0": {
+   "ma": "tam-thuc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.0,
+      -1.2
+     ],
+     "huong": -60,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 1,
+    "sad": 0.8
+   }
+  },
+  "p1": {
+   "ma": "tam-tham",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.6,
+      -0.6
+     ],
+     "huong": -60,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 1,
+    "sad": 0.8
+   }
+  },
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.699999999999999,
+      0.0
+     ],
+     "huong": 120,
+     "tay": "sau"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      4.699999999999999,
+      0.0
+     ],
+     "huong": -120,
+     "tay": "sau",
+     "t0": 0.4,
+     "tu_huong": 120,
+     "xoay": 0.3
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      4.699999999999999,
+      0.0
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.4,
+       1.3,
+       0.5
+      ],
+      "fingR": "palm"
+     },
+     "t0": 1.0
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  }
+ },
+ "cham": [
+  [
+   0.4,
+   3.0,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2.8,
+    1.7,
+    2.8
+   ],
+   "nhin": [
+    5.6,
+    1.2,
+    -1
+   ],
+   "fov": 52
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7) saturate(0.55) hue-rotate(-15deg) contrast(1.15)",
+  "va": [
+   [
+    1.2,
+    0.12
+   ]
+  ]
+ },
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.4
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Hai người ấy — chính là Tam thúc, Tam thẩm của Vương Lâm — cha mẹ của Vương Hạo.",
+   "at": 2.0
+  }
+ ],
+ "ma": "s50"
+}

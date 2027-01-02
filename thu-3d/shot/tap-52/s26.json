@@ -1,0 +1,111 @@
+{
+ "dai": 7.6,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "vd": {
+   "ma": "vuong-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      8.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": []
+  },
+  "em": {
+   "ma": "vuong-dao-muoi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      8.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vt": {
+   "ma": "vuong-trac-24t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      10.4
+     ],
+     "huong": 120,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "blink": 0.3
+   },
+   "nhin": [
+    [
+     0,
+     [
+      -6,
+      2,
+      16
+     ]
+    ]
+   ],
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vt",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.25) saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.4
+ },
+ "thoai": [
+  {
+   "vai": "vt24",
+   "text": "Phế vật…… e rằng so với y — ta mới là phế vật.",
+   "to": 0.8,
+   "at": 0.8,
+   "nv": "vt"
+  },
+  {
+   "vai": "vt24",
+   "text": "Y có dũng khí rời khỏi môn phái… điểm này — ta không có……",
+   "to": 0.8,
+   "nv": "vt"
+  }
+ ],
+ "ma": "s26"
+}

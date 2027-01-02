@@ -1,0 +1,51 @@
+{
+ "dai": 2.6,
+ "boicanh": "dai-trach",
+ "gio": "chieu",
+ "bc": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2,
+    14
+   ],
+   "nhin": [
+    0,
+    2,
+    0
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0)"
+ },
+ "chu": [
+  {
+   "text": "TIÊN NGHỊCH",
+   "phu": "Tập 52: Điệu kiếp",
+   "kieu": "tieu-de",
+   "tu": 0.2,
+   "den": 2.4
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "trong",
+    0.2,
+    0.6
+   ],
+   [
+    "chuong",
+    0.3,
+    0.3,
+    2.5
+   ]
+  ],
+  "nhac": "im"
+ },
+ "ma": "s02"
+}

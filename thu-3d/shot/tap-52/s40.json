@@ -1,0 +1,144 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    1.45,
+    0.15
+   ],
+   "tu": 0.6,
+   "mau": "do",
+   "co": 0.08
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       0,
+       1.2,
+       0
+      ],
+      [
+       5,
+       0,
+       1.2,
+       0
+      ]
+     ],
+     "lech": 90
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "p": {
+      "cao": 1.2,
+      "handR": [
+       0.02,
+       1.35,
+       0.2
+      ],
+      "fingR": "palm",
+      "spine": [
+       0.25,
+       0,
+       0
+      ]
+     },
+     "t0": 0.6
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     0.6,
+     {
+      "aa": 0.6,
+      "sad": 0.8,
+      "surprised": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "cham": [
+  [
+   0.4,
+   3.6,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": -30,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "va": [
+   [
+    0.6,
+    0.12
+   ]
+  ]
+ },
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.4
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Cơn đau ấy không phải vết thương thân thể — mà là cơn đau của linh hồn, đến từ nơi hư vô mờ mịt.",
+   "at": 1.6
+  }
+ ],
+ "ma": "s40"
+}

@@ -1,0 +1,117 @@
+{
+ "dai": 5.0,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "vd": {
+   "ma": "vuong-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      8.6
+     ],
+     "huong": 110,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quat",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.04
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:em"
+    ],
+    [
+     3.6,
+     [
+      4,
+      30,
+      30
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "happy": 0.6
+     }
+    ],
+    [
+     3.6,
+     {
+      "surprised": 0.9
+     }
+    ]
+   ]
+  },
+  "em": {
+   "ma": "vuong-dao-muoi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.4,
+      8.2
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vd"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vd",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vd",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.25) saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "vd",
+   "text": "Chuyện này anh biết thật. Vị thiếu gia thứ ba tên là Vương Lâm — không sánh được với Hạo thiếu gia họ đâu, nghe nói là……",
+   "at": 0.3,
+   "nv": "vd"
+  }
+ ],
+ "ma": "s19"
+}

@@ -1,0 +1,133 @@
+{
+ "dai": 5.0,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "khoi",
+   "vi": [
+    0,
+    0.1,
+    9
+   ],
+   "cao": 0.6,
+   "n": 8,
+   "co": 1.2,
+   "a": 0.12,
+   "mau": [
+    1,
+    0.95,
+    0.85
+   ]
+  }
+ ],
+ "nv": {
+  "vd": {
+   "ma": "vuong-dao",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.6,
+      8.6
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.38,
+       1.05,
+       0.3
+      ],
+      "fingR": "cam"
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.6,
+      8.6
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.3,
+       1.15,
+       0.38
+      ],
+      "fingR": "cam"
+     },
+     "t0": 0.6
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.6,
+      8.6
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.38,
+       1.05,
+       0.3
+      ],
+      "fingR": "cam"
+     },
+     "t0": 1.2
+    }
+   ],
+   "cam": [
+    [
+     "quat",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.04
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vd",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vd",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.25) saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "vd",
+   "text": "Cái trời chết tiệt — nóng không cho người ta sống.",
+   "at": 0.6,
+   "nv": "vd"
+  }
+ ],
+ "ma": "s13"
+}

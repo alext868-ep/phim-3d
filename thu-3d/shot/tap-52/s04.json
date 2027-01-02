@@ -1,0 +1,88 @@
+{
+ "dai": 7.0,
+ "boicanh": "cho-huyen",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.7,
+      1.6
+     ],
+     "huong": 90,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   },
+   "nhin": [
+    [
+     0,
+     "nv:km"
+    ]
+   ]
+  },
+  "km": {
+   "ma": "khai-minh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      1.6
+     ],
+     "huong": -90,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:dh"
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "km",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "km",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35) saturate(0.8) brightness(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "km",
+   "text": "Đằng đạo hữu — người ấy ta đã tính ra cho ngươi rồi — đang ở Quyết Minh cốc. Sao ngươi còn muốn tìm chí thân của hắn? Thôi đi, Đằng đạo hữu — oan có đầu nợ có chủ. Giận lây sang phàm nhân — chuyện này truyền ra, khó nghe lắm.",
+   "at": 0.3,
+   "nv": "km"
+  }
+ ],
+ "ma": "s04"
+}

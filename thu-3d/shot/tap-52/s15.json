@@ -1,0 +1,129 @@
+{
+ "dai": 5.0,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "vd": {
+   "ma": "vuong-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      8.6
+     ],
+     "huong": 110,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.6,
+      8.6
+     ],
+     "huong": 110,
+     "p": {
+      "handR": [
+       -0.05,
+       1.5,
+       0.2
+      ],
+      "fingR": "cam",
+      "head": [
+       -0.3,
+       0,
+       0
+      ]
+     },
+     "t0": 0.3
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      8.6
+     ],
+     "huong": 110,
+     "tay": "buong",
+     "t0": 1.6
+    }
+   ],
+   "cam": [
+    [
+     "bat",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.04
+      ]
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     1.6,
+     {
+      "happy": 0.8
+     }
+    ]
+   ]
+  },
+  "em": {
+   "ma": "vuong-dao-muoi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.4,
+      8.2
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vd"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vd",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vd",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.25) saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "vd",
+   "text": "Các ông chủ biết hưởng thật — nước mơ chua ướp lạnh ngon quá! Em — lúc ra, không để Hạo thiếu gia thấy chứ?",
+   "at": 1.8,
+   "nv": "vd"
+  }
+ ],
+ "ma": "s15"
+}

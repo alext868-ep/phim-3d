@@ -1,0 +1,122 @@
+{
+ "dai": 5.0,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "vd": {
+   "ma": "vuong-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      8.6
+     ],
+     "huong": 110,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quat",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.04
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:em"
+    ]
+   ]
+  },
+  "em": {
+   "ma": "vuong-dao-muoi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.4,
+      8.2
+     ],
+     "huong": -110,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.4,
+      8.2
+     ],
+     "huong": -110,
+     "p": {
+      "handR": [
+       -0.38,
+       1.1,
+       0.32
+      ],
+      "fingR": "cam"
+     },
+     "t0": 0.3
+    }
+   ],
+   "cam": [
+    [
+     "quat",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.04
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "em",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.85,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "em",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.25) saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "evd",
+   "text": "Anh yên tâm — thiếu gia không thấy em đâu, em nhân lúc thiếu gia không để ý mới chạy ra. Mà Hạo thiếu gia tốt lắm — có thấy cũng chẳng sao.",
+   "at": 0.4,
+   "nv": "em"
+  }
+ ],
+ "ma": "s16"
+}

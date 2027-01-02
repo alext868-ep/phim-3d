@@ -1,0 +1,122 @@
+{
+ "dai": 6.0,
+ "boicanh": "dai-trach",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "vd": {
+   "ma": "vuong-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      8.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": []
+  },
+  "em": {
+   "ma": "vuong-dao-muoi",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      8.0
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ]
+  },
+  "vt": {
+   "ma": "vuong-trac-24t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      10.4
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.3
+   },
+   "nhin": [
+    [
+     0,
+     "nv:vh"
+    ]
+   ]
+  },
+  "vh": {
+   "ma": "vuong-hao-truong-thanh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.2,
+      8.4
+     ],
+     "huong": 30,
+     "tay": "buong"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:vt"
+    ]
+   ],
+   "bieucam": [
+    [
+     2.6,
+     {
+      "happy": 0.3,
+      "sad": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4.6,
+    1.6,
+    9.6
+   ],
+   "nhin": [
+    -1.9,
+    1.4,
+    9.4
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.25) saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "vt24",
+   "text": "Không biết giờ y mạnh tới đâu…… chắc cũng phải tới tầng mười lăm rồi.",
+   "at": 0.3,
+   "nv": "vt"
+  },
+  {
+   "vai": "vhtt",
+   "text": "Ta giờ mới tầng bảy. Không ngờ mới vài năm — đã cách xa nhau đến thế.",
+   "nv": "vh"
+  }
+ ],
+ "ma": "s30a"
+}

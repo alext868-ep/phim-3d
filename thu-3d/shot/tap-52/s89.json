@@ -1,0 +1,155 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "man-sang",
+   "vi": [
+    4,
+    0,
+    -1
+   ],
+   "r": 10,
+   "tu": 0.6,
+   "mau": 7383272
+  },
+  {
+   "loai": "suong-gia",
+   "nv": "vl",
+   "tu": 0.4
+  },
+  {
+   "loai": "vat",
+   "ten": "ngoc-gian",
+   "vi": [
+    4.12,
+    1.55,
+    -1.035
+   ],
+   "rot": [
+    0,
+    0,
+    1.5708
+   ],
+   "co": 0.25,
+   "mau": [
+    0.6,
+    0.05,
+    0.05
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ngoc-gian",
+   "vi": [
+    4.12,
+    1.55,
+    -0.965
+   ],
+   "rot": [
+    0,
+    0,
+    1.5708
+   ],
+   "co": 0.25,
+   "mau": [
+    0.6,
+    0.05,
+    0.05
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      4,
+      -1
+     ],
+     "huong": 90
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "mau": [
+    0.82,
+    0.88,
+    1.0
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "relaxed": 0.2,
+    "blink": 0.1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28,
+   "den": {
+    "fov": 24
+   }
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.6
+ },
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.4
+ },
+ "chu": [
+  {
+   "text": "Tập sau: Cực cảnh giáng thế",
+   "kieu": "giua",
+   "tu": 4.0,
+   "den": 5.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Khoảnh khắc ấy — cảnh giới \"cực\" trong linh lực Vương Lâm leo thang không ngừng. Cực cảnh — vô sở bất dụng kỳ cực.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s89"
+}

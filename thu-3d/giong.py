@@ -44,6 +44,12 @@ VAI = {
     'tnah': ('vi-VN-NamMinhNeural', '+10%', '+8Hz', '+0%'),  # thanh niên áo hoa Thiên Đạo Môn: cợt nhả
     'tdm1': ('vi-VN-NamMinhNeural', '-4%', '-18Hz', '+5%'),  # sư huynh Thiên Đạo Môn: âm trầm
     'km': ('vi-VN-NamMinhNeural', '-8%', '-14Hz', '+0%'),  # Khải Minh: tiên phong đạo cốt, ôn tồn
+    'vd': ('vi-VN-NamMinhNeural', '+14%', '+4Hz', '+0%'),  # Vương Đào gia nhân: nhanh nhảu
+    'evd': ('vi-VN-HoaiMyNeural', '+10%', '+14Hz', '+0%'),  # em gái Vương Đào: tì nữ trẻ
+    'vt24': ('vi-VN-NamMinhNeural', '-2%', '-8Hz', '+0%'),  # Vương Trác 24: trầm, tang thương
+    'vhtt': ('vi-VN-NamMinhNeural', '+0%', '-16Hz', '+5%'),  # Vương Hạo trưởng thành: dày, u hoài
+    'ttu': ('vi-VN-NamMinhNeural', '+4%', '-20Hz', '+5%'),  # Tứ thúc: giang hồ, gan góc
+    'cvt': ('vi-VN-NamMinhNeural', '+2%', '-12Hz', '+0%'),  # cha Vương Trác: run rẩy
     'dhn': ('vi-VN-NamMinhNeural', '-10%', '-38Hz', '+5%'),  # Đằng Hoá Nguyên: lão tổ, trầm, uy, sát khí
     'na': ('vi-VN-NamMinhNeural', '-6%', '-30Hz', '+5%'),  # nguyên anh Đằng Hoá Nguyên: nhỏ, gắt
     'dl': ('vi-VN-NamMinhNeural', '+6%', '-2Hz', '+0%'), 'dga': ('vi-VN-NamMinhNeural', '-8%', '-28Hz', '+0%'), 'css': ('vi-VN-NamMinhNeural', '-10%', '-14Hz', '-5%'), 'ddg': ('vi-VN-NamMinhNeural', '+8%', '-6Hz', '+0%'),  # Đằng Lệ, Đằng Giáp/Ất, chủ sạp sách, đệ tử Đằng gia

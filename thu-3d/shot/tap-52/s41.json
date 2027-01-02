@@ -1,0 +1,189 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "phi-kiem-la",
+   "duong": [
+    [
+     0,
+     0,
+     1.1,
+     0
+    ],
+    [
+     5,
+     0,
+     1.1,
+     0
+    ]
+   ],
+   "mau": [
+    [
+     0,
+     "luc"
+    ]
+   ],
+   "co": 0.9
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -4,
+       1.2,
+       0
+      ],
+      [
+       5,
+       8,
+       1.6,
+       -2
+      ]
+     ],
+     "lech": 90
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "mau": [
+    0.9,
+    0.86,
+    0.86
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "angry": 0.7
+   }
+  },
+  "t0": {
+   "ma": "trung-nien-mat-vang",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0.4,
+       -14.0,
+       1.2,
+       0.0
+      ],
+      [
+       4.4,
+       4.0,
+       1.2,
+       0.0
+      ]
+     ],
+     "lech": 90
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  },
+  "t1": {
+   "ma": "su-huynh-thien-dao",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0.4,
+       -15.2,
+       1.2,
+       0.8
+      ],
+      [
+       4.4,
+       2.8,
+       1.2,
+       0.8
+      ]
+     ],
+     "lech": 90
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  },
+  "t2": {
+   "ma": "su-ty-thien-dao",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0.4,
+       -16.4,
+       1.2,
+       1.6
+      ],
+      [
+       4.4,
+       1.6,
+       1.2,
+       1.6
+      ]
+     ],
+     "lech": 90
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -40,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.4
+ },
+ "ma": "s41"
+}

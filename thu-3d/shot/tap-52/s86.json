@@ -1,0 +1,88 @@
+{
+ "dai": 4.0,
+ "boicanh": "man-hoang",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      4,
+      -1
+     ],
+     "huong": 90
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 1,
+    "sad": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -10,
+    "xa": 0.4
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     0.03,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "hk": {
+  "loc": "brightness(2.6) contrast(0.6) saturate(0.2)",
+  "fade_vao": 0.6
+ },
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.4,
+  "sfx": [
+   [
+    "huyen-ao",
+    0.2,
+    0.6,
+    3.6
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Rồi Vương Lâm nhìn thấy — một cảnh tượng cậu sẽ ghi nhớ suốt đời.",
+   "at": 0.4
+  }
+ ],
+ "ma": "s86"
+}

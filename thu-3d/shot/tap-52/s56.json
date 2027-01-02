@@ -1,0 +1,181 @@
+{
+ "dai": 6.0,
+ "boicanh": "dai-trach",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    0,
+    -1
+   ],
+   "r": 14,
+   "tu": -3,
+   "mau": 9461952
+  }
+ ],
+ "nv": {
+  "vt": {
+   "ma": "vuong-trac-24t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.4,
+      4.2
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.9,
+    "surprised": 0.6
+   },
+   "nhin": [
+    [
+     0,
+     "nv:dh"
+    ]
+   ],
+   "khong_chop": true
+  },
+  "vh": {
+   "ma": "vuong-hao-truong-thanh",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -2.6,
+      3.9
+     ],
+     "huong": 90,
+     "p": {
+      "spine": [
+       0.6,
+       0,
+       0
+      ],
+      "handL": [
+       0.1,
+       0.8,
+       0.35
+      ],
+      "handR": [
+       -0.1,
+       0.8,
+       0.35
+      ],
+      "fingL": "om",
+      "fingR": "om"
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -2.6,
+      3.9
+     ],
+     "huong": 90,
+     "p": {
+      "spine": [
+       -0.1,
+       0,
+       0
+      ],
+      "head": [
+       -0.3,
+       0,
+       0
+      ]
+     },
+     "t0": 3.6
+    }
+   ],
+   "cam": [
+    [
+     "ao-xam",
+     "leftHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.08
+      ],
+      "scale": 1.0
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 1,
+      "blink": 0.6
+     }
+    ],
+    [
+     3.6,
+     {
+      "angry": 1,
+      "aa": 1,
+      "sad": 1
+     }
+    ]
+   ]
+  },
+  "km": {
+   "ma": "khai-minh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.4,
+      6.4
+     ],
+     "huong": 60,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.6,
+    1.0,
+    4.9
+   ],
+   "nhin": [
+    -2.6,
+    0.8,
+    3.9
+   ],
+   "fov": 40,
+   "den": {
+    "fov": 34
+   }
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7) saturate(0.55) hue-rotate(-15deg) contrast(1.15)"
+ },
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.4
+ },
+ "thoai": [
+  {
+   "vai": "vhtt",
+   "text": "Vì saoooo!!!!",
+   "to": 1.35,
+   "at": 3.8,
+   "nv": "vh"
+  }
+ ],
+ "ma": "s56"
+}

@@ -1,0 +1,96 @@
+{
+ "dai": 5.0,
+ "boicanh": "cho-huyen",
+ "gio": "sang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "bao-tai",
+   "vi": [
+    1.2,
+    0.2,
+    0.5
+   ],
+   "co": 1.0
+  },
+  {
+   "loai": "vat",
+   "ten": "tuong-go",
+   "vi": [
+    0.6,
+    0.8,
+    0.3
+   ],
+   "co": 3
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.8,
+      0.2
+     ],
+     "huong": 180,
+     "p": {
+      "spine": [
+       0.4,
+       0,
+       0
+      ],
+      "handR": [
+       -0.1,
+       0.9,
+       0.4
+      ],
+      "handL": [
+       0.1,
+       0.9,
+       0.4
+      ],
+      "fingR": "cam",
+      "fingL": "cam"
+     }
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -2,
+    1.6,
+    4.5
+   ],
+   "nhin": [
+    0.5,
+    1,
+    0
+   ],
+   "fov": 52,
+   "den": {
+    "vi": [
+     2,
+     1.6,
+     4.5
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.25) saturate(1.15) brightness(1.08) contrast(1.05)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương gia xuất thân thợ mộc; trong trấn có mấy xưởng, mấy cửa tiệm lớn nhỏ. Trong mắt người ngoài — Vương gia gần như là tộc lớn nhất trong vòng mấy chục dặm. Cả trấn — xa hoa nhất, là đại trạch tổ của Vương gia.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s12"
+}
