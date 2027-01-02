@@ -62,3 +62,7 @@ s13: tay tc che mặt t=1.4 → engine hạ tay (sửa shot cho gọn)
 s15: tay tc che mặt t=1.7 → engine hạ tay (sửa shot cho gọn)
 s16: tay tc che mặt t=2.5 → engine hạ tay (sửa shot cho gọn)
 s16: tay tyh che mặt t=2.9 → engine hạ tay (sửa shot cho gọn)
+s22: qc2 chìm 0.30m → bù; qc1 chìm 0.30m → bù
+s24: qc5 chìm 0.30m → bù
+s26: qc0 chìm 0.30m → bù
+s32: qc5 chìm 0.30m → bù

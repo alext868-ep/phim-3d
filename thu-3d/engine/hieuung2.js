@@ -681,4 +681,11 @@ export function dayLam(k, o) {
   k.capNhat.push(t => { const sang = o.sang != null && t >= o.sang ? Math.min(1, (t - o.sang) / 0.3) : 0;
     for (let i = 0; i < N; i++) { const u = i / (N - 1), P = diem(u, t, 0), Q = diem(Math.min(1, u + 0.03), t, 0); DOT[i].position.copy(P); DOT[i].lookAt(Q); DOT[i].rotateX(Math.PI / 2); if (i % 2 === 0) k.FX.emit(P.clone().add(V(0, 0.03, 0)), 0.02 + sang * 0.05, [0.3, 0.6, 1], 0.45 + sang * 0.55); }
     if (o.quat != null) { const d = t - o.quat; NH.forEach((arr, q) => { const mo = clamp((d - 0.2 - q * 0.15) / 0.6, 0, 1); arr.forEach((m, i) => { const u = i / 13 * mo; const goc = P0[0]; const a = d < 2.5 ? 1 - clamp((d - 1.5) / 1.0, 0, 1) : 0; const P = goc.clone().add(V(Math.cos(q * 1.6 + u * 3) * u * 1.4, a * u * 1.2 * (0.7 + 0.3 * Math.sin(d * 11 + q)) + 0.04, Math.sin(q * 1.6 + u * 3) * u * 1.4)); m.position.copy(P); m.visible = mo > 0; if (i % 3 === 0 && mo > 0) k.FX.emit(P, 0.02, [0.3, 0.6, 1], 0.5); }); }); } });
+// người cháy thành tro: lửa toon trùm thân từ o.tu, thân biến mất sau o.chay giây, lửa tắt dần còn tro bay. o {nv, tu, chay=0.55, den, to}
+export function chayTan(k, ctx, o) {
+  const nv = ctx.nv[o.nv]; if (!nv) return; const g = new THREE.Group(); k.scene.add(g); g.visible = false; luaChay(k, g, { to: o.to ?? 1.9, sang: o.sang ?? 0 });
+  const tu = o.tu ?? 0, chay = o.chay ?? 0.55, het = o.den ?? tu + 1.9;
+  k.capNhat.push(t => { const d = t - tu; const q = nv.root.position.clone(), dd = nv.diem('dau'); if (dd.y - q.y < 1.0) { q.x = (q.x + dd.x) / 2; q.z = (q.z + dd.z) / 2; } g.position.set(q.x, q.y - 0.2, q.z); g.visible = d >= 0 && t < het; if (d < 0) { return; }
+    const a = clamp(d / 0.25, 0.05, 1) * clamp((het - t) / 0.9, 0.05, 1); g.scale.set(0.75 + 0.25 * a, a, 0.75 + 0.25 * a); if (d >= chay) nv.vrm.scene.visible = false;
+    if (d >= chay * 0.6) for (let i = 0; i < 110; i++) { const e = d - chay * 0.6 - hash(i, 3) * 0.5; if (e < 0 || e > 2.2) continue; const f = 1 - e / 2.2; const c = hash(i, 9) < 0.3 && e < 0.9 ? [1, 0.42, 0.1] : [0.1, 0.09, 0.09]; k.DUST.emit(V(q.x + (hash(i, 4) - 0.5) * 0.7 + Math.sin(e * 3 + i) * 0.15, q.y + hash(i, 5) * 1.6 + e * (0.5 + hash(i, 6) * 0.7), q.z + (hash(i, 7) - 0.5) * 0.7), 0.02 + hash(i, 8) * 0.045, c, 0.9 * f); } });
 }

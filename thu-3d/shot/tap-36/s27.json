@@ -7,16 +7,6 @@
  },
  "hu": [
   {
-   "loai": "vat",
-   "ten": "lo-suoi",
-   "vi": [
-    -1.8,
-    0,
-    10.8
-   ],
-   "co": 0.6
-  },
-  {
    "loai": "vet-sang",
    "a": [
     -2.1,
@@ -41,6 +31,16 @@
    "tu": 1.8,
    "mau": "vang",
    "co": 0.4
+  },
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    -1.1,
+    0,
+    10.7
+   ],
+   "co": 0.6
   }
  ],
  "nv": {
@@ -290,7 +290,7 @@
   }
  ],
  "hk": {
-  "loc": "brightness(0.78)"
+  "loc": "brightness(1.0) saturate(0.95)"
  },
  "am": {
   "sfx": [

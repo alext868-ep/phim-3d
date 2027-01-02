@@ -8,6 +8,7 @@ const GIO = {
   'chang-vang': { sun: [0xff9a6a, 1.6], sunPos: [-6, 3, 5], hemi: [0x9a90c0, 0x3a2a2a, 0.95], fog: [0x5a3a50, 18, 120], sky: [[0.12, 0.1, 0.27], [0.5, 0.28, 0.42], [0.98, 0.55, 0.32]], sunDir: [-0.75, 0.05, 0.66] },
   'dem': { sun: [0x8fb0ff, 0.9], sunPos: [5, 8, -4], hemi: [0x4a5a90, 0x1a1420, 0.75], fog: [0x141a30, 18, 110], sky: [[0.02, 0.03, 0.09], [0.06, 0.08, 0.18], [0.14, 0.15, 0.28]], sunDir: [0.4, 0.5, -0.75], moon: true },
   'sang-suong': { sun: [0xfff0dc, 1.5], sunPos: [5, 6, 4], hemi: [0xdfe6f0, 0x80786a, 1.25], fog: [0xd8dde2, 6, 60], sky: [[0.62, 0.7, 0.8], [0.85, 0.87, 0.88], [0.93, 0.92, 0.9]], sunDir: [0.6, 0.25, 0.7] },
+  'rang-dong': { sun: [0xffd2b0, 2.0], sunPos: [5, 4, 4], hemi: [0xc8b8dc, 0x6a5a62, 1.1], fog: [0xc8a0b0, 30, 190], sky: [[0.2, 0.2, 0.44], [0.66, 0.44, 0.62], [1.0, 0.66, 0.56]], sunDir: [-0.9, 0.06, -0.3] },
   'sang': { sun: [0xfff4e0, 2.6], sunPos: [5, 7, 4], hemi: [0xe0ecff, 0x80704a, 1.1], fog: [0xc8d8e8, 30, 160], sky: [[0.35, 0.58, 0.9], [0.65, 0.8, 0.95], [0.9, 0.92, 0.9]], sunDir: [0.6, 0.35, 0.7] },
   'trua': { sun: [0xfffbf0, 3.0], sunPos: [3, 9, 3], hemi: [0xe8f0ff, 0x80704a, 1.1], fog: [0xd0e0f0, 40, 220], sky: [[0.3, 0.55, 0.92], [0.6, 0.78, 0.96], [0.88, 0.92, 0.95]], sunDir: [0.3, 0.9, 0.3] },
   'hoang-hon': { sun: [0xffb184, 1.9], sunPos: [-8, 2.5, 3], hemi: [0xb4aed0, 0x4a4258, 1.1], fog: [0x9a6a62, 25, 160], sky: [[0.25, 0.12, 0.25], [0.85, 0.32, 0.22], [1.0, 0.55, 0.25]], sunDir: [-0.9, 0.08, 0.35] },
@@ -606,12 +607,18 @@ export const BOICANH = {
     nui(80, -40, 30, 110, 0x7a90a0); nui(110, -10, 24, 70, 0x8aa0b0);
     k.capNhat.push(t => { for (let i = 0; i < 80; i++) k.DUST.emit(V(70 + (hash(i, 1) - 0.5) * 60 + t * 0.5, 20 + hash(i, 2) * 40, -40 + (hash(i, 3) - 0.5) * 40), 14, (/dem/.test(k.gio || '') ? [0.35, 0.42, 0.6] : [1, 1, 1]), 0.45); for (let i = 0; i < 90; i++) k.DUST.emit(V((hash(i, 6) - 0.5) * 120, -25 + hash(i, 7) * 12, (hash(i, 8) - 0.5) * 120), 12, (/dem/.test(k.gio || '') ? [0.35, 0.42, 0.6] : [1, 1, 1]), 0.5); });
     { const q = rnd(21), cl = []; for (let i = 0; i < 170; i++) { const g = q() * 6.283, d = 15 + Math.pow(q(), 1.4) * 60; cl.push([Math.cos(g) * d, -3.6 - q() * 4 - d * 0.03, Math.sin(g) * d, 6 + q() * 9 + d * 0.06]); } // biển mây bao quanh đỉnh (trước chỉ là dải xám phẳng)
-      const mau = k.gio === 'hoang-hon' ? [0.9, 0.72, 0.68] : k.gio === 'dem' ? [0.3, 0.35, 0.5] : k.gio === 'trang-dem' ? [0.3, 0.37, 0.55] : [0.93, 0.95, 0.98];
+      const mau = k.gio === 'hoang-hon' ? [0.9, 0.72, 0.68] : k.gio === 'rang-dong' ? [0.88, 0.72, 0.8] : k.gio === 'dem' ? [0.3, 0.35, 0.5] : k.gio === 'trang-dem' ? [0.3, 0.37, 0.55] : [0.93, 0.95, 0.98];
       k.capNhat.push(t => { for (const [x, y, z, c] of cl) k.DUST.emit(V(x + Math.sin(t * 0.08 + z) * 2 + t * 0.25, y, z), c, mau, 0.3); });
       manSuong(k, s, mau, -18);
       const dinh = (x, z, r, h, c) => { const pts = []; for (let i = 0; i <= 8; i++) { const y = i / 8; pts.push(new THREE.Vector2(r * Math.pow(1 - y, 1.2) + 0.2, y * h)); } const g = new THREE.LatheGeometry(pts, 11), P = g.attributes.position; for (let i = 0; i < P.count; i++) { const n = 1 + 0.35 * nhieu(P.getX(i) * 0.3, P.getY(i) * 0.3, P.getZ(i) * 0.3 + x); P.setX(i, P.getX(i) * n); P.setZ(i, P.getZ(i) * n); } g.computeVertexNormals(); mesh(g, toon(c), s, [x, -16, z], { cast: false }); };
       for (const [x, z, r, h] of [[-26, -34, 9, 19], [-9, -46, 12, 23], [12, -52, 10, 20], [-44, -20, 11, 21], [-38, 12, 9, 18], [-20, 38, 10, 20], [14, 40, 12, 22], [32, -42, 9, 20]]) dinh(x, z, r, h, 0x62788a); } // các đỉnh núi nhô khỏi mây, cách 35–55 m
-    mayTroi(k); nuiXa(k, { lop: [[150, 25, '#7a90a8', 3], [200, 40, '#98a8c0', 5]] }); return {};
+    if (o.dep) { // đỉnh có tùng cổ ở mép, tảng đá ngồi thứ hai (0.25, 1.25), cỏ dại, nền đá loang
+      for (const [x, z, c] of [[-3.5, 1.6, 0.95], [-3.9, 3.1, 0.7], [-1.9, -3.9, 1.05], [1.6, -3.9, 0.75]]) tungDep(s, x, z, c, Math.round(x * 7 + z * 13));
+      mesh(new THREE.DodecahedronGeometry(0.5), toon(0x8a8276), s, [0.25, 0.16, 1.3], { scale: [1.15, 0.52, 0.95], outline: 0.02 });
+      const loang = toon(0x776f64), co = toon(0x5f7a46, null, { side: THREE.DoubleSide }); for (let i = 0; i < 16; i++) mesh(new THREE.CircleGeometry(0.25 + hash(i, 31) * 0.5, 9), loang, s, [(hash(i, 32) - 0.5) * R * 1.6, 0.006 + i * 0.0004, (hash(i, 33) - 0.5) * R * 1.6], { rot: [-Math.PI / 2, 0, hash(i, 34) * 6], scale: [1, 0.55, 1], cast: false });
+      for (let i = 0; i < 34; i++) { const a = hash(i, 35) * 6.283, r = 1.5 + hash(i, 36) * (R - 1.8), cx = Math.cos(a) * r, cz = Math.sin(a) * r; for (let j = 0; j < 5; j++) mesh(new THREE.ConeGeometry(0.018, 0.16 + hash(i * 5 + j, 37) * 0.16, 3), co, s, [cx + (hash(i * 5 + j, 38) - 0.5) * 0.18, 0.1, cz + (hash(i * 5 + j, 39) - 0.5) * 0.18], { rot: [(hash(i * 5 + j, 40) - 0.5) * 0.7, 0, (hash(i * 5 + j, 41) - 0.5) * 0.7], cast: false }); }
+    }
+    mayTroi(k); nuiXa(k, { lop: k.gio === 'rang-dong' ? [[150, 25, '#8a7a9c', 3], [200, 40, '#b898ac', 5]] : [[150, 25, '#7a90a8', 3], [200, 40, '#98a8c0', 5]] }); return {};
   },
   'trong-xe'(k, o) { // B18 trong xe mui vải đêm: ghế gỗ sau, mui vải, đèn lồng nhỏ lắc đầu xe; ngoài tối
     const m = M(); const s = k.scene; const g = new THREE.Group(); s.add(g); k.xeTrong = g;

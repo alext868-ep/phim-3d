@@ -437,3 +437,18 @@ s33: đèn quá mạnh ở mặt → đã hạ đèn còn 55%
 s44: vl lọt vào đồ vật → đẩy ra 0.47m
 s45: đèn quá mạnh ở mặt → đã hạ đèn còn 47%
 s45: đèn quá mạnh ở mặt → đã hạ đèn còn 46%
+s46: đèn quá mạnh ở mặt → đã hạ đèn còn 43%
+s46: đèn quá mạnh ở mặt → đã hạ đèn còn 42%
+s47: đèn quá mạnh ở mặt → đã hạ đèn còn 47%
+s47: đèn quá mạnh ở mặt → đã hạ đèn còn 46%
+s49: máy mốc 0 bị vật chắn → tiến qua  (vl, t=2.1)
+s51: khung trống (không thấy nhân vật nào) t=0.0
+s51: khung trống (không thấy nhân vật nào) t=0.5
+s53: đèn quá mạnh ở mặt → đã hạ đèn còn 56%
+s53: tay th che mặt t=2.5 → engine hạ tay (sửa shot cho gọn)
+s54: tay th che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s54: đèn quá mạnh ở mặt → đã hạ đèn còn 31%
+s54: đèn quá mạnh ở mặt → đã hạ đèn còn 32%
+s55: đèn quá mạnh ở mặt → đã hạ đèn còn 32%
+s55: người đang nói (vl) mất đầu khỏi khung t=5.5
+s56: đèn quá mạnh ở mặt → đã hạ đèn còn 33%
