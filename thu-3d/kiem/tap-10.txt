@@ -270,3 +270,9 @@ s19: tay vl trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.
 s24: tay ton phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
 s24: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.8 — dùng ấn/ tay tự nhiên, khuỷu gập
 s25: ton chìm 0.16m → bù
+s29: tay ton trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s29: tay ton phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=3.1 — dùng ấn/ tay tự nhiên, khuỷu gập
+s28: tay ton trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.2 — dùng ấn/ tay tự nhiên, khuỷu gập
+s28: tay ton phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=3.1 — dùng ấn/ tay tự nhiên, khuỷu gập
+s30: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s35: máy mốc 1 (trung) vướng khối → xoay về góc 8° t=3.4
