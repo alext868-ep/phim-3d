@@ -24,6 +24,8 @@ export const NGON = {
   'bam-quyet': { f: f4([0.6, 0.9, 0.6], [0.2, 0.2, 0.1], [0.9, 1.1, 0.8], [1.2, 1.3, 1.0]), xoe: [0.05, 0, -0.05, -0.1], cai: [0.9, 0.8, 0.7] }, // cái bấm đốt ngón (bấm quyết tính toán)
   'dinh': { f: f4([0.2, 0.2, 0.15], [0.2, 0.2, 0.15], [0.25, 0.2, 0.15], [0.3, 0.25, 0.2]), xoe: [0.03, 0, -0.03, -0.06], cai: [0.35, 0.05, 0.1] }, // thiền định: ngửa, duỗi mềm, cái chạm nhau
 };
+// kiểu ngón cũ của nhanvat.js (CURL: cong đều mọi khớp quanh một trục, ngón cái một trục) → kiểu chi tiết. 'cam' giữ cũ (cầm đồ do camnam lo).
+export const NGON_CU = { sword: 'kiem-chi', seal: 'kiem-chi', palm: 'chuong', fist: 'nam-quyet', relax: 'mem', om: 'om-cau' };
 // ngón: áp cho một bên (s = 1 phải, -1 trái; cùng quy ước fingers() trong nhanvat.js: cong quanh Z)
 const FNG = ['Index', 'Middle', 'Ring', 'Little'], KH = ['Proximal', 'Intermediate', 'Distal'];
 export function apNgon(nv, side, spec) {

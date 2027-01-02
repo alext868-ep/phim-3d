@@ -1,5 +1,5 @@
 import { ngonCam } from './camnam.js';
-import { NGON, apNgon } from './anquyet.js';
+import { NGON, NGON_CU, apNgon } from './anquyet.js';
 import { apDongTac } from './dongtac.js';
 // NhanVat: nạp .vrm theo mã (thiếu thì dùng tạm Seed-san/Twist đổi màu), tư thế bằng IK, biểu cảm, nhép miệng, cầm đồ
 import { THREE, V, clamp, lerp, hash } from './core.js';
@@ -163,6 +163,7 @@ function ngonTheoCam(nv, side, g) { const s = side === 'left' ? -1 : 1;
   FING.forEach((f, i) => { for (const k of ['Proximal', 'Intermediate', 'Distal']) { const b = nv.B(side + f + k); if (b) b.rotation.set(0, 0, s * g.f[i] * (k === 'Proximal' ? 1 : 0.9)); } });
   for (const k of ['Metacarpal', 'Proximal', 'Distal']) { const b = nv.B(side + 'Thumb' + k); if (b) b.rotation.set(0, -s * g.cai[0] * 0.6, k === 'Metacarpal' ? 0 : -s * g.cai[1]); } }
 function fingers(nv, side, kind) {
+  if (typeof kind === 'string' && NGON_CU[kind] && !nv.ngon_cu) kind = NGON_CU[kind]; // kiểu ngón cũ (cong đều một trục) → ngón chi tiết tương ứng (phim-canh-danh lượt 8); giữ cũ: nv.ngon_cu = true
   if (typeof kind === 'object' || NGON[kind]) { if (apNgon(nv, side, kind)) return; } // ngón chi tiết: thư viện ấn quyết (anquyet.js)
   const s = side === 'left' ? -1 : 1; const curl = CURL[kind] || CURL.relax;
   FING.forEach((f, i) => { for (const k of ['Proximal', 'Intermediate', 'Distal']) { const b = nv.B(side + f + k); if (b) b.rotation.set(0, 0, s * curl[i] * (k === 'Proximal' ? 1 : 0.9)); } });

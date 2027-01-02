@@ -3,6 +3,7 @@
 ## ⚔️ CẢNH ĐÁNH MỚI — RENDER NHÁP ĐOẠN MẪU TRƯỚC (phim-canh-danh 02/01/2027) — ƯU TIÊN
 Chủ dự án: "đánh nhau tệ, nhịp đều chối tỉ". Hệ mới: `shot/tran_dau.py` + `engine/trandau.js` (luật `.claude/skills/phim-3d/canh-danh.md`).
 1. `node opengame_tai.mjs` (nếu chưa có clip) → `node dung_tap.mjs mau-canh-danh --w 854 --h 480` → Releases `mau-canh-danh-nhap.mp4`; soát theo `xuat/TIEN-DO.md` mục CẢNH ĐÁNH MỚI (máy không chui vào người, khoảnh khắc nổ không trắng xoá, clip có chuẩn bị rồi bật, người bị hất đáp trên đài, có khoảng lặng trước đòn khựng).
+1b. **Mẫu mới chờ render nháp (03/01/2027, ưu tiên theo thứ tự)**: `node dung_tap.mjs tran-t24 --w 854 --h 480` (khối đánh Tập 24 viết lại đúng nguyên tác, 81 s, có giọng) · `mau-canh-danh` (lượt 6: hết người che khung, đòn khựng trúng người rõ) · `mau-an-quyet` (ấn quyết, 14 s). Lên Releases `*-nhap.mp4`; đã ghi cả vào `xuat/HANG-RENDER.txt`.
 2. Từ nay mọi tập render lại tự có khựng/ tiếng va theo lực/ cắt theo va chạm ở shot đánh cũ (engine tự nâng) — soát mặt 11 trên nháp, lỗi ghi `kiem/`.
 
 ## 🦴 NÂNG KHUNG XƯƠNG & BIỂU CẢM (chủ dự án 02/01/2027) — làm bằng script trên .vrm (gon_vrm.py hoặc script mới), Vương Lâm trước rồi nhân vật chính

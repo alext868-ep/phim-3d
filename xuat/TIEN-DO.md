@@ -18,6 +18,11 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## CẢNH ĐÁNH LƯỢT 8 (phim-canh-danh 03/01/2027)
+- Tầng chung: 6 kiểu ngón cũ (cong đều một trục) → ngón chi tiết của thư viện ấn quyết — **mọi shot mọi tập** có bàn tay tự nhiên hơn (kiếm chỉ thật, chưởng xoè, nắm có ngón cái bọc, tay buông cong mềm). RENDER LẠI: gộp đợt render lại v4 (không sửa shot).
+- Mẫu chờ Mac: `tran-t24`, `mau-canh-danh`, `mau-an-quyet` (đã ghi `xuat/HANG-RENDER.txt` + VIEC-MAC mục ⚔️ 1b).
+- Trận lớn còn viết tay, cần phim-3d viết lại bằng `tran_kich_ban` theo mẫu `shot/tran-t24/` (đúng nguyên tác, giữ hiệu ứng pháp bảo Mac đã làm — đưa vào `hu` của nhịp): **T35** (Bạch Triển: dẫn lực, roi rắn, ngọc giản, đan bảo), **T39**, **T37**, **T42**, **T38**, **T46**. T29 là trận vây núi (không tay đôi) — giữ cách cũ + engine tự nâng.
+
 ## CẢNH ĐÁNH LƯỢT 7 — TRẬN THẬT ĐẦU TIÊN VIẾT BẰNG CÔNG THỨC (phim-canh-danh 03/01/2027)
 - Tầng chung: `tran_kich_ban` (trận theo nhịp đúng nguyên tác + thoại bình luận đè lên hình + lấp cú dài) — luật `.claude/skills/phim-3d/canh-danh.md` mục 10.
 - **Tập 24 khối đánh viết lại** `shot/tran-t24/` (Triệu Long vs Liễu Phong, 11 nhịp, 81 s, 54 cú, TB 1,5 s, đủ 9 câu thoại + giọng đã tạo). **Mac**: `node dung_tap.mjs tran-t24 --w 854 --h 480` → Releases `tran-t24-nhap.mp4` → phim-review so với T24 cũ (khoảng 1:50–3:20) chấm mặt 11.
