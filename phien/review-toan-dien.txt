@@ -14,3 +14,14 @@ Các phiên khác: đầu mỗi lượt phải đọc xuat/BACKLOG-CAI-TIEN.md v
 Báo cáo ngắn: điểm 14 mặt vòng này, 5 cải tiến chung quan trọng nhất đã giao.
 
 NHỊP: mở đầu lượt, so thời gian cập nhật các tệp trên Releases với vòng review trước (ghi ở đầu xuat/REVIEW-VONG-NN.md gần nhất). Nếu chưa có video mới từ vòng trước → không review lại; chỉ kiểm backlog xem mục nào đã XONG/ quá hạn, nhắc lại ưu tiên, rồi kết thúc lượt ngắn.
+
+
+REVIEW TỔNG THỂ DỰ ÁN (chủ dự án 02/01/2027: 'review tổng thể chứ đâu phải chỉ mình video', từ cái nhỏ nhất): mỗi vòng ngoài 14 mặt video, chấm thêm TẦNG NGUỒN (1–5 điểm + việc cải tiến vào backlog):
+(A) thiết kế nhân vật: khung xương (số khớp, twist, xương lắc tay áo/tóc/tà), biểu cảm (số lượng, độ sâu), texture/ MToon, tỉ lệ, biến thể giai đoạn, đồng nhất giữa các tập;
+(B) đạo cụ & thú: mô hình, điểm cầm, rig/ animation;
+(C) bối cảnh & công thức bối cảnh: tái dùng, chi tiết, hiệu năng;
+(D) engine: kiến trúc hướng đối tượng, thư viện hành động/ tư thế/ kiểu shot/ FX, kiểm tra tự động, tốc độ render, lỗi lặp lại;
+(E) kịch bản & công thức viết shot: trung thành nguyên tác, mẫu shot, chất lượng thoại;
+(F) âm thanh: giọng theo vai, thư viện tiếng động, nhạc;
+(G) quy trình: thời gian mỗi tập, điểm nghẽn (máy chủ/ Mac), git/ dung lượng, tài liệu (skill, ENGINE.md, VIEC-MAC.md) còn đúng không.
+Ưu tiên cải tiến ở tầng nguồn vì nó nâng mọi tập cùng lúc. Ghi vào xuat/REVIEW-VONG-NN.md mục 'Tầng nguồn'.
