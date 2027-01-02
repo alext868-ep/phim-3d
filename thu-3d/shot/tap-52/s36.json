@@ -124,12 +124,11 @@
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "vt",
     "bo": "dau",
-    "goc": -20,
-    "xa": 0.65,
+    "goc": 42,
+    "xa": 0.9,
     "cao": 0
    },
    "nhin": {
@@ -137,15 +136,18 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 26
+   "fov": 30,
+   "t": 0
   }
  ],
  "hk": {
   "loc": "brightness(0.7) saturate(0.55) hue-rotate(-15deg) contrast(1.15)"
  },
- "ma": "s36"
+ "ma": "s36",
+ "cuu_khung": false,
+ "phu_thoai": false
 }

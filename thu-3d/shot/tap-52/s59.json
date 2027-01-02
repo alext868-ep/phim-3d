@@ -409,24 +409,24 @@
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "vt",
     "bo": "dau",
-    "goc": -35,
-    "xa": 0.75,
-    "cao": 0
+    "goc": 22,
+    "xa": 1.15,
+    "cao": -0.35
    },
    "nhin": {
     "nv": "vt",
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.1,
      0
     ]
    },
-   "fov": 28
+   "fov": 32,
+   "t": 0
   }
  ],
  "hk": {
@@ -436,5 +436,7 @@
   "nhac": "tram",
   "nhac_to": 0.4
  },
- "ma": "s59"
+ "ma": "s59",
+ "cuu_khung": false,
+ "phu_thoai": false
 }
