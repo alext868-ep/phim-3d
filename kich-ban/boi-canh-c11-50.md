@@ -92,3 +92,4 @@ Nối tiếp `kich-ban/boi-canh-c1-10.md` (B01–B29 giữ mã). Mã mới từ 
 | B72 | **mạng hang Thi Âm Tông** | lòng đất dưới đầm: hang khổng lồ thông bốn phía, vô số nhánh → hang nhỏ → nhánh… như rễ cây; đường hang đá ẩm, lân quang xanh nhạt | tối, lân quang | 47 → |
 | B73 | hang chính + **trận tám cây gỗ tím** | hang rộng bằng mấy đại điện Hằng Nhạc; **tám cây gỗ tím khổng lồ** khắc ký hiệu cổ dựng vòng; đường sáng huỳnh quang đan **49 vòng sáng** lồng nhau; trên mỗi cây một đệ tử ngồi + **quan tài lơ lửng** sau lưng | tối, gỗ tím + vòng sáng phát ánh | 47 → |
 | B74 | hang chấp sự — **năm cột đá + lam viêm ma hoả** | hang nhỏ hơn; **năm cột đá lớn**, trên mỗi cột **một cầu lửa lam** lơ lửng toả hơi ấm; cột giữa là chỗ Mộc Nhũng ngồi | ánh lam ấm | 47 → |
+| B75 | hang sâu nhất của Dạ Tự Tại | đáy cùng mạng hang, đen tuyệt đối; giữa là **một chiếc giường đá đen**; ánh duy nhất từ anh hoả lam | tối | 48 → |
