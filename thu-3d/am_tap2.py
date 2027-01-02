@@ -67,6 +67,7 @@ def main(tap, ra=None):
     dais = [G[m]['dai'] for m in T['shots']]; tong = sum(dais) + T.get('them_cuoi', 0); n = int(tong * SR) + 2 * SR
     VL, VR, XLb, XR, WL, WR = (np.zeros(n) for _ in range(6)); ML, MR = np.zeros(n), np.zeros(n)
     nen_g = {}  # loại nền → đường gain theo thời gian
+    LG = []  # khoảng lặng cảnh đánh (am.lang, phim-canh-danh)
     cues = []; tung = []; off = 0.0; cue_cu = T.get('nhac_dau', 'im'); seed = 0
     for si, (ma, d) in enumerate(zip(T['shots'], dais)):
         S = json.load(open(os.path.join(sd, ma + '.json'), encoding='utf8')); am = S.get('am', {}) or {}
@@ -93,7 +94,7 @@ def main(tap, ra=None):
             p = TD.pan_nv(S, l.get('nv'), l['at'], 0.35); a, b = XL.pan(x, p); mix(VL, a * 1.2, at); mix(VR, b * 1.2, at)
             mix(gui, x * uot, at - off)
         # --- foley / fx tự động + khai báo tay ---
-        ev = TD.su_kien(S, chan)
+        S['_dai'] = d; ev = TD.su_kien(S, chan)
         for s in am.get('sfx', []):
             ev.append((s[1], s[0], s[2] if len(s) > 2 else 0.5, {'d': s[3]} if len(s) > 3 else {}, None))
         for k, (t, ten, to, ts, nv) in enumerate(ev):
@@ -120,6 +121,7 @@ def main(tap, ra=None):
             if loai not in NEN_HAM: continue
             gg = nen_g.setdefault(loai, np.zeros(n)); a, b = int(off * SR), min(n, int((off + d) * SR)); gg[a:b] = np.maximum(gg[a:b], to)
         # --- nhạc theo cảm xúc ---
+        for a_, b_ in am.get('lang', []): LG.append((off + a_, off + b_))
         if 'nhac' in am: cue_cu = TD.NHAC_CU.get(am['nhac'], am['nhac']); cue = cue_cu
         else: cue = cue_cu
         tung.append([off, off + d, cue, am.get('nhac_to'), TD.la_danh(S) and 'nhac' not in am])
@@ -145,6 +147,10 @@ def main(tap, ra=None):
         rl = np.sqrt(np.mean(L ** 2) + 1e-12); L, R = L / rl * g, R / rl * g
         wl, wr = XL.vang_uot(L * 0.5 + R * 0.5, 'dai')  # vang chung cho nhạc → rộng, liền
         mix(ML, L, a - 0.5); mix(MR, R, a - 0.5); mix(ML, wl * 0.18, a - 0.5); mix(MR, wr * 0.18, a - 0.5)
+    if LG:  # khoảng lặng trước đòn quyết định / trước khi đại chiêu bung: nhạc + nền xuống 8% (vào 0,06 s, ra 0,12 s)
+        tt_ = np.arange(n) / SR; g_ = np.ones(n)
+        for a_, b_ in LG: g_ = np.minimum(g_, 1 - 0.92 * np.clip(np.minimum((tt_ - a_ + 0.06) / 0.06, (b_ + 0.12 - tt_) / 0.12), 0, 1))
+        ML *= g_; MR *= g_; NL *= g_; NR *= g_
     # nhường thoại (ducking): nhạc −9 dB, nền −4 dB dưới lời
     ve = XL.bao(VL + VR, 0.05); c = np.clip((20 * np.log10(ve + 1e-9) + 45) / 15, 0, 1); c = XL.muot(c, 0.06, 0.5)
     dm = 10 ** (-9 * c / 20); dn = 10 ** (-4 * c / 20)

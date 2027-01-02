@@ -60,15 +60,15 @@ def that(T, t):  # nghịch: thời gian cảnh → giây thật (gần đúng)
 P = {
     'cho': dict(handR=[-0.24, 1.18, 0.34], handL=[0.2, 1.02, 0.22], fingR='sword', fingL='palm', spine=[0.12, 0.15, 0], drop=0.1),
     'chuan_bi': dict(handR=[-0.46, 1.22, -0.22], handL=[0.24, 1.1, 0.42], fingR='sword', fingL='sword', spine=[0.05, 0.42, 0.06], head=[0, -0.25, 0], drop=0.16),
-    'ra': dict(handR=[-0.1, 1.24, 0.72], handL=[0.32, 0.98, -0.12], fingR='sword', fingL='palm', spine=[0.2, -0.38, 0], head=[0, 0.2, 0], drop=0.13),
-    'quan_tinh': dict(handR=[0.22, 1.16, 0.56], handL=[0.34, 0.95, -0.2], fingR='sword', fingL='palm', spine=[0.24, -0.5, -0.04], head=[0, 0.3, 0], drop=0.18),
-    'chuong_bi': dict(handR=[-0.3, 1.0, -0.15], handL=[0.3, 1.0, -0.15], fingR='palm', fingL='palm', spine=[-0.05, 0.3, 0], drop=0.2),
+    'ra': dict(handR=[-0.1, 1.24, 0.72], handL=[0.17, 0.96, 0.08], fingR='sword', fingL='palm', spine=[0.2, -0.38, 0], head=[0, 0.2, 0], drop=0.13),
+    'quan_tinh': dict(handR=[0.12, 1.14, 0.56], handL=[0.18, 0.95, 0.02], fingR='sword', fingL='palm', spine=[0.24, -0.5, -0.04], head=[0, 0.3, 0], drop=0.18),
+    'chuong_bi': dict(handR=[-0.2, 0.98, 0.02], handL=[0.2, 0.98, 0.02], fingR='palm', fingL='palm', spine=[-0.05, 0.3, 0], drop=0.2),
     'chuong_ra': dict(handR=[-0.14, 1.18, 0.75], handL=[0.14, 1.18, 0.75], fingR='palm', fingL='palm', spine=[0.22, 0, 0], drop=0.15),
     'do': dict(handR=[-0.16, 1.24, 0.42], handL=[0.16, 1.18, 0.42], fingR='palm', fingL='palm', spine=[-0.12, 0, 0], head=[0.15, 0, 0], drop=0.14),
-    'trung': dict(handR=[-0.35, 1.05, 0.2], handL=[0.35, 1.0, 0.15], fingR='palm', fingL='palm', spine=[-0.42, 0.1, 0.08], head=[-0.32, 0, 0], drop=0.1),
+    'trung': dict(handR=[-0.2, 1.08, 0.26], handL=[0.19, 1.02, 0.22], fingR='palm', fingL='palm', spine=[-0.42, 0.1, 0.08], head=[-0.32, 0, 0], drop=0.1),
     'ket_an': dict(handR=[-0.03, 1.18, 0.3], handL=[0.03, 1.18, 0.3], fingR='sword', fingL='sword', spine=[0.02, 0, 0], drop=0.05),
-    'tho': dict(handR=[-0.22, 0.95, 0.18], handL=[0.25, 1.0, 0.12], fingR='palm', fingL='palm', spine=[0.3, 0, 0], head=[0.15, 0, 0], drop=0.14),
-    'ne': dict(handR=[-0.3, 1.2, 0.2], handL=[0.32, 1.15, 0.1], fingR='palm', fingL='palm', spine=[0.1, 0.5, 0.25], drop=0.25),
+    'tho': dict(handR=[-0.18, 0.92, 0.2], handL=[0.2, 0.95, 0.16], fingR='palm', fingL='palm', spine=[0.3, 0, 0], head=[0.15, 0, 0], drop=0.14),
+    'ne': dict(handR=[-0.18, 1.08, 0.26], handL=[0.18, 1.02, 0.2], fingR='palm', fingL='palm', spine=[0.1, 0.5, 0.25], drop=0.25),
 }
 CLIP = {'chi': 'chem-ra', 'chuong': 'chuong', 'can': ['dam-thang', 'chem-vao', 'cui-cho', 'da-vong', 'lien-quyen'], 'phi-kiem': 'chieu-len',
         'do': 'do-don', 'ne': 'ne-xoay', 'trung': 'trung-don', 'bay': 'nga-ngua', 'cho': 'cho-chien', 'ket_an': 'phap-the', 'tho': 'tho', 'dai-kiem-khi': 'quet-chieu', 'dai-chuong': 'song-chuong'}
@@ -189,11 +189,11 @@ class Tran:
         cb = chuan_bi if chuan_bi is not None else (0.22 if loai == 'can' else 0.34) * (1 + 0.5 * (manh - 1))
         tr_ = ti - bay; ts = tr_ - cb  # tr_ = lúc ra đòn (đỉnh đòn), ts = bắt đầu chuẩn bị
         ck = CLIP[loai] if loai != 'can' else self.R.choice(CLIP['can']); ck = ck if isinstance(ck, str) else ck[0]
-        clip = dict(id=ck, lap=False)
+        clip = dict(id=ck, lap=False, giu=0.28)  # giữ dáng ở đỉnh đòn ~7 khung (review v14)
         bi, ra = ('chuong_bi', 'chuong_ra') if loai == 'chuong' else ('chuan_bi', 'ra')
         self_ = pha.the(atk, ts, bi, clip=clip, khop_tt=tr_, goc_tt=ts, tron=0.1)
         pha.the(atk, tr_ - 0.05, ra, clip=dict(clip), khop_tt=tr_, goc_tt=ts, tron=0.05)
-        pha.the(atk, tr_ + 0.12, 'quan_tinh' if loai != 'chuong' else 'chuong_ra', clip=dict(clip), khop_tt=tr_, goc_tt=ts, tron=0.12)
+        pha.the(atk, tr_ + 0.3, 'quan_tinh' if loai != 'chuong' else 'chuong_ra', clip=dict(clip), khop_tt=tr_, goc_tt=ts, tron=0.12)
         pha.the(atk, ti + 0.55 + 0.2 * manh, 'cho', clip=dict(id=CLIP['cho']), tron=0.35)
         pha.tieng('whoosh', max(0, tr_ - 0.12 - 0.05 * manh), 0.5 + 0.3 * manh, 0.2 + 0.12 * manh + bay)
         A = self.diem(atk, 1.35, 0.45); B = self.diem(dfn, 1.15, -0.15)
@@ -304,7 +304,7 @@ def _sua_nhip(phas, R):
             doi = False; p.cat.sort(key=lambda m: m['_tt'])
             for i in range(1, len(p.cat)):
                 t1 = p.cat[i + 1]['_tt'] if i + 1 < len(p.cat) else p.dai
-                if t1 - p.cat[i]['_tt'] < 0.28:
+                if t1 - p.cat[i]['_tt'] < 0.45:
                     k = i if (round(p.cat[i]['_tt'], 2) not in vat or i + 1 >= len(p.cat)) else i + 1
                     p.cat.pop(k if k < len(p.cat) else i); doi = True; break
     seq = _seq(phas)  # 2. kiểu/ cỡ: quét xuôi
@@ -319,7 +319,7 @@ def _sua_nhip(phas, R):
             if moi['kieu'] == 'toan-than': moi['goc'] = R.choice([-60, 60])
             seq[j]['p'].cat[seq[j]['i']] = moi; seq[j]['m'] = moi
     def so_loi():
-        q = _seq(phas); return sum(1 for a, b in zip(q, q[1:]) if abs(a['d'] - b['d']) < 0.12) + 5 * sum(1 for a in q if a['d'] < 0.28)
+        q = _seq(phas); return sum(1 for a, b in zip(q, q[1:]) if abs(a['d'] - b['d']) < 0.12) + 5 * sum(1 for a in q if a['d'] < 0.45)
     for _ in range(40):  # 3. độ dài: thử dời từng ranh cắt trong pha ±0,15–0,3 s, giữ phương án giảm lỗi nhiều nhất
         base = so_loi()
         if not base: break
@@ -355,7 +355,7 @@ def _chia(R, tong, n, lo, hi):  # chia `tong` thành n khoảng trong [lo, hi], 
 def tran_dau(ma, a, b, chieu_thuc=None, cuong_do=2, thoi_luong=25.0, nen=None, cao=0.0, thang='b', xem=None, xem_phan_ung=None, seed=1, ben=1, ti_le=None):
     """Sinh danh sách shot (6 pha) cho một trận. Xem đầu tệp."""
     tr = Tran(a, b, chieu_thuc, cuong_do, nen, cao, thang, xem, xem_phan_ung, seed, ben); R = tr.R; A, B = tr.A, tr.B
-    W = ti_le or [0.18, 0.16, 0.2, 0.09, 0.23, 0.14]; L = max(19.0, thoi_luong); d = [round(max(L * w, m), 2) for w, m in zip(W, [3.6, 3.0, 3.2, 2.0, 4.5, 3.0])]
+    W = ti_le or [0.17, 0.16, 0.19, 0.12, 0.22, 0.14]; L = max(19.0, thoi_luong); d = [round(max(L * w, m), 2) for w, m in zip(W, [3.6, 3.0, 3.2, 2.8, 4.5, 3.0])]
     ctA = (tr.ct.get('a') or ['chi', 'can']); ctB = (tr.ct.get('b') or ['chuong', 'can']); dai = tr.ct.get('dai') or dict(ai=tr.thang, loai='kiem-khi', dap='trung')
     mA, mB = a.get('mau', 'lam'), b.get('mau', 'lam'); phas = []
     xa0 = math.dist(a['vi'], b['vi'])
@@ -365,11 +365,10 @@ def tran_dau(ma, a, b, chieu_thuc=None, cuong_do=2, thoi_luong=25.0, nen=None, c
     for id in (A, B): p1.the(id, 0, 'cho', clip=dict(id=CLIP['cho']))
     p1.hieu(dict(loai='hao-quang', nv=A, mau=mA, manh=0.7, xung=64), tu=0.2, den=d[0] + 1)
     p1.hieu(dict(loai='hao-quang', nv=B, mau=mB, manh=0.7, xung=70), tu=0.8, den=d[0] + 1)
-    c0 = round(max(2.1, d[0] * 0.46), 2); c = [c0] + _chia(R, d[0] - c0, 3, 0.45, 1.3)
+    c0 = round(max(2.1, d[0] * 0.46), 2); c = [c0] + _chia(R, d[0] - c0, 2, 0.8, 1.7) + [0]
     tr.dat(p1, 0, dict(kieu='toan-canh', nv=A, tam=tr.giua(0.8), goc=tr.goc_truc() + 90 + 25, xa=max(9, xa0 * 2.6), cao=2.6, den=dict(xa=max(8, xa0 * 2.3)), em='mem', tien_canh={'loai': 'da', 'ben': 'trai'}))
     tr.dat(p1, c[0], dict(kieu='dac-ta', nv=A, doi=B, tay=0.15))
-    tr.dat(p1, c[0] + c[1], dict(kieu='ots', nv=B, doi=A, tay=0.2))
-    tr.dat(p1, c[0] + c[1] + c[2], dict(kieu='can', nv=B, doi=A, ong=95, den=dict(ong=120), em='lin'))
+    tr.dat(p1, c[0] + c[1], dict(kieu='can', nv=B, doi=A, ong=95, den=dict(ong=120), em='lin'))
     p1.hieu(dict(loai='bui-no', vi=[tr.nv[B]['pos'][0], cao + 0.02, tr.nv[B]['pos'][1]], co=0.7), tu=c[0] + c[1] + 0.15)  # linh áp đè xuống nền
     tr.gio(p1, A, c[0] + c[1] + 0.15, 1.4, B); tr.gio(p1, B, 0.3, 0.8, A)
     p1.tieng('tim', 0.2, 0.55, d[0]); p1.tieng('kiem-rung', c[0] + 0.1, 0.35, 1.4)
@@ -383,20 +382,20 @@ def tran_dau(ma, a, b, chieu_thuc=None, cuong_do=2, thoi_luong=25.0, nen=None, c
     for i in range(n2):
         ti = t + ke[i] * 0.78; loai = (ctA if ai == A else ctB)[0] if (ctA if ai == A else ctB)[0] != 'can' else 'chi'
         pu = 'ne' if i == 0 else 'do'
-        tr.dat(p2, t, tr.chon([dict(kieu='theo-lung', nv=ai, tay=0.5), dict(kieu='ots', nv=tr.doi(ai), doi=ai, tay=0.4), dict(kieu='trung', nv=ai, doi=tr.doi(ai), goc=-30, tay=0.4)]), True)
+        tr.dat(p2, t, tr.chon([dict(kieu='hai-nguoi', nv=ai, doi=tr.doi(ai), tay=0.4), dict(kieu='toan-than', nv=ai, goc=80, ong=30, tay=0.5), dict(kieu='theo-lung', nv=ai, xa=3.4, tay=0.5)]), True)  # cú rộng thấy cả hai: ai đánh ai
         tr.don(p2, ai, ti, loai, pu, manh=0.8)
-        tr.dat(p2, ti - 0.02 if pu == 'do' else ti - 0.25, tr.chon([dict(kieu='toan-than', nv=tr.doi(ai), goc=55, tay=0.8), dict(kieu='goc-thap', nv=tr.doi(ai), ong=26, tay=0.7), dict(kieu='hai-nguoi', nv=ai, doi=tr.doi(ai), tay=0.5)]), True)
+        if i == n2 - 1: tr.dat(p2, ti - 0.02 if pu == 'do' else ti - 0.25, tr.chon([dict(kieu='toan-than', nv=tr.doi(ai), goc=55, tay=0.8), dict(kieu='goc-thap', nv=tr.doi(ai), ong=26, tay=0.7), dict(kieu='hai-nguoi', nv=ai, doi=tr.doi(ai), tay=0.5)]), True)
         t += ke[i]; ai = tr.doi(ai)
     phas.append(p2)
 
     # 3 ── DỒN DẬP: lao vào, chuỗi đòn cận chiến, mỗi đòn một góc, cắt ngay lúc trúng
-    n3 = {1: 4, 2: 6, 3: 8}[tr.cd]; p3 = Pha(tr, f'{ma}c', d[2]); p3.nhac = ('tran-don', 0.5)
+    n3 = min({1: 4, 2: 6, 3: 8}[tr.cd], max(4, int(d[2] / 0.62))); p3 = Pha(tr, f'{ma}c', d[2]); p3.nhac = ('tran-don', 0.5)
     for id in (A, B): tr.nv[id].setdefault('nhip_pha', {})[p3.ten] = True; p3.the(id, 0, 'cho', clip=dict(id=CLIP['cho']))
     tr.dat(p3, 0, dict(kieu='goc-thap', nv=A, ong=22, tay=0.6))
     tr.lao(p3, A, 0.35, 0.62, cach=1.05)
-    ke = _chia(R, d[2] - 1.15, n3, 0.32, 0.78); ti = 0.78; ai = A
+    ke = _chia(R, d[2] - 1.15, n3, 0.4, 0.8); ti = 0.78; ai = A
     POOL = lambda atk: [dict(kieu='quay-vong', nv=atk, doi=tr.doi(atk), xa=3.2, cao=0.5, goc=R.choice([40, 140, 220]), tay=1.0),
-                        dict(kieu='ots', nv=tr.doi(atk), doi=atk, tay=0.9), dict(kieu='can', nv=tr.doi(atk), doi=atk, ong=70, goc=R.choice([-72, 72]), tay=1.0),
+                        dict(kieu='can', nv=tr.doi(atk), doi=atk, ong=70, goc=R.choice([-72, 72]), tay=1.0),
                         dict(kieu='goc-thap', nv=atk, ong=24, tay=0.9), dict(kieu='theo-lung', nv=atk, tay=1.0), dict(kieu='toan-than', nv=tr.doi(atk), goc=R.choice([-60, 60]), ong=28, tay=1.2),
                         dict(kieu='trung', nv=atk, doi=tr.doi(atk), goc=R.choice([-75, 75]), tay=1.0), dict(kieu='dac-ta', nv=atk, doi=tr.doi(atk), goc=R.choice([-70, 70]), tay=0.8)]
     tr.dat(p3, 0.62, dict(kieu='toan-than', nv=B, goc=70, ong=30, tay=1.2))
@@ -404,10 +403,11 @@ def tran_dau(ma, a, b, chieu_thuc=None, cuong_do=2, thoi_luong=25.0, nen=None, c
         ai = A if (i % 3 != 2) else B  # người chủ động ra 2/3 số đòn, người kia phản đòn
         pu = 'trung' if i == n3 - 1 else 'do'
         tr.don(p3, ai, ti, 'can', pu, manh=0.7 + 0.1 * (i % 3), chuan_bi=0.16 + 0.05 * (i % 2))
+        if i % 2 == 1 and i != n3 - 1: p3.toc += [[round(ti - 0.02, 3), 1.0], [round(ti + 0.02, 3), 0.55], [round(ti + 0.14, 3), 1.08]]; ti += ke[i]; continue  # cắt cách 2 đòn: mắt kịp đọc ai đánh ai
         m = tr.chon(POOL(ai))
         if m['kieu'] == 'quay-vong': m['den'] = dict(goc=m['goc'] + R.choice([-75, 75])); m['em'] = 'vao'; p3.hk['toc'] = [round(ti, 3), round(ti + 0.25, 3), 0.5, 0.5]  # lia nhanh theo đòn
         tr.dat(p3, ti, m, True)
-        p3.toc += [[round(ti - 0.02, 3), 1.0], [round(ti + 0.02, 3), 0.55], [round(ti + 0.14, 3), 1.08]]  # mỗi đòn hãm nhẹ rồi tăng tốc (ramp vi mô)
+        p3.toc += [[round(ti - 0.02, 3), 1.0], [round(ti + 0.02, 3), 0.55], [round(ti + 0.14, 3), 1.08]] if i != n3 - 1 else [[round(ti - 0.02, 3), 1.0], [round(ti + 0.02, 3), 0.3], [round(ti + 0.5, 3), 0.3], [round(ti + 0.7, 3), 1.0]]  # ramp vi mô; đòn cuối chậm 0,3 nửa giây
         ti += ke[i]
     phas.append(p3)
 
@@ -418,9 +418,9 @@ def tran_dau(ma, a, b, chieu_thuc=None, cuong_do=2, thoi_luong=25.0, nen=None, c
     tr.dat(p4, 0, dict(kieu='dac-ta', nv=W_, doi=L_, goc=R.choice([-70, 70]), tay=0.1))
     p4.lang.append([0.0, ti]); p4.tieng('hut', max(0, ti - 0.5), 0.7, 0.5)
     tr.don(p4, W_, ti, 'can', 'trung', manh=1.5, chuan_bi=0.42, lui=1.5)
-    p4.toc += [[ti - 0.01, 1.0], [ti + 0.02, 0.2], [ti + 0.9, 0.22], [ti + 1.2, 1.0]]
+    p4.toc += [[ti - 0.01, 1.0], [ti + 0.02, 0.15], [ti + 1.2, 0.17], [ti + 1.5, 1.0]]; p4.va = [[v[0], v[1], 6, v[3]] if abs(v[0] - ti) < 1e-3 else v for v in p4.va]  # khoảnh khắc đinh: đứng hình 6 khung rồi quay chậm rõ
     tr.dat(p4, ti, dict(kieu='toan-than', nv=L_, goc=88, ong=32, tay=0.3), True)
-    tr.dat(p4, ti + 0.95, dict(kieu='goc-thap', nv=W_, ong=26, tay=0.4), True)
+    tr.dat(p4, ti + 1.25, dict(kieu='goc-thap', nv=W_, ong=26, tay=0.4), True)
     p4.hk['loe'].append([round(ti, 3), 0.35]); p4.hk['song'].append([round(ti + 0.05, 3), 'nv:' + L_, 0.6])
     phas.append(p4)
 
@@ -434,10 +434,9 @@ def tran_dau(ma, a, b, chieu_thuc=None, cuong_do=2, thoi_luong=25.0, nen=None, c
     p5.hieu(dict(loai='hao-quang', nv=ai, mau=mau, manh=1.3, xung=110), tu=0.2, den=tr_ + 0.2)
     p5.hieu(dict(loai='hat-linh', tam=tr.diem(ai, 0.0), r=3.5, n=120, mau=mau, cao=3), tu=0.3, den=tr_)
     p5.tieng('tu-luc', 0.1, 0.8, tu_luc + 0.25); p5.hk['doi_mau'].append([0.35, round(tr_ + 0.5, 2), HEX.get(mau, '#3a7bff'), 0.28, 'overlay'])
-    c5 = _chia(R, tu_luc, 3, 0.8, 1.7)
+    c5 = _chia(R, tu_luc, 2, 1.0, 2.2)
     tr.dat(p5, 0, dict(kieu='goc-thap', nv=ai, ong=24, xa=2.8, den=dict(xa=2.1), em='lin', tay=0.2), True)
     tr.dat(p5, c5[0], dict(kieu='dac-ta', nv=ai, bo='tayP', goc=25, tay=0.15), True)  # cận tay kết ấn
-    tr.dat(p5, c5[0] + c5[1], dict(kieu='can', nv=nhan, doi=ai, ong=90, goc=R.choice([-65, 65]), tay=0.25), True)  # người nhận thấy sát khí
     p5.lang.append([round(tu_luc + 0.1, 2), round(tr_, 2)])
     # ra chiêu
     kc = CLIP['dai-chuong'] if loai == 'chuong' else CLIP['dai-kiem-khi']
@@ -473,7 +472,7 @@ def tran_dau(ma, a, b, chieu_thuc=None, cuong_do=2, thoi_luong=25.0, nen=None, c
         tr.bieu(p5, nguoi_trung, ti, dict(angry=0.2, sad=0.5, surprised=0.7)); tr.gio(p5, nguoi_trung, ti, 3.2, tr.doi(nguoi_trung))
         tr.bay(p5, nguoi_trung, ti, 2.8 + 0.4 * tr.cd, tr.doi(nguoi_trung))
     tr.dat(p5, ti, dict(kieu='toan-canh', nv=nguoi_trung or nhan, tam=no_vi, goc=tr.goc_truc() + 90 - 20, xa=max(11, xa0 * 3), cao=3.2, den=dict(xa=max(12, xa0 * 3.3)), em='ra', tay=0.5), True)
-    tr.dat(p5, ti + 1.25, dict(kieu='goc-cao', nv=nguoi_trung or nhan, tay=0.3), True)
+    if ti + 1.6 < d[4] - 0.5: tr.dat(p5, ti + 1.6, dict(kieu='goc-cao', nv=nguoi_trung or nhan, tay=0.3), True)
     phas.append(p5)
 
     # 6 ── DƯ ÂM: bụi lắng, người ngã, người thắng thở dốc, người xem phản ứng
@@ -518,6 +517,8 @@ def kiem_nhip(shots, giong=None):
     if ds and min(ds) > 0.9: loi.append('không có cú nào < 0.9 s — thiếu dồn dập')
     if ds and max(ds) < 2.0: loi.append('không có cú nào ≥ 2 s — thiếu nghỉ/ dạo đầu/ dư âm')
     if any(d > 5.0 for d in ds): loi.append('có cú > 5 s trong khối đánh — lê thê')
+    if len(ds) >= 6 and tong / len(ds) < 1.0: loi.append(f'cắt quá nhanh: TB {tong / len(ds):.2f} s/cú (< 1,0 — mắt không kịp đọc ai đánh ai; review v14 muốn ≈ 1,2)')
+    if ds and min(ds) < 0.4: loi.append(f'có cú {min(ds):.2f} s < 0,4 s')
     cham = sum(sum(min(b, S.get('dai', 4)) - a for a, b, r in S.get('cham') or [] if r < 0.9) for S in shots)
     if cham / tong > 0.2: loi.append(f'quay chậm chiếm {cham / tong:.0%} (> 20%) — chậm mất tác dụng khựng')
     va = [v for S in shots for v in (S.get('hk') or {}).get('va', [])]

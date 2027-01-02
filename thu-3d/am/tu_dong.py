@@ -129,13 +129,23 @@ def su_kien(S, chan):
             if c: ev.append((float(c), 'va-dap', 0.5, {}, e.get('dich')))
         elif l in ('song-khi', 'cuon-gio', 'phun-khi'): ev.append((tu, 'chem', 0.35, {'d': 0.7}, nv))
         elif l == 'vet-nut': ev.append((tu, 'da-lan', 0.4, {}, nv))
-    for ti, *m in (S.get('hk') or {}).get('va', []):
-        mm = m[0] if m else 1; ev.append((float(ti), 'va-dap', 0.5 * mm, {}, None)); ev.append((float(ti), 'no-lon', 0.3 * mm, {}, None))
+    # va chạm (phim-canh-danh): hk.va = [giây, lực, khung_khựng, kiểu nhe|nang|kiem|no]; shot cũ không ghi va mà có hiệu ứng chiêu → sinh như engine (am_tap.va_shot); kiểu suy theo lực
+    import am_tap as _V1
+    dai_ = float(S.get('_dai') or S.get('dai') or 4); kiem_ = any(isinstance(e, dict) and e.get('loai') in _V1.KIEM_FX for e in S.get('hu') or [])
+    cu_ = S.get('tran_tu_dong') is not False and not S.get('toc_do')
+    for ti, *m in _V1.va_shot(S, dai_):
+        mm = m[0] if m else 1
+        if cu_: mm = max(0.3, mm)
+        k = m[2] if len(m) > 2 and m[2] else ('no' if mm >= 1.1 else 'nang' if mm >= 0.5 else 'kiem' if kiem_ else 'nhe')
+        if k == 'nhe': ev.append((float(ti), 'va-dap', 0.32 * max(mm, 0.6), {}, None))
+        elif k == 'kiem': ev.append((float(ti), 'keng2', 0.5, {}, None)); ev.append((float(ti), 'va-dap', 0.2, {}, None))
+        elif k == 'no': ev.append((float(ti), 'no-lon', 0.8 * min(1.5, mm), {}, None)); ev.append((float(ti) + 0.05, 'da-lan', 0.35, {}, None))
+        else: ev.append((float(ti), 'va-dap', 0.55 * mm, {}, None)); ev.append((float(ti), 'no-lon', 0.3 * mm, {}, None))
     return ev
 
 
 # ---------- nhạc: cảm xúc theo shot ----------
-NHAC_CU = {'em': 'em', 'lang': 'lang', 'le-hoi': 'le-hoi', 'cang': 'cang', 'buon': 'buon', 'dang': 'dang', 'ket': 'ket', 'tram': 'tram', 'huyen': 'huyen', 'im': 'im'}
+NHAC_CU = {'tran-dao': 'cang', 'tran-don': 'chien', 'tran-dai': 'chien', 'tran-du': 'tram', 'em': 'em', 'lang': 'lang', 'le-hoi': 'le-hoi', 'cang': 'cang', 'buon': 'buon', 'dang': 'dang', 'ket': 'ket', 'tram': 'tram', 'huyen': 'huyen', 'im': 'im'}
 
 
 def la_danh(S):

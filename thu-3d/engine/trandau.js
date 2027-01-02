@@ -45,7 +45,8 @@ export function tgKhop(u, o) {
   const C = DT[tenClip(o.id)]; if (!C) return u; const A = o.dinh ?? dinhClip(o.id) ?? C.dai * 0.45;
   const K = Math.max(0.05, o.khop), s0 = o.tu ?? Math.max(0, A - (o.chuan_bi ?? 0.7)); const x = u - (o.tu0 ?? 0);
   if (x < K) { const f = Math.pow(Math.max(0, x) / K, o.mu ?? 2.2); return s0 + (A - s0) * f; }
-  return Math.min(C.dai - 1e-3, A + (x - K) * (o.toc_sau ?? 0.85));
+  const g = o.giu ?? 0; if (x < K + g) return A; // giữ dáng ở đỉnh đòn (hold) `giu` giây
+  return Math.min(C.dai - 1e-3, A + (x - K - g) * (o.toc_sau ?? 0.85));
 }
 
 // ---------- đổi màu toàn khung ----------
