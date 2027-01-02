@@ -56,3 +56,4 @@ s57: người đang nói (lln) mất đầu khỏi khung t=14.0
 s57: đèn quá mạnh ở mặt → đã hạ đèn còn 23%
 s60: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
 s60: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s09: máy mốc 0 bị vật chắn → tiến qua  (lln, t=0.0)
