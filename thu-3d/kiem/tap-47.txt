@@ -44,3 +44,6 @@ s58: người đang nói (vl) mất đầu khỏi khung t=4.0
 s58: người đang nói (vl) mất đầu khỏi khung t=4.5
 s58: người đang nói (vl) mất đầu khỏi khung t=5.0
 s61: tay mn che mặt t=3.1 → engine hạ tay (sửa shot cho gọn)
+s04: tay d2 che mặt t=2.6 → engine hạ tay (sửa shot cho gọn)
+s04: tay d1 che mặt t=4.4 → engine hạ tay (sửa shot cho gọn)
+s05: tay a che mặt t=5.0 → engine hạ tay (sửa shot cho gọn)

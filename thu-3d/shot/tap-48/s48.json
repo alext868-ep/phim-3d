@@ -277,7 +277,7 @@
      "cao": 0.9
     },
     {
-     "hd": "nga",
+     "hd": "nam-ngat",
      "vi": [
       -2.2,
       0
@@ -340,31 +340,13 @@
    "ma": "de-tu-thi-am",
    "hd": [
     {
-     "hd": "tu-the",
+     "hd": "dung",
      "vi": [
       9.0,
       0.0
      ],
-     "huong": 360,
-     "p": {
-      "head": [
-       0.15,
-       0,
-       0
-      ],
-      "handR": [
-       -0.24,
-       0.84,
-       0.05
-      ],
-      "handL": [
-       0.24,
-       0.84,
-       0.05
-      ],
-      "fingR": "relax",
-      "fingL": "relax"
-     }
+     "huong": 0,
+     "tay": "buong"
     }
    ],
    "co": 1,
@@ -381,31 +363,13 @@
    "ma": "de-tu-thi-am",
    "hd": [
     {
-     "hd": "tu-the",
+     "hd": "dung",
      "vi": [
       10.1,
       0.3
      ],
-     "huong": 360,
-     "p": {
-      "head": [
-       0.15,
-       0,
-       0
-      ],
-      "handR": [
-       -0.24,
-       0.84,
-       0.05
-      ],
-      "handL": [
-       0.24,
-       0.84,
-       0.05
-      ],
-      "fingR": "relax",
-      "fingL": "relax"
-     }
+     "huong": 0,
+     "tay": "buong"
     }
    ],
    "co": 0.95,
@@ -427,31 +391,13 @@
    "ma": "de-tu-thi-am",
    "hd": [
     {
-     "hd": "tu-the",
+     "hd": "dung",
      "vi": [
       11.2,
       0.0
      ],
-     "huong": 360,
-     "p": {
-      "head": [
-       0.15,
-       0,
-       0
-      ],
-      "handR": [
-       -0.24,
-       0.84,
-       0.05
-      ],
-      "handL": [
-       0.24,
-       0.84,
-       0.05
-      ],
-      "fingR": "relax",
-      "fingL": "relax"
-     }
+     "huong": 0,
+     "tay": "buong"
     }
    ],
    "co": 1.04,
@@ -480,31 +426,13 @@
    "ma": "de-tu-thi-am",
    "hd": [
     {
-     "hd": "tu-the",
+     "hd": "dung",
      "vi": [
       12.3,
       0.3
      ],
-     "huong": 360,
-     "p": {
-      "head": [
-       0.15,
-       0,
-       0
-      ],
-      "handR": [
-       -0.24,
-       0.84,
-       0.05
-      ],
-      "handL": [
-       0.24,
-       0.84,
-       0.05
-      ],
-      "fingR": "relax",
-      "fingL": "relax"
-     }
+     "huong": 0,
+     "tay": "buong"
     }
    ],
    "co": 0.97,
@@ -521,31 +449,13 @@
    "ma": "de-tu-thi-am",
    "hd": [
     {
-     "hd": "tu-the",
+     "hd": "dung",
      "vi": [
       13.4,
       0.0
      ],
-     "huong": 360,
-     "p": {
-      "head": [
-       0.15,
-       0,
-       0
-      ],
-      "handR": [
-       -0.24,
-       0.84,
-       0.05
-      ],
-      "handL": [
-       0.24,
-       0.84,
-       0.05
-      ],
-      "fingR": "relax",
-      "fingL": "relax"
-     }
+     "huong": 0,
+     "tay": "buong"
     }
    ],
    "co": 1.02,
@@ -642,29 +552,29 @@
   {
    "vi": [
     -0.6,
-    1.0,
+    1.5,
     2.9
    ],
    "nhin": [
     -2.3,
-    1.5,
+    0.9,
     0
    ],
-   "fov": 48,
+   "fov": 50,
    "den": {
     "vi": [
      -0.8,
-     1.2,
+     1.7,
      3.0
     ],
     "nhin": [
      -2.3,
-     1.5,
+     0.9,
      0
     ],
-    "fov": 48
+    "fov": 50
    },
-   "t": 11.51
+   "t": 10.93
   },
   {
    "vi": [
@@ -742,7 +652,7 @@
   }
  ],
  "hk": {
-  "loc": "brightness(1.4) saturate(0.75) sepia(0.25)",
+  "loc": "brightness(1.28) saturate(0.78) sepia(0.22)",
   "fade_vao": 0.3,
   "fade_ra": 0.3
  },

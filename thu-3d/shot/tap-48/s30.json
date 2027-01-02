@@ -420,7 +420,7 @@
   }
  ],
  "hk": {
-  "loc": "brightness(1.4) saturate(0.75) sepia(0.25)",
+  "loc": "brightness(1.28) saturate(0.78) sepia(0.22)",
   "fade_vao": 0.3,
   "fade_ra": 0.3
  },

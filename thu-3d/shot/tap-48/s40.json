@@ -113,9 +113,9 @@
       ],
       "fingL": "palm",
       "handR": [
-       -0.3,
-       0.95,
-       0.1
+       -0.25,
+       0.84,
+       0.05
       ]
      },
      "t0": 0.3,
@@ -248,7 +248,7 @@
   }
  ],
  "hk": {
-  "loc": "brightness(1.35) saturate(0.72)",
+  "loc": "brightness(1.1) saturate(0.74)",
   "rung": [
    [
     1.4,

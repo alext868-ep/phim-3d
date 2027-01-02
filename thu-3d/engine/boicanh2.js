@@ -777,11 +777,11 @@ BOICANH['hang-thi-am'] = (k, o) => {
     const ra_x = o.ra ?? 30; const cua = new THREE.Mesh(new THREE.CircleGeometry(1.8, 24), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, depthWrite: false, map: canvasTex(128, 128, (g, w) => { const d = g.createRadialGradient(64, 64, 4, 64, 64, 64); d.addColorStop(0, 'rgba(226,236,255,1)'); d.addColorStop(0.55, 'rgba(150,180,255,0.8)'); d.addColorStop(1, 'rgba(90,110,220,0)'); g.clearRect(0, 0, w, w); g.fillStyle = d; g.fillRect(0, 0, w, w); }) })); cua.position.set(ra_x, 1.4, 0); cua.rotation.y = -Math.PI / 2; s.add(cua);
     k.capNhat.push(t => { LAN.forEach((P, i) => k.FX.emit(P, 0.06, [0.45, 0.9, 0.75], 0.5 + 0.3 * Math.sin(t * 2 + i))); k.FX.emit(V(ra_x - 0.5, 1.4, 0), 2.4, [0.6, 0.7, 1], 0.4); });
   } else if (kieu === 'sau') { // B75 hang sâu nhất: tối tuyệt đối, giường đá đen ở (0,·,−1) (mặt giường y = 0.55), hàn khí dâng từ đáy; ánh lam mờ
-    s.fog = new THREE.FogExp2(0x040508, 0.09); am.intensity = 0.45; tran.intensity = 0.25;
+    s.fog = new THREE.FogExp2(0x070a12, 0.07); am.intensity = 1.0; tran.intensity = 0.6; /* vách đủ sáng để thấy khối, mặt không cháy trên nền đen */
     mesh(new THREE.CircleGeometry(8, 40), toon(0xffffff, datTex), s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
     const vom = new THREE.Mesh(new THREE.SphereGeometry(7, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2), da2); vom.material.side = THREE.BackSide; vom.scale.y = 0.55; s.add(vom);
     box(s, 2.2, 0.55, 1.1, toon(0x141318), [0, 0.275, -1], { outline: 0.004 }); box(s, 2.3, 0.06, 1.2, toon(0x1e1c24), [0, 0.57, -1], { outline: 0.003 });
-    const lam = new THREE.PointLight(0x5080ff, 2.2, 7, 1.6); lam.position.set(0, 2.2, 0.5); s.add(lam);
+    const lam = new THREE.PointLight(0x5080ff, 1.5, 9, 1.4); lam.position.set(0, 2.4, 0.5); s.add(lam);
     k.capNhat.push(t => { for (let i = 0; i < 40; i++) { const ph = (t * 0.15 + hash(i, 71)) % 1; const a = hash(i, 72) * 6.283, r = 1 + hash(i, 73) * 4.5; k.DUST.emit(V(Math.cos(a) * r, ph * 2.5, Math.sin(a) * r - 0.5), 0.6 + ph, [0.3, 0.38, 0.6], 0.15 * Math.sin(Math.PI * ph)); } });
   } else {
     mesh(new THREE.CircleGeometry(12, 48), toon(0xffffff, datTex), s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });

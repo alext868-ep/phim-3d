@@ -106,7 +106,7 @@
    "vi": {
     "nv": "dt",
     "bo": "dau",
-    "goc": -24,
+    "goc": 22,
     "xa": 1.05,
     "cao": 0
    },
@@ -153,8 +153,8 @@
    "vi": {
     "nv": "dt",
     "bo": "dau",
-    "goc": 26,
-    "xa": 1.1,
+    "goc": 32,
+    "xa": 1.15,
     "cao": 0
    },
    "nhin": {
@@ -305,7 +305,7 @@
  ],
  "ma": "s56",
  "hk": {
-  "loc": "brightness(1.35) saturate(0.72)"
+  "loc": "brightness(1.1) saturate(0.74)"
  },
  "hu": [
   {
