@@ -9,8 +9,13 @@ const SD = path.join(ROOT, 'shot', tap), KD = path.join(ROOT, 'khung-' + tap, `r
 const T = JSON.parse(fs.readFileSync(path.join(SD, 'tap.json'), 'utf8')); const G = JSON.parse(fs.readFileSync(path.join(SD, 'giong.json'), 'utf8'));
 const chi = A.chi ? String(A.chi).split(',') : null;
 const mt = f => fs.existsSync(f) ? fs.statSync(f).mtimeMs : 0;
-const engineT = Math.max(...fs.readdirSync(path.join(ROOT, 'engine')).map(f => mt(path.join(ROOT, 'engine', f))), mt(path.join(ROOT, 'shot.html')));
-const can = T.shots.filter(m => (!chi || chi.includes(m)) && (A.lai || mt(path.join(KD, m + '.mp4')) < Math.max(mt(path.join(SD, m + '.json')), mt(path.join(SD, 'giong.json')), A['ke-engine'] ? 0 : engineT)));
+// công thức dựng (phim-dung-phim): tap.json "dung_v2": true → lập lại shot/tap-NN/dung.json khi shot/ giọng/ công thức đổi (rẻ, không render)
+const DV2 = !!T.dung_v2, DJ = path.join(SD, 'dung.json');
+if (DV2) { const moi = Math.max(mt(path.join(SD, 'tap.json')), mt(path.join(SD, 'giong.json')), mt(path.join(ROOT, 'engine', 'dungphim.js')), mt(path.join(ROOT, 'dungphim.mjs')), ...T.shots.map(m => mt(path.join(SD, m + '.json'))));
+  if (A['dung-lai'] || mt(DJ) < moi) { const { ghiKeHoach } = await import('./dungphim.mjs'); console.log('kế hoạch dựng', ghiKeHoach(tap)); } }
+const DP = DV2 && fs.existsSync(DJ) ? JSON.parse(fs.readFileSync(DJ, 'utf8')) : null;
+const engineT = Math.max(...fs.readdirSync(path.join(ROOT, 'engine')).filter(f => DV2 || !['dungphim.js', 'package.json'].includes(f)).map(f => mt(path.join(ROOT, 'engine', f))), mt(path.join(ROOT, 'shot.html'))); // dungphim.js chỉ ảnh hưởng tập bật dung_v2
+const can = T.shots.filter(m => (!chi || chi.includes(m)) && (A.lai || mt(path.join(KD, m + '.mp4')) < Math.max(mt(path.join(SD, m + '.json')), mt(path.join(SD, 'giong.json')), DP ? mt(DJ) : 0, A['ke-engine'] ? 0 : engineT)));
 if (!chi && !A['chi-ghep'] && can.length === T.shots.length) fs.rmSync(path.join(ROOT, 'kiem', tap + '.txt'), { force: true }); // render cả tập: ghi lại nhật ký kiểm từ đầu
 console.log('can render', can.join(' ') || '(không)');
 function chay(ma, lan = 0) {
@@ -50,5 +55,6 @@ spawnSync(FF, ['-v', 'error', '-f', 'lavfi', '-i', `color=c=black:s=${W}x${H}:d=
 const list = path.join(KD, 'list.txt'); fs.writeFileSync(list, [...T.shots.map(m => `file '${path.join(KD, m + '.mp4').replace(/\\/g, '/')}'`), `file '${card.replace(/\\/g, '/')}'`].join('\n'));
 const XD = path.join(ROOT, '..', 'xuat'); fs.mkdirSync(XD, { recursive: true });
 const dst = path.join(XD, tap + (NHAP ? '-nhap' : '') + '.mp4');
-const r = spawnSync(FF, ['-v', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-i', path.join(ROOT, 'khung-' + tap, 'am.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', String(A.crf || (NHAP ? 26 : 21)), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ac', '2', '-shortest', '-movflags', '+faststart', '-y', dst], { stdio: 'inherit' });
+let xong = false; if (DP) { const { ghepDung } = await import('./ghep_dung.mjs'); xong = ghepDung({ FF, FONT, W, H, KD, T, DP, am: path.join(ROOT, 'khung-' + tap, 'am.wav'), card, dst, crf: A.crf || (NHAP ? 26 : 21) }); if (!xong) console.log('GHÉP dựng v2 lỗi → ghép kiểu cũ'); }
+const r = xong ? { status: 0 } : spawnSync(FF, ['-v', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-i', path.join(ROOT, 'khung-' + tap, 'am.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', String(A.crf || (NHAP ? 26 : 21)), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ac', '2', '-shortest', '-movflags', '+faststart', '-y', dst], { stdio: 'inherit' });
 console.log('GHÉP', r.status === 0 ? 'xong' : 'lỗi', dst, (fs.statSync(dst).size / 1e6).toFixed(1) + 'MB');

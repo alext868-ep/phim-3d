@@ -24,6 +24,7 @@ import { tuThe, giaTri } from './engine/hanhdong.js';
 import { BOICANH, anhSang, ghe, banGhe, denDau, khoi, xeNgua, denLong, nguoiDon, bachHo, CHO_NGUOI, chum, coPhuon, dongCui, chauCay, denCot } from './engine/boicanh.js';
 import { phiKiem, vetSang, laBay, buiNang, domSang, camDo, doVat, duong, kiemQuang, truongHong, cuonGio, loeDau, bayMau, loeDiem, vetMau, songKhi, hut, suong, buiNo, tiaLua, haoQuang, vetChem } from './engine/hieuung.js';
 import { datMay, tienCanh, phuMay, phuMayDanh, phuThoai, cuuKhung, NV_MESH } from './engine/mayquay.js';
+import { dungPhim } from './engine/dungphim.js';
 import { DienAnh, chuThe } from './engine/dienanh.js';
 import { phapTran, kiemKhi, vongChem, vetTay, vaCham, hatLinh } from './engine/hieuung3.js';
 import { taoHo, nguaXe, taoThu } from './engine/thucanh.js';
@@ -48,11 +49,13 @@ const S = await (await fetch(shotUrl)).json();
 danDoanBay(S); tachNga(S); moRongDau(S); // đoàn bay tự dàn đội hình (B14), người ngã không chồng nhau (B10); công thức đấu pháp 4 nhịp: S.dau → tư thế + hiệu ứng + khung va chạm (backlog B5)
 const tapDir = shotUrl.replace(/\/[^/]+$/, '');
 let G = {}; try { const r = await fetch(tapDir + '/giong.json'); if (r.ok) G = (await r.json())[S.ma] || {}; } catch { }
+let DP = null; try { const r = await fetch(tapDir + '/dung.json'); if (r.ok) DP = await r.json(); } catch { } // kế hoạch dựng của tập (dungphim.mjs, tap.json "dung_v2")
+if (DP?.bo_chu_tap_sau && S.chu) S.chu = S.chu.filter(c => !/Tập sau/i.test(c.text || '')); // "Tập sau" thành thẻ riêng cuối tập (dung_tap.mjs), không đè mặt (B13)
 const DAI = G.dai || S.dai || 4;
 const LINES = G.thoai || S.thoai || [];
 const LA_DANH = S.tran_tu_dong !== false && laDanhThat(S); const VA_MAX = nangTran(S, DAI, FPS); // shot đánh cũ: khựng + tiếng theo lực + ramp thay quay chậm tràn lan (trandau.js)
 const TG = bangThoiGian(S, DAI, FPS); // cảnh đánh: speed ramp `toc_do` + khựng (hit-stop) ở va chạm (engine/trandau.js)
-if (S.may && !Array.isArray(S.may) && S.may.tu_dong) S.may = S.may.tu_dong === 'giao-dau' ? phuMayDanh(S.may, S, DAI) : phuMay(S.may, LINES, DAI); // tự chia góc máy cảnh thoại
+if (S.may && !Array.isArray(S.may) && S.may.tu_dong) S.may = S.may.tu_dong === 'giao-dau' ? phuMayDanh(S.may, S, DAI) : phuMay(S.may, LINES, DAI); if (Array.isArray(S.may)) S.may.forEach(m => m._tu = 1); // tự chia góc máy cảnh thoại (_tu: dungPhim được dời/ đổi)
 chenMayDanh(S, TG, DAI, VA_MAX); // shot đánh cũ một góc tĩnh → cắt theo va chạm; người nhận tóc giật + bụi
 
 const k = taoKhung(W, H); k.fps = FPS; k.gio = S.gio || 'chieu'; k.capNhat = []; k.tatDen = S.tat_den;
@@ -168,6 +171,7 @@ await Promise.all(Object.entries(defs).map(async ([id, d]) => {
   for (const c of d.deo || []) { const [ten, o] = Array.isArray(c) ? c : [c, {}]; camDo(k, nv, ten, 'hips', typeof o === 'string' ? { diem: o } : o); } // đồ đeo (deo.js): "deo": ["vo-kiem", ["tui", "truoc-phai"]]
 }));
 if (S.phu_thoai !== false && Array.isArray(S.may)) S.may = phuThoai(S, LINES, DAI, defs); // phủ thoại tự động: không giữ một góc > 8 s khi có thoại (backlog B4)
+if (DP?.shots?.[S.ma] && Array.isArray(S.may)) S.may = dungPhim(S, LINES, DAI, defs, DP.shots[S.ma]); // công thức dựng: phá đều, nhịp theo đường cong tập, thiết lập, J/L-cut (engine/dungphim.js)
 // backlog B6: tối đa 1 người chống nạnh mỗi shot — người thứ 2 trở đi đổi sang chắp tay sau lưng/ một tay sau lưng/ khoanh trong tay áo/ buông (theo tên, ổn định giữa các shot)
 if (S.chong_nanh !== 'giu') { let dem = 0; for (const [id, d] of Object.entries(S.nv || {})) { const co = (d.hd || []).some(a => a.tay === 'chong-hong'); if (!co) continue; if (dem++ === 0) continue;
   const thay = ['sau', 'mot-tay-sau', 'khoanh', 'buong'][(id.length * 7 + (d.ma || '').length) % 4]; for (const a of d.hd) if (a.tay === 'chong-hong') a.tay = thay; } }

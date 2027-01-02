@@ -1,0 +1,130 @@
+{
+ "ban": 1,
+ "tao": "dungphim.mjs",
+ "shots": {
+  "s29": {
+   "loai": "cang",
+   "nhip": "don",
+   "dau_canh": true,
+   "cuoi_canh": true,
+   "truoc": null,
+   "sua_dau": true,
+   "d_truoc": []
+  },
+  "s30": {
+   "loai": "thoai",
+   "nhip": "don",
+   "dau_canh": true,
+   "cuoi_canh": false,
+   "truoc": null,
+   "sua_dau": true,
+   "d_truoc": [
+    1.1,
+    1.1
+   ]
+  },
+  "s31": {
+   "loai": "thoai",
+   "nhip": "don",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "truoc": {
+    "_co": "trung",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3.01,
+    2.78
+   ]
+  },
+  "s32": {
+   "loai": "thoai-cang",
+   "nhip": "don",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "truoc": {
+    "_co": "can",
+    "kieu": "tay",
+    "nv": "vl"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.38,
+    3
+   ]
+  },
+  "s33": {
+   "loai": "thoai",
+   "nhip": "don",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "truoc": {
+    "_co": "toan",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    1.93,
+    3.86
+   ]
+  },
+  "s34": {
+   "loai": "thoai",
+   "nhip": "don",
+   "dau_canh": false,
+   "cuoi_canh": true,
+   "truoc": {
+    "_co": "toan",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.13,
+    2.16
+   ]
+  },
+  "s34b": {
+   "loai": "canh",
+   "nhip": "thuong",
+   "dau_canh": true,
+   "cuoi_canh": true,
+   "truoc": null,
+   "sua_dau": true,
+   "d_truoc": [
+    4.54,
+    4.53
+   ]
+  },
+  "s35": {
+   "loai": "thoai",
+   "nhip": "thuong",
+   "dau_canh": true,
+   "cuoi_canh": true,
+   "truoc": null,
+   "sua_dau": true,
+   "d_truoc": [
+    4.53,
+    2.42
+   ]
+  }
+ },
+ "chuyen": {
+  "s30": {
+   "kieu": "mo-cheo",
+   "dai": 0.5,
+   "ly_do": "đổi nơi"
+  }
+ },
+ "moc": {
+  "shot": "s32",
+  "tu": 15.37,
+  "dai": 5
+ },
+ "tieu_de": "Tiên Nghịch — Tập 46: Ngô Vũ",
+ "tap_sau": "Thi Âm Tông",
+ "bo_chu_tap_sau": false
+}

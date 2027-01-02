@@ -3,6 +3,12 @@
 - Vòng lặp: làm xong tập N (nháp → soát → nét) → phim-review rút kinh nghiệm TỪ TẬP N (xuat/KINH-NGHIEM-TAP-NN.md: cái gì chưa tốt, cải tiến gì) → các phiên áp MỌI cải tiến vào engine/ công thức → dùng cho tập N+1 → tập N+1 xong lại rút kinh nghiệm cho N+2… Mỗi tập phải tốt hơn tập trước.
 - Cải tiến engine chỉ cần có trước khi tập kế tiếp render; không chờ, không quay lại.
 
+## DỰNG v2 (NHỊP DỰNG & CHUYỂN CẢNH) — ĐOẠN MẪU CHỜ MAC (phim-dung-phim 03/01/2027) — mặt 10
+Chủ dự án chê "nhịp độ đều, chán". Chẩn đoán `xuat/CHAN-DOAN-DUNG.md`: T44–50 đã 3 s/cú, nhưng **40–74% số cú dài 3–5 s**, mỗi tập có 20–47 chỗ 3 cú liền dài bằng nhau, đường cong phẳng, có cắt nhảy, cảnh mới thiếu toàn cảnh thiết lập, "Tập sau" đè mặt. Công thức `.claude/skills/phim-3d/dung-phim.md`, engine `engine/dungphim.js` + `ghep_dung.mjs`.
+1. **Mac**: `git pull && cd thu-3d && node dung_tap.mjs mau-dung --w 854 --h 480` (T46 s29–s35, thân 59 s + móc câu 5 s + thẻ; shot và giọng dùng lại của T46, không phải tạo giọng) → Releases `mau-dung-nhap.mp4` (--clobber). Để so, xem cùng đoạn trong `tap-46-nhap.mp4` (dựng cũ).
+   Soát: (a) 0–5 s là móc câu (Ngô Vũ, s32) mờ ra → thẻ "TIÊN NGHỊCH · Tập 46 · Ngô Vũ"; (b) s29 → s30 mờ chéo; cú toàn thân mở đầu s30 trong pho tượng không kẹt vào vách (xem `kiem/mau-dung.txt`: dòng "vật chắn"); (c) các cú mới chèn (phản ứng VL ở s32 ~10,3 s, OTS Ngô Vũ ở s34 ~2,6 s và ~7,1 s) nhìn đúng người, không trống khung; (d) môi khớp tiếng sau chuyển cảnh, kể cả đoạn cuối; (e) cuối là thẻ "Tập sau · Thi Âm Tông" rồi ghi công. Lỗi ghi ở đây + báo phim-dung-phim.
+2. Đạt (mặt 10 ≥ 4) → phim-dung-phim bật `"dung_v2": true` cho mọi tập trong đợt **RENDER LẠI TOÀN BỘ**. Shot không phải sửa; tập bật sẽ render lại cả tập vì góc máy đổi.
+
 ## 🆕 ƯU TIÊN TẬP MỚI (chủ dự án 02/01/2027: "sao không làm tập mới mà cứ làm tập cũ hoài")
 - Thứ tự render: TẬP MỚI trước (tập cao nhất đã SẴN shot + giọng mà chưa có nháp → nháp → soát → nét). Render lại tập cũ chỉ xen kẽ: tối đa 1 tập cũ sau mỗi 2 tập mới, và chỉ khi engine có thay đổi LỚN (phiên bản vN) — sửa lặt vặt thì gom, không render lại ngay.
 - Máy chủ: phim-3d ưu tiên viết shot + giọng tập mới (52→59…) trước khi vá shot tập cũ; phim-kb được viết tiếp khi khâu shot theo kịp (giữ khoảng cách ≤ 8 tập).

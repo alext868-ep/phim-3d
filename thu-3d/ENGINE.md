@@ -321,3 +321,9 @@ Luật + công thức đầy đủ: `.claude/skills/phim-3d/canh-danh.md`. Trậ
 - Người nghe (không đang nói): khi người khác nói, 0,5 s sau đầu câu gật `head_nod_yes` (câu lẻ) hoặc nghiêng đầu `acknowledging` (câu chẵn), chỉ cổ/ đầu/ ngực trên, lực 0,55.
 - Tắt: nv hoặc shot `"dien_thoai": false`; người nghe không phản ứng: `"phan_ung": false`. Cần tệp clip (opengame_tai.mjs); thiếu → như cũ. Mặt nạ clip mới: `bo: 'dau'` (cổ/ đầu/ ngực trên); `bo: 'tren'` nay không lấy hông (ngồi/ đi vẫn giữ).
 - **Ngón cũ tự nâng** (phim-canh-danh lượt 8, nhanvat.js `fingers` + `NGON_CU` trong anquyet.js): sword/seal→kiem-chi, palm→chuong, fist→nam-quyet, relax→mem, om→om-cau (cam giữ). Mọi tập render lại tự có.
+
+### DỰNG PHIM — `engine/dungphim.js` (phim-dung-phim, 03/01/2027) — mặt 10
+Luật + công thức: `.claude/skills/phim-3d/dung-phim.md`. Chẩn đoán: `xuat/CHAN-DOAN-DUNG.md`. Trận đấu KHÔNG đụng (phim-canh-danh).
+- Bật theo tập: `tap.json` `"dung_v2": true`. `dung_tap.mjs` tự chạy `dungphim.mjs` để lập `shot/tap-NN/dung.json` (nhịp từng cảnh, cú cuối shot trước, đầu/ cuối cảnh, chuyển cảnh, móc câu, tên tập sau). shot.html đọc tệp này rồi chạy `dungPhim` sau `phuThoai`: phá đều (gộp giữ dài / tách dài + ngắn), phản ứng người nghe (L-cut), J-cut, chèn chi tiết, toàn cảnh thiết lập, nhịp thở cuối cảnh, chống cắt nhảy qua biên shot. `ghep_dung.mjs` ghép: móc câu → thẻ tiêu đề → thân (mờ chéo/ cắt đen/ loé trắng/ lia nhanh) → thẻ "Tập sau" → ghi công. Chuyển cảnh không đổi tổng thời lượng nên âm vẫn khớp hình. Tập không bật chạy y như cũ.
+- Trong shot: `"dung": false` (tắt cả shot) · mốc `"giu": true` hoặc `"ly_do": "…"` (cố ý giữ lâu) · `"loai_canh": "thoai-lang"` (ép loại) · `"chuyen": "den" | "mo-cheo" | "trang" | "lia" | {"kieu", "dai"}` (chuyển vào shot này).
+- Đo (máy chủ, không render): `node dungphim.mjs tap-NN` · `--truoc` (dựng cũ) · `--ghi`. `engine/package.json` `{"type":"module"}` để node import được engine.

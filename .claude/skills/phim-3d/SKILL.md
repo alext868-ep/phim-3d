@@ -27,6 +27,7 @@ description: Quy trình DUY NHẤT làm phim Tiên Nghịch 3D toon (three.js + 
 - `kien-truc.md` — kiến trúc tông môn/ cung điện (02/01/2027): tỉ lệ cột/ mái/ bậc, màu ngói theo cấp bậc, bố cục trục + nhiều tầng sân; thư viện `engine/kientruc.js`. Tông môn KHÔNG dùng nhà vách đất `nha()`.
 - `am-thanh.md` — đạo diễn âm thanh: giọng phân vai + cảm xúc, foley tự động, nền, nhạc chủ đề, trộn stereo/ vang/ ducking, mốc chấm mặt 12.
 - `hau-ky.md` — ghép ffmpeg an toàn, CRF, chuẩn âm -14 LUFS, kiểm khung lạc (Mac).
+- `dung-phim.md` — công thức DỰNG (phim-dung-phim): độ dài cú theo loại cảnh, phá đều, phản ứng/ insert, J/L-cut, thiết lập, chuyển cảnh có ý, đường cong tập, móc câu + thẻ tiêu đề/ "Tập sau", mốc chấm mặt 10. Đo: `node thu-3d/dungphim.mjs tap-NN`.
 - Đề xuất engine chờ tích hợp: `thu-3d/de-xuat/README.md`. Tóm tắt nghiên cứu nguồn: `xuat/NGHIEN-CUU.md`.
 
 ## ĐÍCH 6–7/10 (chủ dự án 02/01/2027)

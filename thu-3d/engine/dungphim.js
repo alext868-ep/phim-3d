@@ -1,0 +1,228 @@
+// ĐẠO DIỄN DỰNG (phim-dung-phim, 03/01/2027) — công thức nhịp dựng cho MỌI cảnh không phải trận đấu (trận đấu: trandau.js/ phim-canh-danh).
+// Thuần JS (không THREE) → chạy được cả trong shot.html lẫn node (dungphim.mjs đo nhịp/ lập kế hoạch tập).
+// Luật: .claude/skills/phim-3d/dung-phim.md. Bật theo tập: tap.json "dung_v2": true → dung_tap.mjs tự sinh shot/tap-NN/dung.json (ngữ cảnh liên shot + chuyển cảnh).
+// shot.html: S.may = dungPhim(S, LINES, DAI, defs, DP[S.ma]) sau phuThoai. Tắt một shot: "dung": false; giữ nguyên một mốc: "giu": true (hoặc "ly_do": "…").
+
+// độ dài cú (giây) theo loại cảnh [min, max]; mục tiêu = giữa khoảng, có dao động để không đều
+export const CONG_THUC = {
+  'thoai': [2, 5], 'thoai-cang': [1.5, 3.5], 'thoai-lang': [3, 6.5],
+  'thiet-lap': [3, 6], 'lang': [4, 8], 'cang': [1, 2.5], 'hanh-dong': [1.5, 4], 'canh': [2.5, 6], 'danh': [0.3, 2.5],
+};
+const MUC = { 'thoai': 3.4, 'thoai-cang': 2.3, 'thoai-lang': 4.6, 'thiet-lap': 4.2, 'lang': 5.5, 'cang': 1.8, 'hanh-dong': 2.6, 'canh': 4.2, 'danh': 1.4 };
+
+const CO_KIEU = { 'toan-canh': 'rong', 'toan-than': 'toan', 'hai-nguoi': 'toan', 'quay-vong': 'toan', duong: 'toan', trung: 'trung', ots: 'trung', 'goc-thap': 'trung', 'goc-cao': 'trung', 'theo-lung': 'trung', 'qua-vai-diem': 'trung', can: 'can', 'dac-ta': 'dac-ta' };
+const CO_CO = { toan: 'toan', 'toan-than': 'toan', trung: 'trung', can: 'can', 'dac-ta': 'dac-ta' };
+export const THU_TU_CO = ['dac-ta', 'can', 'trung', 'toan', 'rong'];
+const FX_DANH = new Set(['kiem-khi', 'vet-chem', 'vong-chem', 'cu-kiem', 'phi-kiem', 'phi-kiem-la', 'kiem-quang', 'tia-lua', 'va-cham', 'hoa-cau', 'bua-no', 'ban-tay-khi', 'song-xung']);
+
+function viNV(S, id) { // vị trí gần đúng một nhân vật (từ hành động đầu), [x, y ngực, z]
+  const d = S.nv?.[id]; if (!d) return null; const a = (d.hd || [])[0] || {}; const v = a.vi || a.ghe || d.vi;
+  if (!Array.isArray(v)) return null; const ngoi = /ngoi|quy|toa|nam/.test(a.hd || ''); return v.length === 2 ? [v[0], ngoi ? 0.8 : 1.3, v[1]] : [v[0], (v[1] || 0) + (ngoi ? 0.8 : 1.3), v[2]];
+}
+function diem(x, S) { if (Array.isArray(x)) return x; if (typeof x === 'string' && x.startsWith('nv:')) return viNV(S, x.split(':')[1]); if (x && x.nv) return viNV(S, x.nv); return null; }
+// cỡ cảnh của một mốc: dac-ta | can | trung | toan | rong
+export function coCat(m, S) {
+  if (!m) return '?'; if (m.co && CO_CO[m.co] && m.kieu !== 'toan-canh') return CO_CO[m.co]; if (m.kieu) return CO_KIEU[m.kieu] || 'trung';
+  const fov = m.fov || (m.ong ? 2 * Math.atan(10.125 / m.ong) * 180 / Math.PI : 40);
+  let d = null; if (m.vi && !Array.isArray(m.vi) && m.vi.xa != null) d = m.vi.xa;
+  else { const a = diem(m.vi, S), b = diem(m.nhin, S); if (a && b) d = Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]); }
+  if (d == null) return 'trung'; const h = 2 * d * Math.tan(fov * Math.PI / 360); // chiều cao khung hình tại chủ thể (m)
+  return h < 0.45 ? 'dac-ta' : h < 1.0 ? 'can' : h < 2.1 ? 'trung' : h < 5 ? 'toan' : 'rong';
+}
+const CANG = /giết|chết|máu|cứu|chạy|nguy|không thể|sao có thể|to gan|láo|cút|dừng tay|đứng lại|hừ|tự bạo|mau|nhanh lên|ngươi dám/i;
+const LANG = /cha |mẹ|phụ thân|mẫu thân|nhớ|lặng|buồn|khóc|lệ|mộ |tiễn|cô độc|năm xưa|ngày trước|tuyết rơi|thở dài|tạm biệt|bảo trọng|con trai/i;
+export function laDanh(S) { return !!(S.toc_do || S.tran || S.may?.tu_dong === 'giao-dau' || (S.hk?.va || []).length >= 2 || (S.hu || []).filter(h => FX_DANH.has(h.loai)).length >= 2); }
+export function loaiCanh(S, LINES) {
+  if (S.loai_canh) return S.loai_canh; if (laDanh(S)) return 'danh';
+  const L = (LINES || []).filter(l => l.text); const txt = L.map(l => l.text).join(' ');
+  const nh = S.am?.nhac || ''; const cang = /cang|chien|hoi|nguy|gap/.test(nh) || (txt.match(/!/g) || []).length >= 2 || CANG.test(txt) || (S.hk?.rung || []).length > 0;
+  const lang = /buon|lang|em|nho|tram|im|ai/.test(nh) || LANG.test(txt) || /\.\.\.|…/.test(txt);
+  if (L.length) return cang ? 'thoai-cang' : lang ? 'thoai-lang' : 'thoai';
+  const dong = Object.values(S.nv || {}).some(d => (d.hd || []).some(a => /di|chay|bay|nhay|kiem|nga/.test(a.hd || '')));
+  if (cang) return 'cang'; if (dong) return 'hanh-dong'; if (lang || (S.cham || []).length) return 'lang'; return 'canh';
+}
+
+// ---------- các mốc chèn (theo kiểu máy điện ảnh của mayquay.js) ----------
+const chinh = defs => Object.keys(defs || {}).filter(id => !defs[id].nen && !defs[id].an);
+function noiLuc(LINES, t) { return (LINES || []).find(l => l.text && t >= l.at - 0.05 && t < l.at + (l.dur || 2)); }
+function cam(defs, id) { return (defs[id]?.cam || []).some(c => /Hand/.test(c[1] || 'rightHand')); }
+export const nvCua = m => m ? (m.nv || (m.vi && m.vi.nv) || (typeof m.nhin === 'string' && m.nhin.startsWith('nv:') ? m.nhin.split(':')[1] : m.nhin && m.nhin.nv) || null) : null;
+export const giongCu = (a, b, S) => !!a && !!b && (a._co ?? coCat(a, S)) === (b._co ?? coCat(b, S)) && nvCua(a) === nvCua(b); // cắt nhảy: cùng cỡ + cùng người
+function chonMoc(loai, t, ctx) { // chọn cú chèn khác cỡ/ người với cú trước VÀ cú sau; luân phiên OTS ↔ cận ↔ phản ứng ↔ chi tiết ↔ hai người
+  const { defs, LINES, truoc, sau, lan, S } = ctx; const noiDuoc = new Set((LINES || []).map(l => l.nv)); const C = chinh(defs).sort((a, b) => noiDuoc.has(b) - noiDuoc.has(a)); // người có thoại trước (người nghe thật), xác/ tượng sau
+  const l = noiLuc(LINES, t); const ben = ctx.ben ?? 1;
+  const noi = l && C.includes(l.nv) ? l.nv : null; const nghe = C.find(id => id !== noi) || null; const mot = C[0];
+  const ung = [];
+  if (noi && nghe) ung.push({ kieu: 'ots', nv: noi, doi: nghe, ben }, { kieu: 'can', nv: nghe, doi: noi, ong: 85, ben }, { kieu: 'can', nv: noi, doi: nghe, ong: 85, ben }, { kieu: 'hai-nguoi', nv: nghe, doi: noi, ben });
+  else if (noi) ung.push({ kieu: 'can', nv: noi, ong: 85, goc: 30 }, { kieu: 'trung', nv: noi, ong: 50, goc: -35 });
+  else if (nghe && C.length >= 2) ung.push({ kieu: 'can', nv: C[lan % 2], ong: 85, goc: 25 }, { kieu: 'hai-nguoi', nv: C[0], doi: C[1], ben }, { kieu: 'ots', nv: C[1], doi: C[0], ben });
+  else if (mot) ung.push({ kieu: 'can', nv: mot, ong: 85, goc: 28 }, { kieu: 'trung', nv: mot, ong: 50, goc: -30 }, { kieu: 'theo-lung', nv: mot });
+  if (!ung.length) return null;
+  if (ctx.phan_ung && noi && nghe) ung.unshift({ kieu: 'can', nv: nghe, doi: noi, ong: 85, ben }); // nhịp ngắn = phản ứng người nghe (L-cut)
+  // chi tiết (insert): tay đang cầm đồ / đặc tả mắt ở câu mạnh, cảnh lắng
+  const ai = noi || mot; if (ai && cam(defs, ai) && lan % 3 === 1) ung.unshift({ kieu: 'dac-ta', nv: ai, bo: 'tayP', ong: 100, goc: 35, co: 'dac-ta', _ct: 'tay' });
+  if (ai && l && /[!?]/.test(l.text) && lan % 2 === 0 && /cang|lang/.test(loai)) ung.unshift({ kieu: 'dac-ta', nv: ai, ong: 135, goc: 20, _ct: 'mat' });
+  if (ai && loai === 'lang' && lan % 2 === 1) ung.unshift({ kieu: 'goc-cao', nv: ai }, { kieu: 'toan-canh', nv: ai, goc: 150, xa: 9, cao: 3.2, ong: 28, den: { xa: 10 }, em: 'lin' });
+  return ung.find(m => !giongCu(m, truoc, S) && !giongCu(m, sau, S) && (!truoc || m.kieu + m.nv !== truoc.kieu + nvCua(truoc))) || ung.find(m => !giongCu(m, truoc, S) && !giongCu(m, sau, S)) || null;
+}
+
+// ---------- dựng một shot ----------
+// ctx (từ dung.json, do dungphim.mjs lập): {dau_canh, truoc:{co,kieu,nv}, loai, bat}
+export function dungPhim(S, LINES, DAI, defs, ctx = {}) {
+  const M0 = S.may; if (!Array.isArray(M0) || !M0.length || S.dung === false || ctx.bat === false) return M0;
+  let loai = ctx.loai || loaiCanh(S, LINES); if (loai === 'danh') return M0; // trận đấu: phim-canh-danh
+  // nhịp theo vị trí trong đường cong cả tập (dungphim.mjs lập): cảnh 'lang' giữ lâu, cảnh 'don' cắt dồn
+  if (ctx.nhip === 'lang') loai = loai === 'thoai' || loai === 'thoai-cang' ? 'thoai-lang' : loai === 'canh' || loai === 'hanh-dong' ? 'lang' : loai;
+  else if (ctx.nhip === 'don') loai = loai === 'thoai' || loai === 'thoai-lang' ? 'thoai-cang' : loai === 'canh' ? 'hanh-dong' : loai;
+  const [mn, mx] = CONG_THUC[loai] || [2.5, 6]; const muc = MUC[loai] || 4;
+  const M = M0.map(m => ({ ...m, ...(m.tay === 0.15 && m.kieu && !m._tu ? { _tu: 1 } : {}) })).sort((a, b) => (a.t ?? 0) - (b.t ?? 0)); const C = chinh(defs);
+  if (!C.length) return M0; // cảnh không người (núi, trời): giữ nguyên, bảng kiểm báo nếu quá dài
+  const out = []; let lan = 0; const ben = M.find(m => m.ben != null)?.ben ?? 1;
+  // (1) thiết lập không gian: shot mở cảnh mới mà cú đầu là cận/ trung → chèn toàn cảnh đầu shot (2–2,6 s)
+  const dau0 = M[0]; const t1 = M[1]?.t ?? DAI;
+  if (ctx.dau_canh && !ctx.co_thiet_lap && ['can', 'dac-ta', 'trung'].includes(coCat(dau0, S)) && !dau0.giu && DAI >= 3.5 && t1 >= 2.0 && !M.slice(0, 3).some(m => ['toan', 'rong'].includes(coCat(m, S)))) {
+    const trong = /^trong|dien|hang|phong|kho|hoc-cay|thach-phu|tang-kinh|hoc-/.test(S.boicanh || ''); // nội thất: toàn thân góc rộng, không lùi máy ra ngoài tường
+    const a = C[0], b = C[1];
+    out.push(trong ? { t: 0, kieu: 'toan-than', nv: a, ...(b ? { doi: b } : {}), ong: 24, goc: 40, xa: 4.6, cao: 0.9, ben, _dung: 'thiet-lap' }
+      : { t: 0, kieu: 'toan-canh', nv: a, ...(b ? { doi: b } : {}), goc: 40, xa: 10, cao: 3.2, ong: 24, den: { xa: 9 }, em: 'mem', ben, _dung: 'thiet-lap' });
+    if (t1 >= 4.2) M[0] = { ...dau0, t: +(Math.min(2.6, t1 - 1.6)).toFixed(2) }; // cú gốc lùi ra sau toàn cảnh
+    else M.shift(); // cú đầu ngắn: toàn cảnh thay luôn cú đó (giữ nguyên các điểm cắt)
+  }
+  // (2) cú tĩnh quá dài theo loại cảnh → tách tại chỗ có nghĩa (J-cut: vào người nói sau khi tiếng đã vang 0,4–0,6 s; L-cut: sang người nghe 0,4 s trước hết câu)
+  const all = out.concat(M);
+  const res = [];
+  all.forEach((m, i) => {
+    res.push(m); const a = m.t ?? 0, b = all[i + 1]?.t ?? DAI, len = b - a;
+    const dong = !!(m.den || m.duong || m.kieu === 'quay-vong'); const gh = (dong ? 1.5 : 1) * mx;
+    if (len <= gh || m.giu || m.ly_do || m.phu === false || m._dung === 'thiet-lap') return;
+    const n = Math.max(2, Math.round(len / muc)); const diemCat = [];
+    for (const l of LINES || []) { if (!l.text) continue; const e = l.at + (l.dur || 2);
+      if (l.at > a + mn && l.at < b - mn) diemCat.push({ t: l.at + 0.45 + 0.15 * (diemCat.length % 2), w: 2, kieu: 'J' });
+      if (e - 0.4 > a + mn && e - 0.4 < b - mn && (l.dur || 2) > 2.2) diemCat.push({ t: e - 0.4, w: 1, kieu: 'L' }); }
+    let cur = a; let truoc = m; const them = [];
+    for (let k = 1; k < n; k++) {
+      const muon = a + (len * k) / n + (k % 2 ? 0.35 : -0.3); // mục tiêu có lệch → không đều
+      const c = diemCat.filter(x => x.t > cur + mn && x.t < b - mn && Math.abs(x.t - muon) < muc * 0.55).sort((x, y) => Math.abs(x.t - muon) / x.w - Math.abs(y.t - muon) / y.w)[0];
+      const tc = c ? c.t : muon; if (tc < cur + mn || tc > b - mn) continue;
+      // cú chèn xen với trở về cú gốc (master): A – chèn – A – chèn…
+      const ve = k % 2 === 0 && !dong;
+      const moc = ve ? { ...m, den: undefined, t: tc, _dung: 've' } : chonMoc(loai, tc + 0.05, { defs, LINES, truoc, sau: all[i + 1], lan, S, ben, phan_ung: lan++ % 2 === 0 }); // chèn đầu = phản ứng người nghe, sau đó góc khác người nói
+      if (!moc) continue; moc.t = +tc.toFixed(2); if (!ve) { moc._dung = c ? c.kieu + '-cut' : 'tach'; moc.tay = moc.tay ?? 0.12; }
+      them.push(moc); truoc = moc; cur = tc;
+    }
+    res.push(...them);
+  });
+  // (3) không 2 cú liền cùng cỡ + cùng người (cắt nhảy) — kể cả cú đầu shot so với cú cuối shot trước; chỉ sửa cú do máy tự chèn/ tự chia
+  res.sort((x, y) => (x.t ?? 0) - (y.t ?? 0));
+  for (let i = 0; i < res.length; i++) {
+    const p = i ? res[i - 1] : (ctx.truoc || null), m = res[i]; if (!p || !(m._dung || m._tu || ctx.sua_dau && i === 0)) continue;
+    if (m.giu || m._dung === 've') continue;
+    if (giongCu(m, p, S)) { const thay = chonMoc(loai, (m.t ?? 0) + 0.05, { defs, LINES, truoc: p, sau: res[i + 1], lan: lan++, S, ben }); if (thay) res[i] = { ...thay, t: m.t, tay: 0.12, _dung: (m._dung || 'tu') + '+doi-co' }; }
+  }
+  // (4) PHÁ ĐỀU (lỗi chính của tập 44–50: 60% số cú nằm trong 3–5 s, "3 cú liền cùng độ dài" ×30–40/tập):
+  //   khi cú đang xét dài gần bằng 2 cú trước (±0,6 s, tính cả cú cuối shot trước từ ctx.d_truoc):
+  //   cảnh lắng → GỘP với cú sau thành một nhịp giữ dài (thở, 5–7,5 s); còn lại → TÁCH thành dài + ngắn (chèn phản ứng/ chi tiết 1,1–1,6 s, thường là L-cut sang người nghe).
+  res.sort((x, y) => (x.t ?? 0) - (y.t ?? 0));
+  { const lang = /lang/.test(loai), cang = /cang/.test(loai); let i = 0, doi = 0; const hist = (ctx.d_truoc || []).slice(-2);
+    while (i < res.length) {
+      const a = res[i].t ?? 0, b = res[i + 1]?.t ?? DAI, d = b - a; const [p2, p1] = hist.length >= 2 ? hist.slice(-2) : [null, null];
+      const deu = p1 != null && Math.max(d, p1, p2) - Math.min(d, p1, p2) <= 0.6 && d >= 1.5;
+      const ngan = lang && d < mn + 0.4 && i + 1 < res.length; // cảnh lắng mà cú quá ngắn → kéo dài (gộp)
+      if ((deu || ngan) && !res[i].giu && !res[i].ly_do) {
+        const n = res[i + 1]; const c = (res[i + 2]?.t ?? DAI) - (n?.t ?? DAI);
+        const dauCau = n && (LINES || []).some(l => l.text && Math.abs(l.at - (n.t ?? 0)) < 0.35 && l.nv !== res[i].nv); // cú sau mở câu của người khác: đừng gộp
+        const gop = lang || (!cang && doi++ % 2 === 1); // thoại thường: xen kẽ gộp (giữ dài) và tách (dài + ngắn) → nhịp có biên độ, TB không đổi
+        if (gop && n && !n.giu && !n.den && !dauCau && d + c <= (lang ? 7.5 : 6.5)) { res.splice(i + 1, 1); continue; } // gộp → xét lại cú dài mới
+        // cảnh lắng mà cú sau là người kia mở câu: giữ cả hai trong một cú hai người (two-shot) thay vì cắt qua lại
+        if (lang && dauCau && n && !n.giu && !n.den && C.length >= 2 && d + c <= 7.5 && !['toan', 'rong'].includes(coCat(res[i], S))) {
+          const x = res[i].nv && C.includes(res[i].nv) ? res[i].nv : C[0]; const doiNV = C.find(id => id !== x);
+          res[i] = { t: res[i].t ?? 0, kieu: 'hai-nguoi', nv: doiNV, doi: x, ben, tay: 0.1, _dung: 'giu-hai-nguoi' }; res.splice(i + 1, 1); hist.push(d + c); i++; continue; }
+        if (deu && d >= 2.6) { const ngan = Math.min(1.6, Math.max(1.1, d * 0.38)); let tc = b - ngan;
+          const l = (LINES || []).find(x => x.text && Math.abs(x.at + (x.dur || 2) - 0.4 - tc) < 0.7); if (l) tc = Math.min(b - 1.1, Math.max(a + 1.3, l.at + (l.dur || 2) - 0.4)); // L-cut
+          const moc = chonMoc(loai, tc + 0.05, { defs, LINES, truoc: res[i], sau: res[i + 1], lan: lan++, S, ben, phan_ung: true });
+          if (moc && tc - a >= 1.3 && b - tc >= 1.0) { res.splice(i + 1, 0, { ...moc, t: +tc.toFixed(2), tay: moc.tay ?? 0.12, _dung: l ? 'L-cut' : 'pha-deu' }); hist.push(tc - a); i++; hist.push(b - tc); i++; continue; }
+        }
+      }
+      hist.push(d); i++;
+    } }
+  // (4b) nhịp thở cuối cảnh: shot cuối một cảnh (trước chuyển cảnh) giữ cú cuối ≥ 3,5 s — dư âm trước khi sang cảnh khác
+  if (ctx.cuoi_canh && res.length >= 2 && !/cang/.test(loai)) { const k = res.length - 1; const dk = DAI - (res[k].t ?? 0);
+    if (dk < 3.5 && !res[k].giu && DAI - (res[k - 1].t ?? 0) <= 7.5 && (res[k]._dung || !(LINES || []).some(l => l.text && Math.abs(l.at - (res[k].t ?? 0)) < 0.35))) res.splice(k, 1); }
+  // (5) J-cut cho cú tự chia thoại (phuMay/ phuThoai cắt đúng lúc câu bắt đầu → đều như máy): cú thứ 2, 4… vào người nói trễ 0,45 s (tiếng đi trước hình)
+  let j = 0; for (let i = 1; i < res.length; i++) { const m = res[i]; if (!m._tu || m._dung) continue; const l = (LINES || []).find(x => x.text && Math.abs(x.at - 0.12 - (m.t ?? 0)) < 0.05 && x.nv === m.nv);
+    if (l && j++ % 2 === 1) { const nt = (m.t ?? 0) + 0.55, nx = res[i + 1]?.t ?? DAI; if (nx - nt > mn && nt - (res[i - 1].t ?? 0) > mn) { m.t = +nt.toFixed(2); m._dung = 'J-cut'; } } }
+  return res.filter((m, i) => i === 0 || (m.t ?? 0) - (res[i - 1].t ?? 0) > 0.3 || m.t === res[i - 1].t + 0.001);
+}
+
+// ---------- đường cong nhịp cả tập: gán mỗi CẢNH một nhịp ----------
+// mở (15% đầu) dồn = móc câu · cảnh căng nhất ở 50–92% = cao trào dồn · cảnh ngay sau cao trào + các cảnh êm nhất (1/3 dưới) = lắng · còn lại thường.
+// shots: [{S, DAI, loai}] theo thứ tự → [{nhip, dau_canh, cuoi_canh}]
+const DIEM_CANG = { danh: 3, 'thoai-cang': 2, cang: 2, 'hanh-dong': 1.5, thoai: 1, canh: 0.8, 'thiet-lap': 0.8, 'thoai-lang': 0.3, lang: 0.3 };
+export function nhipCanh(shots) {
+  const dau = shots.map((s, i) => i === 0 || s.S.boicanh !== shots[i - 1].S.boicanh || s.S.gio !== shots[i - 1].S.gio);
+  const canh = []; shots.forEach((s, i) => { if (dau[i]) canh.push({ tu: i, den: i, t: 0, d: 0, diem: 0 }); const c = canh[canh.length - 1]; c.den = i; c.d += s.DAI; c.diem += (DIEM_CANG[s.loai] ?? 1) * s.DAI; });
+  const tong = canh.reduce((a, c) => a + c.d, 0); let t = 0; for (const c of canh) { c.t = t; t += c.d; c.cang = c.diem / Math.max(1, c.d); }
+  const xep = canh.filter(c => c.d >= 15).map(c => c.cang).sort((a, b) => a - b); const nguong = xep[Math.floor(xep.length / 3)] ?? 0;
+  const dinh = canh.filter(c => c.t + c.d / 2 > tong * 0.5 && c.t + c.d / 2 < tong * 0.92).sort((a, b) => b.cang - a.cang)[0];
+  canh.forEach((c, k) => { c.nhip = 'thuong';
+    if (c.t < tong * 0.15 && !shots.slice(c.tu, c.den + 1).every(s => /sepia|grayscale/.test(s.S.hk?.loc || ''))) c.nhip = 'don'; // cảnh "Tập trước" toàn sepia thì không tính
+    else if (c === dinh) c.nhip = 'don';
+    else if (dinh && canh[k - 1] === dinh) c.nhip = 'lang';
+    else if (c.cang <= nguong && c.d >= 15) c.nhip = 'lang'; });
+  const out = shots.map(() => ({})); for (const c of canh) for (let i = c.tu; i <= c.den; i++) out[i] = { nhip: c.nhip, dau_canh: i === c.tu, cuoi_canh: i === c.den };
+  return out;
+}
+
+// ---------- bảng kiểm nhịp (cả tập) ----------
+// cuts: [{shot, t, dur, co, kieu, nv, dong, thoai, loai, dau_shot, boicanh, gio, ly_do}]
+export function kiemNhip(cuts, shots, tong) {
+  const L = []; const add = (ma, c, msg) => L.push({ ma, shot: c?.shot, t: c?.t, msg });
+  cuts.forEach((c, i) => {
+    if (c.loai === 'danh') return; const [, mx] = CONG_THUC[c.loai] || [2.5, 6];
+    if (c.dur > (c.dong ? 12 : 8) && !c.ly_do) add('tinh-dai', c, `một góc ${c.dur.toFixed(1)} s (${c.co}${c.dong ? ', máy chạy' : ''}${c.thoai ? ', có thoại' : ''}) không lý do — ghi "ly_do" nếu cố ý`);
+    else if (c.dur > mx * (c.dong ? 1.6 : 1.3)) add('vuot-loai', c, `cảnh ${c.loai} cú ${c.dur.toFixed(1)} s (chuẩn ${CONG_THUC[c.loai].join('–')} s)`);
+    const p = cuts[i - 1], q = cuts[i - 2];
+    if (p && q && p.loai !== 'danh' && q.loai !== 'danh' && Math.max(c.dur, p.dur, q.dur) - Math.min(c.dur, p.dur, q.dur) <= 0.6 && c.dur >= 1.5 && i + 1 < cuts.length) add('deu', c, `3 cú liền cùng độ dài (${q.dur}/${p.dur}/${c.dur} s)`);
+    if (p && c.co === p.co && c.nv && c.nv === p.nv) add('lap-co', c, `2 cú liền cùng cỡ + cùng người (${p.kieu}→${c.kieu} ${c.co} ${c.nv}${c.dau_shot ? ', qua biên shot' : ''}) = cắt nhảy`);
+  });
+  // cảnh: thiết lập + chuyển cảnh
+  const dauCanh = shots.map((s, i) => i === 0 || s.S.boicanh !== shots[i - 1].S.boicanh || s.S.gio !== shots[i - 1].S.gio);
+  shots.forEach((s, i) => { if (!dauCanh[i]) return; let j = i + 1, dai = s.DAI; while (j < shots.length && !dauCanh[j]) dai += shots[j++].DAI; if (dai < 10) return;
+    const cc = cuts.filter(c => c.iS >= i && c.iS < j).slice(0, 3); if (!cc.some(c => c.co === 'rong' || c.co === 'toan')) add('thiet-lap', cc[0], `cảnh mới (${s.S.boicanh}/${s.S.gio}, ${Math.round(dai)} s) không có cú toàn thiết lập trong 3 cú đầu`);
+    if (i > 0 && s.S.gio !== shots[i - 1].S.gio && !(s.S.hk?.fade_vao || shots[i - 1].S.hk?.fade_ra || s.chuyen)) add('chuyen', cuts.find(c => c.iS === i), `đổi giờ ${shots[i - 1].S.gio}→${s.S.gio} mà cắt thẳng (nên mờ chéo/ cắt đen)`); });
+  // hội thoại dài toàn cận
+  let run = []; const xet = () => { const d = run.reduce((a, c) => a + c.dur, 0); if (d > 30 && run.every(c => c.co === 'can' || c.co === 'dac-ta')) add('toan-can', run[0], `${Math.round(d)} s hội thoại chỉ có cận`); run = []; };
+  for (const c of cuts) { if (c.thoai) run.push(c); else xet(); } xet();
+  // mở đầu + kết
+  const dau = cuts.filter(c => c.t < 15); const moc = dau.some(c => c.dur < 2.2 || /cang|danh/.test(c.loai)) || shots.slice(0, 3).some(s => s.LINES.some(l => /\?/.test(l.text || '')));
+  if (!moc) add('moc', dau[0], '15 s đầu không có móc câu (cú nhanh/ căng/ câu hỏi)');
+  const cuoi = shots[shots.length - 1]; const ts = (cuoi?.S.chu || []).find(c => /Tập sau/i.test(c.text || ''));
+  if (!ts) add('ket', cuts[cuts.length - 1], 'không có "Tập sau"'); else if (ts.kieu === 'giua') add('ket', cuts[cuts.length - 1], '"Tập sau" giữa khung, đè mặt/ phụ đề (B13) → thẻ riêng cuối tập');
+  // đường cong nhịp cả tập: TB s/cú theo phút phải dao động (mở nhanh → dồn → lắng → cao trào), không phẳng
+  const ph = []; for (let a = 0; a + 30 < tong; a += 60) { const c = cuts.filter(x => x.t >= a && x.t < a + 60); if (c.length) ph.push(60 / c.length); }
+  if (ph.length >= 3) { const lo = Math.min(...ph), hi = Math.max(...ph); if (hi / lo < 1.5) add('cong', null, `nhịp cả tập phẳng: s/cú theo phút ${ph.map(x => x.toFixed(1)).join(' ')} (cao/thấp ${(hi / lo).toFixed(2)} < 1,5)`); }
+  return L;
+}
+
+// ---------- kế hoạch tập: chuyển cảnh + móc câu + thẻ tiêu đề/ tập sau (dung_tap.mjs dùng khi ghép) ----------
+// chuyen[ma] = {kieu: 'mo-cheo' | 'den' | 'trang' | 'lia', dai} — chuyển VÀO shot ma (đè lên biên shot trước → ma, không đổi tổng thời lượng)
+export function keHoachTap(shots, cuts, tong) {
+  const chuyen = {}; const loc = s => /sepia|grayscale/.test(s.S.hk?.loc || '');
+  shots.forEach((s, i) => { if (!i) return; const p = shots[i - 1]; if (s.S.chuyen) { chuyen[s.ma] = typeof s.S.chuyen === 'string' ? { kieu: s.S.chuyen, dai: 0.5 } : s.S.chuyen; return; }
+    if (p.S.hk?.fade_ra || s.S.hk?.fade_vao) return; // shot đã tự mờ
+    const doiNoi = s.S.boicanh !== p.S.boicanh, doiGio = s.S.gio !== p.S.gio;
+    if (loc(s) !== loc(p)) { chuyen[s.ma] = { kieu: 'trang', dai: 0.5, ly_do: 'hồi tưởng' }; return; }
+    const pL = (p.LINES || []).filter(l => l.text).slice(-1)[0]; const soc = (p.S.hk?.va || []).some(v => v[0] > p.DAI - 1.2) || (p.S.hk?.loe || []).some(v => v[0] > p.DAI - 1.2) || (pL && /!$/.test(pL.text.trim()) && pL.at + (pL.dur || 2) > p.DAI - 1.2 && doiNoi);
+    if (soc && doiNoi) { chuyen[s.ma] = { kieu: 'den', dai: 0.6, ly_do: 'cú sốc → cắt đen' }; return; }
+    if (doiGio) { chuyen[s.ma] = { kieu: 'mo-cheo', dai: 0.8, ly_do: 'thời gian trôi' }; return; }
+    const bay = x => Object.values(x.S.nv || {}).some(d => (d.hd || []).some(a => /dung-kiem|bay|ngu-kiem/.test(a.hd || '')));
+    if (doiNoi && (bay(p) || bay(s))) { chuyen[s.ma] = { kieu: 'lia', dai: 0.35, ly_do: 'di chuyển nhanh → lia' }; return; }
+    if (doiNoi) chuyen[s.ma] = { kieu: 'mo-cheo', dai: 0.5, ly_do: 'đổi nơi' };
+  });
+  // móc câu: đoạn 4–6 s căng nhất ở 25–85% tập (đòn đánh/ câu hỏi/ câu thét), chiếu trước tiêu đề
+  let tot = null; for (const s of shots) { if (s.t0 < tong * 0.25 || s.t0 > tong * 0.85) continue;
+    const L = (s.LINES || []).filter(l => l.text); const d = (s.loai === 'danh' ? 3 : /cang/.test(s.loai) ? 2 : 0) + L.filter(l => /[!?]/.test(l.text)).length + ((s.S.hk?.va || []).length ? 1 : 0) + (s.S.hk?.loe ? 0.5 : 0);
+    if (d > 0 && (!tot || d > tot.d)) tot = { d, s }; }
+  const moc = tot ? { shot: tot.s.ma, tu: +(tot.s.t0 + Math.max(0, Math.min(tot.s.DAI - 5, 0.2))).toFixed(2), dai: +Math.min(5, Math.max(3, tot.s.DAI)).toFixed(2) } : null;
+  return { chuyen, moc };
+}

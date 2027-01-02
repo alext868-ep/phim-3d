@@ -1,0 +1,59 @@
+# Dựng phim — công thức nhịp & chuyển cảnh (phim-dung-phim, 03/01/2027)
+
+Phân vai: **phim-canh-danh** lo nhịp TRẬN ĐẤU (`trandau.js`, `canh-danh.md`). **phim-dung-phim** lo nhịp mọi cảnh còn lại và nhịp TOÀN TẬP. Chẩn đoán: `xuat/CHAN-DOAN-DUNG.md`.
+Lỗi chính của phim hiện nay không phải shot dài mà là **ĐỀU**: cú nào cũng 3–4 s, câu nào cũng một cú.
+
+## 1. Độ dài cú theo loại cảnh
+| Loại (engine tự nhận) | Khoảng | Mục tiêu | Nhận bằng |
+|---|---|---|---|
+| thoại thường | 2–5 s | 3,4 | có thoại |
+| thoại căng | 1,5–3,5 | 2,3 | `!` ≥ 2, từ căng (giết, chết, cút, dừng tay…), nhạc `cang/chien`, có rung |
+| thoại lắng | 3–6,5 | 4,6 | từ lắng (cha, mẹ, nhớ, năm xưa…), `…`, nhạc `buon/lang/em` |
+| toàn cảnh thiết lập | 3–6 | 4,2 | cú đầu cảnh mới |
+| cảm xúc lắng (không thoại) | 4–8 | 5,5 | `cham`, đêm tĩnh |
+| căng thẳng (không thoại) | 1–2,5 | 1,8 | |
+| hành động (đi, bay, ngự kiếm) | 1,5–4 | 2,6 | |
+| đánh | — | — | phim-canh-danh |
+Ép loại một shot: `"loai_canh": "thoai-lang"`. Cố ý giữ lâu: ghi `"ly_do": "…"` trong mốc (hoặc `"giu": true`).
+
+## 2. Luật cắt
+- **Không đều**: không 3 cú liền dài bằng nhau ±0,3 s. Thoại thường thì xen kẽ hai cách: GỘP (một cú giữ 5–6,5 s) và TÁCH (dài + ngắn 1,1–1,6 s). Cảnh căng luôn TÁCH. Cảnh lắng luôn GỘP; nếu hai người thay nhau nói thì giữ cả hai trong một cú `hai-nguoi`.
+- **Không cắt nhảy**: 2 cú liền không được cùng cỡ cảnh + cùng người, kể cả qua biên hai shot.
+- **Cú ngắn = phản ứng người nghe** (L-cut: cắt sang người nghe 0,4 s trước khi câu dứt, tiếng người nói kéo sang). Người nghe là người có thoại trong shot, không phải xác hay tượng.
+- **J-cut**: cứ cú thứ hai vào người nói thì cắt trễ 0,45–0,6 s sau khi câu bắt đầu (nghe tiếng trước rồi mới thấy mặt).
+- **Chèn chi tiết (insert)**: đặc tả tay cầm đồ (`dac-ta bo: tayP`), đặc tả mắt ở câu `!`/`?` trong cảnh căng hoặc lắng.
+- **Độc thoại dài** (> 5 s một góc): A (người nói) → phản ứng B → A góc khác → B…, không đứng một cận.
+- **Thiết lập không gian**: cảnh mới (đổi bối cảnh hoặc giờ) mở bằng toàn cảnh. Nội thất dùng toàn thân 24 mm, không lùi máy ra ngoài tường.
+- **Nhịp thở cuối cảnh**: cú cuối cảnh giữ ≥ 3,5 s (dư âm) trước khi chuyển cảnh, trừ cảnh căng.
+- Máy đứng yên là mặc định. Cú có `den` (máy chạy) được dài gấp 1,5.
+
+## 3. Chuyển cảnh (vào shot đầu cảnh mới, không đổi tổng thời lượng)
+| Khi | Kiểu | Dài |
+|---|---|---|
+| đổi giờ (thời gian trôi) | mờ chéo `mo-cheo` | 0,8 s |
+| đổi nơi, cùng giờ | mờ chéo ngắn | 0,5 s |
+| shot trước kết bằng cú sốc (va chạm/ loé/ câu thét ≤ 1,2 s cuối) rồi đổi nơi | cắt đen `den` | 0,6 s |
+| vào/ ra hồi tưởng (sepia/ xám) | loé trắng `trang` | 0,5 s |
+| bay/ ngự kiếm sang nơi khác | lia nhanh `lia` | 0,35 s |
+| cùng cảnh | cắt thẳng | — |
+Ghi tay trong shot: `"chuyen": "den"` hoặc `{"kieu": "khop", "dai": 0.6}` (khớp hình). Shot đã có `hk.fade_vao/fade_ra` thì giữ nguyên, không thêm.
+
+## 4. Đường cong cả tập (engine tự gán nhịp cho từng CẢNH)
+mở móc câu (15% đầu: dồn) → kể (thường) → lắng (các cảnh êm nhất, 1/3 dưới) → cao trào (cảnh căng nhất ở 50–92%: dồn) → dư âm (cảnh ngay sau cao trào: lắng) → kết treo.
+- **Móc câu**: 3–5 s căng nhất ở 25–85% tập (đòn, câu hỏi, câu thét) chiếu lên trước, mờ ra → **thẻ tiêu đề** (TIÊN NGHỊCH · Tập N · tên tập, 3 s) → "Tập trước" → tập.
+- **Kết**: cú cuối giữ lâu → **thẻ "Tập sau · <tên tập sau>"** riêng 3,2 s (chữ "Tập sau" trong shot cuối tự bỏ, hết đè mặt B13) → ghi công.
+
+## 5. Công cụ
+- Đo/ kiểm (máy chủ, không render): `node thu-3d/dungphim.mjs tap-NN` (áp công thức) · `--truoc` (dựng cũ) · `--ke-hoach` · `--ghi` (viết `shot/tap-NN/dung.json`). Báo lỗi: `tinh-dai` (> 8 s không lý do), `vuot-loai`, `deu`, `lap-co` (cắt nhảy), `thiet-lap`, `chuyen`, `toan-can` (hội thoại > 30 s chỉ có cận), `moc`, `ket`, `cong` (đường cong phẳng).
+- Bật cho một tập: `"dung_v2": true` trong `tap.json`. Từ đó `dung_tap.mjs` tự lập lại `dung.json` mỗi lần chạy nếu shot/ giọng/ công thức đã đổi. shot.html áp `dungPhim` sau `phuThoai`, rồi `ghep_dung.mjs` ghép (chuyển cảnh + móc câu + thẻ). Tập không bật thì chạy y như cũ. `"tap_sau": "…"` trong tap.json để ghi đè tên tập sau.
+- Tắt một shot: `"dung": false`. Mã: `thu-3d/engine/dungphim.js` (luật), `thu-3d/dungphim.mjs` (đo + kế hoạch), `thu-3d/ghep_dung.mjs` (ghép).
+- **Viết shot mới (phim-3d)**: đừng chia đều mỗi câu một cú. Để công thức lo, hoặc tự viết theo mục 1–2. Cảnh nào cố ý đứng lâu thì ghi `ly_do`.
+
+## 6. Mốc chấm mặt 10 "Nhịp dựng & chuyển cảnh" (phim-review dùng, thang v2)
+Đo trước bằng `node thu-3d/dungphim.mjs tap-NN`, rồi xem video.
+| Điểm | Số đo | Xem |
+|---|---|---|
+| 2 | có cú > 8 s không lý do; hoặc "đều" > 20/tập; hoặc CV < 0,3 | hội thoại dài một góc/ toàn cận, cắt giật |
+| 3 | không cú > 8 s; đều ≤ 20; cắt nhảy ≤ 5; TB 2,5–4 s | cắt theo câu thoại, có toàn thiết lập |
+| 4 (ĐÍCH) | đều ≤ 8, nhảy ≤ 1, CV ≥ 0,4, đường cong cao/thấp ≥ 1,5, không lỗi `thiet-lap`/`chuyen`/`ket`/`moc` | có phản ứng người nghe, J/L-cut, chuyển cảnh có ý (mờ khi thời gian trôi, đen sau sốc), mở móc câu + thẻ tiêu đề, kết treo + thẻ "Tập sau" |
+| 5 | như 4 + CV ≥ 0,5 | nhịp tạo hồi hộp/ dư âm rõ; cảnh lắng giữ lâu có chủ đích, cao trào dồn |

@@ -1,0 +1,42 @@
+# Chẩn đoán nhịp dựng & chuyển cảnh (phim-dung-phim, 03/01/2027) — mặt 10
+
+Đo bằng `node thu-3d/dungphim.mjs tap-NN --truoc` (đọc shot + giong.json, mô phỏng đúng đường ống máy của shot.html: phuMay → chenMayDanh → phuThoai; **không render**). Cú cắt = mốc `may` thấy được (mốc lướt nối tiếp không tính). CV = độ lệch chuẩn / trung bình độ dài cú (càng cao càng có biên độ nhịp).
+
+## Trước (dựng hiện tại)
+| Tập | Cú | TB s/cú | CV | Cú 3–5 s | > 8 s | "3 cú liền cùng độ dài" | Cắt nhảy | Lỗi nhịp |
+|---|---|---|---|---|---|---|---|---|
+| 23 | 78 | 4.3 | 0.37 | 69% | 2 | 10 | 0 | 25 |
+| 27 | 84 | 3.6 | 0.38 | 63% | 1 | 7 | 4 | 27 |
+| 41 | 102 | 4.4 | 0.23 | 63% | 0 | 10 | 5 | 32 |
+| 42 | 115 | 4.1 | 0.30 | 74% | 2 | 23 | 4 | 44 |
+| 43 | 93 | 4.3 | 0.24 | 63% | 0 | 21 | 3 | 48 |
+| 44 | 152 | 3.0 | 0.32 | 51% | 0 | 37 | 3 | 50 |
+| 45 | 121 | 2.6 | 0.37 | 32% | 0 | 20 | 9 | 38 |
+| 46 | 178 | 3.3 | 0.40 | 40% | 0 | 31 | 2 | 57 |
+| 47 | 155 | 3.0 | 0.33 | 45% | 0 | 26 | 1 | 30 |
+| 48 | 195 | 3.3 | 0.28 | 63% | 0 | 41 | 4 | 49 |
+| 49 | 155 | 3.2 | 0.31 | 56% | 0 | 20 | 1 | 28 |
+| 50 | 185 | 3.0 | 0.36 | 41% | 1 | 47 | 8 | 64 |
+
+## Kết luận
+1. **Lỗi không còn là "shot dài"** (review v02: T23 13,5 s/cú). Tập 44–50 đã 3,0–3,3 s/cú, gần như không cú nào > 8 s. Lỗi bây giờ là **ĐỀU**: 40–74% số cú nằm trong 3–5 s, CV chỉ 0,23–0,40, mỗi tập có 20–47 chỗ "3 cú liền dài bằng nhau". Tập 48: 3,34/3,29/3,30/3,40/3,00/3,56 s… suốt hai phút. Vì thế chủ dự án thấy "nhịp độ đều, chán".
+2. **Nguyên nhân gốc**: bộ sinh shot (`_mac.py`/ `_viet.py` các tập) chia đều mỗi câu thoại một cú, một cú dài ≈ một câu (3–4 s). 70% shot T44–50 ghi `"phu_thoai": false`. Không có tầng nào đổi nhịp theo cảm xúc hay vị trí trong tập.
+3. **Đường cong cả tập phẳng**: s/cú theo phút ở T48 là 2,7 → 3,3 → 3,0 → 2,9 → 3,8 → 3,2 → 3,8 → 4,0 → 3,5 → 3,3 → 4,6. Không có đoạn dồn/ lắng rõ; cao trào không nhanh hơn đoạn kể.
+4. **Cắt nhảy**: 1–9 chỗ/ tập có 2 cú liền cùng cỡ, cùng người, thường ở biên hai shot (cận VL cuối shot trước → cận VL đầu shot sau).
+5. **Thiếu thiết lập không gian**: cảnh mới mở bằng cận/ đặc tả (T46 trong tượng 312 s, T48/T50 hang Thi Âm). Tập 44: **7 chỗ đổi giờ mà cắt thẳng**.
+6. **Chuyển cảnh**: 5–14 shot/tập có mờ vào/ ra. Phần còn lại cắt thẳng hết, kể cả lúc đổi nơi, đổi giờ hay vào hồi tưởng. Chưa có cắt đen sau cú sốc, chưa có lia nhanh khi bay.
+7. **Mở/ kết**: mở bằng "Tập trước" sepia. Tiêu đề tập chỉ hiện ở thẻ ghi công cuối. "Tập sau: …" là chữ `giua` trong shot cuối, đè mặt và phụ đề (B13). 15 s đầu của T44, T50 không có móc câu.
+8. **J/L-cut**: cú luôn cắt đúng lúc câu bắt đầu (phuMay cắt ở `at − 0,12`). Chưa cú nào để tiếng đi trước hình hay kéo tiếng sang người nghe.
+
+## Sau (công thức mới, cùng shot, chỉ thêm tầng dựng `engine/dungphim.js`)
+| Tập | Cú | TB | CV | 3–5 s | Đều | Nhảy | Lỗi nhịp |
+|---|---|---|---|---|---|---|---|
+| 42 | 150 | 3.1 | 0.41 | 49% | 4 | 2 | 19 |
+| 43 | 118 | 3.4 | 0.37 | 42% | 2 | 0 | 12 |
+| 46 | 223 | 2.6 | 0.41 | 24% | 12 | 0 | 15 |
+| 48 | 217 | 3.0 | 0.37 | 45% | 6 | 0 | 10 |
+| 49 | 171 | 2.9 | 0.37 | 40% | 3 | 0 | 9 |
+| 50 | 184 | 3.0 | 0.42 | 34% | 21 | 2 | 28 |
+
+Lỗi nhịp giảm 55–80%. Cú đều giảm mạnh, cắt nhảy gần hết. T50 có đường cong 2,9 → 4,3 (lắng) → 2,5 (cao trào) → 7,5 (kết). Còn lại: CV mới ~0,4, chưa tới 0,5+ như phim thật. Lý do là tầng dựng không được đổi độ dài shot (độ dài theo giọng đọc). Muốn nữa thì bộ sinh shot của phim-3d phải viết theo `dung-phim.md` ngay từ đầu.
+Luật + công thức: `.claude/skills/phim-3d/dung-phim.md`. Đoạn mẫu: `thu-3d/shot/mau-dung` (T46 s29–s35, 59 s).
