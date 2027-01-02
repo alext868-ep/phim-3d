@@ -271,7 +271,7 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - tap-30: xong 02/01/2027, 3'31", 1080p, engine lượt 13–27. Tự soát đủ cảnh, mọi tiêu chí ≥ 3; để dành v2: hàng người chống nạnh (s11, s15, s30), s18 tóc che mặt.
 - tap-31: xong 02/01/2027, 4'09", 1080p (bản trước v3). Tự soát 51 cảnh, mọi tiêu chí ≥ 3; to nhất −2,5 dB. s13, s14 đã sửa trong shot, chờ dựng v3.
 - tap-32: xong 02/01/2027, 8'47", 1080p (bản trước v3). Tự soát 81 cảnh, mọi tiêu chí ≥ 3; to nhất −2,3 dB. s12 đã sửa trong shot, chờ dựng v3.
-- tap-33: xong 02/01/2027, 6'45", 1080p (bản trước v3). Tự soát 63 cảnh, mọi tiêu chí ≥ 3; to nhất −2,4 dB.
+- tap-33: xong 02/01/2027, 6'45", 1080p (đã là engine v3: dựng lúc 12:00–12:16, sau B1–B13 và cầm nắm). Tự soát 63 cảnh, mọi tiêu chí ≥ 3; to nhất −2,4 dB.
 - tap-01: bản nét mới 02/01/2027 06:10, 5'13", 1080p, engine lượt 13. Xem lại 74 cảnh, mọi tiêu chí ≥ 3; to nhất −0,4 dB. Thay bản cũ trên Releases.
 - tap-02: bản nét mới 02/01/2027, 1080p, engine lượt 13. Xem lại toàn bộ cảnh, mọi tiêu chí ≥ 3; to nhất −0,3 dB. Thay bản cũ trên Releases.
 - tap-03: bản nét mới 02/01/2027 07:11, 1080p, engine lượt 13–18. Xem lại toàn bộ cảnh, mọi tiêu chí ≥ 3; to nhất −0,5 dB. Sửa lỗi cây trắng (engine) và góc máy s15. Thay bản cũ trên Releases.

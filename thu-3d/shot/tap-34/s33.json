@@ -465,6 +465,26 @@
     8.6
    ],
    "fov": 52
+  },
+  {
+   "t": 3.6,
+   "vi": {
+    "nv": "s0",
+    "bo": "dau",
+    "goc": 26,
+    "xa": 1.5,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "s0",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.1,
+     0
+    ]
+   },
+   "fov": 36
   }
  ],
  "thoai": [
@@ -475,5 +495,6 @@
   }
  ],
  "ma": "s33",
- "cuu_khung": false
+ "cuu_khung": false,
+ "phu_thoai": false
 }

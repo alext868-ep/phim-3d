@@ -84,10 +84,11 @@
      ],
      "lech": 70
     }
-   ]
+   ],
+   "co": 1
   },
   "b3": {
-   "ma": "cam-bao-lao",
+   "ma": "ao-anh-lao-gia",
    "hd": [
     {
      "hd": "dung-kiem",
@@ -107,7 +108,8 @@
      ],
      "lech": 70
     }
-   ]
+   ],
+   "co": 0.96
   },
   "b4": {
    "ma": "cam-bao-lao",
@@ -130,10 +132,11 @@
      ],
      "lech": 70
     }
-   ]
+   ],
+   "co": 1.04
   },
   "b5": {
-   "ma": "cam-bao-lao",
+   "ma": "lao-gia-dan-vo-phong",
    "hd": [
     {
      "hd": "dung-kiem",
@@ -153,7 +156,8 @@
      ],
      "lech": 70
     }
-   ]
+   ],
+   "co": 1
   },
   "b6": {
    "ma": "cam-bao-lao",
@@ -176,10 +180,11 @@
      ],
      "lech": 70
     }
-   ]
+   ],
+   "co": 0.96
   },
   "b7": {
-   "ma": "cam-bao-lao",
+   "ma": "ao-anh-lao-gia",
    "hd": [
     {
      "hd": "dung-kiem",
@@ -199,7 +204,8 @@
      ],
      "lech": 70
     }
-   ]
+   ],
+   "co": 1.04
   },
   "b8": {
    "ma": "cam-bao-lao",
@@ -222,10 +228,11 @@
      ],
      "lech": 70
     }
-   ]
+   ],
+   "co": 1
   },
   "b9": {
-   "ma": "cam-bao-lao",
+   "ma": "lao-gia-dan-vo-phong",
    "hd": [
     {
      "hd": "dung-kiem",
@@ -245,7 +252,8 @@
      ],
      "lech": 70
     }
-   ]
+   ],
+   "co": 0.96
   },
   "b10": {
    "ma": "cam-bao-lao",
@@ -268,10 +276,11 @@
      ],
      "lech": 70
     }
-   ]
+   ],
+   "co": 1.04
   },
   "b11": {
-   "ma": "cam-bao-lao",
+   "ma": "ao-anh-lao-gia",
    "hd": [
     {
      "hd": "dung-kiem",
@@ -291,7 +300,8 @@
      ],
      "lech": 70
     }
-   ]
+   ],
+   "co": 1
   }
  },
  "may": [

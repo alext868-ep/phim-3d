@@ -64,10 +64,11 @@
    ],
    "bieucam_co": {
     "sad": 0.7
-   }
+   },
+   "co": 1
   },
   "t1": {
-   "ma": "cam-bao-lao",
+   "ma": "ao-anh-lao-gia",
    "mau": [
     0.8,
     0.8,
@@ -81,13 +82,14 @@
       -2.0
      ],
      "huong": 70,
-     "tay": "sau",
+     "tay": "buong",
      "cao": 9.6
     }
    ],
    "bieucam_co": {
     "sad": 0.7
-   }
+   },
+   "co": 0.96
   },
   "t2": {
    "ma": "cam-bao-lao",
@@ -104,16 +106,17 @@
       -2.0
      ],
      "huong": 70,
-     "tay": "sau",
+     "tay": "khoanh",
      "cao": 9.6
     }
    ],
    "bieucam_co": {
     "sad": 0.7
-   }
+   },
+   "co": 1.04
   },
   "t3": {
-   "ma": "cam-bao-lao",
+   "ma": "lao-gia-dan-vo-phong",
    "mau": [
     0.6,
     0.65,
@@ -127,13 +130,14 @@
       -2.0
      ],
      "huong": 70,
-     "tay": "sau",
+     "tay": "mot-tay-sau",
      "cao": 9.6
     }
    ],
    "bieucam_co": {
     "sad": 0.7
-   }
+   },
+   "co": 1
   },
   "t4": {
    "ma": "cam-bao-lao",
@@ -150,16 +154,17 @@
       -2.0
      ],
      "huong": 70,
-     "tay": "sau",
+     "tay": "chap",
      "cao": 9.6
     }
    ],
    "bieucam_co": {
     "sad": 0.7
-   }
+   },
+   "co": 0.96
   },
   "t5": {
-   "ma": "cam-bao-lao",
+   "ma": "ao-anh-lao-gia",
    "mau": [
     0.5,
     0.55,
@@ -179,7 +184,8 @@
    ],
    "bieucam_co": {
     "sad": 0.7
-   }
+   },
+   "co": 1.04
   },
   "t6": {
    "ma": "cam-bao-lao",
@@ -192,16 +198,17 @@
       2.4000000000000004
      ],
      "huong": 70,
-     "tay": "sau",
+     "tay": "buong",
      "cao": 9.6
     }
    ],
    "bieucam_co": {
     "sad": 0.7
-   }
+   },
+   "co": 1
   },
   "t7": {
-   "ma": "cam-bao-lao",
+   "ma": "lao-gia-dan-vo-phong",
    "mau": [
     0.8,
     0.8,
@@ -215,13 +222,14 @@
       2.4000000000000004
      ],
      "huong": 70,
-     "tay": "sau",
+     "tay": "khoanh",
      "cao": 9.6
     }
    ],
    "bieucam_co": {
     "sad": 0.7
-   }
+   },
+   "co": 0.96
   },
   "t8": {
    "ma": "cam-bao-lao",
@@ -238,16 +246,17 @@
       2.4000000000000004
      ],
      "huong": 70,
-     "tay": "sau",
+     "tay": "mot-tay-sau",
      "cao": 9.6
     }
    ],
    "bieucam_co": {
     "sad": 0.7
-   }
+   },
+   "co": 1.04
   },
   "t9": {
-   "ma": "cam-bao-lao",
+   "ma": "ao-anh-lao-gia",
    "mau": [
     0.6,
     0.65,
@@ -261,13 +270,14 @@
       2.4000000000000004
      ],
      "huong": 70,
-     "tay": "sau",
+     "tay": "chap",
      "cao": 9.6
     }
    ],
    "bieucam_co": {
     "sad": 0.7
-   }
+   },
+   "co": 1
   }
  },
  "may": [

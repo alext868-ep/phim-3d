@@ -350,6 +350,26 @@
     ]
    },
    "fov": 28
+  },
+  {
+   "t": 3.4,
+   "vi": {
+    "nv": "lln",
+    "bo": "dau",
+    "goc": 32,
+    "xa": 1.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "lln",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.2,
+     0
+    ]
+   },
+   "fov": 36
   }
  ],
  "thoai": [
@@ -366,5 +386,6 @@
   }
  ],
  "ma": "s31",
- "cuu_khung": false
+ "cuu_khung": false,
+ "phu_thoai": false
 }

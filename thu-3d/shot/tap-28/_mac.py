@@ -25,3 +25,11 @@ def mac(S):
     hd.insert(0, dict(hd='toa-thien', vi=[-9.23, 3.85], cao=6.5, huong=74)); s['s51']['cuu_khung'] = False  # trước: người ngồi ngoài khung, chỉ thấy lưng rơi
     may('s51', (0, [-4.6, 6.6, 5.6], [-9.2, 6.6, 3.85], 46), (0.9, [-4.6, 6.6, 5.6], [-9.2, 6.3, 3.85], 46), (1.7, [-5.0, 3.6, 6.4], [-8.7, 0.5, 4.4], 44))
     hd.append(dict(hd='nga', vi=[-8.9, 4.2], huong=60, day=99, t0=1.5))
+    # v3 vòng 2 (02/01/2027): trưởng lão mỗi người một mặt, một dáng; Phác Nam Tử ngửa mặt phun khí, không cắt ngang trán
+    MAS = ['cam-bao-lao', 'ao-anh-lao-gia', 'cam-bao-lao', 'lao-gia-dan-vo-phong']; TAYS = ['sau', 'buong', 'khoanh', 'mot-tay-sau', 'chap']
+    for ma in ('s22', 's25'):
+        for i, d in enumerate(d for d in s[ma]['nv'].values() if d['ma'] == 'cam-bao-lao'):
+            d['ma'] = MAS[i % 4]; d['co'] = [1, 0.96, 1.04][i % 3]
+            for h in d['hd']:
+                if h['hd'] == 'dung': h['tay'] = TAYS[i % 5]
+    p = s['s33']['nv']['pnt']['hd'][0]['p']; p['head'] = [-0.55, 0, 0]; v, n = theo('pnt', 62, 2.5, -0.1, -0.1); may('s33', (0, v, n, 36))

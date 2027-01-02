@@ -130,3 +130,10 @@ def mac(S):
     for h in s['s64']['hu']:
         if h['loai'] == 'loe-diem': h['vi'] = [2.5, 1.45, 11.45]
     s['s06']['hk']['loc'] = 'sepia(0.4) saturate(1.7) hue-rotate(-12deg) brightness(1.05)'
+    # 02/01/2027: góc phủ tự chèn bị áo người/ xe hàng che kín khung → tự cắt tay; cầu lửa bay quanh người khác không tạt qua mặt Vương Lâm
+    def dau(nv, goc, xa, lech=-0.05): return dict(nv=nv, bo='dau', goc=goc, xa=xa, cao=0), dict(nv=nv, bo='dau', lech=[0, lech, 0])
+    a, b = dau('lln', -20, 1.0); c, d = dau('lln', 32, 1.7, -0.2); s['s31']['phu_thoai'] = False
+    s['s31']['may'] = [dict(t=0, vi=a, nhin=b, fov=28), dict(t=3.4, vi=c, nhin=d, fov=36)]
+    a, b = dau('s0', 26, 1.5, -0.1); s['s33']['phu_thoai'] = False
+    s['s33']['may'] = s['s33']['may'][:1] + [dict(t=3.6, vi=a, nhin=b, fov=36)]
+    s['s52']['hu'] = [h for h in s['s52']['hu'] if h['loai'] != 'hoa-cau']

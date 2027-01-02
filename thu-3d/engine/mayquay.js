@@ -54,7 +54,7 @@ function kieuShot(q, ctx) {
     xs = q.khung ?? 'tu'; ys = 0.12;
   } else if (K === 'qua-vai-diem') { // qua vai nv nhìn về điểm q.diem (nguồn tiếng, quầng sáng, vật ở xa); nhìn giữa đầu người và nguồn → cả hai trong khung
     const N = V3(q.diem || [0, 2, -4]); const D = N.clone().sub(nv.root.position); D.y = 0; D.normalize(); const lat = V(-D.z, 0, D.x).multiplyScalar(q.ben ?? 1);
-    const Hd = nv.diem('dau'); const Nn = N.clone(); Nn.y = Math.min(N.y, Hd.y + 0.7); p = nv.diem('co').addScaledVector(D, -(q.xa ?? 1.1)).addScaledVector(lat, 0.45).add(V(0, 0.3 + (q.cao || 0), 0)); n = Hd.clone().lerp(Nn, 0.4); xs = q.khung ?? 0; ys = -0.12;
+    const Hd = nv.diem('dau'); const Nn = N.clone(); const quay = truoc(heading(nv)).dot(D) < -0.2; /* người nghe quay lưng về nguồn: lùi máy để trọn đầu vai, không cắt cụt mặt ở mép dưới */ Nn.y = Math.min(N.y, Hd.y + (quay ? 0.15 : 0.7)); p = nv.diem('co').addScaledVector(D, -(q.xa ?? (quay ? 2.3 : 1.1))).addScaledVector(lat, quay ? 0.7 : 0.45).add(V(0, 0.3 + (q.cao || 0), 0)); n = Hd.clone().lerp(Nn, 0.4); xs = q.khung ?? 0; ys = -0.12;
   } else if (K === 'hai-nguoi') { // hai người theo chiều sâu: nv gần máy (mép khung), doi sâu phía sau
     const D = doi.root.position.clone().sub(nv.root.position); D.y = 0; const L = D.length(); D.normalize();
     p = nv.diem('co').addScaledVector(D, -(q.xa ?? 1.6)).addScaledVector(benV, 0.9 + (q.rong ?? 0)).add(V(0, q.cao ?? 0.05, 0));
@@ -281,7 +281,7 @@ export function phuThoai(S, LINES, dai, defs) {
       else if (nghe && nguon) { const N = Array.isArray(nguon) ? nguon : [0, 2, -4]; const k3 = lan % 4;
         m = k3 === 0 ? { kieu: 'qua-vai-diem', nv: nghe, diem: N, ong: 32 } : k3 === 1 ? { kieu: 'can', nv: nghe, ong: 85, goc: 20 }
           : k3 === 2 ? { vi: [N[0] * 0.55, Math.max(1.2, N[1] * 0.7), N[2] * 0.55 + 2.2], nhin: N, fov: 46, khung: 'giua' } : { kieu: 'goc-thap', nv: nghe, ong: 28 }; }
-      else if (nghe) m = lan % 2 ? { kieu: 'can', nv: nghe, ong: 85 } : { kieu: 'goc-thap', nv: nghe, ong: 28 };
+      else if (nghe) m = lan % 2 ? { kieu: 'can', nv: nghe, ong: 85 } : { kieu: 'trung', nv: nghe, ong: 50, goc: -32 }; // trước là góc thấp: máy hay chui vào xe hàng/ tán cây → khung đen (tập 34 s31, s33)
       if (!m) continue; out.push({ ...m, t: +(tc - (tc === l.at ? 0.1 : 0)).toFixed(2), tay: 0.15 }); lan++; tCuoi = tc; }
   });
   out.sort((a, b) => (a.t ?? 0) - (b.t ?? 0)); const res = []; for (const m of out) { if (res.length && (m.t ?? 0) - (res[res.length - 1].t ?? 0) < 0.9) res[res.length - 1] = m; else res.push(m); } return res;
