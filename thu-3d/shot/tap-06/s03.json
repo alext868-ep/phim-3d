@@ -66,18 +66,24 @@
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "vl",
     "bo": "dau",
-    "goc": 30,
-    "xa": 0.9
+    "goc": 150,
+    "xa": 1.5,
+    "cao": 0.35
    },
    "nhin": {
     "nv": "vl",
-    "bo": "dau"
+    "bo": "dau",
+    "lech": [
+     0,
+     0,
+     0
+    ]
    },
-   "fov": 32
+   "fov": 36,
+   "t": 0
   }
  ],
  "thoai": [
@@ -87,5 +93,7 @@
    "text": "Còn khoảng hai mươi trượng."
   }
  ],
- "ma": "s03"
+ "ma": "s03",
+ "cuu_khung": false,
+ "phu_thoai": false
 }
