@@ -196,6 +196,7 @@ Mô tả: `truyen/tom-tat-chuong-71-80.md`.
 - Tập 34 cần: **tong-hanh**, **hac-y-nhan** (1 mẫu), **truong-ho-28t**, **bach-trien** (làm trước). Phim-3d lo: hộp gấm + nhân sâm dán bùa vàng, cầu lửa, người nổ sương máu → huyết châu vàng, hắc y bò lên từ đất.
 - Tập 35 (không cần nhân vật mới). Phim-3d lo: phi kiếm đổi màu lục/lam/đen + hư ảnh đỏ, **thuấn di**, vỏ kiếm đen có vạch 1/5–2/5, tiên xà que gỗ nối, ngọc giản → màn sáng, **ngọc phù + chín ký hiệu vàng + lồng điện tam giác**, thân nổ thành tro.
 - Tập 36 (không cần nhân vật mới). Phim-3d lo: hai củ khoai lang nướng, ngọc giản, lam quang mắt + lam mang (hoá thần thuật), đạp kim châu bay, B60 đỉnh núi đá.
+- Tập 37 cần: **de-tu-dang-gia**, **tu-si-truc-co-dang** (đã ghi ở trên). Phim-3d lo: B61 Đằng gia thành, B62 phòng khách điếm, sương máu + phù máu vẽ cách không, kiếm bay ra từ miệng, hai kim quang giao long.
 
 ## Ghi chú từ phim-3d (01/01/2027)
 - [x] (Mac đã xuất lại, giấy phép mới: thương mại doanh nghiệp + cho sửa/phân phối lại + ai cũng dùng được) vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.

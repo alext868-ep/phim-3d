@@ -244,3 +244,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 34: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-34.md, chương 75 – giữa 76 "Gặp lại cố nhân")
 - Tập 35: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-35.md, giữa chương 76 – 77 "Tức Mặc lão nhân")
 - Tập 36: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-36.md, chương 78 – đầu 79 "Khoai nướng")
+- Tập 37: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-37.md, phần còn lại chương 79 – 80 "Huyết luyện") · **hết lô chương 71–80**
