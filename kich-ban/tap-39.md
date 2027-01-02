@@ -259,7 +259,8 @@ VL4 chạy **trái → phải** (như Tập 38); DL đuổi từ **trái**. Kho�
 - DẪN: "Y đã gần như **dầu cạn đèn tắt** — ở lại thêm là tự tìm đường chết."
 
 #### S39-62 · 3.0s · CẬN ngực VL4 · MÁY: YÊN
-- TDN (gào): "**Điên rồi — thằng nhóc này điên thật rồi!**" — không màng VL4 phản đối, **định thuấn di** tránh cự kiếm — lam quang vừa loé ở ngực —
+- TDN (gào): "**Điên rồi — thằng nhóc này điên thật rồi!**"
+- Diễn: TDN **định thuấn di** tránh cự kiếm — lam quang vừa loé ở ngực —
 
 #### S39-63 · 2.4s · CẬN VL4 · MÁY: YÊN — ĐIỂM NHẤN
 - VL4 (cực nhanh): "**Chưa tới lúc thuấn di — dừng!**"

@@ -333,7 +333,7 @@ Hốc cây: VL4 **phải**, thân DL **trái** (nằm/ ngồi dựa vách). Các
 
 #### S40-79 · 5.0s · TRUNG VL27 ngồi trên đá · MÁY: YÊN
 - Diễn: VL27 ngồi trên tảng đá ven sông, nhìn nước, **cảm khái** muôn phần.
-- NGHĨ VL27: "Trương Hổ… không biết giờ còn sống hay đã chết." — thầm **cầu mong** y qua được kiếp này.
+- NGHĨ VL27: "Trương Hổ… không biết giờ còn sống hay đã chết… mong ngươi **qua được kiếp này**."
 - Hình mờ 1.0s: Trương Hổ đưa củ khoai nướng (Tập 36).
 
 #### S40-80 · 4.0s · CẬN tay VL27 · MÁY: YÊN — KHỐI (CHẬM 0.6–3.0s)

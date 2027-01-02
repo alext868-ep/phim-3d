@@ -122,7 +122,7 @@ Giữ Tập 33: vòng lửa — LT trái, VTS giữa-trái, LLN giữa-phải, D
 
 #### S34-26 · 3.0s · TOÀN · MÁY: YÊN
 - Diễn: một giọng **lạnh băng** vang từ **bốn phương tám hướng**.
-- (giọng TH28): "**Giao nhân sâm — không thì, chết!**"
+- TH28 (giọng vang bốn phía): "**Giao nhân sâm — không thì, chết!**"
 
 #### S34-27 · 3.6s · TOÀN · MÁY: YÊN + VA — KHỐI (CHẬM 0.4–2.6s) — ĐIỂM NHẤN
 - Diễn: từ bóng tối **một quả cầu lửa cỡ nắm tay** lao ra, mang hơi nóng dữ dội — **trúng một hộ vệ** — hộ vệ **không kịp kêu**, cùng binh khí trong tay **hoá thành một đống than đen**.
@@ -261,7 +261,8 @@ Giữ Tập 33: vòng lửa — LT trái, VTS giữa-trái, LLN giữa-phải, D
 
 #### S34-61 · 3.6s · CẬN BT · MÁY: YÊN
 - BT: "**Trương Hổ** — đã gặp người quen, sao **không dám nhận**?"
-- Diễn người nghe: mặt TH28 **giật một cái**, cung kính: "Sư tôn — đệ tử **không quen** người này."
+- Diễn người nghe: mặt TH28 **giật một cái**.
+- TH28 (cung kính): "Sư tôn — đệ tử **không quen** người này."
 
 #### S34-62 · 4.6s · CẬN VL4 · MÁY: YÊN
 - Diễn: VL4 thần sắc như thường — thần thức quét BT — lòng **chấn động**.
@@ -272,7 +273,8 @@ Giữ Tập 33: vòng lửa — LT trái, VTS giữa-trái, LLN giữa-phải, D
 #### S34-63 · 5.0s · TRUNG BT + TH28 · MÁY: YÊN
 - Diễn: BT ngẩn ra, nhìn kỹ VL4 — bỗng **cười dữ tợn**.
 - BT: "Chẳng khác gì. Chỉ là **tầng tám** — uống máu ngươi, ta tăng được **không ít tu vi**."
-- Diễn: TH28 **biến sắc**, bước chắn trước BT, nói vội: "Sư tôn — người này là **bạn thuở nhỏ** của đệ tử… xin… xin **tha cho hắn**."
+- Diễn: TH28 **biến sắc**, bước chắn trước BT.
+- TH28 (vội): "Sư tôn — người này là **bạn thuở nhỏ** của đệ tử… xin… xin **tha cho hắn**."
 
 #### S34-64 · 6.0s · CẬN TH28 · MÁY: YÊN — kết tập
 - BT (mắt loé hàn quang, âm u): "**Cút!** Đi thu hết **huyết tinh phàm nhân** dưới kia cho ta. Chỗ này không có việc của ngươi."

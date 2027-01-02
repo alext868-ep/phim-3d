@@ -258,7 +258,8 @@ Cổng thành: hàng người chạy **trái → phải** vào cổng (cổng �
 #### S37-58 · 4.0s · TRUNG cửa mở · MÁY: YÊN
 - Diễn: cửa phòng **không một tiếng động** mở ra; VL4 **mỉm cười**, tâm trạng **cực kỳ vui vẻ**.
 - VL4: "Trương Hổ — **đa tạ**."
-- Diễn người nghe: TH28 nhìn VL4 **lạ lùng**: "Ngươi tu **công pháp gì** vậy? Sao lúc nãy ta nghe thấy **kiếm minh**?"
+- Diễn người nghe: TH28 nhìn VL4 **lạ lùng**.
+- TH28: "Ngươi tu **công pháp gì** vậy? Sao lúc nãy ta nghe thấy **kiếm minh**?"
 
 #### S37-59 · 4.6s · CẬN VL4 · MÁY: YÊN — KHỐI (CHẬM 0.6–3.2s) — ĐIỂM NHẤN
 - Diễn: VL4 **há miệng** — **một thanh tiểu kiếm xanh lục** bay vụt ra, hàn ý lạnh buốt; kiếm vừa hiện, xung quanh **toả mùi máu tanh** nồng (làn hơi đỏ mờ quanh kiếm).

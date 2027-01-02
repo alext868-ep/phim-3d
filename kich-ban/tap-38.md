@@ -55,7 +55,9 @@ VL4 chạy **trái → phải** suốt tập (ra khỏi thành về **nam** = **
 - CHÚ THÍCH: sách trận pháp.
 
 #### S38-08 · 3.6s · CẬN tay VL4 lật sách · MÁY: YÊN
-- Diễn: VL4 xoa cằm — "**Trận pháp?**" — nhặt lên lật: dày **năm sáu chục trang**, chữ nhỏ như đầu ruồi chi chít, có **hình giải** trận đồ.
+- Diễn: VL4 xoa cằm.
+- NGHĨ VL4: "**Trận pháp?**"
+- Diễn: nhặt lên lật: dày **năm sáu chục trang**, chữ nhỏ như đầu ruồi chi chít, có **hình giải** trận đồ.
 
 #### S38-09 · 3.0s · TRUNG CSS · MÁY: YÊN
 - Diễn: chủ sạp ~30 **mí mắt nhấc lên một chút**, giọng không nhanh không chậm.
@@ -175,7 +177,8 @@ VL4 chạy **trái → phải** suốt tập (ra khỏi thành về **nam** = **
 
 #### S38-39 · 3.6s · CẬN DL · MÁY: YÊN
 - Diễn: mắt DL **loé hàn quang**, giọng âm trầm.
-- DL: "Để xem ngươi **thuấn di được mấy lần**." — tay phải chỉ — trời **tối sầm**, cự kiếm **lại hiện**.
+- DL: "Để xem ngươi **thuấn di được mấy lần**."
+- Diễn: tay phải chỉ — trời **tối sầm**, cự kiếm **lại hiện**.
 
 ## ĐOẠN F — ĐUỔI
 
@@ -252,7 +255,8 @@ VL4 chạy **trái → phải** suốt tập (ra khỏi thành về **nam** = **
 
 #### S38-58 · 4.0s · CẬN VL4 · MÁY: YÊN
 - Diễn: VL4 ngoái nhìn xa, mắt hiện **một tia sát cơ**.
-- VL4 (lạnh): "Hắn **lại đuổi tới** rồi." — vỗ túi, tiểu kiếm xanh hiện: **ánh hơi tối**, trên thân có **mấy vết xước**.
+- VL4 (lạnh): "Hắn **lại đuổi tới** rồi."
+- Diễn: vỗ túi, tiểu kiếm xanh hiện: **ánh hơi tối**, trên thân có **mấy vết xước**.
 - DẪN: "Ba ngày — Vương Lâm mấy lần ném kiếm ra. Nhưng Đằng Lệ đã cảnh giác, đánh lén càng khó; nhất là bộ nội giáp — mũi kiếm **không vào nổi nửa phân**."
 
 #### S38-59 · 4.6s · TOÀN rừng xa · MÁY: YÊN
@@ -296,7 +300,7 @@ VL4 chạy **trái → phải** suốt tập (ra khỏi thành về **nam** = **
 
 #### S38-67 · 9.0s · CẬN dây leo · MÁY: đẩy vào 6%
 - Diễn: trên thân một cây lớn — **một sợi dây leo** trông rất thường, chỉ có **một đường chỉ lam mảnh** ẩn hiện dưới lớp vỏ (phát sáng mờ).
-- TDN: "Phía trước có một dây leo, trên có chỉ lam… ồ? Không đúng — không phải lam tuyến đằng… lạ thật… Vương Lâm, đây hẳn là **chồi non ban đầu** của nó — uy lực có lẽ không như truyền thuyết, nhưng tốt nhất **đi vòng**. Lam tuyến đằng trưởng thành là **ác mộng của tu sĩ dưới Kết Đan** — **cực nhạy với máu**; mỗi lần nuốt một tu sĩ là **tiến hoá**; tiến hoá tới cùng — **Anh biến** cũng không chống nổi. Nó cũng **nhạy với dao động pháp thuật, linh lực** — **tuyệt đối không được dùng pháp thuật** đánh nó."
+- TDN: "Phía trước có một dây leo, trên có chỉ lam… ồ? Không đúng — Vương Lâm, đây hẳn là **chồi non ban đầu** của nó — uy lực có lẽ không như truyền thuyết, nhưng tốt nhất **đi vòng**. Lam tuyến đằng trưởng thành là **ác mộng của tu sĩ dưới Kết Đan** — **cực nhạy với máu**; mỗi lần nuốt một tu sĩ là **tiến hoá**; tiến hoá tới cùng — **Anh biến** cũng không chống nổi. Nó cũng **nhạy với dao động pháp thuật, linh lực** — **tuyệt đối không được dùng pháp thuật** đánh nó."
 
 #### S38-68 · 4.0s · CẬN tay VL4 · MÁY: YÊN — KHỐI (CHẬM toàn shot) — ĐIỂM NHẤN
 - Diễn: VL4 nhìn dây leo, mắt **thận trọng** — trầm ngâm — **không nghe lời** TDN rời đi, mà **chậm rãi bước tới**; **không dùng nửa phần linh lực**, dùng **ngón cái và ngón trỏ** nhẹ nhàng **kẹp lấy dây leo** — từ từ **kéo ra sau**; thần sắc tập trung cao độ.
