@@ -276,7 +276,12 @@ Luật + công thức đầy đủ: `.claude/skills/phim-3d/canh-danh.md`. Trậ
 - `bi-day` nhận `san` (m): bay lùi rồi đáp xuống sàn cao (đài đấu), không rơi xuống đất.
 - Âm: sfx `whoosh` `kiem-rung` `tu-luc` `hut` `song-xung` `da-vo` `tho-doc` `va-nhe|nang|kiem|no`; `am.lang: [[tu, den]]` khoảng lặng (nhạc + nền 8%); nhạc `tran-dao|tran-don|tran-dai|tran-du`.
 ### V3 bối cảnh: thông + bụi tự nhiên (phim-my-thuat 02/01/2027) — ảnh `xuat/anh-thu/V3-thong-bui-T36.jpg`
-- `tangTung` (boicanh.js, mọi cây tùng/ thông `tungDep`): 40 cạnh × 5 tầng, mép tầng xẻ 9–12 chùm kim rủ nhọn, gân kim dọc (khe sẫm, gờ sáng), lốm đốm — cận mặt không còn là tấm nhựa phẳng.
+- `tangTung` (boicanh.js, mọi cây tùng/ thông `tungDep`): 40 cạnh × 5 tầng, mép xẻ 9–12 chùm kim rủ nhọn, gân kim dọc + lốm đốm (khe sẫm, gờ sáng). Lưu ý: `u` phải kẹp ≥ 0 trước `Math.pow` (số âm li ti → NaN → tầng lá đen kịt không ăn sương ban đêm — đã sửa).
 - `engine/lamdep.js` — bước chung sau khi dựng mọi bối cảnh: mesh tĩnh khối cầu/ đa diện màu lá (bụi, tán tròn) → cụm lá liền 3–5 bướu, dưới sẫm trên sáng, lốm đốm chùm lá, giữ cỡ/ chỗ/ màu gốc. Tắt: `"bc": {"lam_dep": false}`; giữ riêng một vật: `mesh.userData.lamDep = false` hoặc nhóm cha `userData.khongLamDep = true`.
 - **Tự nâng shot đánh cũ** (lượt 2): shot có `hk.va` không do tran_dau sinh → khựng + kiểu tiếng theo lực (sàn 0,3), cham > 35% → ramp giữ tổng thời gian, một góc tĩnh → chèn cắt theo va chạm, người nhận tóc giật + bụi. Tắt `"tran_tu_dong": false` / `"may_danh": false`. Soát: `python shot/tran_dau.py soat tap-NN`.
 - **Lượt 3**: shot có hiệu ứng chiêu mà không có `hk.va` → tự sinh va lúc chiêu tới đích (va-cham, kiem-khi, vet-chem, cu-kiem, song-khi, phi-kiem-la lao nhanh, khien-sang nứt…); cú rộng vướng khối lớn → tự xoay góc quanh chủ thể (`"ne_khoi": false` để tắt).
+
+### V7 điểm ấm cảnh lạnh (phim-my-thuat 02/01/2027) — ảnh `xuat/anh-thu/V7-diem-am-dem.jpg`
+- shot.html: tổng màu đèn cảnh ngả lam (xanh > đỏ × 1,12) → 3 đèn điểm ấm nhỏ (cam, tầm 2,6 m), mỗi khung gán cho 3 nhân vật gần máy nhất, đặt thấp chếch bên trước mặt (như hắt đuốc/ linh thạch), lập loè nhẹ. Bỏ qua người đã có lửa/ đèn ấm sẵn rọi đủ mạnh tới mặt (tổng cường độ theo khoảng cách > 2).
+- Shot: `"diem_am": false` tắt, `true` ép bật, `"diem_am_mau": 0xff9a50`, `"diem_am_manh": 2.2`.
+- Lưu ý: cảnh có lửa mạnh mà mặt vẫn lạnh (vd T48 s21) là do hậu kỳ preset `hang` nhuộm lạnh cả khung — chưa xử lý, cần mặt nạ da trong hậu kỳ.

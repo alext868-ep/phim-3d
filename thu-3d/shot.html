@@ -222,6 +222,15 @@ const gioTai = (pos, t) => { const w = GIO_NHA ? V(0, 0, 0) : V(-0.35, 0, 0.22).
 if (GIO_NHA) { AS.sun.intensity *= 0.45; k.scene.traverse(o => { if (o.isHemisphereLight) o.intensity *= 0.7; }); }
 // ---- đêm: viền sáng lạnh (rim) trên nhân vật + đèn ấm đi theo máy → giữ không khí đêm nhưng mặt rõ ----
 const DEM = /dem/.test(k.gio) || S.hk?.dem;
+// V7 (phim-my-thuat): cảnh lạnh (tổng đèn ngả lam) mà ánh ấm sẵn có tới mặt nhân vật chính quá yếu → một điểm ấm nhỏ, thấp, chếch bên (như hắt đuốc/ linh thạch), lập loè nhẹ
+// → mặt có hơi ấm, không trắng bệch/ tím một tông. Tắt: "diem_am": false; ép bật: true; màu/ độ: "diem_am_mau": 0xff9a50, "diem_am_manh": 2.2
+if (S.diem_am !== false) { let r = 0, b = 0; const am = []; k.scene.traverse(o => { if (!o.isLight || o.userData.khongTinh) return; const w = o.intensity * (o.isAmbientLight || o.isHemisphereLight ? 0.6 : 1); r += o.color.r * w; b += o.color.b * w; if (o.isPointLight && o.color.r > o.color.b * 1.4 && o.intensity > 0.4) am.push(o); });
+  if (S.diem_am === true || b > r * 1.12) { const DS = Object.entries(defs).filter(([id, d]) => NV[id] && !d.nen).map(([id]) => NV[id]);
+    const LS = [0, 1, 2].map(() => { const L = new THREE.PointLight(S.diem_am_mau ?? 0xff9a50, 0, 2.6, 1.7); L.userData.khongTinh = 1; k.scene.add(L); return L; });
+    k.capNhat.push(t => { const C = k.camera.position, f = new THREE.Vector3(0, 0, -1).applyQuaternion(k.camera.quaternion); // 3 đèn cho 3 người gần máy nhất, đứng trước máy
+      const gan = DS.map(nv => { const h = nv.diem('dau'); const v = h.clone().sub(C); return { nv, h, d: v.dot(f) > 0 ? v.length() : 1e9 }; }).sort((a, b) => a.d - b.d);
+      LS.forEach((L, i) => { const g = gan[i]; if (!g || g.d > 30) { L.intensity = 0; return; } const q = g.nv.root.getWorldQuaternion(new THREE.Quaternion()); const co = am.reduce((sum, o) => { const dd = o.getWorldPosition(new THREE.Vector3()).distanceTo(g.h), R = o.distance || 10; return sum + o.intensity * Math.pow(Math.max(0, 1 - dd / R), 2); }, 0) > 2;
+        L.position.copy(g.h).add(new THREE.Vector3(0.38, -0.3, 0.5).applyQuaternion(q)); const ph = i * 1.7; L.intensity = co ? 0 : (S.diem_am_manh ?? 2.2) * (1 + 0.06 * Math.sin(t * 9 + ph) + 0.04 * Math.sin(t * 23 + ph)); }); }); } }
 const DA = S.dienanh === false ? null : new DienAnh(k, S.dienanh, { gio: k.gio, boicanh: S.boicanh, tuyet: !!(S.bc?.tuyet || /tuyet/.test(S.boicanh || '')) });
 if (DA) { k.DA = DA; DA.dungAnhSang(AS, NV); await DA.khoiAO(); if (S.hk?.vignette == null) S.hk = { ...(S.hk || {}), vignette: DA.p.vignette };
   for (const [ti, v, m, tc] of S.hk?.song || []) DA.themSong(ti, typeof v === 'string' ? (NV[v.split(':')[1]]?.diem('nguc') || V()) : V3(v), m ?? 1, tc ?? 1.2);
