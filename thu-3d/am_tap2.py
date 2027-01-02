@@ -244,7 +244,7 @@ def main(tap, ra=None):
     try:  # 03/01: nguồn âm cho thẻ ghi công + tóm tắt âm thanh cho phiên review (kiem/tap-NN-am.txt)
         json.dump({'nhac_tu_soan': bool(SO.co_san() and not os.environ.get('NHAC_CU')), 'tieng_that': bool(KH.ds('keng-va') or KH.ds('buoc-da'))}, open(os.path.join(od, 'am-nguon.json'), 'w'))
         kd = os.path.join(HERE, 'kiem'); os.makedirs(kd, exist_ok=True)
-        tt = [f'ÂM {tap}: {round(tong, 1)} s · thoại {KIEM["thoai_db"]:.1f} dB · nền −{KIEM["nen_duoi_thoai"]:.1f} · nhạc −{KIEM["nhac_duoi_thoai"]:.1f} · tiếng động −{KIEM["tieng_dong_duoi_thoai"]:.1f} dB dưới thoại',
+        tt = [f'ÂM {tap}: không có thoại' if 'khong_thoai' in KIEM else f'ÂM {tap}: {round(tong, 1)} s · thoại {KIEM["thoai_db"]:.1f} dB · nền −{KIEM["nen_duoi_thoai"]:.1f} · nhạc −{KIEM["nhac_duoi_thoai"]:.1f} · tiếng động −{KIEM["tieng_dong_duoi_thoai"]:.1f} dB dưới thoại',
               'NHẠC: ' + ' · '.join(f'{int(a_ // 60)}:{int(a_ % 60):02d} {k}' for a_, _, k, _ in cues)]
         open(os.path.join(kd, tap + '-am.txt'), 'w', encoding='utf8').write(chr(10).join(tt) + chr(10))
     except Exception as e: print('tóm tắt âm bỏ qua:', e)
