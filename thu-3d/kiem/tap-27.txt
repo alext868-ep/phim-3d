@@ -1,3 +1,13 @@
 s05: máy mốc 0 bị vật chắn → tiến qua  (ton, t=0.0)
 s11: máy mốc 0 cắt đầu → ngóc máy (ton, t=0.0)
 s34: máy mốc 0 cắt đầu → ngóc máy (vl, t=0.0)
+s41: máy mốc 0 cắt đầu → ngóc máy (ton, t=0.0)
+s44: vl lọt vào đồ vật → đẩy ra 0.39m
+s44: máy mốc 0 bị vật chắn → tiến qua  (ton, t=0.5)
+s46: vl lọt vào đồ vật → đẩy ra 0.39m
+s47: khung trống (không thấy nhân vật nào) t=2.0
+s47: khung trống (không thấy nhân vật nào) t=2.5
+s48: vl lơ lửng 0.19m → bù
+s49: vl lơ lửng 0.19m → bù
+s49: máy mốc 0 cắt đầu → ngóc máy (vl, t=0.0)
+s51: khung trống (không thấy nhân vật nào) t=0.0
