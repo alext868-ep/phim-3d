@@ -1,7 +1,7 @@
 {
  "dai": 2.2,
  "boicanh": "mong-canh",
- "gio": "sang",
+ "gio": "dem",
  "hu": [
   {
    "loai": "quang-do",
@@ -37,7 +37,9 @@
    "bieucam_co": {
     "surprised": 0.5,
     "happy": 0.2
-   }
+   },
+   "mo_mat": true,
+   "khong_chop": true
   }
  },
  "may": [
@@ -46,20 +48,20 @@
    "vi": {
     "nv": "vl",
     "bo": "dau",
-    "goc": 20,
-    "xa": 0.7,
-    "cao": 0
+    "goc": 18,
+    "xa": 0.95,
+    "cao": -0.08
    },
    "nhin": {
     "nv": "vl",
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.03,
      0
     ]
    },
-   "fov": 28
+   "fov": 30
   }
  ],
  "thoai": [

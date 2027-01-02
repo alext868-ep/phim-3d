@@ -1,0 +1,27 @@
+# Sửa của Mac sau khi soát nháp 02/01/2027. _viet.py gọi sau cùng nên chạy lại bộ sinh không mất.
+def mac(S):
+    s = {x['ma']: x for x in S}
+    def may(ma, *L): s[ma]['may'] = [dict(t=t, vi=v, nhin=n, fov=f) for t, v, n, f in L]
+    def theo(nv, goc, xa, cao=0, lech=0, bo='dau'): return dict(nv=nv, bo=bo, goc=goc, xa=xa, cao=cao), dict(nv=nv, bo=bo, lech=[0, lech, 0])
+    for x in S:
+        if x['boicanh'] == 'mong-canh' and x.get('gio') == 'sang': x['gio'] = 'dem'  # đèn ban ngày làm sàn mộng cảnh xanh gắt, áo cháy đỏ
+    nv = s['s09']['nv']['vl']; nv['mo_mat'] = True; nv['khong_chop'] = True  # ngẩng lên, mắt sáng
+    v, n = theo('vl', 18, 0.95, -0.08, -0.03); may('s09', (0, v, n, 30))
+    s['s06']['nv']['vl']['mo_mat'] = True
+    s['s11b']['hk']['loc'] = 'brightness(0.95) saturate(0.8)'
+    s['s19']['nv']['vl']['hd'][0]['p'] = dict(head=[-0.45, 0, 0])
+    v, n = theo('lvc', 28, 1.9, -0.35, -0.1); may('s26', (0, v, n, 34))
+    v, n = theo('pnt', 32, 2.6, 0.1, -0.35); may('s30', (0, v, n, 34))
+    v, n = theo('pnt', 22, 2.1, -0.2, -0.3); may('s33', (0, v, n, 34))
+    v, n = theo('pnt', 50, 4.2, -0.9, 0.75); may('s46', (0, v, n, 46))
+    s['s48']['cuu_khung'] = False
+    for h in s['s30']['hu']:
+        if h['loai'] == 'nui-den': h['tay'] = 'pnt'; h['duong'] = [[0.5, 0, 0, 0, 0.001], [1.0, 0, 0, 0, 0.2], [3, 0, 0, 0, 0.22]]
+    p = s['s33']['nv']['pnt']['hd'][0]['p']; p['handR'] = [-0.06, 1.1, 0.36]; p['handL'] = [0.06, 1.1, 0.36]
+    v, n = theo('pnt', 24, 2.5, 0, -0.35); may('s30', (0, v, n, 36))
+    s['s10b'].update(boicanh='rung', bc={}, hu=[dict(loai='hoi-nuoc', vi=[0, 0, 0], r=5, tu=0), dict(loai='hoi-nuoc', vi=[2, 0, -4], r=6, tu=0)])  # đất cực âm: rừng chết trong đêm, hàn khí là mặt đất
+    s['s10b']['hk']['loc'] = 'brightness(0.75) saturate(0.35)'; may('s10b', (0, [0, 1.1, 7], [0, 0.9, 0], 48))
+    hd = s['s51']['nv']['tc3']['hd']; hd[0]['t0'] = 0.7
+    hd.insert(0, dict(hd='toa-thien', vi=[-9.23, 3.85], cao=6.5, huong=74)); s['s51']['cuu_khung'] = False  # trước: người ngồi ngoài khung, chỉ thấy lưng rơi
+    may('s51', (0, [-4.6, 6.6, 5.6], [-9.2, 6.6, 3.85], 46), (0.9, [-4.6, 6.6, 5.6], [-9.2, 6.3, 3.85], 46), (1.7, [-5.0, 3.6, 6.4], [-8.7, 0.5, 4.4], 44))
+    hd.append(dict(hd='nga', vi=[-8.9, 4.2], huong=60, day=99, t0=1.5))

@@ -97,5 +97,6 @@
    "fov": 30
   }
  ],
- "ma": "s48"
+ "ma": "s48",
+ "cuu_khung": false
 }

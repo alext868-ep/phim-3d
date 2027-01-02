@@ -1,0 +1,17 @@
+s16: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s17: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s27: khung trống (không thấy nhân vật nào) t=0.0
+s27: khung trống (không thấy nhân vật nào) t=0.5
+s27: khung trống (không thấy nhân vật nào) t=1.0
+s27: khung trống (không thấy nhân vật nào) t=1.5
+s27: khung trống (không thấy nhân vật nào) t=2.0
+s27: máy mốc 0 cắt đầu → ngóc máy (pnt, t=2.4)
+s48: máy mốc 0 bị vật chắn → tiến qua  (vl, t=0.7)
+s51: khung trống (không thấy nhân vật nào) t=0.0
+s51: máy mốc 0 cắt đầu → ngóc máy (tc3, t=0.3)
+s51: khung trống (không thấy nhân vật nào) t=0.5
+s51: khung trống (không thấy nhân vật nào) t=1.0
+s51: khung trống (không thấy nhân vật nào) t=2.0
+s51: khung trống (không thấy nhân vật nào) t=2.5
+s51: khung trống (không thấy nhân vật nào) t=3.0
+s51: khung trống (không thấy nhân vật nào) t=3.5

@@ -135,7 +135,7 @@ void main(){
     float sh = smoothstep(.42, .62, fbm2(wp.xz*.03 + vec2(mayT*.012, mayT*.005))) * (1. - smoothstep(60., 140., d));
     c *= 1. - sh*mayBong*.38; c = mix(c, c*vec3(.9,.96,1.12), sh*mayBong*.6); }
   // sương chiều sâu (phối cảnh khí quyển): xa dần pha màu sương lạnh
-  if (!troi) { float f = (1. - exp(-max(d - suongTu, 0.)*suongDac)) * suongMax; c = mix(c, suongMau * (0.35 + 0.65*dot(c, vec3(.33))/max(dot(suongMau, vec3(.33)), .05)) * .9, f);
+  if (!troi) { float f = (1. - exp(-max(d - suongTu, 0.)*suongDac)) * suongMax; f *= mix(.22, 1., clamp(texture2D(tMau, uv).a, 0., 1.)); /* vật ghi alpha 0 (núi đen) gần như không ăn sương */ c = mix(c, suongMau * (0.35 + 0.65*dot(c, vec3(.33))/max(dot(suongMau, vec3(.33)), .05)) * .9, f);
     // tách nền: phía sau chủ thể lạnh hơn, nhạt hơn, tối hơn → chủ thể nổi
     float b = smoothstep(nenTu*1.15, nenTu*2.6 + 2., d); float L0 = dot(c, vec3(.2126,.7152,.0722));
     c = mix(c, vec3(L0), b*nenNhat); c *= 1. - b*nenToi; c = mix(c, c*vec3(.86,.95,1.18), b*nenLanh); }

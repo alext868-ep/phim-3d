@@ -14,3 +14,5 @@ def mac(S):
     s['s46']['nv']['ton'] = copy.deepcopy(s['s44']['nv']['ton']); H = s['s46']['nv']['vl']['hd']
     for a in H: a['vi'] = [-0.45, 3.75]; a['huong'] = 20
     may('s46', (0, [1.5, 1.9, 2.0], [-0.6, 0.6, 4.3], 46)); s['s46']['cuu_khung'] = False
+    for x in S:
+        if x['boicanh'] == 'mong-canh' and x.get('gio') == 'sang': x['gio'] = 'dem'  # đèn ban ngày làm áo cháy đỏ
