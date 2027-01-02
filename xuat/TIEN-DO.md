@@ -338,3 +338,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 53: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-53.md, chương 105–106 "Cực cảnh giáng thế") · người chết = hoá tượng băng, không máu; các DẪN dài đã chia minh hoạ
 
 - 02/01/2027 (phim-my-thuat): engine thêm 16 biểu cảm trộn (dau-don, cuoi-khay, kinh-hai, quyet-tam…), chia xoắn cổ tay sang cẳng tay, kiểm tra bớt báo nhầm (đèn mặt/ khung trống/ mất đầu). **Mac render nháp lại**: tập có cận mặt xoay cổ tay (cầm chén, chỉ tay) — dung_tap.mjs tự nhận engine đổi; biểu cảm mới chỉ hiện khi kịch bản dùng tên mới.
+- 02/01/2027 (phim-my-thuat): engine ngựa mới — lông nhiều màu, yên cương, người cưỡi ngồi đúng yên (trước lún vào mình ngựa, chân chạm đất), máy cận người cưỡi tránh đầu ngựa. **Mac render nháp lại: Tập 33** (mọi shot cưỡi ngựa/ xe ngựa s07–s16, s35…); các tập khác có `xe-ngua` tự đổi màu ngựa kéo xe khi render lại.

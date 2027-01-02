@@ -166,15 +166,16 @@ export const HD = {
     if (j < 1) { p.handL = V(0.35, 1.2, 0.1); p.handR = V(-0.35, 1.2, 0.1); }
     return p;
   },
-  'cuoi-ngua'(nv, u, a) { // cưỡi ngựa (ch.73): a.duong [[t,x,z]...] (cùng đường với thú 'ngua'), a.yen = cao yên (m, mặc định 1.12); a.tay 'cuong' (cầm cương) | 'buong'; a.huong cố định nếu đứng yên
+  'cuoi-ngua'(nv, u, a) { // cưỡi ngựa (ch.73): a.duong [[t,x,z]...] (cùng đường với thú 'ngua'), a.yen = cao yên (m, mặc định 1.47 = lưng ngựa 1,42 + yên); a.tay 'cuong' (cầm cương) | 'buong'; a.huong cố định nếu đứng yên
     const pts = a.duong || [[0, ...(a.vi || [0, 0])]]; let i = 0; while (i < pts.length - 2 && u > pts[i + 1][0]) i++;
     const A = pts[i], B = pts[Math.min(i + 1, pts.length - 1)]; const x = B[0] > A[0] ? clamp((u - A[0]) / (B[0] - A[0])) : 0;
     const px = lerp(A[1], B[1], x), pz = lerp(A[2], B[2], x); const dx = B[1] - A[1], dz = B[2] - A[2]; const di = Math.hypot(dx, dz) > 1e-3 && u < B[0] && u >= A[0];
     const toc = di ? Math.hypot(dx, dz) / Math.max(1e-3, B[0] - A[0]) : 0; const huong = di ? Math.atan2(dx, dz) * 180 / Math.PI : (a.huong ?? 0);
-    const yen = (a.yen ?? 1.12) + (toc > 0.1 ? Math.abs(Math.sin(u * Math.min(14, 4 + toc * 1.5))) * Math.min(0.07, toc * 0.012) : 0);
-    const p = HD.ngoi(nv, u, { ...a, ghe: [px, yen, pz], huong, tay: null, p: null }); const k = unitK(nv); const hy = yen / k + 0.085;
-    p.footL = V(0.3, hy - 0.62, 0.12); p.footR = V(-0.3, hy - 0.62, 0.12); p.kneeL = V(0.7, 0, 0.6); p.kneeR = V(-0.7, 0, 0.6); p.spine = [0.12 + Math.min(0.2, toc * 0.03), 0, 0];
-    if ((a.tay ?? 'cuong') === 'cuong') { p.handL = V(0.1, hy + 0.3, 0.36); p.handR = V(-0.1, hy + 0.3, 0.36); p.fingL = p.fingR = 'cam'; p.elbowL = V(0.5, -0.4, 0); p.elbowR = V(-0.5, -0.4, 0); }
+    const yen = (a.yen ?? 1.47) + (toc > 0.1 ? Math.abs(Math.sin(u * Math.min(14, 4 + toc * 1.5))) * Math.min(0.07, toc * 0.012) : 0);
+    const lui = a.lui ?? 0.3, hr = huong * Math.PI / 180; // ngoi() đặt hông trước gốc ghế → lùi lại cho hông vào giữa yên (yên ở gốc ngựa)
+    const p = HD.ngoi(nv, u, { ...a, ghe: [px - Math.sin(hr) * lui, yen, pz - Math.cos(hr) * lui], huong, tay: null, p: null }); const k = unitK(nv); const hy = yen / k + 0.085;
+    p.footL = V(0.3 / k, (yen - 0.64) / k, 0.1 / k); p.footR = V(-0.3 / k, (yen - 0.64) / k, 0.1 / k); /* chân xỏ bàn đạp của yên (engine ngựa: bàn đạp ở lưng − 0,6 m, cách tâm 0,3 m) */ p.kneeL = V(0.7, 0, 0.6); p.kneeR = V(-0.7, 0, 0.6); p.spine = [0.12 + Math.min(0.2, toc * 0.03), 0, 0];
+    if ((a.tay ?? 'cuong') === 'cuong') { p.handL = V(0.09, hy + 0.2, 0.3); p.handR = V(-0.09, hy + 0.2, 0.3); p.fingL = p.fingR = 'cam'; p.elbowL = V(0.4, -0.6, -0.35); p.elbowR = V(-0.4, -0.6, -0.35); /* tay thấp trên vai ngựa, khuỷu gập sát sườn (trước: duỗi thẳng ra trước) */ }
     if (a.p) for (const [key, v] of Object.entries(a.p)) p[key] = (Array.isArray(v) && /^(hand|foot|elbow|knee)/.test(key)) ? V(...v) : v;
     return p;
   },

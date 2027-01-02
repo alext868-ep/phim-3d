@@ -42,7 +42,7 @@ export async function taoHo(k, h) {
 
 // ---------- ngựa kéo xe ----------
 export async function nguaXe(k, xe, h) {
-  const thu = await ThuVat.nap(k, 'ngua', { cha: xe, vi: [0, 0, 2.55], huong: 0, dai: h.dai_ngua || 2.2 });
+  const thu = await ThuVat.nap(k, 'ngua', { cha: xe, vi: [0, 0, 2.55], huong: 0, dai: h.dai_ngua || 2.2, yen: false, hat: (h.ten || 'xe').length * 5 + (h.ten || '').charCodeAt((h.ten || 'x').length - 1), long: h.long });
   if (xe.userData.ng) xe.userData.ng.visible = false; // bỏ ngựa khối cũ
   const hi = h.hi, ph = hash((h.ten || 'xe').length, 7) * 3;
   thu.tuDong = t => { const sp = xe.userData.sp || 0;
@@ -61,7 +61,7 @@ export async function nguaXe(k, xe, h) {
 // ---------- thú chung ----------
 // h: {ten:'chim'|'ga'|'ngua'|'ho', vi, huong, lich:[[t,clip,{toc,lap}]], duong:[[t,x,y,z],...], xoay:[t0,t1,vòng/giây], an:[[t,bool]], dai, nhin}
 export async function taoThu(k, h) {
-  const thu = await ThuVat.nap(k, h.ten, { vi: h.vi || (h.duong ? h.duong[0].slice(1) : [0, 0, 0]), huong: h.huong ?? 0, dai: h.dai });
+  const thu = await ThuVat.nap(k, h.ten, { vi: h.vi || (h.duong ? h.duong[0].slice(1) : [0, 0, 0]), huong: h.huong ?? 0, dai: h.dai, long: h.long, yen: h.yen, chan_yen: h.chan_yen });
   if (h.lich) thu.phat(h.lich); thu.nhin = h.nhin || null; thu.khi = false;
   const D = h.duong; const xo = h.xoay;
   chay(k, thu, (t) => {

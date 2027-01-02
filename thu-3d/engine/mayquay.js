@@ -69,9 +69,11 @@ function kieuShot(q, ctx) {
     // hướng máy: quanh mặt nhân vật (hoặc quanh đường nhìn tới doi), lệch goc về phía trục
     let h0 = heading(nv); if (doi) { const D = doi.root.position.clone().sub(nv.root.position); h0 = Math.atan2(D.x, D.z); }
     let g = deg(q.goc ?? 25); if (benV) { const phai = V(Math.cos(h0), 0, -Math.sin(h0)); if (phai.dot(benV) < 0) g = -g; }
-    const h = h0 + g; const d = q.xa ?? kc(fov, co[0]) * (K === 'toan-than' ? 1.05 : 1);
+    let h = h0 + g; const d = q.xa ?? kc(fov, co[0]) * (K === 'toan-than' ? 1.05 : 1);
+    // người đang cưỡi ngựa: máy trung/ cận/ đặc tả chính diện bị đầu + cổ ngựa che nửa khung → xoay ra tối thiểu 62° so với hướng ngựa, nâng máy lên ngang mắt (tắt: "ne_ngua": false)
+    let nangNgua = 0; if (q.ne_ngua !== false && ['trung', 'can', 'dac-ta'].includes(K) && (ctx.defs?.[q.nv]?.hd || []).some(a => a.hd === 'cuoi-ngua')) { const hn = heading(nv); let df = Math.atan2(Math.sin(h - hn), Math.cos(h - hn)); const M = deg(62); if (Math.abs(df) < M) { h = hn + (df >= 0 ? M : -M); } nangNgua = 0.12; }
     const caoMay = K === 'goc-thap' ? (0.32 - T.y + (nv ? nv.root.position.y : 0)) : (q.cao ?? 0);
-    p = T.clone().add(V(Math.sin(h) * d, caoMay, Math.cos(h) * d));
+    p = T.clone().add(V(Math.sin(h) * d, caoMay + nangNgua, Math.cos(h) * d));
     if (K === 'goc-thap') n = nv.diem('dau').add(V(0, -0.25, 0));
     if (K === 'goc-cao') n = nv.diem('nguc');
     if (K === 'toan-canh') { ys = q.y ?? -0.18; xs = q.khung ?? 0; }

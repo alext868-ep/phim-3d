@@ -16,7 +16,7 @@ export const LOAI = {
     xuong: { Head: [1.08, 0.78, 1.12], 'Ear1.L': [0.55, 0.45, 0.55], 'Ear1.R': [0.55, 0.45, 0.55], 'Ear2.L': [0.8, 0.6, 0.8], 'Ear2.R': [0.8, 0.6, 0.8], 'Ear3.L': [0.8, 0.5, 0.8], 'Ear3.R': [0.8, 0.5, 0.8], 'Ear4.L': [0.8, 0.5, 0.8], 'Ear4.R': [0.8, 0.5, 0.8], Neck1: [1.25, 1.05, 1.25], Neck2: [1.2, 1, 1.2], Neck3: [1.1, 0.9, 1.1], Back: [1.1, 1.15, 1.1], Torso: [1.15, 1.18, 1.1], Torso2: [1.18, 1.15, 1.12], Torso3: [1.12, 1.12, 1.1],
       'FrontUpperLeg.L': [1.3, 0.92, 1.3], 'FrontUpperLeg.R': [1.3, 0.92, 1.3], 'FrontLowerLeg.L': [1.25, 0.9, 1.25], 'FrontLowerLeg.R': [1.25, 0.9, 1.25], 'BackUpperLeg.L': [1.2, 0.92, 1.2], 'BackUpperLeg.R': [1.2, 0.92, 1.2],
       Tail1: [0.75, 1.1, 0.75], Tail2: [0.75, 1.1, 0.75], Tail3: [0.8, 1.1, 0.8] } },
-  ngua: { file: '/tai-ve/thu/ngua.glb', dai: 2.3, mac: 'dung' },
+  ngua: { file: '/tai-ve/thu/ngua.glb', dai: 2.3, mac: 'dung' }, // lưng tại yên ≈ 1,42 m
   'mac-tinh': { file: '/tai-ve/thu/ho.glb', dai: 1.5, mac: 'dung', mat: 0x60ffe0, mau: { Main: [0.012, 0.014, 0.024], Main_Light: [0.05, 0.06, 0.1], Nose: [0.05, 0.05, 0.05] } }, // mặc tinh thú (ch.72): thú đen bóng, mắt lam ngọc
   soi: { file: '/tai-ve/thu/ho.glb', dai: 1.7, mac: 'dung', mau: { Main: [0.13, 0.13, 0.145], Main_Light: [0.32, 0.31, 0.3], Nose: [0.08, 0.08, 0.08] } }, // sói xám: cùng khung, không sọc, không đổi tỉ lệ
   chim: { file: '/tai-ve/thu/chim.glb', dai: 0.32, mac: 'bay', vien: 0.004 },
@@ -47,6 +47,77 @@ function socHo(mat, ax, len, up, c0) {
         diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.07, 0.06, 0.06), band); }`);
   };
 }
+
+// ---------- NGỰA (phim-my-thuat 02/01/2027): lông theo từng con, mặt mượt, yên + chăn yên + bàn đạp + dây cương ----------
+// o.long: chỉ số bảng LONG_NGUA hoặc [5 màu sRGB] (mặc định theo vị trí → mỗi con một màu), o.yen: false = ngựa trần (ngựa kéo xe tự tắt), o.chan_yen: [r,g,b] sRGB
+// thu.lung = độ cao lưng tại yên (m); người 'cuoi-ngua' mặc định ngồi đúng yên ngựa cỡ mặc định.
+export const LONG_NGUA = [ // sRGB: [lông, cẳng, bụng/ sáng, bờm đuôi, mõm]
+  [[0.5, 0.27, 0.13], [0.13, 0.09, 0.07], [0.62, 0.38, 0.22], [0.07, 0.06, 0.06], [0.2, 0.13, 0.1]], // hồng mã: nâu đỏ bờm đen
+  [[0.66, 0.38, 0.17], [0.5, 0.28, 0.13], [0.78, 0.52, 0.3], [0.8, 0.6, 0.38], [0.34, 0.2, 0.12]], // hạt dẻ bờm vàng
+  [[0.09, 0.085, 0.09], [0.05, 0.05, 0.05], [0.17, 0.15, 0.15], [0.04, 0.04, 0.04], [0.1, 0.09, 0.09]], // ô truy: đen tuyền
+  [[0.86, 0.84, 0.8], [0.6, 0.58, 0.55], [0.93, 0.92, 0.89], [0.76, 0.74, 0.7], [0.42, 0.37, 0.36]], // bạch mã
+  [[0.56, 0.55, 0.53], [0.24, 0.24, 0.24], [0.7, 0.69, 0.67], [0.18, 0.18, 0.18], [0.24, 0.23, 0.23]], // thanh thông: xám
+  [[0.74, 0.58, 0.35], [0.22, 0.17, 0.12], [0.84, 0.72, 0.5], [0.12, 0.1, 0.08], [0.28, 0.2, 0.14]], // vàng bờm đen
+];
+const CHAN_YEN = [[0.62, 0.14, 0.1], [0.15, 0.24, 0.45], [0.18, 0.34, 0.24], [0.56, 0.42, 0.14], [0.26, 0.18, 0.3]];
+const srgb = c => new THREE.Color().setRGB(c[0], c[1], c[2], THREE.SRGBColorSpace);
+const toonM = c => new THREE.MeshToonMaterial({ color: srgb(c), gradientMap: _grad, side: THREE.DoubleSide });
+// tấm cong ôm lưng: mặt cắt elip (R ngang, Ry đứng) tâm cy, góc ±fi quanh đỉnh, z từ z0 tới z1
+function tamCong(R, Ry, cy, fi, z0, z1, nu = 14) {
+  const g = new THREE.BufferGeometry(), P = [], I = [];
+  for (let j = 0; j <= 1; j++) for (let i = 0; i <= nu; i++) { const a = -fi + 2 * fi * i / nu; P.push(R * Math.sin(a), cy + Ry * Math.cos(a), j ? z1 : z0); }
+  for (let i = 0; i < nu; i++) { const a = i, b = i + 1, c = nu + 1 + i, d = nu + 2 + i; I.push(a, c, b, b, c, d); }
+  g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setIndex(I); g.computeVertexNormals(); return g;
+}
+function lamNgua(t, goc, o) {
+  const vi = o.vi || [0, 0, 0]; const seed = o.hat ?? Math.round(vi[0] * 13.7 + (vi[2] || 0) * 7.3 + (vi[1] || 0) * 3.1);
+  const P = Array.isArray(o.long) ? o.long : LONG_NGUA[(o.long ?? Math.floor(hash(seed, 11) * LONG_NGUA.length)) % LONG_NGUA.length];
+  const MAU = { Main: P[0], Main_Dark: P[1], Main_Light: P[2], Hair: P[3], Muzzle: P[4] };
+  const meshes = []; goc.traverse(m => { if (m.isMesh && m.material?.side !== THREE.BackSide) meshes.push(m); });
+  for (const m of meshes) for (const x of [].concat(m.material)) if (MAU[x.name]) x.color.copy(srgb(MAU[x.name]));
+  // mặt mượt: cộng pháp tuyến các đỉnh trùng chỗ (khối gãy low-poly → mình ngựa tròn dưới ánh toon)
+  for (const m of meshes) { const gm = m.geometry; if (!gm.attributes.normal || gm.userData._muot) continue; const a = gm.attributes.normal, pos = gm.attributes.position, tmp = {};
+    const key = i => Math.round(pos.getX(i) * 1e4) + ',' + Math.round(pos.getY(i) * 1e4) + ',' + Math.round(pos.getZ(i) * 1e4);
+    for (let i = 0; i < pos.count; i++) (tmp[key(i)] ||= V()).add(V(a.getX(i), a.getY(i), a.getZ(i)));
+    for (let i = 0; i < pos.count; i++) { const n = tmp[key(i)].clone().normalize(); a.setXYZ(i, n.x, n.y, n.z); } a.needsUpdate = true; gm.userData._muot = 1; }
+  // đo lưng tại chỗ ngồi (z = 0: người cưỡi đứng đúng gốc ngựa)
+  goc.updateMatrixWorld(true); const v = V(); let yb = 0, rx = 0.2;
+  const main = meshes.filter(m => m.isSkinnedMesh && [].concat(m.material).some(x => x.name === 'Main'));
+  for (const m of main) { const n = m.geometry.attributes.position.count; for (let i = 0; i < n; i++) { m.getVertexPosition(i, v); t.than.worldToLocal(m.localToWorld(v)); if (Math.abs(v.z) < 0.12 && Math.abs(v.x) < 0.1) yb = Math.max(yb, v.y); } }
+  for (const m of main) { const n = m.geometry.attributes.position.count; for (let i = 0; i < n; i++) { m.getVertexPosition(i, v); t.than.worldToLocal(m.localToWorld(v)); if (Math.abs(v.z) < 0.15 && v.y > yb - 0.4 && v.y < yb - 0.1) rx = Math.max(rx, Math.abs(v.x)); } }
+  t.lung = yb; t.bung = rx;
+  if (o.yen === false || !yb) return;
+  const R = rx + 0.015, Ry = Math.min(R * 0.9, 0.3), cy = yb + 0.012 - Ry;
+  const cmau = o.chan_yen || CHAN_YEN[Math.floor(hash(seed, 12) * CHAN_YEN.length)], toi = cmau.map(x => x * 0.45);
+  const da = [0.24, 0.13, 0.07], day = [0.16, 0.09, 0.05];
+  const nhom = new THREE.Group();
+  nhom.add(new THREE.Mesh(tamCong(R, Ry, cy, 1.2, -0.42, 0.3), toonM(cmau))); // chăn yên
+  nhom.add(new THREE.Mesh(tamCong(R + 0.004, Ry + 0.004, cy, 1.24, -0.44, -0.39), toonM(toi)), new THREE.Mesh(tamCong(R + 0.004, Ry + 0.004, cy, 1.24, 0.26, 0.32), toonM(toi))); // viền chăn
+  nhom.add(new THREE.Mesh(tamCong(R + 0.035, Ry + 0.035, cy, 0.62, -0.27, 0.2), toonM(da))); // yên da
+  const tr = new THREE.Mesh(new THREE.BoxGeometry(0.24, 0.09, 0.05), toonM(da)); tr.position.set(0, yb + 0.08, 0.2); tr.rotation.x = -0.25; // đầu yên
+  const sa = new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.11, 0.05), toonM(da)); sa.position.set(0, yb + 0.09, -0.27); sa.rotation.x = 0.3; // đuôi yên
+  nhom.add(tr, sa, new THREE.Mesh(tamCong(R + 0.02, Ry + 0.02, cy, Math.PI * 0.98, 0.03, 0.09), toonM(day))); // đai bụng
+  for (const sd of [1, -1]) { // dây + bàn đạp
+    const d = new THREE.Mesh(new THREE.BoxGeometry(0.012, 0.56, 0.035), toonM(day)); d.position.set(sd * (R + 0.03), yb - 0.3, 0.02); d.rotation.z = sd * 0.06; nhom.add(d);
+    const b = new THREE.Mesh(new THREE.TorusGeometry(0.055, 0.009, 6, 14), toonM([0.55, 0.5, 0.42])); b.position.set(sd * (R + 0.05), yb - 0.6, 0.02); b.rotation.y = Math.PI / 2; nhom.add(b);
+  }
+  nhom.traverse(m => { if (m.isMesh) { m.castShadow = true; m.frustumCulled = false; m.raycast = () => { }; } });
+  // gắn theo xương thân gần chỗ ngồi nhất → lên xuống theo nhịp bước
+  const xs = ['Torso', 'Torso2', 'Torso3', 'Back', 'Body'].map(n => t.B[n]).filter(Boolean);
+  let bx = xs[0], bz = 1e9; for (const b of xs) { const z = Math.abs(b.getWorldPosition(V()).z); if (z < bz) { bz = z; bx = b; } }
+  (goc.parent || goc).add(nhom); nhom.updateMatrixWorld(true); if (bx) bx.attach(nhom);
+  // cương: hàm thiếc hai bên mõm (theo xương đầu) → tay người cưỡi (trước yên); dây má lên sau tai
+  const hd = t.B.Head || t.B.head; if (!hd) return;
+  const mz = meshes.filter(m => m.isSkinnedMesh && [].concat(m.material).some(x => x.name === 'Muzzle')); const c = V(); let n = 0;
+  for (const m of mz) { const N = m.geometry.attributes.position.count; for (let i = 0; i < N; i++) { m.getVertexPosition(i, v); m.localToWorld(v); c.add(v); n++; } }
+  if (!n) return; c.divideScalar(n);
+  const ham = [1, -1].map(sd => hd.worldToLocal(c.clone().add(V(sd * 0.065, 0, -0.05))));
+  const tai = [1, -1].map(sd => hd.worldToLocal(hd.getWorldPosition(V()).add(V(sd * 0.07, 0.12, -0.05))));
+  const mk = () => { const m = new THREE.Mesh(new THREE.CylinderGeometry(0.008, 0.008, 1, 5), toonM(day)); m.castShadow = true; m.frustumCulled = false; m.raycast = () => { }; (goc.parent || goc).add(m); return m; };
+  t.cuong = { ham, tai, tay: [1, -1].map(sd => V(sd * 0.09, yb + 0.32, 0.3)), day: [mk(), mk(), mk(), mk()], mui: mk() };
+}
+const _up = V(0, 1, 0);
+function dayNoi(m, a, b) { const d = b.clone().sub(a); const L = d.length() || 1e-4; m.position.copy(a).addScaledVector(d, 0.5); m.scale.set(1, L, 1); m.quaternion.setFromUnitVectors(_up, d.divideScalar(L)); }
 
 export class ThuVat {
   static async nap(k, loai, o = {}) {
@@ -79,6 +150,7 @@ export class ThuVat {
       m.geometry.computeBoundingBox(); const gS = m.geometry.boundingBox.getSize(V()).length(), wS = new THREE.Box3().setFromObject(m, true).getSize(V()).length(); vien(m, (o.vien ?? L.vien ?? 0.012) * gS / Math.max(wS, 1e-6));
     }
     // tỉ lệ xương (vd. bạch hổ từ khung sói: đầu tròn to, tai nhỏ, cổ/ thân/ chân trước dày)
+    if (L.ten === 'ngua') lamNgua(t, goc, o);
     t.tiLe = Object.entries(L.xuong || {}).filter(([n]) => t.B[n]).map(([n, v]) => [t.B[n], V3(v)]);
     // clip
     t.mixer = new THREE.AnimationMixer(goc); t.ac = {}; t.clips = gltf.animations.map(a => a.name);
@@ -112,6 +184,12 @@ export class ThuVat {
         for (const [b, k] of [[this.co, 0.45], [this.dau, 0.55]]) { if (!b) continue; const pq = b.parent.getWorldQuaternion(new THREE.Quaternion()); const qw = new THREE.Quaternion().setFromAxisAngle(V(0, 1, 0), yaw * k); b.quaternion.premultiply(pq.clone().invert().multiply(qw).multiply(pq)); } } }
     this.g.position.copy(this.vi); this.g.rotation.y = this.huong;
     this.g.updateMatrixWorld(true);
+    if (this.cuong) { const C = this.cuong, par = C.day[0].parent; par.updateMatrixWorld(true); const W = o => par.worldToLocal(o);
+      // cương nối vào đúng bàn tay người cưỡi (người 'cuoi-ngua' đứng gần gốc ngựa nhất, ghép một lần)
+      const NVs = this.k._ctx?.nv; if (this._nguoi === undefined && NVs) { this._nguoi = null; let best = 0.9; for (const [id, nv] of Object.entries(NVs)) { if (!(this.k._ctx.defs?.[id]?.hd || []).some(x => x.hd === 'cuoi-ngua')) continue; const dd = Math.hypot(nv.root.position.x - this.vi.x, nv.root.position.z - this.vi.z); if (dd < best) { best = dd; this._nguoi = nv; } } }
+      const tayW = this._nguoi ? ['leftHand', 'rightHand'].map(b => this._nguoi.vrm.humanoid.getRawBoneNode(b)?.getWorldPosition(V())) : null;
+      for (let i = 0; i < 2; i++) { const h = W(this.dau.localToWorld(C.ham[i].clone())); dayNoi(C.day[i], h, W(tayW?.[i] ? tayW[i] : this.than.localToWorld(C.tay[i].clone()))); dayNoi(C.day[i + 2], h, W(this.dau.localToWorld(C.tai[i].clone()))); }
+      dayNoi(C.mui, W(this.dau.localToWorld(C.ham[0].clone())), W(this.dau.localToWorld(C.ham[1].clone()))); }
     // bạch hổ: mắt đỏ rực + khí trắng quanh thân
     if (this.matDo && this.dau && this.k.FX) { const hp = this.dau.getWorldPosition(V()); const fw = V(Math.sin(this.huong), 0, Math.cos(this.huong)), sd = V(Math.cos(this.huong), 0, -Math.sin(this.huong)); const S = this.kich.z > this.kich.x ? this.kich.z : this.kich.x;
       if (this.khi !== false) for (let i = 0; i < 10; i++) { const a = hash(i, 5) * 6.283, r = 0.35 + hash(i, 6) * 0.35; const yy = ((t * 0.35 + hash(i, 7)) % 1); this.k.FX.emit(this.vi.clone().add(V(Math.cos(a + t * 0.3) * r * S * 0.4, yy * this.kich.y * 1.2, Math.sin(a + t * 0.3) * r * S * 0.4)), 0.35 * (1 - yy), [0.92, 0.95, 1], 0.12 * (1 - yy)); } }

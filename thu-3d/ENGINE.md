@@ -181,3 +181,9 @@ Sinh lại: `python shot/mau-chuan/_viet.py && python giong.py mau-chuan`; Mac: 
   Tên: `dau-don, nghien-rang, gian-du, cuoi-khay, kinh-hai, quyet-tam, met-la, nghi-ngo, buon-lang, ngac-nhien, cam-dong, lanh-lung, so-hai, mim-cuoi, khinh-bi, ngu-ngac`.
 - **Xoắn cổ tay** (nhanvat.js): 55% góc xoay cổ tay dồn sang cẳng tay → hết "xoắn kẹo" khi ngửa/ úp tay.
 - **Kiểm tra** (shot.html): `"sang_toi_da": 6.5` = trần độ sáng mặt (mặc định ban ngày 6,5/ trong nhà-đêm 4,2); "khung trống" không báo khi `"co_y_trong": true` (shot) hoặc `"co_y": true` (mốc máy) hoặc máy nhìn điểm cách mọi nhân vật > 3 m; "người nói mất đầu" không báo khi máy đang quay người khác có đầu trong khung.
+
+### Ngựa + cưỡi ngựa (phim-my-thuat 02/01/2027)
+- **Ngựa** (`thuvat.js` `lamNgua`, tự chạy cho mọi `{"loai":"thu","ten":"ngua"}`): mỗi con một màu lông theo vị trí (bảng `LONG_NGUA`: hồng mã, hạt dẻ, ô truy, bạch mã, thanh thông, vàng bờm đen), mặt mượt (hết khối gãy), **yên da + chăn yên màu + viền + đai bụng + dây và bàn đạp**, **dây cương + dây má** theo xương đầu.
+  Tuỳ chọn trong mục `hu`: `"long": 0..5` hoặc `[[lông],[cẳng],[bụng],[bờm],[mõm]]` (sRGB), `"chan_yen": [r,g,b]`, `"yen": false` (ngựa trần). Ngựa kéo xe (`xe-ngua`) tự trần, màu theo tên xe; `"long"` trong mục xe cũng dùng được.
+- **Cưỡi** (`cuoi-ngua`): yên mặc định 1,47 m (= lưng ngựa 1,42 m; trước 1,12 làm người lún 30 cm vào mình ngựa, chân chạm đất), hông lùi `"lui": 0.3` vào giữa yên, chân xỏ bàn đạp, tay cầm cương thấp, khuỷu gập. Cương tự nối vào đúng bàn tay người cưỡi đứng gần gốc ngựa nhất.
+- **Máy** (`mayquay.js`): trung/ cận/ đặc tả người đang cưỡi ngựa tự xoay ra ≥ 62° so với hướng ngựa + nâng 0,12 m → đầu cổ ngựa không che nửa khung. Tắt: `"ne_ngua": false` trong mốc máy.
