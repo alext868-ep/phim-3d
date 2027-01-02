@@ -1252,11 +1252,6 @@
   }
  },
  "chuyen": {
-  "s03": {
-   "kieu": "mo-cheo",
-   "dai": 0.5,
-   "ly_do": "đổi nơi"
-  },
   "s06": {
    "kieu": "mo-cheo",
    "dai": 0.5,
@@ -1307,6 +1302,15 @@
   "shot": "s26",
   "tu": 138.95,
   "dai": 5
+ },
+ "the_td": "s02",
+ "nen_td": {
+  "shot": "s03",
+  "t": 2.5
+ },
+ "nen_ts": {
+  "shot": "s82",
+  "t": 4.67
  },
  "tieu_de": "Tiên Nghịch — Tập 54: Hạt gạo xanh",
  "tap_sau": "Liễu Mi",

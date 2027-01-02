@@ -164,6 +164,7 @@ if (S.dong_tac !== false) { const ids = new Set([...((G.thoai || S.thoai || []).
   window._dongTac = await napDongTac([...ids]); }
 await Promise.all(Object.entries(defs).map(async ([id, d]) => {
   const nv = await NhanVat.nap(k.scene, d.ma || id, { tam: d.tam || (d.mau ? { cloth: d.mau } : undefined), batTam: d.batTam, nhuom: !!d.mau, scale: d.co, khoiMat: d.khoi_mat ?? S.khoi_mat }); NV[id] = nv; nv.id = id; if (d.vai) nv.loaiVai = d.vai; // d.vai: loại vải 'tho'|'day'|'lua' (dienanh VAI_LOAI); d.mau = nhuộm áo riêng (vd bảng màu áo môn phái)
+  if (d.ma === 'hac-y-nhan') nv.vrm.scene.traverse(m => { if (m.isMesh) [].concat(m.material).forEach(x => { if (/FaceMouth/.test(x.name || '')) x.visible = false; }); }); // khăn che nửa mặt: miệng vẽ đè lên khăn (T53)
   if (d.toi) nv.vrm.scene.traverse(m => { if (m.isMesh) { const ms = Array.isArray(m.material) ? m.material : [m.material]; ms.forEach(x => { x.color?.multiplyScalar(d.toi); x.shadeColorFactor?.multiplyScalar(d.toi); }); } });
   if (d.hon) { const H = d.hon === true ? [0.7, 0.85, 1] : d.hon; nv.vrm.scene.traverse(m => { if (!m.isMesh) return; (Array.isArray(m.material) ? m.material : [m.material]).forEach(x => { if (x.isOutline) { x.visible = false; return; } x.transparent = true; if (x.alphaTest) { x.alphaTest *= d.hon_mo ?? 0.55; if (x.uniforms?.alphaTest) x.uniforms.alphaTest.value = x.alphaTest; } /* không hạ ngưỡng thì hon_mo < 0.5 là mất hẳn người */ x.opacity = d.hon_mo ?? 0.55; if (x.uniforms?.opacity) x.uniforms.opacity.value = d.hon_mo ?? 0.55; x.depthWrite = true; x.emissive?.setRGB(H[0] * 0.42, H[1] * 0.42, H[2] * 0.42); if (x.emissiveMap !== undefined) x.emissiveMap = x.map; x.color?.setRGB(H[0], H[1], H[2]); x.shadeColorFactor?.setRGB(H[0] * 0.6, H[1] * 0.6, H[2] * 0.7); x.needsUpdate = true; }); m.castShadow = false; }); // hồn phách/ nguyên anh: thân trong mờ tự phát sáng, d.hon [r,g,b], d.hon_mo độ đặc
     k.capNhat.push(t => { const q = nv.root.position, y1 = nv.diem('dau').y, hh = Math.max(0.1, y1 - q.y); k.FX.emit(V(q.x, q.y + hh * 0.6, q.z), hh * 1.5, H, 0.16); for (let i = 0; i < 26; i++) { const ph = (t * 0.35 + i / 26) % 1, a = i * 2.4 + t * 0.8; k.FX.emit(V(q.x + Math.cos(a) * hh * 0.28 * (1 - ph * 0.5), q.y + (ph - 0.15) * hh, q.z + Math.sin(a) * hh * 0.28 * (1 - ph * 0.5)), hh * 0.03, H, 0.6 * (1 - ph)); } }); }
@@ -177,6 +178,7 @@ await Promise.all(Object.entries(defs).map(async ([id, d]) => {
   for (const c of d.deo || []) { const [ten, o] = Array.isArray(c) ? c : [c, {}]; camDo(k, nv, ten, 'hips', typeof o === 'string' ? { diem: o } : o); } // đồ đeo (deo.js): "deo": ["vo-kiem", ["tui", "truoc-phai"]]
 }));
 if (S.phu_thoai !== false && Array.isArray(S.may)) S.may = phuThoai(S, LINES, DAI, defs); // phủ thoại tự động: không giữ một góc > 8 s khi có thoại (backlog B4)
+const _mayGoc = Array.isArray(S.may) ? S.may.map(m => ({ ...m })) : null; // máy viết trong shot, phòng khi mọi cú tự chèn đều bị bỏ
 if (DP?.shots?.[S.ma] && Array.isArray(S.may)) S.may = dungPhim(S, LINES, DAI, defs, DP.shots[S.ma]); // công thức dựng: phá đều, nhịp theo đường cong tập, thiết lập, J/L-cut (engine/dungphim.js)
 // backlog B6: tối đa 1 người chống nạnh mỗi shot — người thứ 2 trở đi đổi sang chắp tay sau lưng/ một tay sau lưng/ khoanh trong tay áo/ buông (theo tên, ổn định giữa các shot)
 if (S.chong_nanh !== 'giu') { let dem = 0; for (const [id, d] of Object.entries(S.nv || {})) { const co = (d.hd || []).some(a => a.tay === 'chong-hong'); if (!co) continue; if (dem++ === 0) continue;
@@ -196,6 +198,7 @@ if (DP && Array.isArray(S.may) && S.may.some(m => m._dung && m._dung !== 've')) 
       for (const bt of thu) { S.may[i] = { ...m, ...bt }; if (!loiCu(i)) { console.warn(`KIEM ${S.ma}: dựng — cú tự chèn ${m._dung} ${m.kieu} ${m.nv} t=${m.t} ${ly} → đổi ${JSON.stringify(bt)}`); ly = null; break; } }
       if (ly) { S.may[i] = m; bo.push([i, ly]); } } catch { } });
   for (const [i, ly] of bo.reverse()) { console.warn(`KIEM ${S.ma}: dựng — bỏ cú tự chèn ${S.may[i]._dung} ${S.may[i].kieu} ${S.may[i].nv} t=${S.may[i].t} (${ly}, đã thử góc khác)`); S.may.splice(i, 1); }
+  if (!S.may.length && _mayGoc?.length) { S.may = _mayGoc; console.warn(`KIEM ${S.ma}: dựng — mọi cú tự chèn đều hỏng → dùng máy gốc của shot`); } // T54 s40 (cận hạt gạo): hết máy → shot không render được
   ctx.tt = undefined; }
 // ---- quần chúng VRM: chọn ít chỗ trong khung hình (ít mà thật), nhuộm áo khác nhau, nhịp sống nhẹ ----
 {
