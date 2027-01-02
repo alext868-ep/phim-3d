@@ -235,6 +235,7 @@ def main(tap, ra=None):
     r = subprocess.run([FF, '-hide_banner', '-i', tho, '-af', LN + ':print_format=json', '-f', 'null', '-'], capture_output=True, text=True, encoding='utf8', errors='ignore').stderr
     try:
         j = json.loads(r[r.rindex('{'):r.rindex('}') + 1])
+        if 'inf' in str(j['input_i']): raise ValueError('lặng')  # đoạn im hoàn toàn → không chuẩn hoá (loudnorm lỗi với -inf)
         af = LN + f":measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
     except Exception: af = LN
     giua_ = os.path.join(od, 'am_giua.wav'); subprocess.run([FF, '-v', 'error', '-i', tho, '-af', af, '-ar', '48000', '-ac', '2', '-y', giua_], check=True)  # hai bước: tránh lỗi 'reinitializing filters' (như am_tap.py)
