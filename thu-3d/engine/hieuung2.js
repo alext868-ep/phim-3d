@@ -199,8 +199,16 @@ export function banTayKhi(k, ctx, o) { // bàn tay khổng lồ trong suốt b�
     else { const tay = A.diem('tayP'); dir = nguc.clone().sub(tay); L = dir.length(); dir.normalize(); up = V(0, 1, 0).cross(dir).normalize(); tam = tay.clone().lerp(nguc.clone().addScaledVector(dir, -0.2 * S - 0.08), ph); }
     const side = up.clone().cross(dir).normalize(); up = dir.clone().cross(side).normalize(); M4.makeBasis(side, up, dir); g.quaternion.setFromRotationMatrix(M4); g.position.copy(tam).add(V(Math.sin(t * 2.1) * 0.012, Math.sin(t * 2.7) * 0.015, 0)); const co = S * (1 - chop * 0.16) * (1 + tan * 0.35) * (o.troi ? 1 : 0.35 + 0.65 * ph); g.scale.setScalar(co);
     for (const [KH, cai] of NGON) { const c = lerp(0.35, cai ? 1.15 : 1.25, chop), e = lerp(0.3, cai ? 0.5 : 0.62, chop) + Math.sin(t * 3 + KH[0].id) * 0.02; KH[0].rotation.x = cai ? c : c; KH[1].rotation.x = e; KH[2].rotation.x = e * 0.75; }
-    const dc = Math.min(o.troi ? 3.2 * S : Math.max(0.2, L - 0.3 * S), 3.2 * S) / co; canh.scale.set(1, 1, Math.max(0.05, dc * (o.troi ? 1 : ph)));
-    let sang = 0.95 * (1 - tan) * Math.min(1, d / 0.25); if (o.chap != null && t > o.chap) sang *= 0.72 + 0.28 * Math.abs(Math.sin(t * 9 + Math.sin(t * 5) * 2)); uni.a.value = sang; uni.t.value = t;
+    const dc = Math.min(o.troi ? 3.2 * S : Math.max(0.2, L - 0.3 * S), 3.2 * S, 1.5) / co; // ống cổ tay tối đa 1,5 m (hết ống trong suốt khổng lồ xuyên khung) canh.scale.set(1, 1, Math.max(0.05, dc * (o.troi ? 1 : ph)));
+    let sang = 0.95 * (1 - tan) * Math.min(1, d / 0.25); if (o.chap != null && t > o.chap) sang *= 0.72 + 0.28 * Math.abs(Math.sin(t * 9 + Math.sin(t * 5) * 2));
+    // backlog B11: chỉ hiện lúc ra chiêu/ giữ người — sau khi chộp giữ tối đa 2 s rồi mờ tan (o.giu: giữ tới o.den)
+    if (!o.giu) { const tChop = o.chop ?? ((o.tu ?? 0) + 0.6); const xa = k.camera.position.distanceTo(dau);
+      if (tChop < 0) sang *= xa < 3.5 ? 0.12 : 0.5; // shot nối tiếp đang giữ người: cận/ trung chỉ còn bóng mờ, toàn cảnh mờ vừa
+      else { const tMax = tChop + 2.0; if (t > tMax) sang *= lerp(1, 0.3, clamp((t - tMax) / 0.6, 0, 1)); } } // chộp xong giữ rõ 2 s rồi mờ xuống nền
+    // không che mặt người đang nói: bàn tay nằm giữa máy và mặt → mờ còn 25% + báo
+    if (ctx.dangNoi) { const cam = k.camera.position; for (const [id, nv2] of Object.entries(ctx.nv)) { if (!ctx.dangNoi(id, t) || !nv2.vrm?.scene.visible) continue; const F = nv2.diem('dau'); const seg2 = F.clone().sub(cam); const Ls = seg2.length(); const u2 = clamp(g.position.clone().sub(cam).dot(seg2) / (Ls * Ls), 0, 1);
+      if (u2 < 0.97 && g.position.distanceTo(cam.clone().addScaledVector(seg2, u2)) < 0.55 * co) { sang *= 0.25; if (!banTayKhi._bao) { banTayKhi._bao = 1; console.warn('KIEM hiệu ứng: bàn tay khí che mặt người đang nói (' + id + ') t=' + t.toFixed(1) + ' → tự mờ'); } } } }
+    uni.a.value = sang; uni.t.value = t;
     for (let i = 0; i < 26; i++) { const ph2 = (t * 0.5 + hash(i, 3)) % 1, an = hash(i, 4) * 6.283; k.FX.emit(tam.clone().addScaledVector(dir, (ph2 - 0.1) * 0.9 * S).addScaledVector(side, Math.cos(an) * 0.45 * S).addScaledVector(up, Math.sin(an) * 0.45 * S), 0.018 * Math.sqrt(S), [0.8, 0.9, 1], sang * Math.sin(ph2 * 3.14) * 0.8); }
     if (tan > 0) for (let i = 0; i < 60; i++) k.FX.emit(tam.clone().add(V((hash(i, 1) - 0.5), (hash(i, 2) - 0.5), (hash(i, 3) - 0.5)).multiplyScalar(S * (0.8 + tan * 1.6))), 0.04 * (1 - tan), [0.85, 0.93, 1], 1 - tan); });
 }

@@ -167,3 +167,5 @@ Sinh lại: `python shot/mau-chuan/_viet.py && python giong.py mau-chuan`; Mac: 
 - Mẫu: `shot/mau-chuan/m05` (bữa cơm: gắp vào bát con, hút tẩu). Lỗi đã soát: `xuat/LOI-CAM-NAM.md`.
 - **Đeo lưng** (backlog B2): `cam` đồ dài (`cu-phu`, `vo-kiem`) vào `upperChest`/`chest`/`spine` → engine tự đặt cỡ + vị trí sau lưng (chuôi sau vai phải, thân chéo xuống), bỏ qua pos/rot của shot. Giữ kiểu cũ `{"cu": true}`.
 - **Phủ thoại tự động** (backlog B4): mốc máy nào giữ một góc > 8 s trong lúc có thoại → engine chèn góc mỗi ~3,5 s (OTS/ cận người nói/ phản ứng người nghe; giọng không hình → `qua-vai-diem` nhìn vào quầng/ `nguon`, cận nguồn). Tắt shot `"phu_thoai": false`, một mốc `"phu": false`; `"phu_thoai": {"gioi_han": 10, "nguon": [x,y,z]}`. Kiểu máy mới `qua-vai-diem` {nv, diem}.
+- **Bàn tay khí** (backlog B11): `ban-tay-khi` chộp xong giữ rõ 2 s rồi mờ; shot nối tiếp đang giữ thì mờ theo cỡ cảnh; ống cổ tay ≤ 1,5 m; che mặt người nói → tự mờ + KIEM. Giữ rõ suốt: `"giu": true`.
+- **Chống nạnh** (backlog B6): tối đa 1 người/ shot, người sau tự đổi tư thế; giữ nguyên: `"chong_nanh": "giu"`.

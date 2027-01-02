@@ -143,6 +143,9 @@ await Promise.all(Object.entries(defs).map(async ([id, d]) => {
   for (const c of d.cam || []) camDo(k, nv, c[0], c[1] || 'rightHand', c[2] || {});
 }));
 if (S.phu_thoai !== false && Array.isArray(S.may)) S.may = phuThoai(S, LINES, DAI, defs); // phủ thoại tự động: không giữ một góc > 8 s khi có thoại (backlog B4)
+// backlog B6: tối đa 1 người chống nạnh mỗi shot — người thứ 2 trở đi đổi sang chắp tay sau lưng/ một tay sau lưng/ khoanh trong tay áo/ buông (theo tên, ổn định giữa các shot)
+if (S.chong_nanh !== 'giu') { let dem = 0; for (const [id, d] of Object.entries(S.nv || {})) { const co = (d.hd || []).some(a => a.tay === 'chong-hong'); if (!co) continue; if (dem++ === 0) continue;
+  const thay = ['sau', 'mot-tay-sau', 'khoanh', 'buong'][(id.length * 7 + (d.ma || '').length) % 4]; for (const a of d.hd) if (a.tay === 'chong-hong') a.tay = thay; } }
 const ctx = { nv: NV, camera: k.camera, seed: (S.ma || 'x').length }; k._ctx = ctx; ctx.defs = defs; ctx.khungTuDong = S.khung_tu_dong; ctx.ongTuDong = S.ong_tu_dong; ctx.mayTho = S.may_tho;
 // ---- quần chúng VRM: chọn ít chỗ trong khung hình (ít mà thật), nhuộm áo khác nhau, nhịp sống nhẹ ----
 {

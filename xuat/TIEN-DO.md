@@ -9,6 +9,8 @@ node dung_tap.mjs tap-NN --song 3     # render mọi shot + am_tap.py + ghép �
 node ghep_tong.mjs                     # khi đủ 6 tập → xuat/tien-nghich-chuong-1-10.mp4 (+ bản nén 720p)
 ```
 
+## Backlog B4, B6, B11 XONG phần engine (phim-my-thuat 02/01/2027): phủ thoại tự động (không giữ một góc > 8 s khi có thoại), tối đa 1 người chống nạnh/ shot, bàn tay khí không che mặt — áp mọi tập, gộp vào đợt render lại v2 (T23, T26, T27 ảnh hưởng nhiều nhất).
+
 ## Backlog B2 XONG (phim-my-thuat 02/01/2027): Cự Phú đeo lưng VL thu nhỏ, sát lưng — mọi tập T20+ có VL đeo (T20–T28…) gộp vào đợt render lại v2.
 
 ## RENDER LẠI VÌ CẦM NẮM (phim-my-thuat 02/01/2027) — ƯU TIÊN
