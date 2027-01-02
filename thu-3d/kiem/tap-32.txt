@@ -1,0 +1,68 @@
+s03: tay vl che mặt t=1.9 → engine hạ tay (sửa shot cho gọn)
+s01: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s08b: máy mốc 0 cắt đầu → ngóc máy (me, t=0.1)
+s08a: cha chìm 0.25m → bù
+s08a: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s09: cha lọt vào đồ vật → đẩy ra 0.20m
+s09: máy mốc 0 bị vật chắn → tiến qua  (me, t=0.0)
+s08c: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s11: cha lọt vào đồ vật → đẩy ra 0.20m
+s11: máy mốc 0 bị vật chắn → tiến qua  (vl, t=0.0)
+s15: khung trống (không thấy nhân vật nào) t=0.0
+s15: khung trống (không thấy nhân vật nào) t=0.5
+s15: khung trống (không thấy nhân vật nào) t=1.0
+s15: máy mốc 0 cắt đầu → ngóc máy (vl, t=1.1)
+s16: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s16: đèn quá mạnh ở mặt → đã hạ đèn còn 33%
+s16: máy mốc 0 cắt đầu → ngóc máy (vl, t=0.5)
+s16: đèn quá mạnh ở mặt → đã hạ đèn còn 57%
+s18: vl lọt vào đồ vật → đẩy ra 0.18m
+s18: khung trống (không thấy nhân vật nào) t=0.0
+s18: khung trống (không thấy nhân vật nào) t=0.5
+s18: khung trống (không thấy nhân vật nào) t=1.0
+s18: khung trống (không thấy nhân vật nào) t=1.5
+s18: khung trống (không thấy nhân vật nào) t=2.0
+s18: khung trống (không thấy nhân vật nào) t=2.5
+s18: khung trống (không thấy nhân vật nào) t=3.0
+s18: khung trống (không thấy nhân vật nào) t=3.5
+s26: máy mốc 0 cắt đầu → ngóc máy (tp, t=0.0)
+s30: người đang nói (tsd) mất đầu khỏi khung t=5.5
+s30: người đang nói (tsd) mất đầu khỏi khung t=6.0
+s30: người đang nói (tsd) mất đầu khỏi khung t=6.5
+s30: người đang nói (tsd) mất đầu khỏi khung t=7.0
+s35: người đang nói (tp) mất đầu khỏi khung t=0.5
+s35: người đang nói (tp) mất đầu khỏi khung t=1.0
+s35: người đang nói (tp) mất đầu khỏi khung t=1.5
+s35: người đang nói (tp) mất đầu khỏi khung t=2.0
+s35: người đang nói (tp) mất đầu khỏi khung t=2.5
+s35: người đang nói (tp) mất đầu khỏi khung t=3.0
+s35: người đang nói (tp) mất đầu khỏi khung t=3.5
+s35: người đang nói (tp) mất đầu khỏi khung t=4.0
+s35: người đang nói (tp) mất đầu khỏi khung t=4.5
+s35: người đang nói (tp) mất đầu khỏi khung t=5.0
+s35: người đang nói (tp) mất đầu khỏi khung t=5.5
+s35: người đang nói (tp) mất đầu khỏi khung t=6.0
+s35: người đang nói (tp) mất đầu khỏi khung t=6.5
+s35: người đang nói (tp) mất đầu khỏi khung t=7.0
+s35: người đang nói (tp) mất đầu khỏi khung t=7.5
+s39: người đang nói (lh) mất đầu khỏi khung t=1.5
+s39: người đang nói (lh) mất đầu khỏi khung t=2.0
+s39: người đang nói (lh) mất đầu khỏi khung t=2.5
+s39: người đang nói (lh) mất đầu khỏi khung t=3.0
+s39: người đang nói (lh) mất đầu khỏi khung t=3.5
+s43: máy mốc 0 cắt đầu → ngóc máy (lh, t=0.0)
+s44: tay tp che mặt t=0.8 → engine hạ tay (sửa shot cho gọn)
+s44: tay tsd che mặt t=0.9 → engine hạ tay (sửa shot cho gọn)
+s53: khung trống (không thấy nhân vật nào) t=0.0
+s53: khung trống (không thấy nhân vật nào) t=0.5
+s53: khung trống (không thấy nhân vật nào) t=1.0
+s53: khung trống (không thấy nhân vật nào) t=1.5
+s53: khung trống (không thấy nhân vật nào) t=2.0 — đang có thoại
+s53: khung trống (không thấy nhân vật nào) t=2.5
+s53: khung trống (không thấy nhân vật nào) t=3.0
+s53: khung trống (không thấy nhân vật nào) t=3.5
+s54: máy mốc 0 bị vật chắn → tiến qua  (lh, t=2.9)
+s54: tay lh che mặt t=3.1 → engine hạ tay (sửa shot cho gọn)
+s54: tay tp che mặt t=3.1 → engine hạ tay (sửa shot cho gọn)
+s54: tay tsd che mặt t=3.2 → engine hạ tay (sửa shot cho gọn)
+s57: máy mốc 0 bị vật chắn → tiến qua  (vl, t=0.0)

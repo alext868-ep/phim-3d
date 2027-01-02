@@ -200,13 +200,13 @@ Mô tả: `truyen/tom-tat-chuong-71-80.md`.
 
 ## Chương 81–90 (lô mới — Tập 38 →)
 Mô tả: `truyen/tom-tat-chuong-81-90.md`.
-- [ ] dang-le — **Đằng Lệ** (thiếu chủ Đằng gia, Trúc Cơ hậu kỳ): ~25, mắt sao mày kiếm, **áo trắng như tuyết**, cổ tay áo **thêu một cành dây leo đen**; lớp trong **nội giáp vàng** — biến thể `dang-le-tham-hai`: nội giáp mất ánh bong từng mảng, tay phải rũ, tóc xoã rối, mặt xanh mét
-- [ ] dang-giap-at — **Đằng Giáp / Đằng Ất**: hai lão giả mặt đầy nếp nhăn giống nhau, áo xám vàng (1 mẫu, dùng hai lần)
-- [ ] chu-sap-sach — chủ sạp bán sách trận: ~30, mí mắt sụp, áo bào xám
-- [ ] dang-hoa-nguyen — **Đằng Hoá Nguyên** (lão tổ Nguyên Anh Đằng gia): lão giả **áo bào đen**, râu bạc dài, mặt âm trầm uy áp
-- [ ] vuong-lam-27t-truc-co — VL sau 3 năm dưới đất (Trúc Cơ): như `vuong-lam-24t-toc-dai` nhưng **áo bào xanh đen sẫm** mới (tự quyết), tóc dài buộc nửa; biến thể `...-den` toàn thân **phủ cáu đen** lúc trồi lên
-- [ ] lam-phu-quai-nhan — **quái nhân da lam**: hình người cao to cơ bắp, **da lam**, **ký hiệu kỳ dị kín từng tấc da** (vân sáng được), **chín lá bùa vàng nửa tấc** dán trên người, tóc đen rối, mắt khát máu
-- [ ] ao-anh-lao-gia — lão giả ảo ảnh trong hạt châu: **áo trắng**, tuổi cổ lai hy, **tóc hạc da gà, mỏ diều mắt cắt**, chắp tay sau lưng
+- [x] dang-le — (Mac xong 02/01; kèm `dang-le-tham-hai`) — **Đằng Lệ** (thiếu chủ Đằng gia, Trúc Cơ hậu kỳ): ~25, mắt sao mày kiếm, **áo trắng như tuyết**, cổ tay áo **thêu một cành dây leo đen**; lớp trong **nội giáp vàng** — biến thể `dang-le-tham-hai`: nội giáp mất ánh bong từng mảng, tay phải rũ, tóc xoã rối, mặt xanh mét
+- [x] dang-giap-at — (Mac xong 02/01) — **Đằng Giáp / Đằng Ất**: hai lão giả mặt đầy nếp nhăn giống nhau, áo xám vàng (1 mẫu, dùng hai lần)
+- [x] chu-sap-sach — (Mac xong 02/01) — chủ sạp bán sách trận: ~30, mí mắt sụp, áo bào xám
+- [x] dang-hoa-nguyen — (Mac xong 02/01) — **Đằng Hoá Nguyên** (lão tổ Nguyên Anh Đằng gia): lão giả **áo bào đen**, râu bạc dài, mặt âm trầm uy áp
+- [x] vuong-lam-27t-truc-co — (Mac xong 02/01; kèm `vuong-lam-27t-truc-co-den`) — VL sau 3 năm dưới đất (Trúc Cơ): như `vuong-lam-24t-toc-dai` nhưng **áo bào xanh đen sẫm** mới (tự quyết), tóc dài buộc nửa; biến thể `...-den` toàn thân **phủ cáu đen** lúc trồi lên
+- [x] lam-phu-quai-nhan — (Mac xong 02/01; da lam + ký hiệu phủ cả áo (thân dưới áo VRoid không có nên không cởi trần được); chín lá bùa vàng: dán bằng đạo cụ trong shot) — **quái nhân da lam**: hình người cao to cơ bắp, **da lam**, **ký hiệu kỳ dị kín từng tấc da** (vân sáng được), **chín lá bùa vàng nửa tấc** dán trên người, tóc đen rối, mắt khát máu
+- [x] ao-anh-lao-gia — (Mac xong 02/01) — lão giả ảo ảnh trong hạt châu: **áo trắng**, tuổi cổ lai hy, **tóc hạc da gà, mỏ diều mắt cắt**, chắp tay sau lưng
 - Phim-3d lo: cự kiếm Nguyên Anh + lôi cầu tím, thuấn di (tinh thể lam lan khắp người), Man Hoang tùng lâm sương tím đen, **lam tuyến đằng** (dây leo có chỉ lam), **thi mị** (xác thối lộ xương đen + lục đan), chuông nhỏ hoá bán trong suốt úp người, tượng băng lam, huyết/ nhục/ cốt/ hồn cầu, nguyên anh tím + trận nguyền rủa hình thoi, mãng xà + vượn khổng lồ, **phế tích thành chết** (tháp gãy, hai tượng cầm kiếm, thạch châu 2 trượng, cột sáng chữa thương), tiểu mê tung trận, hàn khí cuộn như thuỷ triều, **cỗ quan tài + bàn tay khô tím đen**.
 - Tập 38 cần: **dang-le**, **dang-giap-at**, **chu-sap-sach** (làm trước).
 - Tập 39 cần: **dang-le-tham-hai** (biến thể, đã ghi ở dang-le). Phim-3d lo: thi mị + lục đan tự bạo, nguyên bảo, chuông nhỏ, tượng băng lam.

@@ -100,3 +100,13 @@ s14: máy quay nằm trong khối (6.7,-3.5)…(10.3,1.5) t=1.5
 s14: đèn quá mạnh ở mặt → đã hạ đèn còn 56%
 s14: máy quay nằm trong khối (6.7,-3.5)…(10.3,1.5) t=2.0
 s14: máy quay nằm trong khối (6.7,-3.5)…(10.3,1.5) t=2.5
+s26: máy mốc 0 bị vật chắn → tiến qua  (ls, t=0.0)
+s32: tay ls che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s41: tay ls che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s43: tay ls che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s43: người đang nói (ls) mất đầu khỏi khung t=4.0
+s43: người đang nói (ls) mất đầu khỏi khung t=4.5
+s43: người đang nói (ls) mất đầu khỏi khung t=5.0
+s43: người đang nói (ls) mất đầu khỏi khung t=5.5
+s43: người đang nói (ls) mất đầu khỏi khung t=6.0
+s45: người đang nói (th2) mất đầu khỏi khung t=5.0
