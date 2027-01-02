@@ -186,7 +186,7 @@ export const HD = {
     const pos = V3(p0).lerp(V3(p1), x); const dir = V3(p1).sub(V3(p0)); const p = coBan(a);
     p.pos = pos; p.heading = Math.atan2(dir.x, dir.z) + deg(a.lech ?? 60);
     p.footL = V(0.13, F, 0.12); p.footR = V(-0.12, F, -0.14); p.drop = 0.06; p.handL = V(0.15, 0.84, -0.12); p.elbowL = V(0.3, -0.35, -1); p.handR = V(-0.07, 1.0, 0.27); p.fingR = 'sword'; p.elbowR = V(-0.5, -0.8, 0);
-    p.wind = V(-dir.x, 0.2, -dir.z).normalize().multiplyScalar(2.2); if (dir.lengthSq() < 1e-6) p.wind = V(0, 0.1, 0);
+    const vn = Math.hypot(dir.x, dir.z), toc = vn / Math.max(0.05, t1 - t0), suc = 2.2 * clamp(toc / 2.5); /* gió theo tốc độ NGANG: đứng yên / chỉ bay lên thì tóc rủ, không dựng ngược */ p.wind = vn > 1e-3 ? V(-dir.x / vn * suc, 0.2 * suc, -dir.z / vn * suc) : V(0, 0, 0);
     for (const [key, v] of Object.entries(a.p || {})) p[key] = (Array.isArray(v) && /^(hand|foot|elbow|knee)/.test(key)) ? V(...v) : v; // a.p: đè tay/đầu khi đang bay
     return p;
   },

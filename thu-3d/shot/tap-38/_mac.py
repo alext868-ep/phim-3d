@@ -121,3 +121,10 @@ def mac(S):
     hu('s72', dict(loai='day-lam', diem=NAM), giu=('hao-quang',)); hd('s72', 'dl', bay([[0, -7.5, 0.3, 0.1], [5.5, -1.4, 0.3, 0.1]])); may('s72', (0, [0.3, 1.3, 4.3], [-3.2, 1.25, 0], 54), (6, [0.9, 1.25, 4.0], [-1.6, 1.2, 0], 50))
     hu('s73', dict(loai='day-lam', diem=NAM, sang=1.2)); hd('s73', 'dl', bay([[0, -1.4, 0.3, 0.1], [1.4, 1.2, 0.3, 0.2], [3.6, 1.4, 0.3, 0.2]])); s['s73']['hk'] = dict(loc='brightness(1.2)', fade_ra=0.4); may('s73', (0, [4.2, 0.85, 2.9], [0.6, 1.0, 0], 50), (3.6, [3.9, 0.8, 2.6], [1.6, 0.85, 0.1], 48))
     import luot_may; luot_may.luot(S)
+    # v3 (soát nháp 02/01/2027): s45 hết bị lưỡi kiếm che, xen Đằng Lệ; s56 uống linh dịch quay từ tay trái
+    def W(v, n, fov=42): return dict(vi=v, nhin=n, fov=fov)
+    def C(n, goc, xa=1.15, fov=34, cao=0.03, lech=-0.1): return dict(vi=dict(nv=n, bo='dau', goc=goc, xa=xa, cao=cao), nhin=dict(nv=n, bo='dau', lech=[0, lech, 0]), fov=fov)
+    def cat(m, *L): s[m]['may'] = [dict(d, t=t) for t, d in L]; s[m]['cuu_khung'] = False; s[m]['phu_thoai'] = False
+    cat('s45', (0, dict(W([0, 1.35, 3.5], [0, 1.15, -0.3], 44), den=W([0, 1.35, 3.1], [0, 1.15, -0.3], 44))), (3.6, C('tt', 28, 1.5, 36, 0, -0.16)), (6.6, C('dl', -26, 1.5, 36, 0, -0.16)), (9.0, W([0.4, 1.5, 3.2], [-0.1, 1.1, -0.6], 46)))
+    cat('s56', (0, C('vl', 28, 1.4, 34, 0, -0.12)), (2.4, C('vl', -24, 1.5, 35, 0, -0.16)), (5.6, C('vl', 24, 1.1, 32, 0, -0.08)))
+    s['s45']['nv']['dl']['mau'] = [0.72, 0.72, 0.78]
