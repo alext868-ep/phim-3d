@@ -80,6 +80,7 @@ def main(tap, ra=None):
         # --- thoại ---
         for l in G[ma]['thoai']:
             x = doc(os.path.join(HERE, l['file'])); x = x[int(max(0, l.get('cat', 0) - 0.04) * SR):]
+            if not len(x): print('LỖI THIẾU GIỌNG', ma, l['file'], '—', l['text'][:40]); continue  # tệp chưa đẩy lên git: báo to, không vỡ cả tập
             sl = next((q for q in S.get('thoai', []) if q.get('text') == l['text']), {}); cam = l.get('cam') or sl.get('cam') or 'thuong'
             g, r_, p_, v_, kf, mau = GVm.lay(l['vai'], V1_VAI)
             if '-v2-' not in l['file']:  # giọng cũ (chế độ "tron"): đổi âm sắc + đoán cảm xúc ngay lúc trộn — không đổi độ dài, không phải render lại hình

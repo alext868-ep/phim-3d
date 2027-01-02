@@ -45,5 +45,5 @@ export function raiDat(k, o = {}, tranh = []) {
 // cảnh nào tự rải: ngoài trời, không phải tuyết/ nước/ trong nhà/ mây
 export function nenRai(boicanh = '', gio = '') {
   if (/trong-|dai-dien|hang|lo-ren|phong|kho-|tuyet|bien-may|tren-may|dem-trang|mong|rung|day-vuc|dinh-nui/.test(boicanh)) return false;
-  return /hnp-khu|chinh-vien|vuon-thuoc|nha-vuong|duong-lang|quang-truong|dau-lang|bai-khao-hach|cho-|san-|lang|duong-nui|dong-mon/.test(boicanh);
+  return /hnp-khu|chinh-vien|vuon-thuoc|nha-vuong|duong-lang|quang-truong|dau-lang|bai-khao-hach|cho-|san-|lang|duong-nui|dong-mon|thong-thien/.test(boicanh);
 }

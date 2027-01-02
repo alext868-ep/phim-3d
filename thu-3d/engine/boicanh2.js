@@ -845,8 +845,12 @@ export function troi7(k, o) { // mây bảy sắc phủ trời (dùng được �
   return m;
 }
 BOICANH['thong-thien'] = (k, o) => {
-  const s = k.scene; const dat = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#7a8060'; g.fillRect(0, 0, w, h); const r = rnd(83); for (let i = 0; i < 1500; i++) { g.fillStyle = `rgba(${[[96, 104, 74], [120, 122, 90], [84, 88, 64]][i % 3].join(',')},${0.25 + r() * 0.4})`; g.fillRect(r() * w, r() * h, 2 + r() * 12, 2 + r() * 8); } });
-  dat.wrapS = dat.wrapT = THREE.RepeatWrapping; dat.repeat.set(40, 40); mesh(new THREE.PlaneGeometry(600, 600), toon(0xffffff, dat), s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
+  const s = k.scene; const dat = canvasTex(1024, 1024, (g, w, h) => { // thảo nguyên: loang đất/ cỏ mềm nhiều cỡ + lá cỏ li ti (bản cũ là ô chữ nhật to → lốm đốm vuông)
+    g.fillStyle = '#6f7a50'; g.fillRect(0, 0, w, h); const r = rnd(83);
+    const quanh = (x, y, R, f) => { for (const a of [-w, 0, w]) for (const b of [-h, 0, h]) if (x + a > -R && x + a < w + R && y + b > -R && y + b < h + R) f(x + a, y + b); };
+    for (let i = 0; i < 420; i++) { const x = r() * w, y = r() * h, R = 24 + Math.pow(r(), 2) * 150, c = [[86, 102, 58], [122, 126, 84], [134, 122, 86], [70, 86, 50], [104, 116, 68]][i % 5], a = 0.16 + r() * 0.16; quanh(x, y, R, (u, v) => { const q = g.createRadialGradient(u, v, 0, u, v, R); q.addColorStop(0, `rgba(${c.join(',')},${a})`); q.addColorStop(1, `rgba(${c.join(',')},0)`); g.fillStyle = q; g.fillRect(u - R, v - R, R * 2, R * 2); }); }
+    g.lineWidth = 1.3; for (let i = 0; i < 16000; i++) { const x = r() * w, y = r() * h, a = r() * 6.283, l = 3 + r() * 7, s0 = r(); g.strokeStyle = s0 < 0.45 ? `rgba(52,66,36,${0.16 + r() * 0.2})` : `rgba(${150 + r() * 30 | 0},${158 + r() * 24 | 0},${100 + r() * 24 | 0},${0.14 + r() * 0.2})`; g.beginPath(); g.moveTo(x, y); g.lineTo(x + Math.cos(a) * l, y + Math.sin(a) * l); g.stroke(); } });
+  dat.wrapS = dat.wrapT = THREE.RepeatWrapping; dat.repeat.set(75, 75); dat.anisotropy = 16; mesh(new THREE.PlaneGeometry(600, 600), toon(0xffffff, dat), s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
   const TV = V(0, 0, -20), H = 70; const da = daMat('#8a8478', 0.3, 4), vang = toon(0xd8c890);
   const thap = new THREE.Group(); thap.position.copy(TV); s.add(thap);
   for (let i = 0; i < 9; i++) { const r = 4.4 - i * 0.38, h = H / 9; const m = new THREE.Mesh(new THREE.CylinderGeometry(r - 0.2, r, h, 8), da); m.position.y = h * (i + 0.5); thap.add(m); const mai = new THREE.Mesh(new THREE.CylinderGeometry(r + 0.7, r + 0.9, 0.5, 8), vang); mai.position.y = h * (i + 1); thap.add(mai); }
