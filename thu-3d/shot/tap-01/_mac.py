@@ -22,3 +22,5 @@ def mac(S):
     # buổi sáng nắng: cùng cách chỉnh màu dịu với tập 14–17 (mặt không cháy, bóng không đen kịt)
     for x in S:
         if x.get('gio') == 'sang' and x.get('boicanh') in ('nha-vuong', 'duong-lang') and not x.get('dienanh'): x['dienanh'] = dict(tm='agx', tp=1.17, bh=1.35, fill=1.25, mat_max=0.72, den=0.018, bloom=dict(manh=0.25))
+    # --- v3 (soát nháp 02/01) ---
+    s['s12']['may'] = [dict(t=0, vi=[-3.1, 1.45, 1.3], nhin=[-0.1, 0.85, -1.0], fov=46)]  # đầu Vương Lâm nằm ngoài khung

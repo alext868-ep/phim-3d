@@ -25,3 +25,11 @@ def mac(S):
     # s56: leo lên không trung cạnh cây (chân núi còn xa) -> đi bộ theo lối đá phẳng dẫn vào núi
     for k, (a, b, t0) in dict(vl=([12.4, -11.4], [14.6, -19.0], 0), t1=([13.0, -11.0], [13.8, -17.0], 0.5), t2=([14.8, -11.0], [15.2, -16.4], 0.9), t3=([13.8, -10.0], [14.3, -14.6], 1.3)).items():
         d = s['s56']['nv'][k]; d['hd'] = ([] if t0 == 0 else [dict(hd='dung', vi=a, huong=180, tay='buong')]) + [dict(hd='di', tu=a, den=b, t0=t0, t1=5.2)]
+    # --- v3 (soát nháp 02/01) ---
+    def C(n, goc, xa=1.15, fov=34, cao=0.03, lech=-0.1): return dict(vi=dict(nv=n, bo='dau', goc=goc, xa=xa, cao=cao), nhin=dict(nv=n, bo='dau', lech=[0, lech, 0]), fov=fov)
+    def cat(m, *L): s[m]['may'] = [dict(d, t=t) for t, d in L]; s[m]['cuu_khung'] = False; s[m]['phu_thoai'] = False
+    M7 = dict(s['s07b']['may'][0]); cat('s07b', (0, dict(C('ct', 48, 1.5, 36), lac=0.3)), (3.6, M7), (6.9, dict(C('vl', -38, 1.15, 36, 0.3), lac=0.3)))  # tay nải che mặt
+    s['s28']['nv']['vl']['theo_nv']['lech'] = [0.66, 0.5, 0.0]; s['s28']['nv']['vh']['theo_nv']['lech'] = [-0.66, 0.5, 0.0]
+    s['s28']['may'][0]['vi'].update(goc=0, xa=3.5)
+    cat('s40', (0, s['s40']['may'][0]), (1.75, C('ts', -30)), (3.5, C('tam', 38, 1.3)))  # tay áo + tóc che mặt người nói
+    cat('s44', (0, s['s44']['may'][0]), (3.3, C('vh', 32, 1.2)), (6.3, dict(vi=[-2.3, 1.2, 0.9], nhin=[-0.15, 1.1, -0.75], fov=40)))  # lưng áo che kín khung
