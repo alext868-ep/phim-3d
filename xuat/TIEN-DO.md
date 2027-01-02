@@ -341,3 +341,8 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - 02/01/2027 (phim-my-thuat): engine thêm 16 biểu cảm trộn (dau-don, cuoi-khay, kinh-hai, quyet-tam…), chia xoắn cổ tay sang cẳng tay, kiểm tra bớt báo nhầm (đèn mặt/ khung trống/ mất đầu). **Mac render nháp lại**: tập có cận mặt xoay cổ tay (cầm chén, chỉ tay) — dung_tap.mjs tự nhận engine đổi; biểu cảm mới chỉ hiện khi kịch bản dùng tên mới.
 - 02/01/2027 (phim-my-thuat): engine ngựa mới — lông nhiều màu, yên cương, người cưỡi ngồi đúng yên (trước lún vào mình ngựa, chân chạm đất), máy cận người cưỡi tránh đầu ngựa. **Mac render nháp lại: Tập 33** (mọi shot cưỡi ngựa/ xe ngựa s07–s16, s35…); các tập khác có `xe-ngua` tự đổi màu ngựa kéo xe khi render lại.
 - 02/01/2027 (phim-my-thuat): backlog N12 + N13 — trại quan-dao có lều vải + xe tiêu gỗ thật; đêm: núi bóng sẫm viền trăng, cây/ xe/ lều có viền trăng lạnh; ngựa đi theo tốc độ (hết trượt chân). **Mac render nháp lại: Tập 34** (cả tập đêm + trại) và **Tập 33** (ngựa); mọi tập cảnh `dem` ngoài trời sẽ đổi núi/ viền cây khi render lại.
+- Tập 46: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-46.md, chương 93 – đầu 94 "Ngô Vũ")
+- Tập 47: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-47.md, cuối chương 94 – 95 "Thi Âm Tông")
+- Tập 45: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-45.md, chương 92 "Kình")
+- Tập 44: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-44.md, chương 91 "Cực âm linh lực") · bắt đầu lô chương 91–100 (tóm tắt: truyen/tom-tat-chuong-91-100.md)
+- Tập 54: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-54.md, chương 107–108 "Hạt gạo xanh") · bối cảnh mới B83; hiệu ứng hạt gạo xanh + sóng băng tròn
