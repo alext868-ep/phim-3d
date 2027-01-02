@@ -232,6 +232,7 @@ Mô tả: `truyen/tom-tat-chuong-91-100.md`.
 - Tập 44 cần: **thi-khoi-a-moc** (làm trước). Phim-3d lo: tấm da thú hoàng quang, lồng giam mười trượng, B69 hố tổ ong, thuỷ triều hàn khí mười dặm, băng thạch, tranh cổ ba cảnh cực/đạo/thuỷ.
 - Tập 45 (không cần nhân vật mới). Phim-3d lo: nắm đấm linh lực lam khổng lồ, tay hoá tinh thể lam, đầm xương thú, tám tháp thạch châu + cột sáng ngang trời, **B70 tượng trăm trượng** trồi lên, vòng sáng đỏ trên đầu rồng, sương đen ngưng thành quan tài.
 - Tập 46 cần: **ngo-vu** (đã ghi ở trên). Phim-3d lo: chín màu khí, xoáy đen trên vách tượng, không gian trong tượng (tinh thể trắng, thạch nhân đen, dải tím, màn sáng), điểm sáng tụ thành tiểu nhân, tượng nứt vỡ, **trận năm góc bảy sắc**, **ống truyền tống sao**.
+- Tập 47 cần: **vuong-lam-27t-ao-den**, **de-tu-thi-am** (×10 biến thể áo), **moc-nhung**, **da-tu-tai** (Mac đã làm — xác nhận tên tệp). Phim-3d lo: B71–B74, quan tài lơ lửng, 49 vòng sáng bừng theo số, lam viêm ma hoả, khói xanh tụ thành bóng người.
 
 ## Ghi chú từ phim-3d (01/01/2027)
 - [x] (Mac đã xuất lại, giấy phép mới: thương mại doanh nghiệp + cho sửa/phân phối lại + ai cũng dùng được) vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.
