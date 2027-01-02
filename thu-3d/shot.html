@@ -17,6 +17,7 @@
 import { THREE, V, V3, clamp, seg, lin, lerp, deg, hash, taoKhung, makePoints, HauKy } from './engine/core.js';
 import { NhanVat, datTuThe, daDungTam, ngoiVai } from './engine/nhanvat.js';
 import { napDongTac } from './engine/dongtac.js';
+import { lamDep } from './engine/lamdep.js';
 import { capNhatDeo } from './engine/deo.js';
 import { taoQuai } from './engine/quaivat.js';
 import { tuThe, giaTri } from './engine/hanhdong.js';
@@ -55,6 +56,7 @@ const k = taoKhung(W, H); k.fps = FPS; k.gio = S.gio || 'chieu'; k.capNhat = [];
 k.FX = makePoints(k.scene, k.camera, H, 12000, true); k.DUST = makePoints(k.scene, k.camera, H, 9000, false);
 const AS = anhSang(k, k.gio);
 const diem = (BOICANH[S.boicanh] || BOICANH['nha-vuong'])(k, S.bc || {});
+const _nLamDep = lamDep(k, S.bc || {}); // V3: bụi/ tán lá khối trơn → cụm lá tự nhiên (engine/lamdep.js)
 if (S.bc?.tuyet) { const W = new THREE.Color(0xeef2f8); k.scene.traverse(m => { if (!m.isMesh || !m.material || m.material.isShaderMaterial || m.userData.outline) return; for (const x of [].concat(m.material)) if (x.color && x.side !== THREE.BackSide && !x.userData?.tuyet) { x.color.lerp(W, S.bc.tuyet === true ? 0.55 : S.bc.tuyet); if (x.map && Math.abs(m.rotation.x + Math.PI / 2) < 0.2 && (m.geometry?.parameters?.width ?? 0) > 8) { x.map = null; x.color.set(0xe4e9f0); x.needsUpdate = true; } x.userData = { ...(x.userData || {}), tuyet: 1 }; } }); } // mùa đông: phủ tuyết bối cảnh
 
 // hiệu ứng / vật dựng thêm

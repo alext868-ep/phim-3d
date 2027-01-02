@@ -270,3 +270,6 @@ Luật + công thức đầy đủ: `.claude/skills/phim-3d/canh-danh.md`. Trậ
 - **Xung nhịp tim**: `hao-quang` `"xung": bpm`.
 - `bi-day` nhận `san` (m): bay lùi rồi đáp xuống sàn cao (đài đấu), không rơi xuống đất.
 - Âm: sfx `whoosh` `kiem-rung` `tu-luc` `hut` `song-xung` `da-vo` `tho-doc` `va-nhe|nang|kiem|no`; `am.lang: [[tu, den]]` khoảng lặng (nhạc + nền 8%); nhạc `tran-dao|tran-don|tran-dai|tran-du`.
+### V3 bối cảnh: thông + bụi tự nhiên (phim-my-thuat 02/01/2027) — ảnh `xuat/anh-thu/V3-thong-bui-T36.jpg`
+- `tangTung` (boicanh.js, mọi cây tùng/ thông `tungDep`): 40 cạnh × 5 tầng, mép tầng xẻ 9–12 chùm kim rủ nhọn, gân kim dọc (khe sẫm, gờ sáng), lốm đốm — cận mặt không còn là tấm nhựa phẳng.
+- `engine/lamdep.js` — bước chung sau khi dựng mọi bối cảnh: mesh tĩnh khối cầu/ đa diện màu lá (bụi, tán tròn) → cụm lá liền 3–5 bướu, dưới sẫm trên sáng, lốm đốm chùm lá, giữ cỡ/ chỗ/ màu gốc. Tắt: `"bc": {"lam_dep": false}`; giữ riêng một vật: `mesh.userData.lamDep = false` hoặc nhóm cha `userData.khongLamDep = true`.

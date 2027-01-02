@@ -222,10 +222,12 @@ export function manSuong(k, s, mau, y) { // màn sương tròn bán kính 140 m,
   const sm = mesh(new THREE.CylinderGeometry(140, 140, 64, 48, 1, true), new THREE.MeshBasicMaterial({ map: tx, transparent: true, side: THREE.BackSide, fog: false, depthWrite: false }), s, [0, y, 0], { cast: false }); sm.renderOrder = -1;
 }
 // cây tùng (phim-my-thuat): 5–6 tầng tán rủ, mép răng cưa lởm chởm, tầng dưới rộng sẫm → ngọn nhọn sáng; thân lộ dưới tán
-function tangTung(r, h, seed, c0, c1) {
-  const n = 14; const g = new THREE.ConeGeometry(r, h, n, 2, true); const P = g.attributes.position; const col = []; const A = new THREE.Color(c0), B = new THREE.Color(c1);
-  for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i), z = P.getZ(i); const day = y < -h * 0.45; const a = Math.atan2(z, x); const k = day ? 1 + 0.22 * Math.sin(a * 7 + seed) + 0.12 * (hash(i, seed) - 0.5) : 1;
-    P.setXYZ(i, x * k, y - (day ? 0.12 * h * (0.5 + 0.5 * Math.sin(a * 7 + seed * 2)) : 0), z * k); const u = (y / h + 0.5); const c = A.clone().lerp(B, u * 0.9); col.push(c.r, c.g, c.b); }
+function tangTung(r, h, seed, c0, c1) { // V3 (phim-my-thuat): 40 cạnh × 5 tầng; mép xẻ 9–12 chùm kim rủ nhọn, gân kim dọc tầng (khe sẫm, gờ sáng), lốm đốm — cận không còn là tấm nhựa
+  const n = 40; const g = new THREE.ConeGeometry(r, h, n, 5, true); const P = g.attributes.position; const col = []; const A = new THREE.Color(c0), B = new THREE.Color(c1); const L = 9 + (seed % 4);
+  for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i), z = P.getZ(i); const a = Math.atan2(z, x), u = y / h + 0.5; const f = ((a / 6.2832 * L + seed * 0.37) % 1 + 1) % 1, nhon = Math.pow(1 - Math.abs(f - 0.5) * 2, 2.2);
+    const mep = Math.max(0, 1 - u / 0.38), gan = Math.sin(a * 31 + u * 9 + seed); let k = (1 + 0.26 * nhon * mep) * (1 + 0.045 * gan * (1 - u * 0.6));
+    P.setXYZ(i, x * k, y - 0.16 * h * nhon * mep - 0.05 * h * mep, z * k);
+    const c = A.clone().lerp(B, Math.pow(u, 0.9) * 0.85 + 0.15 * nhon * mep); c.multiplyScalar((0.84 + 0.14 * gan) * (0.86 + 0.28 * hash(Math.round(a * 11) * 37 + Math.round(u * 9), seed))); col.push(c.r, c.g, c.b); }
   g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); g.computeVertexNormals(); return g;
 }
 const _laTung = toon(0xffffff, null, { vertexColors: true, side: THREE.DoubleSide });
