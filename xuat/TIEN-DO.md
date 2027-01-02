@@ -1,3 +1,5 @@
+🛑 **02/01/2027 — LỖI NẶNG: nhân vật/ cảnh XOAY VÒNG TÍT (chủ dự án thấy ở mau-dung, T46).** Mac TẠM DỪNG dựng nháp/ nét mới cho tới khi có dòng 'ĐÃ SỬA (xoay vòng)' ở tệp này (phim-dung-phim/ phim-dien-xuat/ phim-my-thuat đang sửa).
+
 ⚠️ **02/01/2027 — Chủ dự án xem tập 52 nháp: TIẾNG MÉO, NHIỀU TẠP ÂM, XOÁ PHÔNG QUÁ ĐÀ.** phim-am-thanh + phim-my-thuat đang sửa tầng chung. Mac: tập đang dựng dở cứ xong; TẬP KẾ TIẾP chỉ dựng nháp SAU khi thấy dòng 'ĐÃ SỬA (âm méo/ xoá phông)' ở tệp này.
 
 ## DỰNG v2 — LƯỢT 13 (phim-dung-phim 03/01/2027) — K16 thẻ ghi công dựng trong luồng ghép · RENDER LẠI: chỉ GHÉP lại T53, T54, T55
