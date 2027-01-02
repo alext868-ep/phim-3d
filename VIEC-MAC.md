@@ -40,15 +40,17 @@ Luật: `.claude/skills/phim-3d/am-thanh.md`. Chẩn đoán: `xuat/CHAN-DOAN-AM-
 2. **Đạt** (chủ dự án hoặc Mac chấm mặt 12 ≥ 4) → mọi tập trong đợt RENDER LẠI TOÀN BỘ đều bật `am_v2`. Máy chủ (phim-am-thanh) bật cờ và tạo giọng v2 cho từng tập. Mac pull rồi render như thường. Chỉ cần trộn lại âm cho tập đã có hình: `python3 am_tap.py tap-NN`, rồi ghép lại (`dung_tap.mjs` tự bỏ qua shot không đổi).
 3. (Tuỳ chọn) Thư viện tiếng động CC0 thật: `python3 am/tai_am.py` tải vào `thu-3d/am/kho/` (đã .gitignore). Có tệp `kho/<tên>.wav` thì bộ trộn dùng thay tiếng tổng hợp. Chỉ nhận CC0/CC-BY, ghi công vào GIAY-PHEP.md.
 
-## 🎙️ Giọng mới (phim-am-thanh 02/01/2027): thử trên Mac, không gấp, KHÔNG commit mô hình
-edge-tts chỉ có 2 giọng Việt. Đã kiểm giấy phép code + trọng số (loại hết bản NC: F5-TTS Việt, viXTTS, VIVOS, MMS, VieNeu v1/v2, Viterbox…). Còn lại:
-- **Chính: VieNeu-TTS v3 Turbo**. https://github.com/pnnbao97/VieNeu-TTS · https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo. Code và trọng số Apache-2.0. Thẻ HF ghi giọng có sẵn "may be used in commercial and monetized content". 0,1B, chạy CPU/ONNX (Mac: fp32, không bật int8). Khoảng 20 giọng Bắc/Trung/Nam có sẵn, nhân bản từ mẫu 3–8 s, thẻ [cười] [thở dài].
-- **Dự phòng: VoxCPM2** (OpenBMB, Apache-2.0, 2B, khoảng 8 GB, `--device mps`). Tạo giọng bằng mô tả ("ông già giọng khàn, giận dữ"), nhưng chưa có đánh giá tiếng Việt.
-- Chuyển âm sắc: OpenVoice V2 (MIT).
-Việc:
-1. Tạo venv ngoài repo: `python3 -m venv ~/tts-venv && ~/tts-venv/bin/pip install vieneu`. Chụp lại thẻ HF (bằng chứng giấy phép) lưu `~/tts-venv/GIAY-PHEP-vieneu.png`.
-2. `~/tts-venv/bin/python thu-3d/am/thu_vieneu.py`: in danh sách giọng có sẵn, rồi đọc 6 câu mẫu (Vương Lâm, cha, mẹ, trưởng lão, dẫn truyện, câu hét) bằng từng giọng → `~/tts-thu/*.wav` + một tệp ghép `~/tts-thu/thu-giong-vieneu.mp3`. Gửi tệp ghép lên Releases `thu-giong-vieneu.mp3` để chủ dự án nghe.
-3. Ghi vào `xuat/TIEN-DO.md`: tốc độ (giây/câu), chất lượng tiếng Việt, giọng nào hợp vai nào. phim-am-thanh sẽ thêm cột VieNeu vào `kich-ban/GIONG-VAI.md` và nhánh `giong.py --tts vieneu` (Mac tạo giọng, máy chủ không chạy mô hình).
+## 🎙️ Giọng mới (phim-am-thanh 02/01/2027): CHỦ DỰ ÁN ĐÃ ĐỒNG Ý, cài trên Mac (ngoài repo, không commit mô hình)
+Bộ đọc: **VieNeu-TTS v3 Turbo** (Apache-2.0, 25 giọng có sẵn, thẻ mô hình cho phép nội dung kiếm tiền) cho các vai chính, và **Piper vi_VN-vais1000** (dữ liệu CC BY 4.0, giọng nữ) cho vai `nu`. Bảng vai: `kich-ban/GIONG-VAI.md`. Giấy phép: `thu-3d/GIAY-PHEP.md` mục "Giọng đọc mới".
+1. Cài một lần:
+   ```bash
+   python3 -m venv ~/vieneu-venv && ~/vieneu-venv/bin/pip install vieneu          # chạy CPU/ONNX, không cần torch; lần đầu tự tải mô hình (~300 MB)
+   python3 -m venv ~/tts-venv && ~/tts-venv/bin/pip install piper-tts
+   mkdir -p ~/tts-giong/piper && cd ~/tts-giong/piper && for f in vi_VN-vais1000-medium.onnx vi_VN-vais1000-medium.onnx.json; do curl -LO https://huggingface.co/rhasspy/piper-voices/resolve/main/vi/vi_VN/vais1000/medium/$f; done
+   ```
+   (`thu-3d/am/tts_ngoai.py` tự tìm `~/vieneu-venv`, `~/tts-venv`, `~/tts-giong/piper`. Máy chưa cài thì tự lùi về edge-tts.)
+2. **Tạo giọng cả tập là việc của Mac** (máy chủ: khoảng 20 giây/câu khi ưu tiên thấp, quá nặng cho cả tập). Với tập trong đợt RENDER LẠI TOÀN BỘ: đặt `"am_v2": true` trong `shot/tap-NN/tap.json` → `cd thu-3d && python3 giong.py tap-NN` (tạo theo lô, mỗi bộ đọc nạp một lần) → commit `giong/tap-NN/` + `shot/tap-NN/giong.json` → render như thường. Xoá mp3 cũ không còn trong giong.json.
+3. Đoạn mẫu `mau-am` đã có giọng VieNeu (máy chủ tạo). Mac chỉ cần `node dung_tap.mjs mau-am --w 854 --h 480` (giong.json đổi → render lại 7 shot có thoại) → upload `mau-am-nhap.mp4` (--clobber).
 
 ## 🐢➡️🐇 RENDER 2 BƯỚC: NHÁP THẤP → DUYỆT → BẢN NÉT (chủ dự án yêu cầu 01/01/2027)
 1. Lần đầu mỗi tập/ mỗi lần sửa: render NHÁP 480p (`--w 854 --h 480`, hoặc 640x360 nếu cần nhanh hơn) → `xuat/tap-NN-nhap.mp4`, KHÔNG phóng lên 1080 khi ghép bản nháp. Review + tự sửa trên bản nháp (theo mục TỰ REVIEW).

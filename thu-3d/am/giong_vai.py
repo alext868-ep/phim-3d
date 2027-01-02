@@ -56,13 +56,13 @@ MAU = {
 
 
 # GIỌNG MỚI (02/01/2027, chủ dự án cho dùng mọi bộ đọc miễn phí có giấy phép thương mại): vai → (bộ đọc:giọng, Δcao độ Hz, formant)
-# VieNeu-TTS v3 Turbo (Apache-2.0, 23 giọng có sẵn, thẻ mô hình cho phép nội dung kiếm tiền) · Piper vi_VN-vais1000-medium (dữ liệu CC BY 4.0)
+# VieNeu-TTS v3 Turbo (Apache-2.0, SDK vieneu 3.9.2: 25 giọng có sẵn — `Vieneu().list_preset_voices()`, thẻ mô hình cho phép nội dung kiếm tiền) · Piper vi_VN-vais1000-medium (dữ liệu CC BY 4.0)
 # Máy không có bộ đọc (venv chưa cài) thì tự lùi về edge-tts ở bảng GV. Giữ nguyên tốc độ/ màu EQ/ cảm xúc của GV.
 NGOAI = {
-    'dan': ('vieneu:Anh Khôi', 0, 1.0),        # dẫn truyện: giọng kể chuyện Bắc
+    'dan': ('vieneu:Thiện Minh', 0, 1.0),      # dẫn truyện: giọng kể chuyện Bắc
     'vl': ('vieneu:Xuân Vĩnh', +6, 1.04),     # Vương Lâm thiếu niên
-    'vl4': ('vieneu:Minh Quân', 0, 1.0),       # Vương Lâm trưởng thành
-    'cha': ('vieneu:Mạnh Dũng', -6, 0.95),
+    'vl4': ('vieneu:Hải Đăng', 0, 1.0),       # Vương Lâm trưởng thành
+    'cha': ('vieneu:Quốc Tuấn', -6, 0.95),
     'me': ('vieneu:Ngọc Huyền', 0, 1.0),
     'ct': ('vieneu:Quang Sơn', 0, 1.0),        # chú Tư: giọng Trung sang sảng
     'bc': ('vieneu:Thanh Bình', -4, 0.95),
@@ -70,7 +70,7 @@ NGOAI = {
     'vh': ('vieneu:Minh Triết', +10, 1.06),
     'tsh': ('vieneu:Minh Đức', -2, 0.98),      # lạnh, giọng đọc tin
     'tam': ('vieneu:Minh Đức', -10, 0.94),
-    'gia': ('vieneu:Phạm Tuyên', -12, 0.9),    # trưởng lão Hằng Nhạc
+    'gia': ('vieneu:Thiền Tâm Đức', -8, 0.92),  # trưởng lão Hằng Nhạc (giọng kể chuyện, trầm)
     'ton': ('vieneu:Thái Sơn', -10, 0.9),      # Tôn trưởng lão
     'tc': ('vieneu:Đức Trí', -6, 0.94),        # trưởng lão Huyền Đạo Tông
     'tdn': ('vieneu:Đức Trí', -16, 0.88),
@@ -78,7 +78,7 @@ NGOAI = {
     'luu': ('vieneu:Quang Sơn', +6, 1.02), 'tl': ('vieneu:Xuân Vĩnh', +10, 1.06),
     'nu': ('piper:vi_VN-vais1000-medium', 0, 1.0), 'tp': ('vieneu:Đoan Trang', 0, 1.0), 'lpn': ('vieneu:Mai Anh', -10, 0.95),
     'nkd': ('vieneu:Quỳnh Anh', 0, 1.0), 'dl1': ('vieneu:Thùy Dung', 0, 1.0), 'tsd': ('vieneu:Ngọc Linh', +30, 1.1),
-    'alg': ('vieneu:Thanh Bình', -20, 0.86),
+    'alg': ('vieneu:Phạm Tuyên', -20, 0.86),
 }
 
 

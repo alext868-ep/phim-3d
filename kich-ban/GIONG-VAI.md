@@ -3,14 +3,14 @@
 Nguồn máy đọc: `thu-3d/am/giong_vai.py` (bảng `NGOAI` = giọng mới, `GV` = edge-tts dự phòng + tốc độ/ màu EQ). Giấy phép: `thu-3d/GIAY-PHEP.md` mục "Giọng đọc mới".
 Bật cho một tập: `"am_v2": true` trong `shot/tap-NN/tap.json` → `python giong.py tap-NN` (máy có venv bộ đọc — xem VIEC-MAC "Giọng mới"). Máy chưa cài bộ đọc thì tự lùi về edge-tts cột dự phòng.
 
-**Chọn giọng:** mỗi vai chính một giọng THẬT khác người (VieNeu có 23 giọng có sẵn: 12 nam, 11 nữ, Bắc/Trung/Nam). Vai phụ dùng chung giọng thì tách bằng cao độ + formant + màu EQ. Dẫn truyện dùng giọng kể chuyện, khô, đứng giữa.
+**Chọn giọng:** mỗi vai chính một giọng THẬT khác người (VieNeu SDK 3.9.2 có 25 giọng có sẵn: 14 nam, 11 nữ, Bắc/Trung/Nam — `Vieneu().list_preset_voices()`). Vai phụ dùng chung giọng thì tách bằng cao độ + formant + màu EQ. Dẫn truyện dùng giọng kể chuyện, khô, đứng giữa.
 
 | Vai | Nhân vật — chất giọng | Giọng mới | Δ cao độ | Formant | Màu EQ | Dự phòng edge-tts |
 |---|---|---|---|---|---|---|
-| `dan` | Dẫn truyện: trầm ấm, chậm, kể chuyện cổ — đứng ngoài, không cảm xúc gắt | `vieneu:Anh Khôi` | +0 Hz | 1.00 | am | NamMinh +2% -10 Hz, formant 0.93 |
+| `dan` | Dẫn truyện: trầm ấm, chậm, kể chuyện cổ — đứng ngoài, không cảm xúc gắt | `vieneu:Thiện Minh` | +0 Hz | 1.00 | am | NamMinh +2% -10 Hz, formant 0.93 |
 | `vl` | Vương Lâm 15 tuổi: thiếu niên, trong, nói ít, nội tâm; giận thì nén | `vieneu:Xuân Vĩnh` | +6 Hz | 1.04 | trong | NamMinh +14% +16 Hz, formant 1.08 |
-| `vl4` | Vương Lâm trưởng thành: trầm lạnh, chậm, dứt khoát | `vieneu:Minh Quân` | +0 Hz | 1.00 | lanh | NamMinh +2% +2 Hz, formant 1.02 |
-| `cha` | Cha (Vương Thiên Thuỷ): nông dân, dày, thật, hơi khàn | `vieneu:Mạnh Dũng` | -6 Hz | 0.95 | day | NamMinh +6% -16 Hz, formant 0.90 |
+| `vl4` | Vương Lâm trưởng thành: trầm lạnh, chậm, dứt khoát | `vieneu:Hải Đăng` | +0 Hz | 1.00 | lanh | NamMinh +2% +2 Hz, formant 1.02 |
+| `cha` | Cha (Vương Thiên Thuỷ): nông dân, dày, thật, hơi khàn | `vieneu:Quốc Tuấn` | -6 Hz | 0.95 | day | NamMinh +6% -16 Hz, formant 0.90 |
 | `me` | Mẹ: hiền, ấm, hơi run khi lo | `vieneu:Ngọc Huyền` | +0 Hz | 1.00 | am | HoaiMy +4% -6 Hz, formant 0.97 |
 | `ct` | Chú Tư: sang sảng, nhanh, cởi mở | `vieneu:Quang Sơn` | +0 Hz | 1.00 | sang | NamMinh +18% -2 Hz, formant 0.96 |
 | `bc` | Bác Cả: kẻ cả, chậm, giọng mũi | `vieneu:Thanh Bình` | -4 Hz | 0.95 | mui | NamMinh +2% -12 Hz, formant 0.92 |
@@ -19,7 +19,7 @@ Bật cho một tập: `"am_v2": true` trong `shot/tap-NN/tap.json` → `python 
 | `tsh` | Trương sư huynh: lạnh, ngắn | `vieneu:Minh Đức` | -2 Hz | 0.98 | lanh | NamMinh +10% -4 Hz, formant 0.98 |
 | `tam` | Tam sư huynh áo đen: vô cảm, đều | `vieneu:Minh Đức` | -10 Hz | 0.94 | lanh | NamMinh +0% -10 Hz, formant 0.95 |
 | `nu` | Nữ đệ tử: lạnh | `piper:vi_VN-vais1000-medium` | +0 Hz | 1.00 | lanh | HoaiMy +8% +2 Hz, formant 1.02 |
-| `gia` | Trưởng lão già: khàn, chậm | `vieneu:Phạm Tuyên` | -12 Hz | 0.90 | khan | NamMinh -4% -20 Hz, formant 0.88 |
+| `gia` | Trưởng lão già: khàn, chậm | `vieneu:Thiền Tâm Đức` | -8 Hz | 0.92 | khan | NamMinh -4% -20 Hz, formant 0.88 |
 | `ton` | Tôn trưởng lão: già, gắt | `vieneu:Thái Sơn` | -10 Hz | 0.90 | khan | NamMinh +0% -18 Hz, formant 0.89 |
 | `tdn` | Trưởng lão/ nhân vật uy: trầm, uy | `vieneu:Đức Trí` | -16 Hz | 0.88 | day | NamMinh -6% -28 Hz, formant 0.86 |
 | `th` | Trương Hổ: thật thà, nhanh | `vieneu:Adam` | +2 Hz | 1.00 | trong | NamMinh +16% +10 Hz, formant 1.06 |
@@ -35,7 +35,7 @@ Bật cho một tập: `"am_v2": true` trong `shot/tap-NN/tap.json` → `python 
 | `dl1` | Dân làng nữ | `vieneu:Thùy Dung` | +0 Hz | 1.00 | am | HoaiMy +18% +6 Hz, formant 1.00 |
 | `tm` | Thi mị: mờ đục | — |  |  | ma | NamMinh -25% -44 Hz, formant 0.82 |
 | `qn` | Quái nhân da lam: tiếng lạ, ngập ngừng | — |  |  | ma | NamMinh -28% -28 Hz, formant 0.88 |
-| `alg` | Ảo ảnh lão giả: trầm, uy, vang | `vieneu:Thanh Bình` | -20 Hz | 0.86 | huyen | NamMinh -14% -34 Hz, formant 0.86 |
+| `alg` | Ảo ảnh lão giả: trầm, uy, vang | `vieneu:Phạm Tuyên` | -20 Hz | 0.86 | huyen | NamMinh -14% -34 Hz, formant 0.86 |
 | `qt` | Giọng trong quan tài: khàn đục, lạnh | — |  |  | ma | NamMinh -22% -56 Hz, formant 0.80 |
 | `bd` | Giọng khàn méo sau hoá hình | — |  |  | khan | NamMinh -6% -36 Hz, formant 0.84 |
 | `tc` | (bảng cũ) | `vieneu:Đức Trí` | -6 Hz | 0.94 | | bảng VAI cũ |

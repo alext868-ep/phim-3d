@@ -19,7 +19,7 @@ def _dd(bien, win, mac):
 PIPER_PY = _dd('PIPER_PY', 'C:/Users/Administrator/tts-venv/Scripts/python.exe', 'tts-venv/bin/python')
 PIPER_DIR = _dd('PIPER_DIR', 'C:/Users/Administrator/tts-tai/piper', 'tts-giong/piper')
 VIENEU_PY = _dd('VIENEU_PY', 'C:/Users/Administrator/vieneu-venv/Scripts/python.exe', 'vieneu-venv/bin/python')
-F0 = {'piper:vi_VN-vais1000-medium': 270.0}  # cao độ gốc (Hz) để đổi "±Hz" của bảng vai thành tỉ lệ
+F0 = {'piper:vi_VN-vais1000-medium': 270.0, **{'vieneu:' + n: 215.0 for n in ('Trúc Ly', 'Mai Anh', 'Thùy Dung', 'Ngọc Huyền', 'Ngọc Trân', 'Ngọc Linh', 'Đoan Trang', 'Thục Đoan', 'Mỹ Duyên', 'Quỳnh Anh', 'Kim Thanh')}}  # cao độ gốc (Hz) để đổi "±Hz" của bảng vai thành tỉ lệ
 
 
 def tach(g):
@@ -47,6 +47,6 @@ def chay_lo(may, giong, viec):
     if can:
         f = tempfile.NamedTemporaryFile('w', suffix='.json', delete=False, encoding='utf8'); json.dump({'giong': giong, 'viec': can}, f, ensure_ascii=False); f.close()
         py = PIPER_PY if may == 'piper' else VIENEU_PY
-        r = subprocess.run([py, '-I', os.path.join(HERE, 'tts_tho.py'), may, f.name, PIPER_DIR], capture_output=True, text=True, encoding='utf8', errors='ignore'); os.remove(f.name)
+        r = subprocess.run([py, '-X', 'utf8', '-I', os.path.join(HERE, 'tts_tho.py'), may, f.name, PIPER_DIR], capture_output=True, text=True, encoding='utf8', errors='ignore'); os.remove(f.name)
         if r.returncode: print('LOI bộ đọc', may, r.stderr[-800:])
     return sum(os.path.exists(v['ra']) for v in viec)
