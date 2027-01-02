@@ -6,14 +6,14 @@ import { THREE, V, hash, toon } from './core.js';
 export function raiDat(k, o = {}, tranh = []) {
   const s = k.scene, R = o.r ?? 14, C = o.tam ?? [0, 0];
   // mặt đất: vật phẳng lớn nằm thấp (y ≈ 0); mọi vật khác là chướng ngại
-  const vat = []; s.traverse(m => { if (m.isMesh && !m.isSkinnedMesh && m.visible && !(m.material?.transparent)) vat.push(m); });
+  const vat = []; s.traverse(m => { if (m.isMesh && !m.isSkinnedMesh && m.visible && (!m.material?.transparent || m.userData.matDuong)) vat.push(m); });
   const ray = new THREE.Raycaster(); const xuong = V(0, -1, 0);
   const diem = (x, z) => { ray.set(V(x, 6, z), xuong); ray.far = 7; const h = ray.intersectObjects(vat, false)[0]; if (!h) return null; if (h.point.y > 0.004 || h.point.y < -0.05) return null; const n = h.face?.normal; if (n && Math.abs(n.y) < 0.9 && Math.abs(n.z) < 0.9) return null; return h.point; };
   const xa = (x, z) => tranh.every(([a, b]) => Math.hypot(x - a, z - b) > 0.55);
   const dem = { co: 0, soi: 0, la: 0, loang: 0 }; const d0 = new THREE.Object3D();
   // cỏ: 5 lá mảnh chụm (hình nón dẹt), instanced
   const nCo = Math.round(2600 * (o.co ?? 1));
-  if (nCo) { const g = new THREE.BufferGeometry(); const P = [], Cl = []; const mau = new THREE.Color(...(o.mau_co || [0.42, 0.55, 0.26])), dinh = mau.clone().offsetHSL(0.02, 0, 0.12);
+  if (nCo) { const g = new THREE.BufferGeometry(); const P = [], Cl = []; const mau = new THREE.Color(...(o.mau_co || [0.3, 0.44, 0.16])), dinh = mau.clone().offsetHSL(0.02, 0, 0.12);
     for (let b = 0; b < 5; b++) { const a = b / 5 * 6.28 + 0.3, l = 0.12 + 0.08 * hash(b, 3), w = 0.012, nx = Math.cos(a), nz = Math.sin(a), px = -nz * w, pz = nx * w, tx = nx * 0.05, tz = nz * 0.05;
       P.push(px, 0, pz, -px, 0, -pz, tx, l, tz); Cl.push(mau.r, mau.g, mau.b, mau.r, mau.g, mau.b, dinh.r, dinh.g, dinh.b); }
     g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(Cl, 3)); g.computeVertexNormals();
@@ -45,5 +45,5 @@ export function raiDat(k, o = {}, tranh = []) {
 // cảnh nào tự rải: ngoài trời, không phải tuyết/ nước/ trong nhà/ mây
 export function nenRai(boicanh = '', gio = '') {
   if (/trong-|dai-dien|hang|lo-ren|phong|kho-|tuyet|bien-may|tren-may|dem-trang|mong|rung|day-vuc|dinh-nui/.test(boicanh)) return false;
-  return /hnp-khu|chinh-vien|vuon-thuoc|nha-vuong|duong-lang|quang-truong|dau-lang|bai-khao-hach|cho-|san-|lang|duong-nui|dong-mon|thong-thien/.test(boicanh);
+  return /hnp-khu|chinh-vien|vuon-thuoc|nha-vuong|duong-lang|quang-truong|dau-lang|bai-khao-hach|cho-|san-|lang|duong-nui|dong-mon|thong-thien|quan-dao/.test(boicanh);
 }
