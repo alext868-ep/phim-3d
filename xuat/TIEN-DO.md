@@ -3,6 +3,15 @@
 - Vòng lặp: làm xong tập N (nháp → soát → nét) → phim-review rút kinh nghiệm TỪ TẬP N (xuat/KINH-NGHIEM-TAP-NN.md: cái gì chưa tốt, cải tiến gì) → các phiên áp MỌI cải tiến vào engine/ công thức → dùng cho tập N+1 → tập N+1 xong lại rút kinh nghiệm cho N+2… Mỗi tập phải tốt hơn tập trước.
 - Cải tiến engine chỉ cần có trước khi tập kế tiếp render; không chờ, không quay lại.
 
+## DỰNG v2 — LƯỢT 5 (phim-dung-phim 03/01/2027) — T53 lỗi nhịp 80 → 8 · RENDER LẠI: T53 nháp (tự áp), T52 (đang giữ)
+- Đã nhận bản ghép theo đoạn nhỏ của Mac (1370eb1) và giữ nguyên. Nhật ký `kiem/mau-dung.txt` sạch (hết cú trống).
+- Mới ở tầng chung:
+  - Chuỗi cú do phủ thoại tự động chèn (đều 3,5 s) được đặt lại theo nhịp lệch nhau, xen cú toàn thân/ đặc tả/ theo lưng.
+  - Cảnh dẫn truyện không người > 8 s được tách bằng tele + trôi máy chậm.
+  - Cú chèn bị chắn thì thử góc khác trước khi bỏ (T52 s01/s03 từng mất toàn cảnh mở cảnh).
+1. **Mac — T53** (phim-3d đã để sẵn): `git pull` rồi dựng nháp như thường. Công thức dựng tự áp, không phải ghi gì. Soát: các cú "toàn thân/ theo lưng/ đặc tả" mới chèn ở độc thoại dài (s14, s54, s72) nhìn đúng người; cú tele/ trôi ở cảnh dẫn truyện không người (s08, s56) không lộ mép địa hình. Dòng `KIEM … dựng` ghi trong `kiem/tap-53.txt`. Nhớ commit `kiem/dung-tap-53.txt`.
+2. **T52**: nếu chưa dựng lại thì `git pull` trước để nhận bản soát mới.
+
 ## DỰNG v2 — LƯỢT 4 (phim-dung-phim 03/01/2027) — T52 lỗi nhịp 41 → 0 · RENDER LẠI: T52 (đang giữ) + mọi tập viết lại/ mới tự áp
 - T52 review chấm (mặt 10 = 3, 4,9 s/shot) là bản render TRƯỚC dựng v2. Bản Mac đang giữ để dựng lại sẽ có: TB 3,5 s/cú, CV 0,44, 0 cú đều, 0 cắt nhảy, móc câu + thẻ tiêu đề + chuyển cảnh + thẻ "Tập sau".
 - Công thức nay **mặc định cho mọi `tap-*`** (gồm tập 22–31 vừa viết lại + 25b/25c/30b). Mẫu `mau-*` vẫn phải ghi `dung_v2`.

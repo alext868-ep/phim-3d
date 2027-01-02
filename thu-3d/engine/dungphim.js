@@ -10,6 +10,19 @@ export const CONG_THUC = {
 };
 const MUC = { 'thoai': 3.4, 'thoai-cang': 2.3, 'thoai-lang': 4.6, 'thiet-lap': 4.2, 'lang': 5.5, 'cang': 1.8, 'hanh-dong': 2.6, 'canh': 4.2, 'danh': 1.4 };
 
+// mẫu độ dài (giây) khi đặt lại chuỗi cú tự chèn — cố ý lệch nhau, có cú ngắn chen, có cú giữ dài
+const MAU_NHIP = { 'thoai': [3.8, 2.2, 4.6, 2.8, 5.2, 1.8], 'thoai-cang': [2.2, 1.4, 3.0, 1.8, 2.6, 1.2], 'thoai-lang': [5.4, 2.6, 4.4, 6.2, 3.2], 'lang': [6.0, 3.4, 5.2], 'canh': [4.6, 2.8, 5.4], 'hanh-dong': [2.6, 1.6, 3.4, 2.0], 'cang': [1.8, 1.1, 2.4, 1.4], 'thiet-lap': [4.2, 3.0] };
+const hashMa = s => [...String(s || 'x')].reduce((a, c) => a * 31 + c.charCodeAt(0) >>> 0, 7) % 97;
+// cảnh không người (dẫn truyện trên núi/ trời/ thành): cú tĩnh > 8 s tách bằng biến thể của chính cú đó — tele vào giữa khung, rồi trôi máy chậm về điểm nhìn (không thêm vật, không đổi hướng nên không chui vào địa hình)
+function canhVang(M, DAI, S) {
+  if (S.dung === false) return M; const out = [];
+  M.forEach((m, i) => { out.push(m); const a = m.t ?? 0, b = M[i + 1]?.t ?? DAI, d = b - a;
+    if (d <= 8 || m.giu || m.ly_do || m.den || m.kieu || !Array.isArray(m.vi) || !Array.isArray(m.nhin)) return;
+    const n = Math.min(3, Math.round(d / 4.5)); const fov = m.fov || 45; const v = m.vi, q = m.nhin; const gan = (x, u) => x.map((c, k) => +(c + (q[k] - c) * u).toFixed(3));
+    const bien = [{ vi: v, nhin: q, fov: +(fov * 0.55).toFixed(1) }, { vi: gan(v, 0.12), nhin: q, fov: +(fov * 0.8).toFixed(1), den: { vi: gan(v, 0.2), nhin: q, fov: +(fov * 0.8).toFixed(1) } }];
+    const dd = [0.42, 0.7]; for (let k = 1; k < n; k++) out.push({ ...bien[(k - 1) % 2], t: +(a + d * (n === 2 ? 0.55 : dd[k - 1])).toFixed(2), khung: 'giua', _dung: 'vang' }); });
+  return out.sort((x, y) => (x.t ?? 0) - (y.t ?? 0));
+}
 const CO_KIEU = { 'toan-canh': 'rong', 'toan-than': 'toan', 'hai-nguoi': 'toan', 'quay-vong': 'toan', duong: 'toan', trung: 'trung', ots: 'trung', 'goc-thap': 'trung', 'goc-cao': 'trung', 'theo-lung': 'trung', 'qua-vai-diem': 'trung', can: 'can', 'dac-ta': 'dac-ta' };
 const CO_CO = { toan: 'toan', 'toan-than': 'toan', trung: 'trung', can: 'can', 'dac-ta': 'dac-ta' };
 export const THU_TU_CO = ['dac-ta', 'can', 'trung', 'toan', 'rong'];
@@ -91,7 +104,7 @@ export function dungPhim(S, LINES, DAI, defs, ctx = {}) {
   loai = loaiTheoNhip(loai, ctx.nhip);
   const [mn, mx] = CONG_THUC[loai] || [2.5, 6]; const muc = MUC[loai] || 4;
   const M = M0.map(m => ({ ...m, ...(m.tay === 0.15 && m.kieu && !m._tu ? { _tu: 1 } : {}) })).sort((a, b) => (a.t ?? 0) - (b.t ?? 0)); const C = chinh(defs);
-  if (!C.length) return M0; // cảnh không người (núi, trời): giữ nguyên, bảng kiểm báo nếu quá dài
+  if (!C.length) return canhVang(M, DAI, S); // cảnh không người (núi, trời, dẫn truyện): chỉ tách cú tĩnh quá dài bằng tele/ trôi máy
   const out = []; let lan = 0; const ben = M.find(m => m.ben != null)?.ben ?? 1;
   // (1) thiết lập không gian: shot mở cảnh mới mà cú đầu là cận/ trung → chèn toàn cảnh đầu shot (2–2,6 s)
   const dau0 = M[0]; const t1 = M[1]?.t ?? DAI;
@@ -127,6 +140,17 @@ export function dungPhim(S, LINES, DAI, defs, ctx = {}) {
     }
     res.push(...them);
   });
+  // (2b) NHỊP LẠI chuỗi cú tự chèn (phuThoai/ phuMay cắt đều 3,5 s cận ↔ trung — T53 s14/ s54/ s72): ≥ 3 cú tự chèn liền nhau → đặt lại mốc theo mẫu độ dài không đều của loại cảnh, xen cú khác cỡ (toàn thân, đặc tả, theo lưng)
+  res.sort((x, y) => (x.t ?? 0) - (y.t ?? 0));
+  for (let i = 0; i < res.length; i++) { if (!res[i]._tu || res[i]._dung) continue; let j = i; while (j + 1 < res.length && res[j + 1]._tu && !res[j + 1]._dung) j++;
+    if (j - i < 2) { i = j; continue; }
+    const a = res[i].t ?? 0, b = res[j + 1]?.t ?? DAI, pat = MAU_NHIP[loai] || MAU_NHIP.thoai; const goc = res.slice(i, j + 1); const moi = []; let t = a, k = hashMa(S.ma);
+    while (b - t > mn + 0.2) { const src = goc[moi.length % goc.length]; let m = { ...src, t: +t.toFixed(2) };
+      if (moi.length % 3 === 2) { const nv = nvCua(src); const them = [{ kieu: 'toan-than', nv, ong: 35, goc: 40 }, { kieu: 'dac-ta', nv, ong: 135, goc: 18 }, { kieu: 'theo-lung', nv }, { kieu: 'goc-thap', nv, ong: 28 }].filter(x => x.nv && !giongCu(x, moi[moi.length - 1], S));
+        if (them.length) m = { ...them[k % them.length], t: m.t, tay: 0.12, _tu: 1, _dung: 'nhip-lai' }; } // _dung → shot.html soát trống/ chắn
+      if (moi.length && giongCu(m, moi[moi.length - 1], S)) m = { ...goc[(moi.length + 1) % goc.length], t: m.t }; moi.push(m);
+      const d = pat[k++ % pat.length]; t += d; if (b - t < mn) break; } // cú cuối chuỗi ôm nốt phần dư
+    res.splice(i, j - i + 1, ...moi); i += moi.length - 1; }
   // (3) không 2 cú liền cùng cỡ + cùng người + gần cùng góc (cắt nhảy) — kể cả cú đầu shot so với cú cuối shot trước, kể cả cú người viết (lượt 4: T52 s40); giữ cú có "giu"/ máy đang chạy tiếp
   res.sort((x, y) => (x.t ?? 0) - (y.t ?? 0));
   for (let i = 0; i < res.length; i++) {

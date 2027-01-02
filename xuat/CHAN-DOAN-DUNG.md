@@ -71,4 +71,9 @@ Tệp T52 review chấm được render lúc 13:07Z, **trước** khi dựng v2 
 - **Toàn cảnh không người không báo vượt chuẩn.**
 - **Kết quả:** T52 lỗi nhịp 41 → **0** (CV 0,44, không còn cú đều, không cắt nhảy); T48 47 → 9; T51 64 → 23.
 
+## Lượt 5 (03/01/2027) — kiểm nhật ký Mac T52/ mau-dung + tập mới T53
+- `kiem/mau-dung.txt`: không còn dòng "dựng", tức lỗi cú trống s29 đã hết. `kiem/tap-52.txt`: lớp tự soát bỏ 4 cú bị chắn, trong đó có 2 cú toàn cảnh mở cảnh (s01, s03). Nay engine thử góc/ khoảng cách khác trước khi bỏ.
+- Mac đã viết lại `ghep_dung.mjs` thành ghép theo đoạn nhỏ (1370eb1): bản chuỗi xfade cả tập làm ffmpeg 5.1 mất hình cuối tập và ăn > 11 GB RAM. Giữ nguyên bản của Mac.
+- **T53** (75 shot, 13'07", sẵn để Mac render): 64 chỗ "3 cú liền dài bằng nhau", phần lớn do `phuThoai` cắt đều 3,5 s ở độc thoại/ dẫn truyện dài. Thêm 6 cú 13–25 s là cảnh dẫn truyện không người. Thêm bước nhịp lại chuỗi tự chèn và tách cảnh không người. **Lỗi nhịp T53: 80 → 8** (244 cú, TB 3,2 s, không còn cú > 8 s có thoại ngoài 1 cận 8,1 s).
+
 Lưu ý khi chấm: phim-review đếm T51 được 87 cắt trong 10'33" bằng máy dò cảnh trên video, còn số mốc máy trong shot là 163. Chênh nhau có thể vì máy dò không bắt được các cú OTS/ cận cùng tông màu. Vì vậy chấm mặt 10 phải xem cả video lẫn số đo của `dungphim.mjs`.

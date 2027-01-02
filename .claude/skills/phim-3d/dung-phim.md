@@ -24,6 +24,9 @@ Lỗi chính của phim hiện nay không phải shot dài mà là **ĐỀU**: c
 - **Chèn chi tiết (insert)**: đặc tả tay cầm đồ (`dac-ta bo: tayP`), đặc tả mắt ở câu `!`/`?` trong cảnh căng hoặc lắng.
 - **Độc thoại dài** (> 5 s một góc): A (người nói) → phản ứng B → A góc khác → B…, không đứng một cận.
 - **Chỉ chèn cú vào người cỡ thường, đứng trên đất.** Bỏ quần chúng, pho tượng hay người khổng lồ (`co` ≠ 1, có `gan`), người đặt cao trên 2,5 m. Lỗi mẫu lượt 1: cận "pho tượng" có `co: 24` thành cú trống, chỉ thấy vách. Engine còn tự soát lại: cú tự chèn nào có chủ thể ngoài khung hoặc bị vật đặc chắn thì bỏ đi và in `KIEM … dựng — bỏ cú tự chèn`.
+- **Nhịp lại chuỗi cú tự chèn** (lượt 5): phủ thoại tự động (`phuThoai`) cắt đều 3,5 s, cận và trung luân phiên, như máy (T53 s14/ s54/ s72). Chuỗi ≥ 3 cú tự chèn liền nhau được đặt lại theo mẫu độ dài lệch nhau của loại cảnh: thoại 3,8/2,2/4,6/2,8/5,2/1,8; thoại căng 2,2/1,4/3,0/1,8/2,6/1,2; thoại lắng 5,4/2,6/4,4/6,2/3,2. Cứ cú thứ 3 là một cú khác cỡ: toàn thân, đặc tả, theo lưng hoặc góc thấp.
+- **Cảnh không người dẫn truyện** (núi, trời, thành): cú tĩnh > 8 s được tách bằng biến thể của chính cú đó — tele vào giữa khung, rồi trôi máy chậm về điểm nhìn. Không đổi hướng máy nên không chui vào địa hình.
+- **Cú chèn bị chắn/ trống**: engine thử góc ngược, phía trục kia, lùi/ gần lại, hoặc toàn thân 24 mm cho cú thiết lập. Hết cách mới bỏ cú đó và in KIEM.
 - **Thiết lập không gian**: cảnh mới (đổi bối cảnh hoặc giờ) mở bằng toàn cảnh. Nội thất dùng toàn thân 24 mm, không lùi máy ra ngoài tường.
 - **Nhịp thở cuối cảnh**: cú cuối cảnh giữ ≥ 3,5 s (dư âm) trước khi chuyển cảnh, trừ cảnh căng.
 - Máy đứng yên là mặc định. Cú có `den` (máy chạy) được dài gấp 1,5.
