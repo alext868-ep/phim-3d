@@ -197,3 +197,4 @@ Sinh lại: `python shot/mau-chuan/_viet.py && python giong.py mau-chuan`; Mac: 
 ### Tán cây lá rộng liền khối (phim-my-thuat 02/01/2027)
 - `cay()` (boicanh.js) — dùng ở mọi bối cảnh ngoài trời: cụm lá `cumLa` trước bị vỡ thành mảnh tam giác vụn (lưới icosa của three không chia sẻ đỉnh + nhiễu theo chỉ số đỉnh → mỗi tam giác lệch riêng). Nay gộp đỉnh (`mergeVertices`) rồi nhiễu theo vị trí → cụm lá liền, pháp tuyến mượt, viền mực liền nét. Cùng số tam giác như cũ.
 - Luật chung: **muốn làm méo khối đa diện (Icosahedron/Dodecahedron/Octahedron) thì nhiễu theo vị trí, không theo chỉ số đỉnh**; cần mượt thì `mergeVertices` trước.
+- `vo-kiem` (hieuung.js doVat, phim-my-thuat 02/01/2027): vỏ kiếm dẹt thật — mặt cắt thoi 5,4×2,4 cm thon 28% về mũi, sơn mài đen đỏ, miệng vỏ đồng (−z), 2 đai + khoen treo (cạnh +y), đầu bịt đồng tròn; dài 0,7 m, trục/ gốc như cũ nên vị trí đeo lưng (DEO) và cầm tay không đổi.
