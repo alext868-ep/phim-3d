@@ -247,7 +247,20 @@ export class DienAnh {
 
   // chuẩn hoá vật liệu ShaderMaterial tự viết (trời, hạt, vệt): trước đây ghi thẳng giá trị màn hình sRGB → nay dựng HDR tuyến tính nên đổi về tuyến tính
   _tuyenTinh() {
+    const van = this.p.van ?? 1;
     this.k.scene.traverse(o => { const ms = o.material ? [].concat(o.material) : []; for (const m of ms) {
+      // vân chi tiết theo vị trí thế giới cho bề mặt bối cảnh (toon): loang lớn ~4 m + vân nhỏ ~0,5 m → hết mặt phẳng nhựa, hết nhoè texture kéo dãn
+      if (van > 0 && m && m.isMeshToonMaterial && !m.userData._van && !o.isInstancedMesh && !m.transparent) { m.userData._van = 1; const cu = m.onBeforeCompile;
+        m.onBeforeCompile = (sh, r) => { cu?.call(m, sh, r);
+          sh.vertexShader = sh.vertexShader.replace('#include <common>', `#include <common>
+varying vec3 vWpV;`).replace('#include <worldpos_vertex>', `#include <worldpos_vertex>
+vWpV = (modelMatrix*vec4(transformed,1.)).xyz;`);
+          sh.fragmentShader = sh.fragmentShader.replace('#include <common>', `#include <common>
+varying vec3 vWpV; float hV(vec3 p){ p = fract(p*.3183099 + .1); p *= 17.; return fract(p.x*p.y*p.z*(p.x+p.y+p.z)); }
+float nV(vec3 x){ vec3 i = floor(x), f = fract(x); f = f*f*(3.-2.*f); return mix(mix(mix(hV(i), hV(i+vec3(1,0,0)), f.x), mix(hV(i+vec3(0,1,0)), hV(i+vec3(1,1,0)), f.x), f.y), mix(mix(hV(i+vec3(0,0,1)), hV(i+vec3(1,0,1)), f.x), mix(hV(i+vec3(0,1,1)), hV(i+vec3(1,1,1)), f.x), f.y), f.z); }`)
+            .replace('#include <map_fragment>', `#include <map_fragment>
+{ float vl = nV(vWpV*.25)*.6 + nV(vWpV*.6)*.4; float vn = nV(vWpV*2.1)*.6 + nV(vWpV*5.3)*.4; diffuseColor.rgb *= 1. + ${(0.3 * van).toFixed(3)}*(vl - .5) + ${(0.16 * van).toFixed(3)}*(vn - .5); }`); };
+        m.customProgramCacheKey = () => 'van' + van; m.needsUpdate = true; }
       if (!m || m.userData._tt || !(m.isShaderMaterial) || m.isRawShaderMaterial || m.isMToonMaterial || /MToon/.test(m.type || '') || m.uniforms?.litFactor) continue;
       m.userData._tt = 1; const sang = m.blending === THREE.AdditiveBlending ? (this.p.hat_sang ?? 1.5) : 1.0;
       m.onBeforeCompile = (sh) => { sh.fragmentShader = sh.fragmentShader.replace(/}\s*$/, `  gl_FragColor.rgb = pow(max(gl_FragColor.rgb, 0.), vec3(2.2)) * ${sang.toFixed(2)};\n}`); };

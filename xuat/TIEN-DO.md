@@ -55,6 +55,11 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 19 (phim-my-thuat 02/01/2027) — sau khi xem bản nét tập 19
+- Vách/ nền hậu sơn xám trơn, nhoè → vân chi tiết theo vị trí thế giới cho mọi bề mặt bối cảnh. Thử tập 19 s38.
+- Ghi chú: mặt xanh ngọc ở hang tập 19 là do đèn linh khí `0x7af0d0` của `hang-da` (thiết kế cảnh) — phim-3d hạ cường độ/ đẩy xa khỏi mặt nếu muốn da tự nhiên hơn.
+- Mac: nháp tập đang mở dùng luôn.
+
 ## Engine lượt 18 (phim-my-thuat 02/01/2027) — sau khi xem bản nét tập 18
 - Mặt xanh lục/ tím tái trong hang và cảnh đêm → giữ màu da ấm (không nhuộm bóng lạnh lên da). Thử tập 18 s34: mặt về màu ngà.
 - Ghi chú cho phim-3d: `to-linh-khi` (tập 18 s36, s39) phủ hạt sáng trùm đầu làm mặt trắng — giảm độ sáng/ bán kính hạt quanh đầu khi máy cận.
