@@ -101,7 +101,7 @@ def chat_giong(x, vai):
 def main(tap):
     sd = os.path.join(HERE, 'shot', tap)
     T = json.load(open(os.path.join(sd, 'tap.json'), encoding='utf8'))
-    if T.get('am_v2') or os.environ.get('AM_V2'):  # âm thanh v2 (đạo diễn âm thanh): am_tap2.py
+    if T.get('am_v2', 'tron') or os.environ.get('AM_V2'):  # âm thanh v2 (am_tap2.py) — MẶC ĐỊNH cho mọi tập từ review vòng 17 (T04 đạt mặt 12 = 3); giọng cũ giữ nguyên, chỉ đổi lúc trộn. Muốn về cách cũ: "am_v2": false
         import am_tap2; return am_tap2.main(tap)
     G = json.load(open(os.path.join(sd, 'giong.json'), encoding='utf8'))
     dais = [G[m]['dai'] for m in T['shots']]; tong = sum(dais) + T.get('them_cuoi', 0)
