@@ -166,3 +166,24 @@ s57b: đèn quá mạnh ở mặt → đã hạ đèn còn 37%
 s57b: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
 s05: máy mốc 0 bị vật chắn → tiến qua  (vl, t=0.0)
 s18: máy mốc 0 bị vật chắn → tiến qua  (vl, t=0.5)
+s22: máy mốc 0 bị vật chắn → tiến qua  (vl, t=1.7)
+s26: máy mốc 0 bị vật chắn → tiến qua  (ton, t=2.1)
+s28: tay vl che mặt t=0.6 → engine hạ tay (sửa shot cho gọn)
+s30: ton lọt vào đồ vật → đẩy ra 0.16m
+s31: ton lọt vào đồ vật → đẩy ra 0.16m
+s33: ton lọt vào đồ vật → đẩy ra 0.16m
+s32: ton lọt vào đồ vật → đẩy ra 0.16m
+s34: ton lọt vào đồ vật → đẩy ra 0.16m
+s37: ton lọt vào đồ vật → đẩy ra 0.16m
+s36: ton lọt vào đồ vật → đẩy ra 0.16m
+s40: tay ton che mặt t=4.1 → engine hạ tay (sửa shot cho gọn)
+s40: máy mốc 2 bị vật chắn → tiến qua  (ton, t=7.6)
+s44: máy mốc 2 bị vật chắn → tiến qua  (ton, t=7.6)
+s47: tay ton che mặt t=0.8 → engine hạ tay (sửa shot cho gọn)
+s49: máy mốc 2 bị vật chắn → tiến qua cắt đầu → ngóc máy (vl, t=7.6)
+s55: tay ton che mặt t=1.5 → engine hạ tay (sửa shot cho gọn)
+s64: ton lọt vào đồ vật → đẩy ra 0.36m
+s65: ton lọt vào đồ vật → đẩy ra 0.36m
+s66: ton lọt vào đồ vật → đẩy ra 0.36m
+s67: ton lọt vào đồ vật → đẩy ra 0.36m
+s68: ton chìm 0.16m → bù
