@@ -479,3 +479,10 @@ s27: khung trống (không thấy nhân vật nào) t=1.0
 s27: khung trống (không thấy nhân vật nào) t=1.5
 s27: khung trống (không thấy nhân vật nào) t=2.0
 s26: tsh lọt vào đồ vật → đẩy ra 0.18m
+s37: tay cb che mặt t=4.1 → engine hạ tay (sửa shot cho gọn)
+s44: vl lọt vào đồ vật → đẩy ra 0.47m
+s49: máy mốc 0 bị vật chắn → tiến qua  (vl, t=2.1)
+s51: khung trống (không thấy nhân vật nào) t=0.0
+s51: khung trống (không thấy nhân vật nào) t=0.5
+s53: tay th che mặt t=2.5 → engine hạ tay (sửa shot cho gọn)
+s54: tay th che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)

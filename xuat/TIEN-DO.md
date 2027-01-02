@@ -215,6 +215,7 @@ Ghi chú:
 Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04, 06 (đã sẵn từ trước) → 01 → 02 → 03 → 05 → `node ghep_tong.mjs`.
 
 ## Mac
+- 02/01/2027 15:40: theo **luật render thang v2** (còn mặt < 3 thì không ra bản nét; giọng + đồ đeo đang 2 ở mọi tập) Mac **DỪNG hàng bản nét v3** (38–46, 48, 01–05, 33–37), chờ V1 + V5 (và V4) xong thì ra v4. Trong lúc chờ: nháp 480p engine mới + soát dàn cảnh từng tập, đẩy `tap-NN-nhap.mp4` lên Releases; làm việc nhân vật (N2 đợt 2, xương tay áo N4). Tập 47 bản nét đã dựng xong trước khi có luật: vẫn đẩy lên, sẽ thay bằng v4.
 - nguyen-anh-tu-do-nam (Tập 56): xong 02/01/2027, thân nửa trong suốt lam trắng, ngực gần trong hẳn; engine nhanvat.js thêm lớp chiều sâu cho mẫu trong suốt (không lộ mảng).
 (Mac ghi 1 dòng mỗi tập render xong ở đây.)
 - **Nhân vật nâng cấp (02/01/2027)**: 118 mẫu .vrm có xương xoay cánh/cẳng tay, lò xo tay áo (mẫu tay rộng), 11 biểu cảm riêng (`nhiu-may`, `nghien-rang`, `cuoi-khay`, `lanh-lung`, `dau-don`, `tro-mat`, `tho-doc`, `ha-mieng-rong`, `mim-cuoi-nhe`, `nhin-xeo`, `nhin-xeo-phai`; xem DANH-MUC-MAU.md mục 5) — máy chủ dùng được ngay trong shot. Thêm 12 mẫu thật: Vương Lâm 20t, Vương Trác 21t, Trương Cuồng, Lữ Tung, Đạo Hư, Tống sư thúc, béo Kiếm Linh Các, Lý Sơn, nam thuỷ linh căn, Liễu Mi, Âu Dương sư muội, Tư Đồ Nam. Tập cần render lại: mọi tập có các vai này (16–32) → gộp vào đợt v3.
