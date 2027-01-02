@@ -182,7 +182,7 @@ tu luyện thất: **lửa lam lạnh** trong vỏ, hàn lưu trắng → hang D
 - DTT (nhạt): "Vào đi. Ta **chờ tin tốt** của các ngươi."
 - Diễn: DTR cung kính gật, **bước vào cửa trước**, chớp mắt biến mất; VL27A mặt như thường, chân **không chút do dự**, theo mọi người **bước vào cửa**.
 
-## ĐOẠN F — NHÂN NGẪU
+## ĐOẠN F — NHÂN KHÔI
 
 #### S51-38 · 7.0s · TOÀN động 36 trống · MÁY: YÊN
 - Diễn: mọi người đi hết — trong hang chỉ còn DTT; **giọng khàn** vang vọng.

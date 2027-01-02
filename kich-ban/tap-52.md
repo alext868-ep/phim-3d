@@ -40,7 +40,7 @@ Trạch: cổng **giữa**, DHN tiến **trái → phải** vào trong; Vương 
 #### S52-02 · 2.6s · đen → chữ
 - **TIÊN NGHỊCH** — "Tập 52: Điệu kiếp".
 
-## ĐOẠN B — CỔ KÍNH
+## ĐOẠN B — GƯƠNG CỔ
 
 #### S52-03 · 5.0s · CẬN DHN · MÁY: YÊN
 - Diễn: DHN **cười âm trầm**, mắt **sát cơ ngút trời**.
