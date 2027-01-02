@@ -77,3 +77,4 @@ Nối tiếp `kich-ban/boi-canh-c1-10.md` (B01–B29 giữ mã). Mã mới từ 
 | B58 | quan đạo + rừng ven đường | đường đất rộng bụi vàng, hàng cây hai bên, đồng cỏ; một khu rừng rậm sát đường (chỗ hai kẻ nấp) | trưa hè → chiều xiên | 33 |
 | B59 | bãi trại ven quan đạo | khoảng đất trống: **hơn mười xe ngựa xếp vòng tròn**, ngựa buộc chung, lều vải, **đống lửa trại** giữa vòng, vò rượu; ngoài vòng tối, rừng thưa | hoàng hôn → đêm lửa cam | 33, 34 |
 | B59 (thêm) | bãi trại — đêm cướp | **cây lớn** tán rộng sát rìa trại (phải-sau, chỗ Trương Hổ nấp); đất quanh vòng xe **trồi cát** (hắc y bò lên); về sau mây đen che trăng, lửa rạp | đêm lửa cam → mây đen | 34, 35 |
+| B60 | đỉnh núi đá (ôn chuyện) | đỉnh trọc đá xám, vài bụi cỏ, tảng đá ngồi được; dưới là biển mây; xa xa dãy núi phương bắc | rạng đông tím hồng → nắng đầu ngày | 36 |
