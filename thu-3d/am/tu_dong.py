@@ -189,3 +189,27 @@ class TietChe:
         if ten not in NGAN: return True
         if t_tuyet_doi - s.cuoi < (4.0 if phap else 20.0): return False
         s.cuoi = t_tuyet_doi; return True
+
+
+# ---------- CẢM XÚC ĐOẠN từ chữ (dẫn truyện + thoại) và hành động — cho nhạc khi shot không ghi am.nhac (03/01/2027) ----------
+import re as _re
+_TU = [  # (cảm xúc nhạc, mẫu từ) — ưu tiên từ trên xuống
+    ('buon', r'(khóc|nước mắt|tang|mộ|qua đời|đã chết|chết rồi|vĩnh biệt|cha mẹ già|nhớ nhà|cô độc|lạnh lẽo|tuyệt vọng|đau đớn|bi thương)'),
+    ('cang', r'(sát khí|sát ý|nguy hiểm|nguy rồi|rình|mai phục|truy sát|đuổi giết|máu|giết|uy áp|run rẩy|sợ hãi|kinh hãi|bóp cổ)'),
+    ('tu-luyen', r'(tu luyện|nhập định|ngồi thiền|đả toạ|linh khí|linh lực|kinh mạch|đan điền|đột phá|luyện hoá|thổ nạp|công pháp|hấp thu)'),
+    ('hung-trang', r'(hùng vĩ|bao la|trời đất|vạn trượng|tông môn|đại điện|tiên nhân|ngự kiếm|bay lên|thiên địa)'),
+    ('huyen', r'(bí ẩn|kỳ lạ|quỷ dị|mộng|ảo ảnh|sương mù|cổ xưa|thần bí|phế tích|hồn phách)'),
+    ('em', r'(mỉm cười|ấm áp|bữa cơm|gia đình|mẹ|cha|thân thiết|vui vẻ|hiền)'),
+]
+
+
+def cam_chu(S, thoai_giong):
+    """(cảm xúc nhạc, số từ khớp) của shot từ chữ (mọi câu, kể cả dẫn truyện) + hành động; (None, 0) nếu không rõ."""
+    chu = ' '.join((l.get('text') or '') for l in thoai_giong).lower()
+    if any(h.get('hd') == 'toa-thien' for v in (S.get('nv') or {}).values() for h in v.get('hd', [])): return 'tu-luyen', 2
+    diem = {}
+    for k, mau in _TU:
+        n = len(_re.findall(mau, chu))
+        if n: diem[k] = n
+    if not diem: return None, 0
+    k = max(diem, key=lambda k: (diem[k], -[x for x, _ in _TU].index(k))); return k, diem[k]

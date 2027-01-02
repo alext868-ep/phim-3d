@@ -82,7 +82,7 @@ def main(tap, ra=None):
     VL, VR, XLb, XR, WL, WR = (np.zeros(n) for _ in range(6)); ML, MR = np.zeros(n), np.zeros(n)
     nen_g = {}  # loại nền → đường gain theo thời gian
     LG = []  # khoảng lặng cảnh đánh (am.lang, phim-canh-danh)
-    tiet = TD.TietChe(); VA = []
+    tiet = TD.TietChe(); VA = []; tu_tay = False  # nhạc đang dùng do người viết shot đặt?
     cues = []; tung = []; off = 0.0; cue_cu = T.get('nhac_dau'); seed = 0
     for si, (ma, d) in enumerate(zip(T['shots'], dais)):
         S = json.load(open(os.path.join(sd, ma + '.json'), encoding='utf8')); am = S.get('am', {}) or {}
@@ -145,7 +145,7 @@ def main(tap, ra=None):
             gg = nen_g.setdefault(loai, np.zeros(n)); a, b = int(off * SR), min(n, int((off + d) * SR)); gg[a:b] = np.maximum(gg[a:b], to)
         # --- nhạc theo cảm xúc ---
         for a_, b_ in am.get('lang', []): LG.append((off + a_, off + b_))
-        if 'nhac' in am: cue_cu = TD.NHAC_CU.get(am['nhac'], am['nhac']); cue = cue_cu
+        if 'nhac' in am: cue_cu = TD.NHAC_CU.get(am['nhac'], am['nhac']); cue = cue_cu; tu_tay = True
         elif cue_cu is None: cue = TD.nhac_tu_chon(S); am = {**am, 'nhac_to': am.get('nhac_to', 0.35)}  # chưa ai đặt nhạc → tự chọn theo bối cảnh
         else: cue = cue_cu
         if 'nhac' not in am and not TD.la_danh(S):  # cảm xúc đoạn theo thoại: Tư Đồ Nam → chủ đề ngạo; câu buồn → bi; Vương Lâm nội tâm → chủ đề VL
@@ -153,15 +153,25 @@ def main(tap, ra=None):
             if any(l['vai'] == 'tdn' for l in ls): cue = 'tu-do-nam'
             elif cs and sum(c_ in ('buon', 'nghen') for c_ in cs) * 2 >= len(cs): cue = 'buon'
             elif any(l['vai'] in ('vl', 'vl4') and l.get('nghi') for l in ls) and cue in ('em', 'lang', 'tram', 'huyen', 'tu-luyen', None): cue = 'vuong-lam'
+            else:
+                cc, nn = TD.cam_chu(S, ls)  # đọc chữ dẫn truyện/ thoại + hành động (tĩnh toạ → tu luyện)
+                if cc and cue != 'im' and (nn >= 2 or not tu_tay): cue = cc  # nhạc do người viết shot đặt thì chỉ đổi khi chữ rõ (≥ 2 từ)
         for ti, *m_ in V1.va_shot(S, d): VA.append(off + ti)
-        tung.append([off, off + d, cue, am.get('nhac_to'), TD.la_danh(S) and 'nhac' not in am])
+        tung.append([off, off + d, cue, am.get('nhac_to'), TD.la_danh(S) and 'nhac' not in am, 'nhac' in am])
         off += d; seed += 101
     # cảnh đánh: từ đòn đầu tới đòn cuối (hở ≤ 12 s) giữ liền nhạc chiến đấu, rồi trả về nhạc cũ
     idx = [i for i, x in enumerate(tung) if x[4]]
     for a, b in zip(idx, idx[1:]):
         if tung[b][0] - tung[a][1] <= 12:
             for i in range(a + 1, b): tung[i][4] = True
-    for a0, b0, cue, to, danh in tung:
+    # nhạc không đổi theo từng shot: đoạn cảm xúc < 8 s (trừ chiến/ im/ đặt tay) nhập vào đoạn trước
+    for i in range(1, len(tung)):
+        if tung[i][4] or tung[i][2] in ('im', 'chien'): continue
+        j = i; dai_ = 0
+        while j < len(tung) and tung[j][2] == tung[i][2] and not tung[j][4]: dai_ += tung[j][1] - tung[j][0]; j += 1
+        if dai_ < 8 and tung[i - 1][2] not in ('im',) and not tung[i - 1][4] and not tung[i][5]:
+            for q in range(i, j): tung[q][2] = tung[i - 1][2]
+    for a0, b0, cue, to, danh, _tay in tung:
         cue = 'chien' if danh else cue; to = to if to is not None else (0.55 if cue == 'chien' else 0.45)
         if cues and cues[-1][2] == cue and abs(cues[-1][3] - to) < 0.08: cues[-1][1] = b0
         else: cues.append([a0, b0, cue, to])
