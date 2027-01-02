@@ -91,3 +91,14 @@ Dòng ghi công dùng trong phim: `Hawk Lp Rigged by Sherkiz (CC BY 3.0, poly.pi
 - Nguồn đã kiểm, chỉ được dùng theo điều kiện: OpenGameArt (chỉ lấy tệp CC0, kiểm từng trang); Kevin MacLeod incompetech (CC-BY 4.0: ghi `"<tên bài>" Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 4.0 License`; có thể bị Content ID claim → dispute); Wikimedia Commons (chỉ CC0/PD/CC-BY, tránh CC-BY-SA).
 - ĐÃ LOẠI khỏi repo: BBC Sound Effects (RemArc, chỉ phi thương mại); Pixabay, Mixkit, Sonniss (cấm phân phối lại tệp gốc, Pixabay có bài dính Content ID); Freesound bản gốc (cần tài khoản).
 - TTS dự kiến (Mac): VieNeu-TTS v3 Turbo (Apache-2.0 code + trọng số; thẻ HF cho phép dùng giọng có sẵn trong nội dung kiếm tiền), VoxCPM2 (Apache-2.0), OpenVoice V2 (MIT). ĐÃ LOẠI vì NC: F5-TTS (trọng số CC-BY-NC), các bản finetune F5 tiếng Việt, XTTS-v2/viXTTS (Coqui CPML), MMS-TTS (CC-BY-NC), Piper vivos (CC BY-NC-SA), VieNeu v1/v2 (dữ liệu CC-BY-NC), fish-speech, Spark-TTS.
+
+## Texture bề mặt kiến trúc — ambientCG (CC0 1.0) · phim-kien-truc 02/01/2027
+Tệp trong `thu-3d/tai-ve/tex/` (bản 1K-JPG, nén lại 1024 px; chỉ giữ ảnh Color + NormalGL). Nguồn: https://ambientcg.com (Lennart Demes), giấy phép **CC0 1.0 Universal** (trang https://docs.ambientcg.com/license/: không bắt buộc ghi công; câu ghi công tác giả gợi ý: "Created using <asset name> from ambientCG.com, licensed under the Creative Commons CC0 1.0 Universal License."). Mô tả video có thể thêm: `Texture: ambientCG.com (CC0)`.
+| Tệp | Tài nguyên gốc | Dùng cho |
+|---|---|---|
+| `roofingtiles013a_*` | https://ambientcg.com/view?id=RoofingTiles013A | gờ ngói (normal) cho mọi mái `KT.maiCong`/ `maiChop` |
+| `pavingstones128_*` | https://ambientcg.com/view?id=PavingStones128 | sân lát đá sáng ngoài trời (`KT.texLat`) |
+| `plaster001_*` | https://ambientcg.com/view?id=Plaster001 | tường vôi, tường son, nền đài, bậc, lan can bạch ngọc |
+| `bricks105_*` | https://ambientcg.com/view?id=Bricks105 | chân tường gạch, gạch phế tích |
+| `wood098_*` | https://ambientcg.com/view?id=Wood098 | thớ gỗ (normal) cột son |
+| `rock063_*` | https://ambientcg.com/view?id=Rock063 | vân đá (normal) `KT.nuiDa` |

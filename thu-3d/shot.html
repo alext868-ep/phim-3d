@@ -413,5 +413,6 @@ window.renderFrame = (frame) => {
   hk.ve(o, frame, cut && frame > 0);
   return hk.out.toDataURL('image/jpeg', 0.92);
 };
+await (await import('./engine/kientruc.js')).choTex(); // texture CC0 kiến trúc nạp xong mới chụp (tất định)
 window.ready = true;
 </script></body></html>

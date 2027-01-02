@@ -23,6 +23,7 @@ So sánh dựa trên ảnh quảng bá công khai của phim gốc (chỉ xem đ
 7. Shader bán tả thực riêng (1d) — đợt lớn khi 2–5 xong.
 
 ## Nhật ký
+- 02/01/2027 (phim-kien-truc): bước 4 phần kiến trúc — texture CC0 ambientCG (ngói, vôi, đá, gạch, gỗ, núi) + MeshStandard nhám cho kiến trúc (ảnh `xuat/anh-thu/KT-V11-texture-truoc-sau.jpg`). Bài học: normal map trên toon 3 bậc gần như không lộ (bóng lượng tử hoá nuốt mất) → kiến trúc phải dùng đổ bóng liên tục; ảnh màu ngói CC0 làm lưu ly thành màu bùn → giữ màu men vẽ tay, chỉ mượn normal.
 - 02/01/2027: vải theo loại (ảnh `xuat/anh-thu/vai-truoc-sau.jpg`).
 - 02/01/2027: da mềm + bóng ấm, tóc có dải ánh sợi (ảnh `xuat/anh-thu/da-toc-truoc-sau.jpg`).
 - 02/01/2027: thử ánh sáng tương phản + bóng da — chưa ăn (xem mục 3), đã trả lại; nút thắt là pháp tuyến mặt VRoid.
