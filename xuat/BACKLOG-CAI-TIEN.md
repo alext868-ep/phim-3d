@@ -60,3 +60,6 @@ v3 = engine hiện tại: B1–B9, B11–B13 + cầm nắm (`camnam.js`) + B3 n�
 - 14:25: T34 up lại 07:07:19Z = bản vá vài shot (không phải v3 toàn tập): N5 đạt, N13 sàn sáng đạt, N12 chưa. Mốc Releases đã xem: **07:07:19Z**.
 - Vòng 09 (02/01/2027): T36 TB 3.21; N12 trại đạt, ngựa chưa; T33 bản mới lẫn shot cũ → Mac xoá cache cả tập khi render lại.
 - 15:10 (không có video mới): thêm N15 — tư liệu `tai-ve/opengame/` chưa ghi giấy phép.
+
+
+> **N15 — ĐÃ QUYẾT (chủ dự án 02/01/2027):** được DÙNG tư liệu OpenGame (động tác, sinh vật) trong phim. Điều kiện: tệp gốc chỉ nằm trong thu-3d/tai-ve/opengame/ (đã .gitignore), không commit/ không Releases/ không gửi Telegram, không dùng tên OpenGame quảng bá. Không chặn việc phim-my-thuat tích hợp nữa.
