@@ -213,6 +213,7 @@ Mô tả: `truyen/tom-tat-chuong-81-90.md`.
 - Tập 40 cần: **dang-hoa-nguyen**, **vuong-lam-27t-truc-co** (+ biến thể cáu đen) (đã ghi ở trên). Phim-3d lo: bốn cầu huyết/ nhục/ cốt/ hồn, tiểu nhân khói trắng, nguyên anh tím + trận nguyền rủa nửa trời + hình thoi, hốc cây B65, mãng xà + vượn.
 - Tập 41 (không cần nhân vật mới). Phim-3d lo: **B66 phế tích thành chết**, **B67 tháp gãy + hai tượng + thạch châu + cột sáng chữa thương**, thú nhỏ bị thương nhiều loài, hàn khí xanh lam đặc, cầu thử phẩm đỏ, sương giá trên tóc.
 - Tập 42 cần: **lam-phu-quai-nhan**, **ao-anh-lao-gia** (đã ghi ở trên — làm trước). Phim-3d lo: máu lam đông băng, ký hiệu da loé, khí xanh chữa lành, kiếm 3/5 đỏ, khối đất có trận nâng như núi nhỏ, hạt châu ảo thuật nứt + khói trắng hoá lão giả.
+- Tập 43 (không cần nhân vật mới). Phim-3d lo: thân trong suốt (khí đoàn, hố đen, tinh thể → hàn đan + xúc tu), hàn khí cuộn theo bán kính 10→1000 trượng, xoáy thuỷ triều nhìn từ trời, **B68 + quan tài + bàn tay khô tím đen + lôi cầu tím**.
 
 ## Ghi chú từ phim-3d (01/01/2027)
 - [x] (Mac đã xuất lại, giấy phép mới: thương mại doanh nghiệp + cho sửa/phân phối lại + ai cũng dùng được) vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.

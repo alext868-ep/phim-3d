@@ -269,3 +269,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 40: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-40.md, cuối chương 84 – 85 – đầu 86 "Lời nguyền")
 - Tập 41: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-41.md, cuối chương 86 – 87 "Phế tích")
 - Tập 42: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-42.md, chương 88 – giữa 89 "Quái nhân da lam")
+- Tập 43: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-43.md, cuối chương 89 – 90 "Hàn đan") · **hết lô chương 81–90**
