@@ -837,3 +837,4 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - ⚠ Bổ sung — ĐỐI CHIẾU 3 NGUỒN tập 32–50 (chương Trung 71–100; bảng kich-ban/DOI-CHIEU/chuong-071…100; 02/01/2027): không thêm shot; sửa theo bản Việt S40-24, S42-60/61, S43-44/57/59, S45-14/43, S47-08/22/23/25, S48-56/58, S50-27/47 → phim-3d cập nhật shot; **tạo lại giọng** S43-59, S48-56, S48-58, S47-08, S47-25.
 - 03/01/2027 (phim-my-thuat): rừng Man Hoang — thân cây có vân vỏ, gồ ghề, bạnh rễ (T55 s25 ngửa máy thấy thân trơn như nêm). **Mac dùng cho nháp tập kế** (mọi cảnh man-hoang).
 - 03/01 phim-my-thuat: sen-kiem đổi thành hoa sen cánh thật (hết chấm trắng mờ như bụi ống kính) — Mac dùng cho nháp tập/ trận kế (tran-t24 render lại khi tiện).
+- 03/01 phim-my-thuat: K12 tóc không quất qua mặt khi có gió/ quay đầu (engine, tự áp) — Mac không cần render lại riêng; T56 trở đi tự có.

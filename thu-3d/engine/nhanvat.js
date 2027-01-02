@@ -217,11 +217,16 @@ export function datTuThe(nv, p) {
   const em = nv.vrm.expressionManager; if (em) for (const k of [...EXPR, ...BC_RIENG]) em.setValue(k, clamp((p.expr || {})[k] || 0));
   const wind = p.wind || V(0, 0, 0);
   const wdir = wind.clone().add(V(0, -0.35, 0)); const wpow = wdir.length(); wdir.normalize();
-  for (const j of nv.joints) { j.settings.gravityDir.copy(wdir); j.settings.gravityPower = Math.min(j._g0 + wpow * (j.mai ? 0.12 : j.tayAo ? 0.35 : j.vai ? 0.7 : 0.9), 2.6); }
+  // K12 (phim-my-thuat 03/01/2027): tóc không bị gió quất qua mặt — bỏ phần gió thổi RA TRƯỚC mặt (theo hướng đầu), đổi thành lệch ra sau/ sang bên; đầu quay nhanh → tóc cản mạnh hơn (hết văng trùm mặt khi quay đầu, T55 7:52). Tắt: nv/ shot "toc_che_mat": true
+  let tdir = wdir, tpow = wpow, tcan = 0; if (!p.tocCheMat) { nv.B('head')?.getWorldQuaternion(_qDau); const f = V(0, 0, 1).applyQuaternion(_qDau); f.y = 0; if (f.lengthSq() > 1e-4) { f.normalize(); const w = wind.clone(), di = w.dot(f); if (di > 0) w.addScaledVector(f, -di * 1.3); tdir = w.add(V(0, -0.35, 0)); tpow = tdir.length(); tdir.normalize(); }
+    const yq = Math.atan2(f.x, f.z); if (nv._tocY != null) { const dy = Math.abs(Math.atan2(Math.sin(yq - nv._tocY), Math.cos(yq - nv._tocY))); tcan = clamp(dy / 0.12) * 0.35; } nv._tocY = yq; }
+  if (!nv._tocMaiXong && nv.B('head')) { nv._tocMaiXong = 1; const H = nv.B('head'); H.updateWorldMatrix(true, false); const inv = H.matrixWorld.clone().invert(), q = new THREE.Vector3(); for (const j of nv.joints) if (j.toc && j.bone) { j.bone.getWorldPosition(q).applyMatrix4(inv); j.maiToc = q.z > 0.03; } } // tóc mái/ mai (gốc trước tâm đầu): gió ngang kéo vắt qua mặt → chỉ nhận 25% gió
+  for (const j of nv.joints) { const T = j.toc; j.settings.gravityDir.copy(T ? tdir : wdir); j.settings.gravityPower = Math.min(j._g0 + (T ? tpow * (j.maiToc && !p.tocCheMat ? 0.25 : 1) : wpow) * (j.mai ? 0.12 : j.tayAo ? 0.35 : j.vai ? 0.7 : 0.9), 2.6); if (T) { j._d0 ??= j.settings.dragForce; j.settings.dragForce = Math.min(0.9, j._d0 + tcan); } }
 }
 
 // KHỐI MẶT (phim-my-thuat 03/01/2027, bước nhảy lớn mục 1–2): mặt VRoid có pháp tuyến bị làm đều (kiểu anime) → đèn chếch không tạo khối. Trộn k phần pháp tuyến HÌNH HỌC
 // (tính theo chỉ số của da mặt, gộp đỉnh trùng vị trí để không lộ đường nối UV) vào pháp tuyến gốc, CHỈ trên đỉnh thuộc da mặt (mắt/ mày/ mi không đụng). k = 0 tắt; shot "khoi_mat": 0..1 (mặc định 0,5)
+const _qDau = new THREE.Quaternion();
 export function lamKhoiMat(vrm, k = 0.5) {
   if (!(k > 0)) return 0; let n = 0;
   vrm.scene.traverse(m => { if (!m.isMesh || !m.geometry?.index) return; const mats = [].concat(m.material); if (!mats.some(x => /Face_00_SKIN|FACE_SKIN|_Face_.*SKIN/i.test(x.name || ''))) return;
@@ -257,7 +262,7 @@ function datVai(vrm) {
     const nm = j.bone?.name || '';
     if (/Sleeve/.test(nm)) { j.tayAo = true; continue; } // tay áo: giữ số trong .vrm (gân hơn vạt áo để không đổ trùm bàn tay)
     if (/CoatSkirt/.test(nm)) { Object.assign(j.settings, /end/.test(nm) ? VAI.duoi : VAI.goc); j.colliderGroups = [...j.colliderGroups, nhomChan]; j.vai = true; }
-    else if (/Hair/.test(nm)) { j.settings.dragForce = Math.max(j.settings.dragForce, 0.4); j.settings.gravityPower = Math.max(j.settings.gravityPower, 0.06); j.settings.hitRadius = Math.max(j.settings.hitRadius, 0.03); j.colliderGroups = [...j.colliderGroups, nhomToc]; 
+    else if (/Hair/.test(nm)) { j.toc = true; j.settings.dragForce = Math.max(j.settings.dragForce, 0.4); j.settings.gravityPower = Math.max(j.settings.gravityPower, 0.06); j.settings.hitRadius = Math.max(j.settings.hitRadius, 0.03); j.colliderGroups = [...j.colliderGroups, nhomToc]; 
       let g = j.bone; while (g && !/Hair1_/.test(g.name) && /Hair/.test(g.parent?.name || '')) g = g.parent; // gốc lọn tóc
       if (g && g.position.z > 0.02 && /Hair/.test(g.name)) { j.mai = true; j.settings.stiffness = Math.max(j.settings.stiffness * 2.4, 1.6); j.settings.dragForce = Math.max(j.settings.dragForce, 0.65); j.settings.gravityPower = Math.min(j.settings.gravityPower, 0.06); } } // tóc mái/ tóc bên trán: giữ dáng mẫu (B12), chỉ đuôi tóc sau mới bay
   }

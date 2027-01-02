@@ -446,7 +446,7 @@ export function tuThe(nv, d, t, ctx) {
   // mí khép quá 0,8 (hoặc cộng dồn với relaxed/happy/sad cũng khép mi) làm hàng mi mỏng dần rồi mất → chặn lại
   if (ex.blink > 0) ex.blink = Math.min(ex.blink, Math.max(0, 0.84 - 0.55 * (ex.relaxed || 0) - 0.7 * (ex.happy || 0) - 0.2 * (ex.sad || 0)));
   p.expr = ex; nv._nghieng = p._nghieng || null; // rót trà: đồ cầm nghiêng (camnam.js)
-  if (d.gio_toc) { const g = giaTri(d.gio_toc, t); if (g) p.wind = V3(g); }
+  if (d.gio_toc) { const g = giaTri(d.gio_toc, t); if (g) p.wind = V3(g); } if (d.toc_che_mat ?? ctx.tocCheMat) p.tocCheMat = true; // K12: cố ý cho tóc bay trùm mặt
   // động tác clip (dongtac.js): hành động hiện tại + hành động trước để trộn mềm (tính từ dòng thời gian → render chia đoạn không giật)
   if (d.dong_tac !== false && ctx.dongTac !== false) { p.clip = chonClip({ ...d, ...cur }, t - (cur.t0 ?? 0), nv, p);
     if (prev && !cur.cat) { const bl = cur.tron ?? 0.35, kk = (t - (cur.t0 ?? 0)) / bl; if (kk < 1) { const pv = { ...d, ...tuLui(list, i - 1, nv, d, ctx) }; p.clip0 = chonClip(pv, t - (prev.t0 ?? 0), nv, null); p.clipK = sm(kk); if (!p.clip0 && !p.clip) delete p.clip0; } } }
