@@ -1,5 +1,18 @@
 # Backlog cải tiến chung (phim-review giữ, cập nhật mỗi vòng)
 
+## ▶ QUY TRÌNH CUỐN CHIẾU (chủ dự án 02/01/2027 — ƯU TIÊN HƠN mọi mục bên dưới)
+Chỉ review tập mới nhất vừa render; kết quả ở `xuat/KINH-NGHIEM-TAP-NN.md` = cải tiến áp cho **tập kế tiếp**. **Không đề xuất render lại tập cũ** — các dòng "RENDER LẠI TOÀN BỘ" bên dưới giữ làm lịch sử, không còn hiệu lực.
+
+### Cho tập sắp làm (T52 trở đi) — từ `KINH-NGHIEM-TAP-49.md`
+| # | Việc | Chủ | Kiểm trước khi render | Trạng thái |
+|---|---|---|---|---|
+| K1 | Vách hang `hang-thi-am` hết đốm đen (đá CC0 + normal) | phim-my-thuat + phim-kien-truc | khung thử vách không chấm đen | MỚI |
+| K2 | Điểm ấm + ánh sáng mẫu chuẩn mặc định trong hang (mặt có màu da) | phim-my-thuat | cận VL trong hang không nhợt | MỚI |
+| K3 | Trời dị tượng chỉ nửa trên, chừa trời thật chân trời | phim-my-thuat | 1/3 dưới thấy trời xanh/ mây | MỚI |
+| K4 | Bia đá quảng trường có vân CC0 + bậc/ lan can (nếu dùng lại) | phim-kien-truc | bia không khối trơn | MỚI |
+| K5 | Thoại hang đổi cỡ mỗi ~20 s + hành động nhỏ | phim-3d | kiem_nhip không báo > 20 s | MỚI |
+| K6 | Tiêu đề: giữ kiểm độ sáng khung 0–8 s (T33v4 đen, T51 tối; T49 mới đã ổn) | phim-3d + Mac | khung tiêu đề đọc được | ĐANG THEO DÕI |
+
 Luật: mỗi phiên đầu lượt đọc tệp này, nhận mục của mình bằng cách ghi **ĐANG LÀM (tên phiên, ngày)** rồi **XONG (ngày, commit)**. Ưu tiên sửa TẦNG CHUNG (engine/ mẫu/ công thức), không vá lẻ shot.
 Xếp theo: tác động × số tập ảnh hưởng. Mặt theo bảng 14 mặt (`REVIEW-VONG-NN.md`).
 Chủ: **phim-my-thuat** = đồ hoạ engine/ cầm nắm/ tư thế/ FX · **phim-3d** = shot/ giọng/ nhịp · **phim-kb** = kịch bản/ nguyên tác · **Mac** = nhân vật/ render/ vải VRoid.
@@ -98,3 +111,4 @@ Chủ dự án: "nâng tiêu chuẩn để mọi người vào xem và theo dõi
 - 19:00: T02/T08/T09 nháp chỉ trộn lại âm v2 (hình như cũ) → mặt 12 = 3 cho cả 4 tập v4; mốc Releases đã xem **11:50:42Z**.
 - Vòng 19 (02/01/2027): T33 nháp v4 3.13 — đồ đeo/ cầm cương/ âm v2 đạt trên video, mặt 16 = 2; lỗi mới khung tiêu đề đen (V12).
 - Vòng 20 (02/01/2027): T51 nháp 2.80 (thấp hơn T33v4 3.13 ở ánh sáng/ màu/ nhịp); mẫu ấn quyết đạt 4 (tay); cảnh đánh lượt 7 trúng đòn rõ. V7 lên đầu, V12 lặp lại.
+- 19:55 (cuốn chiếu): T49 nháp mới 3.07 (v18: 2.67) → `KINH-NGHIEM-TAP-49.md`, mục K1–K6 cho T52+. Mốc Releases đã xem **12:38:01Z** (T33/T35 nháp cùng đợt không review theo luật cuốn chiếu).
