@@ -42,7 +42,7 @@
     [
      0,
      8,
-     300,
+     340,
      0,
      260
     ]
@@ -166,7 +166,8 @@
    "bieucam_co": {
     "angry": 0.8,
     "sad": 0.6
-   }
+   },
+   "mo_mat": true
   },
   "lpn": {
    "ma": "lao-phu-nhan-ket-dan",
@@ -212,7 +213,8 @@
    "bieucam_co": {
     "angry": 0.9,
     "sad": 0.5
-   }
+   },
+   "mo_mat": true
   },
   "tc2": {
    "ma": "cam-bao-lao",
@@ -321,20 +323,20 @@
   {
    "t": 0,
    "vi": [
-    13.5,
-    8.2,
+    14.0,
+    8.5,
     0
    ],
    "nhin": [
     9.2,
-    7.4,
+    7.5,
     0
    ],
-   "fov": 54
+   "fov": 74
   }
  ],
  "hk": {
-  "loc": "brightness(0.7) sepia(0.35) saturate(1.5) hue-rotate(-15deg)"
+  "loc": "brightness(1.05) sepia(0.35) saturate(1.5) hue-rotate(-15deg)"
  },
  "thoai": [
   {
@@ -343,5 +345,6 @@
    "at": 0.6
   }
  ],
- "ma": "s14"
+ "ma": "s14",
+ "cuu_khung": false
 }

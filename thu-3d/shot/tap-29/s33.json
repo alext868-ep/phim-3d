@@ -79,7 +79,7 @@
     "nv": "pnt",
     "bo": "dau",
     "goc": -10,
-    "xa": 0.7,
+    "xa": 1.0,
     "cao": 0
    },
    "nhin": {
@@ -87,15 +87,15 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 26
+   "fov": 30
   }
  ],
  "hk": {
-  "loc": "brightness(0.5) sepia(0.35) saturate(1.5) hue-rotate(-15deg)",
+  "loc": "brightness(0.92) sepia(0.35) saturate(1.5) hue-rotate(-15deg)",
   "va": [
    [
     0.3,

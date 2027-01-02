@@ -261,7 +261,7 @@
   }
  ],
  "hk": {
-  "loc": "brightness(0.7) sepia(0.35) saturate(1.5) hue-rotate(-15deg)",
+  "loc": "brightness(0.94) sepia(0.35) saturate(1.5) hue-rotate(-15deg)",
   "va": [
    [
     0.5,

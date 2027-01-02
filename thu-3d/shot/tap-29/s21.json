@@ -122,7 +122,8 @@
       0
      ]
     ]
-   ]
+   ],
+   "mo_mat": true
   },
   "lpn": {
    "ma": "lao-phu-nhan-ket-dan",
@@ -167,27 +168,34 @@
    ],
    "bieucam_co": {
     "angry": 0.9
-   }
+   },
+   "mo_mat": true
   }
  },
  "may": [
   {
    "t": 0,
-   "vi": [
-    7.65,
-    7.4,
-    5.199999999999999
-   ],
-   "nhin": [
-    9.25,
-    7.4,
-    3.8
-   ],
-   "fov": 34
+   "vi": {
+    "nv": "lvc",
+    "bo": "dau",
+    "goc": 24,
+    "xa": 1.35,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "lvc",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.08,
+     0
+    ]
+   },
+   "fov": 32
   }
  ],
  "hk": {
-  "loc": "brightness(0.7) sepia(0.35) saturate(1.5) hue-rotate(-15deg)"
+  "loc": "brightness(1.05) sepia(0.35) saturate(1.5) hue-rotate(-15deg)"
  },
  "thoai": [
   {

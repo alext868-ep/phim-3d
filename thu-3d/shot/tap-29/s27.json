@@ -98,21 +98,27 @@
  "may": [
   {
    "t": 0,
-   "vi": [
-    24.5,
-    25.0,
-    6
-   ],
-   "nhin": [
-    23,
-    29,
-    0
-   ],
-   "fov": 54
+   "vi": {
+    "nv": "pnt",
+    "bo": "dau",
+    "goc": 55,
+    "xa": 6.5,
+    "cao": -1.2
+   },
+   "nhin": {
+    "nv": "pnt",
+    "bo": "dau",
+    "lech": [
+     0,
+     1.3,
+     0
+    ]
+   },
+   "fov": 44
   }
  ],
  "hk": {
-  "loc": "brightness(0.7) sepia(0.35) saturate(1.5) hue-rotate(-15deg)"
+  "loc": "brightness(1.05) sepia(0.35) saturate(1.5) hue-rotate(-15deg)"
  },
  "am": {
   "sfx": [

@@ -143,17 +143,17 @@
    "t": 0,
    "vi": {
     "nv": "cm",
-    "bo": "nguc",
-    "goc": 30,
+    "bo": "dau",
+    "goc": -32,
     "xa": 1.5,
     "cao": 0
    },
    "nhin": {
     "nv": "cm",
-    "bo": "nguc",
+    "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.25,
      0
     ]
    },
@@ -161,7 +161,7 @@
   }
  ],
  "hk": {
-  "loc": "brightness(0.72)"
+  "loc": "brightness(0.97)"
  },
  "am": {
   "sfx": [
