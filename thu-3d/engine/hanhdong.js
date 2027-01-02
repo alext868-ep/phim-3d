@@ -256,7 +256,7 @@ export const HD = {
   'om'(nv, u, a, ctx) { // (đã bỏ ôm vòng tay — hay xuyên người/áo) đứng/quỳ sát bên, một tay đặt lên vai người kia (a.nv), tay kia nắm tay/để trước ngực
     const p = a.quy ? HD.quy(nv, 9, { ...a }) : coBan(a); const o = ctx.nv[a.nv]; if (!o) return p; const k = seg(u, 0, 0.4);
     o.root.updateMatrixWorld(true); const op = o.root.getWorldPosition(V()); const d = V(p.pos.x - op.x, 0, p.pos.z - op.z); const L = d.length() || 1;
-    const MIN = (a.quy ? 0.62 : 0.6) * unitK(nv); if (L < MIN) p.pos.add(d.multiplyScalar((MIN - L) / L)); // không đứng lọt vào người kia
+    const MIN = (a.quy ? 0.62 : 0.45) * unitK(nv); /* đứng sát hơn (0,45) để tay nắm khuỷu người kia còn gập, không duỗi ngang */ if (L < MIN) p.pos.add(d.multiplyScalar((MIN - L) / L)); // không đứng lọt vào người kia
     p.heading = Math.atan2(op.x - p.pos.x, op.z - p.pos.z) + deg(a.lech_huong ?? 25); // hơi chéo người cho tay phải với tới vai
     const bt = (u1, u2) => { const A = o.B(u1).getWorldPosition(V()), Bq = o.B(u2).getWorldPosition(V()); const T = A.lerp(Bq, 0.62); T.y += 0.01; T.isWorld = true; return T; }; // tay đặt xuống bắp tay trên (không phải đỉnh vai) → khuỷu gập, hết duỗi thẳng ngang vai khi người thấp đặt tay lên người cao
     const TL = bt('leftUpperArm', 'leftLowerArm'), TR = bt('rightUpperArm', 'rightLowerArm'); const T = TR.distanceTo(p.pos) < TL.distanceTo(p.pos) ? TR : TL; // đặt tay lên vai phía gần
