@@ -4,7 +4,7 @@ import { THREE, V, V3, clamp, sm, seg, lin, lerp, eOut, deg, hash } from './core
 import { coDongTac, tocTuNhien, tenClip } from './dongtac.js';
 import { tgKhop } from './trandau.js'; // cảnh đánh: clip có `khop` → đỉnh đòn rơi đúng lúc va chạm (chuẩn bị – bật – quán tính)
 import { NANG } from './camnam.js';
-import { batDX, nhinDX, thanDX } from './dienxuat.js'; // diễn xuất tự động theo thoại + cảm xúc + tính cách (phim-dien-xuat)
+import { batDX, nhinDX, thanDX, matLiec } from './dienxuat.js'; // diễn xuất tự động theo thoại + cảm xúc + tính cách (phim-dien-xuat)
 
 const F = 0.076; // cổ chân khi đứng (đơn vị Seed-san)
 const W = (x, z, y = 0) => V(x, y, z);
@@ -409,7 +409,7 @@ export function tuThe(nv, d, t, ctx) {
       yaw = clamp(yaw, -1.2, 1.2); pitch = clamp(pitch, -0.6, 0.5);
       const kk = d._lookK ?? 1; // mượt do khung trước
       p.neck[1] += yaw * 0.4; p.head[1] += yaw * 0.5; p.chest[1] += yaw * 0.12; p.neck[0] += pitch * 0.4; p.head[0] += pitch * 0.5;
-      nv._lookTgt = DX ? DX.mat : tgt; // mắt đi trước đầu + liếc nhỏ
+      nv._lookTgt = DX ? DX.mat : (d.nhin && batDX(d, ctx) ? matLiec(nv, d, t, ctx, tgt) : tgt); // mắt đi trước đầu + liếc nhỏ; shot ghi nhin chỗ khác → mắt liếc người đang nói
     }
   } else nv._lookTgt = null;
   // biểu cảm theo mốc

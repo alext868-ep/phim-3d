@@ -289,6 +289,7 @@ export function thanDX(nv, d, t, ctx, p, ex, o) {
     if (false && hs.tay_nghe && dung && tuDo && (!cur.tay || cur.tay === 'buong') && o.TAY?.[hs.tay_nghe] && rR && rL) { /* đã gộp vào ĐỔI THẾ TAY */ const q = o.TAY[hs.tay_nghe](t); const k = sm(clamp((T - (cur.t0 ?? 0)) / 0.6)); for (const key of Object.keys(q)) { const a = p[key], b = q[key]; p[key] = b?.isVector3 && a?.isVector3 ? a.clone().lerp(b, k) : (k > 0.5 ? b : a); } }
     chop = Math.max(chop, chopNen(T, id, hs, chuKy));
   }
+  if (L0) { const f = 1 / Math.max(0.85, hs.toc), ph = 7 * hash(id.length * 3 + (nv.ma || '').length, 29); p.head[1] += 0.03 * Math.sin(T * 0.68 / f + ph * 1.7); p.head[2] += 0.012 * Math.sin(T * 0.37 / f + ph * 0.6); } // người nói cũng trôi đầu chậm (clip đứng trên Mac chỉ để lại 65% chuyển động đầu)
   // trộn mặt: biểu cảm shot viết tay (bieucam/ bieucam_co) là chính — hệ tự động chỉ phụ hoạ
   const coTay = ['happy', 'angry', 'sad', 'surprised', 'relaxed'].some(k => (ex[k] || 0) > 0.15);
   for (const [k, v] of Object.entries(mat)) { if (k === 'blink') { if (!(ex.blink > 0.3)) ex.blink = Math.max(ex.blink || 0, v); continue; } ex[k] = Math.max(ex[k] || 0, v * (coTay ? 0.35 : 1)); }
@@ -330,19 +331,22 @@ export function kiemDienXuat(NV, defs, ctx, tt, frame, fps, S) {
   const BAY = new Set(['dung-kiem', 'cuoi-ngua', 'bi-kep', 'roi', 'bi-day', 'nga', 'lan', 'nhay', 'nhay-xuong', 'treo', 'tut-day', 'nam', 'nam-ngat', 'bo']); // không xét trượt chân (bay, cưỡi, ngã, nằm)
   for (const [id, d] of Object.entries(defs)) { const nv = NV[id]; if (!nv || d.nen || d.da || !nv.vrm?.scene?.visible) continue;
     const hdNay = (() => { let c = (d.hd || [])[0]; for (const x of d.hd || []) if ((x.t0 ?? 0) <= tt) c = x; return c?.hd || 'dung'; })();
+    const TINH = new Set(['quy', 'nam', 'nam-ngat', 'toa-thien', 'bo', 'treo', 'ngoi-bet']); // quỳ lạy, nằm, toạ thiền: tĩnh là đúng
     // 1) đứng đơ: lấy mẫu 4 lần/ s, cửa sổ 3 s, đầu xoay < 0,03 rad và hai tay nhích < 2 cm trong lúc có thoại
     if (frame % Math.max(1, Math.round(fps / 4)) === 0) { const q = nv.B('head')?.getWorldQuaternion(new THREE.Quaternion()); const hR = nv.B('rightHand')?.getWorldPosition(V()), hL = nv.B('leftHand')?.getWorldPosition(V());
-      const r = (KD.im[id] ||= []); if (!coThoai) r.length = 0; else if (q && hR && hL) { r.push([q, hR, hL, tt]); while (r.length && tt - r[0][3] > 3.0) r.shift();
+      const r = (KD.im[id] ||= []); if (!coThoai || TINH.has(hdNay)) r.length = 0; else if (q && hR && hL) { r.push([q, hR, hL, tt]); while (r.length && tt - r[0][3] > 3.0) r.shift();
         if (r.length >= 11 && tt - r[0][3] >= 2.9) { let gq = 0, gh = 0; for (const x of r) { gq = Math.max(gq, x[0].angleTo(r[0][0])); gh = Math.max(gh, x[1].distanceTo(r[0][1]), x[2].distanceTo(r[0][2])); }
           if (gq < 0.03 && gh < 0.02) bao('im' + id, `${id} (${nv.ma}) đứng đơ > 3 s lúc có thoại (t≈${tt.toFixed(1)}) — thêm hành động/ bỏ "khong_dien"`); } } }
     // 2) trượt chân: bàn chân sát đất mà trượt ngang > 0,45 m/s cộng dồn > 0,5 s
-    if (!BAY.has(hdNay) && !d.theo && !d.theo_nv) for (const bo of ['leftFoot', 'rightFoot']) { const f = nv.B(bo)?.getWorldPosition(V()); if (!f) continue; const y0 = nv.root.position.y; const k = id + bo; const tr = KD.truot[k];
-      const sat = f.y - y0 < 0.11 * (nv.root.scale.x || 1); if (tr && tr.f === frame - 1 && sat && tr.sat) { const v = Math.hypot(f.x - tr.x, f.z - tr.z) * fps; if (v > 0.45 && v < 6) { tr.n = (tr.n || 0) + 1; tr.vmax = Math.max(tr.vmax || 0, v); }
-        if (tr.n > fps * 0.5) bao('tr' + id, `${id} (${nv.ma}) trượt chân (${tr.vmax.toFixed(2)} m/s, t≈${tt.toFixed(1)}) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)`); }
-      KD.truot[k] = { f: frame, x: f.x, z: f.z, sat, n: tr?.n || 0, vmax: tr?.vmax || 0 }; }
+    { const fL = nv.B('leftFoot')?.getWorldPosition(V()), fR = nv.B('rightFoot')?.getWorldPosition(V()); const k = id + 'chan'; const tr = KD.truot[k];
+      const t0Nay = (() => { let c = 0; for (const x of d.hd || []) if ((x.t0 ?? 0) <= tt) c = x.t0 ?? 0; return c; })(); const sc = nv.root.scale.x || 1;
+      if (fL && fR && !BAY.has(hdNay) && !d.theo && !d.theo_nv && tt - t0Nay > 0.6) { const tru = fL.y <= fR.y ? 'L' : 'R', f = tru === 'L' ? fL : fR; const sat = f.y - nv.root.position.y < 0.11 * sc && Math.abs(fL.y - fR.y) > 0.015 * sc; // chỉ bàn chân trụ (thấp hơn rõ) — chân đang vung sát đất khi chạy không tính
+        if (tr && tr.f === frame - 1 && sat && tr.sat && tr.tru === tru) { const v = Math.hypot(f.x - tr.x, f.z - tr.z) * fps; if (v > 0.45 && v < 6) { tr.n = (tr.n || 0) + 1; tr.vmax = Math.max(tr.vmax || 0, v); }
+          if (tr.n > fps * 0.5) bao('tr' + id, `${id} (${nv.ma}) trượt chân (${tr.vmax.toFixed(2)} m/s, t≈${tt.toFixed(1)}) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)`); }
+        KD.truot[k] = { f: frame, x: f.x, z: f.z, sat, tru, n: tr?.n || 0, vmax: tr?.vmax || 0 }; } }
     // 3) mắt: người nghe không hướng về người nói > 1,5 s (trừ phản ứng quay đi có chủ ý)
     const L = (ctx.thoai || []).find(l => l.nv && l.nv !== id && NV[l.nv] && !l.nghi && tt >= l.at + 1.0 && tt < l.at + (l.dur || 0));
-    const m = (KD.mat[id] ||= { n: 0 }); if (L && !nv._dxCoY && !(ctx.thoai || []).some(l => l.nv === id && tt >= l.at && tt < l.at + (l.dur || 0))) { const H = nv.diem('dau'), S2 = NV[L.nv].diem('dau'), tg = nv._lookTgt;
+    const m = (KD.mat[id] ||= { n: 0 }); if (L && !d.nhin && !nv._dxCoY && !(ctx.thoai || []).some(l => l.nv === id && tt >= l.at && tt < l.at + (l.dur || 0))) { const H = nv.diem('dau'), S2 = NV[L.nv].diem('dau'), tg = nv._lookTgt;
       let lech = Math.PI; if (tg) lech = tg.clone().sub(H).angleTo(S2.clone().sub(H)); const loc = S2.clone().sub(H).applyQuaternion(nv.root.getWorldQuaternion(new THREE.Quaternion()).invert()); const yaw = Math.abs(Math.atan2(loc.x, loc.z));
       if (lech > 0.6 || yaw > 1.35) m.n++; else m.n = 0; if (m.n > fps * 1.5) bao('mat' + id + L.nv, `${id} (${nv.ma}) không nhìn người nói ${L.nv} (t≈${tt.toFixed(1)}${yaw > 1.35 ? ', người nói ở sau lưng — xoay người "huong": "nv:' + L.nv + '"' : ', shot ghi nhin chỗ khác'})`); } else m.n = 0; }
 }
@@ -362,3 +366,14 @@ export function giuMatMay(NV, defs, camera, TUTHE, datTuThe, S) {
     p.neck = [...p.neck]; p.head = [...p.head]; p.neck[1] -= bot * 0.42; p.head[1] -= bot * 0.5; if (p.chest) { p.chest = [...p.chest]; p.chest[1] -= bot * 0.08; }
     datTuThe(nv, p); if (!window._daGiuMat?.[id]) { (window._daGiuMat ||= {})[id] = 1; console.warn('KIEM ' + (S.ma || '') + ': diễn xuất — ' + id + ' quay đầu khỏi máy cận (' + (Math.abs(gap) * 57.3).toFixed(0) + '°) → engine xoay mặt về máy ' + (Math.abs(bot) * 57.3).toFixed(0) + '°'); } }
 }
+
+// ---------- LIẾC NGƯỜI NÓI khi shot ghi `nhin` cố định vào người/ điểm khác (T54 s58/ s59: cả vòng quần chúng trừng một người, không ai liếc người đang nói) ----------
+// chỉ đổi đích MẮT (đầu giữ theo shot): trễ 0,3–0,8 s sau khi câu bắt đầu, liếc người nói ~1,2 s rồi về; câu > 4 s liếc lần nữa ở 60 % câu
+export function matLiec(nv, d, t, ctx, tgt) {
+  if (!tgt || d.liec === false) return tgt; const T = TT(ctx, t), id = nv.id; const L = cauKhac(ctx, id, T, 0); if (!L) return tgt;
+  const nh = giaTriNhin(d.nhin, T); if (nh === 'nv:' + L.nv || nh === 'may') return tgt; const S = dau(ctx, L.nv); if (!S) return tgt;
+  const hs = hoSo(nv, d), tre = clamp((0.3 + 0.5 * hash(id.length * 13 + Math.round(L.at * 10), 4)) * hs.tre, 0.25, 0.95), u = T - L.at, dur = L.dur || 0;
+  let k = seg(u, tre, tre + 0.12) * (1 - seg(u, tre + 1.2, tre + 1.35)); if (dur > 4) k = Math.max(k, seg(u, dur * 0.6, dur * 0.6 + 0.12) * (1 - seg(u, dur * 0.6 + 1.0, dur * 0.6 + 1.15)));
+  return k > 0 ? tgt.clone().lerp(S, k) : tgt;
+}
+function giaTriNhin(l, t) { if (!Array.isArray(l) || !Array.isArray(l[0])) return l; let v = null; for (const [tt, x] of l) if (tt <= t) v = x; return v; }
