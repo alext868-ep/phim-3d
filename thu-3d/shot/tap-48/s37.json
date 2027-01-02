@@ -16,6 +16,30 @@
    "tu": 1.2,
    "mau": "lam2",
    "co": 0.18
+  },
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    -1.25,
+    0,
+    1.75
+   ],
+   "co": 0.9,
+   "to": 0.5,
+   "sang": 4
+  },
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    1.75,
+    0,
+    -1.75
+   ],
+   "co": 0.9,
+   "to": 0.5,
+   "sang": 4
   }
  ],
  "nv": {
@@ -160,7 +184,7 @@
  ],
  "ma": "s37",
  "hk": {
-  "loc": "brightness(1.1) saturate(0.74)"
+  "loc": "brightness(1.04) saturate(0.95)"
  },
  "cuu_khung": false,
  "phu_thoai": false

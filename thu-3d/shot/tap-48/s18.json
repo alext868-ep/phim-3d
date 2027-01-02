@@ -5,7 +5,20 @@
  "bc": {
   "kieu": "nam-cot"
  },
- "hu": [],
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    2.62,
+    3.2,
+    -0.42
+   ],
+   "co": 0.62,
+   "to": 0.5,
+   "sang": 11
+  }
+ ],
  "nv": {
   "vl": {
    "ma": "vuong-lam-27t-truc-co",
@@ -188,29 +201,29 @@
   {
    "vi": {
     "nv": "dt",
-    "bo": "dau",
-    "goc": 28,
-    "xa": 1.1,
-    "cao": 0
+    "bo": "nguc",
+    "goc": 30,
+    "xa": 1.8,
+    "cao": 0.1
    },
    "nhin": {
     "nv": "dt",
-    "bo": "dau",
+    "bo": "nguc",
     "lech": [
      0,
-     -0.06,
+     -0.12,
      0
     ]
    },
-   "fov": 32,
+   "fov": 38,
    "t": 4.22
   },
   {
    "vi": {
     "nv": "vl",
     "bo": "dau",
-    "goc": -28,
-    "xa": 1.05,
+    "goc": -32,
+    "xa": 1.15,
     "cao": 0
    },
    "nhin": {
@@ -241,7 +254,7 @@
  ],
  "ma": "s18",
  "hk": {
-  "loc": "brightness(1.08) saturate(0.68)"
+  "loc": "brightness(1.02) saturate(0.9)"
  },
  "cham": null,
  "cuu_khung": false,

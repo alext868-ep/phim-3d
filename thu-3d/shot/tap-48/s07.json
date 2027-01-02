@@ -17,6 +17,18 @@
    "tu": 0.8,
    "den": 3.9,
    "mau": 8431816
+  },
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    2.62,
+    3.2,
+    -0.42
+   ],
+   "co": 0.62,
+   "to": 0.5,
+   "sang": 11
   }
  ],
  "nv": {
@@ -201,7 +213,7 @@
  ],
  "ma": "s07",
  "hk": {
-  "loc": "brightness(1.08) saturate(0.68)"
+  "loc": "brightness(1.02) saturate(0.9)"
  },
  "cuu_khung": false,
  "phu_thoai": false
