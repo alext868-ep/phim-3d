@@ -32,8 +32,8 @@
 ## SỬA trước khi dựng tập kế tiếp (xếp theo tác động)
 | # | Việc | Chủ | Kiểm trước khi render tập kế |
 |---|---|---|---|
-| K1 | **Vật liệu vách hang `hang-thi-am` (mọi biến thể) hết đốm đen** — thay vân thủ tục bằng đá CC0 có normal như tháp | phim-my-thuat + phim-kien-truc | 1 khung thử vách hang 640×360 không còn chấm đen |
+| K1 | **Vật liệu vách hang `hang-thi-am` (mọi biến thể) hết đốm đen** — thay vân thủ tục bằng đá CC0 có normal như tháp | phim-my-thuat + phim-kien-truc | 1 khung thử vách hang 640×360 không còn chấm đen **phim-kien-truc 02/01:** thử đá CC0 có normal cho vách/ cột/ thạch nhũ → vòm mặt trong + thạch nhũ tối đen, cột ám rêu → đã trả lại; lỗ khí tu luyện thất là chi tiết truyện, còn cho phim-my-thuat (đèn hắt vách/ normal trên toon). |
 | K2 | **Điểm ấm + ánh sáng mẫu chuẩn mặc định trong hang** — mặt VL có màu da, có bóng | phim-my-thuat | cận VL trong hang: da không trắng nhợt |
 | K3 | **Trời dị tượng chỉ chiếm nửa trên, chừa trời thật phía chân trời**, giảm cường độ khi có thoại dài | phim-my-thuat | khung toàn cảnh: thấy trời xanh/ mây ở 1/3 dưới |
-| K4 | **Quảng trường bia đá** (nếu tập kế dùng lại): bia đá vân CC0 + bậc/ lan can `kientruc.js` | phim-kien-truc | bia có vân, không khối trơn |
+| K4 | **Quảng trường bia đá** (nếu tập kế dùng lại): bia đá vân CC0 + bậc/ lan can `kientruc.js` | phim-kien-truc | bia có vân, không khối trơn **XONG (phim-kien-truc 02/01):** thạch đài tu di lát đá phiến, bậc + lan can bạch ngọc, 8 bia có bệ/ mũ đầu tròn/ khung viền/ vân đá — ảnh `xuat/anh-thu/KT-K4-thuong-tung-bia-T49.jpg`. |
 | K5 | **Thoại trong hang**: đổi cỡ mỗi ~20 s, chèn hành động nhỏ (như T48 dàn lại) | phim-3d | kiem_nhip không báo đoạn > 20 s cùng cỡ |
