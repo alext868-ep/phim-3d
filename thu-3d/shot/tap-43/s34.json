@@ -1,0 +1,117 @@
+{
+ "dai": 3.6,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 1.0,
+  "tuong": [
+   [
+    -1.9,
+    0,
+    0
+   ],
+   [
+    1.9,
+    0.2,
+    0
+   ],
+   [
+    0,
+    -1.9,
+    90
+   ]
+  ]
+ },
+ "hu": [
+  {
+   "loai": "trieu-han",
+   "tam": [
+    0,
+    0.8,
+    0
+   ],
+   "r": 2,
+   "toc": 3,
+   "n": 200
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": null
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     0.2,
+     {
+      "angry": 1,
+      "sad": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.2) saturate(0.8) hue-rotate(-12deg)"
+ },
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Đã không dừng được — thì không dừng nữa! Dùng chính số hàn khí đang tăng này — xung khiếu lần ba!",
+   "nghi": true,
+   "at": 0.2,
+   "nv": "vl"
+  },
+  {
+   "vai": "dan",
+   "text": "Tiến vào tầng ba Hoàng Tuyền Thăng Khiếu Quyết!"
+  }
+ ],
+ "ma": "s34"
+}

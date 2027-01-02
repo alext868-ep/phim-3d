@@ -1,0 +1,222 @@
+{
+ "dai": 7.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.2,
+  "tuong": [
+   [
+    -1.9,
+    0,
+    0
+   ],
+   [
+    1.9,
+    0.2,
+    0
+   ],
+   [
+    0,
+    -1.9,
+    90
+   ]
+  ]
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.55,
+    0.5,
+    0.3
+   ],
+   "tu": 0.4,
+   "mau": "do",
+   "co": 0.06
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.55,
+    0.66,
+    0.3
+   ],
+   "tu": 0.55,
+   "mau": "lam2",
+   "co": 0.035
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.55,
+    0.8200000000000001,
+    0.3
+   ],
+   "tu": 0.7,
+   "mau": "lam2",
+   "co": 0.035
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.55,
+    0.98,
+    0.3
+   ],
+   "tu": 0.85,
+   "mau": "do",
+   "co": 0.06
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.55,
+    1.1400000000000001,
+    0.3
+   ],
+   "tu": 1.0,
+   "mau": "lam2",
+   "co": 0.035
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.55,
+    1.3,
+    0.3
+   ],
+   "tu": 1.15,
+   "mau": "lam2",
+   "co": 0.035
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.55,
+    1.46,
+    0.3
+   ],
+   "tu": 1.2999999999999998,
+   "mau": "do",
+   "co": 0.06
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.55,
+    1.62,
+    0.3
+   ],
+   "tu": 1.4500000000000002,
+   "mau": "lam2",
+   "co": 0.035
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.55,
+    1.78,
+    0.3
+   ],
+   "tu": 1.6,
+   "mau": "lam2",
+   "co": 0.035
+  },
+  {
+   "loai": "than-trong",
+   "nv": "vl",
+   "vi": "hong",
+   "pha": [
+    [
+     0,
+     "tinh-the",
+     {
+      "r": 0.08
+     }
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": null
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "mau": [
+    0.35,
+    0.4,
+    0.5
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": -8,
+    "xa": 1.9,
+    "cao": 0.1
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     -0.2,
+     0.05,
+     0
+    ]
+   },
+   "fov": 38
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.55) saturate(0.4) contrast(1.2)"
+ },
+ "chu": [
+  {
+   "text": "Tầng 1 · 4 · 7: cực khó",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 6.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Tư Đồ Nam từng nhấn mạnh: công pháp này tầng một, tầng bốn, tầng bảy cực khó — vì là lần đầu xung đan điền, khí hải, tổ khiếu. Theo yêu cầu của Hoàng Tuyền Thăng Khiếu Quyết, phải củng cố hẳn ba tầng đầu, nuôi hàn đan trong đan điền tới một mức nhất định mới được thử. Nhưng giờ — linh lực trong người đã hoà làm một với hàn khí khổng lồ: tên đã lên dây, không thể không bắn.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s40"
+}

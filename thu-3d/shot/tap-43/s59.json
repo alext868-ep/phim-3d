@@ -1,0 +1,96 @@
+{
+ "dai": 6.0,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 1.4,
+  "quan_tai": {
+   "vi": [
+    0,
+    0
+   ],
+   "mo": -3,
+   "tay": -3,
+   "nam": -3
+  }
+ },
+ "hu": [
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0.36,
+    1.1,
+    1.07
+   ],
+   "mau": [
+    0.55,
+    0.2,
+    0.95
+   ],
+   "r": 0.05,
+   "tu": -3
+  },
+  {
+   "loai": "tia-lua",
+   "vi": [
+    0.36,
+    1.1,
+    1.07
+   ],
+   "tu": -3,
+   "mau": [
+    0.8,
+    0.5,
+    1
+   ],
+   "co": 0.3
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2.2,
+    1.2,
+    2.8
+   ],
+   "nhin": [
+    0.2,
+    0.6,
+    0.6
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.0) saturate(0.7) hue-rotate(-15deg) contrast(1.15)",
+  "fade_ra": 0.6
+ },
+ "chu": [
+  {
+   "text": "Tập sau: Cực âm linh lực",
+   "kieu": "giua",
+   "tu": 4.8,
+   "den": 6.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "qt",
+   "text": "Kỳ hạn trăm năm lại tới rồi — chủ nhân của ta… Lần trước, ngươi vứt bỏ nhục thân mà trốn thoát. Lần này — ngươi không chạy được đâu!",
+   "at": 0.4
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "tach",
+    0,
+    0.3,
+    5
+   ]
+  ]
+ },
+ "ma": "s59"
+}

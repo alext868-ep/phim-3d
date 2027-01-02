@@ -1,0 +1,67 @@
+{
+ "dai": 4.0,
+ "boicanh": "phe-tich",
+ "gio": "sang",
+ "bc": {
+  "han": 0,
+  "tuong": []
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0.3
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.6,
+    1.7,
+    1.8
+   ],
+   "nhin": [
+    0,
+    5,
+    -26
+   ],
+   "fov": 50,
+   "den": {
+    "fov": 44
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Cậu nhớ mấy tháng trước đo ở chỗ tháp — được thượng giai nhất phẩm. Trong lòng — đã có quyết định.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s49"
+}

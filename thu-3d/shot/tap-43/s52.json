@@ -1,0 +1,110 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "chang-vang",
+ "bc": {
+  "ngoai": true
+ },
+ "hu": [
+  {
+   "loai": "hao-quang",
+   "nv": "dh",
+   "tu": 0,
+   "mau": "tim"
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    -6,
+    13,
+    0
+   ],
+   "r": 1.2,
+   "cao": 2.2,
+   "n": 60,
+   "mau": "tim"
+  },
+  {
+   "loai": "vet-sang",
+   "a": [
+    -6,
+    13,
+    0
+   ],
+   "b": [
+    2,
+    2,
+    -2
+   ],
+   "tu": 0.6,
+   "den": 2.4,
+   "mau": "tim"
+  },
+  {
+   "loai": "hoi-nuoc",
+   "vi": [
+    -1,
+    4,
+    -1
+   ],
+   "r": 3,
+   "tu": 1.4
+  }
+ ],
+ "nv": {
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -6,
+      0
+     ],
+     "huong": 90,
+     "p": {
+      "cao": 12,
+      "handR": [
+       -0.1,
+       1.2,
+       0.45
+      ],
+      "fingR": "chi"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dh",
+    "bo": "nguc",
+    "goc": -60,
+    "xa": 3.4,
+    "cao": 0.4
+   },
+   "nhin": [
+    -2,
+    9,
+    -1
+   ],
+   "fov": 54
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.8) saturate(0.6)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Đằng Hoá Nguyên — lão tổ Đằng gia. Dọc đường, lão không ngừng cảm ứng nguyền rủa — tiếc là như có một lớp sương chắn lại, trước sau không xác định được phương hướng cụ thể; chỉ biết — đối phương nhất định ở trong khu rừng dưới chân.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s52"
+}

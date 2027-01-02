@@ -1,0 +1,44 @@
+{
+ "dai": 4.6,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 1.4,
+  "quan_tai": {
+   "vi": [
+    0,
+    0
+   ],
+   "mo": -3,
+   "tay": 0.4
+  }
+ },
+ "nv": {},
+ "cham": [
+  [
+   0.6,
+   3.6,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.8,
+    1.0,
+    1.7
+   ],
+   "nhin": [
+    0.32,
+    0.85,
+    1.0
+   ],
+   "fov": 36
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.0) saturate(0.7) hue-rotate(-15deg) contrast(1.15)"
+ },
+ "ma": "s57"
+}

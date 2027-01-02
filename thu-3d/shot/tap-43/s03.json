@@ -1,0 +1,123 @@
+{
+ "dai": 4.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.2,
+  "tuong": [
+   [
+    -1.9,
+    0,
+    0
+   ],
+   [
+    1.9,
+    0.2,
+    0
+   ],
+   [
+    0,
+    -1.9,
+    90
+   ]
+  ]
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "than-trong",
+   "nv": "vl",
+   "vi": "hong",
+   "pha": [
+    [
+     0,
+     "doan",
+     {
+      "r": 0.07,
+      "mau": [
+       0.2,
+       0.4,
+       0.95
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": null
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 25,
+    "xa": 1.35,
+    "cao": -0.15
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.18,
+     0
+    ]
+   },
+   "fov": 36
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.75) saturate(0.7) contrast(1.15)"
+ },
+ "chu": [
+  {
+   "text": "Hai tháng",
+   "kieu": "goc",
+   "tu": 0.6,
+   "den": 3.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Hai tháng trôi qua. Hai tháng thổ nạp hàn khí — trong người đã thành một khí đoàn âm hàn đặc quánh. Vương Lâm chuẩn bị — xung khiếu lần đầu.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s03"
+}

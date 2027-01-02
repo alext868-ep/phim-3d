@@ -1,0 +1,123 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.2,
+  "tuong": [
+   [
+    -1.9,
+    0,
+    0
+   ],
+   [
+    1.9,
+    0.2,
+    0
+   ],
+   [
+    0,
+    -1.9,
+    90
+   ]
+  ]
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "than-trong",
+   "nv": "vl",
+   "vi": "hong",
+   "pha": [
+    [
+     0,
+     "hoa",
+     {
+      "r": 0.11,
+      "toc": 4
+     }
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": null
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "mau": [
+    0.7,
+    0.85,
+    1.0
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "cham": [
+  [
+   0,
+   5,
+   0.6
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 10,
+    "xa": 0.9,
+    "cao": -0.12
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.22,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.75) saturate(0.7) contrast(1.15)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Tầng một Hoàng Tuyền Thăng Khiếu Quyết — xong.",
+   "at": 2.6
+  }
+ ],
+ "ma": "s10"
+}

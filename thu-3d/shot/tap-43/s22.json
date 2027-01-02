@@ -1,0 +1,92 @@
+{
+ "dai": 6.0,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 1.0,
+  "tuong": [
+   [
+    -1.9,
+    0,
+    0
+   ],
+   [
+    1.9,
+    0.2,
+    0
+   ],
+   [
+    0,
+    -1.9,
+    90
+   ]
+  ]
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": null
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 10,
+    "xa": 0.35
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     0.02,
+     0.08
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "brightness(0.6) saturate(0.3)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Cậu không biết — Hoàng Tuyền Thăng Khiếu Quyết được gọi là quỷ công, chính vì biến hoá kỳ dị quá nhiều: có biến hoá lợi lớn, có biến hoá công tán người vong. Mà lúc này Tư Đồ Nam đang ngủ say — mọi thứ, chỉ có thể tự Vương Lâm giải quyết.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s22"
+}

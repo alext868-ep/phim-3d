@@ -1,0 +1,119 @@
+{
+ "dai": 4.6,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 1.0,
+  "tuong": [
+   [
+    -1.9,
+    0,
+    0
+   ],
+   [
+    1.9,
+    0.2,
+    0
+   ],
+   [
+    0,
+    -1.9,
+    90
+   ]
+  ]
+ },
+ "hu": [
+  {
+   "loai": "trieu-han",
+   "tam": [
+    0,
+    0.8,
+    0
+   ],
+   "r": 2,
+   "toc": 3,
+   "n": 200
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": null
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     0.3,
+     {
+      "surprised": 0.8
+     }
+    ],
+    [
+     2.0,
+     {
+      "sad": 0.7,
+      "surprised": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.2) saturate(0.8) hue-rotate(-12deg)"
+ },
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Hiện tượng này — Hoàng Tuyền Thăng Khiếu Quyết không ghi lấy nửa chữ…",
+   "nghi": true,
+   "at": 1.6,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s21"
+}

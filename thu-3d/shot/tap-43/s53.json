@@ -1,0 +1,112 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "chang-vang",
+ "bc": {
+  "ngoai": true
+ },
+ "hu": [
+  {
+   "loai": "hao-quang",
+   "nv": "dh",
+   "tu": 0,
+   "mau": "tim"
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    -6,
+    13,
+    0
+   ],
+   "r": 1.2,
+   "cao": 2.2,
+   "n": 60,
+   "mau": "tim"
+  }
+ ],
+ "nv": {
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6,
+      0
+     ],
+     "huong": 90,
+     "tay": "sau",
+     "cao": 12
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.7
+   },
+   "nhin": [
+    [
+     0,
+     [
+      4,
+      0,
+      0
+     ]
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.6
+     }
+    ],
+    [
+     3.0,
+     {
+      "sad": 0.5,
+      "angry": 0.8
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dh",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.8) saturate(0.6)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Khu rừng này — không tới bất đắc dĩ, lão thật không muốn vào. Với tu vi của lão, lão cảm nhận rõ — trong rừng có một tồn tại cực kỳ mạnh mẽ; ngay cả lão — cũng không dám trêu vào.",
+   "at": 0.3
+  },
+  {
+   "vai": "dhn",
+   "text": "Nhưng cái chết của Lệ nhi… Ta vào — không động một cây một cỏ, chỉ tìm kẻ thù. Tồn tại kia… chắc sẽ không truy cứu quá.",
+   "nghi": true,
+   "nv": "dh"
+  }
+ ],
+ "ma": "s53"
+}

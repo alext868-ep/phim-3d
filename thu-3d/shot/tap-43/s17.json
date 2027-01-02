@@ -1,0 +1,99 @@
+{
+ "dai": 3.6,
+ "boicanh": "phe-tich",
+ "gio": "chang-vang",
+ "bc": {
+  "han": 0.6,
+  "tuong": [
+   [
+    -1.9,
+    0,
+    0
+   ],
+   [
+    1.9,
+    0.2,
+    0
+   ],
+   [
+    0,
+    -1.9,
+    90
+   ]
+  ]
+ },
+ "hu": [
+  {
+   "loai": "trieu-han",
+   "tam": [
+    0,
+    0.8,
+    0
+   ],
+   "r": 3,
+   "toc": 0.4,
+   "n": 200,
+   "tu": 0.8
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": null
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    3,
+    2.4,
+    5
+   ],
+   "nhin": [
+    0,
+    0.6,
+    0
+   ],
+   "fov": 50
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.2) saturate(0.8) hue-rotate(-12deg)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Thời gian lặng lẽ trôi — màn đêm buông xuống.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s17"
+}

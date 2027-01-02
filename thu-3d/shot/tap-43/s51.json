@@ -1,0 +1,103 @@
+{
+ "dai": 4.0,
+ "boicanh": "man-hoang",
+ "gio": "chang-vang",
+ "bc": {
+  "ngoai": true
+ },
+ "hu": [
+  {
+   "loai": "hao-quang",
+   "nv": "dh",
+   "tu": 0,
+   "mau": "tim"
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    -6,
+    13,
+    0
+   ],
+   "r": 1.2,
+   "cao": 2.2,
+   "n": 60,
+   "mau": "tim"
+  }
+ ],
+ "nv": {
+  "dh": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6,
+      0
+     ],
+     "huong": 90,
+     "tay": "sau",
+     "cao": 12
+    }
+   ],
+   "bieucam_co": {
+    "angry": 1,
+    "sad": 0.3
+   },
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   ],
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dh",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.8,
+    "cao": -0.15
+   },
+   "nhin": {
+    "nv": "dh",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.8) saturate(0.6)"
+ },
+ "chu": [
+  {
+   "text": "Đằng Hoá Nguyên",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 3.8
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dhn",
+   "text": "Lệ nhi — thái gia gia tới báo thù cho con.",
+   "to": 1.0,
+   "at": 0.6,
+   "nv": "dh"
+  }
+ ],
+ "ma": "s51"
+}

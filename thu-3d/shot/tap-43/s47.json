@@ -1,0 +1,111 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.2,
+  "tuong": [
+   [
+    -1.9,
+    0,
+    0
+   ],
+   [
+    1.9,
+    0.2,
+    0
+   ],
+   [
+    0,
+    -1.9,
+    90
+   ]
+  ]
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": null
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "blink": 1
+     }
+    ],
+    [
+     0.8,
+     {
+      "blink": 0,
+      "surprised": 0.3
+     }
+    ],
+    [
+     2.4,
+     {
+      "relaxed": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 15,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Cái đêm vô tình gây ra lối tu điên cuồng ấy — lại mở cho ta một hướng đi mới. Ưu điểm — khỏi phải nói. Nhược điểm — quá nguy hiểm, sơ sẩy là bị nổ tung. Nhưng có kinh nghiệm lần này — lần sau ta sẽ làm có kế hoạch, từng bước một, hạ rủi ro xuống thấp nhất.",
+   "nghi": true,
+   "at": 0.8,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s47"
+}

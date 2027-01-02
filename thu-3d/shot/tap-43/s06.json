@@ -1,0 +1,144 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.2,
+  "tuong": [
+   [
+    -1.9,
+    0,
+    0
+   ],
+   [
+    1.9,
+    0.2,
+    0
+   ],
+   [
+    0,
+    -1.9,
+    90
+   ]
+  ]
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0,
+    1.5,
+    0.1
+   ],
+   "r": 0.2,
+   "cao": 0.4,
+   "n": 16,
+   "mau": "trang"
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": {
+      "spine": [
+       0.15,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.9,
+      "sad": 0.6,
+      "blink": 0.7
+     }
+    ]
+   ],
+   "khong_chop": true
+  }
+ },
+ "cham": [
+  [
+   0,
+   5,
+   0.6
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 15,
+    "xa": 0.6,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    0.6,
+    4
+   ]
+  ]
+ },
+ "am": {
+  "sfx": [
+   [
+    "tim",
+    0.2,
+    0.3,
+    4.8
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Cậu thuộc lòng công pháp — biết đây là phản ứng bình thường trước khi khai khiếu: càng đau, khai khiếu càng gần. Nhưng cơn đau ấy — người thường không chịu nổi: như một lưỡi dao nhọn đâm vào bụng, không ngừng vặn xoáy, cắt xé.",
+   "at": 0.4
+  }
+ ],
+ "ma": "s06"
+}

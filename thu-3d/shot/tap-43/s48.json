@@ -1,0 +1,106 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.2,
+  "tuong": [
+   [
+    -1.9,
+    0,
+    0
+   ],
+   [
+    1.9,
+    0.2,
+    0
+   ],
+   [
+    0,
+    -1.9,
+    90
+   ]
+  ]
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0.3
+     ],
+     "huong": 0,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0.3
+     ],
+     "huong": 180,
+     "tay": "buong",
+     "t0": 1.4,
+     "tu_huong": 0,
+     "xoay": 0.6
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": -30,
+    "xa": 1.6,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Chỗ ở tạm này phải đổi rồi. Đêm qua hút hàn khí tuy nhiều — nhưng phẩm không cao, không đủ để tăng tỉ lệ xung khiếu.",
+   "to": 0.85,
+   "at": 0.3,
+   "nv": "vl"
+  },
+  {
+   "vai": "dan",
+   "text": "Theo công pháp ghi: đất cực âm phẩm càng cao, tỉ lệ xung khiếu tăng càng nhiều."
+  }
+ ],
+ "ma": "s48"
+}

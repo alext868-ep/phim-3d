@@ -1,0 +1,90 @@
+{
+ "dai": 3.2,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.5,
+  "tuong": []
+ },
+ "nv": {
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      -1.2
+     ],
+     "huong": 20,
+     "p": {
+      "handR": [
+       -0.3,
+       1.9,
+       0.0
+      ],
+      "handL": [
+       0.3,
+       1.9,
+       0.0
+      ],
+      "fingR": "palm",
+      "fingL": "palm"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    0,
+    2.6,
+    -1.2
+   ],
+   "co": 2.6
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    0.9,
+    2.6
+   ],
+   "nhin": [
+    0,
+    1.8,
+    -1.2
+   ],
+   "fov": 54
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.6) brightness(0.9)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Lâm đánh một trận với quái nhân da lam, rồi chia đôi phế tích với nó — và được tặng một pháp bảo ảo thuật chuyên để hù người.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

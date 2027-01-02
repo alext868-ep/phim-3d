@@ -1,0 +1,205 @@
+{
+ "dai": 8.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.2,
+  "tuong": [
+   [
+    -1.9,
+    0,
+    0
+   ],
+   [
+    1.9,
+    0.2,
+    0
+   ],
+   [
+    0,
+    -1.9,
+    90
+   ]
+  ]
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "than-trong",
+   "nv": "vl",
+   "vi": "dau",
+   "pha": [
+    [
+     0,
+     "doan",
+     {
+      "r": 0.07,
+      "mau": [
+       0.5,
+       0.8,
+       1
+      ]
+     }
+    ]
+   ],
+   "co": 0.03
+  },
+  {
+   "loai": "than-trong",
+   "nv": "vl",
+   "vi": "nguc",
+   "pha": [
+    [
+     0,
+     "doan",
+     {
+      "r": 0.08,
+      "mau": [
+       0.5,
+       0.8,
+       1
+      ]
+     }
+    ]
+   ],
+   "co": 0.03
+  },
+  {
+   "loai": "than-trong",
+   "nv": "vl",
+   "vi": "hong",
+   "pha": [
+    [
+     0,
+     "doan",
+     {
+      "r": 0.06
+     }
+    ],
+    [
+     1.6,
+     "diem",
+     {
+      "r": 0.08
+     }
+    ],
+    [
+     2.6,
+     "doan",
+     {
+      "r": 0.07
+     }
+    ],
+    [
+     3.6,
+     "diem",
+     {
+      "r": 0.08
+     }
+    ],
+    [
+     4.6,
+     "doan",
+     {
+      "r": 0.08
+     }
+    ],
+    [
+     5.6,
+     "diem",
+     {
+      "r": 0.09
+     }
+    ],
+    [
+     6.6,
+     "tinh-the",
+     {
+      "r": 0.1
+     }
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": null
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "mau": [
+    0.35,
+    0.4,
+    0.5
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 10,
+    "xa": 1.9,
+    "cao": 0.1
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     0.05,
+     0
+    ]
+   },
+   "fov": 36
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.55) saturate(0.4) contrast(1.2)"
+ },
+ "chu": [
+  {
+   "text": "Đan điền · Khí hải · Tổ khiếu",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 7.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ba huyệt khiếu: đan điền ở bụng dưới, khí hải ở ngực, tổ khiếu ở đầu. Mỗi chỗ phải vỡ — lập ba lần tuần hoàn mới thành hàn đan. Chẳng hạn đan điền: tu thành tầng một thì khai khiếu; muốn tầng hai — đan điền phải vỡ trước rồi mở lại. Hoàng Tuyền Thăng Khiếu Quyết chú trọng: không phá không lập — phá trước lập sau.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s04"
+}

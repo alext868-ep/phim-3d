@@ -1,0 +1,144 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 1.0,
+  "tuong": [
+   [
+    -1.9,
+    0,
+    0
+   ],
+   [
+    1.9,
+    0.2,
+    0
+   ],
+   [
+    0,
+    -1.9,
+    90
+   ]
+  ]
+ },
+ "hu": [
+  {
+   "loai": "trieu-han",
+   "tam": [
+    0,
+    0.8,
+    0
+   ],
+   "r": 6,
+   "toc": 2.2,
+   "n": 700
+  },
+  {
+   "loai": "than-trong",
+   "nv": "vl",
+   "vi": "hong",
+   "pha": [
+    [
+     0,
+     "xoay",
+     {
+      "r": 0.22,
+      "toc": 1,
+      "tay": 5
+     }
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": null
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "mau": [
+    0.6,
+    0.75,
+    1.0
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "cham": [
+  [
+   0.6,
+   4.0,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    4,
+    3.2,
+    6
+   ],
+   "nhin": [
+    0,
+    0.6,
+    0
+   ],
+   "fov": 54
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.2) saturate(0.8) hue-rotate(-12deg)"
+ },
+ "am": {
+  "sfx": [
+   [
+    "gio",
+    0.2,
+    0.4,
+    4.6
+   ]
+  ]
+ },
+ "chu": [
+  {
+   "text": "Mười trượng",
+   "kieu": "goc",
+   "tu": 0.6,
+   "den": 4.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Mười trượng quanh cậu — như một cỗ máy xay thịt hàn khí, hút hàn khí gần như vô hạn.",
+   "at": 1.0
+  }
+ ],
+ "ma": "s19"
+}

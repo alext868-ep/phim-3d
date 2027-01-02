@@ -1,0 +1,212 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.2,
+  "tuong": [
+   [
+    -1.9,
+    0,
+    0
+   ],
+   [
+    1.9,
+    0.2,
+    0
+   ],
+   [
+    0,
+    -1.9,
+    90
+   ]
+  ]
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "than-trong",
+   "nv": "vl",
+   "vi": "hong",
+   "pha": [
+    [
+     0,
+     "ho-den",
+     {
+      "r": 0.07,
+      "hut": -0.6
+     }
+    ]
+   ]
+  },
+  {
+   "loai": "hut-tui",
+   "nv": "vl",
+   "tay": "hong",
+   "tu_vi": [
+    0,
+    0.9,
+    0.3
+   ],
+   "r": 0.6,
+   "tu": 0
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.05,
+    0.85,
+    0.15
+   ],
+   "tu": 0.5,
+   "mau": "lam2",
+   "co": 0.08
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.0,
+    0.85,
+    0.15
+   ],
+   "tu": 1.1,
+   "mau": "lam2",
+   "co": 0.08
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.05,
+    0.85,
+    0.15
+   ],
+   "tu": 1.7,
+   "mau": "lam2",
+   "co": 0.08
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.05,
+    0.85,
+    0.15
+   ],
+   "tu": 2.3,
+   "mau": "lam2",
+   "co": 0.08
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.0,
+    0.85,
+    0.15
+   ],
+   "tu": 2.9,
+   "mau": "lam2",
+   "co": 0.08
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.05,
+    0.85,
+    0.15
+   ],
+   "tu": 3.5,
+   "mau": "lam2",
+   "co": 0.08
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.05,
+    0.85,
+    0.15
+   ],
+   "tu": 4.1,
+   "mau": "lam2",
+   "co": 0.08
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": null
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "mau": [
+    0.7,
+    0.85,
+    1.0
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "angry": 0.9,
+      "sad": 0.6,
+      "blink": 0.7
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": -20,
+    "xa": 1.05,
+    "cao": -0.12
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.22,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.75) saturate(0.7) contrast(1.15)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Xung kích hết lần này tới lần khác — tuy tổn binh hao tướng, hàn khí vẫn si tâm không đổi, càng đánh càng hăng, dồn dập tấn công đan điền.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s12"
+}

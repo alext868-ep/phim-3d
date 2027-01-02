@@ -720,6 +720,7 @@ export function thanTrong(k, ctx, o) {
   const basic = (c, cong, op) => new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: op, depthTest: false, depthWrite: false, blending: cong ? THREE.AdditiveBlending : THREE.NormalBlending });
   const loi = them(new THREE.Mesh(new THREE.SphereGeometry(1, 20, 14), basic(0x3a7cff, true, 0.55)));
   const den = them(new THREE.Mesh(new THREE.SphereGeometry(1, 20, 14), basic(0x000000, false, 0.96)));
+  den.renderOrder = 985; // hố đen vẽ trước, hạt sáng đè lên
   const vien = them(new THREE.Mesh(new THREE.TorusGeometry(1, 0.08, 8, 40), basic(0x5aa8ff, true, 0.8)));
   const tt = them(new THREE.Mesh(new THREE.OctahedronGeometry(1, 0), basic(0x2040c0, false, 0.95)));
   const NX = 14, xt = []; for (let i = 0; i < NX; i++) { const g = new THREE.BufferGeometry().setFromPoints([V(0, 0, 0), V(0, 0, 0), V(0, 0, 0), V(0, 0, 0)]); xt.push(them(new THREE.Line(g, new THREE.LineBasicMaterial({ color: 0x40e0b0, transparent: true, opacity: 0.85, depthTest: false, depthWrite: false, blending: THREE.AdditiveBlending })))); }
@@ -740,7 +741,7 @@ export function thanTrong(k, ctx, o) {
         P(Math.cos(a) * r, (hash(i, 6) - 0.5) * R * 0.18, Math.sin(a) * r, c, kieu === 'bup' ? 0.35 + 0.6 * Math.max(0, 1 - nh * 3) : 0.95); } }
     else if (kieu === 'ho-den') { den.visible = true; den.position.copy(C); den.scale.setScalar(R * Math.min(1, d / 0.5) * 0.8); vien.visible = true; vien.position.copy(C); vien.quaternion.copy(q); vien.rotateX(1.2); vien.rotateZ(t * 0.5); vien.scale.setScalar(R * 0.95);
       for (let i = 0; i < 200; i++) { const ph = (t * 0.6 * (p.hut ?? 1) + hash(i, 7)) % 1; const a = hash(i, 8) * 6.283 + ph * 3, r = R * (2.6 - ph * 1.9); const c = (p.trang && i % 2) ? [1, 1, 1] : lam; P(Math.cos(a) * r, (hash(i, 9) - 0.5) * r * 0.5, Math.sin(a) * r, c, 0.9 * ph); } }
-    else if (kieu === 'hoa') { den.visible = true; den.position.copy(C); den.scale.setScalar(R * 1.1); const mix = clamp((u - 0.35) / 0.5, 0, 1);
+    else if (kieu === 'hoa') { den.visible = true; den.position.copy(C); den.scale.setScalar(R * 0.55); const mix = clamp((u - 0.35) / 0.5, 0, 1);
       for (let i = 0; i < 220; i++) { const s = i % 2, f = (i >> 1) / 110; const a = f * 12 + t * toc * (s ? 1 : -1) * (1 - mix * 0.7) + s * Math.PI; const r = R * (0.2 + 0.7 * f) * (1 - mix * 0.3); const c = s ? lam : [1, 1, 1];
         P(Math.cos(a) * r, Math.sin(a * 2 + t * 4) * R * 0.25 * (1 - mix), Math.sin(a) * r, [lerp(c[0], 0.75, mix), lerp(c[1], 0.88, mix), lerp(c[2], 1, mix)], 0.95); } }
     else if (kieu === 'diem') { for (let i = 0; i < 220; i++) { const a = hash(i, 11) * 6.283, e = Math.acos(2 * hash(i, 12) - 1), r = R * (0.3 + 1.2 * hash(i, 13)) * (1 - u * 0.6); P(Math.sin(e) * Math.cos(a + t) * r, Math.cos(e) * r, Math.sin(e) * Math.sin(a + t) * r, lam, 0.5 + 0.5 * Math.sin(t * 8 + i)); }
