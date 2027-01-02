@@ -1,0 +1,33 @@
+s29: tay tuong trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s29: tay tk che mặt t=1.8 → engine hạ tay (sửa shot cho gọn)
+s29: tay tk trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.8 — dùng ấn/ tay tự nhiên, khuỷu gập
+s29: tay tk phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=3.9 — dùng ấn/ tay tự nhiên, khuỷu gập
+s30: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s30: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s30: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s30: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s30: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s31: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s31: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s31: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s31: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s31: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
+s33: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s33: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s33: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s33: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s32: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
+s34: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s35: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s35: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s35: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s35: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
