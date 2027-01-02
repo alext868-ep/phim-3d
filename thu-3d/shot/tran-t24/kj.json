@@ -157,6 +157,7 @@
      "nv:lp"
     ]
    ],
+   "dien_xuat": false,
    "bieucam": [
     [
      0.8,
@@ -229,7 +230,8 @@
      0,
      "nv:tl"
     ]
-   ]
+   ],
+   "dien_xuat": false
   },
   "cm": {
    "ma": "chuong-mon",

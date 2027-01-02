@@ -119,7 +119,7 @@ class Pha:
                 if h.get('hd') == 'bi-day': h['bay'] = round(c(h.pop('_het')) - t0, 3)
                 out.append(h)
             out[0]['t0'] = 0
-            d = dict(ma=spec['ma'], hd=out, nhin=[[0, 'nv:' + tr.doi(id)]])
+            d = dict(ma=spec['ma'], hd=out, nhin=[[0, 'nv:' + tr.doi(id)]], dien_xuat=False)  # võ sĩ: tư thế đánh do công thức lo — tắt cử chỉ hội thoại tự động (dienxuat.js); người xem giữ diễn xuất
             if spec.get('nhip_pha', {}).get(self.ten): d['nhip'] = 2
             for key in ('bieucam', 'gio_toc'):
                 v = spec.get('_' + key, {}).get(self.ten)

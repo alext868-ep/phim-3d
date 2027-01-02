@@ -45,8 +45,8 @@ export const AN = {
   'kiem-quyet': T([-0.02, 1.14, 0.24], [0.03, 1.07, 0.22], { eR: [-0.7, -0.5, 0], eL: [0.7, -0.5, 0], wR: [0, 0, 1.5], wL: [0, 0, 1.3], nR: 'kiem-chi', nL: 'nam-quyet', fx: 'xung', ten: 'kiếm quyết hai tay: kiếm chỉ phải dựng, tay trái nắm bọc' }),
   'ti-ngo': T([-0.03, 0.98, 0.19], [0.03, 1.0, 0.2], { eR: [-0.7, -0.4, 0], eL: [0.7, -0.4, 0], wR: [0, 0, 1.1], wL: [0, 0, 1.1], nR: 'nam-quyet', nL: 'bam-quyet', fx: 'xung', ten: 'tí ngọ quyết trước bụng' }),
   'thai-cuc': T([-0.06, 0.95, 0.2], [0.06, 0.97, 0.21], { eR: [-0.8, -0.3, 0], eL: [0.8, -0.3, 0], wR: [-1.0, 0, 0.4], wL: [-1.0, 0, 0.4], nR: 'om-cau', nL: 'om-cau', fx: 'cau', ten: 'thái cực ấn: hai tay vòng tròn trước đan điền' }),
-  'chuong': T([-0.14, 1.12, 0.38], [0.2, 0.9, 0.06], { eR: [-0.85, -0.5, -0.1], eL: [0.6, 0, -0.4], wR: [0, 0, -1.25], nR: 'chuong', nL: 'mem', fx: 'long-tay', ten: 'chưởng: mở bàn đẩy ra (khuỷu vẫn hơi gập)' }),
-  'song-chuong': T([-0.1, 1.1, 0.36], [0.1, 1.1, 0.36], { eR: [-0.85, -0.5, -0.1], eL: [0.85, -0.5, -0.1], wR: [0, 0, -1.25], wL: [0, 0, -1.25], nR: 'chuong', nL: 'chuong', fx: 'long-tay', ten: 'song chưởng' }),
+  'chuong': T([-0.14, 1.08, 0.3], [0.2, 0.9, 0.06], { eR: [-0.85, -0.5, -0.1], eL: [0.6, 0, -0.4], wR: [0, 0, -1.25], nR: 'chuong', nL: 'mem', fx: 'long-tay', ten: 'chưởng: mở bàn đẩy ra (khuỷu vẫn hơi gập)' }),
+  'song-chuong': T([-0.1, 1.06, 0.3], [0.1, 1.06, 0.3], { eR: [-0.85, -0.5, -0.1], eL: [0.85, -0.5, -0.1], wR: [0, 0, -1.25], wL: [0, 0, -1.25], nR: 'chuong', nL: 'chuong', fx: 'long-tay', ten: 'song chưởng' }),
   'trao': T([-0.16, 1.16, 0.32], [0.2, 0.95, 0.08], { eR: [-0.8, -0.5, 0], eL: [0.6, 0, -0.4], wR: [0.35, 0, -0.9], nR: 'trao', nL: 'mem', fx: 'long-tay', ten: 'trảo: móng vuốt' }),
   'tu-linh': T([-0.07, 0.98, 0.25], [0.06, 1.14, 0.23], { eR: [-0.8, -0.4, 0], eL: [0.8, -0.3, 0.1], wR: [-1.2, 0, 0.3], wL: [1.3, 0, 0.3], nR: 'om-cau', nL: 'om-cau', fx: 'tu-linh', ten: 'tụ linh: hai tay ôm khối cầu trước bụng/ ngực (dưới ngửa, trên úp)' }),
   'dan-luc': T([-0.3, 1.02, 0.2], [0.28, 1.08, 0.18], { eR: [-0.8, -0.5, 0], eL: [0.8, -0.5, 0], wR: [0, 0, -0.6], wL: [0, 0, -0.6], nR: 'mem', nL: 'mem', fx: 'vet', dan: true, ten: 'dẫn lực: hai tay lướt theo đường cong dẫn luồng linh khí' }),
@@ -114,10 +114,11 @@ export function theoDoiGiu(nv, p, t) {
   for (const s of ['R', 'L']) { const h = p['hand' + s]; const x = g[s]; if (!h?.isVector3 || !x.h || h.distanceTo(x.h) > 0.06 || t < x.t0) { x.h = h?.isVector3 ? h.clone() : null; x.t0 = t; } out[s] = t - x.t0; }
   return Math.max(out.R, out.L);
 }
+const NAM_NGA = new Set(['nam', 'nam-ngat', 'nga', 'bi-day', 'ngoi-bet', 'roi', 'quy']);
 // kiểm tra sau khi đặt xương: cánh tay gần ngang mặt đất + khuỷu gần thẳng liên tục > 1 s → báo
 const _a = new THREE.Vector3(), _b = new THREE.Vector3(), _c = new THREE.Vector3();
-export function kiemCuongThi(nv, id, tt, FPS, canh) {
-  const st = nv._ktCT ||= { R: 0, L: 0, bao: {} };
+export function kiemCuongThi(nv, id, tt, FPS, canh, hdCur) {
+  const st = nv._ktCT ||= { R: 0, L: 0, bao: {} }; if (NAM_NGA.has(hdCur)) { st.R = st.L = 0; return; } // nằm/ ngã/ bị hất: tay ngang mặt đất là đúng
   for (const [s, sd] of [['R', 'right'], ['L', 'left']]) { const U = nv.B(sd + 'UpperArm'), Lo = nv.B(sd + 'LowerArm'), H = nv.B(sd + 'Hand'); if (!U || !Lo || !H) continue;
     U.getWorldPosition(_a); Lo.getWorldPosition(_b); H.getWorldPosition(_c);
     const u1 = _b.clone().sub(_a).normalize(), u2 = _c.clone().sub(_b).normalize(); const ngang = Math.abs(Math.asin(clamp(u1.y, -1, 1))) < 0.35, thang = u1.dot(u2) > Math.cos(0.35);

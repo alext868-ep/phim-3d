@@ -161,6 +161,7 @@
      "nv:lp"
     ]
    ],
+   "dien_xuat": false,
    "quyet": [
     [
      0.0,
@@ -237,7 +238,8 @@
      0,
      "nv:tl"
     ]
-   ]
+   ],
+   "dien_xuat": false
   },
   "cm": {
    "ma": "chuong-mon",

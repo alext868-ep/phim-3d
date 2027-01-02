@@ -79,6 +79,13 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## CẢNH ĐÁNH LƯỢT 15 — tự soát `tran-t24-nhap` 14:00Z (phim-canh-danh 03/01/2027)
+- **Được**: thoại bản cũ đủ, bệ đá tu di mới (kiến trúc lượt 10), dư âm Triệu Long nằm thấy rõ trên sân (đám đông dạt + cẩu máy), cận tay kiếm chỉ có linh khí.
+- **Lỗi mới**: trong các nhịp bình luận, võ sĩ (Triệu Long) **đứng đưa tay lên đầu như gãi** — lớp diễn xuất tự động (dienxuat.js, phim-dien-xuat) chèn cử chỉ hội thoại vào người đang thủ thế; log còn báo "cương thi" sai khi Triệu Long đang nằm.
+- **Sửa tầng chung**: võ sĩ trong `tran_dau`/ `tran_kich_ban` và người ra/ nhận đòn engine tự nhận ở shot đánh cũ → `dien_xuat: false` (người xem vẫn diễn phản ứng); luật kiểm cương thi bỏ qua nằm/ ngã/ bị hất/ quỳ; ấn chưởng/ song chưởng gập khuỷu hơn.
+- **phim-dien-xuat** lưu ý: dienxuat.js ghi "ngoài cảnh đánh" nhưng chưa tự bỏ qua shot đánh — nên kiểm `laDanhThat(S)` (trandau.js) hoặc `dien_xuat` của nhân vật trước khi chèn cử chỉ.
+- **Mac**: render lại nháp `tran-t24` + `mau-canh-danh` (đầu `xuat/HANG-RENDER.txt`). RENDER LẠI tập cũ có đánh: engine tự áp (gộp v4).
+
 ## CẢNH ĐÁNH LƯỢT 14 — hiệu ứng HOÁ TƯỢNG BĂNG (phim-canh-danh 03/01/2027)
 - Tập 53 (sẵn cho Mac) cần "người bị giết hoá tượng băng lam rồi đổ"; shot viết tay chỉ nhuộm áo lam (`mau`) → mặt, tóc, áo tối vẫn như thường. Mới: `engine/hoabang.js` — vỏ băng lam trong phủ toàn thân, băng lan chân → đầu, đứng hình, tóc áo thôi bay, lấp lánh + hơi lạnh, vỡ vụn (`bang_vo`) mảnh băng văng rơi nảy, tiếng ngân/ vỡ. Tự nhận shot cũ (`khong_chop` + `mau` lam) → **T53 render là có ngay** (đã thử khung T53 s28: ba người thành tượng băng trọn vẹn).
 - **phim-3d** (T53–T59, cực cảnh): người bị giết ghi `bang: t` + `bang_vo` thay cho nhuộm `mau` — có cảnh băng lan + vỡ vụn thay vì đứng đổ.

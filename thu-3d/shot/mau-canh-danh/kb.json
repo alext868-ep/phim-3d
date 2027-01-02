@@ -352,7 +352,8 @@
      0,
      "nv:lp"
     ]
-   ]
+   ],
+   "dien_xuat": false
   },
   "lp": {
    "ma": "nam-thuy-linh-can",
@@ -635,7 +636,8 @@
      0,
      "nv:tl"
     ]
-   ]
+   ],
+   "dien_xuat": false
   },
   "cm": {
    "ma": "chuong-mon",

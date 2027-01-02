@@ -112,6 +112,7 @@ export function chenMayDanh(S, TG, DAI, vaMax) {
   if (!B) B = chinh[chinh.length - 1];
   const pb = viNV(B[1]); const A = chinh.filter(c => c !== B).sort((x, y) => { const p = viNV(x[1]), q = viNV(y[1]); return Math.hypot(p[0] - pb[0], p[1] - pb[1]) - Math.hypot(q[0] - pb[0], q[1] - pb[1]); })[0];
   const b = B[0], a = A ? A[0] : null, d = B[1];
+  for (const x of [B, A]) if (x && x[1].dien_xuat == null) x[1].dien_xuat = false; // võ sĩ đang đánh: không chèn cử chỉ hội thoại tự động (dienxuat.js) — người xem vẫn diễn
   // 4) người nhận: tóc áo giật + bụi chân (nếu shot chưa có)
   if (!d.gio_toc && pb) { const pa = a ? viNV(A[1]) : [pb[0] - 1, pb[1]]; const dx = pb[0] - pa[0], dz = pb[1] - pa[1], L = Math.hypot(dx, dz) || 1; d.gio_toc = [[tva, [dx / L * 2.4, 0.6, dz / L * 2.4]], [tva + 0.9, [0, 0.2, 0]]]; }
   if (pb && !(S.hu || []).some(h => h.loai === 'bui-no' && Math.abs((h.tu ?? 0) - tva) < 0.6)) (S.hu ||= []).push({ loai: 'bui-no', vi: [pb[0], (((d.hd || [])[0] || {}).cao || 0) + 0.03, pb[1]], tu: tva + 0.03, co: 0.5 });

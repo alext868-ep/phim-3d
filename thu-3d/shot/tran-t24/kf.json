@@ -85,7 +85,8 @@
      0,
      "nv:lp"
     ]
-   ]
+   ],
+   "dien_xuat": false
   },
   "lp": {
    "ma": "nam-thuy-linh-can",
@@ -153,6 +154,7 @@
      "nv:tl"
     ]
    ],
+   "dien_xuat": false,
    "quyet": [
     [
      0.1,
