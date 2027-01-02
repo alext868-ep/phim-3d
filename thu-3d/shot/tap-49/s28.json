@@ -1,0 +1,101 @@
+{
+ "dai": 6.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": true
+ },
+ "nv": {
+  "p": {
+   "ma": "phac-nam-tu-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3,
+      -10
+     ],
+     "huong": 150,
+     "tay": "sau"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -3,
+      -10
+     ],
+     "huong": 150,
+     "tay": "chap",
+     "t0": 3.6
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -3,
+      -10
+     ],
+     "huong": 150,
+     "p": {
+      "spine": [
+       0.35,
+       0,
+       0
+      ],
+      "handR": [
+       -0.05,
+       1.15,
+       0.3
+      ],
+      "handL": [
+       0.05,
+       1.15,
+       0.3
+      ],
+      "fingR": "om",
+      "fingL": "om"
+     },
+     "t0": 3.8
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.4,
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "p",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "p",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Càng thấy nhiều — lão càng sợ. Càng sợ — lão càng không cam: không cam cả đời mắc kẹt ở Nguyên Anh. Năm trăm năm vực ngoại cho lão biết — trên Nguyên Anh, ngoài Hoá Thần, còn có Anh biến.",
+   "at": 0.3
+  },
+  {
+   "vai": "pnt",
+   "text": "Sứ giả — Phác Nam Tử của Huyền Đạo Tông bái kiến.",
+   "nv": "p"
+  }
+ ],
+ "ma": "s28"
+}

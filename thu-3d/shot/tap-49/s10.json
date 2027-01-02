@@ -1,0 +1,82 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "bang",
+  "dong": -3
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       0.02,
+       1.2,
+       0.15
+      ],
+      "fingR": "palm"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.3,
+    "angry": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": -20,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Tiếc là Tư Đồ vẫn ngủ say — không thì với kiến thức của lão, ắt đoán ra đối phương đang nghĩ gì. Giờ chỉ có thể tìm dịp trốn khỏi đây. Nhưng đã tới rồi — thì cứ mượn chỗ này tu luyện một phen.",
+   "to": 0.8,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s10"
+}

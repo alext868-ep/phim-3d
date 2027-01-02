@@ -1,0 +1,206 @@
+{
+ "dai": 5.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": true,
+  "cot": -9,
+  "ho": -9,
+  "dau": [
+   -9,
+   99
+  ]
+ },
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -3,
+    1.3,
+    -10
+   ],
+   "tu": 0.4,
+   "mau": "trang",
+   "co": 0.15
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -1.4,
+    1.3,
+    -9.0
+   ],
+   "tu": 0.4,
+   "mau": "trang",
+   "co": 0.15
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -5.4,
+    1.3,
+    -7.2
+   ],
+   "tu": 0.4,
+   "mau": "trang",
+   "co": 0.15
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    6,
+    1.3,
+    -7
+   ],
+   "tu": 0.4,
+   "mau": "trang",
+   "co": 0.15
+  }
+ ],
+ "nv": {
+  "p": {
+   "ma": "phac-nam-tu-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3,
+      -10
+     ],
+     "huong": 150,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "surprised": 0.8
+   },
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      140,
+      -8
+     ]
+    ]
+   ]
+  },
+  "dt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.4,
+      -9.0
+     ],
+     "huong": 170,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "surprised": 0.8
+   },
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      140,
+      -8
+     ]
+    ]
+   ]
+  },
+  "d0": {
+   "ma": "dao-nhan-toc-trang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.4,
+      -7.2
+     ],
+     "huong": 140,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "surprised": 0.8
+   },
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      140,
+      -8
+     ]
+    ]
+   ]
+  },
+  "d1": {
+   "ma": "lao-gay-thien-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6,
+      -7
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "surprised": 0.8
+   },
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      140,
+      -8
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.0,
+    0
+   ],
+   "nhin": [
+    0,
+    2.4,
+    -10
+   ],
+   "fov": 64
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    0,
+    5
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Không ai nghi ngờ: chỉ cần đối phương nhìn thêm một lát — nguyên anh trong người họ sẽ không chịu nổi uy áp mà tự nổ.",
+   "at": 0.4
+  }
+ ],
+ "ma": "s44"
+}

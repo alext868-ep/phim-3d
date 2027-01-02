@@ -1,0 +1,75 @@
+{
+ "dai": 7.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "bang",
+  "dong": -3
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.4,
+    "sad": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Nhưng ở đây — ta luôn có một cảm giác nguy hiểm. Nhất là lúc nãy đối diện Dạ Tự Tại: thần thái lão trông không có gì khác thường — mà lòng ta cứ như bị một con rắn độc nhìn chằm chằm. Cảm giác ấy — khi lão chú ý tới A Ngốc — mới chuyển từ ta sang A Ngốc. Dù vậy — không được lơi cảnh giác. Dạ Tự Tại này — nhất định không có ý tốt.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s09"
+}

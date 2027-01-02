@@ -1,0 +1,206 @@
+{
+ "dai": 9.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": true,
+  "cot": -9,
+  "ho": -9,
+  "dau": [
+   -9,
+   99
+  ]
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    -4.800000000000001,
+    0.05,
+    -11
+   ],
+   "co": 2.0
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    -3.2,
+    0.05,
+    -11
+   ],
+   "co": 2.0
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    -1.6,
+    0.05,
+    -11
+   ],
+   "co": 2.0
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    0.0,
+    0.05,
+    -11
+   ],
+   "co": 2.0
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    1.6,
+    0.05,
+    -11
+   ],
+   "co": 2.0
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    3.2,
+    0.05,
+    -11
+   ],
+   "co": 2.0
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    4.800000000000001,
+    0.05,
+    -11
+   ],
+   "co": 2.0
+  }
+ ],
+ "nv": {
+  "p": {
+   "ma": "phac-nam-tu-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3,
+      -10
+     ],
+     "huong": 150,
+     "tay": "sau"
+    }
+   ]
+  },
+  "dt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.4,
+      -9.0
+     ],
+     "huong": 170,
+     "tay": "sau"
+    }
+   ]
+  },
+  "d0": {
+   "ma": "dao-nhan-toc-trang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.4,
+      -7.2
+     ],
+     "huong": 140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "d1": {
+   "ma": "lao-gay-thien-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6,
+      -7
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "sg": {
+   "ma": "lam-dich-su-gia",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      -12.8
+     ],
+     "huong": -20,
+     "p": {
+      "cao": 6,
+      "spine": [
+       0.2,
+       0,
+       0
+      ],
+      "head": [
+       -0.4,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    40,
+    30
+   ],
+   "nhin": [
+    0,
+    140,
+    -12
+   ],
+   "fov": 58
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    0.4,
+    8
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "cmt",
+   "text": "Trong vực ngoại chiến trường mà phát hiện một hạt châu thế này — lập tức nộp lên! Người nộp được tặng một pháp bảo cấp Anh biến; môn phái được tặng mười cỗ thi luyện tu vi ngang Hoá Thần; tu chân quốc sở tại được thăng một cấp. Nhưng kẻ nào dám giữ làm của riêng — cả nước ấy bị giết sạch! Lâm Dịch — đây là tin cao tầng liên minh các nước cùng phát, mấy hôm nữa ngươi sẽ nhận được.",
+   "to": 1.15,
+   "at": 0.3
+  }
+ ],
+ "ma": "s50"
+}

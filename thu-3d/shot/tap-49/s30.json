@@ -1,0 +1,125 @@
+{
+ "dai": 5.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": true
+ },
+ "nv": {
+  "p": {
+   "ma": "phac-nam-tu-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3,
+      -10
+     ],
+     "huong": 150,
+     "tay": "sau"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -3,
+      -10
+     ],
+     "huong": 150,
+     "p": {
+      "handR": [
+       -0.1,
+       1.2,
+       0.45
+      ],
+      "handL": [
+       0.1,
+       1.2,
+       0.45
+      ],
+      "fingR": "palm",
+      "fingL": "palm",
+      "spine": [
+       0.2,
+       0,
+       0
+      ]
+     },
+     "t0": 0.4
+    }
+   ],
+   "cam": [
+    [
+     "tui",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.04
+      ]
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:sg"
+    ]
+   ]
+  },
+  "sg": {
+   "ma": "lam-dich-su-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -14.8
+     ],
+     "huong": -20,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   },
+   "nhin": [
+    [
+     0,
+     "nv:p"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "p",
+    "bo": "nguc",
+    "goc": -40,
+    "xa": 1.4,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "p",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "pnt",
+   "text": "Sứ giả đại nhân — đây là vật liệu tôi thu thập sau khi trở về; trong đó có mấy món ngài từng chỉ định.",
+   "at": 0.3,
+   "nv": "p"
+  }
+ ],
+ "ma": "s30"
+}

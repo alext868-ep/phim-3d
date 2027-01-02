@@ -32,9 +32,9 @@ NEN = {'suoi': lambda d: 0.6 * A.vut(d, 1, 1500, 6000)[:int(d * A.SR)] if d > 0.
 
 # N6(a) backlog v04: hồ sơ giọng theo nhóm — edge-tts tiếng Việt chỉ có 2 giọng, nên tô thêm chất giọng lúc trộn (không cần tạo lại mp3)
 NHOM_GIONG = {
-    'gia': {'gia', 'ton', 'alg', 'tdn', 'pnt', 'bc', 'lln', 'dga', 'dhn', 'nvu'},      # lão nhân: run nhẹ, tối, hơi khàn
+    'gia': {'gia', 'ton', 'alg', 'tdn', 'pnt', 'bc', 'lln', 'dga', 'dhn', 'nvu', 'lgt'},      # lão nhân: run nhẹ, tối, hơi khàn
     'phan': {'tam', 'tsh', 'vt', 'bd', 'bd2', 'bd3', 'bt', 'lt', 'dhn'},         # phản diện: dày trầm, vang lạnh
-    'quai': {'tm', 'qn', 'qt', 'tk', 'na', 'bdvl', 'dtt', 'ls'},                             # quái/ thi khôi/ quan tài: đục, méo nhẹ, vang hang
+    'quai': {'tm', 'qn', 'qt', 'tk', 'na', 'bdvl', 'dtt', 'ls', 'cmt'},                             # quái/ thi khôi/ quan tài: đục, méo nhẹ, vang hang
     'nu_gia': {'lpn'},                                                          # nữ lớn tuổi: run nhẹ, tối
     'thieu': {'vl', 'vh', 'tsd', 'tl', 'ldx'},                                         # thiếu niên: sáng, gọn
 }

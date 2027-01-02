@@ -1,0 +1,254 @@
+{
+ "dai": 4.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": true
+ },
+ "nv": {
+  "p": {
+   "ma": "phac-nam-tu-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3,
+      -10
+     ],
+     "huong": 150,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:sg"
+    ]
+   ]
+  },
+  "sg": {
+   "ma": "lam-dich-su-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -14.8
+     ],
+     "huong": -20,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      -14.8
+     ],
+     "huong": -20,
+     "p": {
+      "handR": [
+       -0.2,
+       1.8,
+       0.3
+      ],
+      "handL": [
+       0.2,
+       1.6,
+       0.3
+      ],
+      "fingR": "chi",
+      "fingL": "chi"
+     },
+     "t0": 0.4
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.4
+   }
+  },
+  "ho": {
+   "ma": "tran-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.2,
+      -9.5
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "ng": {
+   "ma": "tran-nghien",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4.2,
+      -9.0
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ]
+  },
+  "a0": {
+   "ma": "lao-gay-thien-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6,
+      -7
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "a1": {
+   "ma": "de-tu-vo-phong",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.4,
+      -5.6
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "a2": {
+   "ma": "trung-nien-mat-lanh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7.0,
+      -5.0
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "a3": {
+   "ma": "dao-nhan-toc-trang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.4,
+      -7.2
+     ],
+     "huong": 140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "a4": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -6.2,
+      -5.8
+     ],
+     "huong": 140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "a5": {
+   "ma": "tam-to",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -4.4,
+      -5.2
+     ],
+     "huong": 140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "a6": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      8.4,
+      -3.4
+     ],
+     "huong": -120,
+     "tay": "buong"
+    }
+   ]
+  },
+  "a7": {
+   "ma": "ma-truong-lao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -7.6,
+      -4.2
+     ],
+     "huong": 130,
+     "tay": "buong"
+    }
+   ]
+  },
+  "dt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.4,
+      -9.0
+     ],
+     "huong": 170,
+     "tay": "sau"
+    }
+   ]
+  }
+ },
+ "cham": [
+  [
+   0.6,
+   3.0,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "sg",
+    "bo": "nguc",
+    "goc": -30,
+    "xa": 1.6,
+    "cao": -0.3
+   },
+   "nhin": {
+    "nv": "sg",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "ma": "s36"
+}

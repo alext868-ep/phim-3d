@@ -1,0 +1,154 @@
+{
+ "dai": 5.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": true,
+  "cot": -9,
+  "ho": -9,
+  "dau": [
+   0.4,
+   99
+  ]
+ },
+ "nv": {
+  "p": {
+   "ma": "phac-nam-tu-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3,
+      -10
+     ],
+     "huong": 150,
+     "tay": "sau"
+    }
+   ]
+  },
+  "dt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.4,
+      -9.0
+     ],
+     "huong": 170,
+     "tay": "sau"
+    }
+   ]
+  },
+  "d0": {
+   "ma": "dao-nhan-toc-trang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.4,
+      -7.2
+     ],
+     "huong": 140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "d1": {
+   "ma": "lao-gay-thien-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6,
+      -7
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "sg": {
+   "ma": "lam-dich-su-gia",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      -12.8
+     ],
+     "huong": -20,
+     "p": {
+      "cao": 6,
+      "spine": [
+       0.2,
+       0,
+       0
+      ],
+      "head": [
+       -0.4,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  }
+ },
+ "cham": [
+  [
+   0.6,
+   4.0,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    4,
+    30
+   ],
+   "nhin": [
+    0,
+    140,
+    -20
+   ],
+   "fov": 68
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    0.6,
+    0.8
+   ]
+  ],
+  "va": [
+   [
+    1.4,
+    0.15
+   ]
+  ]
+ },
+ "am": {
+  "sfx": [
+   [
+    "gio-manh",
+    0.4,
+    0.7,
+    4.4
+   ],
+   [
+    "gam",
+    1.4,
+    0.8
+   ]
+  ]
+ },
+ "ma": "s43"
+}

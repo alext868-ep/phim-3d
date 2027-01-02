@@ -1,0 +1,130 @@
+{
+ "dai": 4.6,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "bang",
+  "dong": -3,
+  "khi": -3
+ },
+ "hu": [
+  {
+   "loai": "qua-cau",
+   "vi": [
+    0.55,
+    1.35,
+    0
+   ],
+   "r": 0.07,
+   "mau": [
+    0.55,
+    0.75,
+    1.0
+   ],
+   "tu": 0.8
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.55,
+    1.35,
+    0
+   ],
+   "tu": 1.8,
+   "mau": "lam2",
+   "co": 0.35
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.1,
+       1.2,
+       0.4
+      ],
+      "handL": [
+       0.1,
+       1.2,
+       0.4
+      ],
+      "fingR": "chi",
+      "fingL": "chi"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     2.0,
+     {
+      "surprised": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "cham": [
+  [
+   0.6,
+   3.6,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.35000000000000003,
+    1.4000000000000001,
+    0.9
+   ],
+   "nhin": [
+    0.55,
+    1.35,
+    0
+   ],
+   "fov": 38
+  }
+ ],
+ "chu": [
+  {
+   "text": "Địa âm · phổ thông nhất phẩm",
+   "kieu": "goc",
+   "tu": 2.4,
+   "den": 4.4
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Địa âm — phổ thông nhất phẩm……",
+   "to": 0.7,
+   "at": 2.2,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s13"
+}

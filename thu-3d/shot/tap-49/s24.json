@@ -1,0 +1,70 @@
+{
+ "dai": 6.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": true
+ },
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -3,
+    1.2,
+    -10
+   ],
+   "tu": 0.4,
+   "mau": "trang",
+   "co": 0.5
+  }
+ ],
+ "nv": {
+  "p": {
+   "ma": "phac-nam-tu-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      200,
+      200
+     ],
+     "huong": 0
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -3,
+      -10
+     ],
+     "huong": 150,
+     "tay": "sau",
+     "t0": 0.5
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -8,
+    1.6,
+    -4
+   ],
+   "nhin": [
+    -3,
+    1.4,
+    -10
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Lão dù sao cũng là người kết anh năm trăm năm trước duy nhất còn sống ở Triệu quốc; tu vi đã tới đỉnh Nguyên Anh trung kỳ, lúc nào cũng có thể vào hậu kỳ. Thêm năm trăm năm rèn ở vực ngoại chiến trường — hiện tại, lão ngồi vững ngôi đệ nhất nhân giới tu chân Triệu quốc.",
+   "at": 0.8
+  }
+ ],
+ "ma": "s24"
+}

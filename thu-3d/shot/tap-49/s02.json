@@ -1,0 +1,53 @@
+{
+ "dai": 2.6,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": true
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    6,
+    30
+   ],
+   "nhin": [
+    0,
+    30,
+    -20
+   ],
+   "fov": 50
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0)"
+ },
+ "chu": [
+  {
+   "text": "TIÊN NGHỊCH",
+   "phu": "Tập 49: Biến lớn",
+   "kieu": "tieu-de",
+   "tu": 0.2,
+   "den": 2.4
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "trong",
+    0.2,
+    0.6
+   ],
+   [
+    "chuong",
+    0.3,
+    0.3,
+    2.5
+   ]
+  ],
+  "nhac": "im"
+ },
+ "ma": "s02"
+}

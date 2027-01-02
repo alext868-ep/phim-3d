@@ -1,0 +1,95 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "sau"
+ },
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    1.2,
+    -1
+   ],
+   "tu": 1.0,
+   "mau": "lam2",
+   "co": 0.6
+  }
+ ],
+ "nv": {
+  "dt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": 0,
+     "cao": 0.55
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      200,
+      200
+     ],
+     "huong": 0,
+     "t0": 1.0
+    }
+   ],
+   "bieucam": [
+    [
+     0.2,
+     {
+      "blink": 0,
+      "angry": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "cham": [
+  [
+   0.4,
+   2.0,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.6,
+    2.6
+   ],
+   "nhin": [
+    0,
+    1.1,
+    -1
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "va": [
+   [
+    1.0,
+    0.12
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dtt2",
+   "text": "Lão phu rời đi mấy ngày. Đại trận phong bế. Kẻ nào dám xông trận — giết không tha!",
+   "vong": true,
+   "at": 1.2
+  }
+ ],
+ "ma": "s20"
+}

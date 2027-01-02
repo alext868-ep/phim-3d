@@ -1,0 +1,154 @@
+{
+ "dai": 4.6,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": true,
+  "cot": -9,
+  "ho": -9
+ },
+ "nv": {
+  "p": {
+   "ma": "phac-nam-tu-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3,
+      -10
+     ],
+     "huong": 150,
+     "tay": "sau"
+    }
+   ]
+  },
+  "dt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.4,
+      -9.0
+     ],
+     "huong": 170,
+     "tay": "sau"
+    }
+   ]
+  },
+  "d0": {
+   "ma": "dao-nhan-toc-trang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.4,
+      -7.2
+     ],
+     "huong": 140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "d1": {
+   "ma": "lao-gay-thien-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6,
+      -7
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "sg": {
+   "ma": "lam-dich-su-gia",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       0,
+       0,
+       -14.8
+      ],
+      [
+       1.6,
+       0,
+       6,
+       -12.8
+      ]
+     ],
+     "lech": -20
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      -12.8
+     ],
+     "huong": -20,
+     "p": {
+      "cao": 6,
+      "spine": [
+       0.2,
+       0,
+       0
+      ],
+      "head": [
+       -0.4,
+       0,
+       0
+      ],
+      "handR": [
+       -0.05,
+       1.15,
+       0.3
+      ],
+      "handL": [
+       0.05,
+       1.15,
+       0.3
+      ],
+      "fingR": "om",
+      "fingL": "om"
+     },
+     "t0": 1.6
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.2,
+    "angry": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4,
+    2,
+    -4
+   ],
+   "nhin": {
+    "nv": "sg",
+    "bo": "nguc"
+   },
+   "fov": 48
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "lds",
+   "text": "Giám sát sứ tu chân quốc cấp ba — Lâm Dịch — cung nghênh sứ giả liên minh giá lâm!",
+   "to": 1.1,
+   "at": 1.8,
+   "nv": "sg"
+  }
+ ],
+ "ma": "s42"
+}

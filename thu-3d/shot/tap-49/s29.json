@@ -1,0 +1,89 @@
+{
+ "dai": 5.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": true
+ },
+ "nv": {
+  "p": {
+   "ma": "phac-nam-tu-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3,
+      -10
+     ],
+     "huong": 150,
+     "tay": "sau"
+    }
+   ]
+  },
+  "sg": {
+   "ma": "lam-dich-su-gia",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      0,
+      -16.0
+     ],
+     "den": [
+      0,
+      -14.8
+     ],
+     "t0": 1.2,
+     "t1": 2.6
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -14.8
+     ],
+     "huong": -20,
+     "tay": "buong",
+     "t0": 2.6
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4.5,
+    1.8,
+    -6
+   ],
+   "nhin": [
+    -0.8,
+    1.2,
+    -13.5
+   ],
+   "fov": 50
+  }
+ ],
+ "chu": [
+  {
+   "text": "Lâm Dịch — giám sát sứ",
+   "kieu": "goc",
+   "tu": 2.6,
+   "den": 4.8
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "lds",
+   "text": "Phác Nam Tử — ta với ngươi cũng coi như người quen cũ rồi, không cần câu nệ.",
+   "vong": true,
+   "at": 0.2,
+   "nv": "sg"
+  }
+ ],
+ "ma": "s29"
+}

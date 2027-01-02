@@ -1,0 +1,130 @@
+{
+ "dai": 5.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": true,
+  "cot": -9,
+  "ho": -9
+ },
+ "hu": [
+  {
+   "loai": "cuon-gio",
+   "tam": [
+    0,
+    0.5,
+    -12
+   ],
+   "r": 14,
+   "cao": 3,
+   "tu": 0.6,
+   "den": 5
+  },
+  {
+   "loai": "la-bay",
+   "vi": [
+    0,
+    1,
+    -9
+   ],
+   "r": 10,
+   "tu": 0.6,
+   "n": 60
+  }
+ ],
+ "nv": {
+  "p": {
+   "ma": "phac-nam-tu-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3,
+      -10
+     ],
+     "huong": 150,
+     "tay": "sau"
+    }
+   ]
+  },
+  "dt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.4,
+      -9.0
+     ],
+     "huong": 170,
+     "tay": "sau"
+    }
+   ]
+  },
+  "d0": {
+   "ma": "dao-nhan-toc-trang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.4,
+      -7.2
+     ],
+     "huong": 140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "d1": {
+   "ma": "lao-gay-thien-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6,
+      -7
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -8,
+    1.6,
+    -2
+   ],
+   "nhin": [
+    -3,
+    1.4,
+    -8
+   ],
+   "fov": 50,
+   "den": {
+    "vi": [
+     8,
+     1.6,
+     -2
+    ],
+    "nhin": [
+     3,
+     1.4,
+     -8
+    ]
+   }
+  }
+ ],
+ "chu": [
+  {
+   "text": "Phác Nam Tử · Dạ Tự Tại · đạo nhân tóc trắng (Phiêu Miểu Tông) · lão gầy (Thiên Đạo Môn)",
+   "kieu": "goc",
+   "tu": 0.6,
+   "den": 4.6
+  }
+ ],
+ "ma": "s41"
+}

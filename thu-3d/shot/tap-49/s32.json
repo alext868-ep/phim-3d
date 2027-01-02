@@ -1,0 +1,214 @@
+{
+ "dai": 5.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": true
+ },
+ "hu": [
+  {
+   "loai": "vet-sang",
+   "a": [
+    40,
+    30,
+    20
+   ],
+   "b": [
+    3.2,
+    1,
+    -9.5
+   ],
+   "tu": 0,
+   "den": 0.8,
+   "mau": "do2"
+  },
+  {
+   "loai": "vet-sang",
+   "a": [
+    44,
+    30,
+    24
+   ],
+   "b": [
+    4.2,
+    1,
+    -9.0
+   ],
+   "tu": 0.1,
+   "den": 0.9,
+   "mau": "do2"
+  }
+ ],
+ "nv": {
+  "p": {
+   "ma": "phac-nam-tu-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3,
+      -10
+     ],
+     "huong": 150,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:sg"
+    ]
+   ]
+  },
+  "sg": {
+   "ma": "lam-dich-su-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -14.8
+     ],
+     "huong": -20,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   },
+   "nhin": [
+    [
+     0,
+     "nv:p"
+    ]
+   ]
+  },
+  "ho": {
+   "ma": "tran-hoan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      200,
+      200
+     ],
+     "huong": 0
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      3.2,
+      -9.5
+     ],
+     "huong": -150,
+     "tay": "buong",
+     "t0": 0.8
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      3.2,
+      -9.5
+     ],
+     "huong": -150,
+     "p": {
+      "spine": [
+       0.3,
+       0,
+       0
+      ],
+      "handR": [
+       -0.05,
+       1.15,
+       0.3
+      ],
+      "handL": [
+       0.05,
+       1.15,
+       0.3
+      ],
+      "fingR": "om",
+      "fingL": "om"
+     },
+     "t0": 1.0
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3,
+    "angry": 0.3
+   }
+  },
+  "ng": {
+   "ma": "tran-nghien",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      200,
+      200
+     ],
+     "huong": 0
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      4.2,
+      -9.0
+     ],
+     "huong": -150,
+     "tay": "buong",
+     "t0": 0.9
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      4.2,
+      -9.0
+     ],
+     "huong": -150,
+     "p": {
+      "spine": [
+       0.25,
+       0,
+       0
+      ]
+     },
+     "t0": 2.8
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.5,
+    1.7,
+    -5.5
+   ],
+   "nhin": [
+    3.6,
+    1.4,
+    -9.2
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tho",
+   "text": "Hợp Hoan Tông Trần Hoan — bái kiến sứ giả đại nhân.",
+   "at": 1.0,
+   "nv": "ho"
+  },
+  {
+   "vai": "tng",
+   "text": "Hợp Hoan Tông Trần Nghiên — bái kiến sứ giả đại nhân.",
+   "nv": "ng"
+  }
+ ],
+ "ma": "s32"
+}

@@ -1,0 +1,90 @@
+{
+ "dai": 6.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": true,
+  "cot": -9,
+  "ho": -9,
+  "dau": [
+   -9,
+   99
+  ]
+ },
+ "nv": {
+  "p": {
+   "ma": "phac-nam-tu-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3,
+      -10
+     ],
+     "huong": 150,
+     "tay": "sau"
+    }
+   ],
+   "khong_chop": true,
+   "mau": [
+    0.85,
+    0.85,
+    0.85
+   ],
+   "bieucam_co": {
+    "surprised": 0.6,
+    "sad": 0.7
+   },
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      140,
+      -8
+     ]
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "p",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "p",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "chu": [
+  {
+   "text": "Cự Ma tộc",
+   "kieu": "goc",
+   "tu": 3.0,
+   "den": 5.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "pnt",
+   "text": "Hình dạng này ta quá quen… là cao thủ Cự Ma tộc ở vực ngoại chiến trường — tộc này chỉ dựa vào nuốt người khác mà tăng tu vi. Vị thuỷ tổ Hằng Nhạc năm ấy — chính là bị một cao thủ Cự Ma tộc chưa lộ bản thể… nuốt mất.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "p"
+  }
+ ],
+ "ma": "s45"
+}

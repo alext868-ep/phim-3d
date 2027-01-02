@@ -1,0 +1,120 @@
+{
+ "dai": 8.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": true
+ },
+ "nv": {
+  "p": {
+   "ma": "phac-nam-tu-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3,
+      -10
+     ],
+     "huong": 150,
+     "tay": "sau"
+    }
+   ],
+   "bieucam": [
+    [
+     6.0,
+     {
+      "happy": 0.9,
+      "surprised": 0.4
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     "nv:sg"
+    ]
+   ]
+  },
+  "sg": {
+   "ma": "lam-dich-su-gia",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -14.8
+     ],
+     "huong": -20,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      -14.8
+     ],
+     "huong": -20,
+     "p": {
+      "handR": [
+       -0.1,
+       1.1,
+       0.2
+      ],
+      "fingR": "cam"
+     },
+     "t0": 0.3
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -14.8
+     ],
+     "huong": -20,
+     "tay": "buong",
+     "t0": 1.2
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.8
+   },
+   "nhin": [
+    [
+     0,
+     "nv:p"
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "sg",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "sg",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "lds",
+   "text": "Ha ha… Phác Nam Tử — ngươi là Nguyên Anh đầu tiên từ vực ngoại chiến trường đi về được — kể từ khi ta làm sứ giả ở Triệu quốc. Mọi tin tức về ngươi, ta đã báo lên tông phái ta. Trên truyền xuống một câu: ngươi mà trong trăm năm vào được Nguyên Anh hậu kỳ — thì phá lệ nhận ngươi làm ký danh đệ tử.",
+   "at": 0.5,
+   "nv": "sg"
+  }
+ ],
+ "ma": "s31"
+}

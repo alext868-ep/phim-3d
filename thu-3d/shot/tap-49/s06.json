@@ -1,0 +1,120 @@
+{
+ "dai": 4.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "bang"
+ },
+ "hu": [
+  {
+   "loai": "suong",
+   "vi": [
+    0.15,
+    0.3,
+    0.35
+   ],
+   "tu": 1.2
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      0
+     ],
+     "huong": -90,
+     "tay": "buong"
+    },
+    {
+     "hd": "ngoi-xom",
+     "vi": [
+      0.6,
+      0
+     ],
+     "huong": -90,
+     "t0": 0.3
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.6,
+      0
+     ],
+     "huong": -90,
+     "p": {
+      "spine": [
+       0.7,
+       0,
+       0
+      ],
+      "handR": [
+       -0.1,
+       0.1,
+       0.45
+      ],
+      "fingR": "palm"
+     },
+     "t0": 0.9
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "cham": [
+  [
+   0.6,
+   3.0,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.9,
+    0.7,
+    1.0
+   ],
+   "nhin": [
+    0.2,
+    0.2,
+    0.2
+   ],
+   "fov": 40
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "tach",
+    1.4,
+    0.3
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Lâm mặt thản nhiên — âm hàn linh lực trong người cậu vượt xa hàn khí mặt đất.",
+   "at": 1.6
+  }
+ ],
+ "ma": "s06"
+}

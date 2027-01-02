@@ -1,0 +1,61 @@
+{
+ "dai": 4.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": true
+ },
+ "nv": {
+  "p": {
+   "ma": "phac-nam-tu-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3,
+      -10
+     ],
+     "huong": 150,
+     "tay": "sau"
+    }
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      0,
+      40,
+      -20
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.5,
+    "surprised": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "p",
+    "bo": "dau",
+    "goc": -40,
+    "xa": 0.75,
+    "cao": -0.1
+   },
+   "nhin": {
+    "nv": "p",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "ma": "s25"
+}

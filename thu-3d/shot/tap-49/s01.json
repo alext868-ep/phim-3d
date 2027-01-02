@@ -1,0 +1,87 @@
+{
+ "dai": 3.2,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "sau"
+ },
+ "nv": {
+  "dt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      -1
+     ],
+     "huong": 0,
+     "cao": 0.55
+    }
+   ]
+  },
+  "ls": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.4,
+      0.2
+     ],
+     "huong": -60,
+     "tay": "sau",
+     "cao": 0.6
+    }
+   ],
+   "mau": [
+    0.42,
+    0.42,
+    0.46
+   ],
+   "hon": [
+    0.62,
+    0.62,
+    0.68
+   ],
+   "hon_mo": 0.5
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.2,
+    1.6,
+    3
+   ],
+   "nhin": [
+    0.5,
+    1.2,
+    -0.5
+   ],
+   "fov": 50
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.6) brightness(0.9)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Lâm thành đệ tử Thi Âm Tông. Cậu không biết: thuỷ tổ Dạ Tự Tại đang bị chính thi khôi của mình nuốt dần — và cả cậu lẫn A Ngốc đều là \"lô đỉnh\" trong mắt chúng.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

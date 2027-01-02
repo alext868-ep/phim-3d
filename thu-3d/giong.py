@@ -35,6 +35,11 @@ VAI = {
     'dtt': ('vi-VN-NamMinhNeural', '-20%', '-44Hz', '+5%'),  # Dạ Tự Tại (bóng khói): âm u, chậm, uy
     'dtt2': ('vi-VN-NamMinhNeural', '-8%', '-24Hz', '+0%'),  # Dạ Tự Tại hiện người: trầm, ưu hoài
     'ls': ('vi-VN-NamMinhNeural', '-6%', '+22Hz', '+0%'),  # La Sát: the thé, khàn như sắt cọ
+    'lds': ('vi-VN-NamMinhNeural', '+4%', '-10Hz', '+5%'),  # Lâm Dịch sứ giả béo: sang sảng, khề khà
+    'tho': ('vi-VN-NamMinhNeural', '+6%', '-4Hz', '+0%'),  # Trần Hoan (Hợp Hoan Tông): tà dị, mượt
+    'tng': ('vi-VN-HoaiMyNeural', '-4%', '-6Hz', '+0%'),  # Trần Nghiên: thiếu phụ quyến rũ
+    'lgt': ('vi-VN-NamMinhNeural', '-10%', '-20Hz', '+0%'),  # lão gầy Thiên Đạo Môn: lạnh, chậm
+    'cmt': ('vi-VN-NamMinhNeural', '-14%', '-70Hz', '+10%'),  # Cự Ma tộc: vang như sấm, thô lỗ
     'dhn': ('vi-VN-NamMinhNeural', '-10%', '-38Hz', '+5%'),  # Đằng Hoá Nguyên: lão tổ, trầm, uy, sát khí
     'na': ('vi-VN-NamMinhNeural', '-6%', '-30Hz', '+5%'),  # nguyên anh Đằng Hoá Nguyên: nhỏ, gắt
     'dl': ('vi-VN-NamMinhNeural', '+6%', '-2Hz', '+0%'), 'dga': ('vi-VN-NamMinhNeural', '-8%', '-28Hz', '+0%'), 'css': ('vi-VN-NamMinhNeural', '-10%', '-14Hz', '-5%'), 'ddg': ('vi-VN-NamMinhNeural', '+8%', '-6Hz', '+0%'),  # Đằng Lệ, Đằng Giáp/Ất, chủ sạp sách, đệ tử Đằng gia

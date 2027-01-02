@@ -1,0 +1,93 @@
+{
+ "dai": 4.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "bang",
+  "dong": 0.8
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.1,
+       1.15,
+       0.35
+      ],
+      "handL": [
+       0.1,
+       1.15,
+       0.35
+      ],
+      "fingR": "chi",
+      "fingL": "chi"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "cham": [
+  [
+   0.6,
+   3.0,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.8,
+    1.4,
+    1.4
+   ],
+   "nhin": [
+    2.0,
+    1.0,
+    0
+   ],
+   "fov": 52
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "go-duc",
+    0.8,
+    0.5,
+    1.6
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Cả hang — giờ thành một không gian kín hoàn toàn.",
+   "at": 2.4
+  }
+ ],
+ "ma": "s07"
+}

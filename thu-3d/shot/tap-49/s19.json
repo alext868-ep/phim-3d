@@ -1,0 +1,116 @@
+{
+ "dai": 5.0,
+ "boicanh": "cho-huyen",
+ "gio": "sang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "troi-7",
+   "tu": -9
+  }
+ ],
+ "nv": {
+  "d0": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -2.0,
+      0.5
+     ],
+     "huong": 180,
+     "lay": 0.6
+    }
+   ]
+  },
+  "d1": {
+   "ma": "dan-lang-2",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      -1.0,
+      1.1
+     ],
+     "huong": 180,
+     "lay": 0.8
+    }
+   ]
+  },
+  "d2": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      0.0,
+      0.5
+     ],
+     "huong": 180,
+     "lay": 1.0
+    }
+   ]
+  },
+  "d3": {
+   "ma": "dan-lang-2",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      1.0,
+      1.1
+     ],
+     "huong": 180,
+     "lay": 1.2000000000000002
+    }
+   ]
+  },
+  "d4": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      2.0,
+      0.5
+     ],
+     "huong": 180,
+     "lay": 1.4
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.2,
+    -3.5
+   ],
+   "nhin": [
+    0,
+    1.2,
+    1.5
+   ],
+   "fov": 56
+  }
+ ],
+ "chu": [
+  {
+   "text": "Thất thải thiên uy",
+   "kieu": "goc",
+   "tu": 2.4,
+   "den": 4.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Tu tiên còn thế — huống chi phàm nhân. Phàm nhân Triệu quốc phần lớn đều quỳ lạy. Lời đồn xưa trong dân gian: cứ trăm năm một lần, trời giáng thất thải thiên uy — hôm nay, đã tới.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s19"
+}

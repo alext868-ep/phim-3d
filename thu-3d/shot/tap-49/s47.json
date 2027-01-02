@@ -1,0 +1,134 @@
+{
+ "dai": 9.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": true,
+  "cot": -9,
+  "ho": -9,
+  "dau": [
+   -9,
+   99
+  ]
+ },
+ "nv": {
+  "p": {
+   "ma": "phac-nam-tu-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3,
+      -10
+     ],
+     "huong": 150,
+     "tay": "sau"
+    }
+   ]
+  },
+  "dt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.4,
+      -9.0
+     ],
+     "huong": 170,
+     "tay": "sau"
+    }
+   ]
+  },
+  "d0": {
+   "ma": "dao-nhan-toc-trang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.4,
+      -7.2
+     ],
+     "huong": 140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "d1": {
+   "ma": "lao-gay-thien-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6,
+      -7
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "sg": {
+   "ma": "lam-dich-su-gia",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      -12.8
+     ],
+     "huong": -20,
+     "p": {
+      "cao": 6,
+      "spine": [
+       0.2,
+       0,
+       0
+      ],
+      "head": [
+       -0.4,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3,
+    2,
+    4
+   ],
+   "nhin": [
+    0,
+    80,
+    -14
+   ],
+   "fov": 66
+  }
+ ],
+ "chu": [
+  {
+   "text": "năm tháng · mười vạn dặm · 58 độ bắc giao · 7 lệnh bài — vỡ ít nhất 4 — tối đa 3 phái",
+   "kieu": "goc",
+   "tu": 4.0,
+   "den": 8.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "cmt",
+   "text": "Các ngươi nghe cho rõ: năm tháng nữa mở thông đạo tới vực ngoại chiến trường. Triệu quốc các ngươi phụ trách dọn dẹp mười vạn dặm chiến trường ở vị trí năm mươi tám độ bắc giao. Đây có bảy lệnh bài — quy củ như cũ: bảy lệnh bài phải vỡ ít nhất bốn; năm tháng sau chỉ được tối đa ba môn phái vào vực ngoại chiến trường. Nếu lúc ấy lệnh bài quá ba — huỷ tư cách dọn dẹp của Triệu quốc!",
+   "to": 1.15,
+   "at": 0.3
+  }
+ ],
+ "ma": "s47"
+}

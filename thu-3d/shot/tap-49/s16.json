@@ -1,0 +1,136 @@
+{
+ "dai": 6.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "troi-7",
+   "tu": -9
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "de-tu-hnp",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.4,
+      0
+     ],
+     "huong": 0,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -2.4,
+      0
+     ],
+     "huong": 0,
+     "p": {
+      "spine": [
+       0.3,
+       0,
+       0
+      ],
+      "handR": [
+       -0.2,
+       1.0,
+       0.3
+      ],
+      "handL": [
+       0.2,
+       1.0,
+       0.3
+      ],
+      "fingR": "palm",
+      "fingL": "palm"
+     },
+     "t0": 0.6
+    }
+   ],
+   "bieucam": [
+    [
+     0.6,
+     {
+      "surprised": 0.9,
+      "sad": 0.6
+     }
+    ]
+   ]
+  },
+  "b": {
+   "ma": "trung-nien-huyen-dao",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  },
+  "c": {
+   "ma": "ly-truong-lao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2.4,
+      0
+     ],
+     "huong": 0,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5,
+    "surprised": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.5,
+    5.2
+   ],
+   "nhin": [
+    0,
+    1.1,
+    0
+   ],
+   "fov": 54
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.55) brightness(0.9) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "chu": [
+  {
+   "text": "Ngưng Khí · Trúc Cơ–Kết Đan · Nguyên Anh",
+   "kieu": "goc",
+   "tu": 0.4,
+   "den": 5.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Dưới uy áp khổng lồ ấy — mọi đệ tử Ngưng Khí tim đập chân run, linh lực trong người như muốn thoát khỏi thân. Trúc Cơ, Kết Đan đều lập tức nhắm mắt ngồi điều tức. Chỉ có Nguyên Anh — mới chống được uy áp; nhưng ai nấy mặt cũng biến sắc.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s16"
+}

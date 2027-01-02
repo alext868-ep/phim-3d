@@ -1,0 +1,134 @@
+{
+ "dai": 8.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": true,
+  "cot": -9,
+  "ho": -9,
+  "dau": [
+   -9,
+   99
+  ]
+ },
+ "nv": {
+  "p": {
+   "ma": "phac-nam-tu-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3,
+      -10
+     ],
+     "huong": 150,
+     "tay": "sau"
+    }
+   ]
+  },
+  "dt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.4,
+      -9.0
+     ],
+     "huong": 170,
+     "tay": "sau"
+    }
+   ]
+  },
+  "d0": {
+   "ma": "dao-nhan-toc-trang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.4,
+      -7.2
+     ],
+     "huong": 140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "d1": {
+   "ma": "lao-gay-thien-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6,
+      -7
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "sg": {
+   "ma": "lam-dich-su-gia",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      -12.8
+     ],
+     "huong": -20,
+     "p": {
+      "cao": 6,
+      "spine": [
+       0.2,
+       0,
+       0
+      ],
+      "head": [
+       -0.4,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    40,
+    30
+   ],
+   "nhin": [
+    0,
+    140,
+    -12
+   ],
+   "fov": 58
+  }
+ ],
+ "hk": {
+  "rung": [
+   [
+    0.4,
+    7
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "cmt",
+   "text": "Cái chỗ rách nát này linh khí nhạt thếch! Nếu không vì cái minh ước chó má kia hạn chế — lão tử một hơi là hút cạn linh khí cái nước nhỏ này……",
+   "to": 1.2,
+   "at": 0.4
+  }
+ ],
+ "ma": "s46"
+}

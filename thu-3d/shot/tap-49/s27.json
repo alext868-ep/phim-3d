@@ -1,0 +1,124 @@
+{
+ "dai": 7.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {},
+ "hk": {
+  "loc": "sepia(0.4) hue-rotate(-30deg) saturate(1.5) brightness(0.75) contrast(1.2)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3,
+  "rung": [
+   [
+    0,
+    9
+   ]
+  ]
+ },
+ "hu": [
+  {
+   "loai": "suong-den",
+   "nv": "a",
+   "tu": 3.0,
+   "an": 3.8
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "ly-truong-lao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.6,
+      -0.4
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ],
+   "mau": [
+    0.8,
+    0.75,
+    0.6
+   ]
+  },
+  "b": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -0.6,
+      -0.4
+     ],
+     "huong": 90,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -0.6,
+      -0.4
+     ],
+     "huong": 90,
+     "p": {
+      "head": [
+       -0.3,
+       0,
+       0
+      ],
+      "handR": [
+       -0.3,
+       1.5,
+       0.5
+      ],
+      "fingR": "palm"
+     },
+     "t0": 2.4
+    }
+   ]
+  },
+  "p": {
+   "ma": "phac-nam-tu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.5,
+      2.5
+     ],
+     "huong": 120,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.8
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -4.6,
+    1.6,
+    4.4
+   ],
+   "nhin": [
+    0,
+    1.2,
+    -0.4
+   ],
+   "fov": 50
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Năm trăm năm ấy, lão không biết mình sống sót thế nào: mỗi ngày mấy trận đại chiến, sống chết chỉ trong một khoảnh. Lão thấy vô số tu sĩ mạnh mẽ — có kẻ chỉ động ngón tay là giết được lão. Những Nguyên Anh khác của Triệu quốc — như một vị thuỷ tổ của Hằng Nhạc Phái — lão tận mắt thấy bị một tu sĩ trông rất bình thường nuốt cả da lẫn xương.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s27"
+}

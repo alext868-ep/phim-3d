@@ -1,0 +1,196 @@
+{
+ "dai": 6.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    -4.800000000000001,
+    0.05,
+    -11
+   ],
+   "co": 2.0
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    -3.2,
+    0.05,
+    -11
+   ],
+   "co": 2.0
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    -1.6,
+    0.05,
+    -11
+   ],
+   "co": 2.0
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    0.0,
+    0.05,
+    -11
+   ],
+   "co": 2.0
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    1.6,
+    0.05,
+    -11
+   ],
+   "co": 2.0
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    3.2,
+    0.05,
+    -11
+   ],
+   "co": 2.0
+  },
+  {
+   "loai": "vat",
+   "ten": "lenh-bai",
+   "vi": [
+    4.800000000000001,
+    0.05,
+    -11
+   ],
+   "co": 2.0
+  }
+ ],
+ "nv": {
+  "p": {
+   "ma": "phac-nam-tu-ao-xam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3,
+      -10
+     ],
+     "huong": 150,
+     "tay": "sau"
+    }
+   ]
+  },
+  "dt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.4,
+      -9.0
+     ],
+     "huong": 170,
+     "tay": "sau"
+    }
+   ]
+  },
+  "d0": {
+   "ma": "dao-nhan-toc-trang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.4,
+      -7.2
+     ],
+     "huong": 140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "d1": {
+   "ma": "lao-gay-thien-dao",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6,
+      -7
+     ],
+     "huong": -140,
+     "tay": "buong"
+    }
+   ]
+  },
+  "sg": {
+   "ma": "lam-dich-su-gia",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       0,
+       6,
+       -12.8
+      ],
+      [
+       1.4,
+       0,
+       0,
+       -16.0
+      ]
+     ],
+     "lech": 180
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      200,
+      200
+     ],
+     "huong": 0,
+     "t0": 1.6
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2,
+    -2
+   ],
+   "nhin": [
+    0,
+    3,
+    -15
+   ],
+   "fov": 54
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "lds",
+   "text": "Quy củ cũ — Kết Đan, Nguyên Anh không được ra tay. Các tông môn phái Trúc Cơ ra — bọn chúng mới là chủ lực tranh đoạt lệnh bài. Về cả đi — ba ngày sau, đại chiến bắt đầu.",
+   "vong": true,
+   "at": 1.6
+  }
+ ],
+ "ma": "s55"
+}

@@ -1,0 +1,48 @@
+{
+ "dai": 7.0,
+ "boicanh": "thong-thien",
+ "gio": "sang",
+ "bc": {
+  "may7": true
+ },
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2,
+    30
+   ],
+   "nhin": [
+    0,
+    20,
+    -20
+   ],
+   "fov": 58,
+   "den": {
+    "nhin": [
+     0,
+     60,
+     -20
+    ]
+   }
+  }
+ ],
+ "chu": [
+  {
+   "text": "Thông Thiên tháp",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 6.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Thông Thiên tháp — là kiến trúc biểu tượng của việc gia nhập Tu Chân Liên Minh. Mỗi nước thành viên sau khi gia nhập, đều do liên minh đứng ra xây dựng. Trong tháp quanh năm có một sứ giả của liên minh trú đóng; sứ giả không can thiệp mọi tranh chấp của nước sở tại — chỉ khi có đại sự mới ra mặt giải quyết.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s23"
+}
