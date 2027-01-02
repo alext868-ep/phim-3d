@@ -35,7 +35,10 @@ def co_san(may):
     if may not in _CO:
         import glob
         py = PIPER_PY if may == 'piper' else VIENEU_PY; goc = os.path.dirname(os.path.dirname(py)); goi = 'piper' if may == 'piper' else 'vieneu'
-        ok = os.path.exists(py) and bool(glob.glob(os.path.join(goc, 'Lib', 'site-packages', goi)) + glob.glob(os.path.join(goc, 'lib', 'python*', 'site-packages', goi)))
+        if not os.path.isabs(py):  # python hệ thống (vd trong Docker phim-render:am): thử import
+            ok = subprocess.run([py, '-c', f'import {goi}'], capture_output=True).returncode == 0
+        else:
+            ok = os.path.exists(py) and bool(glob.glob(os.path.join(goc, 'Lib', 'site-packages', goi)) + glob.glob(os.path.join(goc, 'lib', 'python*', 'site-packages', goi)))
         if may == 'piper': ok = ok and bool(glob.glob(os.path.join(PIPER_DIR, '*.onnx')))
         _CO[may] = ok
     return _CO[may]

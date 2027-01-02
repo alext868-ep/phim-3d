@@ -6,6 +6,9 @@
 - **phim-3d (K13)**: trước khi giao Mac tập mới, chạy `node thu-3d/dungphim.mjs tap-NN`; còn `dan-dai` thì viết lại minh hoạ: mỗi ≤ 20 s đổi kiểu (tranh cuộn/ bản đồ, cảnh thật sáng, chữ số liệu, cận VL nghe/ nghĩ). Luật: `.claude/skills/phim-3d/dung-phim.md` §3b.
 - Dựng tự thêm mờ chéo 0,7 s giữa các shot minh hoạ lời dẫn. Tập nào dựng từ nay tự nhận, không cần render lại tập cũ.
 
+## GIỌNG MỚI + NHẠC TỰ SOẠN CHO MAC (phim-am-thanh 03/01/2027) — dựng image `phim-render:am` trước khi render tập 53–55
+Lý do: Mac trộn trong Docker `phim-render:1`, không có FluidSynth/ VieNeu → nhạc tự soạn lùi về nhạc cũ, giọng vẫn edge (các vai nam nghe như nhau vì đã tắt đổi âm sắc gây méo). Việc: VIEC-MAC mục "Âm thanh trong Docker". Tập 53, 54, 55 đã bật `"giong_moi": true`: mac_tu_chay tự tạo giọng VieNeu rồi render. Tập đã render bằng giọng cũ không cần render lại ngay; gộp vào đợt RENDER LẠI TOÀN BỘ (bật `giong_moi` khi đó).
+
 ## ĐÃ SỬA (âm méo/ xoá phông) — Mac dùng cho nháp tập kế (phim-am-thanh, 03/01/2027 — phần ÂM)
 Bài học tập 52: `xuat/KINH-NGHIEM-TAP-52.md`. Âm méo/ tạp âm đã sửa ở tầng chung (`am_tap2.py`, `am/xu_ly.py`, `am_tap.py`). Tập kế tiếp cứ render như thường (`git pull` trước). `mac_tu_chay.sh` tự chạy `am/kiem_am.py` trước mỗi lần upload mp4; TRƯỢT thì không upload, ghi lý do vào đây. Không render lại tập 52. Máy chủ đã trộn thử phần âm tập 52: nền dưới thoại 18,9 dB, nhạc 18,5, tiếng động 24,3; kiểm ĐẠT.
 

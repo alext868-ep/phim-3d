@@ -65,3 +65,32 @@ Tốc độ % chỉ áp cho edge-tts và Piper (length_scale). VieNeu đọc the
 ## Việc cho phim-3d
 - Tập 34: vai Tống Hành đang ghi `th`, trùng khoá với Trương Hổ. Đổi thành `tgh`.
 - Shot mới: ghi `cam` cho câu có cảm xúc rõ.
+
+## Vai tập 52–55 (03/01/2027) — mỗi cảnh hai người nói là hai người đọc khác nhau
+| Vai | Giọng mới | Δ cao độ | Formant |
+|---|---|---|---|
+| `vt24` | `vieneu:Thanh Bình` | -4 Hz | 0.97 |
+| `dhn` | `vieneu:Thiền Tâm Đức` | -14 Hz | 0.90 |
+| `na` | `vieneu:Thiền Tâm Đức` | +10 Hz | 1.05 |
+| `km` | `vieneu:Phạm Tuyên` | -4 Hz | 0.96 |
+| `vd` | `vieneu:Minh Triết` | +6 Hz | 1.03 |
+| `evd` | `vieneu:Kim Thanh` | +4 Hz | 1.02 |
+| `vhtt` | `vieneu:Quang Sơn` | -6 Hz | 0.96 |
+| `ttu` | `vieneu:Thái Sơn` | -4 Hz | 0.95 |
+| `cvt` | `vieneu:Đức Trí` | -4 Hz | 0.95 |
+| `tdtk` | `vieneu:Đức Trí` | -8 Hz | 0.94 |
+| `tdna` | `vieneu:Adam` | +0 Hz | 1.00 |
+| `tdnu` | `vieneu:Mai Anh` | +0 Hz | 1.00 |
+| `tnk` | `vieneu:Minh Triết` | +4 Hz | 1.02 |
+| `cq` | `vieneu:Quang Sơn` | +0 Hz | 1.00 |
+| `dtmt` | `vieneu:Xuân Vĩnh` | +4 Hz | 1.03 |
+| `tnvp` | `vieneu:Thanh Bình` | -8 Hz | 0.95 |
+| `tvp` | `vieneu:Minh Đức` | +0 Hz | 1.00 |
+| `ngu` | `vieneu:Quang Sơn` | +4 Hz | 1.00 |
+| `lson` | `vieneu:Minh Triết` | +4 Hz | 1.02 |
+| `tat` | `vieneu:Đức Trí` | +0 Hz | 1.00 |
+| `lgd` | `vieneu:Thiền Tâm Đức` | -10 Hz | 0.92 |
+| `hh` | `vieneu:Thục Đoan` | +0 Hz | 1.00 |
+| `lp` | `vieneu:Thanh Bình` | +0 Hz | 1.00 |
+| `msh` | `vieneu:Thái Sơn` | -8 Hz | 0.94 |
+| `tdn` | `vieneu:Phạm Tuyên` | -12 Hz | 0.90 |

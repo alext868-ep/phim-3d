@@ -40,6 +40,20 @@ Luật: `.claude/skills/phim-3d/am-thanh.md`. Chẩn đoán: `xuat/CHAN-DOAN-AM-
 2. **Đạt** (chủ dự án hoặc Mac chấm mặt 12 ≥ 4) → mọi tập trong đợt RENDER LẠI TOÀN BỘ đều bật `am_v2`. Máy chủ (phim-am-thanh) bật cờ và tạo giọng v2 cho từng tập. Mac pull rồi render như thường. Chỉ cần trộn lại âm cho tập đã có hình: `python3 am_tap.py tap-NN`, rồi ghép lại (`dung_tap.mjs` tự bỏ qua shot không đổi).
 3. (Tuỳ chọn) Thư viện tiếng động CC0 thật: `python3 am/tai_am.py` tải vào `thu-3d/am/kho/` (đã .gitignore). Có tệp `kho/<tên>.wav` thì bộ trộn dùng thay tiếng tổng hợp. Chỉ nhận CC0/CC-BY, ghi công vào GIAY-PHEP.md.
 
+## 🐳 Âm thanh trong Docker (phim-am-thanh 03/01/2027): Mac trộn âm trong `phim-render:1` (không có FluidSynth/ VieNeu) → nhạc tự soạn + giọng mới CHƯA chạy được
+1. Dựng image âm thanh một lần: `docker build -t phim-render:am -f thu-3d/docker/Dockerfile.am thu-3d/docker` (thêm fluidsynth + vieneu + piper-tts + edge-tts vào phim-render:1).
+2. Tải tư liệu ra ngoài repo:
+   ```bash
+   mkdir -p ~/tts-giong/sf2 ~/tts-giong/piper
+   curl -L -o ~/tts-giong/sf2/GeneralUser-GS.sf2 https://raw.githubusercontent.com/mrbumpy409/GeneralUser-GS/main/GeneralUser-GS.sf2
+   cd ~/tts-giong/piper && for f in vi_VN-vais1000-medium.onnx vi_VN-vais1000-medium.onnx.json; do curl -LO https://huggingface.co/rhasspy/piper-voices/resolve/main/vi/vi_VN/vais1000/medium/$f; done
+   ```
+3. Xong hai bước trên thì `mac_tu_chay.sh` tự làm:
+   - Có `phim-render:am` thì dùng nó để trộn (nhạc tự soạn thật). Gắn `~/tts-giong`, cache mô hình VieNeu ở volume `phim-hf`.
+   - Tập có `"giong_moi": true` (hiện: **53, 54, 55**) mà giọng còn edge → tạo giọng VieNeu/ Piper trong Docker → xoá mp3 cũ → commit + push → rồi mới render.
+   - Kiểm âm (`am/kiem_am.py`) chạy trong Docker trước khi upload. Máy không có ffmpeg thì BỎ QUA, không chặn nhầm.
+4. Kiểm nhanh sau khi dựng image: `docker run --rm -v ~/tts-giong:/tts:ro phim-render:am sh -c "fluidsynth --version | head -1; python3 -c 'import vieneu, piper; print(1)'"`.
+
 ## 🎼 Nhạc tự soạn (phim-am-thanh 02/01/2027): cài FluidSynth + SoundFont trên Mac (ngoài repo)
 1. Cài một lần: `brew install fluid-synth` (nếu không dùng Homebrew: `curl -Ls https://micro.mamba.pm/api/micromamba/osx-arm64/latest | tar -xvj bin/micromamba && ./bin/micromamba create -y -p ~/fs -c conda-forge fluidsynth`, rồi `export FLUIDSYNTH=~/fs/bin/fluidsynth`). SoundFont: `mkdir -p ~/tts-giong/sf2 && curl -L -o ~/tts-giong/sf2/GeneralUser-GS.sf2 https://raw.githubusercontent.com/mrbumpy409/GeneralUser-GS/main/GeneralUser-GS.sf2`.
 2. `am/soan.py` tự tìm `fluidsynth` (PATH, /opt/homebrew/bin, $FLUIDSYNTH) và `~/tts-giong/sf2/GeneralUser-GS.sf2` ($SOUNDFONT). Mỗi tập chỉ mất vài chục giây CPU để phối nhạc.

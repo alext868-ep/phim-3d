@@ -1,0 +1,7 @@
+# Image âm thanh cho Mac (phim-am-thanh 03/01/2027): thêm FluidSynth (phối nhạc tự soạn) + VieNeu-TTS + Piper (giọng mới)
+#   docker build -t phim-render:am -f thu-3d/docker/Dockerfile.am thu-3d/docker
+# SoundFont + mô hình Piper để ngoài image: ~/tts-giong/sf2/GeneralUser-GS.sf2, ~/tts-giong/piper/vi_VN-vais1000-medium.onnx(.json)
+# (mac_tu_chay.sh tự gắn ~/tts-giong vào /tts và cache mô hình VieNeu vào volume phim-hf)
+FROM phim-render:1
+RUN (apt-get update && apt-get install -y --no-install-recommends fluidsynth && rm -rf /var/lib/apt/lists/*) || (apk add --no-cache fluidsynth)
+RUN python3 -m pip install --no-cache-dir --break-system-packages vieneu piper-tts edge-tts || python3 -m pip install --no-cache-dir vieneu piper-tts edge-tts

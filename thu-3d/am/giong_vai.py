@@ -73,12 +73,20 @@ NGOAI = {
     'gia': ('vieneu:Thiền Tâm Đức', -8, 0.92),  # trưởng lão Hằng Nhạc (giọng kể chuyện, trầm)
     'ton': ('vieneu:Thái Sơn', -10, 0.9),      # Tôn trưởng lão
     'tc': ('vieneu:Đức Trí', -6, 0.94),        # trưởng lão Huyền Đạo Tông
-    'tdn': ('vieneu:Đức Trí', -16, 0.88),
+    'tdn': ('vieneu:Phạm Tuyên', -12, 0.9),     # Tư Đồ Nam
     'th': ('vieneu:Adam', +2, 1.0), 'th28': ('vieneu:Thái Sơn', 0, 0.97), 'tgh': ('vieneu:Minh Triết', +6, 1.04),
     'luu': ('vieneu:Quang Sơn', +6, 1.02), 'tl': ('vieneu:Xuân Vĩnh', +10, 1.06),
     'nu': ('piper:vi_VN-vais1000-medium', 0, 1.0), 'tp': ('vieneu:Đoan Trang', 0, 1.0), 'lpn': ('vieneu:Mai Anh', -10, 0.95),
     'nkd': ('vieneu:Quỳnh Anh', 0, 1.0), 'dl1': ('vieneu:Thùy Dung', 0, 1.0), 'tsd': ('vieneu:Ngọc Linh', +30, 1.1),
     'alg': ('vieneu:Phạm Tuyên', -20, 0.86),
+    # tập 52–55 (03/01/2027): vai cùng cảnh luôn khác người đọc
+    'vt24': ('vieneu:Thanh Bình', -4, 0.97), 'dhn': ('vieneu:Thiền Tâm Đức', -14, 0.9), 'na': ('vieneu:Thiền Tâm Đức', +10, 1.05),
+    'km': ('vieneu:Phạm Tuyên', -4, 0.96), 'vd': ('vieneu:Minh Triết', +6, 1.03), 'evd': ('vieneu:Kim Thanh', +4, 1.02),
+    'vhtt': ('vieneu:Quang Sơn', -6, 0.96), 'ttu': ('vieneu:Thái Sơn', -4, 0.95), 'cvt': ('vieneu:Đức Trí', -4, 0.95),
+    'tdtk': ('vieneu:Đức Trí', -8, 0.94), 'tdna': ('vieneu:Adam', 0, 1.0), 'tdnu': ('vieneu:Mai Anh', 0, 1.0), 'tnk': ('vieneu:Minh Triết', +4, 1.02),
+    'cq': ('vieneu:Quang Sơn', 0, 1.0), 'dtmt': ('vieneu:Xuân Vĩnh', +4, 1.03),
+    'tnvp': ('vieneu:Thanh Bình', -8, 0.95), 'tvp': ('vieneu:Minh Đức', 0, 1.0), 'ngu': ('vieneu:Quang Sơn', +4, 1.0), 'lson': ('vieneu:Minh Triết', +4, 1.02), 'tat': ('vieneu:Đức Trí', 0, 1.0),
+    'lgd': ('vieneu:Thiền Tâm Đức', -10, 0.92), 'hh': ('vieneu:Thục Đoan', 0, 1.0), 'lp': ('vieneu:Thanh Bình', 0, 1.0), 'msh': ('vieneu:Thái Sơn', -8, 0.94),
 }
 
 

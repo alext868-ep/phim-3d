@@ -42,6 +42,9 @@ def kiem(tep, tap=None):
 
 
 if __name__ == '__main__':
+    import shutil
+    if not (os.path.exists(FF) or shutil.which(FF)):  # máy không có ffmpeg (Mac chạy trộn trong Docker) → không chặn nhầm
+        print('KIỂM ÂM: BỎ QUA — không có ffmpeg ở', FF); sys.exit(0)
     loi, tt = kiem(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)
     print(json.dumps(tt, ensure_ascii=False))
     print('KIỂM ÂM:', 'ĐẠT' if not loi else 'TRƯỢT — ' + '; '.join(loi))
