@@ -389,3 +389,43 @@ BOICANH['thuong-tung'] = (k, o) => {
     if (o.cau_gay != null) k.capNhat.push(t => { const d = Math.max(0, t - o.cau_gay); const r = Math.min(1.2, d * d * 0.5); NUA[0].rotation.z = -r; NUA[1].rotation.z = r; if (d > 0 && d < 3) for (let q = 0; q < 30; q++) { const x = -26 + (hash(q, 41) - 0.5) * 3, ph = (d * 0.6 + hash(q, 42)) % 1; k.DUST.emit(V(x, 3.5 - ph * 14, (hash(q, 43) - 0.5) * 3), 0.3 + ph * 0.6, [0.6, 0.58, 0.54], 0.6 * (1 - ph)); } }); k.cau = u => V(-44 + u * 36, -1.25 + Math.sin(u * Math.PI) * 5, 0); } // o.cau_gay t: cầu gãy giữa, hai nửa sập xuống vực
   nuiXa(k, { lop: [[120, 30, '#8a9ab0', 3], [170, 50, '#a8b6c8', 5]] }); return { dai: [0, 0.6, 0] };
 };
+
+// ---------- B56/B57 (ch.71–73): núi trọc + hang bịt đá; thung lũng trước hang — vách đá phủ dây leo/rêu (cửa hang đá chồng ở (0,·,−4)), dã thú nằm phục ----------
+//   o.mua 'bit' (đá mới chồng, chưa rêu) | 'xuan' | 'ha' | 'thu' | 'dong' | 'rau' (bốn năm: dây leo kín mít, mặc định); o.vo t: đá bịt rơi xuống, lộ cửa hang tối; o.tron: núi trọc xám nâu (không cỏ)
+BOICANH['vach-reu'] = (k, o) => {
+  const s = k.scene; const mua = o.mua || 'rau'; const tron = !!o.tron;
+  const dat = tron ? daMat('#7a6a58', 0.3, 8) : mua === 'dong' ? toon(0xe8eef2) : mua === 'thu' ? toon(0x9a8a4a) : co(k);
+  mesh(new THREE.PlaneGeometry(90, 90), dat, s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
+  const da = daMat(tron ? '#8a7a66' : '#6e685e', 0.5, 4);
+  const geo = new THREE.BoxGeometry(26, 14, 4, 26, 14, 2); const P = geo.attributes.position; for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i), z = P.getZ(i); if (z > 1.9) P.setZ(i, z + nhieu(x * 0.4, y * 0.4, 1) * 0.3); P.setY(i, y + (y > 6.9 ? nhieu(x * 0.3, 2, 2) * 3 : 0)); } geo.computeVertexNormals();
+  const vach = new THREE.Mesh(geo, da); vach.position.set(0, 7, -6.45); vach.receiveShadow = true; s.add(vach);
+  for (const [x, z, r] of [[-16, -12, 9], [15, -14, 11], [-24, 4, 7], [26, 2, 8]]) { const m = new THREE.Mesh(new THREE.ConeGeometry(r, r * 1.3, 7), da); m.position.set(x, r * 0.55, z); s.add(m); }
+  // đá bịt cửa hang
+  const DA_BIT = []; const daBit = daMat('#7a7266', 0.4, 2);
+  for (let i = 0; i < 14; i++) { const x = -1.1 + (i % 4) * 0.72 + (Math.floor(i / 4) % 2) * 0.3, y = 0.35 + Math.floor(i / 4) * 0.6; const m = new THREE.Mesh(new THREE.DodecahedronGeometry(0.42 + hash(i, 1) * 0.12, 0), daBit); m.position.set(x, y, -4.1 + hash(i, 2) * 0.15); m.rotation.set(hash(i, 3) * 3, hash(i, 4) * 3, 0); m.castShadow = true; s.add(m); DA_BIT.push([m, m.position.clone()]); }
+  const lo = new THREE.Mesh(new THREE.PlaneGeometry(2.6, 2.6), new THREE.MeshBasicMaterial({ color: 0x050505 })); lo.position.set(0, 1.3, -4.18); s.add(lo);
+  // dây leo/ rêu theo mùa
+  const mauLa = { bit: null, xuan: 0x7aa84a, ha: 0x3f7a30, thu: 0xc08a30, dong: 0xe8eef0, rau: 0x3a6a2a }[mua];
+  const nLa = { bit: 0, xuan: 60, ha: 220, thu: 220, dong: 160, rau: 520 }[mua];
+  const LA = []; if (mauLa) { const la = toon(mauLa, null, { side: THREE.DoubleSide }); for (let i = 0; i < nLa; i++) { const x = (hash(i, 11) - 0.5) * (i < nLa * 0.45 ? 3.6 : 16), y = hash(i, 12) * (i < nLa * 0.45 ? 2.9 : 9); const m = new THREE.Mesh(new THREE.PlaneGeometry(0.28 + hash(i, 13) * 0.2, 0.22 + hash(i, 14) * 0.2), la); m.position.set(x, y, -4.0 + hash(i, 15) * 0.2 + (Math.abs(x) > 1.6 || y > 2.9 ? -0.05 : 0.05)); m.rotation.set((hash(i, 16) - 0.5) * 0.8, (hash(i, 17) - 0.5) * 0.8, hash(i, 18) * 3); s.add(m); LA.push([m, m.position.clone()]); }
+    if (mua !== 'dong') { const day = toon(0x2e5020); for (let i = 0; i < Math.min(40, nLa / 8); i++) { const x = (hash(i, 21) - 0.5) * 12; box(s, 0.04, 2 + hash(i, 22) * 4, 0.04, day, [x, 1 + hash(i, 23) * 4, -3.98], { rot: [0, 0, (hash(i, 24) - 0.5) * 0.4], outline: false }); } } }
+  if (mua === 'dong') k.capNhat.push(t => { for (let i = 0; i < 80; i++) { const ph = (t * 0.12 + hash(i, 31)) % 1; k.FX.emit(V((hash(i, 32) - 0.5) * 24, 10 - ph * 10, (hash(i, 33) - 0.5) * 16), 0.05, [1, 1, 1], 0.7); } });
+  if (!tron && mua !== 'dong' && mua !== 'bit') for (const [x, z] of [[-9, 2], [-11, -1], [10, 1], [12, -2], [-7, 6], [8, 7]]) cay(s, [x, 0, z], 1.4, (x * 7) | 0);
+  if (o.vo != null) k.capNhat.push(t => { const d = Math.max(0, t - o.vo); for (const [m, p0] of DA_BIT) { const j = hash(p0.x * 10, p0.y * 10); const dd = Math.max(0, d - j * 0.5); m.position.set(p0.x + dd * (j - 0.5) * 1.2, Math.max(0.3, p0.y - 4.9 * dd * dd), p0.z + dd * 1.4); m.visible = true; } for (const [m, p0] of LA) if (Math.abs(p0.x) < 1.8 && p0.y < 3) { const dd = Math.max(0, d - hash(p0.x * 13, p0.y * 7) * 0.6); m.position.set(p0.x, Math.max(0.02, p0.y - 3 * dd * dd), p0.z + dd * 0.8); } if (d > 0 && d < 2.5) for (let i = 0; i < 30; i++) k.DUST.emit(V((hash(i, 41) - 0.5) * 3, hash(i, 42) * 2.5 * (1 - d / 2.5), -3.6 + hash(i, 43)), 0.3 + d * 0.3, [0.6, 0.58, 0.5], 0.5 * (1 - d / 2.5)); });
+  lo.visible = o.vo != null; nuiXa(k); return { cua: [0, 0, -4] };
+};
+
+// ---------- B58/B59 (ch.73–74): QUAN ĐẠO đất vàng chạy dọc trục x (rộng 5, z −2.5…2.5), hàng cây hai bên (z ±5), rừng ven đường (x 6…18, z −7…−16), núi xa;
+//   o.trai: bãi trại bên đường — tâm (0,·,9): 10 thùng xe xếp vòng r=5, 3 lều, cọc buộc ngựa, lửa trại ở tâm (đặt hu 'vat' lo-suoi ở (0,0,9)) ----------
+BOICANH['quan-dao'] = (k, o) => {
+  const s = k.scene; mesh(new THREE.PlaneGeometry(160, 160), co(k), s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
+  const dat = canvasTex(512, 64, (g, w, h) => { g.fillStyle = '#b89a68'; g.fillRect(0, 0, w, h); const r = rnd(7); for (let i = 0; i < 900; i++) { g.fillStyle = `rgba(${[[150, 120, 80], [200, 175, 130], [120, 95, 60]][i % 3]},${0.3 + r() * 0.4})`; g.fillRect(r() * w, r() * h, 2 + r() * 5, 1 + r() * 2); } g.strokeStyle = 'rgba(110,85,55,0.5)'; g.lineWidth = 3; for (const y of [20, 44]) { g.beginPath(); g.moveTo(0, y); g.lineTo(w, y); g.stroke(); } });
+  dat.wrapS = THREE.RepeatWrapping; dat.repeat.set(24, 1); mesh(new THREE.PlaneGeometry(160, 5.4), toon(0xffffff, dat), s, [0, 0.01, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
+  for (let i = 0; i < 24; i++) for (const z of [-5.2, 5.2]) { const x = -46 + i * 4 + (z > 0 ? 2 : 0); if (o.trai && z > 0 && Math.abs(x) < 9) continue; cay(s, [x, 0, z + (hash(i, z) - 0.5) * 0.8], 1.1 + hash(i, 3) * 0.4, (i * 13 + (z > 0 ? 5 : 0)) | 0); }
+  for (let i = 0; i < 40; i++) { const x = 6 + hash(i, 61) * 12, z = -7 - hash(i, 62) * 9; cay(s, [x, 0, z], 1.5 + hash(i, 63) * 0.7, (i * 7 + 3) | 0); }
+  if (o.trai) { const C = V(0, 0, 9); const go = toon(0x6a4a2e), goT = toon(0x4a3220), vai = toon(0xd8cdb0);
+    for (let i = 0; i < 10; i++) { const a = i / 10 * 6.283; const g = new THREE.Group(); g.position.set(C.x + Math.cos(a) * 5, 0, C.z + Math.sin(a) * 5); g.rotation.y = -a; s.add(g); box(g, 1.2, 0.5, 2.0, go, [0, 0.85, 0]); box(g, 1.3, 0.06, 2.1, goT, [0, 0.6, 0]); for (const [x, z] of [[-0.7, -0.6], [0.7, -0.6], [-0.7, 0.6], [0.7, 0.6]]) { const w = mesh(new THREE.CylinderGeometry(0.34, 0.34, 0.08, 14), goT, g, [x, 0.34, z], { outline: 0.004 }); w.rotation.z = Math.PI / 2; } }
+    for (const [x, z] of [[-9, 11], [-10, 7.5], [9, 12]]) { const t = mesh(new THREE.ConeGeometry(1.3, 1.8, 4), vai, s, [x, 0.9, z], { outline: 0.006 }); t.rotation.y = 0.78; }
+    for (let i = 0; i < 4; i++) box(s, 0.1, 1.1, 0.1, goT, [8 + i * 0.9, 0.55, 5.6], { outline: 0.004 }); box(s, 3.2, 0.06, 0.06, goT, [9.35, 1.0, 5.6], { outline: false }); }
+  nuiXa(k); return { trai: [0, 0, 9] };
+};
