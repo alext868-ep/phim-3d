@@ -14,6 +14,11 @@ Tài liệu phụ của skill `phim-3d`. Chẩn đoán gốc: `xuat/CHAN-DOAN-AM
 | `thu-3d/am/tu_dong.py` | tự gắn âm theo bối cảnh/ hành động/ hiệu ứng, tính pan từ máy quay |
 | `thu-3d/am/tai_am.py` | (tuỳ chọn, Mac) tải thư viện CC0 vào `am/kho/` (bị .gitignore). Có `am/kho/<tên>.wav` thì bộ trộn dùng tệp đó thay tiếng tổng hợp |
 
+**Hai chế độ:**
+- `"am_v2": "tron"` — CHỈ TRỘN v2, giữ giọng cũ. Lúc trộn thì đổi âm sắc (formant theo `GV`), đoán cảm xúc (thì thầm, hét, thở), thêm foley, nền, nhạc tự chọn. Độ dài không đổi, nên **không phải render lại hình**: Mac chạy `node dung_tap.mjs tap-NN --w 854 --h 480 --chi-ghep`.
+- `"am_v2": true` — v2 đầy đủ: `giong.py` tạo lại giọng v2 (nhịp/ ngắt nghỉ theo cảm xúc). Độ dài đổi, nên phải render lại hình. Dùng cho đợt render lại toàn bộ.
+- Tập chưa đặt `am.nhac` ở đâu thì tự chọn nhạc theo bối cảnh + giờ (`tu_dong.NHAC_BC`). Tiếng va (`va_shot`) và `am.lang` do phim-canh-danh giữ, dùng chung với `am_tap.py`.
+
 ## Luật
 1. **Thoại là vua.** RMS thoại ≈ −20 dBFS trước master. Nhạc thấp hơn 7 dB và nhường thêm 9 dB khi có lời. Nền thấp hơn khoảng 12–18 dB và nhường 4 dB. Không thứ gì được đè chữ.
 2. **Mỗi vai một chất giọng** (GIONG-VAI). Hai vai hay nói với nhau phải khác nhau ít nhất hai trong bốn thứ: formant, cao độ, nhịp, màu. Dẫn truyện khô, ấm, đứng giữa. Nội tâm (`nghi`) nghe "trong đầu", không pan.

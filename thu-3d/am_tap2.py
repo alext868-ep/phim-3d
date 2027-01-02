@@ -11,6 +11,10 @@ from am.xu_ly import SR
 from am.tieng import mix
 
 FF = os.environ.get('FFMPEG') or (r'C:\ProgramData\chocolatey\bin\ffmpeg.exe' if os.name == 'nt' else 'ffmpeg')
+try:
+    from giong import VAI as V1_VAI  # bảng vai cũ để suy formant cho vai không có trong giong_vai.GV
+except Exception: V1_VAI = {}
+from am import cam_xuc as CX
 KHO = os.path.join(HERE, 'am', 'kho')  # tệp tải về (không commit) — có <tên>.wav thì dùng thay tiếng tự tổng hợp
 
 
@@ -68,7 +72,7 @@ def main(tap, ra=None):
     VL, VR, XLb, XR, WL, WR = (np.zeros(n) for _ in range(6)); ML, MR = np.zeros(n), np.zeros(n)
     nen_g = {}  # loại nền → đường gain theo thời gian
     LG = []  # khoảng lặng cảnh đánh (am.lang, phim-canh-danh)
-    cues = []; tung = []; off = 0.0; cue_cu = T.get('nhac_dau', 'im'); seed = 0
+    cues = []; tung = []; off = 0.0; cue_cu = T.get('nhac_dau'); seed = 0
     for si, (ma, d) in enumerate(zip(T['shots'], dais)):
         S = json.load(open(os.path.join(sd, ma + '.json'), encoding='utf8')); am = S.get('am', {}) or {}
         kg, chan, nen = TD.boi_canh(S); gui = np.zeros(int((d + 4) * SR))  # kênh gửi vang của shot
@@ -77,7 +81,10 @@ def main(tap, ra=None):
         for l in G[ma]['thoai']:
             x = doc(os.path.join(HERE, l['file'])); x = x[int(max(0, l.get('cat', 0) - 0.04) * SR):]
             sl = next((q for q in S.get('thoai', []) if q.get('text') == l['text']), {}); cam = l.get('cam') or sl.get('cam') or 'thuong'
-            g, *_, mau = GVm.lay(l['vai'])
+            g, r_, p_, v_, kf, mau = GVm.lay(l['vai'], V1_VAI)
+            if '-v2-' not in l['file']:  # giọng cũ (chế độ "tron"): đổi âm sắc + đoán cảm xúc ngay lúc trộn — không đổi độ dài, không phải render lại hình
+                if abs(kf - 1) > 1e-3: x = XL.doi_formant(x, kf)
+                if not (l.get('cam') or sl.get('cam')): cam = CX.doan({**sl, 'text': l['text'], 'nghi': l.get('nghi')})
             x = XL.eq(x, [('hp', 75), (320, -2.0, 1.2), (3500, 2.0, 1.0), ('hs', 10000, 1.5)] + GVm.MAU.get(mau, []))
             if cam == 'thi-tham': x = XL.thi_tham(x) * 1.2
             elif cam == 'het': x = XL.bao_hoa(x / (np.abs(x).max() + 1e-9) * 1.0, 2.2); x = XL.eq(x, [(2500, 3, 1.0)])
@@ -123,6 +130,7 @@ def main(tap, ra=None):
         # --- nhạc theo cảm xúc ---
         for a_, b_ in am.get('lang', []): LG.append((off + a_, off + b_))
         if 'nhac' in am: cue_cu = TD.NHAC_CU.get(am['nhac'], am['nhac']); cue = cue_cu
+        elif cue_cu is None: cue = TD.nhac_tu_chon(S); am = {**am, 'nhac_to': am.get('nhac_to', 0.35)}  # chưa ai đặt nhạc → tự chọn theo bối cảnh
         else: cue = cue_cu
         tung.append([off, off + d, cue, am.get('nhac_to'), TD.la_danh(S) and 'nhac' not in am])
         off += d; seed += 101
@@ -167,7 +175,8 @@ def main(tap, ra=None):
         j = json.loads(r[r.rindex('{'):r.rindex('}') + 1])
         af = LN + f":measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
     except Exception: af = LN
-    subprocess.run([FF, '-v', 'error', '-i', tho, '-af', af + ',aresample=192000,aformat=sample_fmts=dbl:channel_layouts=stereo,alimiter=limit=0.74:attack=3:release=60:level=false', '-ar', '48000', '-ac', '2', '-y', ra], check=True); os.remove(tho)
+    giua_ = os.path.join(od, 'am_giua.wav'); subprocess.run([FF, '-v', 'error', '-i', tho, '-af', af, '-ar', '48000', '-ac', '2', '-y', giua_], check=True)  # hai bước: tránh lỗi 'reinitializing filters' (như am_tap.py)
+    subprocess.run([FF, '-v', 'error', '-i', giua_, '-af', 'aresample=192000,aformat=sample_fmts=dbl:channel_layouts=stereo,alimiter=limit=0.74:attack=3:release=60:level=false', '-ar', '48000', '-ac', '2', '-y', ra], check=True); os.remove(tho); os.remove(giua_)
     print('ok am v2', ra, round(tong, 1), 's', 'nhạc:', ' → '.join(f'{k}' for _, _, k, _ in cues))
 
 

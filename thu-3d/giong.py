@@ -106,7 +106,7 @@ def pcm(f, sr=24000):
 def main(tap):
     sd = os.path.join(HERE, 'shot', tap); gd = os.path.join(HERE, 'giong', tap); os.makedirs(gd, exist_ok=True)
     T = json.load(open(os.path.join(sd, 'tap.json'), encoding='utf8'))
-    v2 = bool(T.get('am_v2') or os.environ.get('GIONG_V2'))
+    v2 = T.get('am_v2') is True or bool(os.environ.get('GIONG_V2'))  # "tron" = chỉ trộn v2 với giọng cũ (không tạo lại giọng)
     if v2:
         from am import giong_vai as GVm, cam_xuc as CX
     old = {}
