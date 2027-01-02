@@ -162,4 +162,9 @@ Tệp T52 review chấm được render lúc 13:07Z, **trước** khi dựng v2 
 - **Còn cho phim-3d (K13):** T56 có 2 đoạn dẫn truyện toàn tối: s32–s37 (71 s, hang đêm) và s44–s58 (179 s, 91% mộng cảnh đêm, chỉ 2 kiểu hình).
 - Sự cố ghi đè `dienxuat.js` (e40a3e9, phim-dien-xuat) làm mất bản vá xoay vòng. Đã kiểm: lưới chống xoay trong `shot.html` và chặn ở `dung_tap` vẫn còn nguyên.
 
+## Lượt 18 (03/01/2027) — phép đo xoay vòng
+- Mac commit `kiem/xoay-*` của 10 tập/ mẫu, nhiều giá trị chỉ 362–450°/2 s, ghi trước các bản sửa rung/ nội suy.
+- Phép đo cũ cộng trị tuyệt đối góc từng khung, nên rung qua lại cũng bị tính là quay. Nay đo biên độ hướng đã trải góc (có dấu) trong cửa sổ 2 s/ 1 s.
+- Chưa có review mới chấm mặt 10.
+
 Lưu ý khi chấm: phim-review đếm T51 được 87 cắt trong 10'33" bằng máy dò cảnh trên video, còn số mốc máy trong shot là 163. Chênh nhau có thể vì máy dò không bắt được các cú OTS/ cận cùng tông màu. Vì vậy chấm mặt 10 phải xem cả video lẫn số đo của `dungphim.mjs`.

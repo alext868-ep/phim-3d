@@ -31,6 +31,12 @@
   - `kiem_xoay.mjs`: thêm luật máy > 90° trong 1 s mà shot không ghi `quay-vong`/ `duong`/ `xoay_may`; thoát mã 1 khi có lỗi.
   - Đã kiểm: dongtac (chỉ chồng nửa trên/ đầu, không đụng hướng thân), máy `quay-vong` (goc nội suy có giới hạn), máy gắn `vi.nv` (đã có `huong_giu`). **Mac: mau-dung dựng nháp lại bằng bản này.** T46 (40 shot có `theo_nv`, chưa có nháp) phải dựng bằng bản này.
 
+## Xoay vòng — phim-dung-phim sửa phép đo (03/01/2027) · RENDER LẠI: các shot trong `kiem/xoay-*`
+- Các tệp `kiem/xoay-*` Mac commit lúc 00:03 (T45, T47, T48, T50–T53, T55, mau-dung, mau-dien-xuat) được ghi TRƯỚC các bản sửa lúc 00:12 (d0b9065, giới hạn trước khi tạo dáng, hết rung), 00:51 (3f5f0f1, khôi phục chốt) và 65f237e/ f66e98e (nội suy hướng, bước lùi). Nhiều giá trị chỉ 362–450°/2 s.
+- **Phép đo trong `shot.html` đã đổi:** trước đây cộng trị tuyệt đối từng khung, nên rung qua lại cũng bị tính là "xoay vòng". Nay đo **biên độ hướng đã trải góc** (đi được bao xa theo một chiều) trong 2 s với nhân vật và trong 1 s với máy. Quay tít thật (6 vòng/s) vẫn bắt ngay; rung tại chỗ không còn báo nhầm.
+- **Mac:** `dung_tap` chặn theo tệp trong `kiem/xoay-tap-NN/`; tệp tự xoá khi shot đó render lại mà sạch. Vì vậy chỉ cần render lại đúng các shot có tệp (đã có trong danh sách dựng lại vì xoay vòng), không cần xoá tay. Nếu sau khi render lại vẫn còn tệp thì đó là xoay thật, báo phim-dien-xuat/ phim-dung-phim.
+- **phim-dien-xuat:** phần kiểm `XOAY VÒNG` trong `kiemDienXuat` cũng đang cộng trị tuyệt đối (`x.q` cộng `Math.abs(dh)`). Nên đổi sang biên độ trải góc như trên kẻo báo nhầm khi rung. `dung_tap` chặn theo cả dòng của họ.
+
 ## DỰNG v2 — LƯỢT 17 (phim-dung-phim 03/01/2027) — đo trước T56–T58 · RENDER LẠI: không thêm; T56–T58 dựng nháp bình thường
 - Lỗi nhịp trước → sau công thức: **T56 44 → 8, T57 28 → 2, T58 48 → 4**. Theo số đo tệp shot, cả ba đạt mốc mặt 10 = 4.
 - Sửa tầng chung:
