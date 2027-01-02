@@ -55,3 +55,23 @@ export function hoaBang(k, ctx, S) {
     }
   });
 }
+
+// ---------- SÓNG BĂNG (song-bang): vòng sóng lam thẫm lan trên mặt đất, ai trong bán kính hoá băng đúng lúc sóng chạm tới ----------
+// hu: {"loai": "song-bang", "tam": [x,y,z], "tu": t, "toc": 14 (m/s, thời gian cảnh), "r": 40 (bán kính tối đa), "mau": [r,g,b], "mua": [t0, t1] (mưa tinh thể rơi — "gió hoá tinh thể"), "khong_bang": ["vl"] (ai không bị đóng băng)}
+// Người (nhân vật chính + người xem có trong shot) chưa có `bang` → tự gán bang = tu + khoảng cách/ toc. Tượng băng ở shot sau: ghi "bang": -1 (hoặc khong_chop + mau lam như cũ).
+export function ganSongBang(S) {
+  for (const h of S.hu || []) { if (h.loai !== 'song-bang') continue; const C = h.tam || h.vi || [0, 0, 0], toc = h.toc ?? 14, R = h.r ?? 40, tru = new Set(h.khong_bang || []);
+    for (const [id, d] of Object.entries(S.nv || {})) { if (d.bang != null || tru.has(id) || d.nen) continue; const v = ((d.hd || [])[0] || {}).vi; if (!v) continue;
+      const dist = Math.hypot(v[0] - C[0], (v.length > 2 ? v[2] : v[1]) - C[2]); if (dist <= R) d.bang = +((h.tu ?? 0) + dist / toc).toFixed(3); } }
+}
+export function songBang(k, S) {
+  for (const h of S.hu || []) { if (h.loai !== 'song-bang') continue; const C = V(...(h.tam || h.vi || [0, 0, 0])), toc = h.toc ?? 14, R = h.r ?? 40, M = h.mau || [0.35, 0.55, 1.0];
+    k.capNhat.push((t, frame) => { const dt = t - (h.tu ?? 0); if (dt < 0) return; const r = Math.min(R, toc * dt), mo = r >= R ? Math.max(0, 1 - (dt - R / toc) / 0.8) : 1;
+      if (mo > 0) { const n = Math.min(420, 60 + Math.round(r * 9)); for (let j = 0; j < n; j++) { const a = j / n * 6.283 + hash(j, 1) * 0.05, rr = r - hash(j, 2) * Math.min(2.5, 0.15 * r);
+          const y = C.y + 0.05 + hash(j, 3) * (0.35 + 0.02 * r) * (1 - (r - rr) / 2.6); k.FX.emit(V(C.x + Math.cos(a) * rr, y, C.z + Math.sin(a) * rr), 0.16 + 0.12 * hash(j, 4), j % 4 ? M : [0.85, 0.93, 1], 0.9 * mo); } // mép sóng: dải sáng cuộn như thuỷ triều
+        if (dt < 0.25) k.FX.emit(C, 2.5 * (1 - dt / 0.25), [0.8, 0.9, 1], 0.9); } // loé tâm nổ
+      for (let j = 0; j < 160; j++) { const rr = Math.sqrt(hash(j, 11)) * r; if (rr < 0.3) continue; const a = hash(j, 12) * 6.283; const fl = hash(j, frame % 50 + 13); if (fl < 0.7) continue; k.FX.emit(V(C.x + Math.cos(a) * rr, C.y + 0.03, C.z + Math.sin(a) * rr), 0.05 + 0.06 * fl, [0.9, 0.96, 1], (fl - 0.7) * 3); } // mặt đất phủ băng lấp lánh sau sóng
+      if (h.mua && t >= h.mua[0] && t <= h.mua[1]) for (let j = 0; j < 220; j++) { const ph = ((t * (0.25 + 0.15 * hash(j, 21)) + hash(j, 22)) % 1); const x = C.x + (hash(j, 23) - 0.5) * 2 * Math.min(R, 16), z = C.z + (hash(j, 24) - 0.5) * 2 * Math.min(R, 16);
+        k.FX.emit(V(x + Math.sin(t * 2 + j) * 0.2, C.y + 9 * (1 - ph), z), 0.06 + 0.05 * hash(j, 25), j % 3 ? M : [0.9, 0.96, 1], 0.8 * Math.sin(Math.PI * ph)); } // gió hoá tinh thể lam rơi từ trời
+    }); }
+}

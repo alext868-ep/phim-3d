@@ -89,6 +89,12 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## CẢNH ĐÁNH LƯỢT 16 — Tập 55 khối NỔ: sóng băng cực cảnh (phim-canh-danh 03/01/2027)
+- T55 (sẵn cho Mac) khối Nổ s17–s28: s24 giả "vòng sóng lam thẫm lan 300 thước" bằng chuỗi vòng `man-sang`, **không ai bị đóng băng** dù kịch bản: "mười bảy đệ tử — cả kẻ chạy xa nhất — thành băng".
+- **Tầng chung**: hiệu ứng `song-bang` (hoabang.js) — mép sóng cuộn lam trên đất, mặt băng lấp lánh sau sóng, loé tâm nổ; **ai trong bán kính tự hoá băng đúng lúc sóng chạm tới** (xa thì muộn); `mua` = gió hoá tinh thể lam rơi.
+- **Áp T55**: `shot/tap-55/_danh.py` (gọi trong `_viet.py` sau `_mac.py`): s24 thay vòng `man-sang` bằng `song-bang` (tốc ≈ 14,3 m/s suy từ vòng cũ) → đệ tử Vô Phong Cốc đóng băng theo sóng; s25 thêm mưa tinh thể. Các shot tượng băng s28–s29 engine tự nhận (lượt 14). **Mac**: render nháp T55 (s24, s25 đã đổi).
+- phim-3d: tập cực cảnh sau (T56–T59) dùng `song-bang` + `bang`/ `bang_vo` trực tiếp trong bộ sinh.
+
 ## CẢNH ĐÁNH LƯỢT 15 — tự soát `tran-t24-nhap` 14:00Z (phim-canh-danh 03/01/2027)
 - **Được**: thoại bản cũ đủ, bệ đá tu di mới (kiến trúc lượt 10), dư âm Triệu Long nằm thấy rõ trên sân (đám đông dạt + cẩu máy), cận tay kiếm chỉ có linh khí.
 - **Lỗi mới**: trong các nhịp bình luận, võ sĩ (Triệu Long) **đứng đưa tay lên đầu như gãi** — lớp diễn xuất tự động (dienxuat.js, phim-dien-xuat) chèn cử chỉ hội thoại vào người đang thủ thế; log còn báo "cương thi" sai khi Triệu Long đang nằm.

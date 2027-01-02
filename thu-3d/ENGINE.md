@@ -374,3 +374,4 @@ Tự chạy cho mọi nhân vật chính khi shot có thoại (không cần sử
 
 - Tóc (HAIR): trực tiếp × 1,3 + gián tiếp × 0,65 → mặt dưới tóc tối, đỉnh sáng theo đèn chính (cùng cách da/ áo). `"dienanh": {"toc_gi": [0.65, 1.3] | false}`. Ảnh `xuat/anh-thu/toc-gi-truoc-sau.jpg`.
 - V7 mặt nạ da trong hậu kỳ (03/01): điểm ảnh gần máy có màu gốc kiểu da (R > G > B rõ, đủ sáng) → bớt 80% nhuộm lam vùng tối (tách tông) + ấm nhẹ. `"dienanh": {"da_giu": 0..1}` (mặc định 0,6 đêm/ hang, 0,25 cảnh khác; 0 tắt). Ảnh `xuat/anh-thu/V7-mat-na-da.jpg` (trên T48 s21 hang, dưới đêm; trái cũ/ phải mới).
+- **Sóng băng** (`song-bang` trong hu, hoabang.js): `{tam, tu, toc (m/s), r, mau, mua: [t0, t1], khong_bang: [id]}` — vòng sóng lam thẫm lan trên đất, để lại mặt băng lấp lánh; mọi nhân vật trong `r` chưa có `bang` tự hoá băng lúc sóng chạm tới (tu + khoảng cách/ toc); `mua` = tinh thể lam rơi từ trời. Dùng cho nổ cực cảnh (T55 s24–s25 qua `shot/tap-55/_danh.py`).

@@ -297,6 +297,9 @@ for s in S:
 try:
     from _mac import mac; mac(S)
 except ImportError: pass
+try:
+    from _danh import danh; danh(S)  # cảnh đánh: sóng băng khối Nổ (phim-canh-danh)
+except ImportError: pass
 for s in S: json.dump(s, open(os.path.join(D, s['ma'] + '.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 json.dump(dict(ma='tap-55', tieu_de='Tiên Nghịch — Tập 55: Liễu Mi', shots=[s['ma'] for s in S], them_cuoi=3), open(os.path.join(D, 'tap.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 print(len(S), 'shot', round(sum(s['dai'] for s in S), 1), 's')
