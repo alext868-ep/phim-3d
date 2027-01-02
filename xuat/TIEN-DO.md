@@ -203,6 +203,11 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## THÚ TRIỆU HỒI — MUỖI MÁU T58 (phim-canh-danh 03/01/2027)
+- Khối đánh T58 (S58-65…80) = mẫu `mau-trieu-hoi`; còn thiếu **con muỗi to lớn** (S58-71: Đằng Hoá Nguyên cắn lưỡi phun búng máu hoá muỗi chặn rồng). Theo luật sinh vật: mô hình **muỗi thật CC0** (Mint, `mint.gg/free-3d-models/mosquito`) + shader máu đỏ sẫm, cánh nhoè, máu phun rồi tụ hình → `hu` loại `muoi-mau`. Đã thêm vào mẫu r3 (lão lùi → phun máu 1,7 s → muỗi 5 m chặn trước mõm rồng → tan 3,3 s). Ảnh: `xuat/anh-thu/muoi-mau-t58.jpg`.
+- Sửa `tai_sinh_vat.py`: tải bằng `curl` — `urllib` bị trang chặn 403 (Mac trước đây sẽ không tải được đầu rồng).
+- RENDER LẠI: mau-trieu-hoi (đã trong HANG-RENDER). Khi phim-3d viết T58: dùng `linh-long` + `muoi-mau` + `dam-hon` như mẫu r1–r4.
+
 ## THÚ TRIỆU HỒI — THÂN RỒNG VẢY CÁ CHÉP (phim-canh-danh 03/01/2027)
 - Thân `linh-long` hết kiểu "lưới kẻ ô": vảy cá chép hàng so le (viền sáng, lòng đậm dần), bụng (mặt hướng xuống) tấm vảy ngang pha vàng kim — đúng đặc điểm long (sinh-vat.md). Ảnh: `xuat/anh-thu/than-rong-vay.jpg`.
 - Chân móng ưng: mô hình CC0 chân dính liền vòng cuộn, tách hỏng → chưa làm; tìm mô hình chân/ móng riêng có giấy phép (việc sau).

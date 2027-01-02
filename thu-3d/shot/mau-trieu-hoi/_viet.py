@@ -45,10 +45,12 @@ shot('r2', dai=4.2, **NEN, nv=dict(vlg=VLGD(quyet=[[0, 'song-chuong', dict(mau='
 # 3 — Đằng Hoá Nguyên biến sắc, lùi; rồng lộn mình lao như chớp (3.8 s)
 HEAD3 = [[0.0, VG[0] + 2, CAO_VG + 7.0, VG[1] + 1], [0.5, VG[0] + 3, CAO_VG + 8.2, VG[1] - 1], [0.85, -3.5, CAO_VG + 3.0, -1.6], [1.2, -1.0, 3.2, -1.7], [1.6, DH[0] - 4.6, 2.7, DH[1] + 0.3], [3.8, DH[0] - 3.4, 2.5, DH[1] + 0.2]]  # bổ xuống rồi lao NGANG tầm ngực (đầu rồng bán kính ~1,7 m: y ≥ 2,4 kẻo cắm vào đất)
 shot('r3', dai=3.8, **NEN, nv=dict(vlg=VLGD(), dhn=DHND(hd=[dict(hd='dung', vi=DH, huong=-80), dict(hd='di', t0=0.8, tu=DH, den=[DH[0] + 1.6, DH[1] - 0.4], t1=1.7, lui=True, huong=-80), dict(hd='dung', t0=1.7, vi=[DH[0] + 1.6, DH[1] - 0.4], huong=-80)], bieucam=[[0.2, dict(surprised=0.9, angry=0.3)]]), **XEM()),
-     hu=[RONG(tu=-1, hien=0.01, duong=HEAD3, gam=[1.2])],
+     hu=[RONG(tu=-1, hien=0.01, duong=HEAD3, gam=[1.2]),  # S58-71: lão lùi, cắn lưỡi phun búng máu → một con muỗi to lớn (mô hình muỗi CC0, engine/linhthu.js muoi-mau) bay ra chặn đà rồng
+         dict(loai='muoi-mau', tu=1.72, tu_nv='dhn', co=5.0, hien=0.6, tan=3.3, tan_dai=0.5,
+              duong=[[1.72, DH[0] + 1.2, 1.7, DH[1] - 0.3], [2.3, DH[0] - 0.6, 2.4, DH[1] - 0.1], [2.9, DH[0] - 2.4, 2.7, DH[1] + 0.1], [3.4, DH[0] - 3.2, 2.7, DH[1] + 0.2]])],
      may=[dict(t=0, kieu='can', nv='dhn', goc=-30, ong=80, tay=0.2), dict(t=0.9, vi=[DH[0] + 2, 1.1, DH[1] + 7], nhin=[DH[0] - 3, 2.5, DH[1]], fov=54, tay=0.8)],
      hk=dict(rung=[[1.6, 0.4]], toc=[0.9, 1.6, 0.5, 0.5], tan_anh=[[0.9, 1.6]]), toc_do=[[0, 1], [1.5, 1], [1.6, 0.35], [2.4, 0.4], [2.8, 1]],
-     am=dict(nen=[['gio', 0.4]], nhac='tran-don', nhac_to=0.5, sfx=[['whoosh', 0.85, 1.0, 0.8], ['gam-rong', 1.15, 0.6, 1.8]]))
+     am=dict(nen=[['gio', 0.4]], nhac='tran-don', nhac_to=0.5, sfx=[['whoosh', 0.85, 1.0, 0.8], ['gam-rong', 1.15, 0.6, 1.8], ['hut', 1.7, 0.5, 0.5], ['whoosh', 2.0, 0.5, 0.9]]))
 
 # 4 — hồn phiên: ba vạn du hồn bủa kín rồng, chui xuyên qua; rồng chạm thân lão — tan thành bụi tím (5.6 s)
 DHP = [DH[0] + 1.6, DH[1] - 0.4]; CO = [DHP[0] - 0.6, 2.4, DHP[1]]

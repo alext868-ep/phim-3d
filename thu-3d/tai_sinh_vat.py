@@ -3,11 +3,12 @@
 #   python thu-3d/tai_sinh_vat.py          (mac_tu_chay.sh gọi tự động; đã có thì bỏ qua)
 # Ra: thu-3d/tai-ve/sinh-vat/dau-rong.glb — đầu rồng Trung Hoa (sừng hươu, bờm, nanh) ở hệ chuẩn: gáy ở gốc, mõm về +Z (dài 1), trên +Y;
 #     2 lưới: "dau" (sọ + hàm trên + sừng + bờm trước) và "ham" (hàm dưới, xoay quanh bản lề ở gốc lưới để há miệng khi gầm).
-import json, os, struct, sys, urllib.request
+import json, os, struct, subprocess, sys
 import numpy as np
 
 D = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(D, 'tai-ve', 'sinh-vat')
-NGUON = {'chinese-dragon.glb': 'https://mint.gg/free-3d-models/download/chinese-dragon.glb'}  # Mint free library, CC0 1.0 (trang mẫu 03/01/2027)
+NGUON = {'chinese-dragon.glb': 'https://mint.gg/free-3d-models/download/chinese-dragon.glb',
+         'mosquito.glb': 'https://mint.gg/free-3d-models/download/mosquito.glb'}  # Mint free library, CC0 1.0 (trang mẫu 03/01/2027)
 
 # vùng đầu trong mô hình gốc (đo bằng hình chiếu đỉnh, xem sinh-vat.md): gáy N, hướng mõm U (mặt phẳng xz), mõm cách gáy ~0,45 m
 N = np.array([0.05, 0.45, 0.0]); U = np.array([-0.937, 0.0, 0.349]); Y_MIN = 0.28; SAU = -0.06
@@ -77,7 +78,7 @@ if __name__ == '__main__':
     for ten, url in NGUON.items():
         p = os.path.join(OUT, ten)
         if not os.path.exists(p):
-            print('tải', url); urllib.request.urlretrieve(url, p)
+            print('tải', url); subprocess.run(['curl', '-sSLf', '-o', p, url], check=True)  # urllib bị trang chặn 403 — curl mặc định tải được (Mac/ Win đều có)
     dst = os.path.join(OUT, 'dau-rong.glb')
     if '--lai' in sys.argv or not os.path.exists(dst): tach_dau(os.path.join(OUT, 'chinese-dragon.glb'), dst)
     else: print('đã có', dst)

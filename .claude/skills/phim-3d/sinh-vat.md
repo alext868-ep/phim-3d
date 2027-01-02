@@ -25,8 +25,10 @@ Chủ dự án 03/01/2027 (xem mau-trieu-hoi): "ĐẦU RỒNG NHƯ THỔI BÓNG 
 
 **Kỳ lân (qilin)** — đầu rồng (1–2 sừng), thân hươu/ ngựa phủ vảy, móng guốc, đuôi bò xù, lửa quanh chân. Cách làm: ngựa có xương `ngua.glb` + đầu rồng cắt (`dau-rong.glb`, thu nhỏ) + vảy/ lửa.
 
+**Muỗi máu (T58 — búng máu hoá muỗi to lớn)** — thân dài, chân rất dài khúc vằn, vòi nhọn, cánh trong. Đang dùng: mô hình muỗi Mint CC0 nguyên con (`mosquito.glb`) + shader máu đỏ sẫm + cánh nhoè + máu phun rồi tụ hình (`muoi-mau`, engine/linhthu.js). Cỡ ≥ 5 m để đọc là "to lớn" cạnh rồng.
+
 **Quy (huyền vũ)** — rùa mai lục giác dày, thường quấn rắn; đầu rùa. Tìm mô hình rùa CC0 (Quaternius có rùa); rắn quấn = ống procedural + đầu rắn mô hình.
 
 ## Công cụ
-- `python thu-3d/tai_sinh_vat.py [--lai]`: tải + cắt (hằng số vùng cắt N/U/Y_MIN/HAM ghi ở đầu tệp; đo bằng hình chiếu đỉnh trước khi đặt).
+- `python thu-3d/tai_sinh_vat.py [--lai]`: tải bằng `curl` (urllib bị trang chặn 403) + cắt (hằng số vùng cắt N/U/Y_MIN/HAM ghi ở đầu tệp; đo bằng hình chiếu đỉnh trước khi đặt).
 - Engine nạp bằng `napLinhThu(S)` (shot.html chờ nạp xong mới dựng); thiếu tệp → cảnh báo `KIEM` + đầu khối tạm.

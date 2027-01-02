@@ -13,8 +13,11 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 // ĐẦU RỒNG THẬT (chủ dự án 03/01: "đầu rồng như thổi bóng bay" → không tự nặn sinh vật phức tạp bằng khối): đầu cắt từ mô hình rồng Trung Hoa CC0
 // (Mint free library, tai-ve/sinh-vat/GIAY-PHEP.md) bằng `python thu-3d/tai_sinh_vat.py` → dau-rong.glb (gáy ở gốc, mõm +Z dài 1, lưới "dau" + "ham").
 // Thiếu tệp → đầu khối tạm + cảnh báo KIEM: KHÔNG quay cận đầu rồng (dùng góc xa/ bóng trong mây).
-let DAU_RONG = null;
+let DAU_RONG = null, MUOI = null;
 export async function napLinhThu(S) {
+  if (!MUOI && (S.hu || []).some(h => h.loai === 'muoi-mau')) { // muỗi máu: mô hình muỗi CC0 (Mint) nguyên con
+    try { const g = await new GLTFLoader().loadAsync('/tai-ve/sinh-vat/mosquito.glb'); g.scene.traverse(o => { if (o.isMesh && !MUOI) MUOI = { geo: o.geometry, map: o.material.map }; }); }
+    catch (e) { console.warn('KIEM ' + S.ma + ': thiếu tai-ve/sinh-vat/mosquito.glb (chạy python thu-3d/tai_sinh_vat.py) → bỏ muỗi máu', e.message); } }
   if (DAU_RONG || !(S.hu || []).some(h => h.loai === 'linh-long')) return;
   try { const g = await new GLTFLoader().loadAsync('/tai-ve/sinh-vat/dau-rong.glb'); const m = {}; g.scene.traverse(o => { if (o.isMesh) m[o.name] = o; });
     if (!m.dau) throw new Error('thiếu lưới dau'); DAU_RONG = { dau: m.dau.geometry, ham: m.ham?.geometry, map: m.dau.material.map }; }
@@ -181,5 +184,32 @@ export function damHon(k, ctx, o, HU) {
       const s = 0.16 + 0.08 * hash(i, 6); k.DUST.emit(p, s, M, 0.7 * mo); // đầu khói
       const e = V().crossVectors(V(0, 1, 0), dir).normalize().multiplyScalar(s * 0.28); k.DUST.emit(p.clone().add(e).add(V(0, s * 0.1, 0)).addScaledVector(dir, s * 0.3), s * 0.18, [0.05, 0.04, 0.06], 0.9 * mo); k.DUST.emit(p.clone().sub(e).add(V(0, s * 0.1, 0)).addScaledVector(dir, s * 0.3), s * 0.18, [0.05, 0.04, 0.06], 0.9 * mo); // hai hốc mắt tối
       for (let q = 1; q < 6; q++) k.DUST.emit(p.clone().addScaledVector(dir, -q * s * 0.55).add(V(0, Math.sin(t * 6 + i + q) * 0.05, 0)), s * (1 - q / 7) * 0.8, M, 0.35 * mo * (1 - q / 6)); } // đuôi khói
+  });
+}
+
+// ---------- MUỖI MÁU (T58 S58-71: Đằng Hoá Nguyên cắn lưỡi phun búng máu → hoá một con muỗi to lớn chặn rồng) ----------
+// hu: {"loai": "muoi-mau", "tu": t (phun máu), "tu_nv": "id" (miệng người phun) | "tu_vi": [x,y,z], "duong": [[t,x,y,z]…] (đường bay, thời gian cảnh),
+//      "co": 3.5 (dài thân m), "mau": [r,g,b] (mặc định đỏ sẫm), "hien": 0.7 (giây tụ thành hình), "tan": t, "tan_dai": 0.6}
+// Hình = mô hình muỗi thật CC0 (tai-ve/sinh-vat/mosquito.glb: đầu/ vòi +Z, dài 1,9) phủ shader năng lượng màu máu; cánh mờ đập nhanh; máu phun thành tia rồi tụ lại.
+export function muoiMau(k, ctx, o) {
+  if (!MUOI || !Array.isArray(o.duong) || o.duong.length < 2) return;
+  const M = o.mau || [0.75, 0.04, 0.05], CO = (o.co ?? 3.5) / 1.9, tu = o.tu ?? o.duong[0][0], HIEN = o.hien ?? 0.7, tanT = o.tan, TAN = o.tan_dai ?? 0.6;
+  const goc = vatLieu(M), md = vatLieuDau(goc, MUOI.map); const g = new THREE.Group(); k.scene.add(g);
+  const than = new THREE.Mesh(MUOI.geo, md); than.scale.setScalar(CO); than.renderOrder = 7; than.userData.khongTinh = 1; g.add(than);
+  const cm = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide, blending: THREE.AdditiveBlending, uniforms: { mau: goc.uniforms.mau, a: { value: 0 } },
+    vertexShader: 'varying vec2 vU; void main(){ vU = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.); }',
+    fragmentShader: 'varying vec2 vU; uniform vec3 mau; uniform float a; void main(){ vec2 q = (vU - 0.5) * 2.; float r = length(q * vec2(1., 1.)); float e = smoothstep(1., 0.6, r); gl_FragColor = vec4(mix(mau, vec3(1.), 0.35) * e * a, 1.); }' });
+  const canh = [-1, 1].map(sx => { const p = new THREE.Group(); p.position.set(sx * 0.06 * CO, 0.38 * CO, 0.0); g.add(p); const m = new THREE.Mesh(new THREE.PlaneGeometry(0.34 * CO, 0.95 * CO), cm); m.rotation.x = -Math.PI / 2; m.position.set(sx * 0.17 * CO, 0, -0.42 * CO); m.renderOrder = 8; m.userData.khongTinh = 1; p.add(m); p.userData.sx = sx; return p; });
+  const nguon = () => o.tu_nv && ctx.nv[o.tu_nv] ? ctx.nv[o.tu_nv].diem('dau') : V(...(o.tu_vi || o.duong[0].slice(1)));
+  k.capNhat.push((t, frame) => {
+    const on = t >= tu && !(tanT != null && t > tanT + TAN); g.visible = on; if (!on) return;
+    const hk = clamp((t - tu) / HIEN), tk = tanT != null ? clamp((t - tanT) / TAN) : 0; goc.uniforms.t.value = t; goc.uniforms.hien.value = hk * hk; goc.uniforms.tan.value = tk;
+    const P = diemDuong(o.duong, t), P2 = diemDuong(o.duong, t + 0.05); const rung = V(Math.sin(t * 17) * 0.04, Math.sin(t * 23 + 1) * 0.06, 0).multiplyScalar(CO); // lượn lờ rung rung kiểu muỗi
+    g.position.copy(P).add(rung); if (P2.distanceTo(P) > 1e-3) g.lookAt(P2.clone().add(rung)); g.scale.setScalar(0.35 + 0.65 * hk);
+    cm.uniforms.a.value = 0.55 * hk * (1 - tk); for (const c of canh) c.rotation.z = c.userData.sx * (0.25 + 0.55 * Math.abs(Math.sin(t * 60 + c.userData.sx))); // cánh đập nhanh (nhoè)
+    const src = nguon(); // búng máu phun ra rồi tụ thành con muỗi
+    if (hk < 1) for (let j = 0; j < 60; j++) { const ph = (hash(j, 41) + (t - tu) * 1.6) % 1; const q = src.clone().lerp(g.position, Math.min(1, ph + hk * 0.5)).add(V(hash(j, 42) - 0.5, hash(j, 43) - 0.5, hash(j, 44) - 0.5).multiplyScalar((1 - hk) * CO * 0.6)); k.FX.emit(q, 0.06 * CO * (1 - ph * 0.5), M, 0.9 * (1 - hk * 0.6)); }
+    for (let j = 0; j < 10; j++) { const ph = (t * 1.2 + hash(j, 45)) % 1; const q = V((hash(j, 46) - 0.5) * 0.5, 0.15 - ph * 0.6, -0.5 * (hash(j, 47))).multiplyScalar(CO).applyMatrix4(g.matrixWorld); k.FX.emit(q, 0.05 * CO, M, 0.7 * (1 - ph) * (1 - tk)); } // giọt máu rỉ
+    if (tk > 0) for (let j = 0; j < 90; j++) { const q = V((hash(j, 48) - 0.5) * 1.4, (hash(j, 49) - 0.5) * 0.8, (hash(j, 50) - 0.5) * 1.8).multiplyScalar(CO * (1 + tk)).applyMatrix4(g.matrixWorld); k.FX.emit(q, 0.06 * CO, M, 0.9 * (1 - tk)); } // tan thành sương máu
   });
 }
