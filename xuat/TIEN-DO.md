@@ -290,7 +290,7 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 39: **SẴN ĐỂ MAC RENDER (nháp)** — 79 shot, giọng ~7'37" (thu-3d/shot/tap-39/, chương 83 – giữa 84 "Thi mị"). Mới: hiệu ứng `qua-cau` (lục đan xanh), `man-hoang` trong (bãi trống giữa rừng, khúc gỗ nằm ngang vòng ngoài). Thi mị tạm dùng hac-y-nhan nhuộm — Mac có mẫu riêng thì thay.
 - Tập 40: **SẴN ĐỂ MAC RENDER (nháp)** — 84 shot, giọng ~7'58" (thu-3d/shot/tap-40/, cuối chương 84 – 86 "Lời nguyền"). Hốc cây = hang-da tô nâu (tạm).
 - Tập 41: **SẴN ĐỂ MAC RENDER (nháp)** — 66 shot, giọng ~7'25" (thu-3d/shot/tap-41/, cuối chương 86 – 87 "Phế tích"). Mới: bối cảnh `phe-tich` (tháp đổ, 2 tượng, thạch châu, o.cot cột sáng chữa thương, o.han sương lạnh, o.tuong vách đá), `man-hoang` song (suối).
-- Tập 42: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-42.md, chương 88 – giữa 89 "Quái nhân da lam")
+- Tập 42: **SẴN ĐỂ MAC RENDER (nháp)** — 84 shot, giọng ~7'47" (thu-3d/shot/tap-42/, chương 88 – giữa 89 "Quái nhân da lam"). Mới: `phe-tich` o.tuong (vách đá; phần tử thứ 4 = lúc vỡ), rạng sáng dùng preset `may-xam`; giọng `qn` (tiếng lạ), `alg` (ảo ảnh lão giả).
 - Tập 43: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-43.md, cuối chương 89 – 90 "Hàn đan") · **hết lô chương 81–90**
 - Tập 44: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-44.md, chương 91 "Cực âm linh lực") · bắt đầu lô chương 91–100 (tóm tắt: truyen/tom-tat-chuong-91-100.md)
 - Tập 45: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-45.md, chương 92 "Kình")

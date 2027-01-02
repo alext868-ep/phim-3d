@@ -1,0 +1,82 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.5,
+  "tuong": [
+   [
+    2.6,
+    -0.2,
+    0
+   ]
+  ]
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0.6
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "relaxed": 0.2,
+    "angry": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Không phải Vương Lâm chưa nghĩ tới chuyện giết nó — nhưng chín lá bùa vàng trên người nó quá kỳ quái; không tới bất đắc dĩ, cậu không muốn liều một trận sinh tử. Nên cậu chọn — giao tiếp.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s65"
+}

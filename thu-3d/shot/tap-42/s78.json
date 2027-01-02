@@ -1,0 +1,116 @@
+{
+ "dai": 6.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.5,
+  "tuong": [
+   [
+    2.6,
+    -0.2,
+    0
+   ]
+  ]
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.3,
+      1.4
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.05,
+       1.2,
+       0.35
+      ],
+      "fingR": "cam",
+      "head": [
+       0.3,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "hat-chau",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.03
+      ],
+      "scale": 0.5
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     0,
+     {
+      "surprised": 0.5
+     }
+    ],
+    [
+     3.0,
+     {
+      "happy": 0.8
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Lần này cậu tâm phục khẩu phục! Đây là pháp bảo ảo thuật — giống thật gần như không khác; lão giả ảo hoá ra — thần tình, khí chất, lời nói, động tác — đều đậm phong phạm cao thủ; nhất là câu cuối: \"Dưới Kết Đan không đủ tư cách — cút\" — khí thế lên tới đỉnh. Chính Vương Lâm gặp phải cũng khó nhận ra là giả.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s78"
+}

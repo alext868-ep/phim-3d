@@ -1,0 +1,138 @@
+{
+ "dai": 4.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.5,
+  "tuong": [
+   [
+    2.6,
+    -0.2,
+    0
+   ]
+  ]
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "vat-bay",
+   "ten": "hat-chau",
+   "duong": [
+    [
+     0.8,
+     0.3,
+     0.05,
+     -0.3
+    ],
+    [
+     1.4,
+     0.3,
+     0.05,
+     -0.55
+    ]
+   ],
+   "co": 0.6
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.3,
+    0.06,
+    -0.55
+   ],
+   "tu": 1.4,
+   "mau": "lam2",
+   "co": 0.06
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.3,
+      0.4
+     ],
+     "huong": 180,
+     "p": {
+      "spine": [
+       0.6,
+       0,
+       0
+      ],
+      "handR": [
+       -0.05,
+       0.35,
+       0.5
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "tang-da",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.03
+      ],
+      "scale": 0.08
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     1.6,
+     {
+      "surprised": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.0,
+    0.8,
+    0.4
+   ],
+   "nhin": [
+    0.3,
+    0.2,
+    -0.3
+   ],
+   "fov": 40
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Đây là pháp bảo?",
+   "to": 0.85,
+   "at": 2.0,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s70"
+}

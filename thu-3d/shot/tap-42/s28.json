@@ -1,0 +1,191 @@
+{
+ "dai": 3.0,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 1.0
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    2.2,
+    0.15,
+    0.0
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    1.53,
+    0.15,
+    1.58
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -0.06,
+    0.15,
+    2.2
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -1.62,
+    0.15,
+    1.49
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -2.2,
+    0.15,
+    -0.13
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -1.44,
+    0.15,
+    -1.66
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    0.19,
+    0.15,
+    -2.19
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    1.71,
+    0.15,
+    -1.39
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "hoi-nuoc",
+   "vi": [
+    0,
+    0,
+    0
+   ],
+   "r": 3,
+   "tu": -3
+  },
+  {
+   "loai": "man-sang",
+   "vi": [
+    0,
+    0,
+    0
+   ],
+   "r": 3.0,
+   "tu": -5,
+   "mau": 11581632
+  }
+ ],
+ "nv": {
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      4.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung-kiem",
+     "t0": 1.6,
+     "duong": [
+      [
+       1.6,
+       0,
+       0,
+       4.6
+      ],
+      [
+       2.4,
+       0,
+       0,
+       1.8
+      ]
+     ],
+     "lech": 0
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   },
+   "bieucam": [
+    [
+     0.4,
+     {
+      "happy": 0.4,
+      "surprised": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "qn",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "qn",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.25) saturate(0.8) hue-rotate(-12deg)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Lâm chưa vội ra tay — cậu muốn xem quái nhân này có những thủ đoạn gì.",
+   "at": 0.4
+  }
+ ],
+ "ma": "s28"
+}

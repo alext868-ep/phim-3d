@@ -1,0 +1,203 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 1.0
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    2.2,
+    0.15,
+    0.0
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    1.53,
+    0.15,
+    1.58
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -0.06,
+    0.15,
+    2.2
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -1.62,
+    0.15,
+    1.49
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -2.2,
+    0.15,
+    -0.13
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -1.44,
+    0.15,
+    -1.66
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    0.19,
+    0.15,
+    -2.19
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    1.71,
+    0.15,
+    -1.39
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "hut-tui",
+   "nv": "vl",
+   "tay": "nguc",
+   "tu_vi": [
+    0,
+    1.0,
+    0.2
+   ],
+   "r": 2.5,
+   "tu": 0
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0,
+    1.7,
+    0
+   ],
+   "r": 0.25,
+   "cao": 0.15,
+   "n": 30,
+   "mau": "trang"
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 180,
+     "p": null
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "mau": [
+    0.75,
+    0.82,
+    0.95
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "cham": [
+  [
+   0,
+   5,
+   0.6
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 15,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.25) saturate(0.8) hue-rotate(-12deg)"
+ },
+ "am": {
+  "sfx": [
+   [
+    "tim",
+    0.2,
+    0.3,
+    4.8
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Thậm chí có mấy lần — tim gần như đã ngừng đập. Nhưng cuối cùng, cậu đều gắng qua.",
+   "at": 1.2
+  }
+ ],
+ "ma": "s11"
+}

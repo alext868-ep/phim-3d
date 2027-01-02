@@ -1,0 +1,122 @@
+{
+ "dai": 3.0,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 1.0
+ },
+ "hu": [
+  {
+   "loai": "phi-kiem-la",
+   "duong": [
+    [
+     0,
+     0,
+     0.9,
+     -3.05
+    ],
+    [
+     0.6,
+     0,
+     0.9,
+     -3.05
+    ],
+    [
+     1.6,
+     0.3,
+     1.4,
+     0.39999999999999997
+    ],
+    [
+     3,
+     0.35,
+     1.4,
+     0.44999999999999996
+    ]
+   ],
+   "mau": [
+    [
+     0,
+     "den"
+    ]
+   ],
+   "co": 0.7,
+   "run": [
+    [
+     0,
+     0.6
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.5,
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.25) saturate(0.8) hue-rotate(-12deg)"
+ },
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Vẫn chưa chết!",
+   "nghi": true,
+   "at": 0.2,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s46"
+}

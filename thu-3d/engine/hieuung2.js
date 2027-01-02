@@ -707,3 +707,60 @@ export function quaCau(k, o) {
     m.position.copy(P); m.scale.setScalar(Math.max(0.001, s)); if (o.hinh === 'thoi') m.scale.set(0.6 * s, s, 0.15 * s); m.rotation.y = t * 0.8;
     k.FX.emit(P, R * 2.2 * s, c, 0.45); for (let i = 0; i < 10; i++) { const a = i / 10 * 6.283 + t * 2; k.FX.emit(P.clone().add(V(Math.cos(a) * R * 1.6 * s, Math.sin(a * 1.3) * R * s, Math.sin(a) * R * 1.6 * s)), R * 0.4 * s, c, 0.7); } });
 }
+
+// ===== chương 89–90 =====
+// thân trong suốt — nội công nhìn xuyên người (vẽ đè lên thân, không bị thân che): o {nv, vi 'hong'|'nguc'|'dau', tu, den, r (0.08), pha: [[t, kieu, {r, r2, toc, mau, hut, trang, tay}]...]}
+// kieu: 'doan' khí đoàn lam đặc · 'xoay' xoáy tinh vân · 'ho-den' hố đen viền lam (nuốt hạt vào; trang: hạt trắng xen lam) · 'hoa' hai dòng trắng/lam quấn rồi hoà · 'diem' đan điền vỡ thành điểm lam, tinh thể hiện dần · 'tinh-the' tinh thể lam thẫm → xanh · 'xuc-tu' hàn đan vươn xúc tu · 'nut' căng phồng, vạch nứt lấp loé · 'bup' khí hải: hố hút, chớp tắt theo nhịp (toc = nhịp/giây)
+export function thanTrong(k, ctx, o) {
+  const N = 260, pos = new Float32Array(N * 3), col = new Float32Array(N * 3); const gp = new THREE.BufferGeometry(); gp.setAttribute('position', new THREE.BufferAttribute(pos, 3)); gp.setAttribute('color', new THREE.BufferAttribute(col, 3));
+  const them = m => { m.renderOrder = 990; m.frustumCulled = false; m.visible = false; k.scene.add(m); return m; };
+  const hat = them(new THREE.Points(gp, new THREE.PointsMaterial({ size: o.co ?? 0.022, vertexColors: true, transparent: true, depthTest: false, depthWrite: false, blending: THREE.AdditiveBlending })));
+  const basic = (c, cong, op) => new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: op, depthTest: false, depthWrite: false, blending: cong ? THREE.AdditiveBlending : THREE.NormalBlending });
+  const loi = them(new THREE.Mesh(new THREE.SphereGeometry(1, 20, 14), basic(0x3a7cff, true, 0.55)));
+  const den = them(new THREE.Mesh(new THREE.SphereGeometry(1, 20, 14), basic(0x000000, false, 0.96)));
+  const vien = them(new THREE.Mesh(new THREE.TorusGeometry(1, 0.08, 8, 40), basic(0x5aa8ff, true, 0.8)));
+  const tt = them(new THREE.Mesh(new THREE.OctahedronGeometry(1, 0), basic(0x2040c0, false, 0.95)));
+  const NX = 14, xt = []; for (let i = 0; i < NX; i++) { const g = new THREE.BufferGeometry().setFromPoints([V(0, 0, 0), V(0, 0, 0), V(0, 0, 0), V(0, 0, 0)]); xt.push(them(new THREE.Line(g, new THREE.LineBasicMaterial({ color: 0x40e0b0, transparent: true, opacity: 0.85, depthTest: false, depthWrite: false, blending: THREE.AdditiveBlending })))); }
+  const R0 = o.r ?? 0.08; const pha = (o.pha || [[0, 'doan']]).slice().sort((a, b) => a[0] - b[0]);
+  const setC = (i, c, a) => { col[i * 3] = c[0] * a; col[i * 3 + 1] = c[1] * a; col[i * 3 + 2] = c[2] * a; };
+  k.capNhat.push(t => { const on = t >= (o.tu ?? 0) && t <= (o.den ?? 1e9); const nv = ctx.nv[o.nv];
+    for (const m of [hat, loi, den, vien, tt, ...xt]) m.visible = false; if (!on || !nv) return;
+    let j = 0; for (let i = 0; i < pha.length; i++) if (t >= pha[i][0]) j = i; const [t0, kieu, p = {}] = pha[j]; const t1 = pha[j + 1] ? pha[j + 1][0] : (o.den ?? t0 + 4); const d = t - t0, u = clamp(d / Math.max(0.3, t1 - t0), 0, 1);
+    const q = nv.root.getWorldQuaternion(new THREE.Quaternion()); const vi = o.vi || 'hong'; const C = nv.diem(vi); if (vi === 'hong') C.y += 0.12 * nv.root.scale.x; C.addScaledVector(V(0, 0, 1).applyQuaternion(q), 0.06);
+    const R = (p.r ?? R0) + ((p.r2 ?? p.r ?? R0) - (p.r ?? R0)) * u, toc = p.toc ?? 3, lam = p.mau || [0.3, 0.55, 1];
+    hat.visible = true; let n = 0; const P = (x, y, z, c, a) => { if (n >= N) return; const w = V(x, y, z).applyQuaternion(q).add(C); pos[n * 3] = w.x; pos[n * 3 + 1] = w.y; pos[n * 3 + 2] = w.z; setC(n, c, a); n++; };
+    if (kieu === 'doan') { loi.visible = true; loi.position.copy(C); loi.scale.setScalar(R * (0.8 + 0.05 * Math.sin(t * 5))); loi.material.color.setRGB(lam[0], lam[1], lam[2]);
+      for (let i = 0; i < 160; i++) { const a = hash(i, 1) * 6.283 + t * (0.5 + hash(i, 2)) * toc * 0.3, e = Math.acos(2 * hash(i, 3) - 1), r = R * (0.5 + 0.7 * hash(i, 4)); P(Math.sin(e) * Math.cos(a) * r, Math.cos(e) * r, Math.sin(e) * Math.sin(a) * r, lam, 0.9); } }
+    else if (kieu === 'xoay' || kieu === 'bup') { const tay = p.tay ?? 3; const nh = (d * toc) % 1;
+      if (kieu === 'bup') { den.visible = true; den.position.copy(C); den.scale.setScalar(R * 0.5); vien.visible = true; vien.position.copy(C); vien.quaternion.copy(q); vien.scale.setScalar(R * (0.6 + 0.5 * Math.max(0, 1 - nh * 3))); }
+      else { loi.visible = true; loi.position.copy(C); loi.scale.setScalar(R * 0.35); loi.material.color.setRGB(lam[0], lam[1], lam[2]); }
+      for (let i = 0; i < 240; i++) { const arm = i % tay, f = hash(i, 5); const r = R * (0.15 + f * 1.05); const a = arm / tay * 6.283 + f * 4.5 - t * toc * (1.4 - f * 0.6); const c = [lam[0] + 0.5 * (1 - f), lam[1] + 0.35 * (1 - f), lam[2]];
+        P(Math.cos(a) * r, (hash(i, 6) - 0.5) * R * 0.18, Math.sin(a) * r, c, kieu === 'bup' ? 0.35 + 0.6 * Math.max(0, 1 - nh * 3) : 0.95); } }
+    else if (kieu === 'ho-den') { den.visible = true; den.position.copy(C); den.scale.setScalar(R * Math.min(1, d / 0.5) * 0.8); vien.visible = true; vien.position.copy(C); vien.quaternion.copy(q); vien.rotateX(1.2); vien.rotateZ(t * 0.5); vien.scale.setScalar(R * 0.95);
+      for (let i = 0; i < 200; i++) { const ph = (t * 0.6 * (p.hut ?? 1) + hash(i, 7)) % 1; const a = hash(i, 8) * 6.283 + ph * 3, r = R * (2.6 - ph * 1.9); const c = (p.trang && i % 2) ? [1, 1, 1] : lam; P(Math.cos(a) * r, (hash(i, 9) - 0.5) * r * 0.5, Math.sin(a) * r, c, 0.9 * ph); } }
+    else if (kieu === 'hoa') { den.visible = true; den.position.copy(C); den.scale.setScalar(R * 1.1); const mix = clamp((u - 0.35) / 0.5, 0, 1);
+      for (let i = 0; i < 220; i++) { const s = i % 2, f = (i >> 1) / 110; const a = f * 12 + t * toc * (s ? 1 : -1) * (1 - mix * 0.7) + s * Math.PI; const r = R * (0.2 + 0.7 * f) * (1 - mix * 0.3); const c = s ? lam : [1, 1, 1];
+        P(Math.cos(a) * r, Math.sin(a * 2 + t * 4) * R * 0.25 * (1 - mix), Math.sin(a) * r, [lerp(c[0], 0.75, mix), lerp(c[1], 0.88, mix), lerp(c[2], 1, mix)], 0.95); } }
+    else if (kieu === 'diem') { for (let i = 0; i < 220; i++) { const a = hash(i, 11) * 6.283, e = Math.acos(2 * hash(i, 12) - 1), r = R * (0.3 + 1.2 * hash(i, 13)) * (1 - u * 0.6); P(Math.sin(e) * Math.cos(a + t) * r, Math.cos(e) * r, Math.sin(e) * Math.sin(a + t) * r, lam, 0.5 + 0.5 * Math.sin(t * 8 + i)); }
+      if (u > 0.55) { tt.visible = true; tt.position.copy(C); tt.quaternion.copy(q); tt.rotateY(t * 0.8); tt.scale.set(1, 1.4, 1).multiplyScalar(R * 0.35 * (u - 0.55) / 0.45); tt.material.color.setRGB(0.12, 0.2, 0.75); } }
+    else if (kieu === 'tinh-the' || kieu === 'xuc-tu') { const m = kieu === 'xuc-tu' ? 1 : u; tt.visible = true; tt.position.copy(C); tt.quaternion.copy(q); tt.rotateY(t * 0.8); tt.scale.set(1, 1.4, 1).multiplyScalar(R * 0.35); tt.material.color.setRGB(lerp(0.12, 0.1, m), lerp(0.2, 0.75, m), lerp(0.75, 0.55, m));
+      loi.visible = true; loi.position.copy(C); loi.scale.setScalar(R * (0.55 + 0.1 * Math.sin(t * 6))); loi.material.color.setRGB(lerp(0.2, 0.15, m), lerp(0.35, 0.85, m), lerp(1, 0.6, m));
+      if (kieu === 'tinh-the') for (let i = 0; i < 160; i++) { const ph = (t * 0.9 + hash(i, 14)) % 1; const a = hash(i, 15) * 6.283, e = Math.acos(2 * hash(i, 16) - 1), r = R * (2.2 - ph * 1.9); P(Math.sin(e) * Math.cos(a) * r, Math.cos(e) * r, Math.sin(e) * Math.sin(a) * r, lam, ph); }
+      else { const H = nv.root.scale.x; for (let i = 0; i < NX; i++) { const L = xt[i]; L.visible = true; const a = i / NX * 6.283, e = (hash(i, 17) - 0.3) * 2.4; const g = clamp(d / 1.6 - hash(i, 18) * 0.3, 0, 1); const dir = V(Math.cos(a) * 0.35, e * 0.45, Math.sin(a) * 0.12).multiplyScalar(H * g);
+          const A = L.geometry.attributes.position; for (let s = 0; s < 4; s++) { const f = s / 3; const w = V(dir.x * f + Math.sin(f * 5 + i + t * 2) * 0.02 * f, dir.y * f, dir.z * f).applyQuaternion(q).add(C); A.setXYZ(s, w.x, w.y, w.z); } A.needsUpdate = true; }
+        for (let i = 0; i < 120; i++) { const ph = (t * 0.7 + hash(i, 19)) % 1; const a = (i % NX) / NX * 6.283, e = (hash(i % NX, 17) - 0.3) * 2.4; P(Math.cos(a) * 0.35 * ph * H, e * 0.45 * ph * H, Math.sin(a) * 0.12 * ph * H, [0.3, 1, 0.75], 0.8 * (1 - ph)); } } }
+    else if (kieu === 'nut') { loi.visible = true; loi.position.copy(C); loi.scale.setScalar(R * (1 + 0.08 * Math.sin(t * 11))); loi.material.color.setRGB(lam[0], lam[1], lam[2]);
+      for (let i = 0; i < 12; i++) { if (Math.sin(t * 7 + i * 2.1) < 0.3) continue; const a = hash(i, 21) * 6.283, y0 = (hash(i, 22) - 0.5) * 0.5; for (let s = 0; s < 14; s++) P(Math.cos(a) * 0.14 + Math.sin(s * 1.7 + i) * 0.015, y0 + s * 0.02, Math.sin(a) * 0.1, [0.6, 0.85, 1], 0.9); } }
+    for (let i = n; i < N; i++) { pos[i * 3] = C.x; pos[i * 3 + 1] = C.y; pos[i * 3 + 2] = C.z; setC(i, [0, 0, 0], 0); }
+    gp.attributes.position.needsUpdate = true; gp.attributes.color.needsUpdate = true; });
+}
+// hàn khí thuỷ triều (ch.90): màn sương lam xoáy dồn về o.tam như máy xay; o {tam [x,y,z], r số | [[t, r]...] (bán kính ngoài, tăng dần), rong: [[t, r]...] vùng chân không trong vắt quanh tâm, tu, den, toc (1), cao (1.2), n (500), co (cỡ hạt, mặc định theo r), mau}
+export function trieuHan(k, o) {
+  const C = V3(o.tam || [0, 0.8, 0]); const muc = v => { if (typeof v === 'number') return () => v; const L = v || [[0, 0]]; return t => { if (t <= L[0][0]) return L[0][1]; for (let i = 1; i < L.length; i++) if (t < L[i][0]) { const u = (t - L[i - 1][0]) / (L[i][0] - L[i - 1][0]); return lerp(L[i - 1][1], L[i][1], u * u * (3 - 2 * u)); } return L[L.length - 1][1]; }; };
+  const Rf = muc(o.r ?? 6), Rr = muc(o.rong ?? 0), c = o.mau || [0.35, 0.6, 1], N = o.n ?? 500, H = o.cao ?? 1.2;
+  k.capNhat.push(t => { if (t < (o.tu ?? 0) || t > (o.den ?? 1e9)) return; const R = Rf(t), R0 = Rr(t), toc = o.toc ?? 1, co = o.co ?? Math.max(0.05, R * 0.035); const vao = clamp((t - (o.tu ?? 0)) / 0.6, 0, 1);
+    for (let i = 0; i < N; i++) { const ph = (t * 0.22 * toc + hash(i, 1)) % 1; const r = R0 + (R - R0) * (1 - ph) * (0.35 + 0.65 * hash(i, 2)); if (r < 0.05) continue; const a = hash(i, 3) * 6.283 + t * toc * (0.6 + 1.6 / (0.3 + r / Math.max(1, R)) * 0.3) + ph * 2.4;
+      const y = (hash(i, 4) - 0.35) * H * (0.4 + r / Math.max(0.5, R)); const a_ = 0.5 * Math.sin(Math.PI * ph) * vao * (R0 > 0 && r < R0 * 1.15 ? 0.2 : 1);
+      k.DUST.emit(V(C.x + Math.cos(a) * r, Math.max(0.05, C.y + y), C.z + Math.sin(a) * r), co * (0.7 + hash(i, 5)), [c[0] * 0.8, c[1] * 0.85, c[2]], a_); }
+    if (R0 <= 0.2) k.FX.emit(C, 0.25 + 0.05 * Math.sin(t * 6), [0.15, 0.25, 0.6], 0.35 * vao); });
+}

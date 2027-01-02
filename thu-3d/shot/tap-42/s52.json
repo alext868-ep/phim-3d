@@ -1,0 +1,124 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.5,
+  "tuong": [
+   [
+    2.6,
+    -0.2,
+    0
+   ],
+   [
+    -2.6,
+    -1.6,
+    0
+   ]
+  ]
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "phi-kiem-la",
+   "duong": [
+    [
+     0,
+     -0.7,
+     2.2,
+     0.8999999999999999
+    ]
+   ],
+   "mau": [
+    [
+     0,
+     "do"
+    ]
+   ],
+   "co": 0.7
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  },
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -1.4
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Vương mỗ mượn chỗ này tu luyện — không tới bất đắc dĩ, không muốn ra tay hại ai. Ngươi mà lui đi, sau này không quấy ta tu luyện — chuyện hôm nay coi như bỏ qua.",
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s52"
+}

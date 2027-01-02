@@ -1,0 +1,120 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 1.0
+ },
+ "hu": [
+  {
+   "loai": "phi-kiem-la",
+   "duong": [
+    [
+     0,
+     -0.7,
+     2.2,
+     0.8999999999999999
+    ]
+   ],
+   "mau": [
+    [
+     0,
+     "do"
+    ]
+   ],
+   "co": 0.7
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.7
+   }
+  },
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -1.4
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.25) saturate(0.8) hue-rotate(-12deg)"
+ },
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Ngươi là ai!",
+   "to": 1.1,
+   "at": 0.3,
+   "nv": "vl"
+  },
+  {
+   "vai": "vl4",
+   "text": "Trên người nó có chín lá bùa vàng — xé một lá là từ hấp hối lành lặn trở lại. Trận này — không thể phân thắng bại trong chốc lát.",
+   "nghi": true,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s51"
+}

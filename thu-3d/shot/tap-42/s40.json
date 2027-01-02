@@ -1,0 +1,85 @@
+{
+ "dai": 4.0,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 1.0
+ },
+ "hu": [
+  {
+   "loai": "phi-kiem-la",
+   "duong": [
+    [
+     0,
+     0,
+     0.9,
+     -3.05
+    ]
+   ],
+   "mau": [
+    [
+     0,
+     "den"
+    ]
+   ],
+   "co": 0.7,
+   "run": [
+    [
+     0,
+     9
+    ]
+   ]
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0,
+    0.9,
+    -3.05
+   ],
+   "r": 0.15,
+   "cao": 0.15,
+   "n": 20,
+   "mau": "lam2"
+  }
+ ],
+ "nv": {
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      0,
+      -3.4
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "angry": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.9,
+    1.2,
+    -2.0999999999999996
+   ],
+   "nhin": [
+    0,
+    0.9,
+    -3.1
+   ],
+   "fov": 36
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.25) saturate(0.8) hue-rotate(-12deg)"
+ },
+ "ma": "s40"
+}

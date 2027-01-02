@@ -1,0 +1,107 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.5,
+  "tuong": [
+   [
+    2.6,
+    -0.2,
+    0
+   ]
+  ]
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.3,
+      0.4
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.05,
+       1.2,
+       0.35
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "hat-chau",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.03
+      ],
+      "scale": 0.5
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Quái nhân da lam này cũng thú vị — lấy mất tiểu mê tung trận của ta, chắc áy náy, nên mới tặng ta bảo bối này.",
+   "at": 0.3,
+   "nv": "vl"
+  },
+  {
+   "vai": "vl4",
+   "text": "Nó hẳn là không biết dùng pháp bảo. Và trong phế tích này — nhất định còn giấu bảo vật khác.",
+   "nghi": true,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s80"
+}

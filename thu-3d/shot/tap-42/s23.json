@@ -1,0 +1,37 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "trang-dem",
+ "bc": {},
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.6,
+    8
+   ],
+   "nhin": [
+    0,
+    2,
+    -4
+   ],
+   "fov": 52
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.25) saturate(0.8) hue-rotate(-12deg)"
+ },
+ "am": {
+  "nhac": "im"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Đâu phải lần đầu cậu tản thần thức ban đêm — mọi đêm, khuya mấy cũng có thú, có côn trùng kêu. Im lặng thế này — lần đầu tiên!",
+   "at": 0.3
+  }
+ ],
+ "ma": "s23"
+}

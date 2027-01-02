@@ -1,0 +1,101 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "sang",
+ "bc": {
+  "han": 0
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.3,
+      1.4
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.05,
+       1.55,
+       0.2
+      ],
+      "fingR": "cam",
+      "head": [
+       0.1,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2,
+    2,
+    6
+   ],
+   "nhin": [
+    0,
+    2,
+    -16
+   ],
+   "fov": 56,
+   "den": {
+    "vi": [
+     3,
+     4,
+     10
+    ]
+   }
+  }
+ ],
+ "chu": [
+  {
+   "text": "Tập sau: Hàn đan",
+   "kieu": "giua",
+   "tu": 3.8,
+   "den": 5.0
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.5
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Giờ đây, phế tích chết trong mắt Vương Lâm — đã thành một kho báu thần bí.",
+   "at": 0.2
+  },
+  {
+   "vai": "vl4",
+   "text": "Ánh sáng chữa được mọi thương, pháp bảo ảo thuật, quái nhân thần bí — nơi này rốt cuộc còn bao nhiêu bí mật?",
+   "nv": "vl"
+  }
+ ],
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.35
+ },
+ "ma": "s81"
+}

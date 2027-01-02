@@ -1,0 +1,184 @@
+{
+ "dai": 6.0,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 1.0
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    2.2,
+    0.15,
+    0.0
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    1.53,
+    0.15,
+    1.58
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -0.06,
+    0.15,
+    2.2
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -1.62,
+    0.15,
+    1.49
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -2.2,
+    0.15,
+    -0.13
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -1.44,
+    0.15,
+    -1.66
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    0.19,
+    0.15,
+    -2.19
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    1.71,
+    0.15,
+    -1.39
+   ],
+   "co": 0.35
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.05,
+       1.0,
+       0.15
+      ],
+      "fingR": "cam",
+      "head": [
+       -0.2,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "binh-su",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.03
+      ]
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     1.2,
+     {
+      "angry": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.25) saturate(0.8) hue-rotate(-12deg)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Sương âm hàn chứa nhiều hàn khí — nhưng so với sương linh khí thì không cùng một hạng. Nếu coi hàn khí và linh khí ngang phẩm — thì sương âm hàn chỉ bằng tuyết thuỷ, kém xa sương linh khí.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s09"
+}

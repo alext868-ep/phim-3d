@@ -1,0 +1,107 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.2
+ },
+ "hu": [
+  {
+   "loai": "vet-nut",
+   "vi": [
+    0.4,
+    0.02,
+    4.4
+   ],
+   "huong": 180,
+   "dai": 9,
+   "tu": -5,
+   "toc": 1
+  },
+  {
+   "loai": "vet-nut",
+   "vi": [
+    -0.19999999999999996,
+    0.02,
+    4.4
+   ],
+   "huong": 180,
+   "dai": 9,
+   "tu": -5,
+   "toc": 1
+  },
+  {
+   "loai": "vet-nut",
+   "vi": [
+    -0.7999999999999999,
+    0.02,
+    4.4
+   ],
+   "huong": 180,
+   "dai": 9,
+   "tu": -5,
+   "toc": 1
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      3.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.5,
+    1.6,
+    6.5
+   ],
+   "nhin": [
+    0,
+    0,
+    0
+   ],
+   "fov": 50,
+   "den": {
+    "nhin": [
+     -2,
+     0,
+     -6
+    ]
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Hôm qua ở đây có mấy con thú chưa đợi được cột sáng đã chết vì mất máu. Giờ — xác biến mất, rõ ràng đã bị kéo vào sâu trong phế tích.",
+   "at": 0.4
+  }
+ ],
+ "ma": "s15"
+}

@@ -1,0 +1,161 @@
+{
+ "dai": 6.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.2
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    2.2,
+    0.15,
+    0.0
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    1.53,
+    0.15,
+    1.58
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -0.06,
+    0.15,
+    2.2
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -1.62,
+    0.15,
+    1.49
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -2.2,
+    0.15,
+    -0.13
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    -1.44,
+    0.15,
+    -1.66
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    0.19,
+    0.15,
+    -2.19
+   ],
+   "co": 0.35
+  },
+  {
+   "loai": "vat",
+   "ten": "tang-da",
+   "vi": [
+    1.71,
+    0.15,
+    -1.39
+   ],
+   "co": 0.35
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 180,
+     "p": null
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "chu": [
+  {
+   "text": "Quỷ công",
+   "kieu": "goc",
+   "tu": 2.6,
+   "den": 5.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ngay ở tu chân quốc cấp sáu, người dám tu công pháp này cũng chẳng bao nhiêu — Tư Đồ Nam là một trong số ít người tu thành. Ma đạo nước cấp sáu gọi nó là quỷ công — vì biến hoá kỳ dị quá nhiều: có biến hoá lợi ích cực lớn, có biến hoá khiến công tán người vong.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s05"
+}

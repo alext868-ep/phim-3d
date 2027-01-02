@@ -1,0 +1,113 @@
+{
+ "dai": 4.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.2
+ },
+ "hu": [
+  {
+   "loai": "vet-nut",
+   "vi": [
+    0.4,
+    0.02,
+    4.4
+   ],
+   "huong": 180,
+   "dai": 9,
+   "tu": -5,
+   "toc": 1
+  },
+  {
+   "loai": "vet-nut",
+   "vi": [
+    -0.19999999999999996,
+    0.02,
+    4.4
+   ],
+   "huong": 180,
+   "dai": 9,
+   "tu": -5,
+   "toc": 1
+  },
+  {
+   "loai": "vet-nut",
+   "vi": [
+    -0.7999999999999999,
+    0.02,
+    4.4
+   ],
+   "huong": 180,
+   "dai": 9,
+   "tu": -5,
+   "toc": 1
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      3.6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.5,
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Chẳng lẽ trong phế tích này còn có người? Đêm qua nó kéo xác thú đi — mà ta không hề hay biết?",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s16"
+}

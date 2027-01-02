@@ -1,0 +1,103 @@
+{
+ "dai": 6.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "hoi-nuoc",
+   "vi": [
+    0,
+    0,
+    -3
+   ],
+   "r": 4,
+   "tu": 0
+  },
+  {
+   "loai": "suong-den",
+   "nv": "x",
+   "tu": -5,
+   "an": 99
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "mau": [
+    0.55,
+    0.65,
+    0.75
+   ],
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  },
+  "x": {
+   "ma": "tam-to",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -3
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.6,
+    3.6
+   ],
+   "nhin": [
+    0,
+    1.0,
+    -2
+   ],
+   "fov": 50
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "brightness(0.8) saturate(0.4) hue-rotate(-20deg)"
+ },
+ "am": {
+  "sfx": [
+   [
+    "tim",
+    0.3,
+    0.3,
+    5
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Gọi là hoàng tuyền — vì khi tu, thân thể phải đổi sang trạng thái gần chết: mang dáng vẻ sắp bước xuống hoàng tuyền để hút hàn khí cho hợp. Nhưng trong lúc ấy, sơ sẩy một chút — rất có thể xuống hoàng tuyền thật.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s04"
+}

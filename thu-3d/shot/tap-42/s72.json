@@ -1,0 +1,168 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.5,
+  "tuong": [
+   [
+    2.6,
+    -0.2,
+    0
+   ]
+  ]
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "khoi",
+   "vi": [
+    0.3,
+    0.5,
+    -1.4
+   ],
+   "cao": 1.6,
+   "n": 14,
+   "co": 0.1,
+   "a": 0.4
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0.3,
+    1.0,
+    -1.4
+   ],
+   "r": 0.5,
+   "cao": 1.4,
+   "n": 40,
+   "mau": "trang"
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.3,
+      0.4
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.05,
+       1.2,
+       0.35
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "hat-chau",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.03
+      ],
+      "scale": 0.5
+     }
+    ]
+   ]
+  },
+  "alg": {
+   "ma": "ao-anh-lao-gia",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       0.3,
+       -1.6,
+       -1.4
+      ],
+      [
+       1.6,
+       0.3,
+       0,
+       -1.4
+      ],
+      [
+       5,
+       0.3,
+       0,
+       -1.4
+      ]
+     ],
+     "lech": 0
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0.3,
+      -1.4
+     ],
+     "huong": 0,
+     "tay": "sau",
+     "t0": 1.7
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3,
+    "angry": 0.3
+   }
+  }
+ },
+ "cham": [
+  [
+   0.6,
+   3.6,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.8,
+    1.6,
+    0.6
+   ],
+   "nhin": [
+    0.3,
+    1.5,
+    -1.4
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "alg",
+   "text": "Ngươi — có dám đấu với lão phu một trận không?",
+   "at": 2.2,
+   "nv": "alg"
+  }
+ ],
+ "ma": "s72"
+}

@@ -1,0 +1,139 @@
+{
+ "dai": 3.6,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.5,
+  "tuong": [
+   [
+    2.6,
+    -0.2,
+    0
+   ]
+  ]
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "phi-kiem-la",
+   "duong": [
+    [
+     0,
+     -0.7,
+     2.2,
+     0.8999999999999999
+    ]
+   ],
+   "mau": [
+    [
+     0,
+     "do"
+    ]
+   ],
+   "co": 0.7,
+   "run": [
+    [
+     0.6,
+     3.6
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0.6
+     ],
+     "huong": -150,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0.6
+     ],
+     "huong": 180,
+     "tay": "buong",
+     "t0": 0.4,
+     "tu_huong": -150,
+     "xoay": 0.4
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     0.4,
+     {
+      "angry": 0.9
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "va": [
+   [
+    0.4,
+    0.15
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Quái nhân — quay lại!",
+   "at": 0.5
+  },
+  {
+   "vai": "vl4",
+   "text": "Ngươi muốn chết.",
+   "to": 0.9,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s66"
+}

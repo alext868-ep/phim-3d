@@ -1,0 +1,90 @@
+{
+ "dai": 3.0,
+ "boicanh": "mong-canh",
+ "gio": "sang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    4.6,
+    -6
+   ],
+   "r": 2,
+   "tu": 0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.05,
+       1.0,
+       0.15
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "binh-su",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.03
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    1.2,
+    3.0
+   ],
+   "nhin": [
+    0,
+    1.0,
+    0
+   ],
+   "fov": 46
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Lâm biết — Hoàng Tuyền Thăng Khiếu Quyết, nói trắng ra, là xem hút được bao nhiêu hàn khí: hút càng nhiều, uy lực càng lớn.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s10a"
+}

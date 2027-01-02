@@ -1,0 +1,99 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {
+  "han": 0.5,
+  "tuong": [
+   [
+    2.6,
+    -0.2,
+    0
+   ]
+  ]
+ },
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.3,
+      0.4
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.05,
+       1.2,
+       0.35
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "hat-chau",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.03
+      ],
+      "scale": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.6,
+    1.35,
+    1.9
+   ],
+   "nhin": [
+    0.25,
+    1.2,
+    1.0
+   ],
+   "fov": 34
+  }
+ ],
+ "chu": [
+  {
+   "text": "Pháp bảo ảo thuật",
+   "kieu": "goc",
+   "tu": 1.6,
+   "den": 4.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Trong mắt đa số người — đó là cao thủ tuyệt thế thật sự. Tu vi mình càng cao, linh lực rót vào càng nhiều — lão giả ảo hoá càng mạnh. Dùng để hù người — đúng là số một!",
+   "at": 0.3
+  }
+ ],
+ "ma": "s79"
+}
