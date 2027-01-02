@@ -79,3 +79,14 @@ s34: tay tdd che mặt t=1.2 → engine hạ tay (sửa shot cho gọn)
 s34: đèn quá mạnh ở mặt → đã hạ đèn còn 17%
 s34: đèn quá mạnh ở mặt → đã hạ đèn còn 18%
 s35: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s43: đèn quá mạnh ở mặt → đã hạ đèn còn 37%
+s43: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
+s48: tay tdd che mặt t=1.5 → engine hạ tay (sửa shot cho gọn)
+s51: tay mn che mặt t=7.5 → engine hạ tay (sửa shot cho gọn)
+s57: tay mn che mặt t=0.8 → engine hạ tay (sửa shot cho gọn)
+s58: người đang nói (vl) mất đầu khỏi khung t=3.0
+s58: người đang nói (vl) mất đầu khỏi khung t=3.5
+s58: người đang nói (vl) mất đầu khỏi khung t=4.0
+s58: người đang nói (vl) mất đầu khỏi khung t=4.5
+s58: người đang nói (vl) mất đầu khỏi khung t=5.0
+s61: tay mn che mặt t=3.1 → engine hạ tay (sửa shot cho gọn)
