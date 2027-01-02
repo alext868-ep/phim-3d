@@ -110,6 +110,7 @@ S += tran_kich_ban('s26', a=dict(id='tl', ma=TL, vi=[-1.6, 0], mau='luc'), b=dic
 - **Nổ băng cực cảnh (lượt 16)**: dùng `song-bang` (một dòng hu) thay chuỗi vòng `man-sang` giả sóng — ai trong bán kính tự đóng băng theo khoảng cách; shot sau ghi tượng `bang: -1`. Sửa tập đã viết mà không đụng bộ sinh của phim-3d: tệp `shot/tap-NN/_danh.py` (hàm `danh(S)`), `_viet.py` gọi sau `_mac.py`. Lượt 21: thế tay trong `tran_dau.P` viết theo thân Seed-san cũ → đổi sang thân thật (vai 1,12, tầm 0,37; xem ENGINE.md "Số đo thật"); thế tay mới viết theo số thật. Lượt 19: sóng băng tự cho mỗi người một dáng hoảng trước khi đông (không còn "tượng đứng tụm" y hệt); người đã có tư thế riêng thì giữ nguyên; `dang:false` để tắt.
 
 ## 11. Thú triệu hồi / pháp tướng (03/01/2027) — `engine/linhthu.js`, mẫu `shot/mau-trieu-hoi/`
+**Hình dáng sinh vật theo `sinh-vat.md`** (tham khảo → mô hình thật có giấy phép → shader năng lượng; không tự nặn khối). Rồng đã dùng đầu mô hình thật; hổ/ phượng/ xà/ kỳ lân: lấy mô hình trước, chưa có thì không quay cận.
 Điểm nhấn thị giác — không làm khối đặc. **Nghi thức 5 nhịp** (mỗi lần triệu hồi):
 1. **Kết ấn**: `quyet` tu-linh → ket-an/ kiem-quyet (xung sáng), `phap-tran` + `hao-quang` xung 90–110 dưới chân, `hat-linh` xoáy; máy góc thấp ngước → cận tay.
 2. **Thành hình**: `linh-long` `tu_nv` = người triệu hồi, `hien` 1,2–1,5 s (linh khí hút vào, thân hiện từ đầu tới đuôi); `doi_mau` màu công pháp 0,2; toàn cảnh góc thấp thấy thú so với người.

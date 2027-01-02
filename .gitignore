@@ -41,3 +41,6 @@ thu-3d/tai-ve/opengame/
 
 # thư viện âm tải về (am/tai_am.py) — không commit
 thu-3d/am/kho/
+
+# mô hình sinh vật tải về (thu-3d/tai_sinh_vat.py) — không commit
+thu-3d/tai-ve/sinh-vat/*.glb

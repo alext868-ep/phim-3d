@@ -36,6 +36,7 @@ dung() { # dung <tap> <w> <h>
 }
 tai_len() { if [ "${1%.mp4}" != "$1" ] && [ -f thu-3d/am/kiem_am.py ] && ! kiem_am "$1"; then echo "KIỂM ÂM TRƯỢT — không upload $1 (xem am-thanh.md)"; return 1; fi; if [ $DK = 0 ]; then gh release upload phim-moi-nhat "$1" --clobber -R "$REPO"; else docker run --rm -v phim-gh:/root/.config/gh -v "$GOC/xuat":/u:ro phim-gh:1 gh release upload phim-moi-nhat "/u/$(basename "$1")" --clobber -R "$REPO"; fi; }
 [ thu-3d/am/kho/NGUON.txt -nt thu-3d/am/kho_nguon.json ] || python3 thu-3d/am/tai_am.py || echo "tải thư viện tiếng thật lỗi — dùng tiếng tổng hợp"  # tiếng thu thật CC0 (am-thanh.md)
+[ -f thu-3d/tai-ve/sinh-vat/dau-rong.glb ] || python3 thu-3d/tai_sinh_vat.py || { python3 -m pip install --user numpy -q && python3 thu-3d/tai_sinh_vat.py; } || echo "tải mô hình sinh vật lỗi — rồng dùng đầu khối tạm (KHÔNG quay cận đầu)"  # đầu rồng thật CC0 (sinh-vat.md)
 while true; do
   if ! git pull --rebase --autostash -q; then
     git rebase --abort 2>/dev/null

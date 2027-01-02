@@ -181,6 +181,13 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## THÚ TRIỆU HỒI — ĐẦU RỒNG THẬT (phim-canh-danh 03/01/2027, theo chủ dự án "đầu rồng như thổi bóng bay")
+- Bỏ đầu rồng tự nặn bằng khối cầu. Đầu mới cắt từ mô hình **rồng Trung Hoa CC0** (Mint free library, mint.gg/free-3d-models/chinese-dragon — CC0 1.0, không cần ghi công): sọ + mõm dài + nanh + gờ mày + sừng hươu + bờm trước; tách **hàm dưới** để há khi gầm. Công cụ `thu-3d/tai_sinh_vat.py` (tải + cắt + đưa về hệ chuẩn) → `tai-ve/sinh-vat/dau-rong.glb` (không commit; mac_tu_chay tự tải). Giấy phép: `thu-3d/tai-ve/sinh-vat/GIAY-PHEP.md`.
+- engine/linhthu.js: phủ shader năng lượng lên đầu thật (giữ vân mô hình pha màu công pháp, viền fresnel, sừng ánh vàng), **râu dài** dải uốn sóng từ mép mõm, mắt rực đặt đúng hốc mắt. Thiếu tệp → KIEM + đầu khối tạm (không quay cận).
+- Luật mới `.claude/skills/phim-3d/sinh-vat.md`: tham khảo → mô hình thật → shader; đặc điểm rồng, giao long, hổ, phượng, xà, kỳ lân, quy. Ảnh trước/ sau: `xuat/anh-thu/dau-rong-truoc-sau.jpg` (đã gửi Telegram).
+- Còn yếu (nâng tiếp): thân rồng còn là ống vân lưới — cần vảy cá chép/ bụng vàng + bốn chân móng ưng (lấy từ mô hình); hổ/ phượng triệu hồi chưa có bản năng lượng.
+- RENDER LẠI: `mau-trieu-hoi` (nháp, đầu HANG-RENDER). Tập kế tiếp có `linh-long` (T56–T60) tự dùng đầu mới khi Mac đã chạy tai_sinh_vat.py.
+
 ## CẢNH ĐÁNH LƯỢT 21 — gốc chung của "cương thi" + "tay che mặt" trong trận (phim-canh-danh 03/01/2027)
 - Nháp Mac 23:26 (sau bản sửa lượt 20) vẫn báo cương thi ở đầu shot. Render dò 2 khung nhỏ (Idle) đo xương thật: **mọi mẫu nhân vật hiện dùng có vai ở 1,12 và tầm tay 0,37 (hệ số tư thế), không phải 1,32/ 0,5 của Seed-san cũ**. Engine co đích tay theo hông (×~1,2) nên thế viết theo số cũ bị đẩy lên: thế thủ thành tay duỗi ngang vai, thế đỡ/ né/ kết ấn tay cao ngang hoặc quá đầu (56 lần "tay che mặt"/ mẫu).
 - Sửa: (1) `tran_dau.py` đổi mọi thế `P` sang thân thật, giữ góc tay như thiết kế (`_than`); thế thủ gập khuỷu rõ. (2) Bộ chống cương thi (`anquyet.js`) + `soat_tay.py` dùng số đo thật. (3) Góc máy Mac sửa tay ở tran-t24/kg đưa vào `_viet.py` (dựng lại không mất). Thử 60 khung mau-canh-danh ka/kb: **0 cảnh báo** cương thi/ che mặt (trước: có ở 1,0 s và 1,8 s).

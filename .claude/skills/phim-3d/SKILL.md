@@ -19,6 +19,7 @@ description: Quy trình DUY NHẤT làm phim Tiên Nghịch 3D toon (three.js + 
 - Nội dung: `00-tom-tat-chuong.md`, `02-tap01-kich-ban.md` (mạch truyện + thoại đã duyệt), `SO-TAY-DAO-DIEN.md` (luật máy quay/dàn cảnh/diễn xuất — áp dụng cho 3D), `DAN-CANH-TAP01.md`, `02-tap01-kich-ban-ky-thuat.md` (viết cho 2D; lấy ý dàn cảnh/thoại, bỏ phần kỹ thuật 2D).
 
 ## Tài liệu chuyên môn (đọc khi làm phần tương ứng)
+- `sinh-vat.md` — **SINH VẬT/ THÚ TRIỆU HỒI**: tham khảo trước, mô hình thật có giấy phép (`tai_sinh_vat.py`), tự nặn khối là phương án cuối; đặc điểm rồng/ hổ/ phượng/ xà/ giao long/ kỳ lân/ quy.
 - `canh-danh.md` — **HỆ THỐNG CẢNH ĐÁNH** (phim-canh-danh 02/01/2027): công thức `tran_dau()` 6 pha biến nhịp, luật cử động/ hiệu ứng/ máy/ âm, kiểm nhịp `kiem_nhip`. Mọi trận mới PHẢI dùng.
 - `dien-anh.md` — cỡ cảnh/ ống kính, trục 180°, phủ cảnh thoại + cảnh đánh (4 nhịp, hit-stop), bố cục, nhịp dựng, J/L-cut.
 - `tu-the.md` — tư thế đẹp, 12 nguyên lý hoạt hình, nhịp anime "đánh trên hai", tay kết ấn, nguồn mocap cho thương mại.

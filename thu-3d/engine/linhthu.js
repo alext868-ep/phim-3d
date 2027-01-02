@@ -8,6 +8,37 @@
 // 2) "dam-hon" (du hồn chỉ có cái đầu, khói xám): {tu, den, tu_vi: [x,y,z] (nguồn, vd mặt cờ), dich: [x,y,z] | "nv:id" | "long:<chỉ số hu>", n, toc, xuyen: true (bay xuyên qua rồi ra phía sau), mau}
 // 3) Pháp tướng khổng lồ sau lưng: dùng nhân vật phụ `"hon": [r,g,b], "hon_mo": 0.3, "co": 5` đứng sau người (xem canh-danh.md) + `cot-sang` xuyên qua.
 import { THREE, V, clamp, hash } from './core.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+// ĐẦU RỒNG THẬT (chủ dự án 03/01: "đầu rồng như thổi bóng bay" → không tự nặn sinh vật phức tạp bằng khối): đầu cắt từ mô hình rồng Trung Hoa CC0
+// (Mint free library, tai-ve/sinh-vat/GIAY-PHEP.md) bằng `python thu-3d/tai_sinh_vat.py` → dau-rong.glb (gáy ở gốc, mõm +Z dài 1, lưới "dau" + "ham").
+// Thiếu tệp → đầu khối tạm + cảnh báo KIEM: KHÔNG quay cận đầu rồng (dùng góc xa/ bóng trong mây).
+let DAU_RONG = null;
+export async function napLinhThu(S) {
+  if (DAU_RONG || !(S.hu || []).some(h => h.loai === 'linh-long')) return;
+  try { const g = await new GLTFLoader().loadAsync('/tai-ve/sinh-vat/dau-rong.glb'); const m = {}; g.scene.traverse(o => { if (o.isMesh) m[o.name] = o; });
+    if (!m.dau) throw new Error('thiếu lưới dau'); DAU_RONG = { dau: m.dau.geometry, ham: m.ham?.geometry, map: m.dau.material.map }; }
+  catch (e) { console.warn('KIEM ' + S.ma + ': thiếu tai-ve/sinh-vat/dau-rong.glb (chạy python thu-3d/tai_sinh_vat.py) → đầu rồng khối tạm, KHÔNG quay cận đầu', e.message); }
+}
+// vân năng lượng phủ lên hình đầu thật: giữ màu/ vân mô hình (sừng vàng, bờm trắng, vảy) pha màu công pháp, viền fresnel rực, vân chảy nhẹ; gần đặc để cận đọc rõ
+function vatLieuDau(mat, map) {
+  const u = mat.uniforms; return new THREE.ShaderMaterial({ transparent: true, depthWrite: true, side: THREE.DoubleSide,
+    blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor, blendEquation: THREE.AddEquation,
+    uniforms: { t: u.t, mau: u.mau, hien: u.hien, tan: u.tan, trong: u.trong, map: { value: map } },
+    vertexShader: `varying vec2 vUv; varying vec3 vN; varying vec3 vV; varying vec3 vP; void main(){ vUv = uv; vP = position; vec4 w = modelMatrix * vec4(position,1.); vN = normalize(mat3(modelMatrix) * normal); vV = normalize(cameraPosition - w.xyz); gl_Position = projectionMatrix * viewMatrix * w; }`,
+    fragmentShader: `varying vec2 vUv; varying vec3 vN; varying vec3 vV; varying vec3 vP; uniform float t, hien, tan, trong; uniform vec3 mau; uniform sampler2D map;
+      float h(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+      float n2(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.-2.*f); return mix(mix(h(i), h(i+vec2(1,0)), f.x), mix(h(i+vec2(0,1)), h(i+vec2(1,1)), f.x), f.y); }
+      void main(){
+        float nz = n2(vP.zy * 14.); if (nz > hien * 6.) discard; if (nz < tan) discard;   // thành hình lấm tấm (đầu hiện trước thân), tan biến
+        vec3 N = normalize(vN); if (!gl_FrontFacing) N = -N; vec3 tx = texture2D(map, vUv).rgb; float lum = dot(tx, vec3(0.3, 0.59, 0.11));
+        float fr = pow(1. - abs(dot(N, normalize(vV))), 2.);
+        float lam = 0.5 + 0.5 * max(dot(N, normalize(vec3(0.3, 0.85, 0.35))), 0.);
+        float chay = 0.5 + 0.5 * sin(vP.z * 22. - t * 6. + n2(vP.xy * 9. + t) * 4.);
+        vec3 c = mix(tx * lam * 1.2, mau * (0.45 + 1.1 * lum) * lam, 0.55) + mau * fr * 1.1 + vec3(pow(fr, 5.) * 0.6) + mau * chay * 0.1;
+        float sung = smoothstep(0.5, 0.72, vP.y); c = mix(c, mix(mau, vec3(1., 0.92, 0.7), 0.5) * (0.85 + 0.4 * lam) + mau * fr, sung * 0.65); // sừng hươu: texture gốc tối → ánh vàng năng lượng cho đọc rõ trên trời
+        float a = clamp(0.9 + 0.1 * fr, 0., 1.) * trong * (1. - tan); gl_FragColor = vec4(c * a, a); }` });
+}
 
 const MAU = { tim: [0.72, 0.35, 1.0], lam: [0.3, 0.6, 1.0], luc: [0.3, 1.0, 0.55], vang: [1.0, 0.78, 0.3], do: [1.0, 0.3, 0.22], trang: [0.9, 0.95, 1.0], den: [0.35, 0.2, 0.5], lua: [1.0, 0.5, 0.15] };
 const mau = m => (Array.isArray(m) ? m : MAU[m] || MAU.tim);
@@ -53,8 +84,13 @@ export function linhLong(k, ctx, o) {
   // đầu: sọ + mõm + hàm dưới + hai sừng + bờm gáy — cùng vật liệu năng lượng (uv.x = 0 → luôn hiện cùng đầu)
   const dau = new THREE.Group(); k.scene.add(dau); const mk = (g, p, r, s) => { const uvA = g.attributes.uv; for (let q = 0; q < uvA.count; q++) uvA.setX(q, 0.001); const m = new THREE.Mesh(g, mat); m.position.set(...p); if (r) m.rotation.set(...r); if (s) m.scale.set(...s); m.renderOrder = 6; m.userData.khongTinh = 1; dau.add(m); return m; };
   const S = R0 * 1.45; // đầu hơi to hơn thân
+  const DR = DAU_RONG, HS = S * 2.6; // đầu thật: dài gáy→mõm = 2,6 S (≈ đầu khối cũ)
   const ong = (P, r0, r1, n = 14) => { const c = new THREE.CatmullRomCurve3(P.map(q => V(q[0] * S, q[1] * S, q[2] * S))), g = new THREE.TubeGeometry(c, n, 1, 8, false), a = g.attributes.position, q = V(), e = V(); // ống thuôn: sừng, bờm
     for (let v = 0; v < a.count; v++) { const u = Math.floor(v / 9) / n; c.getPointAt(Math.min(1, u), e); q.fromBufferAttribute(a, v).sub(e).multiplyScalar((r0 + (r1 - r0) * u) * S).add(e); a.setXYZ(v, q.x, q.y, q.z); } return g; };
+  const ham = new THREE.Group(); dau.add(ham); const mh = (g, p, r, s) => { const m = mk(g, p, r, s); ham.add(m); return m; };
+  if (DR) { const md = vatLieuDau(mat, DR.map); const g0 = new THREE.Mesh(DR.dau, md); g0.scale.setScalar(HS); g0.renderOrder = 7; g0.userData.khongTinh = 1; dau.add(g0);
+    if (DR.ham) { const g1 = new THREE.Mesh(DR.ham, md); g1.scale.setScalar(HS); g1.renderOrder = 7; g1.userData.khongTinh = 1; ham.add(g1); ham.position.set(0, -0.02 * HS, 0.35 * HS); } }
+  else {
   mk(new THREE.SphereGeometry(S, 24, 16), [0, 0, 0], null, [0.92, 0.78, 1.15]); // sọ
   mk(new THREE.SphereGeometry(S, 24, 16), [0, -S * 0.08, S * 1.35], null, [0.55, 0.4, 1.2]); // mõm
   mk(new THREE.SphereGeometry(S * 0.23, 14, 10), [0, S * 0.2, S * 2.25], null, [1.5, 0.8, 0.9]); // chóp mũi
@@ -65,11 +101,18 @@ export function linhLong(k, ctx, o) {
     for (let b = 0; b < 5; b++) mk(ong([[sx * 0.75, 0.3 - b * 0.22, -0.35], [sx * (1.35 - b * 0.06), 0.45 - b * 0.34, -1.2], [sx * (1.5 - b * 0.1), 0.35 - b * 0.42, -2.3 + b * 0.12]], 0.15, 0.01, 8), [0, 0, 0]); // bờm má
     for (let q = 0; q < 4; q++) mk(new THREE.ConeGeometry(S * (q === 3 ? 0.1 : 0.065), S * (q === 3 ? 0.42 : 0.24), 6), [sx * S * (0.44 - q * 0.05), -S * 0.42, S * (1.1 + q * 0.34)], [Math.PI, 0, 0]); // răng trên
   }
-  const ham = new THREE.Group(); ham.position.set(0, -S * 0.42, S * 0.3); dau.add(ham);
-  const mh = (g, p, r, s) => { const m = mk(g, p, r, s); ham.add(m); return m; };
+  ham.position.set(0, -S * 0.42, S * 0.3);
   mh(new THREE.SphereGeometry(S, 20, 12), [0, -S * 0.08, S * 0.95], null, [0.46, 0.2, 1.05]); // hàm dưới
   for (const sx of [-1, 1]) for (let q = 0; q < 3; q++) mh(new THREE.ConeGeometry(S * 0.06, S * 0.24, 6), [sx * S * (0.36 - q * 0.04), S * 0.16, S * (0.9 + q * 0.34)]);
   mh(ong([[0, -0.2, 1.5], [0, -0.65, 1.4], [0, -1.15, 0.95]], 0.14, 0.01, 8), [0, 0, 0]); // râu cằm
+  } // hết đầu khối tạm
+  const RAU = DR ? [-1, 1].map(sx => { const m = new THREE.Mesh(new THREE.BufferGeometry(), new THREE.MeshBasicMaterial({ color: new THREE.Color(...M).lerp(new THREE.Color(1, 1, 1), 0.45), transparent: true, opacity: 0.9, depthWrite: false })); m.renderOrder = 7; m.userData.khongTinh = 1; m.userData.sx = sx; dau.add(m); return m; }) : [];
+  const rauMoi = (m, t) => { const sx = m.userData.sx, P = []; for (let i = 0; i <= 20; i++) { const u = i / 20; // râu long: từ mép mõm trên vươn ra hai bên rồi trôi về sau, uốn sóng mềm
+      P.push(V((0.04 + sx * (0.09 + 0.55 * u + 0.12 * Math.sin(u * 5 - t * 3))) * HS, (0.06 - 0.25 * u + 0.1 * Math.sin(u * 7 - t * 4 + sx)) * HS, (0.8 - 1.5 * u) * HS)); }
+    m.geometry.dispose(); m.geometry = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(P), 40, 0.012 * HS, 5, false);
+    const r = m.geometry.attributes.position, c = new THREE.CatmullRomCurve3(P), q = V(), e = V(); for (let v = 0; v < r.count; v++) { const u = Math.floor(v / 6) / 40; c.getPointAt(Math.min(1, u), e); q.fromBufferAttribute(r, v).sub(e).multiplyScalar(1 - 0.85 * u).add(e); r.setXYZ(v, q.x, q.y, q.z); } }; // thuôn nhọn
+  const MAT_DAU = DR ? [[-0.09, 0.22, 0.66], [0.17, 0.22, 0.66]].map(q => V(q[0] * HS, q[1] * HS, q[2] * HS)) : [-1, 1].map(sx => V(sx * S * 0.56, S * 0.3, S * 0.85)); // mắt (hệ đầu)
+  const MIENG = DR ? V(0.04 * HS, 0.0, 0.9 * HS) : V(0, -S * 0.2, S * 2.4);
   // vây lưng răng cưa chạy dọc sống
   const vg = new THREE.BufferGeometry(), vp = new Float32Array(NS * 6), vn = new Float32Array(NS * 6), vu = new Float32Array(NS * 4), vi = [];
   for (let i = 0; i < NS; i++) { vu[i * 4] = vu[i * 4 + 2] = i / (NS - 1); vu[i * 4 + 3] = 1; if (i < NS - 1) vi.push(i * 2, i * 2 + 1, i * 2 + 2, i * 2 + 1, i * 2 + 3, i * 2 + 2); }
@@ -100,11 +143,11 @@ export function linhLong(k, ctx, o) {
     geo.attributes.position.needsUpdate = true; geo.attributes.normal.needsUpdate = true; geo.computeBoundingSphere();
     // đầu theo hướng tiếp tuyến
     const tg = curve.getTangentAt(0.001, tmp2).negate(); dau.position.copy(H); dau.lookAt(H.clone().add(tg)); dau.scale.setScalar(clamp(hienK * 3, 0.01, 1) * (1 - tanK * 0.3));
-    const gam = (o.gam || []).map(g => t - g).filter(x => x >= 0 && x < 1.2)[0]; ham.rotation.x = 0.15 + (gam != null ? 0.55 * Math.sin(Math.PI * Math.min(1, gam / 1.0)) : 0.05 * Math.sin(t * 2));
+    const gam = (o.gam || []).map(g => t - g).filter(x => x >= 0 && x < 1.2)[0]; for (const m of RAU) rauMoi(m, t); ham.rotation.x = (DR ? 0.02 : 0.15) + (gam != null ? (DR ? 0.42 : 0.55) * Math.sin(Math.PI * Math.min(1, gam / 1.0)) : 0.05 * Math.sin(t * 2));
     if (den) { den.position.copy(H); den.intensity = (2.5 + 1.5 * Math.sin(t * 4)) * hienK * (1 - tanK) * co; }
     const vis = hienK * (1 - tanK);
     // mắt rực
-    for (const sx of [-1, 1]) { const e = V(sx * S * 0.56, S * 0.3, S * 0.85).applyMatrix4(dau.matrixWorld); k.FX.emit(e, 0.22 * co, [1, 1, 1], vis); k.FX.emit(e, 0.7 * co, M, 0.55 * vis); }
+    for (const q of MAT_DAU) { const e = q.clone().applyMatrix4(dau.matrixWorld); k.FX.emit(e, (DR ? 0.12 : 0.22) * co, [1, 1, 1], vis); k.FX.emit(e, (DR ? 0.35 : 0.7) * co, M, 0.5 * vis); }
     // râu (hai dải hạt từ mõm, uốn theo thân lệch ra hai bên) + bờm/ vây lưng (hạt bốc theo gió linh lực)
     for (const sx of [-1, 1]) for (let j = 0; j < 26; j++) { const s = j / 26 * 0.22; curve.getPointAt(Math.min(1, s), sp); const fi = Math.min(NS - 1, Math.round(s * (NS - 1))); const off = fr.binormals[fi].clone().multiplyScalar(sx * (R0 * 1.2 + s * 6 * co) ).addScaledVector(fr.normals[fi], Math.sin(s * 30 - t * 6) * 0.3 * co);
       k.FX.emit(sp.clone().add(off), 0.07 * co * (1 - j / 26), j % 3 ? M : [1, 1, 1], 0.8 * vis * (1 - j / 30)); }
@@ -113,7 +156,7 @@ export function linhLong(k, ctx, o) {
     // thành hình: linh khí hút về thân (từ người triệu hồi nếu có)
     if (hienK < 1) { const src = o.tu_nv && ctx.nv[o.tu_nv] ? ctx.nv[o.tu_nv].diem('nguc') : H; for (let j = 0; j < 80; j++) { const s = hash(j, 5) * hienK; curve.getPointAt(s, sp); const ph = (t * 2 + hash(j, 6)) % 1; k.FX.emit(src.clone().lerp(sp, ph), 0.08 * co, M, 0.8 * (1 - ph * 0.5)); } }
     // gầm: vòng sóng âm từ miệng toả ra phía trước
-    if (gam != null) { const f = tg.clone().normalize(); const a1 = V().crossVectors(f, up).normalize(), a2 = V().crossVectors(a1, f).normalize(); const mieng = V(0, -S * 0.2, S * 2.4).applyMatrix4(dau.matrixWorld);
+    if (gam != null) { const f = tg.clone().normalize(); const a1 = V().crossVectors(f, up).normalize(), a2 = V().crossVectors(a1, f).normalize(); const mieng = MIENG.clone().applyMatrix4(dau.matrixWorld);
       for (let w = 0; w < 3; w++) { const x = gam * 2.2 - w * 0.35; if (x < 0 || x > 1.6) continue; const rr = (0.5 + x * 4) * co; for (let j = 0; j < 48; j++) { const a = j / 48 * 6.283; k.FX.emit(mieng.clone().addScaledVector(f, x * 6 * co).addScaledVector(a1, Math.cos(a) * rr).addScaledVector(a2, Math.sin(a) * rr), 0.12 * co, j % 2 ? M : [1, 1, 1], 0.6 * (1 - x / 1.6)); } } }
     // tan biến thành bụi sáng bay lên
     if (tanK > 0) for (let j = 0; j < 140; j++) { const s = hash(j, 7); curve.getPointAt(s, sp); const ph = tanK; k.FX.emit(sp.clone().add(V((hash(j, 8) - 0.5) * 2, ph * 2.5 * hash(j, 9), (hash(j, 10) - 0.5) * 2).multiplyScalar(co)), 0.07 * co, M, 0.9 * (1 - ph)); }

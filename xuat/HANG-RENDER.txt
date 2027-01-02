@@ -1,6 +1,6 @@
 # Hàng render cho Mac (máy chủ ghi, thu-3d/mac_tu_chay.sh đọc). Mỗi dòng: tap-NN nhap|net. Ưu tiên từ trên xuống.
 tap-46 nhap  # CHỦ DỰ ÁN 03/01: RENDER NGAY, ưu tiên số 1 (xoay vòng đã sửa)
-mau-trieu-hoi nhap  # phim-canh-danh lượt 18: máy không chui vào thân rồng/ đàn hồn
+mau-trieu-hoi nhap  # phim-canh-danh: ĐẦU RỒNG THẬT (mô hình CC0, cần python3 thu-3d/tai_sinh_vat.py — mac_tu_chay tự chạy) + râu + hàm há khi gầm
 tran-t24 nhap  # phim-canh-danh lượt 21: thế tay theo thân thật (hết cương thi/ tay che mặt), đấu thủ diễn ở nhịp có thoại
 mau-canh-danh nhap  # phim-canh-danh lượt 21: như trên
 mau-dien-xuat nhap  # phim-dien-xuat lượt 2: giữ mặt về máy khi cận, họ hàng hết che khung, thêm cận Mẹ, tay đặt vai gập khuỷu
