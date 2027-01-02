@@ -11,40 +11,39 @@
    ]
   }
  },
- "hu": [
-  {
-   "loai": "hoi-nuoc",
-   "vi": [
-    0,
-    0,
-    0
-   ],
-   "r": 4,
-   "tu": -3
-  }
- ],
+ "hu": [],
  "nv": {},
  "may": [
   {
-   "t": 0,
    "vi": [
-    3,
-    1.8,
-    4.6
+    3.2,
+    1.9,
+    4.8
    ],
    "nhin": [
     0,
-    0.4,
+    0.45,
     0
    ],
    "fov": 46,
    "den": {
-    "fov": 40
-   }
+    "vi": [
+     2.7,
+     1.6,
+     4.0
+    ],
+    "nhin": [
+     0,
+     0.45,
+     0
+    ],
+    "fov": 46
+   },
+   "t": 0
   }
  ],
  "hk": {
-  "loc": "brightness(1.0) saturate(0.7) hue-rotate(-15deg) contrast(1.15)"
+  "loc": "brightness(1.05) saturate(0.85) contrast(1.08)"
  },
  "am": {
   "nhac": "im"
@@ -56,5 +55,7 @@
    "at": 0.4
   }
  ],
- "ma": "s55"
+ "ma": "s55",
+ "cham": null,
+ "cuu_khung": false
 }

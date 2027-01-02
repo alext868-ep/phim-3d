@@ -44,15 +44,11 @@
    },
    "nhin": [
     [
-     0,
-     "nv:vl"
-    ],
-    [
      2.0,
      [
-      -0.7,
-      2.2,
-      0.8999999999999999
+      -0.75,
+      1.85,
+      0.7
      ]
     ]
    ],
@@ -66,8 +62,8 @@
     [
      2.0,
      {
-      "surprised": 0.6,
-      "sad": 0.5
+      "surprised": 0.5,
+      "sad": 0.4
      }
     ]
    ]
@@ -98,17 +94,17 @@
       "scale": 0.6
      }
     ]
-   ]
+   ],
+   "khong_chop": false
   }
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "qn",
     "bo": "dau",
-    "goc": 25,
-    "xa": 0.8,
+    "goc": 24,
+    "xa": 1.05,
     "cao": 0
    },
    "nhin": {
@@ -116,15 +112,17 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 28
+   "fov": 31,
+   "t": 0
   }
  ],
  "hk": {
-  "loc": "brightness(1.25) saturate(0.8) hue-rotate(-12deg)"
+  "loc": "saturate(0.95) brightness(1.14)"
  },
- "ma": "s50"
+ "ma": "s50",
+ "cuu_khung": false
 }

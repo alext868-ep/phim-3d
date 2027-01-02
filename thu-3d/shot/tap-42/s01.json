@@ -98,6 +98,7 @@
       0
      ],
      "huong": 180,
+     "mo_mat": false,
      "p": null
     }
    ],
@@ -115,24 +116,17 @@
      }
     ]
    ],
-   "mau": [
-    0.78,
-    0.84,
-    0.95
-   ],
-   "bieucam_co": {
-    "blink": 1
-   }
+   "khong_chop": false,
+   "bieucam_co": {}
   }
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "vl",
     "bo": "dau",
-    "goc": 10,
-    "xa": 0.6,
+    "goc": 24,
+    "xa": 1.05,
     "cao": 0
    },
    "nhin": {
@@ -140,15 +134,16 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 26
+   "fov": 30,
+   "t": 0
   }
  ],
  "hk": {
-  "loc": "sepia(0.35) brightness(1.1)"
+  "loc": "sepia(0.3) brightness(1.15)"
  },
  "chu": [
   {
@@ -165,5 +160,6 @@
    "at": 0.2
   }
  ],
- "ma": "s01"
+ "ma": "s01",
+ "cuu_khung": false
 }

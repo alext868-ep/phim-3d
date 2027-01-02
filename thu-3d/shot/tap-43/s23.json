@@ -4,23 +4,7 @@
  "gio": "dem",
  "bc": {
   "han": 1.0,
-  "tuong": [
-   [
-    -1.9,
-    0,
-    0
-   ],
-   [
-    1.9,
-    0.2,
-    0
-   ],
-   [
-    0,
-    -1.9,
-    90
-   ]
-  ]
+  "tuong": []
  },
  "hu": [
   {
@@ -66,7 +50,8 @@
       0,
       0
      ],
-     "huong": 0,
+     "huong": 180,
+     "mo_mat": false,
      "p": null
     }
    ],
@@ -83,41 +68,43 @@
       "scale": 0.6
      }
     ]
-   ]
+   ],
+   "khong_chop": false,
+   "bieucam_co": {}
   }
  },
- "cham": [
-  [
-   0,
-   6,
-   0.6
-  ]
- ],
+ "cham": null,
  "may": [
   {
-   "t": 0,
    "vi": [
-    6,
-    6,
-    10
+    5,
+    4.2,
+    -8.5
    ],
    "nhin": [
     0,
     0.5,
-    0
+    1
    ],
-   "fov": 54,
+   "fov": 52,
    "den": {
     "vi": [
-     9,
-     10,
-     15
-    ]
-   }
+     8,
+     7.5,
+     -14
+    ],
+    "nhin": [
+     0,
+     0.5,
+     1
+    ],
+    "fov": 52
+   },
+   "t": 0
   }
  ],
  "hk": {
-  "loc": "brightness(1.2) saturate(0.8) hue-rotate(-12deg)"
+  "loc": "saturate(0.95) brightness(1.14)"
  },
  "chu": [
   {
@@ -158,5 +145,6 @@
    "at": 0.4
   }
  ],
- "ma": "s23"
+ "ma": "s23",
+ "cuu_khung": false
 }

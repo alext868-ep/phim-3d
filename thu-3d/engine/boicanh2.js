@@ -575,14 +575,14 @@ BOICANH['phe-tich'] = (k, o) => {
     for (const [m, i] of lop) { m.offset.x = hash(i, 71) + t * 0.006 * (i % 2 ? 1 : -1); m.offset.y = hash(i, 72) + t * 0.004; }
     if (han > 0) for (let i = 0; i < 26; i++) { const a = hash(i, 51) * 6.283, R = 16 + hash(i, 52) * 26; k.DUST.emit(V(Math.cos(a) * R + Math.sin(t * 0.2 + i) * 1.5, 2.6 + hash(i, 53) * 1.5, Math.sin(a) * R - 4), 4 + hash(i, 54) * 2, [0.55, 0.7, 0.9], 0.07 * Math.min(1.2, han)); } });
   // o.quan_tai {vi [x,z], mo: t nắp hé một góc, tay: t bàn tay khô thò ra, nam: t nắm lại} — nơi sâu nhất phế tích (ch.90); trả về qt_tay = điểm lòng bàn tay lúc nắm
-  if (o.quan_tai) { const Q = o.quan_tai, qv = Q.vi || [0, 0], go = toon(0x2a1c14), go2 = toon(0x3a281c), kho = toon(0x6a5478);
+  if (o.quan_tai) { const Q = o.quan_tai, qv = Q.vi || [0, 0], go = toon(0x5c3f2c), go2 = toon(0x74523a), kho = toon(0x9c88ac); go.emissive?.setHex(0x1e1712); go2.emissive?.setHex(0x2a2019);
     const g = new THREE.Group(); g.position.set(qv[0], 0, qv[1]); s.add(g); box(g, 0.9, 0.2, 2.3, go2, [0, 0.1, 0], { outline: 0.005 }); box(g, 0.8, 0.55, 2.2, go, [0, 0.45, 0], { outline: 0.005 });
     const bl = new THREE.Group(); bl.position.set(-0.42, 0.73, -1.12); g.add(bl); box(bl, 0.88, 0.1, 2.28, go2, [0.42, 0.05, 1.12], { outline: 0.005 });
     const tay = new THREE.Group(); g.add(tay); tay.visible = false; const cang = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.036, 0.4, 7), kho); cang.position.set(0, -0.2, 0); tay.add(cang);
     const ban = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.1, 0.03), kho); ban.position.set(0, 0.03, 0); tay.add(ban); const ngon = [];
     for (let i = 0; i < 5; i++) { const pv = new THREE.Group(); pv.position.set(i < 4 ? -0.03 + i * 0.02 : 0.045, i < 4 ? 0.08 : 0.02, 0); tay.add(pv); const L = i < 4 ? 0.075 + (i === 1 || i === 2 ? 0.012 : 0) : 0.05; const f = new THREE.Mesh(new THREE.CylinderGeometry(0.007, 0.009, L, 5), kho); f.position.y = L / 2; pv.add(f); if (i === 4) pv.rotation.z = -0.7; ngon.push(pv); }
-    const GOC = V(0.3, 0.78, 0.95); k.capNhat.push(t => { const m = Q.mo != null ? clamp((t - Q.mo) / 1.6, 0, 1) : 0; bl.rotation.z = m * 0.16; bl.rotation.x = -m * 0.06;
-      if (Q.tay == null || t < Q.tay) { tay.visible = false; return; } tay.visible = true; const e = clamp((t - Q.tay) / 2.2, 0, 1); const ee = e * e * (3 - 2 * e); tay.position.set(GOC.x + 0.05 * ee, GOC.y - 0.25 + 0.42 * ee, GOC.z + 0.1 * ee); tay.rotation.set(-0.5 * ee, 0, 0.5 - 0.3 * ee);
+    const GOC = V(0.3, 0.66, 0.5); k.capNhat.push(t => { const m = Q.mo != null ? clamp((t - Q.mo) / 1.6, 0, 1) : 0; bl.rotation.z = m * 0.16; bl.rotation.x = -m * 0.06;
+      if (Q.tay == null || t < Q.tay) { tay.visible = false; return; } tay.visible = true; const e = clamp((t - Q.tay) / 2.2, 0, 1); const ee = e * e * (3 - 2 * e); tay.position.set(GOC.x + 0.33 * ee, GOC.y + 0.3 * ee, GOC.z + 0.05 * ee); tay.rotation.set(0, 0, -0.9); // luồn qua khe hở cạnh phải, không xuyên nắp
       const n = Q.nam != null ? clamp((t - Q.nam) / 0.35, 0, 1) : 0; ngon.forEach((f, i) => { f.rotation.x = (i < 4 ? 0.35 + n * 1.5 : 0.2 + n * 0.9) + Math.sin(t * 1.3 + i) * 0.04 * (1 - n); });
       const P = ban.getWorldPosition(V(0, 0, 0)); for (let i = 0; i < 5; i++) { const tip = ngon[i].children[0].getWorldPosition(V(0, 0, 0)); k.FX.emit(tip, 0.05 + 0.015 * Math.sin(t * 7 + i), [0.6, 0.25, 0.85], 0.8); } k.FX.emit(P, 0.22, [0.45, 0.15, 0.65], 0.45); });
   }

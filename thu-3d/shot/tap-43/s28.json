@@ -4,23 +4,7 @@
  "gio": "dem",
  "bc": {
   "han": 1.0,
-  "tuong": [
-   [
-    -1.9,
-    0,
-    0
-   ],
-   [
-    1.9,
-    0.2,
-    0
-   ],
-   [
-    0,
-    -1.9,
-    90
-   ]
-  ]
+  "tuong": []
  },
  "hu": [
   {
@@ -68,7 +52,7 @@
   }
  ],
  "hk": {
-  "loc": "brightness(1.2) saturate(0.8) hue-rotate(-12deg)"
+  "loc": "saturate(0.95) brightness(1.14)"
  },
  "am": {
   "sfx": [
@@ -81,5 +65,6 @@
   ],
   "nhac": "tram"
  },
- "ma": "s28"
+ "ma": "s28",
+ "cham": null
 }

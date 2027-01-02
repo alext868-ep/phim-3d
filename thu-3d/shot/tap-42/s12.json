@@ -87,16 +87,6 @@
    "co": 0.35
   },
   {
-   "loai": "hoi-nuoc",
-   "vi": [
-    0,
-    0,
-    0
-   ],
-   "r": 3,
-   "tu": -3
-  },
-  {
    "loai": "man-sang",
    "vi": [
     0,
@@ -119,6 +109,7 @@
       0
      ],
      "huong": 180,
+     "mo_mat": false,
      "p": null
     }
    ],
@@ -136,11 +127,14 @@
      }
     ]
    ],
+   "khong_chop": false,
+   "bieucam_co": {},
    "bieucam": [
     [
      0.4,
      {
-      "blink": 0
+      "blink": 0,
+      "relaxed": 0
      }
     ]
    ]
@@ -148,12 +142,11 @@
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "vl",
     "bo": "dau",
     "goc": -25,
-    "xa": 0.8,
+    "xa": 1.05,
     "cao": 0
    },
    "nhin": {
@@ -161,11 +154,12 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 28
+   "fov": 30,
+   "t": 0
   }
  ],
  "thoai": [
@@ -176,5 +170,7 @@
    "nv": "vl"
   }
  ],
- "ma": "s12"
+ "ma": "s12",
+ "hk": {},
+ "cuu_khung": false
 }

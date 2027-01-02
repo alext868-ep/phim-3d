@@ -9,14 +9,14 @@
   {
    "loai": "trieu-han",
    "tam": [
-    0,
+    -9,
     0.8,
-    0
+    20
    ],
-   "r": 30,
+   "r": 12,
    "toc": 1.6,
    "n": 900,
-   "cao": 4
+   "cao": 5
   }
  ],
  "nv": {
@@ -26,28 +26,26 @@
     {
      "hd": "dung",
      "vi": [
-      3,
-      -30
+      -3.4,
+      7
      ],
-     "huong": -135,
+     "huong": -25,
      "tay": "buong"
     }
    ],
-   "khong_chop": true,
    "bieucam_co": {
-    "surprised": 0.9,
-    "sad": 0.8
+    "surprised": 0.45,
+    "sad": 0.45
    }
   }
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "qn",
     "bo": "dau",
-    "goc": -20,
-    "xa": 0.8,
+    "goc": -24,
+    "xa": 1.05,
     "cao": 0
    },
    "nhin": {
@@ -55,15 +53,16 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 28
+   "fov": 31,
+   "t": 0
   }
  ],
  "hk": {
-  "loc": "brightness(1.2) saturate(0.8) hue-rotate(-12deg)"
+  "loc": "saturate(0.95) brightness(1.14)"
  },
  "chu": [
   {
@@ -73,5 +72,7 @@
    "den": 3.4
   }
  ],
- "ma": "s32"
+ "ma": "s32",
+ "cham": null,
+ "cuu_khung": false
 }

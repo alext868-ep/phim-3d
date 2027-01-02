@@ -87,16 +87,6 @@
    "co": 0.35
   },
   {
-   "loai": "hoi-nuoc",
-   "vi": [
-    0,
-    0,
-    0
-   ],
-   "r": 3,
-   "tu": -3
-  },
-  {
    "loai": "man-sang",
    "vi": [
     0,
@@ -116,29 +106,10 @@
      "hd": "dung",
      "vi": [
       0,
-      4.6
+      4.4
      ],
      "huong": 180,
      "tay": "buong"
-    },
-    {
-     "hd": "dung-kiem",
-     "t0": 1.6,
-     "duong": [
-      [
-       1.6,
-       0,
-       0,
-       4.6
-      ],
-      [
-       2.4,
-       0,
-       0,
-       1.8
-      ]
-     ],
-     "lech": 0
     }
    ],
    "bieucam_co": {
@@ -148,8 +119,8 @@
     [
      0.4,
      {
-      "happy": 0.4,
-      "surprised": 0.5
+      "happy": 0.2,
+      "surprised": 0.35
      }
     ]
    ]
@@ -157,12 +128,11 @@
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "qn",
     "bo": "dau",
-    "goc": -20,
-    "xa": 0.9,
+    "goc": -23,
+    "xa": 1.05,
     "cao": 0
    },
    "nhin": {
@@ -170,15 +140,16 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 30
+   "fov": 31,
+   "t": 0
   }
  ],
  "hk": {
-  "loc": "brightness(1.25) saturate(0.8) hue-rotate(-12deg)"
+  "loc": "saturate(0.95) brightness(1.14)"
  },
  "thoai": [
   {
@@ -187,5 +158,6 @@
    "at": 0.4
   }
  ],
- "ma": "s28"
+ "ma": "s28",
+ "cuu_khung": false
 }

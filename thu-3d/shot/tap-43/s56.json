@@ -13,31 +13,38 @@
   }
  },
  "nv": {},
- "cham": [
-  [
-   0,
-   4,
-   0.5
-  ]
- ],
+ "cham": null,
  "may": [
   {
-   "t": 0,
    "vi": [
-    1.3,
-    1.0,
-    1.8
+    1.9,
+    1.1,
+    2.2
    ],
    "nhin": [
-    0.2,
+    0.1,
     0.7,
-    0.6
+    0.2
    ],
-   "fov": 40
+   "fov": 42,
+   "den": {
+    "vi": [
+     1.75,
+     1.05,
+     2.0
+    ],
+    "nhin": [
+     0.1,
+     0.7,
+     0.2
+    ],
+    "fov": 42
+   },
+   "t": 0
   }
  ],
  "hk": {
-  "loc": "brightness(1.0) saturate(0.7) hue-rotate(-15deg) contrast(1.15)"
+  "loc": "brightness(1.05) saturate(0.85) contrast(1.08)"
  },
  "am": {
   "sfx": [
@@ -49,5 +56,7 @@
    ]
   ]
  },
- "ma": "s56"
+ "ma": "s56",
+ "hu": [],
+ "cuu_khung": false
 }

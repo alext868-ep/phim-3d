@@ -714,15 +714,17 @@ export function quaCau(k, o) {
 // thân trong suốt — nội công nhìn xuyên người (vẽ đè lên thân, không bị thân che): o {nv, vi 'hong'|'nguc'|'dau', tu, den, r (0.08), pha: [[t, kieu, {r, r2, toc, mau, hut, trang, tay}]...]}
 // kieu: 'doan' khí đoàn lam đặc · 'xoay' xoáy tinh vân · 'ho-den' hố đen viền lam (nuốt hạt vào; trang: hạt trắng xen lam) · 'hoa' hai dòng trắng/lam quấn rồi hoà · 'diem' đan điền vỡ thành điểm lam, tinh thể hiện dần · 'tinh-the' tinh thể lam thẫm → xanh · 'xuc-tu' hàn đan vươn xúc tu · 'nut' căng phồng, vạch nứt lấp loé · 'bup' khí hải: hố hút, chớp tắt theo nhịp (toc = nhịp/giây)
 export function thanTrong(k, ctx, o) {
+  const QUANG = canvasTex(64, 64, (c, w, h) => { const g = c.createRadialGradient(w / 2, h / 2, 0, w / 2, h / 2, w / 2); g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(0.18, 'rgba(255,255,255,0.75)'); g.addColorStop(0.5, 'rgba(255,255,255,0.22)'); g.addColorStop(1, 'rgba(255,255,255,0)'); c.clearRect(0, 0, w, h); c.fillStyle = g; c.fillRect(0, 0, w, h); });
   const N = 260, pos = new Float32Array(N * 3), col = new Float32Array(N * 3); const gp = new THREE.BufferGeometry(); gp.setAttribute('position', new THREE.BufferAttribute(pos, 3)); gp.setAttribute('color', new THREE.BufferAttribute(col, 3));
   const them = m => { m.renderOrder = 990; m.frustumCulled = false; m.visible = false; k.scene.add(m); return m; };
-  const hat = them(new THREE.Points(gp, new THREE.PointsMaterial({ size: o.co ?? 0.022, vertexColors: true, transparent: true, depthTest: false, depthWrite: false, blending: THREE.AdditiveBlending })));
+  const hat = them(new THREE.Points(gp, new THREE.PointsMaterial({ map: QUANG, size: (o.co ?? 0.022) * 1.5, vertexColors: true, transparent: true, depthTest: false, depthWrite: false, blending: THREE.AdditiveBlending })));
   const basic = (c, cong, op) => new THREE.MeshBasicMaterial({ color: c, transparent: true, opacity: op, depthTest: false, depthWrite: false, blending: cong ? THREE.AdditiveBlending : THREE.NormalBlending });
-  const loi = them(new THREE.Mesh(new THREE.SphereGeometry(1, 20, 14), basic(0x3a7cff, true, 0.55)));
+  const loi = them(new THREE.Sprite(new THREE.SpriteMaterial({ map: QUANG, color: 0x3a7cff, transparent: true, opacity: 0.95, depthTest: false, depthWrite: false, blending: THREE.AdditiveBlending })));
   const den = them(new THREE.Mesh(new THREE.SphereGeometry(1, 20, 14), basic(0x000000, false, 0.96)));
-  den.renderOrder = 985; // hố đen vẽ trước, hạt sáng đè lên
-  const vien = them(new THREE.Mesh(new THREE.TorusGeometry(1, 0.08, 8, 40), basic(0x5aa8ff, true, 0.8)));
-  const tt = them(new THREE.Mesh(new THREE.OctahedronGeometry(1, 0), basic(0x2040c0, false, 0.95)));
+  loi.renderOrder = 984; den.renderOrder = 985; // hố đen vẽ trước, hạt sáng đè lên
+  const vien = them(new THREE.Mesh(new THREE.TorusGeometry(1, 0.03, 8, 64), basic(0x9fd4ff, true, 0.95)));
+  const gtt = new THREE.OctahedronGeometry(1, 0); { const c = []; for (let i = 0; i < gtt.attributes.position.count; i++) { const s = 0.55 + 1.35 * hash(Math.floor(i / 3), 31); c.push(s, s, s); } gtt.setAttribute('color', new THREE.Float32BufferAttribute(c, 3)); } // mỗi mặt một độ sáng → thấy khối
+  const tt = them(new THREE.Mesh(gtt, basic(0x2040c0, false, 0.96))); tt.material.vertexColors = true; tt.renderOrder = 991;
   const NX = 14, xt = []; for (let i = 0; i < NX; i++) { const g = new THREE.BufferGeometry().setFromPoints([V(0, 0, 0), V(0, 0, 0), V(0, 0, 0), V(0, 0, 0)]); xt.push(them(new THREE.Line(g, new THREE.LineBasicMaterial({ color: 0x40e0b0, transparent: true, opacity: 0.85, depthTest: false, depthWrite: false, blending: THREE.AdditiveBlending })))); }
   const R0 = o.r ?? 0.08; const pha = (o.pha || [[0, 'doan']]).slice().sort((a, b) => a[0] - b[0]);
   const setC = (i, c, a) => { col[i * 3] = c[0] * a; col[i * 3 + 1] = c[1] * a; col[i * 3 + 2] = c[2] * a; };
@@ -735,18 +737,18 @@ export function thanTrong(k, ctx, o) {
     if (kieu === 'doan') { loi.visible = true; loi.position.copy(C); loi.scale.setScalar(R * (0.8 + 0.05 * Math.sin(t * 5))); loi.material.color.setRGB(lam[0], lam[1], lam[2]);
       for (let i = 0; i < 160; i++) { const a = hash(i, 1) * 6.283 + t * (0.5 + hash(i, 2)) * toc * 0.3, e = Math.acos(2 * hash(i, 3) - 1), r = R * (0.5 + 0.7 * hash(i, 4)); P(Math.sin(e) * Math.cos(a) * r, Math.cos(e) * r, Math.sin(e) * Math.sin(a) * r, lam, 0.9); } }
     else if (kieu === 'xoay' || kieu === 'bup') { const tay = p.tay ?? 3; const nh = (d * toc) % 1;
-      if (kieu === 'bup') { den.visible = true; den.position.copy(C); den.scale.setScalar(R * 0.5); vien.visible = true; vien.position.copy(C); vien.quaternion.copy(q); vien.scale.setScalar(R * (0.6 + 0.5 * Math.max(0, 1 - nh * 3))); }
+      if (kieu === 'bup') { loi.visible = true; loi.position.copy(C); loi.scale.setScalar(R * (0.5 + 0.9 * Math.max(0, 1 - nh * 3))); loi.material.color.setRGB(lam[0], lam[1], lam[2]); den.visible = true; den.position.copy(C); den.scale.setScalar(R * 0.5); vien.visible = true; vien.position.copy(C); vien.quaternion.copy(q); vien.scale.setScalar(R * (0.6 + 0.5 * Math.max(0, 1 - nh * 3))); }
       else { loi.visible = true; loi.position.copy(C); loi.scale.setScalar(R * 0.35); loi.material.color.setRGB(lam[0], lam[1], lam[2]); }
       for (let i = 0; i < 240; i++) { const arm = i % tay, f = hash(i, 5); const r = R * (0.15 + f * 1.05); const a = arm / tay * 6.283 + f * 4.5 - t * toc * (1.4 - f * 0.6); const c = [lam[0] + 0.5 * (1 - f), lam[1] + 0.35 * (1 - f), lam[2]];
         P(Math.cos(a) * r, (hash(i, 6) - 0.5) * R * 0.18, Math.sin(a) * r, c, kieu === 'bup' ? 0.35 + 0.6 * Math.max(0, 1 - nh * 3) : 0.95); } }
-    else if (kieu === 'ho-den') { den.visible = true; den.position.copy(C); den.scale.setScalar(R * Math.min(1, d / 0.5) * 0.8); vien.visible = true; vien.position.copy(C); vien.quaternion.copy(q); vien.rotateX(1.2); vien.rotateZ(t * 0.5); vien.scale.setScalar(R * 0.95);
+    else if (kieu === 'ho-den') { loi.visible = true; loi.position.copy(C); loi.scale.setScalar(R * 1.1); loi.material.color.setRGB(lam[0], lam[1], lam[2]); den.visible = true; den.position.copy(C); den.scale.setScalar(R * Math.min(1, d / 0.5) * 0.8); vien.visible = true; vien.position.copy(C); vien.quaternion.copy(q); vien.rotateX(1.2); vien.rotateZ(t * 0.5); vien.scale.setScalar(R * 0.95);
       for (let i = 0; i < 200; i++) { const ph = (t * 0.6 * (p.hut ?? 1) + hash(i, 7)) % 1; const a = hash(i, 8) * 6.283 + ph * 3, r = R * (2.6 - ph * 1.9); const c = (p.trang && i % 2) ? [1, 1, 1] : lam; P(Math.cos(a) * r, (hash(i, 9) - 0.5) * r * 0.5, Math.sin(a) * r, c, 0.9 * ph); } }
     else if (kieu === 'hoa') { den.visible = true; den.position.copy(C); den.scale.setScalar(R * 0.55); const mix = clamp((u - 0.35) / 0.5, 0, 1);
       for (let i = 0; i < 220; i++) { const s = i % 2, f = (i >> 1) / 110; const a = f * 12 + t * toc * (s ? 1 : -1) * (1 - mix * 0.7) + s * Math.PI; const r = R * (0.2 + 0.7 * f) * (1 - mix * 0.3); const c = s ? lam : [1, 1, 1];
         P(Math.cos(a) * r, Math.sin(a * 2 + t * 4) * R * 0.25 * (1 - mix), Math.sin(a) * r, [lerp(c[0], 0.75, mix), lerp(c[1], 0.88, mix), lerp(c[2], 1, mix)], 0.95); } }
     else if (kieu === 'diem') { for (let i = 0; i < 220; i++) { const a = hash(i, 11) * 6.283, e = Math.acos(2 * hash(i, 12) - 1), r = R * (0.3 + 1.2 * hash(i, 13)) * (1 - u * 0.6); P(Math.sin(e) * Math.cos(a + t) * r, Math.cos(e) * r, Math.sin(e) * Math.sin(a + t) * r, lam, 0.5 + 0.5 * Math.sin(t * 8 + i)); }
       if (u > 0.55) { tt.visible = true; tt.position.copy(C); tt.quaternion.copy(q); tt.rotateY(t * 0.8); tt.scale.set(1, 1.4, 1).multiplyScalar(R * 0.35 * (u - 0.55) / 0.45); tt.material.color.setRGB(0.12, 0.2, 0.75); } }
-    else if (kieu === 'tinh-the' || kieu === 'xuc-tu') { const m = kieu === 'xuc-tu' ? 1 : u; tt.visible = true; tt.position.copy(C); tt.quaternion.copy(q); tt.rotateY(t * 0.8); tt.scale.set(1, 1.4, 1).multiplyScalar(R * 0.35); tt.material.color.setRGB(lerp(0.12, 0.1, m), lerp(0.2, 0.75, m), lerp(0.75, 0.55, m));
+    else if (kieu === 'tinh-the' || kieu === 'xuc-tu') { const m = kieu === 'xuc-tu' ? 1 : u; tt.visible = true; tt.position.copy(C); tt.quaternion.copy(q); tt.rotateY(t * 0.8); tt.scale.set(1, 1.4, 1).multiplyScalar(R * 0.35); tt.material.color.setRGB(lerp(0.2, 0.25, m), lerp(0.4, 0.95, m), lerp(1, 0.8, m));
       loi.visible = true; loi.position.copy(C); loi.scale.setScalar(R * (0.55 + 0.1 * Math.sin(t * 6))); loi.material.color.setRGB(lerp(0.2, 0.15, m), lerp(0.35, 0.85, m), lerp(1, 0.6, m));
       if (kieu === 'tinh-the') for (let i = 0; i < 160; i++) { const ph = (t * 0.9 + hash(i, 14)) % 1; const a = hash(i, 15) * 6.283, e = Math.acos(2 * hash(i, 16) - 1), r = R * (2.2 - ph * 1.9); P(Math.sin(e) * Math.cos(a) * r, Math.cos(e) * r, Math.sin(e) * Math.sin(a) * r, lam, ph); }
       else { const H = nv.root.scale.x; for (let i = 0; i < NX; i++) { const L = xt[i]; L.visible = true; const a = i / NX * 6.283, e = (hash(i, 17) - 0.3) * 2.4; const g = clamp(d / 1.6 - hash(i, 18) * 0.3, 0, 1); const dir = V(Math.cos(a) * 0.35, e * 0.45, Math.sin(a) * 0.12).multiplyScalar(H * g);
@@ -754,6 +756,7 @@ export function thanTrong(k, ctx, o) {
         for (let i = 0; i < 120; i++) { const ph = (t * 0.7 + hash(i, 19)) % 1; const a = (i % NX) / NX * 6.283, e = (hash(i % NX, 17) - 0.3) * 2.4; P(Math.cos(a) * 0.35 * ph * H, e * 0.45 * ph * H, Math.sin(a) * 0.12 * ph * H, [0.3, 1, 0.75], 0.8 * (1 - ph)); } } }
     else if (kieu === 'nut') { loi.visible = true; loi.position.copy(C); loi.scale.setScalar(R * (1 + 0.08 * Math.sin(t * 11))); loi.material.color.setRGB(lam[0], lam[1], lam[2]);
       for (let i = 0; i < 12; i++) { if (Math.sin(t * 7 + i * 2.1) < 0.3) continue; const a = hash(i, 21) * 6.283, y0 = (hash(i, 22) - 0.5) * 0.5; for (let s = 0; s < 14; s++) P(Math.cos(a) * 0.14 + Math.sin(s * 1.7 + i) * 0.015, y0 + s * 0.02, Math.sin(a) * 0.1, [0.6, 0.85, 1], 0.9); } }
+    loi.scale.multiplyScalar(3.6); // quầng mềm: lõi sáng ~1/4 đường kính
     for (let i = n; i < N; i++) { pos[i * 3] = C.x; pos[i * 3 + 1] = C.y; pos[i * 3 + 2] = C.z; setC(i, [0, 0, 0], 0); }
     gp.attributes.position.needsUpdate = true; gp.attributes.color.needsUpdate = true; });
 }

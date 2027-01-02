@@ -22,7 +22,7 @@
   }
  ],
  "hk": {
-  "loc": "brightness(0)"
+  "loc": "saturate(0.95) brightness(1.14)"
  },
  "chu": [
   {
@@ -49,5 +49,6 @@
   ],
   "nhac": "im"
  },
- "ma": "s02"
+ "ma": "s02",
+ "hu": []
 }

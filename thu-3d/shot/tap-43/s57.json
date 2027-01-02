@@ -14,31 +14,40 @@
   }
  },
  "nv": {},
- "cham": [
-  [
-   0.6,
-   3.6,
-   0.5
-  ]
- ],
+ "cham": null,
  "may": [
   {
-   "t": 0,
    "vi": [
-    0.8,
-    1.0,
+    2.1,
+    1.35,
     1.7
    ],
    "nhin": [
-    0.32,
-    0.85,
-    1.0
+    0.35,
+    0.75,
+    0.5
    ],
-   "fov": 36
+   "fov": 42,
+   "den": {
+    "vi": [
+     1.9,
+     1.3,
+     1.55
+    ],
+    "nhin": [
+     0.35,
+     0.75,
+     0.5
+    ],
+    "fov": 42
+   },
+   "t": 0
   }
  ],
  "hk": {
-  "loc": "brightness(1.0) saturate(0.7) hue-rotate(-15deg) contrast(1.15)"
+  "loc": "brightness(1.05) saturate(0.85) contrast(1.08)"
  },
- "ma": "s57"
+ "ma": "s57",
+ "hu": [],
+ "cuu_khung": false
 }

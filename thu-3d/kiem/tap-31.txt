@@ -135,3 +135,15 @@ s36: máy mốc 0 cắt đầu → ngóc máy (vl, t=3.0)
 s35: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
 s37: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
 s37: máy mốc 0 cắt đầu → ngóc máy (me, t=3.5)
+s38: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s39: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s39: tay cha che mặt t=1.0 → engine hạ tay (sửa shot cho gọn)
+s40: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s40: máy mốc 0 cắt đầu → ngóc máy (me, t=6.6)
+s41: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s42: đèn quá mạnh ở mặt → đã hạ đèn còn 15%
+s42: máy mốc 0 cắt đầu → ngóc máy (vl, t=2.8)
+s43: đèn quá mạnh ở mặt → đã hạ đèn còn 32%
+s43: đèn quá mạnh ở mặt → đã hạ đèn còn 33%
+s44: đèn quá mạnh ở mặt → đã hạ đèn còn 32%
+s44: đèn quá mạnh ở mặt → đã hạ đèn còn 33%

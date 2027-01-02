@@ -29,10 +29,16 @@
      "p": {
       "handR": [
        -0.05,
-       1.2,
-       0.35
+       1.12,
+       0.34
       ],
-      "fingR": "cam"
+      "handL": [
+       0.2,
+       0.82,
+       0.08
+      ],
+      "fingR": "palm",
+      "fingL": "relax"
      }
     }
    ],
@@ -53,29 +59,23 @@
      "hat-chau",
      "rightHand",
      {
-      "pos": [
-       0,
-       0.03,
-       0.03
-      ],
       "scale": 0.5
      }
     ]
    ],
-   "khong_chop": true,
+   "khong_chop": false,
    "bieucam_co": {
-    "surprised": 0.7
+    "surprised": 0.4
    }
   }
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "vl",
     "bo": "dau",
-    "goc": 20,
-    "xa": 0.7,
+    "goc": 23,
+    "xa": 1.0,
     "cao": 0
    },
    "nhin": {
@@ -83,12 +83,16 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 28
+   "fov": 30,
+   "t": 0
   }
  ],
- "ma": "s75"
+ "ma": "s75",
+ "hk": {},
+ "hu": [],
+ "cuu_khung": false
 }
