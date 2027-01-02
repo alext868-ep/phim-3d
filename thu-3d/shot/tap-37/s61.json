@@ -5,7 +5,8 @@
  "bc": {
   "cuaSang": "#f0d8a8",
   "den": false,
-  "tuongTruoc": true
+  "tuongTruoc": true,
+  "hien": true
  },
  "nv": {
   "vl": {
@@ -38,7 +39,17 @@
    "bieucam_co": {
     "angry": 0.3,
     "relaxed": 0.2
-   }
+   },
+   "nhin": [
+    [
+     0,
+     [
+      0.26405525832683185,
+      1.4,
+      6.163932798859346
+     ]
+    ]
+   ]
   },
   "hz": {
    "ma": "truong-ho-28t",
@@ -64,8 +75,8 @@
    "vi": {
     "nv": "vl",
     "bo": "dau",
-    "goc": -25,
-    "xa": 0.7,
+    "goc": -22,
+    "xa": 1.05,
     "cao": 0
    },
    "nhin": {
@@ -73,11 +84,11 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 28
+   "fov": 30
   }
  ],
  "thoai": [
@@ -87,5 +98,10 @@
    "at": 0.3
   }
  ],
- "ma": "s61"
+ "ma": "s61",
+ "hu": [],
+ "cuu_khung": false,
+ "hk": {
+  "loc": "brightness(1.0)"
+ }
 }

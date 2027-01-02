@@ -5,7 +5,8 @@
  "bc": {
   "cuaSang": "#f0d8a8",
   "den": false,
-  "tuongTruoc": true
+  "tuongTruoc": true,
+  "hien": true
  },
  "hu": [
   {
@@ -36,14 +37,20 @@
      2.9
     ]
    ],
-   "co": 0.6,
+   "co": 0.55,
    "mau": [
     [
      0,
      "luc"
     ]
    ],
-   "tu": 0.8
+   "tu": 0.8,
+   "sang": 0.22,
+   "mui": [
+    3.5,
+    1.9,
+    5.5
+   ]
   },
   {
    "loai": "hat-linh",
@@ -133,17 +140,21 @@
   {
    "t": 0,
    "vi": [
-    1.9,
-    1.7,
-    3.2
+    -0.1,
+    1.5,
+    4.0
    ],
    "nhin": [
-    0.8,
-    1.65,
+    0.85,
+    1.55,
     2.6
    ],
-   "fov": 36
+   "fov": 38
   }
  ],
- "ma": "s59"
+ "ma": "s59",
+ "cuu_khung": false,
+ "hk": {
+  "loc": "brightness(1.0)"
+ }
 }

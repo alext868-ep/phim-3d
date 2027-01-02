@@ -379,6 +379,20 @@ export const BOICANH = {
     for (const z of [-1.2, 0.2, 1.6]) box(s, 5, 0.14, 0.16, m.goToi, [0, 2.72, z], { outline: false });
     if (o.tuongTruoc) { for (const [x, w] of [[-1.2, 2.6], [2.0, 1.0]]) { box(s, w, 2.8, 0.1, m.tuong, [x, 1.4, 2.5], { outline: false }); box(s, w, 0.85, 0.05, m.go, [x, 0.42, 2.43], { outline: false }); } box(s, 1.4, 0.6, 0.1, m.tuong, [0.8, 2.5, 2.5], { outline: false }); for (const x of [0.1, 1.5]) box(s, 0.1, 2.25, 0.16, m.goToi, [x, 1.12, 2.48]); box(s, 1.5, 0.12, 0.16, m.goToi, [0.8, 2.24, 2.48]); box(s, 0.62, 2.1, 0.05, m.go, [1.78, 1.05, 2.2], { rot: [0, 0.5, 0] }); // tường trước + cửa mở ra sân nắng (bật khi máy quay về phía cửa)
       mesh(new THREE.PlaneGeometry(30, 30), m.dat, s, [0, -0.02, 17.5], { rot: [-Math.PI / 2, 0, 0], cast: false }); biaRung(s, 50, 130, 9, 12, 61); }
+    if (o.hien) { // mặt ngoài khách điếm: dãy phòng liền nhau dưới hiên ngói, cột đỏ, đèn lồng, sàn hiên gỗ, sân lát đá có tường rào
+      const ngoi = toon(0x4a4a52), cot = toon(0x7a3226), giay = new THREE.MeshBasicMaterial({ color: /dem|chang-vang/.test(k.gio) ? 0xf0b860 : 0xe6dcc0 });
+      for (const d of [-1, 1]) { box(s, 7.4, 2.8, 0.1, m.tuong, [d * 6.2, 1.4, 2.5], { outline: false }); box(s, 7.4, 0.85, 0.05, m.go, [d * 6.2, 0.42, 2.57], { outline: false });
+        for (const x of [4.2, 7.6]) { const g = new THREE.Group(); g.position.set(d * x, 0, 2.56); s.add(g); mesh(new THREE.PlaneGeometry(1.3, 1.1), giay, g, [0, 1.62, 0.01], { cast: false }); for (let i = -2; i <= 2; i++) box(g, 0.04, 1.16, 0.04, m.goToi, [i * 0.32, 1.62, 0.03], { outline: false }); for (let i = -1; i <= 1; i++) box(g, 1.36, 0.04, 0.04, m.goToi, [0, 1.62 + i * 0.56, 0.03], { outline: false }); } }
+      box(s, 2.5, 0.85, 0.05, m.go, [-1.2, 0.42, 2.57], { outline: false });
+      if (!/dem|chang-vang/.test(k.gio)) { const hl = new THREE.DirectionalLight(0xffe2b8, 1.5); hl.position.set(5, 7, 14); hl.target.position.set(0, 1, 2.5); s.add(hl); s.add(hl.target); } // nắng sớm rọi xiên vào mặt hiên
+      box(s, 20, 0.12, 1.5, m.go, [0, 0.0, 3.3], { outline: 0.006 });
+      const mai = box(s, 20, 0.12, 2.3, ngoi, [0, 3.02, 3.25], { outline: 0.008 }); mai.rotation.x = 0.2; box(s, 20, 0.16, 0.12, cot, [0, 2.62, 4.0], { outline: false });
+      for (let x = -9; x <= 9; x += 3) { if (x === 0) continue; mesh(new THREE.CylinderGeometry(0.09, 0.1, 2.7, 10), cot, s, [x, 1.35, 4.0], { outline: 0.006 }); } for (const x of [-4.5, 4.5]) denLong(k, s, [x, 2.35, 3.95], 0.9, 1);
+      const sd = mesh(new THREE.PlaneGeometry(22, 9), toon(0x9a9488), s, [0, 0.001, 8.5], { rot: [-Math.PI / 2, 0, 0], cast: false }); sd.receiveShadow = true;
+      for (let i = 0; i < 90; i++) mesh(new THREE.PlaneGeometry(1.05 - hash(i, 51) * 0.1, 0.66), toon([0x928c80, 0xa29c90, 0x8a847a][i % 3]), s, [-10 + (i % 15) * 1.4 + (Math.floor(i / 15) % 2) * 0.6, 0.004, 4.9 + Math.floor(i / 15) * 1.0], { rot: [-Math.PI / 2, 0, 0], cast: false });
+      for (const d of [-1, 1]) { box(s, 0.3, 2.3, 10.5, m.tuong, [d * 10.2, 1.15, 7.8], { outline: 0.006 }); box(s, 0.6, 0.14, 10.5, ngoi, [d * 10.2, 2.36, 7.8], { outline: 0.006 }); }
+      box(s, 20.4, 2.3, 0.3, m.tuong, [0, 1.15, 13], { outline: 0.006 }); box(s, 20.4, 0.14, 0.6, ngoi, [0, 2.36, 13], { outline: 0.006 });
+      for (const [x, z] of [[-7, 9], [7.4, 10]]) tungDep(s, x, z, 1.0, Math.round(x + z)); }
     // giường
     box(s, 1.0, 0.42, 2.1, m.go, [-0.9, 0.21, -1.2]); box(s, 0.95, 0.06, 2.0, toon(0xcfc0a0), [-0.9, 0.45, -1.2], { outline: false });
     box(s, 0.5, 0.12, 0.3, toon(0x8a6a4a), [-0.9, 0.52, -2.05], { outline: 0.004 });

@@ -5,7 +5,8 @@
  "bc": {
   "cuaSang": "#f0d8a8",
   "den": false,
-  "tuongTruoc": true
+  "tuongTruoc": true,
+  "hien": true
  },
  "nv": {
   "vl": {
@@ -55,7 +56,17 @@
    "bieucam_co": {
     "happy": 0.5,
     "surprised": 0.3
-   }
+   },
+   "nhin": [
+    [
+     0,
+     [
+      0.3125226263794108,
+      1.4,
+      -0.5701846065652885
+     ]
+    ]
+   ]
   }
  },
  "may": [
@@ -65,7 +76,7 @@
     "nv": "hz",
     "bo": "dau",
     "goc": 20,
-    "xa": 1.0,
+    "xa": 1.1,
     "cao": 0
    },
    "nhin": {
@@ -73,7 +84,7 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.08,
      0
     ]
    },
@@ -88,5 +99,10 @@
    "nv": "hz"
   }
  ],
- "ma": "s62"
+ "ma": "s62",
+ "hu": [],
+ "cuu_khung": false,
+ "hk": {
+  "loc": "brightness(1.0)"
+ }
 }

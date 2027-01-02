@@ -46,7 +46,8 @@
      0.6,
      3
     ]
-   ]
+   ],
+   "sang": 0.22
   },
   {
    "loai": "kim-giao",
@@ -77,12 +78,19 @@
      "huong": 0,
      "p": {
       "handR": [
-       -0.1,
-       1.3,
-       0.55
+       -0.16,
+       0.8,
+       0.42
       ],
-      "fingR": "chi"
-     }
+      "handL": [
+       0.06,
+       0.55,
+       0.24
+      ],
+      "fingR": "chi",
+      "fingL": "chi"
+     },
+     "mo_mat": true
     }
    ],
    "cam": [
@@ -117,5 +125,9 @@
    "fov": 50
   }
  ],
- "ma": "s30"
+ "ma": "s30",
+ "cuu_khung": false,
+ "hk": {
+  "loc": "brightness(1.0)"
+ }
 }
