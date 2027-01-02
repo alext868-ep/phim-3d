@@ -7,22 +7,35 @@
  },
  "may": [
   {
-   "t": 0,
    "vi": [
-    0,
-    1.6,
-    4
+    -2.2,
+    1.2,
+    3.4
    ],
    "nhin": [
-    0,
-    0.8,
+    0.2,
+    0.9,
     -1
    ],
-   "fov": 40
+   "fov": 52,
+   "den": {
+    "vi": [
+     -1.6,
+     1.2,
+     3.0
+    ],
+    "nhin": [
+     0.2,
+     0.9,
+     -1
+    ],
+    "fov": 52
+   },
+   "t": 0
   }
  ],
  "hk": {
-  "loc": "brightness(0)"
+  "loc": "brightness(1.35) saturate(0.72)"
  },
  "chu": [
   {
@@ -49,5 +62,10 @@
   ],
   "nhac": "im"
  },
- "ma": "s02"
+ "ma": "s02",
+ "hu": [],
+ "cham": null,
+ "cuu_khung": false,
+ "phu_thoai": false,
+ "nv": {}
 }

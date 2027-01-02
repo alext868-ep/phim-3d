@@ -56,3 +56,10 @@ s30: khung trống (không thấy nhân vật nào) t=2.0
 s30: khung trống (không thấy nhân vật nào) t=2.5
 s41: hz chìm 0.06m → bù
 s43: hz chìm 0.06m → bù
+s57: hz chìm 0.06m → bù
+s58: hz chìm 0.06m → bù
+s59: hz chìm 0.06m → bù
+s60: hz chìm 0.06m → bù
+s61: hz chìm 0.06m → bù
+s62: hz chìm 0.06m → bù
+s63: hz chìm 0.06m → bù
