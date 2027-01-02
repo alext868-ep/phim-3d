@@ -392,3 +392,4 @@ Tự chạy cho mọi nhân vật chính khi shot có thoại (không cần sử
 - **Pháp tướng khổng lồ sau lưng**: nhân vật phụ cùng mẫu (hoặc mẫu riêng) `"hon": [r,g,b], "hon_mo": 0.3, "co": 4–6`, đứng sau người, `cot-sang` xuyên qua, chuyển động chậm (tu-the + dao).
 - Âm: sfx `gam-rong` (gằn trầm, vang núi), `linh-ngan` (linh khí ngân mềm, không 'ting').
 
+- `man-sang` (vòm màn sáng, hieuung2.js) 03/01: vân lục giác + mây chỉ còn 30% ở chỗ nhìn thẳng (mép vẫn rực theo fresnel), đoạn vòm cách máy < 1–4 m mờ dần → nhìn xuyên vòm người phía sau không còn thành bóng trắng (T53 5:31–5:41). Ảnh `xuat/anh-thu/man-sang-xuyen-T53.jpg`.
