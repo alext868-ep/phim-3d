@@ -55,6 +55,10 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 24 (phim-my-thuat 02/01/2027) — sau khi xem bản nét tập 23
+- LỖI HIỂN THỊ tập 23 (mộng cảnh, quầng đỏ Tư Đồ Nam hạ thấp): mặt nước cắt quầng thành vạch ngang, nửa dưới khung phủ mờ hồng (s30–s35, s38, s43, s44). Đã sửa (mặt nước mộng cảnh không ghi độ sâu). Thử s32: liền mạch.
+- Mac: **render lại tập 23** các shot trên (hoặc cả tập) rồi thay bản trên Releases.
+
 ## Engine lượt 23 (phim-my-thuat 02/01/2027) — sau khi xem bản nét tập 22
 - Cận mặt viết tay `xa 0.7–1.0, fov 28–34` làm mặt méo phình → tự lùi máy + thu góc (giữ cỡ khung). Thử tập 22 s30. Mac: tập đang mở dùng luôn; nếu máy lùi đụng vách, cứu khung sẽ kéo lại (in KIEM).
 - Ghi chú phim-3d: tập 22 cận Lý Sơn lặp cùng một cỡ/ góc rất nhiều lần liên tiếp → xen trung/ OTS/ phản ứng người nghe (`may.tu_dong`).
