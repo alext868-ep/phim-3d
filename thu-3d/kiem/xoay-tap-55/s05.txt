@@ -1,0 +1,1 @@
+s05: xoay vòng — p quay 389° trong 2 s (t=1.0) — hướng muốn đổi liên tục (vòng phản hồi?)

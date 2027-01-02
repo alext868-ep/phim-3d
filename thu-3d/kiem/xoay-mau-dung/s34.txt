@@ -1,4 +1,0 @@
-s34: xoay vòng — qn quay 409° trong 2 s (t=1.8) — hướng muốn đổi liên tục (vòng phản hồi?)
-s34: xoay vòng — máy mốc 0 xoay 181° trong 1 s (t=2.1) mà mốc không ghi máy chạy
-s34: xoay vòng — nv quay 363° trong 2 s (t=2.8) — hướng muốn đổi liên tục (vòng phản hồi?)
-s34: xoay vòng — máy mốc 3 xoay 190° trong 1 s (t=7.9) mà mốc không ghi máy chạy

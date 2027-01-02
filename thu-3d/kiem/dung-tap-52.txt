@@ -3,6 +3,5 @@ Dài 9'51" · 92 shot · **176 cú cắt** · TB **3.4 s**/cú · trung vị 3.1
 Phân bố: <1 s 0 · 1–2 31 · 2–3 47 · 3–5 68 · 5–8 28 · **>8 s 2** · đổi cỡ cảnh 86% số cắt · 13 cảnh (đổi bối cảnh/ giờ) · 14 shot có chuyển cảnh (mờ/ đen)
 Theo loại: thoai-cang 67 cú TB 2.4 s (chuẩn 1.5–3.5) · lang 28 cú TB 3.8 s (chuẩn 4–8) · thoai 17 cú TB 4.5 s (chuẩn 2–5) · canh 2 cú TB 4.3 s (chuẩn 2.5–6) · hanh-dong 6 cú TB 3.3 s (chuẩn 1.5–4) · thoai-lang 43 cú TB 4.3 s (chuẩn 3–6.5) · cang 11 cú TB 1.7 s (chuẩn 1–2.5) · danh 2 cú TB 6.1 s (chuẩn 0.3–2.5)
 Đường cong (s/cú theo phút): 2.9 → 4.6 → 3.2 → 4.6 → 3.2 → 3.5 → 3.5 → 2.3 → 3.8 → 4.0
-Lỗi nhịp: 2 — deu ×1 · chuyen ×1
+Lỗi nhịp: 1 — deu ×1
 - [deu] s55 362.0 s: 3 cú liền cùng độ dài (2.15/1.99/1.64 s)
-- [chuyen] s03 11.4 s: đổi giờ chieu→sang mà cắt thẳng (nên mờ chéo/ cắt đen)

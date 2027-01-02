@@ -398,3 +398,13 @@ s30: diễn xuất — lg (lao-gia-dan-vo-phong) đứng đơ > 3 s lúc có tho
 s07: máy mốc 0 (can) trong khối → xoay về góc 115° t=0.0
 s07: diễn xuất — b11 quay đầu khỏi máy cận (139°) → engine xoay mặt về máy 9°
 s07: máy mốc 1 (can) trong khối → xoay về góc 85° t=2.8
+s05: diễn xuất — p quay đầu khỏi máy cận (94°) → engine xoay mặt về máy 9°
+s05: xoay vòng — p quay 389° trong 2 s (t=1.0) — hướng muốn đổi liên tục (vòng phản hồi?)
+s15: v6 lọt vào đồ vật → đẩy ra 0.12m
+s15: xoay vòng — lg quay 395° trong 2 s (t=1.8) — hướng muốn đổi liên tục (vòng phản hồi?)
+s15: diễn xuất — lg quay đầu khỏi máy cận (169°) → engine xoay mặt về máy 18°
+s15: máy mốc 1 (can) người che khung → xoay về góc 50° t=2.1
+s07: máy mốc 0 (can) trong khối → xoay về góc 115° t=0.0
+s07: diễn xuất — b11 quay đầu khỏi máy cận (139°) → engine xoay mặt về máy 9°
+s07: máy mốc 1 (can) trong khối → xoay về góc 85° t=2.8
+s55: xoay vòng — hh quay 401° trong 2 s (t=0.5) — hướng muốn đổi liên tục (vòng phản hồi?)

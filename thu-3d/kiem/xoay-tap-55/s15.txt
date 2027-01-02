@@ -1,0 +1,1 @@
+s15: xoay vòng — lg quay 395° trong 2 s (t=1.8) — hướng muốn đổi liên tục (vòng phản hồi?)

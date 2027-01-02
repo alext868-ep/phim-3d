@@ -4,3 +4,8 @@ r1: tay vlg che mặt t=0.3 → engine hạ tay (sửa shot cho gọn)
 r4: tay dhn phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
 r1: tay vlg che mặt t=0.3 → engine hạ tay (sửa shot cho gọn)
 r4: tay dhn phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+r3: thiếu tai-ve/sinh-vat/dau-rong.glb (chạy python thu-3d/tai_sinh_vat.py) → đầu rồng khối tạm, KHÔNG quay cận đầu fetch for "http://localhost:58132/tai-ve/sinh-vat/dau-rong.glb" responded with 404: Not Found
+r2: thiếu tai-ve/sinh-vat/dau-rong.glb (chạy python thu-3d/tai_sinh_vat.py) → đầu rồng khối tạm, KHÔNG quay cận đầu fetch for "http://localhost:58134/tai-ve/sinh-vat/dau-rong.glb" responded with 404: Not Found
+r1: thiếu tai-ve/sinh-vat/dau-rong.glb (chạy python thu-3d/tai_sinh_vat.py) → đầu rồng khối tạm, KHÔNG quay cận đầu fetch for "http://localhost:58133/tai-ve/sinh-vat/dau-rong.glb" responded with 404: Not Found
+r1: tay vlg che mặt t=0.3 → engine hạ tay (sửa shot cho gọn)
+r4: thiếu tai-ve/sinh-vat/dau-rong.glb (chạy python thu-3d/tai_sinh_vat.py) → đầu rồng khối tạm, KHÔNG quay cận đầu fetch for "http://localhost:58210/tai-ve/sinh-vat/dau-rong.glb" responded with 404: Not Found

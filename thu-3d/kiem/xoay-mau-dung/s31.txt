@@ -1,3 +1,4 @@
 s31: xoay vòng — qn quay 409° trong 2 s (t=1.8) — hướng muốn đổi liên tục (vòng phản hồi?)
-s31: xoay vòng — máy mốc 0 xoay 181° trong 1 s (t=2.1) mà mốc không ghi máy chạy
 s31: xoay vòng — nv quay 363° trong 2 s (t=2.8) — hướng muốn đổi liên tục (vòng phản hồi?)
+s31: diễn xuất — qn (lam-phu-quai-nhan) XOAY VÒNG: quay 363° trong 2 s (t≈2.8) — LỖI NẶNG, không upload
+s31: diễn xuất — nv (ngo-vu) XOAY VÒNG: quay 363° trong 2 s (t≈2.8) — LỖI NẶNG, không upload

@@ -161,6 +161,7 @@ if (S.rai_dat !== false && (S.rai_dat || (nenRai(S.boicanh, k.gio) && !S.bc?.tuy
   raiDat(k, { ...(typeof S.rai_dat === 'object' ? S.rai_dat : {}), tam }, vt); } catch (e) { console.warn('KIEM ' + S.ma + ': rải đất lỗi ' + e.message); } }
 // nhân vật
 const NV = {}; const defs = S.nv || {};
+for (const [id, d] of Object.entries(defs)) { const o = d.theo_nv?.nv; if (o && defs[o]) { defs[o].xoay_nghe = false; d.xoay_nghe = false; } } // CHỐT CHỐNG XOAY VÒNG — ĐỪNG XOÁ: người cõng/ chở và người bám (theo_nv) không tự xoay thân về phía nhau, không thì đuổi nhau 6 vòng/s. Đặt ở đây vì chốt trong dienxuat.js đã bị đè mất 2 lần (Mac)
 // động tác clip (dongtac.js, tệp tải bằng opengame_tai.mjs — không có thì engine dùng động tác tự viết): nạp clip mặc định đứng/ đi + mọi "clip" ghi trong shot
 if (S.dong_tac !== false) { const ids = new Set([...((G.thoai || S.thoai || []).length ? ['acknowledging', 'head_nod_yes', 'shrugging', 'dismissing_gesture', 'pointing_forward', 'thankful', 'angry_gesture', 'yelling'] : []), 'breathing_idle', 'neutral_idle', 'standing_idle', 'sad_idle', ...(S.dau ? ['magic_1h_forward', 'magic_2h_blast'] : [])]); for (const d of Object.values(S.nv || {})) for (const h of d.hd || []) { if (h.hd === 'di') ['standard_walk', 'standard_run', 'fast_run', 'jogging', 'walk_backward', 'injured_walk', 'sad_walk', 'sneak_walk'].forEach(x => ids.add(x)); if (h.clip) ids.add(typeof h.clip === 'string' ? h.clip : h.clip.id); if (h.cho) ids.add(h.cho); }
   window._dongTac = await napDongTac([...ids]); }

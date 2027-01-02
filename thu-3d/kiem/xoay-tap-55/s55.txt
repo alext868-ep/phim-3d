@@ -1,0 +1,1 @@
+s55: xoay vòng — hh quay 401° trong 2 s (t=0.5) — hướng muốn đổi liên tục (vòng phản hồi?)
