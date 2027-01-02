@@ -164,3 +164,4 @@ s57b: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
 s57b: đèn quá mạnh ở mặt → đã hạ đèn còn 29%
 s57b: đèn quá mạnh ở mặt → đã hạ đèn còn 37%
 s57b: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
+s05: máy mốc 0 bị vật chắn → tiến qua  (vl, t=0.0)
