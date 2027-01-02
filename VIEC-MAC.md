@@ -262,6 +262,11 @@ Mô tả: `truyen/tom-tat-chuong-101-110.md`. **Chương 103–104 có cảnh t�
 - [x] (Tập 54; Mac: ly-son.vrm có sẵn, quần chúng đổi màu áo bằng `mau`) **ly-son** dùng lại mẫu Tập 22 (vài năm sau, vẫn Ngưng Khí, áo tím Huyền Đạo Tông, **đeo túi phồng**) · quần chúng Trúc Cơ **năm màu áo** (5 phái, 1 mẫu đổi màu) · phim-3d lo: **B83 hang/ thạch phủ vách cốc**, **hạt gạo xanh** (hạt nhỏ + quầng lớn, lõi tơ), **sóng băng tròn lan mặt đất** (300 trượng/ nghìn trượng), **người ẩn thân mờ nửa**, nội thị phóng sát thấy **tơ lam thẫm**
 - [ ] (Tập 55) dùng mẫu đã có (lao-gia-dan-vo-phong, de-tu-vo-phong ×17, nu-de-tu-hop-hoan, dao-nhan-phieu-mieu-truc-co, lieu-mi-truc-co, lieu-phong-30t, ma-su-huynh) · phim-3d lo đạo cụ: **Thiên Lôi Phong Hoả Tán** (ô ba tấc hoạ tiết lửa vàng, bung ra gió xoáy + lửa tách khỏi ô), **phất trần** (sợi như tóc trắng, cán ngọc đen); bối cảnh **B84**; hiệu ứng **lửa đông trong băng vẫn sáng**, **cột sáng tròn trận pháp**
 
+## Chương 111–116 (lô mới — Tập 56 →; chương 117+ là VIP trả phí, chưa đọc)
+Mô tả: `truyen/tom-tat-chuong-111-116.md`.
+- [ ] nguyen-anh-tu-do-nam — (Tập 56) **nguyên anh Tư Đồ Nam**: người khổng lồ **cao ~3 trượng** ngồi xếp bằng lơ lửng; **tướng mạo bình thường** mà khí **âm trầm**; thân **nửa trong suốt** (vật liệu trong, lam trắng), **ngực gần trong suốt hẳn**, bên trong gợn linh khí; nhắm mắt, thân chợt sáng chợt tối (có thể dùng mẫu tu-do-nam phóng to + vật liệu trong suốt)
+- [ ] (Tập 56) phim-3d lo: bối cảnh **B85 mộng cảnh không gian** (xám mờ vô biên, tầng mây xám đen đè thấp, **vô số vật sáng thanh dài** trôi — điều khiển xếp hình/ tản/ tụ/ xếp thành **cửa**), **kiếm mới** (nhỏ nửa, chuôi gần mất 1:15, vệt máu, tơ băng chớp tắt), chuỗi hiệu ứng tế kiếm (hàn dịch bọc → huyết vụ → phù máu → đổi màu đỏ sẫm/ tím → khói trắng)
+
 ## Ghi chú từ phim-3d (01/01/2027)
 - [x] (Mac đã xuất lại, giấy phép mới: thương mại doanh nghiệp + cho sửa/phân phối lại + ai cũng dùng được) vuong-lam-15t.vrm hiện có meta `commercialUsage: personalNonProfit`, `modification: prohibited`, `avatarPermission: onlyAuthor` → KHÔNG đăng kiếm tiền được. Nhờ xuất lại (VRoid: Xuất VRM → Giấy phép: cho phép thương mại (doanh nghiệp), cho phép chỉnh sửa, ai cũng dùng được), và đặt như vậy cho mọi nhân vật sau.
 

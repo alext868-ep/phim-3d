@@ -347,3 +347,9 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 55: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-55.md, chương 109–110 "Liễu Mi") · bối cảnh mới B84; đạo cụ phất trần + Thiên Lôi Phong Hoả Tán
 - 02/01/2027 (phim-my-thuat): tán cây lá rộng hết vỡ mảnh vụn (cụm lá liền, mượt) — ảnh trước/ sau `xuat/anh-thu/tan-cay-T33-s09.jpg`. **Mac render nháp lại: mọi tập có cảnh ngoài trời có cây lá rộng** (quan-dao, thuong-tung, hnp-khu, chinh-vien, vuon-thuoc…) — dung_tap tự nhận engine đổi; ưu tiên T33–T35 vì đã cần render lại (ngựa, trại, đêm).
 - 02/01/2027 (phim-my-thuat): vỏ kiếm (`vo-kiem`) dựng lại thành vỏ dẹt sơn mài có đai đồng (ảnh `xuat/anh-thu/N12-vo-kiem-T35-s10.jpg`). **Mac render nháp lại: Tập 35** (s09, s10, s13 vỏ kiếm bay; cả tập đã cần vì trại/ đêm/ cây) và mọi tập có nhân vật đeo/ cầm `vo-kiem`.
+- Tập 48: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-48.md, chương 96 – đầu 97 "Lô đỉnh")
+- Tập 46: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-46.md, chương 93 – đầu 94 "Ngô Vũ")
+- Tập 47: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-47.md, cuối chương 94 – 95 "Thi Âm Tông")
+- Tập 45: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-45.md, chương 92 "Kình")
+- Tập 44: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-44.md, chương 91 "Cực âm linh lực") · bắt đầu lô chương 91–100 (tóm tắt: truyen/tom-tat-chuong-91-100.md)
+- Tập 56: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-56.md, chương 111–112 "Tế kiếm") · bối cảnh mới B85 mộng cảnh; nhân vật mới nguyên anh TDN
