@@ -1,0 +1,11 @@
+## tap-55 — Tiên Nghịch — Tập 55: Liễu Mi
+Dài 8'04" · 89 shot · **139 cú cắt** · TB **3.5 s**/cú · trung vị 3.5 · p10 1.7 · p90 5.2 · dài nhất 7.0 s
+Phân bố: <1 s 2 · 1–2 22 · 2–3 34 · 3–5 52 · 5–8 29 · **>8 s 0** · đổi cỡ cảnh 83% số cắt · 11 cảnh (đổi bối cảnh/ giờ) · 15 shot có chuyển cảnh (mờ/ đen)
+Theo loại: thoai-cang 40 cú TB 2.3 s (chuẩn 1.5–3.5) · lang 14 cú TB 3.8 s (chuẩn 4–8) · hanh-dong 15 cú TB 3.3 s (chuẩn 1.5–4) · canh 16 cú TB 3.9 s (chuẩn 2.5–6) · danh 9 cú TB 3.3 s (chuẩn 0.3–2.5) · thoai 12 cú TB 4.2 s (chuẩn 2–5) · thoai-lang 33 cú TB 4.4 s (chuẩn 3–6.5)
+Đường cong (s/cú theo phút): 2.6 → 3.0 → 4.0 → 4.3 → 3.0 → 3.8 → 4.3 → 3.5 → -
+Lỗi nhịp: 5 — deu ×4 · thiet-lap ×1
+- [deu] s03 9.2 s: 3 cú liền cùng độ dài (2.49/2.63/2.35 s)
+- [deu] s15 85.4 s: 3 cú liền cùng độ dài (2/1.71/2.05 s)
+- [deu] s29 156.8 s: 3 cú liền cùng độ dài (2.35/1.79/1.86 s)
+- [deu] s49c 284.4 s: 3 cú liền cùng độ dài (2/2/2 s)
+- [thiet-lap] s83 470.0 s: cảnh mới (hang-da/dem, 14 s) không có cú toàn thiết lập trong 3 cú đầu

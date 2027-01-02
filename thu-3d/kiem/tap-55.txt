@@ -1,0 +1,192 @@
+s05: diễn xuất — p quay đầu khỏi máy cận (100°) → engine xoay mặt về máy 15°
+s06: máy mốc 0 bị vật chắn → tiến qua  (d4, t=1.2)
+s06: diễn xuất — d2 quay đầu khỏi máy cận (140°) → engine xoay mặt về máy 46°
+s06: diễn xuất — d5 quay đầu khỏi máy cận (121°) → engine xoay mặt về máy 33°
+s07: máy mốc 0 (can) trong khối → xoay về góc 115° t=0.0
+s07: diễn xuất — a1 quay đầu khỏi máy cận (159°) → engine xoay mặt về máy 44°
+s07: diễn xuất — b11 quay đầu khỏi máy cận (143°) → engine xoay mặt về máy 14°
+s07: tay b00 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.6 — dùng ấn/ tay tự nhiên, khuỷu gập
+s07: tay b00 trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.6 — dùng ấn/ tay tự nhiên, khuỷu gập
+s07: tay b10 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.6 — dùng ấn/ tay tự nhiên, khuỷu gập
+s07: tay b10 trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.6 — dùng ấn/ tay tự nhiên, khuỷu gập
+s07: tay b20 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.6 — dùng ấn/ tay tự nhiên, khuỷu gập
+s07: tay b20 trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.6 — dùng ấn/ tay tự nhiên, khuỷu gập
+s07: máy mốc 1 (can) trong khối → xoay về góc 85° t=2.8
+s07: tay b01 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.9 — dùng ấn/ tay tự nhiên, khuỷu gập
+s07: tay b01 trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.9 — dùng ấn/ tay tự nhiên, khuỷu gập
+s07: tay b11 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.9 — dùng ấn/ tay tự nhiên, khuỷu gập
+s07: tay b11 trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.9 — dùng ấn/ tay tự nhiên, khuỷu gập
+s07: tay b21 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.9 — dùng ấn/ tay tự nhiên, khuỷu gập
+s07: tay b21 trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.9 — dùng ấn/ tay tự nhiên, khuỷu gập
+s07: máy mốc 1 (can) trong khối → xoay về góc 145° t=4.5
+s07: diễn xuất — b00 quay đầu khỏi máy cận (115°) → engine xoay mặt về máy 30°
+s07: diễn xuất — b01 quay đầu khỏi máy cận (96°) → engine xoay mặt về máy 11°
+s09: v6 lọt vào đồ vật → đẩy ra 0.12m
+s09: diễn xuất — lg quay đầu khỏi máy cận (87°) → engine xoay mặt về máy 3°
+s09: diễn xuất — v7 quay đầu khỏi máy cận (85°) → engine xoay mặt về máy 0°
+s08: h0 lọt vào đồ vật → đẩy ra 0.25m; h6 lọt vào đồ vật → đẩy ra 0.11m; h10 lọt vào đồ vật → đẩy ra 0.11m
+s08: máy mốc 1 (can) trong khối → xoay về góc 65° t=2.4
+s08: diễn xuất — h0 quay đầu khỏi máy cận (111°) → engine xoay mặt về máy 26°
+s08: diễn xuất — h5 quay đầu khỏi máy cận (146°) → engine xoay mặt về máy 52°
+s08: tay hh phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=3.4 — dùng ấn/ tay tự nhiên, khuỷu gập
+s08: máy mốc 2 (trung) trong khối → xoay về góc 58° t=4.1
+s08: diễn xuất — h4 quay đầu khỏi máy cận (145°) → engine xoay mặt về máy 52°
+s08: máy mốc 3 (can) trong khối → xoay về góc 50° t=7.6
+s10: v6 lọt vào đồ vật → đẩy ra 0.12m
+s10: máy mốc 1 (can) người che khung → xoay về góc 50° t=2.9
+s11: máy quay nằm trong khối (-1.2,-6.5)…(2.1,-3.5) t=0.0
+s11: máy quay nằm trong khối (-1.2,-6.5)…(2.1,-3.5) t=0.5
+s11: máy quay nằm trong khối (-1.2,-6.5)…(2.1,-3.5) t=1.0
+s11: máy quay nằm trong khối (-1.2,-6.5)…(2.1,-3.5) t=1.5
+s11: máy quay nằm trong khối (-1.2,-6.5)…(2.1,-3.5) t=2.0
+s11: máy quay nằm trong khối (-1.2,-6.5)…(2.1,-3.5) t=2.5
+s11: máy mốc 1 (can) người che khung → xoay về góc -35° t=2.7
+s11: diễn xuất — hh (nu-de-tu-hop-hoan) trượt chân (2.10 m/s, t≈3.5) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s11: máy mốc 1 (can) người che khung → xoay về góc -75° t=3.9
+s13: khung trống (không thấy nhân vật nào) t=0.0
+s13: khung trống (không thấy nhân vật nào) t=0.5
+s13: khung trống (không thấy nhân vật nào) t=1.0
+s13: khung trống (không thấy nhân vật nào) t=1.5
+s13: khung trống (không thấy nhân vật nào) t=2.0
+s13: khung trống (không thấy nhân vật nào) t=2.5
+s13: khung trống (không thấy nhân vật nào) t=3.0
+s13: khung trống (không thấy nhân vật nào) t=3.5
+s16: máy mốc 0 cắt đầu → ngóc máy (lg, t=0.0)
+s16: tay lg phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.5 — dùng ấn/ tay tự nhiên, khuỷu gập
+s15: v6 lọt vào đồ vật → đẩy ra 0.12m
+s15: máy mốc 1 (can) người che khung → xoay về góc 50° t=2.1
+s15: tay lg phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=3.6 — dùng ấn/ tay tự nhiên, khuỷu gập
+s18: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.3 — dùng ấn/ tay tự nhiên, khuỷu gập
+s17: máy mốc 0 bị vật chắn → tiến qua  (v13, t=0.0)
+s17: diễn xuất — v12 quay đầu khỏi máy cận (128°) → engine xoay mặt về máy 38°
+s17: diễn xuất — v13 quay đầu khỏi máy cận (109°) → engine xoay mặt về máy 24°
+s17: diễn xuất — v0 quay đầu khỏi máy cận (102°) → engine xoay mặt về máy 17°
+s19: tay lg phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.3 — dùng ấn/ tay tự nhiên, khuỷu gập
+s19: tay lg trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.3 — dùng ấn/ tay tự nhiên, khuỷu gập
+s14: v6 lọt vào đồ vật → đẩy ra 0.12m
+s14: diễn xuất — v0 quay đầu khỏi máy cận (102°) → engine xoay mặt về máy 17°
+s14: diễn xuất — lg (lao-gia-dan-vo-phong) đứng đơ > 3 s lúc có thoại (t≈12.0) — thêm hành động/ bỏ "khong_dien"
+s20: tay lg phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.3 — dùng ấn/ tay tự nhiên, khuỷu gập
+s25: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=0.0
+s25: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=0.5
+s25: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=1.0
+s25: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=1.5
+s25: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=2.0
+s25: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=2.5
+s25: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=3.0
+s25: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=3.5
+s25: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=4.0
+s25: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=4.5
+s25: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=5.0
+s25: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=5.5
+s25: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=6.0
+s24: v6 lọt vào đồ vật → đẩy ra 0.12m
+s24: máy mốc 0 bị vật chắn → tiến qua  (v12, t=3.2)
+s28: tay lg phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s28: tay lg trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s29: tay lg phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s29: tay lg trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s29: diễn xuất — v13 quay đầu khỏi máy cận (96°) → engine xoay mặt về máy 11°
+s30: tay v1 che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s30: tay v9 che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s30: tay v13 che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s30: tay lg phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s30: tay lg trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s30: diễn xuất — lg (lao-gia-dan-vo-phong) đứng đơ > 3 s lúc có thoại (t≈6.8) — thêm hành động/ bỏ "khong_dien"
+s33: máy mốc 0 cắt đầu → ngóc máy (vl, t=0.0)
+s40: diễn xuất — hh quay đầu khỏi máy cận (151°) → engine xoay mặt về máy 24°
+s41: tay hh che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s37: máy mốc 0 bị vật chắn → tiến qua cắt đầu → ngóc máy (vl, t=0.0)
+s37: diễn xuất — hh quay đầu khỏi máy cận (150°) → engine xoay mặt về máy 21°
+s37: diễn xuất — hh (nu-de-tu-hop-hoan) đứng đơ > 3 s lúc có thoại (t≈10.8) — thêm hành động/ bỏ "khong_dien"
+s37: diễn xuất — vl (vuong-lam-27t-ao-den) đứng đơ > 3 s lúc có thoại (t≈11.3) — thêm hành động/ bỏ "khong_dien"
+s43: tay hh phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s45: máy mốc 0 (can) người che khung → xoay về góc 5° t=0.0
+s45: diễn xuất — vl quay đầu khỏi máy cận (87°) → engine xoay mặt về máy 2°
+s45: diễn xuất — vl (vuong-lam-27t-ao-den) đứng đơ > 3 s lúc có thoại (t≈11.3) — thêm hành động/ bỏ "khong_dien"
+s47: diễn xuất — ls quay đầu khỏi máy cận (161°) → engine xoay mặt về máy 52°
+s49c: tay vl che mặt t=0.5 → engine hạ tay (sửa shot cho gọn)
+s50: máy quay nằm trong khối (-6.0,5.4)…(-5.0,8.8) t=0.0
+s50: máy quay nằm trong khối (-6.0,5.4)…(-5.0,8.8) t=0.5
+s50: máy quay nằm trong khối (-6.0,5.4)…(-5.0,8.8) t=1.0
+s50: máy mốc 1 (goc-thap) người che khung → xoay về góc 50° t=1.1
+s52: diễn xuất — ls quay đầu khỏi máy cận (96°) → engine xoay mặt về máy 11°
+s52: tay ls che mặt t=1.1 → engine hạ tay (sửa shot cho gọn)
+s52: tay ls phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.9 — dùng ấn/ tay tự nhiên, khuỷu gập
+s51: diễn xuất — vl quay đầu khỏi máy cận (128°) → engine xoay mặt về máy 44°
+s53: máy mốc 0 cắt đầu → ngóc máy (hh, t=0.0)
+s53: máy quay nằm trong khối (-1.3,6.9)…(3.6,8.4) t=0.0
+s53: máy quay nằm trong khối (-1.3,6.9)…(3.6,8.4) t=0.5
+s53: máy quay nằm trong khối (-1.3,6.9)…(3.6,8.4) t=1.0
+s53: máy quay nằm trong khối (-1.3,6.9)…(3.6,8.4) t=1.5
+s53: máy quay nằm trong khối (-1.3,6.9)…(3.6,8.4) t=2.0
+s53: máy quay nằm trong khối (-1.3,6.9)…(3.6,8.4) t=2.5
+s53: máy quay nằm trong khối (-1.3,6.9)…(3.6,8.4) t=3.0
+s53: máy quay nằm trong khối (-1.3,6.9)…(3.6,8.4) t=3.5
+s53: máy quay nằm trong khối (-1.3,6.9)…(3.6,8.4) t=4.0
+s53: máy quay nằm trong khối (-1.3,6.9)…(3.6,8.4) t=4.5
+s53: máy quay nằm trong khối (-1.3,6.9)…(3.6,8.4) t=5.0
+s53: máy quay nằm trong khối (-1.3,6.9)…(3.6,8.4) t=5.5
+s56: diễn xuất — ls quay đầu khỏi máy cận (94°) → engine xoay mặt về máy 9°
+s58: diễn xuất — ls quay đầu khỏi máy cận (177°) → engine xoay mặt về máy 52°
+s57: tay ls che mặt t=2.7 → engine hạ tay (sửa shot cho gọn)
+s60: diễn xuất — h8 quay đầu khỏi máy cận (85°) → engine xoay mặt về máy 0°
+cầm nắm: đạo cụ "phat-tran" chưa có điểm cầm chuẩn (engine/camnam.js GRIP) → đặt theo pos/rot cũ
+s65: tay h0 che mặt t=1.1 → engine hạ tay (sửa shot cho gọn)
+s67: diễn xuất — vl quay đầu khỏi máy cận (149°) → engine xoay mặt về máy 26°
+s67: diễn xuất — h2 (de-tu-huyen-dao-nam) không nhìn người nói vl (t≈3.3, người nói ở sau lưng — xoay người "huong": "nv:vl")
+s67: diễn xuất — h3 (de-tu-huyen-dao-nu) không nhìn người nói vl (t≈3.3, người nói ở sau lưng — xoay người "huong": "nv:vl")
+s67: diễn xuất — h4 (de-tu-huyen-dao-nam) không nhìn người nói vl (t≈3.3, người nói ở sau lưng — xoay người "huong": "nv:vl")
+s67: diễn xuất — h5 (de-tu-huyen-dao-nu) không nhìn người nói vl (t≈3.3, người nói ở sau lưng — xoay người "huong": "nv:vl")
+s67: máy mốc 1 (can) người che khung → xoay về góc 70° t=4.0
+s69: diễn xuất — lm (lieu-mi-truc-co) không nhìn người nói h0 (t≈2.9, người nói ở sau lưng — xoay người "huong": "nv:h0")
+s68: tay h1 che mặt t=0.9 → engine hạ tay (sửa shot cho gọn)
+s68: diễn xuất — lm (lieu-mi-truc-co) không nhìn người nói h1 (t≈3.7, người nói ở sau lưng — xoay người "huong": "nv:h1")
+s68: diễn xuất — h1 quay đầu khỏi máy cận (92°) → engine xoay mặt về máy 7°
+s70: diễn xuất — h1 quay đầu khỏi máy cận (88°) → engine xoay mặt về máy 3°
+s70: diễn xuất — lm (lieu-mi-truc-co) không nhìn người nói h1 (t≈3.7, người nói ở sau lưng — xoay người "huong": "nv:h1")
+s70: tay h1 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=4.7 — dùng ấn/ tay tự nhiên, khuỷu gập
+s71: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=0.0
+s71: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=0.5
+s71: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=1.0
+s71: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=1.5
+s71: tay h1 phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.7 — dùng ấn/ tay tự nhiên, khuỷu gập
+s71: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=2.0
+s71: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=2.5
+s71: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=3.0
+s71: máy quay nằm trong khối (-2.3,4.7)…(0.4,7.0) t=3.5
+s74: máy mốc 0 cắt đầu → ngóc máy (vl, t=0.0)
+s76: khung trống (không thấy nhân vật nào) t=0.0
+s76: khung trống (không thấy nhân vật nào) t=0.5
+s76: khung trống (không thấy nhân vật nào) t=1.0
+s76: khung trống (không thấy nhân vật nào) t=1.5
+s76: khung trống (không thấy nhân vật nào) t=2.0
+s76: khung trống (không thấy nhân vật nào) t=2.5
+s76: khung trống (không thấy nhân vật nào) t=3.0
+s76: khung trống (không thấy nhân vật nào) t=3.5
+cầm nắm: đạo cụ "phat-tran" chưa có điểm cầm chuẩn (engine/camnam.js GRIP) → đặt theo pos/rot cũ
+s78: máy mốc 1 (dac-ta) người che khung → xoay về góc 0° t=2.4
+s78: máy mốc 3 (can) người che khung → xoay về góc 10° t=7.6
+s78: máy mốc 5 (trung) người che khung → xoay về góc -12° t=12.1
+cầm nắm: đạo cụ "phat-tran" chưa có điểm cầm chuẩn (engine/camnam.js GRIP) → đặt theo pos/rot cũ
+cầm nắm: đạo cụ "phat-tran" chưa có điểm cầm chuẩn (engine/camnam.js GRIP) → đặt theo pos/rot cũ
+s81: diễn xuất — vl quay đầu khỏi máy cận (137°) → engine xoay mặt về máy 19°
+s83: khung trống (không thấy nhân vật nào) t=0.0
+s83: khung trống (không thấy nhân vật nào) t=0.5
+s83: khung trống (không thấy nhân vật nào) t=1.0
+s83: khung trống (không thấy nhân vật nào) t=1.5
+s83: khung trống (không thấy nhân vật nào) t=2.0
+s83: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.1 — dùng ấn/ tay tự nhiên, khuỷu gập
+s83: khung trống (không thấy nhân vật nào) t=2.5
+s83: khung trống (không thấy nhân vật nào) t=3.0
+s83: khung trống (không thấy nhân vật nào) t=3.5
+s83: khung trống (không thấy nhân vật nào) t=4.0
+s83: khung trống (không thấy nhân vật nào) t=4.5
+s83: khung trống (không thấy nhân vật nào) t=5.0
+s83: khung trống (không thấy nhân vật nào) t=5.5
+s83: khung trống (không thấy nhân vật nào) t=6.0
+s83: khung trống (không thấy nhân vật nào) t=6.5
+cầm nắm: đạo cụ "phat-tran" chưa có điểm cầm chuẩn (engine/camnam.js GRIP) → đặt theo pos/rot cũ
+s82: diễn xuất — lm quay đầu khỏi máy cận (88°) → engine xoay mặt về máy 3°
+s84: máy mốc 0 bị vật chắn → tiến qua  (vl, t=0.0)
+s84: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.5 — dùng ấn/ tay tự nhiên, khuỷu gập
