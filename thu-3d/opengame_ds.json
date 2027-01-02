@@ -1,0 +1,16 @@
+{
+  "_ghi_chu": "Danh sách id cần tải từ OpenGame Game Character Database (chạy: node opengame_tai.mjs). Dữ liệu tải về CHỈ nằm ở thu-3d/tai-ve/opengame/ (đã chặn trong .gitignore) — giấy phép cấm phân phối lại: không commit, không Releases, không Telegram.",
+  "dong_tac": [
+    "breathing_idle", "standing_idle", "neutral_idle", "look_around_idle", "sad_idle", "bored_idle", "fight_idle", "ninja_idle", "magic_idle", "victory_idle", "defeat_idle", "happy_idle",
+    "standard_walk", "standard_run", "fast_run", "slow_run", "jogging", "sneak_walk", "walk_backward", "run_backward", "injured_walk", "sad_walk", "brutal_walk",
+    "formal_bow", "thankful", "waving", "pointing_forward", "angry_gesture", "yelling", "roar", "taunt", "shrugging", "head_nod_yes", "acknowledging", "dismissing_gesture", "laughing", "crying", "defeated", "clapping", "cheering", "excited",
+    "sword_inward_slash", "sword_outward_slash", "one_hand_sword_combo", "thrust_slash", "great_sword_slash", "great_sword_attack", "great_sword_spin_attack", "great_sword_jump_attack", "great_sword_power_up", "double_dagger_stab",
+    "jab_cross", "cross_punch", "combo_punch", "elbow_punch", "thrust_kick", "inside_crescent_kick", "hurricane_kick", "flying_kick", "flip_kick", "blocking", "backflip_to_uppercut",
+    "jump", "running_jump", "jump_attack", "jump_away", "backflip", "front_flip", "aerial_evade", "corkscrew_evade", "falling_idle", "hard_landing", "falling_to_roll", "dive_roll",
+    "fireball", "magic_spell_casting", "magic_heal", "summon_spell", "casting_spell", "magic_1h_upward", "magic_1h_forward", "magic_1h_sweep", "magic_2h_blast", "magic_2h_slam", "magic_2h_beam",
+    "hit_reaction", "body_blow_impact", "livershot_knockdown", "agony", "standing_death", "falling_back_death", "falling_forward_death", "knocked_out", "knocked_down", "falling_flat_impact", "getting_up", "mutant_dying"
+  ],
+  "nhan_vat": [
+    "sorel-spindle-of-quarry", "istra-oxbow-of-quarry", "istra-rime-of-quarry", "venn-pebble-of-tideland"
+  ]
+}

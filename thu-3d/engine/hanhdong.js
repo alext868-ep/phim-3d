@@ -1,6 +1,7 @@
 // HanhDong: mỗi hành động là hàm (nv, u = giây tính từ lúc bắt đầu, a = tham số, ctx) -> tư thế p (hệ nhân vật, đơn vị Seed-san)
 // Lớp phủ: nhìn (quay đầu), nói (nhép miệng theo tệp giọng), chớp mắt, thở, biểu cảm.
 import { THREE, V, V3, clamp, sm, seg, lin, lerp, eOut, deg, hash } from './core.js';
+import { coDongTac, tocTuNhien, tenClip } from './dongtac.js';
 
 const F = 0.076; // cổ chân khi đứng (đơn vị Seed-san)
 const W = (x, z, y = 0) => V(x, y, z);
@@ -85,7 +86,7 @@ export const HD = {
     const k = unitK(nv); const x = clamp(u / D);
     const g = x => x - Math.sin(2 * Math.PI * x) / (2 * Math.PI) * (a.em ?? 1);
     const s = Ld * g(x), v = Ld / D * (1 - (a.em ?? 1) * Math.cos(2 * Math.PI * x));
-    const p = coBan({ ...a, vi: [0, 0] }); p.pos = A.clone().addScaledVector(dir, s); const nguoc = a.lui ? -1 : 1; p.heading = Math.atan2(dir.x * nguoc, dir.z * nguoc); // lui: true = bước giật lùi, mặt vẫn hướng trước
+    const p = coBan({ ...a, vi: [0, 0] }); p._quang = s; p._toc = Ld / Math.max(D, 1e-3); p.pos = A.clone().addScaledVector(dir, s); const nguoc = a.lui ? -1 : 1; p.heading = Math.atan2(dir.x * nguoc, dir.z * nguoc); // lui: true = bước giật lùi, mặt vẫn hướng trước
     const vu = v / k; // tốc độ theo đơn vị Seed-san
     const T = a.chuky || 1.0, S = clamp(vu * T, 0.02, 1.2), ph = u / T + (a.pha || 0), amp = clamp(vu / 0.8);
     const Lf = footRel(ph, S), Rf = footRel(ph + 0.5, S); if (a.lui) { Lf.z *= -1; Rf.z *= -1; }
@@ -376,7 +377,7 @@ export function tuThe(nv, d, t, ctx) {
   const m = ctx.mieng?.(nv.id, t) || 0;
   if (!d.khong_dien) {
     const sd = hash(nv.ma.length, 13) * 6;
-    if (m > 0 || (ctx.mieng && LINE_ON(ctx, nv.id, t))) { // đang nói cả câu (kể cả khoảng lặng giữa câu)
+    if (m > 0 || (ctx.mieng && LINE_ON(ctx, nv.id, t))) { // đang nói cả câu (kể cả khoảng lặng giữa câu) p.dangNoi = 1;
       p.head[0] += 0.045 * Math.sin(t * 4.3 + sd) + 0.03 * Math.sin(t * 1.7); p.spine[1] = (p.spine[1] || 0) + 0.05 * Math.sin(t * 0.9 + sd); p.head[2] = (p.head[2] || 0) + 0.04 * Math.sin(t * 0.7 + sd);
       const cur = (d.hd || [])[0] || {}; const tay = cur.tay; const dung = ['dung', 'nhin-xa', undefined].includes(cur.hd) && (!tay || tay === 'buong');
       if (dung && p.handR && !p.handR.isWorld) { const g = sm(clamp((Math.sin(t * 1.1 + sd) - 0.2) / 0.5)); p.handR = p.handR.clone().lerp(V(-0.2, 1.02, 0.3), g * 0.85); p.elbowR = V(-0.7, -0.5, 0.1); if (g > 0.3) p.fingR = 'palm'; }
@@ -394,7 +395,25 @@ export function tuThe(nv, d, t, ctx) {
   if (ex.blink > 0) ex.blink = Math.min(ex.blink, Math.max(0, 0.84 - 0.55 * (ex.relaxed || 0) - 0.7 * (ex.happy || 0) - 0.2 * (ex.sad || 0)));
   p.expr = ex;
   if (d.gio_toc) { const g = giaTri(d.gio_toc, t); if (g) p.wind = V3(g); }
+  // động tác clip (dongtac.js): hành động hiện tại + hành động trước để trộn mềm (tính từ dòng thời gian → render chia đoạn không giật)
+  if (d.dong_tac !== false && ctx.dongTac !== false) { p.clip = chonClip({ ...d, ...cur }, t - (cur.t0 ?? 0), nv, p);
+    if (prev && !cur.cat) { const bl = cur.tron ?? 0.35, kk = (t - (cur.t0 ?? 0)) / bl; if (kk < 1) { const pv = { ...d, ...giaiHuong(prev, nv, ctx) }; p.clip0 = chonClip(pv, t - (prev.t0 ?? 0), nv, null); p.clipK = sm(kk); if (!p.clip0 && !p.clip) delete p.clip0; } } }
   return p;
+}
+// chọn clip cho hành động a tại u giây (p: tư thế engine để biết đang nói/ quãng đi). null = giữ động tác tự viết
+const IDLE = ['breathing_idle', 'neutral_idle', 'standing_idle'];
+export function chonClip(a, u, nv, p) {
+  const ex = a.clip; if (ex) { const o0 = typeof ex === 'string' ? { id: ex } : ex, o = { ...o0, id: tenClip(o0.id) }; if (!coDongTac(o.id)) return null; // "clip": "formal_bow" | {id, tu, toc, w, bo, tay, dich, lap, tu0}
+    return { id: o.id, t: (u - (o.tu0 ?? 0)) * (o.toc ?? 1) + (o.tu ?? 0), w: o.w ?? 1, bo: o.bo || 'than', tay: o.tay ?? true, giu_tay: o.giu_tay, dich: o.dich, lap: o.lap }; }
+  if (a.tu_dong_tac === false) return null;
+  const hH = (nv.restHips?.y || 0.9) * (nv.root?.scale.x || 1);
+  if (a.hd === 'di') { const v = p?._toc ?? (Math.hypot((a.den?.[0] ?? 0) - (a.tu?.[0] ?? 0), (a.den?.[1] ?? 0) - (a.tu?.[1] ?? 0)) / Math.max((a.t1 ?? 3) - (a.t0 ?? 0), 1e-3));
+    const id = a.lui ? 'walk_backward' : a.met ? 'injured_walk' : a.buon ? 'sad_walk' : a.rinh ? 'sneak_walk' : v > 4.2 ? 'fast_run' : v > 2.4 ? 'standard_run' : v > 1.7 ? 'jogging' : 'standard_walk';
+    if (!coDongTac(id)) return null; const s = p?._quang ?? u * v, buoc = a.buoc ?? (/run|jog/.test(id) ? 0.75 : 0.62); return { id, t: s / (tocTuNhien(id, hH) * buoc), w: 1, bo: 'than', tay: !(a.tay && a.tay !== 'buong'), buoc }; } // buoc: sải chân so với clip (áo dài mặc định 0,62; nhịp bước tự nhanh lên để chân không trượt)
+  if ((a.hd || 'dung') === 'dung' && !a.cui && !a.p && a.tu_huong == null) { const h = hash((nv.ma || '').length * 7 + (nv.id || '').length, 23);
+    const id = tenClip(a.cho || (a.buon ? 'sad_idle' : IDLE[Math.floor(h * IDLE.length)])); if (!coDongTac(id)) return null;
+    return { id, t: u + h * 7, w: a.cho_w ?? 1, bo: 'than', tay: (!a.tay || a.tay === 'buong') && !p?.dangNoi }; }
+  return null;
 }
 // giá trị theo mốc [[t, v], ...] (bậc thang)
 export function giaTri(list, t) { if (!list) return null; if (!Array.isArray(list[0])) return list; let v = null; for (const [tt, x] of list) if (tt <= t) v = x; return v; }

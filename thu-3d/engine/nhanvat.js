@@ -1,4 +1,5 @@
 import { ngonCam } from './camnam.js';
+import { apDongTac } from './dongtac.js';
 // NhanVat: nạp .vrm theo mã (thiếu thì dùng tạm Seed-san/Twist đổi màu), tư thế bằng IK, biểu cảm, nhép miệng, cầm đồ
 import { THREE, V, clamp, lerp, hash } from './core.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
@@ -209,6 +210,7 @@ export function datTuThe(nv, p) {
     if (wr) { const tw = wr[0] * 0.55; lo.rotateX(tw); hd.rotation.set(wr[0] - tw, wr[1] * k, wr[2] * k); } else hd.rotation.set(0, 0, 0);
     const gc = ngonCam(nv, sd); if (gc) ngonTheoCam(nv, sd, gc); else fingers(nv, sd, p[sd === 'left' ? 'fingL' : 'fingR'] || 'relax'); // đang cầm đồ: ngón ôm theo kiểu cầm
   }
+  if (p.clip || p.clip0) { nv._camTay = { L: !!ngonCam(nv, 'left'), R: !!ngonCam(nv, 'right') }; apDongTac(nv, p); } // động tác clip (dongtac.js) chồng lên, tay cầm đồ giữ nguyên
   const em = nv.vrm.expressionManager; if (em) for (const k of [...EXPR, ...BC_RIENG]) em.setValue(k, clamp((p.expr || {})[k] || 0));
   const wind = p.wind || V(0, 0, 0);
   const wdir = wind.clone().add(V(0, -0.35, 0)); const wpow = wdir.length(); wdir.normalize();

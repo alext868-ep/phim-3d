@@ -203,3 +203,27 @@ Sinh lại: `python shot/mau-chuan/_viet.py && python giong.py mau-chuan`; Mac: 
 - Hậu kỳ `"troi_giu"` (dienanh): pixel trời (độ sâu vô cực) được nén điểm sáng + trả lại độ bão hoà trước tone mapping → phơi sáng theo mặt không còn làm trời cháy xám trắng. Mặc định 0,6 ban ngày/ chiều; 0 cho đêm, hang, trong nhà. Shot chỉnh: `"dienanh": {"troi_giu": 0.3}` (nhạt hơn) … `1.2` (xanh đậm).
 - Shader trời (`troi`, boicanh.js): dải chân trời pha 32% màu giữa (bớt trắng), mây tích xuống tận chân trời.
 - `manSuong` (màn sương 140 m khi đứng trên cao): dải mờ hẹp lại — ngang tầm mắt ~28% (trước ~55%), trên chân trời ~1° trong hẳn.
+
+## ĐỘNG TÁC CLIP (phim-my-thuat 02/01/2027) — `engine/dongtac.js`, `engine/quaivat.js`
+Nguồn: kho OpenGame Game Character Database (168 clip xương Mixamo + mô hình rig Mixamo). **Giấy phép cấm phân phối lại**: tệp chỉ nằm ở `thu-3d/tai-ve/opengame/` (đã chặn .gitignore), không commit/ Releases/ Telegram; repo chỉ có code + danh sách id (`thu-3d/opengame_ds.json`). Máy render tự tải: `node opengame_tai.mjs` (97 clip, ~10 MB) và `node opengame_tai.mjs --nv` (mô hình quái, 4 × ~11 MB).
+- **Retarget** (dongtac.js): quaternion xương Mixamo → xương VRM humanoid chuẩn hoá (q' = quayCha_nghỉ · q · quayXương_nghỉ⁻¹, cách three-vrm); chồng lên tư thế engine cuối `datTuThe` với trọng số + mặt nạ:
+  đầu/ cổ lấy 35% (giữ hướng nhìn); **tay đang cầm đồ (camnam) hoặc đang với tới vật (tay isWorld) giữ tay engine**; hông lấy nhịp lên xuống theo chiều cao hông nhân vật, trôi ngang bỏ (gốc do engine dẫn) trừ `dich: true`; chân thu sải `buoc` (áo dài — sải rộng xé vạt áo).
+  Trộn clip ↔ clip/ động tác cũ tính thẳng từ dòng thời gian hành động (`tron`, mặc định 0,35 s) → render chia đoạn không giật. **Không có tệp clip → engine dùng động tác tự viết như cũ.**
+- **Tự thay (không cần sửa shot)**: `dung` (tay buông/ không đang nói: cả người; tay sau/ khoanh/ cầm…: thân + chân, tay giữ engine) → thở/ đứng thường/ đứng yên theo nhân vật (`"buon": true` → sad_idle; `"cho": "ngo-quanh"` chọn clip đứng khác; `"tu_dong_tac": false` tắt);
+  `di` → đi thường (tốc > 1,7 m/s chạy bộ, > 2,4 chạy, > 4,2 chạy nhanh; `lui` đi lùi, `met` đi bị thương, `buon` đi buồn, `rinh` rón rén), nhịp bước theo quãng đường thật (không trượt chân), `buoc` 0,62 (chạy 0,75); công thức `dau` → người ra chiêu dùng clip chưởng (kiếm khí: 1 tay, chưởng: 2 tay).
+  Tắt cả shot: `"dong_tac": false`; tắt một người: `"dong_tac": false` trong nv.
+- **Gọi tay**: trong mục hd bất kỳ `"clip": "cui-chao"` hoặc `{"id": "chuong", "tu": 0.5, "toc": 1, "w": 1, "bo": "than"|"toan"|"tren"|"duoi", "tay": true, "giu_tay": ["R"], "dich": false, "lap": false}` — `tu` giây bắt đầu trong clip, `bo: 'toan'` lấy cả đầu (cúi chào sâu), `tren` chỉ nửa trên (vd vừa đi vừa chỉ tay).
+- **Bảng tên** (`CLIP_TEN`, dùng tên Việt hoặc id kho) ↔ hành động engine nên dùng:
+  | nhóm | tên → clip | thay/ bổ cho hành động engine |
+  |---|---|---|
+  | đứng | tho, dung-yen, dung-thuong, ngo-quanh, buon, chan, vui, cho-chien, thu-the, phap-the, thang, thua | `dung` (tự động) |
+  | đi/ chạy | di, chay, chay-nhanh, chay-cham, chay-bo, rinh, lui, chay-lui, di-thuong, di-buon, di-hung | `di` (tự động) |
+  | cử chỉ | cui-chao (cúi nhẹ ~20° — chào tiên hiệp sâu vẫn dùng tay `om-quyen`), cam-on, vay-tay, chi-tay, gian, quat, gam, khieu-khich, nhun-vai, gat-dau, vang, xua-tay, cuoi-lon, khoc, that-vong, vo-tay, reo, hao-hung | `dung` + `clip` (thay `cuoi-lon`, tay `chi`, `vay`, nói có cử chỉ) |
+  | kiếm | chem-vao, chem-ra, kiem-lien-hoan, dam-kiem, dai-kiem, bo-kiem, xoay-chem, nhay-chem, van-khi-kiem, dam-dao-gam | đánh kiếm (trước: tay `vung-tay`) |
+  | quyền cước | dam, dam-thang, lien-quyen, cui-cho, da, da-vong, toan-phong-cuoc, phi-cuoc, lon-da, do-don, lon-dam | giao đấu tay không |
+  | nhảy/ né | nhay, nhay-da, nhay-danh, nhay-lui, lon-nguoc, lon-xuoi, ne-tren-khong, ne-xoay, roi-tu-do, tiep-dat, roi-lan, lan-tron | `nhay`, `roi`, `nhay-xuong` (dùng `dich` cho clip có di chuyển) |
+  | pháp thuật | cau-lua, niem-chu, tri-thuong, trieu-hoi, thi-phap, chieu-len, chuong, quet-chieu, song-chuong, dap-dat, phong-tia | kết ấn/ tung chiêu (tay `ket-an`, `vung-tay`), công thức `dau` (tự động) |
+  | trúng đòn/ ngã | trung-don, trung-bung, quy-nga, dau-don, chet-dung, nga-ngua, nga-sap, ngat, bi-danh-nga, nga-dap, dung-day, giay-chet | `bi-day`, `nga`, `nam-ngat` (ghép: `dung` + clip `dich: true`) |
+  Không có trong kho: ngồi, quỳ, tọa thiền, nằm, leo, cưỡi, ngự kiếm → giữ động tác engine (`ngoi`, `quy`, `toa-thien`, `nam`, `leo`, `cuoi-ngua`, `dung-kiem`).
+- **Quái/ yêu thú** (quaivat.js): `{"loai": "quai", "ma": id, "vi": [x,0,z], "huong": độ, "cao": m, "mau": [r,g,b] nhân màu, "mat": 0xff3010 mắt rực, "sung": true, "dong_tac": [[t, "gam"], [t2, "chuong", {"lap": false}]], "duong": [[t,x,z]…]}` — vật liệu đổi sang toon + viền mực, chạy thẳng clip kho (cùng xương Mixamo). Mẫu đã chọn cho phim-3d:
+  `sorel-spindle-of-quarry` quỷ sừng vảy đá (ma đầu/ yêu vương), `istra-oxbow-of-quarry` thú nhân bờm bện (yêu tộc lực sĩ), `istra-rime-of-quarry` quỷ đói da tái (âm hồn/ thi quỷ — Thi Âm Tông), `venn-pebble-of-tideland` tiểu yêu tai thỏ (linh thú nhỏ/ hề). Trong kho còn 38 mẫu cùng 4 dòng (spindle/ oxbow/ rime/ pebble, danh sách trong catalogue) để đổi màu tạo biến thể.

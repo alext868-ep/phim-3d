@@ -16,6 +16,8 @@
 // Chạy một shot từ tệp mô tả JSON: node render.mjs --shot shot/tap-01/s04.json
 import { THREE, V, V3, clamp, seg, lin, lerp, deg, hash, taoKhung, makePoints, HauKy } from './engine/core.js';
 import { NhanVat, datTuThe, daDungTam, ngoiVai } from './engine/nhanvat.js';
+import { napDongTac } from './engine/dongtac.js';
+import { taoQuai } from './engine/quaivat.js';
 import { tuThe, giaTri } from './engine/hanhdong.js';
 import { BOICANH, anhSang, ghe, banGhe, denDau, khoi, xeNgua, denLong, nguoiDon, bachHo, CHO_NGUOI, chum, coPhuon, dongCui, chauCay, denCot } from './engine/boicanh.js';
 import { phiKiem, vetSang, laBay, buiNang, domSang, camDo, doVat, duong, kiemQuang, truongHong, cuonGio, loeDau, bayMau, loeDiem, vetMau, songKhi, hut, suong, buiNo, tiaLua, haoQuang, vetChem } from './engine/hieuung.js';
@@ -118,6 +120,7 @@ for (const [i, h] of (S.hu || []).entries()) {
   else if (h.loai === 'vet-chem') vetChem(k, h);
   else if (h.loai === 'bach-ho') THU.push(taoHo(k, h).catch(e => { console.warn('KIEM ' + S.ma + ': không nạp được hổ có xương → dùng hổ khối', e.message); bachHo(k, h); }));
   else if (h.loai === 'thu') THU.push(taoThu(k, h).catch(e => console.warn('KIEM ' + S.ma + ': không nạp được thú ' + h.ten, e.message)));
+  else if (h.loai === 'quai') THU.push(taoQuai(k, h).catch(e => console.warn('KIEM ' + S.ma + ': không nạp được quái ' + h.ma, e.message))); // yêu thú/ quái (quaivat.js, mô hình tải bằng opengame_tai.mjs --nv)
   else if (h.loai === 'hut') hut(k, h);
   else if (h.loai === 'suong') suong(k, h);
   else if (h.loai === 'vet-mau') vetMau(k, h);
@@ -138,6 +141,9 @@ if (S.rai_dat !== false && (S.rai_dat || (nenRai(S.boicanh, k.gio) && !S.bc?.tuy
   raiDat(k, { ...(typeof S.rai_dat === 'object' ? S.rai_dat : {}), tam }, vt); } catch (e) { console.warn('KIEM ' + S.ma + ': rải đất lỗi ' + e.message); } }
 // nhân vật
 const NV = {}; const defs = S.nv || {};
+// động tác clip (dongtac.js, tệp tải bằng opengame_tai.mjs — không có thì engine dùng động tác tự viết): nạp clip mặc định đứng/ đi + mọi "clip" ghi trong shot
+if (S.dong_tac !== false) { const ids = new Set(['breathing_idle', 'neutral_idle', 'standing_idle', 'sad_idle', ...(S.dau ? ['magic_1h_forward', 'magic_2h_blast'] : [])]); for (const d of Object.values(S.nv || {})) for (const h of d.hd || []) { if (h.hd === 'di') ['standard_walk', 'standard_run', 'fast_run', 'jogging', 'walk_backward', 'injured_walk', 'sad_walk', 'sneak_walk'].forEach(x => ids.add(x)); if (h.clip) ids.add(typeof h.clip === 'string' ? h.clip : h.clip.id); if (h.cho) ids.add(h.cho); }
+  window._dongTac = await napDongTac([...ids]); }
 await Promise.all(Object.entries(defs).map(async ([id, d]) => {
   const nv = await NhanVat.nap(k.scene, d.ma || id, { tam: d.tam || (d.mau ? { cloth: d.mau } : undefined), batTam: d.batTam, nhuom: !!d.mau, scale: d.co }); NV[id] = nv; nv.id = id; // d.mau = nhuộm áo riêng (vd bảng màu áo môn phái)
   if (d.toi) nv.vrm.scene.traverse(m => { if (m.isMesh) { const ms = Array.isArray(m.material) ? m.material : [m.material]; ms.forEach(x => { x.color?.multiplyScalar(d.toi); x.shadeColorFactor?.multiplyScalar(d.toi); }); } });
@@ -150,7 +156,7 @@ if (S.phu_thoai !== false && Array.isArray(S.may)) S.may = phuThoai(S, LINES, DA
 // backlog B6: tối đa 1 người chống nạnh mỗi shot — người thứ 2 trở đi đổi sang chắp tay sau lưng/ một tay sau lưng/ khoanh trong tay áo/ buông (theo tên, ổn định giữa các shot)
 if (S.chong_nanh !== 'giu') { let dem = 0; for (const [id, d] of Object.entries(S.nv || {})) { const co = (d.hd || []).some(a => a.tay === 'chong-hong'); if (!co) continue; if (dem++ === 0) continue;
   const thay = ['sau', 'mot-tay-sau', 'khoanh', 'buong'][(id.length * 7 + (d.ma || '').length) % 4]; for (const a of d.hd) if (a.tay === 'chong-hong') a.tay = thay; } }
-const ctx = { nv: NV, camera: k.camera, seed: (S.ma || 'x').length }; k._ctx = ctx; ctx.defs = defs; ctx.khungTuDong = S.khung_tu_dong; ctx.ongTuDong = S.ong_tu_dong; ctx.mayTho = S.may_tho;
+const ctx = { nv: NV, camera: k.camera, seed: (S.ma || 'x').length, dongTac: S.dong_tac !== false }; k._ctx = ctx; ctx.defs = defs; ctx.khungTuDong = S.khung_tu_dong; ctx.ongTuDong = S.ong_tu_dong; ctx.mayTho = S.may_tho;
 // ---- quần chúng VRM: chọn ít chỗ trong khung hình (ít mà thật), nhuộm áo khác nhau, nhịp sống nhẹ ----
 {
   const chinh = Object.values(defs).map(d => { const a = (d.hd || [])[0] || {}; const v = a.vi || a.tu; if (a.ghe) return [a.ghe[0], a.ghe[2]]; return v ? [v[0], v.length > 2 && a.hd !== 'dung' ? v[2] : v[1]] : null; }).filter(Boolean);

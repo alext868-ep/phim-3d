@@ -16,7 +16,7 @@ export function moRongDau(S) {
     const huongA = Math.atan2(dx, dz) * 180 / Math.PI, huongB = Math.atan2(-dx, -dz) * 180 / Math.PI;
     const base = { hd: 'dung', vi: [ax, az], huong: huongA, trong_tam: 0 };
     A.hd = (A.hd || []).filter(h => (h.t0 ?? 0) < t1 - 0.05);
-    A.hd.push({ ...base, t0: t1, tay: 'ket-an' }, { ...base, t0: t2 - 0.05, tay: 'ket-an-1', tron: 0.15 }, { ...base, t0: t2 + 0.1, tay: 'vung-tay', tron: 0.1 }, { ...base, t0: t4, tay: 'mot-tay-sau', tron: 0.5 });
+    A.hd.push({ ...base, t0: t1, tay: 'ket-an' }, { ...base, t0: t2 - 0.05, tay: 'ket-an-1', tron: 0.15 }, { ...base, t0: t2 + 0.1, tay: 'vung-tay', tron: 0.1, clip: { id: q.chieu === 'chuong' ? 'magic_2h_blast' : 'magic_1h_forward', tu: q.clip_tu ?? 0.7, bo: 'than', lap: false } }, { ...base, t0: t4, tay: 'mot-tay-sau', tron: 0.5 });
     A.nhin = [[0, 'nv:' + q.b]];
     S.hu.push({ loai: 'phap-tran', nv: q.a, co: 1.3 * co, mau, tu: t1 + 0.1, den: t4 + 0.6, xoay: 0.9 });
     S.hu.push({ loai: 'hao-quang', nv: q.a, mau, tu: t1 + 0.2, den: t3 });
