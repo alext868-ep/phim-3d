@@ -492,6 +492,10 @@ export const BOICANH = {
     box(nc, 12.6, 0.3, 0.4, sonToi, [0, 3.45, 2.35]); maiCong(nc, 12, 4.4, 2.0, [0, 3.6, 0], { lift: 0.6, over: 0.9 });
     box(nc, 2.4, 0.7, 0.08, toon(0x1a1a2a), [0, 2.9, 2.58]);
     for (const x of [-3, 3]) box(nc, 2.0, 2.6, 0.06, son, [x, 1.3, 2.25], { outline: 0.01 });
+    if (k.gio === 'dem') { // đêm tiệc: cửa sổ giấy sáng đèn, đèn lồng treo mái hiên + dọc hành lang → nền không còn đen kịt
+      const giay = new THREE.MeshBasicMaterial({ color: 0xd99a4e }); for (const x of [-5, -1, 1, 5]) { box(nc, 1.25, 1.5, 0.04, giay, [x, 1.75, 2.22], { outline: false, cast: false }); for (let q = 0; q < 4; q++) box(nc, 0.05, 1.5, 0.05, sonToi, [x - 0.47 + q * 0.313, 1.75, 2.26], { outline: false }); for (let q = 0; q < 4; q++) box(nc, 1.25, 0.05, 0.05, sonToi, [x, 1.15 + q * 0.4, 2.26], { outline: false }); }
+      for (const x of [-4, 0, 4]) { denLong(k, s, [x, 3.15, -6.7], 1.0, 1.2); const pl = new THREE.PointLight(0xff9a50, 3.2, 9, 1.5); pl.position.set(x, 2.9, -6.0); s.add(pl); }
+      for (const sx of [-1, 1]) { for (const z of [-5, -1.3, 2.4]) denLong(k, s, [sx * 7.7, 2.45, z], 0.8, 1.0); const pl = new THREE.PointLight(0xff9050, 2.6, 9, 1.5); pl.position.set(sx * 7.3, 2.2, -2.5); s.add(pl); } }
     // hành lang cột đỏ hai bên (tây: lối vào từ trái)
     for (const sx of [-1, 1]) { const hl = new THREE.Group(); hl.position.set(sx * 9, 0, -1); s.add(hl);
       box(hl, 3, 0.2, 14, m.da, [0, 0.1, 0]); for (let i = 0; i < 8; i++) { box(hl, 0.24, 2.8, 0.24, son, [sx * -1.2, 1.5, -6.5 + i * 1.85]); box(hl, 0.24, 2.8, 0.24, son, [sx * 1.2, 1.5, -6.5 + i * 1.85]); }
