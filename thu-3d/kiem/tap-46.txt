@@ -545,3 +545,6 @@ s70: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
 s71: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
 s71: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
 s71: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s03: tay qn che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s06: tay qn che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s29: tay tk che mặt t=1.8 → engine hạ tay (sửa shot cho gọn)
