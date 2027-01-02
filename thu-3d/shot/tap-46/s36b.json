@@ -3,7 +3,7 @@
  "boicanh": "phe-tich",
  "gio": "dem",
  "bc": {
-  "han": 1.0
+  "han": 0.3
  },
  "hu": [
   {
@@ -109,7 +109,7 @@
   }
  ],
  "hk": {
-  "loc": "brightness(1.9) saturate(0.7) contrast(1.02)",
+  "loc": "brightness(1.45) saturate(0.75) contrast(1.02)",
   "fade_vao": 0.25,
   "fade_ra": 0.25
  },

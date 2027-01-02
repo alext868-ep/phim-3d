@@ -141,11 +141,12 @@ def mac(S):
     ban('s30', [[0, {'tho-doc': 0.6, 'sad': 0.4}]]); ke('s30', NV1(), HAI)
     ban('s31', {'sad': 0.35}); ke('s31', NV1(18, 0.66, 32), VLN); s['s31']['nv']['vl'] = VL(dung(VP, 92), tt(VP, 92, 3.0, head=[0, 0.32, 0], **BUONG), tt(VP, 92, 3.5, head=[0, -0.3, 0], **BUONG), tt(VP, 92, 4.0, head=[0, 0.1, 0], **BUONG), bieucam_co={'lanh-lung': 0.5})
     ban('s32', [[0, {'sad': 0.4}], [10, {'mim-cuoi-nhe': 0.5, 'sad': 0.2}]]); hu('s32', PKD); ke('s32', HAI, OTS, NV1(24, 0.6), DOI)
-    hoi('s33', {'nhiu-may': 0.5, 'lanh-lung': 0.3}, VLG)
+    VLC = M('vl', -62, 1.15, 31); VLT = M('vl', -34, 1.25, 34, -0.02, -0.38); VLR = M('vl', -12, 1.7, 38, -0.2)  # nghiêng mặt / góc thấp / lệch rộng — đổi góc cận Vương Lâm, không lặp một góc suốt tập
+    hoi('s33', {'nhiu-may': 0.5, 'lanh-lung': 0.3}, VLG, OTN)
     ban('s34', [[0, {'sad': 0.7}], [6, {'sad': 0.3, 'nhiu-may': 0.3}]]); ke('s34', NV1(20, 0.64), VLN, HAI, DOI)
     HAC = lambda vi, h: dict(ma='hac-y-nhan', hd=[tt(vi, h, handR=[-0.08, 1.14, 0.3], handL=[0.08, 1.14, 0.3], fingR='chi', fingL='chi')])
     s['s34b']['nv'] = dict(a=HAC([-1.5, 0.5], 75), b=dict(ma='thi-khoi-a-moc', hd=[tt([0.35, 0.1], -75, handR=[-0.2, 0.84, 0.05], handL=[0.2, 0.84, 0.05], head=[0.25, 0, 0])], bieucam_co=dict(blink=1))); s['s34b']['bc'] = dict(han=0.6); hu('s34b', dict(loai='hao-quang', nv='b', tu=0.6, mau='tim'), dict(loai='phun-khi', tu_vi=[-1.2, 1.15, 0.45], den_vi=[0.25, 1.3, 0.12], tu=0.4, den=2.3, mau=[0.6, 0.35, 1.0], day=0.03, xoan=2)); cat('s34b', (0, canh([-0.9, 1.5, 3.2], [-0.5, 1.15, 0.2], 42, [-0.7, 1.5, 3.0])))
-    hoi('s35', {'lanh-lung': 0.8}, M('vl', -24, 0.95))
+    hoi('s35', {'lanh-lung': 0.8}, VLC)
     ban('s36', [[0, {'sad': 0.6}], [8, {'sad': 0.3, 'nghien-rang': 0.4}], [15, {'nghien-rang': 0, 'sad': 0.9}]]); ke('s36', NV1(24, 0.62), HAI, VLG, THAP)
     s['s36b']['nv'] = dict(a=dict(ma='thi-mi', hd=[dict(hd='toa-thien', vi=[0.2, 0], huong=70)], mau=[0.72, 0.64, 0.86], bieucam=[[0, dict(blink=1)], [1.25, {'blink': 0, 'dau-don': 0.9}]]), tk=TK(dung([-0.95, -0.2], 82), tt([-0.55, -0.1], 82, 1.0, handR=[-0.1, 0.92, 0.55], fingR='palm', spine=[0.24, 0, 0]))); hu('s36b', loe([-0.05, 0.85, 0], 1.15, 'tim', 0.4)); cat('s36b', (0, canh([1.5, 1.1, 2.3], [-0.2, 0.9, -0.05], 44)))
     nv('s37', vl=VL(dung(VP, 92), nhin=[[0, [3.2, 1.9, -3.4]]]), qn=QN(dung(Q, 150), nhin=[[0, [3.2, 1.9, -3.4]]]), nv=NVV(nhin=[[0, [3.2, 1.9, -3.4]]], bieucam_co={'sad': 0.4, 'surprised': 0.4}), tn=TN()); man('s37'); hu('s37'); cat('s37', (0, canh([2.3, 1.9, -0.8], [3.2, 1.9, -3.4], 50)), (1.9, TOANC)); RUNG('s37', 1.9, 0.5)
@@ -154,9 +155,9 @@ def mac(S):
     ban('s39', {'sad': 0.8}); s['s39']['nv']['nv']['nhin'] = [[0, 'nv:vl'], [0.6, [3.2, 1.9, -3.4]], [5.5, 'nv:vl']]; man('s39'); ke('s39', NV1(22, 0.62), canh([2.55, 1.95, -1.3], [3.35, 1.95, -3.4], 42), HAI)
     hoi('s40', [[0, {'cuoi-khay': 0.5, 'lanh-lung': 0.3}]], VLG, OTN)
     ban('s41', [[0, {'tho-doc': 0.6, 'sad': 0.5}], [7, {'tho-doc': 0, 'sad': 0.3, 'nhiu-may': 0.4}]]); hu('s41', PKD); ke('s41', NV1(24, 0.64), HAI, VLN, THAP, OTS)
-    hoi('s42', {'nhiu-may': 0.4, 'lanh-lung': 0.3}, M('vl', -30, 1.0))
+    hoi('s42', {'nhiu-may': 0.4, 'lanh-lung': 0.3}, VLT)
     ban('s43', {'sad': 0.4}); ke('s43', HAI, NV1(20, 0.6), DOI, VLG, QNG); s['s43']['nv']['tn'] = TN()
-    hoi('s44', {'nhiu-may': 0.3, 'nhin-xeo': 0.3}, VLG)
+    hoi('s44', {'nhiu-may': 0.3, 'nhin-xeo': 0.3}, OTN)
     ban('s45', [[0, {'sad': 0.8}]]); ke('s45', NV1(22, 0.6), HAI, VLN, THAP)
     ban('s46', {'mim-cuoi-nhe': 0.3, 'sad': 0.6}, qn=dict(nhin=[[0, 'nv:vl'], [1.5, [0.2, 0.3, 1.2]]], bieucam_co={'sad': 0.7})); ke('s46', HAI, QNG)
     ban('s47', {'sad': 0.3, 'nhiu-may': 0.2}); hu('s47', PKD); ke('s47', OTS, NV1(24, 0.62), VLG, HAI)
@@ -167,8 +168,8 @@ def mac(S):
     ban('s51', {'sad': 0.9}); ke('s51', NV1(18, 0.56, 28))
     # ---------- F: lời cầu ----------
     LAY = [NGOI()] + [NGOI(0.5 + i * 0.9, spine=[0.42 if i % 2 == 0 else 0.05, 0, 0], handR=[-0.05, 1.0, 0.22], handL=[0.05, 1.0, 0.22], fingR='om', fingL='om') for i in range(8)]
-    ban('s52', {'sad': 0.8}); s['s52']['nv']['nv'] = NVV(*LAY, nhin=NH, bieucam_co={'sad': 0.8}); ke('s52', HAI, VLG)
-    hoi('s53', {'nhiu-may': 0.4, 'lanh-lung': 0.2}, VLG)
+    ban('s52', {'sad': 0.8}); s['s52']['nv']['nv'] = NVV(*LAY, nhin=NH, bieucam_co={'sad': 0.8}); ke('s52', HAI, VLC)
+    hoi('s53', {'nhiu-may': 0.4, 'lanh-lung': 0.2}, VLR)
     ban('s54', {'mim-cuoi-nhe': 0.3, 'sad': 0.3}); ke('s54', NV1(22, 0.62), DOI)
     hoi('s55', {'nhin-xeo': 0.4, 'cuoi-khay': 0.3}, M('vl', -24, 0.95))
     ban('s56', [[0, {'sad': 0.8}], [11, {'sad': 0.4, 'nghien-rang': 0.4}]]); ke('s56', HAI, NV1(24, 0.6), VLN, THAP)
@@ -176,7 +177,7 @@ def mac(S):
     THE = [NGOI()] + [NGOI(0.3, handR=[-0.2, 1.3, 0.22], fingR='chi', handL=[0.12, 1.0, 0.22]), NGOI(5.6, handR=[-0.1, 1.05, 0.26], handL=[0.1, 1.03, 0.26], fingR='om', fingL='om', spine=[0.25, 0, 0]), NGOI(8.6, handL=[0.1, 0.86, 0.2], handR=[-0.26, 0.98, 0.12], fingR='palm')]
     ban('s58', [[0, {'nghien-rang': 0.6, 'angry': 0.2}], [5.5, {'nghien-rang': 0, 'angry': 0, 'sad': 0.9}]]); s['s58']['nv']['nv'] = NVV(*THE, nhin=NH, bieucam=[[0, {'nghien-rang': 0.5, 'angry': 0.3}], [5.5, {'nghien-rang': 0, 'angry': 0, 'sad': 0.9}]]); ke('s58', NV1(20, 0.62, 32), HAI, QNG, VLG)
     ban('s59', {'mim-cuoi-nhe': 0.3, 'sad': 0.2}); hu('s59', PKD); ke('s59', OTS, NV1(24, 0.62), VLN, DOI, HAI)
-    hoi('s60', {'ha-mieng-rong': 0, 'nhiu-may': 0.5, 'nhin-xeo': 0.3}, VLG)
+    hoi('s60', {'ha-mieng-rong': 0, 'nhiu-may': 0.5, 'nhin-xeo': 0.3}, VLT)
     ban('s61', [[0, {'nhiu-may': 0.4}], [6, {'nhiu-may': 0, 'sad': 0.6, 'mim-cuoi-nhe': 0.3}]]); ke('s61', VLN, HAI, NV1(22, 0.6), THAP)
     def nut(ma, **k): s[ma]['bc'] = dict(tn=1, nut=k.get('nut', -3), rung=k.get('rung', [[0, 99, 0.8]]))
     nut('s62', nut=0.4, rung=[[0.4, 4, 1.4]]); ban('s62', {'surprised': 0.6}); s['s62']['nv']['tn'] = TN(); s['s62']['nv']['vl']['nhin'] = [[0.4, [-4, 4, -4]]]; s['s62']['nv']['qn']['nhin'] = [[0.4, [4, 4, -4]]]; man('s62'); hu('s62', *[bu2([x, 4.4, z], 0.5 + i * 0.5, 0.6) for i, (x, z) in enumerate([(-3, -4), (2, -5), (4, -2)])]); cat('s62', (0, TOANC), (2.2, canh([-1.5, 1.2, 1.5], [-3.5, 3.6, -5.5], 50))); RUNG('s62', 0.4, 1.2)
@@ -210,3 +211,4 @@ def mac(S):
     for ma in ('s08', 's14', 's68', 's72', 's29', 's27'): s[ma]['hk']['loc'] = 'brightness(2.0) saturate(0.5) contrast(0.98)'  # Thi Khôi áo đen trên trời đêm
     s['s01']['hk']['loc'] = 'brightness(1.7) saturate(0.6)'; s['s05']['hk']['loc'] = s['s03']['hk']['loc'] = 'brightness(1.2) saturate(0.85)'
     s['s38b'].setdefault('hk', {})['loc'] = 'brightness(1.9) saturate(0.7) contrast(1.02)'
+    s['s36b']['bc'] = dict(s['s36b'].get('bc') or {}, han=0.3); s['s36b']['hk'] = dict(s['s36b']['hk'], loc='brightness(1.45) saturate(0.75) contrast(1.02)')  # băng trắng + lọc sáng → đất loá
