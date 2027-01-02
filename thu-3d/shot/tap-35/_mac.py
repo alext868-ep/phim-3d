@@ -82,7 +82,7 @@ def mac(S):
     NV = doc(A2, 0.95); NPv = P3(NV, 1.45); LONG = P3(doc(MID, -0.15), 1.5)
     def NP(**k): return dict(dict(loai='ngoc-phu-9', vi=NPv, tu=-3, ngang=HAB, cach=0.34), **k)
     hd('s34', 'vl', tt(A2, HAB, 0.3, handR=[-0.22, 1.0, 0.32], fingR='palm')); dat('s34', NP(tu=1.3)); may('s34', (0, P3(doc(A2, 2.2, 2.0), 1.05), P3(doc(A2, 0.45), 1.35), 42), (4, P3(doc(A2, 2.0, 1.6), 1.05), P3(doc(A2, 0.5), 1.38), 40))
-    s['s35']['hk'] = HANG; s['s35']['hu'] = [DO, dict(loai='ngoc-phu-9', vi=[0.42, 0.95, 0.85], tu=0.6)]; s['s35']['nv']['vl']['hd'][0].update(huong=30, mo_mat=True, p=dict(handR=[-0.1, 0.66, 0.34], handL=[0.1, 0.62, 0.32], fingR='chi', fingL='chi')); may('s35', (0, [2.3, 1.15, 2.2], [0.15, 0.78, 0.45], 38))
+    s['s35']['hk'] = HANG; s['s35']['hu'] = [DO, dict(loai='ngoc-phu-9', vi=[0.5, 1.0, -0.3], tu=0.6)]; s['s35']['nv']['vl']['hd'][0].update(huong=30, mo_mat=True, p=dict(handR=[-0.1, 0.66, 0.34], handL=[0.1, 0.62, 0.32], fingR='chi', fingL='chi')); may('s35', (0, [2.3, 1.15, 2.2], [0.15, 0.78, 0.45], 38))
     hd('s36', 'vl', tt(A2, HAB, 0.9, **QUYET)); dat('s36', NP(tu=0.7), dict(loai='phun-khi', nv='vl', den_vi=NPv, tu=0.2, den=1.1, mau=[0.6, 0.9, 1.0], day=0.04)); may('s36', (0, P3(doc(A2, 1.9, 1.5), 1.35), P3(doc(A2, 0.45), 1.38), 38))
     hd('s37', 'bt', dung(B, HBA)); KD = P3(doc(B, -0.9, 0.2), 1.6); dat('s37', PK([[0, *KD]], mui=MA, mau=[[0, 'den']]), dict(loai='phun-khi', nv='bt', den_vi=[KD[0] - Q * 0.3, KD[1], KD[2] - Q * 0.3], tu=1.2, den=3.2, mau=[1, 0.78, 0.25], mau2=[1, 0.95, 0.6], day=0.035, xoan=5)); may('s37', (0, P3(doc(B, -1.1, 1.8), 1.5), P3(doc(B, -0.5, 0.05), 1.48), 36))
     hd('s38', 'vl', tt(A2, HAB, **QUYET)); R = lambda a, r=0.9, c=doc(MID, 0.9): [c[0] + Q * r * math.cos(a), 1.9 + r * 0.55 * math.sin(a), c[1] + Q * r * math.cos(a)]
@@ -95,7 +95,7 @@ def mac(S):
     dat('s41', LG(), KL()); may('s41', (0, P3(doc(L0, 0.5, 2.0), 1.5), LONG, 46), (4, P3(doc(L0, 0.1, 1.8), 1.5), LONG, 46))
     hd('s42', 'bt', dung(B, HBA)); dat('s42'); can('s42', 'bt', 20, 1.0, 28)
     hd('s43', 'bt', tt(B, HBA, handR=[-0.24, 1.12, 0.48], fingR='palm'), dict(hd='di', tu=B, den=B2, t0=1.0, t1=2.2)); s['s43']['nv']['bt']['cam'] = [['vo-kiem', 'rightHand', dict(pos=[0, 0, 0.1], scale=1.1)]]; s['s43']['nv']['bt'].pop('cam'); dat('s43', LG(), KL(), dict(loai='vat-bay', ten='vo-kiem', duong=[[0.3, *P3(doc(B, -1.2, 0.1), 1.55)], [0.8, *P3(doc(B, -0.5, 0.15), 1.15)], [1.0, *P3(doc(B, -0.5, 0.15), 1.12)], [2.2, *P3(doc(B2, -0.45, 0.15), 1.12)]], co=1.1, xoay=0, cung=0)); may('s43', (0, P3(doc(B, -2.0, 1.1), 1.35), P3(doc(B, 0.1), 1.35), 40))
-    hd('s44', 'vl', tt(A2, HAB, **QUYET)); dat('s44'); can('s44', 'vl', -22, 1.1)
+    hd('s44', 'vl', tt(A2, HAB, handR=[-0.14, 0.9, 0.26], handL=[0.14, 0.88, 0.25], fingR='chi', fingL='chi')); dat('s44'); can('s44', 'vl', -22, 1.1)
     hd('s45', 'vl', tt(A2, HAB, **CHI)); hd('s45', 'bt', dung(B2, HBA)); dat('s45', LG(ban=[0.6, 'bt'], cham_t=[1.9, 9, 9]), KL()); s['s45']['hu'][-2]['cham_t'] = [2.6, 2.9, 3.2]; ngang('s45', doc(MID, 0.1), 3.2, 1.0, 1.4, 56, -0.9, 3.6, 3.0, 0.6)
     hd('s46', 'bt', dict(hd='di', tu=B2, den=B3, t0=0, t1=3.6, huong=HBA), tt(B2, HBA, 0.2, handR=[-0.26, 1.15, 0.45], handL=[0.26, 1.1, 0.42], fingR='palm', fingL='palm')); hd('s46', 'bt', tt(B2, HBA, handR=[-0.26, 1.15, 0.45], handL=[0.26, 1.1, 0.42], fingR='palm', fingL='palm'), dict(hd='di', tu=B2, den=B3, t0=2.9, t1=4.0))
     NN = [P3(doc(B2, -1.0, 0.35 - 0.35 * i), 1.35 + 0.15 * (i % 2)) for i in range(3)]; dat('s46', *[dict(loai='vat-bay', ten='ngoc-phu', duong=[[0.2 + i * 0.9, *P3(doc(B2, -0.4, 0.1), 1.15)], [0.6 + i * 0.9, *NN[i]]], co=2.2, den=0.62 + i * 0.9) for i in range(3)], *[dict(loai='loe-diem', vi=NN[i], tu=0.5 + i * 0.9, mau='vang', co=0.55) for i in range(3)], *[dict(loai='loe-diem', vi=NN[i], tu=0.58 + i * 0.9, mau='trang', co=0.25) for i in range(3)], NP(vi=P3(doc(B2, -2.4, 0), 1.2), tu=9, hang=-3)); s['s46']['hu'].pop(); may('s46', (0, P3(doc(B2, -2.6, 1.3), 1.15), P3(doc(B2, -0.35, 0), 1.3), 42)); s['s46']['hk']['va'] = [[0.6, 0.15], [1.5, 0.15], [2.4, 0.15]]
@@ -103,7 +103,7 @@ def mac(S):
     dat('s47'); can('s47', 'bt', -20, 1.0, 28)
     TD = lambda *c: LG(ban=[-3, 'bt'], cham_t=list(c)); hd('s48', 'bt', dung(B3, HBA), tt(B3, HBA, 0.42, spine=[0.4, 0, 0], head=[0.2, 0, 0], handL=[0.2, 1.0, 0.2], handR=[-0.24, 1.0, 0.25])); dat('s48', LG(ban=[-0.2, 'bt'], cham_t=[0.4, 9, 9])); may('s48', (0, P3(doc(B3, -1.9, 1.1), 1.3), P3(doc(B3, 0), 1.3), 36))
     YEU = dict(spine=[0.28, 0, 0], handL=[0.22, 0.95, 0.18], handR=[-0.24, 0.95, 0.2]); hd('s49', 'bt', tt(B3, HBA, **YEU)); dat('s49', TD(-2, 0.25, 9), dict(loai='anh-sang', vi=P3(doc(B3, -0.35), 1.25), mau=0xffc850, manh=2.5, xa=2)); may('s49', (0, P3(doc(B3, -1.6, 0.55), 1.3), P3(doc(B3, 0), 1.38), 34))
-    hd('s50', 'bt', tt(B3, HBA, **YEU)); VD = P3(doc(B3, -0.35, 0.2), 0.05); dat('s50', TD(-3, -2, 0.5), dict(loai='vat-bay', ten='vo-kiem', duong=[[0.5, *P3(doc(B3, -0.25, 0.15), 1.1)], [1.2, *VD], [9, *VD]], co=1.2, xoay=0, cung=0.15)); may('s50', (0, P3(doc(B3, -2.8, 1.5), 0.95), P3(doc(B3, 0), 1.0), 46), (3.6, P3(doc(B3, -2.5, 1.3), 0.9), P3(doc(B3, 0), 0.95), 46)); s['s50']['hk'].update(rung=[[0.5, 0.4]], loe=[[0.5, 0.2]])
+    hd('s50', 'bt', tt(B3, HBA, **YEU)); VD = P3(doc(B3, -0.35, 0.2), 0.05); dat('s50', TD(-3, -2, 0.5), dict(loai='vat-bay', ten='vo-kiem', duong=[[0.5, *P3(doc(B3, -0.25, 0.15), 1.1)], [1.2, *VD], [9, *VD]], co=1.2, xoay=0, cung=0.15)); may('s50', (0, P3(doc(B3, -2.8, 1.5), 0.95), P3(doc(B3, 0), 1.0), 46), (3.6, P3(doc(B3, -2.5, 1.3), 0.9), P3(doc(B3, 0), 0.78), 48)); s['s50']['hk'].update(rung=[[0.5, 0.4]], loe=[[0.5, 0.2]])
     # F
     hd('s51', 'vl', tt(A2, HAB, **CHI)); dat('s51', LG(ban=[-3, 'x'], ve=0.6)); s['s51']['hu'][-1]['ban'] = [-3, 'moc']; s['s51']['nv']['moc'] = dict(ma='tieu-su', hd=[dung(B3, HBA)], an=[[0, True]]); s['s51']['hu'][-1]['cham_t'] = [-2.9, -2.8, 99]; may('s51', (0, P3(doc(A2, 2.3, 1.9), 1.2), P3(doc(A2, 0.55), 1.45), 42))
     del s['s51']['nv']['moc']; s['s51']['hu'][-1].pop('ban'); s['s51']['hu'][-1].pop('cham_t'); s['s51']['hu'][-1]['ve3'] = 0.6
@@ -117,5 +117,8 @@ def mac(S):
     for ma in ('s57', 's58'):
         hd(ma, 'vl', tt(A2, HAB, **CAMVO)); s[ma]['nv']['vl']['cam'] = s['s55']['nv']['vl']['cam']
     VOT = dict(loai='vat', ten='vo-kiem', vi=VO_T, rot=[0, math.radians(135), 0], co=1.0); KT = PK([[0, *P3(doc(A2, 0.5, -0.3), 1.2)]], mui=P3(doc(A2, 0.5, 3), 1.2), mau=[[0, 'luc']], co=0.8, sang=0.5)
-    dat('s57', VOT, KT, dict(loai='loe-diem', vi=P3(doc(A2, 0.12), 1.2), tu=0.2, mau='do', co=0.08)); may('s57', (0, P3(doc(A2, 1.75, 0.5), 1.45), P3(doc(A2, 0.1), 1.25), 38))
+    dat('s57', VOT, KT, dict(loai='loe-diem', vi=P3(doc(A2, 0.12), 1.2), tu=0.2, mau='do', co=0.08)); may('s57', (0, P3(doc(A2, 1.9, 0.5), 1.45), P3(doc(A2, 0.1), 1.14), 40))
     dat('s58', VOT, dict(loai='hat-linh', tam=VO_T, r=0.35, cao=0.25, n=16, mau='tim'), dict(loai='loe-diem', vi=[VO_T[0], 1.06, VO_T[2]], tu=3.2, mau='do', co=0.16)); may('s58', (0, P3(doc(A2, 1.1, 0.12), 1.5), VO_T, 42), (8, P3(doc(A2, 0.95, 0.1), 1.45), VO_T, 38))
+    for x in S:
+        v = (x.get('nv') or {}).get('bt')
+        if v and v.get('cam') and x['ma'] in ('s45', 's46', 's47', 's48', 's49'): v['cam'] = [['vo-kiem', 'hips', dict(pos=[0.19, 0.02, -0.02], rot=[1.15, 0, 0], scale=0.95)]]

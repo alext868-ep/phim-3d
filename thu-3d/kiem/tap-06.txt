@@ -434,3 +434,6 @@ s30: đèn quá mạnh ở mặt → đã hạ đèn còn 29%
 s31: đèn quá mạnh ở mặt → đã hạ đèn còn 30%
 s32: đèn quá mạnh ở mặt → đã hạ đèn còn 55%
 s33: đèn quá mạnh ở mặt → đã hạ đèn còn 55%
+s44: vl lọt vào đồ vật → đẩy ra 0.47m
+s45: đèn quá mạnh ở mặt → đã hạ đèn còn 47%
+s45: đèn quá mạnh ở mặt → đã hạ đèn còn 46%

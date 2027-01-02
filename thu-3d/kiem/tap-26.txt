@@ -57,3 +57,8 @@ s39: đèn quá mạnh ở mặt → đã hạ đèn còn 35%
 s01: cb chìm 0.30m → bù
 s05: qc1 chìm 0.30m → bù; qc3 chìm 0.30m → bù
 s06: qc6 chìm 0.30m → bù
+s10: máy mốc 0 bị vật chắn → tiến qua  (cb, t=1.6)
+s13: tay tc che mặt t=1.4 → engine hạ tay (sửa shot cho gọn)
+s15: tay tc che mặt t=1.7 → engine hạ tay (sửa shot cho gọn)
+s16: tay tc che mặt t=2.5 → engine hạ tay (sửa shot cho gọn)
+s16: tay tyh che mặt t=2.9 → engine hạ tay (sửa shot cho gọn)
