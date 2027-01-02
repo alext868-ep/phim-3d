@@ -1,6 +1,6 @@
 # Tập 27 — "Chén trà" (Chương 52–61, bản rút gọn)
 
-~4'40" · 56 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` (+ mục "Chương 51–70" trong `VIEC-MAC.md`) · bối cảnh `kich-ban/boi-canh-c11-50.md` (B53, B34, B44, B43) · tóm tắt `truyen/tom-tat-chuong-51-70.md` (mục "Chương 52–61").
+~4'50" · 58 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` (+ mục "Chương 51–70" trong `VIEC-MAC.md`) · bối cảnh `kich-ban/boi-canh-c11-50.md` (B53, B34, B44, B43) · tóm tắt `truyen/tom-tat-chuong-51-70.md` (mục "Chương 52–61").
 Mã: VL = vuong-lam-20t-ao-do (vác Cự Phú) · TON = ton-dai-tru · TDN (giọng + quầng đỏ) · CHAU (Thiên Nghịch châu) · TUI = túi trữ vật xám của Tôn.
 Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
@@ -175,6 +175,10 @@ Trong vườn: **Tôn trái, VL phải** (VL đến từ cổng bên phải). B�
 #### S27-39 · 4.6s · CẬN TON · MÁY: YÊN — ĐIỂM NHẤN
 - TON (đờ đẫn, mà lời như tự đáy lòng): "Để có được bí mật của ngươi… ta chẳng màng được nhiều. Ta **già rồi** — không tiến thêm nữa, thì đời này **Trúc Cơ vô vọng**."
 
+#### S27-39a · 4.6s · CẬN TON · MÁY: YÊN
+- Diễn: mắt TON vẫn đờ đẫn, giọng đều đều, ngón tay khẽ co.
+- TON: "Thật ra ta cũng **không chắc thành**. Ta **đánh cược một lần** — nên mới pha sẵn chén trà này chờ ngươi."
+
 #### S27-40 · 4.0s · CẬN VL · MÁY: YÊN
 - Ánh sáng: hoàng hôn đỏ hắt nửa mặt VL.
 - VL (lạnh): "Lúc nãy ông nói — **chưởng môn gọi ông**. Có thật không?"
@@ -231,6 +235,10 @@ Trong vườn: **Tôn trái, VL phải** (VL đến từ cổng bên phải). B�
 #### S27-53 · 3.0s · CẬN VL · MÁY: YÊN
 - NGHĨ VL: "Giờ thì ta hiểu rồi — tu vi của ta… là **Ngưng Khí tầng mười bốn**."
 
+#### S27-53a · 3.6s · TRUNG VL ngắm châu · MÁY: YÊN
+- Diễn: VL xoay hạt châu trong tay, ánh lục nhạt hắt lên mặt; mày khẽ nhíu.
+- DẪN: "Lạ ở chỗ — cậu chưa từng có khẩu quyết nào, vậy mà vẫn tu tới bậc này. Điều ấy, phần lớn là nhờ Tư Đồ Nam."
+
 ## ĐOẠN G — MỘNG
 
 #### S27-54 · 2.6s · CẬN tay · MÁY: YÊN
@@ -248,9 +256,10 @@ Trong vườn: **Tôn trái, VL phải** (VL đến từ cổng bên phải). B�
 - ÂT: nhạc trầm → đen. Chữ: "Tập sau: **Kiếp tới**".
 
 ---
-**Tổng ≈ 208 s hình + khoảng thở giọng → ~4'40"** (56 shot). Máy chuyển động: S27-12 (đẩy), S27-15 (ngẩng lộ bàn tay) → **54/56 shot máy yên**.
+**Tổng ≈ 216 s hình + khoảng thở giọng → ~4'50"** (58 shot). Máy chuyển động: S27-12 (đẩy), S27-15 (ngẩng lộ bàn tay) → **56/58 shot máy yên**.
 **Khối đặc sắc:** S27-06…12 (chén trà trên bàn đá, "Uống! Đừng ép vi sư động thủ!"), S27-14…20 (**bấm quyết trong tay áo — bàn tay dẫn lực khổng lồ chụp từ trời — vỗ ngực, đổ trà**), S27-24/25 (**chỉ bạc bò lên não, mắt đờ đẫn**), S27-26…41 (tra hỏi — lộ hết âm mưu sưu hồn, hoá linh thảo, Tạo Hoá Đan), S27-42…44 (một chưởng — thất khiếu), S27-48 (ném xác xuống khe), S27-51/52 (**châu mất chữ, hiện hình lá — cần mộc**), S27-55/56 (TDN: giới tu chân tàn khốc; Trúc Cơ cần sương).
 **Nhân vật cần:** VL 20t, TON, TDN (quầng đỏ). **Bối cảnh:** B53 (chiều + đêm), B34 (**thêm bàn đá tròn + hai ghế đá**), đường Chính Viện, B44 (chạng vạng), B43 sáng. **Đạo cụ:** **chén trà sứ trắng** (mới), TUI xám của Tôn, CHAU (**biến thể: không chữ, hình lá mờ lục**). **Hiệu ứng mới:** bàn tay dẫn lực khổng lồ chụp từ trời + giữ người, **chỉ bạc bò dưới da**, thất khiếu rỉ máu (mảnh), lưới thần thức cảnh báo quanh phòng, vòng ngũ hành minh hoạ.
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Viết theo tóm tắt chương 52–61 (bản rút gọn hiện hành trên Khởi Điểm): đủ theo thứ tự — VL do dự rồi yên tâm nhờ lời TDN; chén trà, lời Tôn "rời Hằng Nhạc, hết chỗ sống"; VL quét thần thức, từ chối; Tôn ép; dẫn lực thuật hoá bàn tay tóm Tôn; vỗ ngực đổ trà; Tôn doạ (giết thầy, Hằng Nhạc không tha, chưởng môn gọi); chỉ bạc lên não; VL nói "người động ác ý trước"; đủ các câu hỏi–đáp (tác dụng cỏ, lý do, hồ lô, sưu hồn, hoá linh thảo, chưa nói với ai, nguồn cỏ đổi bằng điển tịch trộm, định dùng lên Tam sư điệt moi Tạo Hoá Đan, "không sợ bị phát hiện", Trúc Cơ vô vọng, chưởng môn gọi là giả); một chưởng, thất khiếu; lần đầu giết người; ném xác khe núi, giữ túi trữ vật; dấu cảnh báo thần thức; châu mất chữ ba ngày trước, hình lá, thuỷ viên mãn cần mộc, TDN từng giục; hiểu tầng 14; cất châu vào túi rồi vào mộng; lời TDN về giới tu chân tàn khốc; Trúc Cơ: u tĩnh bế quan, không dùng linh tuyền/ tuyết thuỷ, cần nhiều sương.
+- Đối chiếu bản dịch Việt (02/01/2027, Vn 51 nửa sau + Vn 52 đầu): thêm S27-39a (Tôn thú nhận không chắc thành, đánh cược một lần), S27-53a (chưa có khẩu quyết mà vẫn tới tầng 14 — nhờ Tư Đồ Nam); sửa thoại: không. Bản Việt ở đây là bản CŨ (trước đó VL đã thắng Chu Bằng; chưởng môn chất vấn VL, trưởng lão Thượng Quan, cứu Vương Hạo khỏi lò đan của Lữ Vân Kiệt…) — các đoạn chỉ có ở bản cũ KHÔNG chèn vì trái mạch bản hiện hành. Giữ khác biệt nhỏ về cách diễn chén trà: bản Việt để VL từ chối vì "mệt", Tôn mời ở phòng mình, VL bắt Tôn tự uống (Tôn ngậm linh lực giữ trà, VL vỗ ngực làm tan); Tôn tầng năm; kịch bản giữ bàn tay dẫn lực + đổ trà theo bản hiện hành. Lời TDN đầu mộng ở bản Việt có thêm câu trách "sao không giết mấy tên đó, con rết ngâm rượu" (thuộc bản cũ) — không thêm.

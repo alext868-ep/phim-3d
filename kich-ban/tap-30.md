@@ -1,7 +1,7 @@
 # Tập 30 — "Ba ngả đường" (Chương 64–70 bản rút gọn, phần 1)
 
-~4'10" · 50 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` (+ mục "Chương 51–70" trong `VIEC-MAC.md`) · bối cảnh `kich-ban/boi-canh-c11-50.md` (B52 thêm 2, B54) + `kich-ban/boi-canh-c1-10.md` (B07 đầu làng) · tóm tắt `truyen/tom-tat-chuong-51-70.md` (mục "Chương 64–70", từ đầu tới lúc VL đứng đầu làng).
-Mã: VL = vuong-lam-20t-ao-do · PNT · LVC · LPN · TCTL ×10 · CM · DH · MA · VT = vuong-trac-21t · CHU · TU · VH = vuong-hao-mat-tu-vi · nội môn ~40 · TLAI = tam-hop-vien nhà VL (B55, mới).
+~4'20" · 53 shot · 16:9. Quy ước `kich-ban/QUY-UOC.md` · nhân vật `kich-ban/nhan-vat-c11-50.md` (+ mục "Chương 51–70" trong `VIEC-MAC.md`) · bối cảnh `kich-ban/boi-canh-c11-50.md` (B52 thêm 2, B54) + `kich-ban/boi-canh-c1-10.md` (B07 đầu làng) · tóm tắt `truyen/tom-tat-chuong-51-70.md` (mục "Chương 64–70", từ đầu tới lúc VL đứng đầu làng).
+Mã: VL = vuong-lam-20t-ao-do · PNT · LVC · LPN · TCTL ×10 · CM · DH · MA · VT = vuong-trac-21t · CHU · TU · VH = vuong-hao-mat-tu-vi · nội môn ~40 · TLAI = tam-hop-vien nhà VL (B55, mới) · TDN (giọng + quầng đỏ — mới trong tập này).
 Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 
 ## Mạch (chương 64–70 rút gọn, phần đầu — giữ đủ, đúng thứ tự; phần về nhà sang Tập 31)
@@ -10,7 +10,7 @@ Ký hiệu engine: `CHẬM` · `VA` · `CHÚ THÍCH`.
 - **Ai đi ai ở (45–150s):** PNT: Huyền Đạo Tông **đại chiêu môn đồ** — ai muốn thì ở lại; mười Trúc Cơ: **hai** bay theo, **tám** đứng nhìn nhau; LVC biến sắc, muốn nói không nói được, lắc đầu bay lên; LPN nén giận: "**người có chí riêng** — không theo, không ép"; các lão bậc Hoàng Long — chỉ **Hoàng Long, Đạo Hư, lão mặt đỏ Mã** bay lên; mấy chục nội môn chỉ **mươi người** bay; **Vương Trác** do dự rất lâu, **không dám nhìn mắt Đạo Hư**, nhấc chân rồi hạ — không theo; **Chu sư tỷ** do dự, không theo; **Từ sư muội** thấy Vương Trác không đi, lặng im, bước chân nhấc lại hạ.
 - **Vương Hạo (150–190s):** VH cười khổ: "Anh Thiết Trụ, em chẳng đi đâu nữa — về nhà với cha em; nhà anh cứ yên tâm, có em trông"; VL "ồ" khẽ, nắm tay VH: "**tu vi của ngươi đâu?**" — "Anh đừng hỏi… một lời khó nói hết!"; VL thôi; VL nghĩ: quá nhiều bí mật, vào Huyền Đạo Tông nguy hiểm khó lường → quyết định.
 - **Chia ly (190–225s):** hai sư tổ chờ thêm, thấy đệ tử cúi đầu — "Thôi — **đi!**"; LPN bay trước, mươi người theo, mặt đắng chát — như **chó nhà có tang**, hoá mấy đạo trường hồng; DẪN: đệ tử Hằng Nhạc chia **ba ngả** — theo Lưu Văn Cử, ở lại, rời phái xuống núi; VT ở lại làm đệ tử Huyền Đạo Tông; VH lặng lẽ xuống núi, **vẻ chiều tà u ám**; VL không biết chuyện gì, nhưng rõ liên quan tới công pháp kia — VH không nói thì tôn trọng, có lẽ làm phàm nhân hợp với VH hơn; VL thân phận thấp, xuống núi không ai cản — PNT chỉ **liếc một cái**.
-- **Bay về (225–250s):** xuống núi, VL thử **dẫn lực thuật lưu chuyển quanh thân** — **bay lên, hoá trường hồng**; trên không nỗi nhớ cha mẹ dâng; thấy quê: làng vẫn như xưa, chỉ nhà mình thành **tam hợp viện**, **chữ Phúc lớn**; mờ sáng, chó sủa gà gáy, khói bếp; VL đứng đầu làng — **năm năm** thoáng qua; **gần quê lòng càng e sợ** — hít sâu, chậm rãi bước tới. "Tập sau: Về nhà".
+- **Bay về (225–250s):** xuống núi, VL thử **dẫn lực thuật lưu chuyển quanh thân** — **bay lên, hoá trường hồng**; trên không nỗi nhớ cha mẹ dâng; TDN hỏi "thật định về nhà?" — "thăm cha mẹ trước"; TDN đoán mộc viên mãn thì thời gian trong châu gấp trăm; thấy quê: làng vẫn như xưa, chỉ nhà mình thành **tam hợp viện**, **chữ Phúc lớn**; mờ sáng, chó sủa gà gáy, khói bếp; VL đứng đầu làng — **năm năm** thoáng qua; **gần quê lòng càng e sợ** — hít sâu, chậm rãi bước tới. "Tập sau: Về nhà".
 
 ## Ánh sáng
 Thương Tùng phong sau trận: **trời xám**, bụi lắng, ánh tím rồng → rồng bị thu: tím tắt, xám lạnh → các trường hồng bay đi: vệt sáng trắng trên trời xám → VH xuống núi: **nắng chiều tà** vàng đục, bóng dài → VL bay đêm: trời đêm sao mờ, vệt trường hồng → làng **mờ sáng**: xanh lam nhạt, khói bếp trắng, đèn lồng đỏ cổng nhà.
@@ -180,6 +180,17 @@ Thạch đài như Tập 29: PNT **phải**, Hằng Nhạc **trái**. Người *
 - NGHĨ VL: "Cha… mẹ…"
 - Hình mờ 1.0s: Tập 2 — cha mẹ đứng ở cổng tiễn VL.
 
+#### S30-42a · 3.6s · CẬN ngực VL (châu) · MÁY: YÊN
+- TDN: "Vương Lâm — ngươi **thật định về nhà**?"
+
+#### S30-42b · 4.0s · TCN VL · MÁY: YÊN
+- Diễn: VL nghĩ một chút.
+- VL: "Về thăm cha mẹ trước. **Xử lý xong chuyện nhà** — ta tự có tính toán."
+
+#### S30-42c · 6.0s · CẬN ngực VL (châu) · MÁY: YÊN
+- TDN (phân tích): "Theo ta đoán — một khi **thuộc tính mộc** đạt viên mãn, thời gian trong châu sẽ tăng lên nhiều. Giờ mới **gấp mười** — khi ấy có khi **gấp trăm**. Tốc độ tu luyện của ngươi sẽ nhanh hơn không ít."
+- Hình minh hoạ 1.2s: ngọn đèn dầu trong mộng cảnh — vạch "×10" trượt lên "×100".
+
 #### S30-43 · 4.0s · TOÀN làng từ trên cao · MÁY: hạ dần 10%
 - Ánh sáng: mờ sáng xanh lam.
 - Diễn: phía dưới hiện ra **làng quê** — vẫn như xưa: ruộng bậc thang, mái ngói, rừng tre.
@@ -213,9 +224,10 @@ Thạch đài như Tập 29: PNT **phải**, Hằng Nhạc **trái**. Người *
 - ÂT: nhạc quê nhẹ (sáo trúc) → mờ đen. Chữ: "Tập sau: **Về nhà**".
 
 ---
-**Tổng ≈ 188 s hình + khoảng thở giọng → ~4'10"** (50 shot). Máy chuyển động: S30-09 (lia), S30-32 (lia), S30-40 (ngẩng), S30-43 (hạ) → **46/50 shot máy yên**.
-**Khối đặc sắc:** S30-03…06 (**rồng tím phản phệ — búng ngón tay "thu!" — kiếm tối ám**), S30-10…22 (**ai đi ai ở**: 2/10 Trúc Cơ, ba lão, mươi nội môn; **Vương Trác nhấc chân rồi hạ**, Chu sư tỷ, Từ sư muội), S30-23…29 (**Vương Hạo mất tu vi**), S30-32/33 (trường hồng rời đi — **ba ngả đường**), S30-35 (Vương Hạo xuống núi trong chiều tà), S30-39…41 (**VL lần đầu tự bay — hoá trường hồng**), S30-44…50 (**làng mờ sáng — tam hợp viện chữ Phúc — gần quê lòng e sợ**).
-**Nhân vật cần:** VL 20t, PNT, LVC, LPN, TCTL ×10, CM, DH, MA, VT, CHU, TU, **VH mất tu vi**, nội môn ~40. **Bối cảnh:** B52 (thêm 2 — sau trận), đường núi chiều tà, trời đêm, **làng từ trên cao**, **B55 tam hợp viện (mới)**, B07 đầu làng mờ sáng. **Đạo cụ:** Tử Nhạc kiếm (**tối ám**). **Hiệu ứng mới:** rồng bị thu (ủ rũ co về kiếm), **VL tự bay — trường hồng**, gợn dẫn lực quanh thân, khung chia ba ô.
+**Tổng ≈ 200 s hình + khoảng thở giọng → ~4'20"** (53 shot). Máy chuyển động: S30-09 (lia), S30-32 (lia), S30-40 (ngẩng), S30-43 (hạ) → **49/53 shot máy yên**.
+**Khối đặc sắc:** S30-03…06 (**rồng tím phản phệ — búng ngón tay "thu!" — kiếm tối ám**), S30-10…22 (**ai đi ai ở**: 2/10 Trúc Cơ, ba lão, mươi nội môn; **Vương Trác nhấc chân rồi hạ**, Chu sư tỷ, Từ sư muội), S30-23…29 (**Vương Hạo mất tu vi**), S30-32/33 (trường hồng rời đi — **ba ngả đường**), S30-35 (Vương Hạo xuống núi trong chiều tà), S30-39…41 (**VL lần đầu tự bay — hoá trường hồng**), S30-42a…42c (TDN: thuộc tính mộc viên mãn → thời gian trong châu gấp trăm), S30-44…50 (**làng mờ sáng — tam hợp viện chữ Phúc — gần quê lòng e sợ**).
+**Nhân vật cần:** VL 20t, PNT, LVC, LPN, TCTL ×10, CM, DH, MA, VT, CHU, TU, **VH mất tu vi**, nội môn ~40, TDN (giọng). **Bối cảnh:** B52 (thêm 2 — sau trận), đường núi chiều tà, trời đêm, **làng từ trên cao**, **B55 tam hợp viện (mới)**, B07 đầu làng mờ sáng. **Đạo cụ:** Tử Nhạc kiếm (**tối ám**). **Hiệu ứng mới:** rồng bị thu (ủ rũ co về kiếm), **VL tự bay — trường hồng**, gợn dẫn lực quanh thân, khung chia ba ô.
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Viết theo tóm tắt chương 64–70 (bản rút gọn hiện hành trên Khởi Điểm), phần từ rồng phản phệ tới lúc VL bước vào làng: đủ theo thứ tự — rồng phản phệ, búng ngón tay "thu", kiếm tối ám; hai sư tổ thở dài, lệnh rời đi; PNT đại chiêu môn đồ; hai/ mười Trúc Cơ theo; LVC muốn nói không nói được; LPN "người có chí riêng"; chỉ Hoàng Long, Đạo Hư, Mã bay lên; mươi nội môn; Vương Trác không dám nhìn Đạo Hư, nhấc chân rồi hạ; Chu sư tỷ; Từ sư muội; lời Vương Hạo về nhà với cha, trông nhà VL; VL phát hiện mất tu vi, VH không kể; VL quyết định; hai sư tổ "đi!", như chó nhà có tang, trường hồng; ba ngả; Vương Trác ở lại; Vương Hạo xuống núi, vẻ chiều tà, VL tôn trọng; VL xuống núi không ai cản, PNT liếc; dẫn lực thuật — bay, trường hồng; nhớ cha mẹ; làng như xưa, tam hợp viện, chữ Phúc, mờ sáng chó sủa gà gáy khói bếp; năm năm, ánh mắt kỳ vọng; gần quê lòng e sợ; hít sâu bước tới. Phần về nhà (Tiểu Lục, cha mẹ, bữa cơm, chuyện lấy vợ) → trọn Tập 31.
+- Đối chiếu bản dịch Việt (02/01/2027, Vn 55 – 58 nửa đầu): thêm S30-42a…42c (trên đường bay TDN hỏi "thật định về nhà?", VL đáp thăm cha mẹ trước; TDN đoán thuộc tính mộc viên mãn thì thời gian trong châu từ gấp mười lên gấp trăm); sửa thoại: không. **Không chèn** mạch chỉ có ở bản CŨ (Vn 55 giữa – 58, khác hẳn bản hiện hành, cùng lối xử lý như ghi chú Tập 26–28): PNT gọi "Vương Lâm, ngươi ở lại!", LVC xin cho "đại đệ tử", VL ôm quyền bay theo Hằng Nhạc; đoàn nghỉ trên núi lẻ (LPN thề kết anh đoạt lại, trưởng lão Thượng Quan, Tống Dục); Hoàng Long "kiếm còn người còn"; Tư Đồ Nam xúi giết, gợi Khôi lỗi thuật; Hoàng Đại Sơn, Trương Đức Khôn, Lữ Tung (ước hẹn mười năm), VL khai tầng 14, thành đại sư huynh; vòng sáng thất thải, mây đen — người của Phác Nam Tử + Âu Dương trên rết chặn; về Tượng Xà sơn bế quan trăm năm; VL xin về thăm nhà, Lưu Văn Cử cho ngọc phù một kích Kết Đan; bay một ngày tới làng. Chờ chủ dự án quyết nếu đổi sang bản cũ. Giữ khác biệt nhỏ: bản Việt không có cảnh VL phát hiện Vương Hạo mất tu vi (S30-24…28), Vương Hạo xuống núi, "ba ngả", VL tự xuống núi (S30-33…38) — đều thuộc bản hiện hành; Vương Hạo nói "ở lại giúp đỡ cha".

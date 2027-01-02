@@ -55,7 +55,7 @@ Giữ Tập 24: Hằng Nhạc **trái**, Huyền Đạo Tông **phải**; trên 
 
 #### S25-08 · 3.0s · CẬN LS · MÁY: YÊN — hài
 - Diễn: LS thấy TH2 — **mặt co giật** vì nhịn cười, **ruột gan cười xanh cả**; thấy AD định chỉ người → **vội bước lên**.
-- LS: "Sư thúc — đệ tử **Lý Sơn** xin lên đài, **giao lưu giao lưu** với đối phương!" (nháy mắt lia lịa)
+- LS: "Sư phụ — đệ tử **Lý Sơn** xin lên đài, **giao lưu giao lưu** với đối phương!" (nháy mắt lia lịa)
 
 #### S25-09 · 3.6s · TCN AD · MÁY: YÊN
 - Diễn: AD **xoa trán đau đầu** nhìn LS — rồi ngẫm, gật.
@@ -294,3 +294,4 @@ Giữ Tập 24: Hằng Nhạc **trái**, Huyền Đạo Tông **phải**; trên 
 
 ## Rà soát trung thành nguyên tác (02/01/2027, phiên kịch bản)
 - Đã đối chiếu lại từng đoạn chữ gốc các chương của tập: đủ tình tiết, thoại, nội tâm, đúng thứ tự.
+- Đối chiếu bản dịch Việt (02/01/2027): khớp, không thêm (Vn 47 nửa sau); sửa thoại S25-08: Lý Sơn gọi Âu Dương "Sư thúc" → "**Sư phụ**" (theo bản Việt). Giữ khác biệt nhỏ: bản Việt để Tôn Hạo nói "cũng có thể chiến đấu" (kịch bản: "làm đối phương buồn nôn"), Âu Dương xin hoà vì "Tôn Hạo không dùng tiên pháp"; lời người trung niên bản Việt là "Hằng Nhạc chẳng là cái gì hết" (kịch bản: "chẳng qua cũng chỉ thế").
