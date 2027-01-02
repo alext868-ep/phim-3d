@@ -391,3 +391,22 @@ s53: người đang nói (tam) mất đầu khỏi khung t=9.0
 s53: khung trống (không thấy nhân vật nào) t=9.0 — đang có thoại
 s53: người đang nói (tam) mất đầu khỏi khung t=9.5
 s53: khung trống (không thấy nhân vật nào) t=9.5 — đang có thoại
+s07: máy mốc 0 bị vật chắn → tiến qua  (ct, t=0.0)
+s12b: ct chìm 0.20m → bù; vl chìm 0.20m → bù
+s13: vt lọt vào đồ vật → đẩy ra 0.21m
+s14: vt lọt vào đồ vật → đẩy ra 0.21m
+s16: tay vh che mặt t=0.7 → engine hạ tay (sửa shot cho gọn)
+s19: vt lọt vào đồ vật → đẩy ra 0.21m
+s18b: tay vh che mặt t=1.0 → engine hạ tay (sửa shot cho gọn)
+s18b: tay vl che mặt t=1.2 → engine hạ tay (sửa shot cho gọn)
+s49: khung trống (không thấy nhân vật nào) t=2.0
+s49: khung trống (không thấy nhân vật nào) t=2.5
+s49: khung trống (không thấy nhân vật nào) t=3.0
+s53: người đang nói (tam) mất đầu khỏi khung t=6.0
+s53: người đang nói (tam) mất đầu khỏi khung t=6.5
+s53: người đang nói (tam) mất đầu khỏi khung t=7.0
+s53: người đang nói (tam) mất đầu khỏi khung t=7.5
+s53: người đang nói (tam) mất đầu khỏi khung t=8.0
+s53: người đang nói (tam) mất đầu khỏi khung t=8.5
+s53: người đang nói (tam) mất đầu khỏi khung t=9.0
+s53: người đang nói (tam) mất đầu khỏi khung t=9.5
