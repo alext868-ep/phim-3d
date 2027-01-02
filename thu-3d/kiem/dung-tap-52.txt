@@ -1,0 +1,6 @@
+## tap-52 — Tiên Nghịch — Tập 52: Điệu kiếp
+Dài 9'51" · 92 shot · **171 cú cắt** · TB **3.5 s**/cú · trung vị 3.3 · p10 1.8 · p90 5.0 · dài nhất 12.0 s
+Phân bố: <1 s 0 · 1–2 22 · 2–3 46 · 3–5 72 · 5–8 29 · **>8 s 2** · đổi cỡ cảnh 84% số cắt · 13 cảnh (đổi bối cảnh/ giờ) · 14 shot có chuyển cảnh (mờ/ đen)
+Theo loại: thoai-cang 64 cú TB 2.6 s (chuẩn 1.5–3.5) · lang 26 cú TB 4.1 s (chuẩn 4–8) · thoai 18 cú TB 4.2 s (chuẩn 2–5) · canh 2 cú TB 4.3 s (chuẩn 2.5–6) · hanh-dong 6 cú TB 3.3 s (chuẩn 1.5–4) · thoai-lang 42 cú TB 4.4 s (chuẩn 3–6.5) · cang 11 cú TB 1.7 s (chuẩn 1–2.5) · danh 2 cú TB 6.1 s (chuẩn 0.3–2.5)
+Đường cong (s/cú theo phút): 2.7 → 4.6 → 3.2 → 5.0 → 3.3 → 3.5 → 3.8 → 2.5 → 3.8 → 4.3
+Lỗi nhịp: 0 — 

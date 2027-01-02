@@ -546,3 +546,195 @@ s84: diễn xuất — vl (vuong-lam-27t-ao-den) đứng đơ > 3 s lúc có tho
 s87: máy mốc 0 cắt đầu → ngóc máy (vl, t=3.1)
 s88: vl lọt sâu vào đồ vật (cần sửa shot)
 s89: vl lọt sâu vào đồ vật (cần sửa shot)
+s01: dựng — bỏ cú tự chèn thiet-lap toan-canh dh t=0 (bị vật chắn)
+s03: dựng — bỏ cú tự chèn thiet-lap toan-canh dh t=0 (bị vật chắn)
+s03: diễn xuất — km (khai-minh) đứng đơ > 3 s lúc có thoại (t≈11.0) — thêm hành động/ bỏ "khong_dien"
+s04: diễn xuất — dh (dang-hoa-nguyen) đứng đơ > 3 s lúc có thoại (t≈10.5) — thêm hành động/ bỏ "khong_dien"
+s06: tay km che mặt t=0.6 → engine hạ tay (sửa shot cho gọn)
+s05: cầm nắm: đạo cụ của km lẫn vào thân (cách trục người 0.05 m) t=0.5
+s05: tay km che mặt t=0.7 → engine hạ tay (sửa shot cho gọn)
+s07: diễn xuất — km quay đầu khỏi máy cận (169°) → engine xoay mặt về máy 10°
+s13: tay vd phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s14: diễn xuất — em (vuong-dao-muoi) trượt chân (2.12 m/s, t≈3.7) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s14: diễn xuất — em quay đầu khỏi máy cận (104°) → engine xoay mặt về máy 19°
+s15: diễn xuất — em quay đầu khỏi máy cận (148°) → engine xoay mặt về máy 39°
+s16: dựng — bỏ cú tự chèn tach can vd t=2.78 (bị vật chắn)
+s16: tay em phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.5 — dùng ấn/ tay tự nhiên, khuỷu gập
+s16: người đang nói (em) mất đầu khỏi khung t=7.5
+s16: khung trống (không thấy nhân vật nào) t=7.5 — đang có thoại
+s16: người đang nói (em) mất đầu khỏi khung t=8.0
+s16: khung trống (không thấy nhân vật nào) t=8.0 — đang có thoại
+s16: khung trống (không thấy nhân vật nào) t=8.5
+s17: diễn xuất — em quay đầu khỏi máy cận (150°) → engine xoay mặt về máy 41°
+s17: máy mốc 3 (can) vướng khối → xoay về góc 10° t=7.6
+s17: người đang nói (vd) mất đầu khỏi khung t=10.5
+s17: khung trống (không thấy nhân vật nào) t=10.5 — đang có thoại
+s17: người đang nói (vd) mất đầu khỏi khung t=11.0
+s17: khung trống (không thấy nhân vật nào) t=11.0 — đang có thoại
+s17: khung trống (không thấy nhân vật nào) t=11.5
+s19: diễn xuất — vd quay đầu khỏi máy cận (88°) → engine xoay mặt về máy 3°
+s18: máy quay nằm trong khối (0.5,6.9)…(1.3,8.5) t=0.0
+s18: máy quay nằm trong khối (0.5,6.9)…(1.3,8.5) t=0.5
+s25: diễn xuất — vd quay đầu khỏi máy cận (95°) → engine xoay mặt về máy 10°
+s25: tay vd phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.3 — dùng ấn/ tay tự nhiên, khuỷu gập
+s25: máy mốc 1 (can) người che khung → xoay về góc 50° t=4.3
+s27: máy mốc 0 bị vật chắn → tiến qua  (vh, t=0.0)
+s27: máy quay nằm trong khối (-1.3,6.9)…(-0.5,8.5) t=0.0
+s27: máy quay nằm trong khối (-1.3,6.9)…(-0.5,8.5) t=0.5
+s27: diễn xuất — vd quay đầu khỏi máy cận (138°) → engine xoay mặt về máy 52°
+s28: vh chìm 0.06m → bù
+s29: vh chìm 0.06m → bù
+s30: vh chìm 0.06m → bù
+s30: diễn xuất — em quay đầu khỏi máy cận (172°) → engine xoay mặt về máy 45°
+s30: diễn xuất — vd quay đầu khỏi máy cận (178°) → engine xoay mặt về máy 18°
+s30: diễn xuất — em (vuong-dao-muoi) đứng đơ > 3 s lúc có thoại (t≈12.3) — thêm hành động/ bỏ "khong_dien"
+s30b: vh chìm 0.06m → bù
+s30a: vh chìm 0.06m → bù
+s32: vh chìm 0.06m → bù
+s32: tay vt che mặt t=0.5 → engine hạ tay (sửa shot cho gọn)
+s31: vh chìm 0.06m → bù
+s31: diễn xuất — vd quay đầu khỏi máy cận (93°) → engine xoay mặt về máy 8°
+s33: vh chìm 0.06m → bù
+s33: tay km che mặt t=2.5 → engine hạ tay (sửa shot cho gọn)
+s33: diễn xuất — vd (vuong-dao) không nhìn người nói km (t≈2.8, người nói ở sau lưng — xoay người "huong": "nv:km")
+s33: diễn xuất — em (vuong-dao-muoi) không nhìn người nói km (t≈2.8, người nói ở sau lưng — xoay người "huong": "nv:km")
+s33: diễn xuất — vt (vuong-trac-24t) không nhìn người nói km (t≈2.8, người nói ở sau lưng — xoay người "huong": "nv:km")
+s33: diễn xuất — vh (vuong-hao-truong-thanh) không nhìn người nói km (t≈2.8, shot ghi nhin chỗ khác)
+s33: diễn xuất — dh (dang-hoa-nguyen) không nhìn người nói km (t≈2.8, người nói ở sau lưng — xoay người "huong": "nv:km")
+s34: vh chìm 0.06m → bù
+s35: vh chìm 0.06m → bù
+s36: vh chìm 0.06m → bù
+s37: vh chìm 0.06m → bù
+s38: vh chìm 0.06m → bù
+s38: diễn xuất — dh quay đầu khỏi máy cận (114°) → engine xoay mặt về máy 29°
+s38: diễn xuất — dh (dang-hoa-nguyen) trượt chân (2.49 m/s, t≈3.0) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s38: máy quay nằm trong khối (-1.3,6.9)…(-0.5,8.5) t=3.5
+s38: khung trống (không thấy nhân vật nào) t=3.5
+s39: máy mốc 0 (toan-canh) trong khối → xoay về góc 20° t=0.0
+s39: máy quay nằm trong khối (-1.2,-6.5)…(2.1,-3.5) t=3.5
+s39: máy mốc 0 (toan-canh) trong khối → xoay về góc 0° t=3.8
+s40: tay vl che mặt t=1.1 → engine hạ tay (sửa shot cho gọn)
+s41: diễn xuất — vl quay đầu khỏi máy cận (179°) → engine xoay mặt về máy 52°
+s42: vh chìm 0.06m → bù
+s42: khung trống (không thấy nhân vật nào) t=0.0
+s42: khung trống (không thấy nhân vật nào) t=0.5
+s42: khung trống (không thấy nhân vật nào) t=1.0
+s42: khung trống (không thấy nhân vật nào) t=1.5
+s42: diễn xuất — vt (vuong-trac-24t) đứng đơ > 3 s lúc có thoại (t≈5.5) — thêm hành động/ bỏ "khong_dien"
+s44: máy mốc 0 bị vật chắn → tiến qua  (dh, t=0.0)
+s44: máy quay nằm trong khối (0.5,6.9)…(1.3,8.5) t=0.0
+s44: tay dh trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.7 — dùng ấn/ tay tự nhiên, khuỷu gập
+s47: a lọt vào đồ vật → đẩy ra 0.60m; b lọt vào đồ vật → đẩy ra 0.81m
+s47: diễn xuất — b quay đầu khỏi máy cận (91°) → engine xoay mặt về máy 6°
+s48: dựng — bỏ cú tự chèn tach can dh t=2.91 (bị vật chắn)
+s48: tay dh phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.3 — dùng ấn/ tay tự nhiên, khuỷu gập
+s49: tay vh che mặt t=1.6 → engine hạ tay (sửa shot cho gọn)
+s49: tay vh phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.6 — dùng ấn/ tay tự nhiên, khuỷu gập
+s51: tay p0 che mặt t=1.5 → engine hạ tay (sửa shot cho gọn)
+s50: p0 lọt vào đồ vật → đẩy ra 0.41m; p1 lọt vào đồ vật → đẩy ra 0.80m
+s50: diễn xuất — dh (dang-hoa-nguyen) trượt chân (1.47 m/s, t≈1.8) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s50: tay dh phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=3.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s50: diễn xuất — dh quay đầu khỏi máy cận (152°) → engine xoay mặt về máy 28°
+s52: diễn xuất — vt quay đầu khỏi máy cận (94°) → engine xoay mặt về máy 9°
+s52: tay vh che mặt t=1.0 → engine hạ tay (sửa shot cho gọn)
+s52: diễn xuất — vh (vuong-hao-truong-thanh) không nhìn người nói vt (t≈3.9, người nói ở sau lưng — xoay người "huong": "nv:vt")
+s52: diễn xuất — km (khai-minh) không nhìn người nói vt (t≈3.9, người nói ở sau lưng — xoay người "huong": "nv:vt")
+s53: tay dh che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s53: tay dh phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.9 — dùng ấn/ tay tự nhiên, khuỷu gập
+s55: tay dh che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s55: tay dh phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.3 — dùng ấn/ tay tự nhiên, khuỷu gập
+s54: diễn xuất — vh quay đầu khỏi máy cận (92°) → engine xoay mặt về máy 8°
+s56: diễn xuất — vh (vuong-hao-truong-thanh) trượt chân (1.19 m/s, t≈3.8) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s58: diễn xuất — x5 quay đầu khỏi máy cận (151°) → engine xoay mặt về máy 52°
+s57: máy mốc 0 bị vật chắn → tiến qua  (dh, t=0.0)
+s57: tay dh phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s57: diễn xuất — x0 quay đầu khỏi máy cận (95°) → engine xoay mặt về máy 11°
+s57: diễn xuất — x9 (me-gia) đứng đơ > 3 s lúc có thoại (t≈6.3) — thêm hành động/ bỏ "khong_dien"
+s59: diễn xuất — vh quay đầu khỏi máy cận (85°) → engine xoay mặt về máy 0°
+s62: tay dh che mặt t=2.0 → engine hạ tay (sửa shot cho gọn)
+s62: diễn xuất — km (khai-minh) không nhìn người nói dh (t≈3.4, người nói ở sau lưng — xoay người "huong": "nv:dh")
+s62: diễn xuất — x2 (cha-gia) đứng đơ > 3 s lúc có thoại (t≈4.0) — thêm hành động/ bỏ "khong_dien"
+s62: tay dh phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=4.3 — dùng ấn/ tay tự nhiên, khuỷu gập
+s63: diễn xuất — vh (vuong-hao-truong-thanh) trượt chân (4.31 m/s, t≈0.9) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s63: diễn xuất — vt quay đầu khỏi máy cận (88°) → engine xoay mặt về máy 3°
+s63: tay vh che mặt t=1.4 → engine hạ tay (sửa shot cho gọn)
+s63: diễn xuất — km (khai-minh) không nhìn người nói vt (t≈4.1, người nói ở sau lưng — xoay người "huong": "nv:vt")
+s60: diễn xuất — x5 quay đầu khỏi máy cận (110°) → engine xoay mặt về máy 25°
+s60: diễn xuất — x6 quay đầu khỏi máy cận (89°) → engine xoay mặt về máy 4°
+s60: diễn xuất — vh quay đầu khỏi máy cận (118°) → engine xoay mặt về máy 33°
+s60: diễn xuất — vt (vuong-trac-24t) đứng đơ > 3 s lúc có thoại (t≈5.5) — thêm hành động/ bỏ "khong_dien"
+s60: diễn xuất — km (khai-minh) không nhìn người nói x6 (t≈10.1, người nói ở sau lưng — xoay người "huong": "nv:x6")
+s60: diễn xuất — dh (dang-hoa-nguyen) không nhìn người nói x6 (t≈10.1, người nói ở sau lưng — xoay người "huong": "nv:x6")
+s60: diễn xuất — x0 (dan-lang-1) không nhìn người nói x6 (t≈10.1, người nói ở sau lưng — xoay người "huong": "nv:x6")
+s60: diễn xuất — x1 (dan-lang-2) không nhìn người nói x6 (t≈10.1, người nói ở sau lưng — xoay người "huong": "nv:x6")
+s60: diễn xuất — x5 (cha-vuong-trac) không nhìn người nói x6 (t≈10.1, người nói ở sau lưng — xoay người "huong": "nv:x6")
+s60: diễn xuất — dh (dang-hoa-nguyen) đứng đơ > 3 s lúc có thoại (t≈10.8) — thêm hành động/ bỏ "khong_dien"
+s60: diễn xuất — x4 (tam-thuc-to) đứng đơ > 3 s lúc có thoại (t≈11.8) — thêm hành động/ bỏ "khong_dien"
+s60: diễn xuất — x5 (cha-vuong-trac) đứng đơ > 3 s lúc có thoại (t≈12.3) — thêm hành động/ bỏ "khong_dien"
+s64: diễn xuất — x7 quay đầu khỏi máy cận (93°) → engine xoay mặt về máy 8°
+s64: diễn xuất — km (khai-minh) không nhìn người nói x6 (t≈2.8, người nói ở sau lưng — xoay người "huong": "nv:x6")
+s64: diễn xuất — dh (dang-hoa-nguyen) không nhìn người nói x6 (t≈2.8, người nói ở sau lưng — xoay người "huong": "nv:x6")
+s64: diễn xuất — x0 (dan-lang-1) không nhìn người nói x6 (t≈2.8, người nói ở sau lưng — xoay người "huong": "nv:x6")
+s64: diễn xuất — x1 (dan-lang-2) không nhìn người nói x6 (t≈2.8, người nói ở sau lưng — xoay người "huong": "nv:x6")
+s64: diễn xuất — x5 (cha-vuong-trac) không nhìn người nói x6 (t≈2.8, người nói ở sau lưng — xoay người "huong": "nv:x6")
+s65: diễn xuất — x6 quay đầu khỏi máy cận (99°) → engine xoay mặt về máy 14°
+s65: diễn xuất — km (khai-minh) không nhìn người nói x5 (t≈3.7, người nói ở sau lưng — xoay người "huong": "nv:x5")
+s65: diễn xuất — dh (dang-hoa-nguyen) không nhìn người nói x5 (t≈3.7, người nói ở sau lưng — xoay người "huong": "nv:x5")
+s65: diễn xuất — x0 (dan-lang-1) không nhìn người nói x5 (t≈3.7, người nói ở sau lưng — xoay người "huong": "nv:x5")
+s66: diễn xuất — dh quay đầu khỏi máy cận (157°) → engine xoay mặt về máy 37°
+s66: diễn xuất — dh (dang-hoa-nguyen) trượt chân (2.31 m/s, t≈2.0) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s66: diễn xuất — x5 (cha-vuong-trac) trượt chân (2.02 m/s, t≈2.8) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s68: dh lọt sâu vào đồ vật (cần sửa shot)
+s67: diễn xuất — x6 quay đầu khỏi máy cận (111°) → engine xoay mặt về máy 26°
+s69: dh lọt sâu vào đồ vật (cần sửa shot); x6 lọt sâu vào đồ vật (cần sửa shot)
+s69: máy mốc 0 cắt đầu → ngóc máy (x6, t=0.0)
+s70: x6 lọt sâu vào đồ vật (cần sửa shot)
+s70: diễn xuất — vt (vuong-trac-24t) không nhìn người nói km (t≈3.7, shot ghi nhin chỗ khác)
+s70: diễn xuất — x0 (dan-lang-1) không nhìn người nói km (t≈3.7, người nói ở sau lưng — xoay người "huong": "nv:km")
+s70: diễn xuất — x1 (dan-lang-2) không nhìn người nói km (t≈3.7, người nói ở sau lưng — xoay người "huong": "nv:km")
+s70: diễn xuất — x2 (cha-gia) không nhìn người nói km (t≈3.7, người nói ở sau lưng — xoay người "huong": "nv:km")
+s70: diễn xuất — x3 (me-gia) không nhìn người nói km (t≈3.7, người nói ở sau lưng — xoay người "huong": "nv:km")
+s70: diễn xuất — x4 (tam-thuc-to) không nhìn người nói km (t≈3.7, người nói ở sau lưng — xoay người "huong": "nv:km")
+s70: diễn xuất — x5 (cha-vuong-trac) không nhìn người nói km (t≈3.7, người nói ở sau lưng — xoay người "huong": "nv:km")
+s70: diễn xuất — x6 (tu-thuc) không nhìn người nói km (t≈3.7, người nói ở sau lưng — xoay người "huong": "nv:km")
+s70: diễn xuất — x7 (dan-lang-1) không nhìn người nói km (t≈3.7, người nói ở sau lưng — xoay người "huong": "nv:km")
+s70: diễn xuất — x8 (dan-lang-2) không nhìn người nói km (t≈3.7, người nói ở sau lưng — xoay người "huong": "nv:km")
+s70: diễn xuất — x9 (me-gia) không nhìn người nói km (t≈3.7, người nói ở sau lưng — xoay người "huong": "nv:km")
+s70: diễn xuất — vt (vuong-trac-24t) đứng đơ > 3 s lúc có thoại (t≈5.5) — thêm hành động/ bỏ "khong_dien"
+s71: tay km phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=3.6 — dùng ấn/ tay tự nhiên, khuỷu gập
+s71: diễn xuất — vt (vuong-trac-24t) không nhìn người nói km (t≈5.1, shot ghi nhin chỗ khác)
+s71: diễn xuất — x0 (dan-lang-1) không nhìn người nói km (t≈5.1, người nói ở sau lưng — xoay người "huong": "nv:km")
+s71: diễn xuất — x1 (dan-lang-2) không nhìn người nói km (t≈5.1, người nói ở sau lưng — xoay người "huong": "nv:km")
+s71: diễn xuất — x2 (cha-gia) không nhìn người nói km (t≈5.1, người nói ở sau lưng — xoay người "huong": "nv:km")
+s71: diễn xuất — x3 (me-gia) không nhìn người nói km (t≈5.1, người nói ở sau lưng — xoay người "huong": "nv:km")
+s71: diễn xuất — x4 (tam-thuc-to) không nhìn người nói km (t≈5.1, người nói ở sau lưng — xoay người "huong": "nv:km")
+s71: diễn xuất — x5 (cha-vuong-trac) không nhìn người nói km (t≈5.1, người nói ở sau lưng — xoay người "huong": "nv:km")
+s71: diễn xuất — x6 (tu-thuc) không nhìn người nói km (t≈5.1, người nói ở sau lưng — xoay người "huong": "nv:km")
+s71: diễn xuất — x7 (dan-lang-1) không nhìn người nói km (t≈5.1, người nói ở sau lưng — xoay người "huong": "nv:km")
+s71: diễn xuất — x8 (dan-lang-2) không nhìn người nói km (t≈5.1, người nói ở sau lưng — xoay người "huong": "nv:km")
+s71: diễn xuất — x9 (me-gia) không nhìn người nói km (t≈5.1, người nói ở sau lưng — xoay người "huong": "nv:km")
+s71: diễn xuất — x6 (tu-thuc) đứng đơ > 3 s lúc có thoại (t≈6.8) — thêm hành động/ bỏ "khong_dien"
+s71: diễn xuất — vt (vuong-trac-24t) đứng đơ > 3 s lúc có thoại (t≈12.3) — thêm hành động/ bỏ "khong_dien"
+s71: diễn xuất — x5 (cha-vuong-trac) đứng đơ > 3 s lúc có thoại (t≈12.3) — thêm hành động/ bỏ "khong_dien"
+s71: diễn xuất — vh (vuong-hao-truong-thanh) đứng đơ > 3 s lúc có thoại (t≈14.3) — thêm hành động/ bỏ "khong_dien"
+s76: người đang nói (km) mất đầu khỏi khung t=10.5
+s77: máy mốc 1 bị vật chắn → tiến qua  (dh, t=5.6)
+s82b: máy mốc 0 (toan-canh) trong khối → xoay về góc 80° t=0.0
+s81: diễn xuất — dh (dang-hoa-nguyen) trượt chân (0.77 m/s, t≈2.8) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s81: tay dh che mặt t=3.2 → engine hạ tay (sửa shot cho gọn)
+s82: khung trống (không thấy nhân vật nào) t=0.0
+s82: khung trống (không thấy nhân vật nào) t=0.5
+s82: khung trống (không thấy nhân vật nào) t=1.0
+s82: khung trống (không thấy nhân vật nào) t=1.5
+s82: khung trống (không thấy nhân vật nào) t=2.0
+s82: khung trống (không thấy nhân vật nào) t=2.5
+s82: khung trống (không thấy nhân vật nào) t=3.0
+s82: khung trống (không thấy nhân vật nào) t=3.5
+s82: khung trống (không thấy nhân vật nào) t=4.0
+s82: khung trống (không thấy nhân vật nào) t=4.5
+s83: máy mốc 0 cắt đầu → ngóc máy (vl, t=0.0)
+s83: diễn xuất — vl (vuong-lam-27t-ao-den) trượt chân (1.67 m/s, t≈1.8) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)
+s84: diễn xuất — vl (vuong-lam-27t-ao-den) đứng đơ > 3 s lúc có thoại (t≈13.8) — thêm hành động/ bỏ "khong_dien"
+s87: máy mốc 0 cắt đầu → ngóc máy (vl, t=3.1)
+s88: vl lọt sâu vào đồ vật (cần sửa shot)
+s89: vl lọt sâu vào đồ vật (cần sửa shot)

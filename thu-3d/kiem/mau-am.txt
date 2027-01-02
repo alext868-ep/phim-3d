@@ -1,3 +1,16 @@
 s52: tay ltu che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
 s54: tay ltu che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
 s55: hm lọt vào đồ vật → đẩy ra 0.39m
+s48: máy mốc 1 bị vật chắn → tiến qua  (ton, t=4.1)
+s51: tay hm phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s50: tay ltu phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=2.2 — dùng ấn/ tay tự nhiên, khuỷu gập
+s53: tay hm phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s53: tay hm trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s53: tay ltu phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập
+s52: tay ltu che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s54: tay ltu che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s55: hm lọt vào đồ vật → đẩy ra 0.39m
+s55: tay hm phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.7 — dùng ấn/ tay tự nhiên, khuỷu gập
+s55: tay hm trái "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.7 — dùng ấn/ tay tự nhiên, khuỷu gập
+s56: diễn xuất — hm quay đầu khỏi máy cận (127°) → engine xoay mặt về máy 11°
+s58: tay ltu phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.0 — dùng ấn/ tay tự nhiên, khuỷu gập

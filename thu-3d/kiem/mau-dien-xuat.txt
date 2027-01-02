@@ -5,3 +5,11 @@ d2: máy mốc 3 (can) người che khung → xoay về góc 50° t=10.5
 d4: máy mốc 0 bị vật chắn → tiến qua  (vl, t=0.0)
 d4: tay me phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.1 — dùng ấn/ tay tự nhiên, khuỷu gập
 d4: diễn xuất — cha (cha) đứng đơ > 3 s lúc có thoại (t≈6.3) — thêm hành động/ bỏ "khong_dien"
+d1: diễn xuất — vl quay đầu khỏi máy cận (133°) → engine xoay mặt về máy 49°
+d3: máy mốc 0 bị vật chắn → tiến qua cắt đầu → ngóc máy (cha, t=0.4)
+d3: máy mốc 0 bị vật chắn → tiến qua  (cha, t=0.5)
+d3: máy mốc 2 bị vật chắn → tiến qua  (vl, t=4.4)
+d2: diễn xuất — tt (tam-to) đứng đơ > 3 s lúc có thoại (t≈7.0) — thêm hành động/ bỏ "khong_dien"
+d4: máy mốc 0 bị vật chắn → tiến qua  (vl, t=0.0)
+d4: tay me phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.1 — dùng ấn/ tay tự nhiên, khuỷu gập
+d4: diễn xuất — cha (cha) đứng đơ > 3 s lúc có thoại (t≈6.3) — thêm hành động/ bỏ "khong_dien"

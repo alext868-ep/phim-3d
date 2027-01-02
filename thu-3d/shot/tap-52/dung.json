@@ -1,0 +1,1478 @@
+{
+ "ban": 1,
+ "tao": "dungphim.mjs",
+ "shots": {
+  "s01": {
+   "loai": "thoai-cang",
+   "dau_canh": true,
+   "cuoi_canh": true,
+   "nhip": "thuong",
+   "truoc": null,
+   "sua_dau": true,
+   "d_truoc": []
+  },
+  "s02": {
+   "loai": "lang",
+   "dau_canh": true,
+   "cuoi_canh": true,
+   "nhip": "don",
+   "truoc": null,
+   "sua_dau": true,
+   "d_truoc": [
+    2.77,
+    2.07
+   ]
+  },
+  "s03": {
+   "loai": "thoai-cang",
+   "dau_canh": true,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": null,
+   "sua_dau": true,
+   "d_truoc": [
+    2.07,
+    2.63
+   ]
+  },
+  "s04": {
+   "loai": "thoai",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "can",
+    "kieu": "tay",
+    "nv": "dh"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    1.59,
+    2.54
+   ]
+  },
+  "s05": {
+   "loai": "thoai",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "can",
+    "kieu": "can",
+    "nv": "km"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3.5,
+    3.15
+   ]
+  },
+  "s06": {
+   "loai": "lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "toan",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3.15,
+    5.79
+   ]
+  },
+  "s07": {
+   "loai": "thoai-cang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "can",
+    "kieu": "tay",
+    "nv": "km"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    5.79,
+    5
+   ]
+  },
+  "s08": {
+   "loai": "canh",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "can",
+    "kieu": "tay",
+    "nv": "km"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3.2,
+    2.63
+   ]
+  },
+  "s09": {
+   "loai": "canh",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "trung",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.63,
+    5
+   ]
+  },
+  "s10": {
+   "loai": "hanh-dong",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "dac-ta",
+    "kieu": "tay",
+    "nv": "dh"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    5,
+    3.63
+   ]
+  },
+  "s11": {
+   "loai": "thoai",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "toan",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3.63,
+    5
+   ]
+  },
+  "s12": {
+   "loai": "thoai",
+   "dau_canh": false,
+   "cuoi_canh": true,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "rong",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    5,
+    12.04
+   ]
+  },
+  "s13": {
+   "loai": "thoai-cang",
+   "dau_canh": true,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": null,
+   "sua_dau": true,
+   "d_truoc": [
+    3.5,
+    5.86
+   ]
+  },
+  "s14": {
+   "loai": "thoai",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "can",
+    "kieu": "tay",
+    "nv": "vd"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.6,
+    2.4
+   ]
+  },
+  "s15": {
+   "loai": "thoai",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "rong",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.4,
+    6.58
+   ]
+  },
+  "s16": {
+   "loai": "thoai-cang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "trung",
+    "kieu": "ots",
+    "nv": "vd"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.3,
+    3.03
+   ]
+  },
+  "s17": {
+   "loai": "thoai-cang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "dac-ta",
+    "kieu": "dac-ta",
+    "nv": "em"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.34,
+    1.63
+   ]
+  },
+  "s18": {
+   "loai": "thoai",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "dac-ta",
+    "kieu": "dac-ta",
+    "nv": "vd"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.51,
+    1.81
+   ]
+  },
+  "s19": {
+   "loai": "canh",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "can",
+    "kieu": "can",
+    "nv": "em"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3.5,
+    4.53
+   ]
+  },
+  "s20": {
+   "loai": "hanh-dong",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "dac-ta",
+    "kieu": "tay",
+    "nv": "vd"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    4.53,
+    5
+   ]
+  },
+  "s21": {
+   "loai": "canh",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "rong",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    5,
+    4
+   ]
+  },
+  "s22": {
+   "loai": "thoai-lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "can",
+    "kieu": "tay",
+    "nv": "vt"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    4,
+    6
+   ]
+  },
+  "s23": {
+   "loai": "thoai",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "toan",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    6,
+    3
+   ]
+  },
+  "s24": {
+   "loai": "thoai",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "can",
+    "kieu": "tay",
+    "nv": "vt"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3,
+    4.5
+   ]
+  },
+  "s25": {
+   "loai": "thoai-lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "dac-ta",
+    "kieu": "tay",
+    "nv": "vt"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    4.5,
+    5.63
+   ]
+  },
+  "s26": {
+   "loai": "thoai-lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "can",
+    "kieu": "can",
+    "nv": "em"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    4.29,
+    3.58
+   ]
+  },
+  "s27": {
+   "loai": "thoai",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "trung",
+    "kieu": "ots",
+    "nv": "vt"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    4.78,
+    3.84
+   ]
+  },
+  "s28": {
+   "loai": "thoai",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "toan",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3.84,
+    5
+   ]
+  },
+  "s29": {
+   "loai": "thoai",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "can",
+    "kieu": "can",
+    "nv": "vt"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    5,
+    5.88
+   ]
+  },
+  "s30": {
+   "loai": "thoai",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "dac-ta",
+    "kieu": "tay",
+    "nv": "vh"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    5.88,
+    5.58
+   ]
+  },
+  "s30a": {
+   "loai": "thoai-lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "can",
+    "kieu": "can",
+    "nv": "vd"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    5.76,
+    5.02
+   ]
+  },
+  "s30b": {
+   "loai": "thoai-lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "can",
+    "kieu": "can",
+    "nv": "vh"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3.6,
+    2.07
+   ]
+  },
+  "s31": {
+   "loai": "cang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "dac-ta",
+    "kieu": "tay",
+    "nv": "vd"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.07,
+    4.54
+   ]
+  },
+  "s32": {
+   "loai": "thoai",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "rong",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    1.01,
+    1.97
+   ]
+  },
+  "s33": {
+   "loai": "thoai",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "trung",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    1.97,
+    4.75
+   ]
+  },
+  "s34": {
+   "loai": "canh",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "can",
+    "kieu": "tay",
+    "nv": "km"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    4.75,
+    5.21
+   ]
+  },
+  "s35": {
+   "loai": "lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "dac-ta",
+    "kieu": "tay",
+    "nv": "vh"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    5.21,
+    3
+   ]
+  },
+  "s36": {
+   "loai": "canh",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "can",
+    "kieu": "tay",
+    "nv": "dh"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3,
+    4
+   ]
+  },
+  "s37": {
+   "loai": "lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "can",
+    "kieu": "tay",
+    "nv": "vt"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    4,
+    3
+   ]
+  },
+  "s38": {
+   "loai": "thoai-lang",
+   "dau_canh": false,
+   "cuoi_canh": true,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "toan",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3,
+    5
+   ]
+  },
+  "s39": {
+   "loai": "hanh-dong",
+   "dau_canh": true,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": null,
+   "sua_dau": true,
+   "d_truoc": [
+    5,
+    4
+   ]
+  },
+  "s40": {
+   "loai": "thoai-lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "rong",
+    "kieu": "toan-canh",
+    "nv": "vl"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    4,
+    4
+   ]
+  },
+  "s41": {
+   "loai": "hanh-dong",
+   "dau_canh": false,
+   "cuoi_canh": true,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "can",
+    "kieu": "tay",
+    "nv": "vl"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3.39,
+    3.61
+   ]
+  },
+  "s42": {
+   "loai": "thoai-lang",
+   "dau_canh": true,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": null,
+   "sua_dau": true,
+   "d_truoc": [
+    3.61,
+    5
+   ]
+  },
+  "s43": {
+   "loai": "lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "toan",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    1.7,
+    4.34
+   ]
+  },
+  "s44": {
+   "loai": "danh",
+   "dau_canh": false,
+   "cuoi_canh": true,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "dac-ta",
+    "kieu": "tay",
+    "nv": "km"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    4.34,
+    3
+   ]
+  },
+  "s45": {
+   "loai": "hanh-dong",
+   "dau_canh": true,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": null,
+   "sua_dau": true,
+   "d_truoc": [
+    3,
+    5.17
+   ]
+  },
+  "s46": {
+   "loai": "lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "can",
+    "kieu": "can",
+    "nv": "dh"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.85,
+    2.15
+   ]
+  },
+  "s47": {
+   "loai": "thoai-lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "dac-ta",
+    "kieu": "tay",
+    "nv": "vh"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.15,
+    4
+   ]
+  },
+  "s48": {
+   "loai": "thoai-cang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "toan",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    4,
+    5
+   ]
+  },
+  "s49": {
+   "loai": "thoai-lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "can",
+    "kieu": "can",
+    "nv": "dh"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.91,
+    2.21
+   ]
+  },
+  "s50": {
+   "loai": "thoai-lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "can",
+    "kieu": "tay",
+    "nv": "vh"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.21,
+    4
+   ]
+  },
+  "s51": {
+   "loai": "hanh-dong",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "can",
+    "kieu": "can",
+    "nv": "p0"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3.79,
+    3.08
+   ]
+  },
+  "s52": {
+   "loai": "thoai-cang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "trung",
+    "kieu": "trung",
+    "nv": "p0"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3.08,
+    4
+   ]
+  },
+  "s53": {
+   "loai": "lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "dac-ta",
+    "kieu": "dac-ta",
+    "nv": "vt"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.43,
+    3.82
+   ]
+  },
+  "s54": {
+   "loai": "thoai-cang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "dac-ta",
+    "kieu": "tay",
+    "nv": "dh"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3.82,
+    3
+   ]
+  },
+  "s55": {
+   "loai": "lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "can",
+    "kieu": "can",
+    "nv": "vh"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.85,
+    2.15
+   ]
+  },
+  "s56": {
+   "loai": "thoai-cang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "can",
+    "kieu": "tay",
+    "nv": "dh"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.15,
+    3.63
+   ]
+  },
+  "s57": {
+   "loai": "thoai-cang",
+   "dau_canh": false,
+   "cuoi_canh": true,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "can",
+    "kieu": "tay",
+    "nv": "vh"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3.5,
+    2.5
+   ]
+  },
+  "s58": {
+   "loai": "hanh-dong",
+   "dau_canh": true,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": null,
+   "sua_dau": true,
+   "d_truoc": [
+    3.05,
+    3.53
+   ]
+  },
+  "s59": {
+   "loai": "lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "rong",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3.53,
+    4
+   ]
+  },
+  "s60": {
+   "loai": "thoai-lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "can",
+    "kieu": "tay",
+    "nv": "vt"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    4,
+    5
+   ]
+  },
+  "s61": {
+   "loai": "lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "can",
+    "kieu": "can",
+    "nv": "x6"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3.5,
+    4.49
+   ]
+  },
+  "s62": {
+   "loai": "danh",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "dac-ta",
+    "kieu": "tay",
+    "nv": "km"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    4.49,
+    3
+   ]
+  },
+  "s63": {
+   "loai": "thoai-cang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "dac-ta",
+    "kieu": "tay",
+    "nv": "dh"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3,
+    7.08
+   ]
+  },
+  "s64": {
+   "loai": "thoai-cang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "trung",
+    "kieu": "trung",
+    "nv": "vt"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3.05,
+    3.32
+   ]
+  },
+  "s65": {
+   "loai": "thoai-cang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "dac-ta",
+    "kieu": "tay",
+    "nv": "x6"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    1.89,
+    2.84
+   ]
+  },
+  "s66": {
+   "loai": "thoai-lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "don",
+   "truoc": {
+    "_co": "dac-ta",
+    "kieu": "dac-ta",
+    "nv": "x5"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.85,
+    2.15
+   ]
+  },
+  "s67": {
+   "loai": "thoai-cang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "don",
+   "truoc": {
+    "_co": "can",
+    "kieu": "can",
+    "nv": "vt"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3.07,
+    2.64
+   ]
+  },
+  "s68": {
+   "loai": "cang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "don",
+   "truoc": {
+    "_co": "can",
+    "kieu": "can",
+    "nv": "vt"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.29,
+    1.1
+   ]
+  },
+  "s69": {
+   "loai": "lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "don",
+   "truoc": {
+    "_co": "rong",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    1.01,
+    1.97
+   ]
+  },
+  "s70": {
+   "loai": "thoai-lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "don",
+   "truoc": {
+    "_co": "can",
+    "kieu": "tay",
+    "nv": "x6"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    1.97,
+    4
+   ]
+  },
+  "s71": {
+   "loai": "thoai-cang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "don",
+   "truoc": {
+    "_co": "can",
+    "kieu": "can",
+    "nv": "vt"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.38,
+    3.7
+   ]
+  },
+  "s72": {
+   "loai": "cang",
+   "dau_canh": false,
+   "cuoi_canh": true,
+   "nhip": "don",
+   "truoc": {
+    "_co": "can",
+    "kieu": "can",
+    "nv": "km"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    1.33,
+    2.97
+   ]
+  },
+  "s73": {
+   "loai": "lang",
+   "dau_canh": true,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": null,
+   "sua_dau": true,
+   "d_truoc": [
+    1.01,
+    1.97
+   ]
+  },
+  "s74": {
+   "loai": "hanh-dong",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "rong",
+    "kieu": "toan-canh",
+    "nv": "vt"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    1.97,
+    6
+   ]
+  },
+  "s75": {
+   "loai": "thoai-lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "can",
+    "kieu": "tay",
+    "nv": "vh"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    6,
+    3.63
+   ]
+  },
+  "s76": {
+   "loai": "thoai-cang",
+   "dau_canh": false,
+   "cuoi_canh": true,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "rong",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3.63,
+    6.38
+   ]
+  },
+  "s77": {
+   "loai": "thoai-lang",
+   "dau_canh": true,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": null,
+   "sua_dau": true,
+   "d_truoc": [
+    3.26,
+    8.07
+   ]
+  },
+  "s78": {
+   "loai": "lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "can",
+    "kieu": "can",
+    "nv": "dh"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3.5,
+    2.11
+   ]
+  },
+  "s79": {
+   "loai": "lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "dac-ta",
+    "kieu": "tay",
+    "nv": "dh"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.11,
+    3.63
+   ]
+  },
+  "s80": {
+   "loai": "lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "rong",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3.63,
+    3
+   ]
+  },
+  "s81": {
+   "loai": "hanh-dong",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "rong",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    3,
+    2
+   ]
+  },
+  "s82": {
+   "loai": "lang",
+   "dau_canh": false,
+   "cuoi_canh": true,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "toan",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2,
+    5
+   ]
+  },
+  "s82b": {
+   "loai": "hanh-dong",
+   "dau_canh": true,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": null,
+   "sua_dau": true,
+   "d_truoc": [
+    5,
+    5
+   ]
+  },
+  "s83": {
+   "loai": "cang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "rong",
+    "kieu": "toan-canh",
+    "nv": "vl"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    5,
+    2
+   ]
+  },
+  "s84": {
+   "loai": "thoai-cang",
+   "dau_canh": false,
+   "cuoi_canh": true,
+   "nhip": "thuong",
+   "truoc": {
+    "_co": "can",
+    "kieu": "can",
+    "nv": "vl"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    2.35,
+    1.65
+   ]
+  },
+  "s85": {
+   "loai": "thoai-lang",
+   "dau_canh": true,
+   "cuoi_canh": true,
+   "nhip": "thuong",
+   "truoc": null,
+   "sua_dau": true,
+   "d_truoc": [
+    2.76,
+    2.06
+   ]
+  },
+  "s86": {
+   "loai": "thoai-lang",
+   "dau_canh": true,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": null,
+   "sua_dau": true,
+   "d_truoc": [
+    2.06,
+    5
+   ]
+  },
+  "s87": {
+   "loai": "thoai-cang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "rong",
+    "kieu": "toan-canh",
+    "nv": "vl"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    5,
+    4.17
+   ]
+  },
+  "s88": {
+   "loai": "lang",
+   "dau_canh": false,
+   "cuoi_canh": false,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "dac-ta",
+    "kieu": "tay",
+    "nv": "vl"
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    4.17,
+    4
+   ]
+  },
+  "s89": {
+   "loai": "thoai-lang",
+   "dau_canh": false,
+   "cuoi_canh": true,
+   "nhip": "lang",
+   "truoc": {
+    "_co": "rong",
+    "kieu": "tay",
+    "nv": null
+   },
+   "sua_dau": true,
+   "d_truoc": [
+    4,
+    5
+   ]
+  }
+ },
+ "chuyen": {
+  "s03": {
+   "kieu": "trang",
+   "dai": 0.5,
+   "ly_do": "hồi tưởng"
+  },
+  "s13": {
+   "kieu": "mo-cheo",
+   "dai": 0.5,
+   "ly_do": "đổi nơi"
+  },
+  "s31": {
+   "kieu": "trang",
+   "dai": 0.5,
+   "ly_do": "hồi tưởng"
+  },
+  "s39": {
+   "kieu": "mo-cheo",
+   "dai": 0.8,
+   "ly_do": "thời gian trôi"
+  },
+  "s42": {
+   "kieu": "mo-cheo",
+   "dai": 0.8,
+   "ly_do": "thời gian trôi"
+  },
+  "s45": {
+   "kieu": "mo-cheo",
+   "dai": 0.8,
+   "ly_do": "thời gian trôi"
+  },
+  "s58": {
+   "kieu": "lia",
+   "dai": 0.35,
+   "ly_do": "di chuyển nhanh → lia"
+  },
+  "s73": {
+   "kieu": "mo-cheo",
+   "dai": 0.8,
+   "ly_do": "thời gian trôi"
+  },
+  "s77": {
+   "kieu": "lia",
+   "dai": 0.35,
+   "ly_do": "di chuyển nhanh → lia"
+  }
+ },
+ "moc": {
+  "shot": "s62",
+  "tu": 407.49,
+  "dai": 5
+ },
+ "tieu_de": "Tiên Nghịch — Tập 52: Điệu kiếp",
+ "tap_sau": "Cực cảnh giáng thế",
+ "bo_chu_tap_sau": true
+}
