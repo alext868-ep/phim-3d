@@ -5,3 +5,42 @@ s08: tay m0 che mặt t=8.6 → engine hạ tay (sửa shot cho gọn)
 s08: tay m1 che mặt t=8.7 → engine hạ tay (sửa shot cho gọn)
 s08: tay m2 che mặt t=8.8 → engine hạ tay (sửa shot cho gọn)
 s10: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s12: khung trống (không thấy nhân vật nào) t=0.0
+s12: khung trống (không thấy nhân vật nào) t=0.5
+s12: khung trống (không thấy nhân vật nào) t=1.0
+s12: khung trống (không thấy nhân vật nào) t=1.5
+s15: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s15: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s16: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s16: đèn quá mạnh ở mặt → đã hạ đèn còn 30%
+s16: đèn quá mạnh ở mặt → đã hạ đèn còn 31%
+s16: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
+s16: tay l che mặt t=1.6 → engine hạ tay (sửa shot cho gọn)
+s17: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s17: đèn quá mạnh ở mặt → đã hạ đèn còn 30%
+s26: đèn quá mạnh ở mặt → đã hạ đèn còn 16%
+s27: đèn quá mạnh ở mặt → đã hạ đèn còn 16%
+s28: đèn quá mạnh ở mặt → đã hạ đèn còn 16%
+s29: đèn quá mạnh ở mặt → đã hạ đèn còn 16%
+s31: tay g0 che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s31: đèn quá mạnh ở mặt → đã hạ đèn còn 16%
+s30: đèn quá mạnh ở mặt → đã hạ đèn còn 16%
+s32: đèn quá mạnh ở mặt → đã hạ đèn còn 16%
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 16%
+s34: tay tdd che mặt t=1.2 → engine hạ tay (sửa shot cho gọn)
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 17%
+s34: đèn quá mạnh ở mặt → đã hạ đèn còn 18%
+s33: tay g0 che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s33: đèn quá mạnh ở mặt → đã hạ đèn còn 16%
+s35: đèn quá mạnh ở mặt → đã hạ đèn còn 39%
+s43: đèn quá mạnh ở mặt → đã hạ đèn còn 37%
+s43: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
+s48: tay tdd che mặt t=1.5 → engine hạ tay (sửa shot cho gọn)
+s51: tay mn che mặt t=7.5 → engine hạ tay (sửa shot cho gọn)
+s57: tay mn che mặt t=0.8 → engine hạ tay (sửa shot cho gọn)
+s58: người đang nói (vl) mất đầu khỏi khung t=3.0
+s58: người đang nói (vl) mất đầu khỏi khung t=3.5
+s58: người đang nói (vl) mất đầu khỏi khung t=4.0
+s58: người đang nói (vl) mất đầu khỏi khung t=4.5
+s58: người đang nói (vl) mất đầu khỏi khung t=5.0
+s61: tay mn che mặt t=3.1 → engine hạ tay (sửa shot cho gọn)

@@ -100,3 +100,11 @@ s20: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
 s20: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
 s22b: tc lọt vào đồ vật → đẩy ra 0.21m
 s30: vl lọt vào đồ vật → đẩy ra 0.58m
+s12: h5 lọt vào đồ vật → đẩy ra 0.21m
+s12: khung trống (không thấy nhân vật nào) t=1.5
+s12: khung trống (không thấy nhân vật nào) t=2.0 — đang có thoại
+s12: khung trống (không thấy nhân vật nào) t=2.5 — đang có thoại
+s12: khung trống (không thấy nhân vật nào) t=3.5 — đang có thoại
+s12: khung trống (không thấy nhân vật nào) t=4.0 — đang có thoại
+s12: khung trống (không thấy nhân vật nào) t=4.5
+s12: khung trống (không thấy nhân vật nào) t=5.0
