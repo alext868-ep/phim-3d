@@ -1,0 +1,82 @@
+{
+ "dai": 3.2,
+ "boicanh": "ong-sao",
+ "gio": "dem",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       0,
+       -0.9,
+       0
+      ],
+      [
+       9,
+       0,
+       -0.9,
+       0
+      ]
+     ],
+     "lech": 90
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -3,
+    0.2,
+    2.2
+   ],
+   "nhin": [
+    1,
+    -0.2,
+    0
+   ],
+   "fov": 60
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.6) brightness(0.9)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Nguyên anh Ngô Vũ — thuỷ tổ Thi Âm Tông — mở truyền tống trận, nhờ Vương Lâm tới tông cầu cứu sư huynh Dạ Tự Tại. Vương Lâm cùng A Ngốc bị hút vào ống sao.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

@@ -1,0 +1,80 @@
+{
+ "dai": 6.0,
+ "boicanh": "ban-do",
+ "gio": "sang",
+ "bc": {
+  "diem": [
+   [
+    "Thiên Đạo Môn",
+    0.55,
+    0.42,
+    1.2
+   ],
+   [
+    "Huyền Đạo Tông",
+    0.35,
+    0.55,
+    1
+   ],
+   [
+    "Hằng Nhạc",
+    0.62,
+    0.62,
+    1
+   ],
+   [
+    "?",
+    0.14,
+    0.4,
+    1.4
+   ]
+  ],
+  "tu": 0.8,
+  "lau": 3
+ },
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.4,
+    3.4
+   ],
+   "nhin": [
+    0,
+    1.2,
+    0
+   ],
+   "fov": 52,
+   "den": {
+    "vi": [
+     0,
+     1.4,
+     4.0
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.55) brightness(0.9) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "chu": [
+  {
+   "text": "Thi Âm Tông",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 5.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Thi Âm Tông — tông phái ma đạo trong Triệu quốc. Thực lực tuy không bằng Thiên Đạo Môn — đệ nhất ma đạo — nhưng hơn ở chỗ thần bí khó lường: không quá lời mà nói, Thi Âm Tông là tông phái bí ẩn nhất Triệu quốc.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s03"
+}

@@ -1,0 +1,44 @@
+{
+ "dai": 6.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "duong",
+  "ra": 80
+ },
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -8,
+    1.2,
+    0
+   ],
+   "nhin": [
+    20,
+    1.0,
+    0
+   ],
+   "fov": 60,
+   "den": {
+    "vi": [
+     -9.5,
+     1.3,
+     0
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.5
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Dưới đầm là một hang động khổng lồ, thông bốn phương tám hướng, vô số nhánh; mỗi nhánh nối một hang nhỏ hơn, hang nhỏ lại toả vô số nhánh — cứ thế lặp lại, gần như cả lòng đất bình nguyên đều bị hang lớn hang nhỏ chiếm kín. Nơi này — chính là sơn môn Thi Âm Tông, tông ma đạo thần bí nhất Triệu quốc.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s10"
+}

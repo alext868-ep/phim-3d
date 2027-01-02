@@ -1,0 +1,246 @@
+{
+ "dai": 4.6,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "nam-cot"
+ },
+ "nv": {
+  "mn": {
+   "ma": "moc-nhung",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      2,
+      -1
+     ],
+     "huong": -90,
+     "cao": 3.2
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      2,
+      -1
+     ],
+     "huong": -90,
+     "tay": "buong",
+     "cao": 3.2,
+     "t0": 0.4
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 0.9
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.2,
+      0.6
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  },
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.0,
+      0.0
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.0,
+       0.05,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ]
+   ]
+  },
+  "tdd": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.4,
+      1.5
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "mn",
+    "bo": "nguc",
+    "goc": -35,
+    "xa": 1.4,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "mn",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "mn",
+   "text": "Ngô Vũ thuỷ tổ — người đã mất tích mấy trăm năm? Ngài ấy…… ngươi là gì của ngài?",
+   "to": 1.05,
+   "at": 0.6,
+   "nv": "mn"
+  },
+  {
+   "vai": "vl4",
+   "text": "Đệ tử.",
+   "nv": "vl"
+  }
+ ],
+ "ma": "s50"
+}

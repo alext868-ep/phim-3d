@@ -1,0 +1,81 @@
+{
+ "dai": 6.0,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 0.6,
+  "quan_tai": {
+   "vi": [
+    0,
+    0
+   ],
+   "mo": -3
+  }
+ },
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.15,
+    0.85,
+    0.9
+   ],
+   "tu": 2.0,
+   "mau": "tim",
+   "co": 0.12
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.1,
+      0.6
+     ],
+     "huong": 90,
+     "tay": "chap"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.4,
+    1.6,
+    3.4
+   ],
+   "nhin": [
+    -0.2,
+    0.8,
+    0.4
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.55) brightness(0.9) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "chu": [
+  {
+   "text": "một đời — một thi",
+   "kieu": "goc",
+   "tu": 1.6,
+   "den": 5.4
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Tông phái thấp điệu ấy — nhưng không thể bị quên, vì điều duy nhất thế nhân biết về nó: công pháp. Đệ tử Thi Âm Tông — cả đời chỉ một lần cơ hội tế luyện một cỗ thi thể; tế luyện thành công thì suốt đời không đổi.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s05"
+}

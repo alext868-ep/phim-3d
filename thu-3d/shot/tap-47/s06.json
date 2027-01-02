@@ -1,0 +1,167 @@
+{
+ "dai": 7.0,
+ "boicanh": "man-hoang",
+ "gio": "chang-vang",
+ "bc": {
+  "ngoai": true
+ },
+ "hu": [
+  {
+   "loai": "hao-quang",
+   "nv": "k",
+   "tu": 0.6,
+   "mau": "tim"
+  },
+  {
+   "loai": "suong-den",
+   "nv": "a",
+   "tu": 4.6,
+   "an": 5.6
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "tay": "sau"
+    }
+   ]
+  },
+  "k": {
+   "ma": "thi-khoi-a-moc",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.9,
+      -0.6
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "co": 1.35
+  },
+  "x0": {
+   "ma": "dan-lang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.0,
+      4.5
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "x1": {
+   "ma": "dan-lang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.5,
+      4.5
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "x2": {
+   "ma": "dan-lang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.0,
+      4.5
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "x3": {
+   "ma": "dan-lang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.5,
+      4.5
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  },
+  "x4": {
+   "ma": "dan-lang",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.0,
+      4.5
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.8
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.4,
+    7.5
+   ],
+   "nhin": [
+    0,
+    1.6,
+    0
+   ],
+   "fov": 50
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.55) brightness(0.9) contrast(1.1)",
+  "fade_vao": 0.3,
+  "fade_ra": 0.3
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Một công pháp đầy sắc màu kỳ tích: đệ tử Thi Âm Tông ngoài tu vi bản thân, tu vi của thi khôi cũng là trọng điểm. Năm trăm năm trước, một đệ tử Trúc Cơ hậu kỳ — bên cạnh lại có một thi khôi Nguyên Anh! Người ấy cuối cùng mất tích khó hiểu — nhưng sự xuất hiện của hắn khiến cả giới tu chân Triệu quốc chấn động: ai cũng mơ nhập Thi Âm Tông — mà không ai tìm được sơn môn.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s06"
+}

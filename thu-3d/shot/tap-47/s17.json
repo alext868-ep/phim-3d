@@ -1,0 +1,201 @@
+{
+ "dai": 3.6,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "chinh",
+  "vong": [
+   [
+    -3,
+    5
+   ]
+  ]
+ },
+ "nv": {
+  "g0": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      8.31,
+      3.44
+     ],
+     "huong": -112,
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  },
+  "g1": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      3.44,
+      8.31
+     ],
+     "huong": -158,
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  },
+  "g2": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -3.44,
+      8.31
+     ],
+     "huong": 158,
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  },
+  "g3": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -8.31,
+      3.44
+     ],
+     "huong": 112,
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  },
+  "g4": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -8.31,
+      -3.44
+     ],
+     "huong": 68,
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  },
+  "g5": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -3.44,
+      -8.31
+     ],
+     "huong": 22,
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  },
+  "g6": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      3.44,
+      -8.31
+     ],
+     "huong": -22,
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  },
+  "g7": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      8.31,
+      -3.44
+     ],
+     "huong": -68,
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  },
+  "l": {
+   "ma": "de-tu-thi-am",
+   "mau": [
+    0.3,
+    0.42,
+    0.75
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.4,
+      0.2
+     ],
+     "huong": 60,
+     "tay": "buong"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      0.4,
+      0.2
+     ],
+     "den": [
+      12,
+      10
+     ],
+     "t0": 1.0,
+     "t1": 3.6
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    14.5,
+    6.5,
+    0
+   ],
+   "nhin": [
+    0,
+    2.4,
+    0
+   ],
+   "fov": 60
+  }
+ ],
+ "ma": "s17"
+}

@@ -1,0 +1,51 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "nam-cot"
+ },
+ "nv": {
+  "mn": {
+   "ma": "moc-nhung",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      2,
+      -1
+     ],
+     "huong": -90,
+     "cao": 3.2
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -6,
+    2.6,
+    6
+   ],
+   "nhin": [
+    2,
+    2.8,
+    -1
+   ],
+   "fov": 58,
+   "den": {
+    "vi": [
+     -7.2,
+     3.0,
+     7.2
+    ]
+   }
+  }
+ ],
+ "ma": "s45"
+}

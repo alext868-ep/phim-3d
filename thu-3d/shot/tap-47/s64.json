@@ -1,0 +1,237 @@
+{
+ "dai": 4.6,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "nam-cot",
+  "toi": -3
+ },
+ "nv": {
+  "mn": {
+   "ma": "moc-nhung",
+   "hd": [
+    {
+     "hd": "quy",
+     "vi": [
+      2,
+      -1
+     ],
+     "huong": -90,
+     "cao": 3.2
+    }
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      -0.8
+     ],
+     "huong": 80,
+     "tay": "buong",
+     "cao": 3.2
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  },
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.0,
+      0.0
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.0,
+       0.05,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ]
+   ]
+  },
+  "dtt": {
+   "ma": "da-tu-tai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2,
+      -1.4
+     ],
+     "huong": -90,
+     "tay": "sau",
+     "cao": 4.1000000000000005
+    }
+   ],
+   "mau": [
+    0.2,
+    0.5,
+    0.42
+   ],
+   "bieucam_co": {
+    "angry": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dtt",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dtt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30,
+   "den": {
+    "fov": 26
+   }
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.5
+ },
+ "chu": [
+  {
+   "text": "Tập sau: Lô đỉnh",
+   "kieu": "giua",
+   "tu": 3.6,
+   "den": 4.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dtt",
+   "text": "Ngươi — chính là đệ tử của sư đệ Ngô Vũ?",
+   "at": 0.6,
+   "nv": "dtt"
+  }
+ ],
+ "ma": "s64"
+}

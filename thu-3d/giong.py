@@ -28,6 +28,11 @@ VAI = {
     'qt': ('vi-VN-NamMinhNeural', '-22%', '-60Hz', '+0%'),  # giọng trong quan tài: khàn đục, lạnh
     'tk': ('vi-VN-NamMinhNeural', '-24%', '-55Hz', '+0%'),  # thi khôi A Mộc: chậm rãi, khàn, âm u
     'nvu': ('vi-VN-NamMinhNeural', '-4%', '+16Hz', '-5%'),  # Ngô Vũ (nguyên anh tiểu nhân): giọng già trong thân đồng tử, yếu
+    'tg': ('vi-VN-NamMinhNeural', '+0%', '-6Hz', '+0%'),  # đệ tử gác trận Thi Âm Tông: lạnh, nhạt
+    'ldx': ('vi-VN-NamMinhNeural', '+12%', '+12Hz', '+0%'),  # Lâm Dịch (Lỗ quốc): thiếu niên, cung kính
+    'tdd': ('vi-VN-NamMinhNeural', '+26%', '+8Hz', '+0%'),  # thanh niên dẫn đường: lắm lời, nhanh
+    'mn': ('vi-VN-NamMinhNeural', '+4%', '-12Hz', '+0%'),  # Mộc Nhũng: tóc hạc mặt trẻ, lanh lợi
+    'dtt': ('vi-VN-NamMinhNeural', '-20%', '-44Hz', '+5%'),  # Dạ Tự Tại (bóng khói): âm u, chậm, uy
     'dhn': ('vi-VN-NamMinhNeural', '-10%', '-38Hz', '+5%'),  # Đằng Hoá Nguyên: lão tổ, trầm, uy, sát khí
     'na': ('vi-VN-NamMinhNeural', '-6%', '-30Hz', '+5%'),  # nguyên anh Đằng Hoá Nguyên: nhỏ, gắt
     'dl': ('vi-VN-NamMinhNeural', '+6%', '-2Hz', '+0%'), 'dga': ('vi-VN-NamMinhNeural', '-8%', '-28Hz', '+0%'), 'css': ('vi-VN-NamMinhNeural', '-10%', '-14Hz', '-5%'), 'ddg': ('vi-VN-NamMinhNeural', '+8%', '-6Hz', '+0%'),  # Đằng Lệ, Đằng Giáp/Ất, chủ sạp sách, đệ tử Đằng gia

@@ -1,0 +1,175 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "chinh"
+ },
+ "nv": {
+  "g0": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      8.31,
+      3.44
+     ],
+     "huong": -112,
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  },
+  "g1": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      3.44,
+      8.31
+     ],
+     "huong": -158,
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  },
+  "g2": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -3.44,
+      8.31
+     ],
+     "huong": 158,
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  },
+  "g3": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -8.31,
+      3.44
+     ],
+     "huong": 112,
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  },
+  "g4": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -8.31,
+      -3.44
+     ],
+     "huong": 68,
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  },
+  "g5": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -3.44,
+      -8.31
+     ],
+     "huong": 22,
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  },
+  "g6": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      3.44,
+      -8.31
+     ],
+     "huong": -22,
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  },
+  "g7": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      8.31,
+      -3.44
+     ],
+     "huong": -68,
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -6,
+    6.5,
+    2
+   ],
+   "nhin": [
+    -8.31,
+    5.4,
+    3.44
+   ],
+   "fov": 48,
+   "den": {
+    "vi": [
+     -2,
+     6.5,
+     6
+    ],
+    "nhin": [
+     -3.44,
+     5.4,
+     8.31
+    ]
+   }
+  }
+ ],
+ "ma": "s13"
+}

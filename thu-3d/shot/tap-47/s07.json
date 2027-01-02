@@ -1,0 +1,173 @@
+{
+ "dai": 6.0,
+ "boicanh": "hoang-mac",
+ "gio": "sang-suong",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "khoi",
+   "vi": [
+    -18,
+    0.3,
+    -6
+   ],
+   "cao": 1.2,
+   "n": 10,
+   "co": 0.8,
+   "a": 0.35,
+   "mau": [
+    0.2,
+    0.12,
+    0.24
+   ]
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    -12,
+    0.3,
+    -11
+   ],
+   "cao": 1.2,
+   "n": 10,
+   "co": 0.8,
+   "a": 0.35,
+   "mau": [
+    0.2,
+    0.12,
+    0.24
+   ]
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    -6,
+    0.3,
+    -16
+   ],
+   "cao": 1.2,
+   "n": 10,
+   "co": 0.8,
+   "a": 0.35,
+   "mau": [
+    0.2,
+    0.12,
+    0.24
+   ]
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    0,
+    0.3,
+    -6
+   ],
+   "cao": 1.2,
+   "n": 10,
+   "co": 0.8,
+   "a": 0.35,
+   "mau": [
+    0.2,
+    0.12,
+    0.24
+   ]
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    6,
+    0.3,
+    -11
+   ],
+   "cao": 1.2,
+   "n": 10,
+   "co": 0.8,
+   "a": 0.35,
+   "mau": [
+    0.2,
+    0.12,
+    0.24
+   ]
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    12,
+    0.3,
+    -16
+   ],
+   "cao": 1.2,
+   "n": 10,
+   "co": 0.8,
+   "a": 0.35,
+   "mau": [
+    0.2,
+    0.12,
+    0.24
+   ]
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    18,
+    0.3,
+    -6
+   ],
+   "cao": 1.2,
+   "n": 10,
+   "co": 0.8,
+   "a": 0.35,
+   "mau": [
+    0.2,
+    0.12,
+    0.24
+   ]
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    4,
+    12
+   ],
+   "nhin": [
+    0,
+    1,
+    -10
+   ],
+   "fov": 58,
+   "den": {
+    "vi": [
+     0,
+     6,
+     18
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.35) brightness(0.9) hue-rotate(-10deg)"
+ },
+ "chu": [
+  {
+   "text": "Cửu địa chi khí",
+   "kieu": "goc",
+   "tu": 2.4,
+   "den": 5.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Cực tây Triệu quốc có một bình nguyên rộng lớn, quanh năm hàn khí bao phủ — người tu tiên cũng ít ai tới. Vì ngoài hàn khí, nơi đây còn có cửu địa chi khí — thứ ngay Nguyên Anh cũng không muốn chạm; dưới Nguyên Anh — chạm là bị thương.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s07"
+}

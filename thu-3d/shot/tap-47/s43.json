@@ -1,0 +1,246 @@
+{
+ "dai": 6.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "duong"
+ },
+ "nv": {
+  "tdd": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       0,
+       0.4,
+       0
+      ],
+      [
+       6,
+       12,
+       0.4,
+       0
+      ]
+     ],
+     "lech": 90
+    }
+   ],
+   "cam": [
+    [
+     "quan-tai-nho",
+     "spine",
+     {
+      "pos": [
+       0,
+       0.1,
+       -0.55
+      ]
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -1.6,
+       0.4,
+       0.3
+      ],
+      [
+       6,
+       10.4,
+       0.4,
+       0.3
+      ]
+     ],
+     "lech": 90
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.4
+   }
+  },
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -3.0,
+       0.4,
+       -0.3
+      ],
+      [
+       6,
+       9,
+       0.4,
+       -0.3
+      ]
+     ],
+     "lech": 90
+    }
+   ],
+   "cam": [
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.0,
+       0.05,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1,
+    1.6,
+    1.8
+   ],
+   "nhin": {
+    "nv": "tdd",
+    "bo": "dau"
+   },
+   "fov": 46,
+   "den": {
+    "vi": [
+     9,
+     1.6,
+     1.8
+    ]
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdd",
+   "text": "Nói tới Thi Âm Tông Triệu quốc mình — ghê lắm đấy! Trên từ tu chân quốc cấp bốn, cấp năm, dưới tới cấp một, cấp hai — hầu như đều lấy chỗ mình làm trạm trung chuyển; như lần này kiểm tra thăng cấp của Thi Âm Tông cấp một cấp hai — cũng tổ chức ở đây đấy……",
+   "to": 0.9,
+   "at": 0.2,
+   "nv": "tdd"
+  },
+  {
+   "vai": "dan",
+   "text": "Chưa tới một khắc đường — dù bực, Vương Lâm cũng nghe ra đại khái về Thi Âm Tông."
+  }
+ ],
+ "ma": "s43"
+}

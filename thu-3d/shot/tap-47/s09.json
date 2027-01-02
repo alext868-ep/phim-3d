@@ -1,0 +1,77 @@
+{
+ "dai": 5.0,
+ "boicanh": "hoang-mac",
+ "gio": "chang-vang",
+ "bc": {},
+ "dienanh": {
+  "preset": "may-xam"
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "mat-nuoc",
+   "vi": [
+    0,
+    0.03,
+    0
+   ],
+   "co": 14,
+   "mau": [
+    0.18,
+    0.2,
+    0.16
+   ]
+  },
+  {
+   "loai": "hoi-nuoc",
+   "vi": [
+    0,
+    0,
+    0
+   ],
+   "r": 14,
+   "tu": -3
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    14,
+    14
+   ],
+   "nhin": [
+    0,
+    0,
+    0
+   ],
+   "fov": 56,
+   "den": {
+    "vi": [
+     0,
+     0.6,
+     2
+    ],
+    "nhin": [
+     0,
+     -2,
+     -1
+    ]
+   }
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.5) brightness(0.85)",
+  "fade_ra": 0.6
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ngay trung tâm bình nguyên có một vùng sương mù bao phủ. Trong sương — là một đầm lầy rộng mênh mông.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s09"
+}

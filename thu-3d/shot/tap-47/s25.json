@@ -1,0 +1,272 @@
+{
+ "dai": 6.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "chinh",
+  "vong": [
+   [
+    -3,
+    43
+   ]
+  ]
+ },
+ "nv": {
+  "g0": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      8.31,
+      3.44
+     ],
+     "huong": -112,
+     "cao": 4.8
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      8.31,
+      3.44
+     ],
+     "huong": -112,
+     "cao": 4.8,
+     "t0": 0.4,
+     "lay": 1.0
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.5,
+    "happy": 0.3
+   }
+  },
+  "g1": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      3.44,
+      8.31
+     ],
+     "huong": -158,
+     "cao": 4.8
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      3.44,
+      8.31
+     ],
+     "huong": -158,
+     "cao": 4.8,
+     "t0": 0.4,
+     "lay": 1.0
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.5,
+    "happy": 0.3
+   }
+  },
+  "g2": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -3.44,
+      8.31
+     ],
+     "huong": 158,
+     "cao": 4.8
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      -3.44,
+      8.31
+     ],
+     "huong": 158,
+     "cao": 4.8,
+     "t0": 0.4,
+     "lay": 1.0
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.5,
+    "happy": 0.3
+   }
+  },
+  "g3": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -8.31,
+      3.44
+     ],
+     "huong": 112,
+     "cao": 4.8
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      -8.31,
+      3.44
+     ],
+     "huong": 112,
+     "cao": 4.8,
+     "t0": 0.4,
+     "lay": 1.0
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.5,
+    "happy": 0.3
+   }
+  },
+  "g4": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -8.31,
+      -3.44
+     ],
+     "huong": 68,
+     "cao": 4.8
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      -8.31,
+      -3.44
+     ],
+     "huong": 68,
+     "cao": 4.8,
+     "t0": 0.4,
+     "lay": 1.0
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.5,
+    "happy": 0.3
+   }
+  },
+  "g5": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -3.44,
+      -8.31
+     ],
+     "huong": 22,
+     "cao": 4.8
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      -3.44,
+      -8.31
+     ],
+     "huong": 22,
+     "cao": 4.8,
+     "t0": 0.4,
+     "lay": 1.0
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.5,
+    "happy": 0.3
+   }
+  },
+  "g6": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      3.44,
+      -8.31
+     ],
+     "huong": -22,
+     "cao": 4.8
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      3.44,
+      -8.31
+     ],
+     "huong": -22,
+     "cao": 4.8,
+     "t0": 0.4,
+     "lay": 1.0
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.5,
+    "happy": 0.3
+   }
+  },
+  "g7": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      8.31,
+      -3.44
+     ],
+     "huong": -68,
+     "cao": 4.8
+    },
+    {
+     "hd": "quy",
+     "vi": [
+      8.31,
+      -3.44
+     ],
+     "huong": -68,
+     "cao": 4.8,
+     "t0": 0.4,
+     "lay": 1.0
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.5,
+    "happy": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2.064,
+    5.8,
+    6.586
+   ],
+   "nhin": [
+    3.44,
+    5.0,
+    8.31
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Trận này mà sáng bốn mươi vòng — nghĩa là người tới có địa vị cao trong Thi Âm Tông. Quá bốn mươi vòng — ngoài địa vị cao, còn nghĩa là người tới là thuỷ tổ Nguyên Anh.",
+   "at": 0.6
+  }
+ ],
+ "ma": "s25"
+}

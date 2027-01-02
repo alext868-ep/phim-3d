@@ -1,0 +1,383 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "chinh",
+  "vong": [
+   [
+    -3,
+    43
+   ]
+  ]
+ },
+ "hu": [
+  {
+   "loai": "phi-kiem-la",
+   "duong": [
+    [
+     0,
+     0.9,
+     1.7,
+     0.2
+    ],
+    [
+     9,
+     0.9,
+     1.7,
+     0.2
+    ]
+   ],
+   "mau": [
+    [
+     0,
+     "luc"
+    ]
+   ],
+   "co": 0.7
+  }
+ ],
+ "nv": {
+  "g0": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      8.31,
+      3.44
+     ],
+     "huong": -112,
+     "tay": "buong",
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.3,
+    "angry": 0.2
+   }
+  },
+  "g1": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.44,
+      8.31
+     ],
+     "huong": -158,
+     "tay": "buong",
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.3,
+    "angry": 0.2
+   }
+  },
+  "g2": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.44,
+      8.31
+     ],
+     "huong": 158,
+     "tay": "buong",
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.3,
+    "angry": 0.2
+   }
+  },
+  "g3": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -8.31,
+      3.44
+     ],
+     "huong": 112,
+     "tay": "buong",
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.3,
+    "angry": 0.2
+   }
+  },
+  "g4": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -8.31,
+      -3.44
+     ],
+     "huong": 68,
+     "tay": "buong",
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.3,
+    "angry": 0.2
+   }
+  },
+  "g5": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.44,
+      -8.31
+     ],
+     "huong": 22,
+     "tay": "buong",
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.3,
+    "angry": 0.2
+   }
+  },
+  "g6": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.44,
+      -8.31
+     ],
+     "huong": -22,
+     "tay": "buong",
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.3,
+    "angry": 0.2
+   }
+  },
+  "g7": {
+   "ma": "de-tu-thi-am",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      8.31,
+      -3.44
+     ],
+     "huong": -68,
+     "tay": "buong",
+     "cao": 4.8
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.3,
+    "angry": 0.2
+   }
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.2
+   },
+   "nhin": [
+    [
+     0,
+     [
+      8.31,
+      6.2,
+      3.44
+     ]
+    ]
+   ]
+  },
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.0,
+      -0.4
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.0,
+       0.05,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Tại hạ Vương Lâm. Phiền thông báo một tiếng với Dạ Tự Tại sư thúc — Vương mỗ có việc quan trọng cần báo.",
+   "to": 0.85,
+   "at": 0.4,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s32"
+}

@@ -1,0 +1,289 @@
+{
+ "dai": 4.6,
+ "boicanh": "hang-thi-am",
+ "gio": "dem",
+ "bc": {
+  "kieu": "nam-cot"
+ },
+ "hu": [
+  {
+   "loai": "vat-bay",
+   "ten": "ngoc-gian",
+   "duong": [
+    [
+     2.6,
+     1.8,
+     4.6,
+     -0.7
+    ],
+    [
+     3.4,
+     5,
+     5.2,
+     -7
+    ]
+   ],
+   "co": 1.0
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    1.8,
+    4.6,
+    -0.7
+   ],
+   "tu": 2.2,
+   "mau": "lam2",
+   "co": 0.08
+  }
+ ],
+ "nv": {
+  "mn": {
+   "ma": "moc-nhung",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      2,
+      -1
+     ],
+     "huong": -90,
+     "tay": "buong",
+     "cao": 3.2
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      2,
+      -1
+     ],
+     "huong": -90,
+     "p": {
+      "cao": 3.2,
+      "handR": [
+       -0.1,
+       1.35,
+       0.35
+      ],
+      "fingR": "cam"
+     },
+     "t0": 0.8
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      2,
+      -1
+     ],
+     "huong": -90,
+     "p": {
+      "cao": 3.2,
+      "handR": [
+       -0.3,
+       1.6,
+       0.5
+      ],
+      "fingR": "palm"
+     },
+     "t0": 2.6
+    }
+   ],
+   "cam": [
+    [
+     "ngoc-gian",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.03,
+       0.03
+      ],
+      "den": 2.6
+     }
+    ]
+   ]
+  },
+  "vl": {
+   "ma": "vuong-lam-27t-ao-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.0,
+      -0.8
+     ],
+     "huong": 80,
+     "tay": "buong",
+     "cao": 3.2
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  },
+  "qn": {
+   "ma": "lam-phu-quai-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.0,
+      0.0
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       -0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.0,
+       0.05,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.045,
+       0.030000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.09,
+       0.010000000000000002,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.135,
+       -0.009999999999999995,
+       0.13
+      ]
+     }
+    ],
+    [
+     "bua-vang",
+     "upperChest",
+     {
+      "pos": [
+       0.18,
+       -0.03,
+       0.13
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "cham": [
+  [
+   0.4,
+   3.0,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "mn",
+    "bo": "tayP",
+    "goc": -35,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "mn",
+    "bo": "tayP",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "mn",
+   "text": "Vương huynh chờ chút — ta liên lạc Dạ thuỷ tổ ngay.",
+   "at": 0.2,
+   "nv": "mn"
+  }
+ ],
+ "ma": "s57"
+}
