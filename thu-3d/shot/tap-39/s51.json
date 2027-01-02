@@ -13,7 +13,7 @@
     0,
     0.5
    ],
-   "r": 1.3,
+   "r": 2.05,
    "mau": 15784080,
    "tu": -5
   },
@@ -51,13 +51,26 @@
    "ma": "dang-le-tham-hai",
    "hd": [
     {
-     "hd": "dung",
+     "hd": "tu-the",
      "vi": [
       -5.2,
       0.5
      ],
      "huong": 90,
-     "tay": "buong"
+     "p": {
+      "handR": [
+       -0.16,
+       1.05,
+       0.34
+      ],
+      "handL": [
+       0.2,
+       0.85,
+       0.1
+      ],
+      "fingR": "palm",
+      "fingL": "relax"
+     }
     }
    ],
    "bieucam_co": {
@@ -71,6 +84,16 @@
       "angry": 1,
       "aa": 0.8
      }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      3.628596398142723,
+      1.42,
+      2.248109160979749
+     ]
     ]
    ]
   }
@@ -88,8 +111,8 @@
    "vi": {
     "nv": "dlt",
     "bo": "dau",
-    "goc": -30,
-    "xa": 1.6,
+    "goc": -28,
+    "xa": 2.5,
     "cao": 0
    },
    "nhin": {
@@ -97,15 +120,16 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.14,
      0
     ]
    },
-   "fov": 34
+   "fov": 26
   }
  ],
  "hk": {
-  "loc": "saturate(0.75) hue-rotate(-10deg) brightness(1.35)"
+  "loc": "saturate(1.0) brightness(1.22)"
  },
- "ma": "s51"
+ "ma": "s51",
+ "cuu_khung": false
 }

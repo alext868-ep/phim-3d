@@ -22,7 +22,17 @@
    "bieucam_co": {
     "sad": 0.8,
     "surprised": 0.5
-   }
+   },
+   "nhin": [
+    [
+     0,
+     [
+      1.8739643336345448,
+      1.42,
+      1.000918720444919
+     ]
+    ]
+   ]
   }
  },
  "may": [
@@ -31,8 +41,8 @@
    "vi": {
     "nv": "dlt",
     "bo": "dau",
-    "goc": -25,
-    "xa": 0.8,
+    "goc": -24,
+    "xa": 1.0,
     "cao": 0
    },
    "nhin": {
@@ -40,15 +50,54 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
-   "fov": 28
+   "fov": 30,
+   "den": {
+    "vi": {
+     "nv": "dlt",
+     "bo": "dau",
+     "goc": -24,
+     "xa": 0.88,
+     "cao": 0
+    },
+    "nhin": {
+     "nv": "dlt",
+     "bo": "dau",
+     "lech": [
+      0,
+      -0.06,
+      0
+     ]
+    },
+    "fov": 30
+   }
+  },
+  {
+   "t": 11,
+   "vi": {
+    "nv": "dlt",
+    "bo": "dau",
+    "goc": -24,
+    "xa": 0.88,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dlt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.06,
+     0
+    ]
+   },
+   "fov": 30
   }
  ],
  "hk": {
-  "loc": "saturate(0.75) hue-rotate(-10deg) brightness(1.35)"
+  "loc": "saturate(1.0) brightness(1.22)"
  },
  "thoai": [
   {
@@ -63,5 +112,7 @@
    "nv": "dlt"
   }
  ],
- "ma": "s56"
+ "ma": "s56",
+ "hu": [],
+ "cuu_khung": false
 }

@@ -13,7 +13,22 @@
       -1,
       0.5
      ],
-     "huong": 60
+     "huong": 20,
+     "mo_mat": true,
+     "p": {
+      "handR": [
+       -0.06,
+       0.66,
+       0.28
+      ],
+      "handL": [
+       0.06,
+       0.62,
+       0.26
+      ],
+      "fingR": "chi",
+      "fingL": "chi"
+     }
     }
    ],
    "cam": [
@@ -40,18 +55,37 @@
   "dlt": {
    "ma": "dang-le-tham-hai",
    "mau": [
-    0.62,
-    0.82,
+    0.42,
+    0.7,
     1.0
    ],
    "hd": [
     {
-     "hd": "ngoi-bet",
+     "hd": "tu-the",
      "vi": [
-      0.6,
-      -0.4
+      0.5,
+      -0.6
      ],
-     "huong": -90
+     "huong": 10,
+     "p": {
+      "spine": [
+       -0.1,
+       0,
+       0
+      ],
+      "handR": [
+       -0.24,
+       1.1,
+       0.42
+      ],
+      "handL": [
+       0.26,
+       0.95,
+       0.36
+      ],
+      "fingR": "palm",
+      "fingL": "palm"
+     }
     }
    ],
    "khong_chop": true,
@@ -64,27 +98,21 @@
  "may": [
   {
    "t": 0,
-   "vi": {
-    "nv": "vl",
-    "bo": "dau",
-    "goc": 25,
-    "xa": 1.0,
-    "cao": 0
-   },
-   "nhin": {
-    "nv": "vl",
-    "bo": "dau",
-    "lech": [
-     0,
-     -0.04,
-     0
-    ]
-   },
-   "fov": 30
+   "vi": [
+    -0.9,
+    1.15,
+    3.0
+   ],
+   "nhin": [
+    -0.35,
+    1.0,
+    0
+   ],
+   "fov": 44
   }
  ],
  "hk": {
-  "loc": "saturate(0.75) hue-rotate(-10deg) brightness(1.35)"
+  "loc": "saturate(1.0) brightness(1.22)"
  },
  "thoai": [
   {
@@ -94,5 +122,7 @@
    "nv": "vl"
   }
  ],
- "ma": "s78"
+ "ma": "s78",
+ "hu": [],
+ "cuu_khung": false
 }

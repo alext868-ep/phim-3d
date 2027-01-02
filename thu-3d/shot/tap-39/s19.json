@@ -43,6 +43,16 @@
       "scale": 0.6
      }
     ]
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      6.168769262217767,
+      1.42,
+      5.441392033761375
+     ]
+    ]
    ]
   }
  },
@@ -51,25 +61,64 @@
    "t": 0,
    "vi": {
     "nv": "vl",
-    "bo": "nguc",
-    "goc": 15,
-    "xa": 0.7,
+    "bo": "dau",
+    "goc": -18,
+    "xa": 1.3,
     "cao": 0
    },
    "nhin": {
     "nv": "vl",
-    "bo": "nguc",
+    "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.2,
      0
     ]
    },
-   "fov": 30
+   "fov": 32,
+   "den": {
+    "vi": {
+     "nv": "vl",
+     "bo": "dau",
+     "goc": -18,
+     "xa": 1.1440000000000001,
+     "cao": 0
+    },
+    "nhin": {
+     "nv": "vl",
+     "bo": "dau",
+     "lech": [
+      0,
+      -0.2,
+      0
+     ]
+    },
+    "fov": 32
+   }
+  },
+  {
+   "t": 8,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -18,
+    "xa": 1.1440000000000001,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.2,
+     0
+    ]
+   },
+   "fov": 32
   }
  ],
  "hk": {
-  "loc": "saturate(0.75) hue-rotate(-10deg) brightness(1.35)"
+  "loc": "saturate(1.0) brightness(1.22)"
  },
  "thoai": [
   {
@@ -82,5 +131,6 @@
    "text": "Những ngày qua, Tư Đồ Nam ngày nào cũng căng đủ mười hai phần tinh thần — nhờ kiến thức của lão mà Vương Lâm tránh được hết hiểm nguy này tới hiểm nguy khác trong rừng."
   }
  ],
- "ma": "s19"
+ "ma": "s19",
+ "cuu_khung": false
 }

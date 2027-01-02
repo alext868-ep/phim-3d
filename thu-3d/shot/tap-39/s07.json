@@ -101,13 +101,26 @@
    ],
    "hd": [
     {
-     "hd": "dung",
+     "hd": "tu-the",
      "vi": [
       0.5,
       0.2
      ],
-     "huong": -90,
-     "tay": "buong"
+     "huong": 60,
+     "p": {
+      "handR": [
+       -0.16,
+       1.05,
+       0.34
+      ],
+      "handL": [
+       0.2,
+       0.85,
+       0.1
+      ],
+      "fingR": "palm",
+      "fingL": "relax"
+     }
     }
    ],
    "bieucam": [
@@ -146,13 +159,7 @@
  "hk": {
   "fade_vao": 0.25,
   "fade_ra": 0.25,
-  "loc": "saturate(0.6) hue-rotate(-15deg)",
-  "va": [
-   [
-    0.4,
-    0.15
-   ]
-  ]
+  "loc": "saturate(0.9) brightness(1.1)"
  },
  "ma": "s07"
 }

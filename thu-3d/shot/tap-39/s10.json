@@ -157,7 +157,21 @@
        0
       ]
      ],
-     "lech": -90
+     "lech": 25,
+     "p": {
+      "handR": [
+       -0.06,
+       0.98,
+       0.3
+      ],
+      "handL": [
+       0.2,
+       0.8,
+       0.08
+      ],
+      "fingR": "chi",
+      "fingL": "relax"
+     }
     }
    ]
   }
@@ -188,7 +202,7 @@
  "hk": {
   "fade_vao": 0.25,
   "fade_ra": 0.25,
-  "loc": "saturate(0.6) hue-rotate(-15deg)",
+  "loc": "saturate(0.9) brightness(1.1)",
   "loe": [
    [
     1.2,

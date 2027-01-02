@@ -655,8 +655,8 @@ const CHU_BUA = {}; function chuBua(c, vong = true) { const key = c + vong; if (
 export function kimGiao(k, ctx, o) {
   k.capNhat.push(t => { if (!trong(t, o)) return; const nv = o.nv && ctx.nv[o.nv]; const C = nv ? nv.diem('nguc') : V3(o.tam || [0, 1.5, 0]); const R = o.r ?? 0.9, w = (o.toc ?? 0.6) * 6.283, ph = o.pha ?? 0;
     const viTri = tt => { let P = C.clone().add(V(Math.cos(tt * w + ph) * R, Math.sin(tt * w * 1.7 + ph) * 0.25, Math.sin(tt * w + ph) * R)); if (o.doi) { let j = -1; for (let i = 0; i < o.doi.length; i++) if (tt >= o.doi[i][0]) j = i; if (j >= 0) { const D = o.doi[j]; const u = clamp((tt - D[0]) / 0.35, 0, 1); P = P.lerp(V(D[1], D[2], D[3]).add(V(Math.cos(tt * 9 + ph) * 0.25, Math.sin(tt * 7) * 0.15, Math.sin(tt * 9 + ph) * 0.25)), u); } } return P; };
-    for (let i = 0; i < 40; i++) { const tt = t - i * 0.012; const P = viTri(tt); k.FX.emit(P, 0.07 * (1 - i / 40) + 0.015, [1, 0.82 + 0.1 * (1 - i / 40), 0.35], 0.95 * (1 - i / 44)); }
-    k.FX.emit(viTri(t), 0.22, [1, 0.8, 0.3], 0.5); });
+    for (let i = 0; i < 40; i++) { const tt = t - i * 0.012; const P = viTri(tt); k.FX.emit(P, 0.07 * (1 - i / 40) + 0.015, o.mau || [1, 0.82 + 0.1 * (1 - i / 40), 0.35], 0.95 * (1 - i / 44)); }
+    k.FX.emit(viTri(t), 0.22, o.mau || [1, 0.8, 0.3], 0.5); });
 }
 
 // ===== chương 81–82 =====
@@ -699,13 +699,15 @@ export function chayTan(k, ctx, o) {
 // ===== chương 83–86 =====
 // quả cầu sáng (lục đan thi mị; huyết/nhục/cốt/hồn cầu của đoạt cơ; hình thoi nguyền rủa): o {vi [x,y,z] | duong [[t,x,y,z]...], mau [r,g,b], r, hinh 'cau'|'thoi', tu, den, vao [t, x,y,z] (bay vào điểm rồi tan), co [[t, hệ số]] (co giãn)}
 export function quaCau(k, o) {
-  const c = o.mau || [0.3, 1, 0.45]; const R = o.r ?? 0.12; const mat = new THREE.MeshBasicMaterial({ color: new THREE.Color(c[0], c[1], c[2]), transparent: true, opacity: 0.9 });
+  const c = o.mau || [0.3, 1, 0.45]; const R = o.r ?? 0.12; const uc = { c: { value: new THREE.Color(c[0], c[1], c[2]) }, t: { value: 0 } }; // ruột khí cuộn, viền sáng, chấm bóng → ra viên ngọc linh lực chứ không phải đĩa trắng
+  const mat = new THREE.ShaderMaterial({ uniforms: uc, vertexShader: 'varying vec3 q; varying vec3 n; varying vec3 e; void main(){ q = normalize(position); vec4 m = modelViewMatrix * vec4(position, 1.0); e = -m.xyz; n = normalMatrix * normal; gl_Position = projectionMatrix * m; }',
+    fragmentShader: NHIEU_GLSL + 'varying vec3 q; varying vec3 n; varying vec3 e; uniform vec3 c; uniform float t; void main(){ vec3 N = normalize(n), E = normalize(e); float f = pow(1.0 - abs(dot(N, E)), 2.0); float s = fb(q * 2.6 + 1.4 * fb(q * 2.2 + vec3(0.0, t * 0.35, 0.0))); s = smoothstep(0.3, 0.72, s); vec3 m = mix(c * 0.28, c * 0.95, s) + c * f * 0.9 + vec3(0.9) * smoothstep(0.965, 0.985, dot(N, normalize(E + vec3(-0.45, 0.6, 0.3)))); gl_FragColor = vec4(m, 1.0); }' }); k.capNhat.push(t => { uc.t.value = t; }); const dq = o.roi ? denMau(k, 6) : null; // o.roi: quả cầu rọi sáng người quanh nó
   const geo = o.hinh === 'thoi' ? new THREE.OctahedronGeometry(R, 0) : new THREE.SphereGeometry(R, 20, 14); const m = new THREE.Mesh(geo, mat); if (o.hinh === 'thoi') m.scale.set(0.6, 1, 0.15); k.scene.add(m);
-  k.capNhat.push(t => { const an = t < (o.tu ?? 0) || t > (o.den ?? 1e9); m.visible = !an; if (an) return; let P = o.duong ? noiDuong(o.duong, t) : V3(o.vi || [0, 1.5, 0]); let s = Math.min(1, (t - (o.tu ?? 0)) / 0.4);
+  k.capNhat.push(t => { const an = t < (o.tu ?? 0) || t > (o.den ?? 1e9); m.visible = !an; if (dq && an) dq.intensity = 0; if (an) return; let P = o.duong ? noiDuong(o.duong, t) : V3(o.vi || [0, 1.5, 0]); let s = Math.min(1, (t - (o.tu ?? 0)) / 0.4);
     for (const [tt, v] of (o.co || [])) if (t >= tt) s *= v;
     if (o.vao && t >= o.vao[0]) { const u = clamp((t - o.vao[0]) / 0.6, 0, 1); P = P.lerp(V(o.vao[1], o.vao[2], o.vao[3]), u); s *= 1 - u; }
     m.position.copy(P); m.scale.setScalar(Math.max(0.001, s)); if (o.hinh === 'thoi') m.scale.set(0.6 * s, s, 0.15 * s); m.rotation.y = t * 0.8;
-    k.FX.emit(P, R * 2.2 * s, c, 0.45); for (let i = 0; i < 10; i++) { const a = i / 10 * 6.283 + t * 2; k.FX.emit(P.clone().add(V(Math.cos(a) * R * 1.6 * s, Math.sin(a * 1.3) * R * s, Math.sin(a) * R * 1.6 * s)), R * 0.4 * s, c, 0.7); } });
+    if (dq) { dq.position.copy(P); dq.color.setRGB(c[0], c[1], c[2]); dq.intensity = o.roi * s; } k.FX.emit(P, R * 3.0 * s, c, 0.16); for (let i = 0; i < 10; i++) { const a = i / 10 * 6.283 + t * 2; k.FX.emit(P.clone().add(V(Math.cos(a) * R * 1.6 * s, Math.sin(a * 1.3) * R * s, Math.sin(a) * R * 1.6 * s)), R * 0.4 * s, c, 0.7); } });
 }
 
 // ===== chương 89–90 =====

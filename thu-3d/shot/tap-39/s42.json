@@ -60,7 +60,17 @@
    "bieucam_co": {
     "angry": 0.5,
     "sad": 0.3
-   }
+   },
+   "nhin": [
+    [
+     0,
+     [
+      -1.3940554330189752,
+      1.42,
+      4.876872526556343
+     ]
+    ]
+   ]
   }
  },
  "may": [
@@ -69,8 +79,8 @@
    "vi": {
     "nv": "vl",
     "bo": "dau",
-    "goc": -20,
-    "xa": 0.9,
+    "goc": 22,
+    "xa": 1.05,
     "cao": 0
    },
    "nhin": {
@@ -78,7 +88,7 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.06,
      0
     ]
    },
@@ -86,7 +96,8 @@
   }
  ],
  "hk": {
-  "loc": "saturate(0.75) hue-rotate(-10deg) brightness(1.35)"
+  "loc": "saturate(1.0) brightness(1.22)"
  },
- "ma": "s42"
+ "ma": "s42",
+ "cuu_khung": false
 }

@@ -101,7 +101,8 @@
      "den"
     ]
    ],
-   "co": 1.0
+   "co": 1.0,
+   "sang": 0.22
   },
   {
    "loai": "va-cham",
@@ -130,14 +131,20 @@
       0.5,
       0.2
      ],
-     "huong": -90,
+     "huong": 60,
      "p": {
       "handR": [
-       -0.3,
-       1.5,
-       0.4
+       -0.2,
+       1.15,
+       0.42
       ],
-      "fingR": "cam"
+      "handL": [
+       0.2,
+       0.85,
+       0.1
+      ],
+      "fingR": "chi",
+      "fingL": "relax"
      }
     }
    ]
@@ -169,17 +176,7 @@
  "hk": {
   "fade_vao": 0.25,
   "fade_ra": 0.25,
-  "loc": "saturate(0.6) hue-rotate(-15deg)",
-  "va": [
-   [
-    0.8,
-    0.12
-   ],
-   [
-    1.6,
-    0.15
-   ]
-  ]
+  "loc": "saturate(0.9) brightness(1.1)"
  },
  "ma": "s08"
 }
