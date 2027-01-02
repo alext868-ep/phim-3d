@@ -46,3 +46,5 @@ def mac(S):
         h = s[ma]['nv']['a']['hd'][0]; h['p'] = dict(h.get('p', {}), **k)
     s['s42']['nv']['b']['hd'][0].update(vi=[8.7, -6.9], huong=20)
     v, n = theo('vts', -24, 1.05); may('s57', (0, v, n, 30))
+    # lượt 02/01 tối: cúi vừa phải ở câu cuối, mặt không chìm tối
+    v, n = theo('vts', -12, 1.15, -0.12); may('s60', (0, v, n, 32))

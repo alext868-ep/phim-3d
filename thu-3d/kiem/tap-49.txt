@@ -248,3 +248,14 @@ s17: p chìm 0.60m → bù
 s16: a chìm 0.60m → bù; a2 chìm 0.60m → bù; b chìm 0.60m → bù; b2 chìm 0.60m → bù; c chìm 0.60m → bù
 s22: n1 chìm 0.60m → bù; n2 chìm 0.60m → bù; n3 chìm 0.60m → bù; n4 chìm 0.60m → bù
 s27: tay b phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=14.1 — dùng ấn/ tay tự nhiên, khuỷu gập
+s40: tay a1 che mặt t=1.1 → engine hạ tay (sửa shot cho gọn)
+s40: tay a5 che mặt t=1.5 → engine hạ tay (sửa shot cho gọn)
+s40: tay a6 che mặt t=1.6 → engine hạ tay (sửa shot cho gọn)
+s40: tay a7 che mặt t=1.7 → engine hạ tay (sửa shot cho gọn)
+s42: tay sg che mặt t=1.8 → engine hạ tay (sửa shot cho gọn)
+s45: người đang nói (p) mất đầu khỏi khung t=4.5
+s45: người đang nói (p) mất đầu khỏi khung t=5.0
+s45: người đang nói (p) mất đầu khỏi khung t=5.5
+s45: người đang nói (p) mất đầu khỏi khung t=6.0
+s45: người đang nói (p) mất đầu khỏi khung t=6.5
+s45: người đang nói (p) mất đầu khỏi khung t=7.0

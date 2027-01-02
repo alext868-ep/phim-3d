@@ -276,7 +276,7 @@ export function phuThoai(S, LINES, dai, defs) {
   const qd = (S.hu || []).find(h => h.loai === 'quang-do'); const nguon = cfg.nguon || (qd && (qd.ha_vi || qd.vi)) || null;
   // a có quay mặt về phía b lúc t? Cả nhóm cùng nhìn một hướng (đứng trên vách, hành lễ với hang) mà đặt máy từ phía b thì chỉ thấy LƯNG người đang nói (Mac: T32 s27/s34/s36) → bỏ doi, lấy góc trước mặt
   const the = (id, t) => { let r = null; for (const h of defs[id].hd || []) { if (r && (h.t0 ?? 0) > t) break; r = h; } return r; };
-  const quayVe = (a, b, t) => { const A = the(a, t), B = the(b, t); const p = A && (A.den && (A.t1 ?? 0) <= t ? A.den : A.vi || A.tu), q = B && (B.den && (B.t1 ?? 0) <= t ? B.den : B.vi || B.tu);
+  const quayVe = (a, b, t) => { const A = the(a, t), B = the(b, t); const cho = H => { if (!H) return null; if (Array.isArray(H.duong)) { let r = H.duong[0]; for (const d of H.duong) if (d[0] <= t) r = d; return r && r.length > 2 ? [r[1], r[r.length - 1]] : null; } /* cưỡi ngựa: [t, x, z] */ return H.den && (H.t1 ?? 0) <= t ? H.den : H.vi || H.tu; }; const p = cho(A), q = cho(B);
     if (!Array.isArray(p) || !Array.isArray(q) || A.huong == null) return true; const dx = q[0] - p[0], dz = q[q.length - 1] - p[p.length - 1], L = Math.hypot(dx, dz); if (L < 0.05) return true; const g = A.huong * Math.PI / 180; return (Math.sin(g) * dx + Math.cos(g) * dz) / L > -0.3; };
   const out = [];
   L0.forEach((c, i) => { out.push(c); const t0 = c.t ?? 0, t1 = L0[i + 1]?.t ?? dai; if (t1 - t0 <= GH || c.phu === false) return;
