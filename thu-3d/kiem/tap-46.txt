@@ -1,2 +1,26 @@
 s03: tay qn che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
 s06: tay qn che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s10: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s10: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s10: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s11: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s11: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s11: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s12: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s12: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s12: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
+s22: tay nv che mặt t=0.0 → engine hạ tay (sửa shot cho gọn)
+s22: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s22: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s22: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s21: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s21: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
+s21: khung trống (không thấy nhân vật nào) t=1.0
+s21: khung trống (không thấy nhân vật nào) t=1.5
+s21: khung trống (không thấy nhân vật nào) t=2.0
+s21: tay nv che mặt t=2.3 → engine hạ tay (sửa shot cho gọn)
+s21: đèn quá mạnh ở mặt → đã hạ đèn còn 27%

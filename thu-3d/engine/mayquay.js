@@ -117,7 +117,9 @@ function catmull(pts, u) { // spline qua các điểm
 
 export function datMay(cam, list, t, ctx, dai) {
   let i = 0; for (let k = 0; k < list.length; k++) if ((list[k].t ?? 0) <= t) i = k;
-  const c = list[i]; const t0 = c.t ?? 0, t1 = list[i + 1]?.t ?? dai; const x = (t - t0) / Math.max(t1 - t0, 1e-3);
+  let c = list[i]; const t0 = c.t ?? 0, t1 = list[i + 1]?.t ?? dai;
+  if (c.vi?.nv && c.vi.bo === 'nguc' && c.nhin?.bo === 'nguc' && (c.vi.xa ?? 9) < 1 && (c.fov ?? 40) <= 34 && !c.can_vat) c = { ...c, vi: { ...c.vi, xa: 1.2, goc: Math.abs(c.vi.goc || 0) < 12 ? 18 : c.vi.goc, cao: 0.16 }, nhin: { ...c.nhin, lech: [0, 0.13, 0] }, fov: 32 }; // cận ngực không đầu (ngọc bội nói): lùi để có cả mặt lẫn hạt châu; muốn cận vật thật thì ghi can_vat: true
+  const x = (t - t0) / Math.max(t1 - t0, 1e-3);
   const u = c.tuyen ? clamp(x) : (EM[c.em] || EM.sm)(x);
   cam.up.set(0, 1, 0); cam.userData.dof = null; cam.userData.chuThe = null;
   if (c.kieu && c.kieu !== 'duong') {
