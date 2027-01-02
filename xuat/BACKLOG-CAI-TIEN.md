@@ -12,6 +12,10 @@ Chỉ review tập mới nhất vừa render; kết quả ở `xuat/KINH-NGHIEM-
 | K4 | Bia đá quảng trường có vân CC0 + bậc/ lan can (nếu dùng lại) | phim-kien-truc | bia không khối trơn | MỚI |
 | K5 | Thoại hang đổi cỡ mỗi ~20 s + hành động nhỏ | phim-3d | kiem_nhip không báo > 20 s | MỚI |
 | K6 | Tiêu đề: giữ kiểm độ sáng khung 0–8 s (T33v4 đen, T51 tối; T49 mới đã ổn) | phim-3d + Mac | khung tiêu đề đọc được | ĐANG THEO DÕI |
+| K7 | Trận: chấm sáng linh khí + bloom quá dày làm khung trắng đục (tran-t24 13.5–27 s, 51–52 s) → giới hạn hạt quanh tay/ kiếm | phim-canh-danh | khung đỉnh đòn thấy rõ hai người | MỚI (mẫu 12:46Z) |
+| K8 | Trận: tiền cảnh mờ che nửa khung còn (tran-t24 46.5 s, 1:09) → cấm vật/ người < 1 m trước máy trừ khi có cờ cố ý | phim-canh-danh + phim-my-thuat | không khung nào che > 30% | MỚI |
+| K9 | Trận: tay duỗi thẳng ngang vai nhiều giây (51–57 s) → gập/ xoay cổ tay sau 0.5 s | phim-canh-danh | không tay duỗi thẳng > 1 s | MỚI |
+| K10 | Dựng: thẻ tiêu đề chữ xám mờ trên nền đen (mau-dung 4.5 s) → chữ sáng hơn/ nền mờ | phim-dung-phim | tiêu đề đọc rõ ở 480p | MỚI |
 
 Luật: mỗi phiên đầu lượt đọc tệp này, nhận mục của mình bằng cách ghi **ĐANG LÀM (tên phiên, ngày)** rồi **XONG (ngày, commit)**. Ưu tiên sửa TẦNG CHUNG (engine/ mẫu/ công thức), không vá lẻ shot.
 Xếp theo: tác động × số tập ảnh hưởng. Mặt theo bảng 14 mặt (`REVIEW-VONG-NN.md`).
@@ -112,3 +116,4 @@ Chủ dự án: "nâng tiêu chuẩn để mọi người vào xem và theo dõi
 - Vòng 19 (02/01/2027): T33 nháp v4 3.13 — đồ đeo/ cầm cương/ âm v2 đạt trên video, mặt 16 = 2; lỗi mới khung tiêu đề đen (V12).
 - Vòng 20 (02/01/2027): T51 nháp 2.80 (thấp hơn T33v4 3.13 ở ánh sáng/ màu/ nhịp); mẫu ấn quyết đạt 4 (tay); cảnh đánh lượt 7 trúng đòn rõ. V7 lên đầu, V12 lặp lại.
 - 19:55 (cuốn chiếu): T49 nháp mới 3.07 (v18: 2.67) → `KINH-NGHIEM-TAP-49.md`, mục K1–K6 cho T52+. Mốc Releases đã xem **12:38:01Z** (T33/T35 nháp cùng đợt không review theo luật cuốn chiếu).
+- 20:10 (cuốn chiếu): mẫu tran-t24 + mau-dung → `KINH-NGHIEM-MAU-DANH-DUNG.md`, thêm K7–K10. T10 nháp (tập cũ) gác. Mốc Releases đã xem **12:50:20Z**.
