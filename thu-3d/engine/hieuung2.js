@@ -222,7 +222,7 @@ export function soiKhi(k, ctx, o) {
 }
 // vật bay (ném/ dẫn lực): o {ten, duong: [[t, x, y, z], ...], xoay, co} — nội suy tuyến tính, có vòng cung y tự nhiên do điểm giữa
 export function vatBay(k, o, doVat) {
-  const obj = doVat(o.ten); if (o.co) obj.scale.setScalar(o.co); k.scene.add(obj); const D = o.duong;
+  const obj = doVat(o.ten); if (o.co) obj.scale.setScalar(o.co); if (o.mau) obj.traverse(m => { if (m.isMesh && m.material && m.material.color) { m.material = m.material.clone(); m.material.color.setRGB(...o.mau); } }); k.scene.add(obj); const D = o.duong;
   k.capNhat.push(t => { let i = 0; while (i < D.length - 2 && t > D[i + 1][0]) i++; const a = D[i], b = D[i + 1] || a; const u = clamp((t - a[0]) / ((b[0] - a[0]) || 1), 0, 1);
     obj.position.set(lerp(a[1], b[1], u), lerp(a[2], b[2], u) + (o.cung ?? 0.6) * Math.sin(Math.PI * u) * (i < (o.cung_doan ?? 1) ? 1 : 0), lerp(a[3], b[3], u)); const bay = t >= D[0][0] && t <= D[D.length - 1][0];
     if (bay) obj.rotation.set(t * (o.xoay ?? 5), t * (o.xoay ?? 5) * 0.7, 0); obj.visible = t >= (o.hien ?? -1) && t < (o.den ?? 1e9); });
@@ -769,4 +769,14 @@ export function trieuHan(k, o) {
       const y = (hash(i, 4) - 0.35) * H * (0.4 + r / Math.max(0.5, R)); const a_ = 0.5 * Math.sin(Math.PI * ph) * vao * (R0 > 0 && r < R0 * 1.15 ? 0.2 : 1);
       k.DUST.emit(V(C.x + Math.cos(a) * r, Math.max(0.05, C.y + y), C.z + Math.sin(a) * r), co * (0.7 + hash(i, 5)), [c[0] * 0.8, c[1] * 0.85, c[2]], a_); }
     if (R0 <= 0.2) k.FX.emit(C, 0.25 + 0.05 * Math.sin(t * 6), [0.15, 0.25, 0.6], 0.35 * vao); });
+}
+// sinh vật hình rắn vọt khỏi hố nước / đầm bùn đớp tới rồi rơi lại (ch.91): thân đốt tròn nối nhau bay theo cung parabol; o {vi [x,y,z] miệng hố, den [x,y,z] điểm đớp, tu, bay (1.0 s), dai (1.6 m), mau [r,g,b], chan: true (bóng nhiều chân — sinh vật bùn)}
+export function ranNuoc(k, o) {
+  const A = V3(o.vi), B = V3(o.den), N = 16, L = o.dai ?? 1.6, c = o.mau || [0.18, 0.28, 0.2]; const mat = toon(new THREE.Color(c[0], c[1], c[2]).getHex());
+  const dot = []; for (let i = 0; i < N; i++) { const r = 0.07 * (i < 2 ? 1.25 : 1 - i / N * 0.7); const m = new THREE.Mesh(new THREE.SphereGeometry(r, 10, 8), mat); m.visible = false; m.castShadow = true; k.scene.add(m); dot.push(m); if (o.chan && i % 3 === 1) for (const sx of [-1, 1]) { const ch = new THREE.Mesh(new THREE.CylinderGeometry(0.008, 0.012, 0.16, 4), mat); ch.position.set(sx * 0.08, -0.03, 0); ch.rotation.z = sx * 1.1; m.add(ch); } }
+  const rang = new THREE.Mesh(new THREE.ConeGeometry(0.03, 0.08, 6), toon(0xe8e0c8)); rang.visible = false; k.scene.add(rang);
+  const tu = o.tu ?? 0, D = o.bay ?? 1.0; const H = Math.max(A.y, B.y) + 0.8;
+  const P = u => { u = clamp(u, 0, 1.6); const q = u <= 1 ? u : 1 - (u - 1) * 0.9; const x = A.clone().lerp(B, q); x.y = A.y + (B.y - A.y) * q + 4 * (H - Math.max(A.y, B.y)) * q * (1 - q) * (u <= 1 ? 1 : 0.7); if (u > 1) x.y -= (u - 1) * 2.2; return x; };
+  k.capNhat.push(t => { const d = (t - tu) / D; const on = d > 0 && d < 1.8; rang.visible = on && d < 1.05; dot.forEach((m, i) => { const u = d - i * (L / N) / Math.max(1, A.distanceTo(B) + 1.5); m.visible = on && u > 0 && P(u).y > A.y - 0.05; if (!m.visible) return; m.position.copy(P(u)); m.lookAt(P(u + 0.02)); });
+    if (rang.visible) { const p = P(d), q = P(d + 0.03); rang.position.copy(p).add(q.clone().sub(p).normalize().multiplyScalar(0.09)); rang.lookAt(q); rang.rotateX(Math.PI / 2); } });
 }

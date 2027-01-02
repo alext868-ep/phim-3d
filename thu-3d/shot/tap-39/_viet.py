@@ -1,7 +1,7 @@
 # Sinh shot Tập 39 "Thi mị" (Chương 83 – giữa 84) theo kich-ban/tap-39.md. Chạy: python shot/tap-39/_viet.py
 # Bối cảnh: 'man-hoang' (song=True: suối dọc z ở x=5; trong=True: khoảng trống cây nhổ gốc r≈8 quanh (0,·,0), thi mị nằm giữa)
 # Trục: VL chạy trái→phải (+x); khoảng trống thi mị ở PHẢI. Đối mặt: VL PHẢI (+x), Đằng Lệ TRÁI (−x), thi mị giữa-phải dưới đất. Máy phía +z nhìn −z (+x là phải).
-# Thi mị: tạm dùng hac-y-nhan nhuộm xám xanh thối rữa (chờ mẫu riêng của Mac). Chuông: man-sang nhỏ; băng: gan-xanh lam + tô màu băng.
+# Thi mị: mẫu thi-mi.vrm của Mac (02/01/2027). Chuông: man-sang nhỏ; băng: gan-xanh lam + tô màu băng.
 import json, os, sys, math
 D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(D, '..'))
 S = []
@@ -31,7 +31,7 @@ DLTd = lambda *hd, **k: dict(dict(ma=DLT, hd=list(hd), bieucam_co=dict(angry=0.8
 KIEM_HO = lambda nv='dlt', **k: dict({'loai': 'kim-giao', 'nv': nv, 'r': 0.9, 'toc': 0.8}, **k)   # phi kiếm hộ thân lượn quanh (vệt sáng bạc)
 PK = lambda duong, **k: dict({'loai': 'phi-kiem-la', 'duong': duong, 'mau': [[0, 'luc']], 'co': 0.7}, **k)
 TM_V = [1.0, -0.6]
-TMd = lambda *hd, **k: dict(dict(ma=HYN, mau=[0.28, 0.34, 0.24], hd=list(hd) or [dict(hd='nga', vi=TM_V, huong=30, day=99)], bieucam_co=dict(blink=0.6, sad=0.4)), **k)
+TMd = lambda *hd, **k: dict(dict(ma='thi-mi', hd=list(hd) or [dict(hd='nga', vi=TM_V, huong=30, day=99)], bieucam_co=dict(blink=0.6, sad=0.4)), **k)
 LUC_DAN = lambda **k: dict({'loai': 'qua-cau', 'vi': [TM_V[0], 0.9, TM_V[1]], 'mau': [0.3, 1, 0.45], 'r': 0.09}, **k)
 XOAY = lambda **k: [dict(loai='kim-giao', tam=[TM_V[0], 0.9, TM_V[1]], r=0.5 + i * 0.25, toc=1.2 - i * 0.3, pha=i * 2, **k) for i in range(3)]
 VL_F = [5.2, 0.5]; DL_F = [-5.2, 0.5]   # đối mặt quanh khoảng trống

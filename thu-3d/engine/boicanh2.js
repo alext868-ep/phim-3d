@@ -590,3 +590,28 @@ BOICANH['phe-tich'] = (k, o) => {
   for (const [x, z, r, den] of (o.tuong || [])) { const w = box(s, 0.35, 2.2, 2.4, da, [x, 1.1, z], { rot: [0, (r || 0) * Math.PI / 180, 0.03], outline: 0.006 }); if (den != null) k.capNhat.push(t => { w.visible = t < den; }); }
   nuiXa(k); return { chau: [CHAU.x, CHAU.y, CHAU.z] };
 };
+
+// ===== chương 91 =====
+// B69 hố tổ ong (gần trung tâm phế tích): quần thể kiến trúc đổ nát quanh một hố tròn khổng lồ (o.r, sâu o.sau), đáy đầy hang như tổ ong; không nước.
+//   Nhân vật dưới đáy: dùng cao = -o.sau. o.khi [[t0, t1, mạnh]]: từng sợi hàn khí chàm bốc từ hang; o.han: sương lạnh (như phe-tich); mép hố ở bán kính o.r quanh (0,0).
+BOICANH['ho-to-ong'] = (k, o) => {
+  const s = k.scene, R = o.r ?? 22, D = o.sau ?? 6;
+  const dat = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#66625a'; g.fillRect(0, 0, w, h); const r = rnd(21); for (let i = 0; i < 1400; i++) { g.fillStyle = `rgba(${[[88, 84, 76], [70, 68, 62], [110, 104, 94]][i % 3].join(',')},${0.25 + r() * 0.4})`; g.fillRect(r() * w, r() * h, 2 + r() * 14, 2 + r() * 10); } });
+  dat.wrapS = dat.wrapT = THREE.RepeatWrapping; dat.repeat.set(20, 20);
+  const vanh = new THREE.Mesh(new THREE.RingGeometry(R, 220, 64, 1), toon(0xffffff, dat)); vanh.rotation.x = -Math.PI / 2; vanh.receiveShadow = true; s.add(vanh);
+  const da = daMat('#77736a', 0.35, 4), da2 = daMat('#5c5850', 0.3, 3);
+  const vach = new THREE.Mesh(new THREE.CylinderGeometry(R, R * 0.93, D, 72, 4, true), daMat('#5a564e', 0.45, 5)); vach.material.side = THREE.BackSide; vach.position.y = -D / 2; s.add(vach);
+  // đáy: vân tổ ong (lục giác tối = miệng hang)
+  const to = canvasTex(1024, 1024, (g, w, h) => { g.fillStyle = '#4e4a44'; g.fillRect(0, 0, w, h); const r = rnd(5); const a = 22; for (let y = 0; y < h + a; y += a * 1.5) for (let x = 0; x < w + a; x += a * 1.732) { const xx = x + ((y / (a * 1.5)) % 2) * a * 0.866; if (r() < 0.25) continue; const rr = a * (0.45 + r() * 0.35);
+      g.fillStyle = '#121010'; g.beginPath(); for (let q = 0; q < 6; q++) { const t = q / 6 * 6.283 + 0.52; g.lineTo(xx + Math.cos(t) * rr, y + Math.sin(t) * rr); } g.fill(); g.strokeStyle = 'rgba(120,112,100,0.6)'; g.lineWidth = 2; g.stroke(); } });
+  const day = new THREE.Mesh(new THREE.CircleGeometry(R * 0.93, 64), toon(0xffffff, to)); day.rotation.x = -Math.PI / 2; day.position.y = -D + 0.01; day.receiveShadow = true; s.add(day);
+  // quần thể kiến trúc sập quanh hố
+  for (let i = 0; i < 46; i++) { const a = hash(i, 61) * 6.283, d = R + 4 + hash(i, 62) * 45; const x = Math.cos(a) * d, z = Math.sin(a) * d; const w = 3 + hash(i, 63) * 7, h = 1 + hash(i, 64) * (i % 5 === 0 ? 12 : 5);
+    box(s, w, h, 2 + hash(i, 65) * 4, i % 2 ? da : da2, [x, h / 2 - 0.2, z], { rot: [(hash(i, 66) - 0.5) * 0.25, -a, (hash(i, 67) - 0.5) * 0.25], outline: 0.006 }); }
+  for (let i = 0; i < 10; i++) { const a = i / 10 * 6.283 + 0.2, d = R + 2.5; const c = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.6, 3 + hash(i, 68) * 5, 10), da2); c.position.set(Math.cos(a) * d, 1.5, Math.sin(a) * d); c.rotation.z = (hash(i, 69) - 0.5) * 0.4; s.add(c); }
+  const HANG = []; for (let i = 0; i < 40; i++) { const a = hash(i, 71) * 6.283, d = Math.sqrt(hash(i, 72)) * R * 0.85; HANG.push(V(Math.cos(a) * d, -D + 0.05, Math.sin(a) * d)); }
+  k.capNhat.push(t => { let m = 0; for (const [a, b, mm] of (o.khi || [])) if (t >= a && t <= b) m = Math.max(m, (mm ?? 1) * Math.min(1, (t - a) / 0.8, (b - t) / 0.8));
+    if (m > 0) HANG.forEach((P, i) => { for (let j = 0; j < 4; j++) { const ph = (t * 0.35 + hash(i * 7 + j, 73)) % 1; k.DUST.emit(P.clone().add(V(Math.sin(ph * 6 + i) * 0.3, ph * D * 0.9, Math.cos(ph * 5 + i) * 0.3)), 0.35 + ph * 0.9, [0.3, 0.4, 0.75], 0.35 * m * Math.sin(Math.PI * ph)); } });
+    const han = o.han ?? 0; if (han > 0) for (let i = 0; i < 80; i++) { const x = (hash(i, 74) - 0.5) * 60 + Math.sin(t * 0.2 + i) * 1.5, z = (hash(i, 75) - 0.5) * 60; k.DUST.emit(V(x, (Math.hypot(x, z) < R ? -D : 0) + 0.4 + hash(i, 76) * 1.5, z), 1.6, [0.55, 0.62, 0.78], 0.12 * han); } });
+  nuiXa(k); return { ho: [R, D] };
+};
