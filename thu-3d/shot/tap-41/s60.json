@@ -1,0 +1,87 @@
+{
+ "dai": 6.0,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 1.0
+ },
+ "hu": [
+  {
+   "loai": "hut-tui",
+   "nv": "vl",
+   "tay": "nguc",
+   "tu_vi": [
+    0,
+    1.0,
+    0.2
+   ],
+   "r": 2.5,
+   "tu": 0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 180
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.25) saturate(0.8) hue-rotate(-12deg)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Lâm thoáng nghĩ — có ba lời giải: một, hàn khí khác linh khí, hợp với cậu hơn; hai, Trúc Cơ rồi thổ nạp tự nhiên nhanh hơn Ngưng Khí nhiều; ba — hút được một phần linh căn Đằng Lệ, tư chất đã tăng lên không ít. Lời giải nào đúng — cậu không truy cứu, chỉ chìm vào thổ nạp.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s60"
+}

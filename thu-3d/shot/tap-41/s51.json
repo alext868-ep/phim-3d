@@ -1,0 +1,70 @@
+{
+ "dai": 6.0,
+ "boicanh": "phe-tich",
+ "gio": "hoang-hon",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 180
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Trận pháp bác đại tinh thâm. Sách này chỉ tả vài trận nhỏ rất đơn giản — mà ta tốn cả một ngày mới miễn cưỡng hiểu được đôi chút. Nhất là mấy phần diễn hoá — đòi sức suy toán; càng về sau càng khó.",
+   "to": 0.85,
+   "at": 0.5,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s51"
+}

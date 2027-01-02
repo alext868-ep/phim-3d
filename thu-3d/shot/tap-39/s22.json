@@ -1,0 +1,137 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "trang-dem",
+ "bc": {
+  "trong": true
+ },
+ "hu": [
+  {
+   "loai": "qua-cau",
+   "vi": [
+    1.0,
+    0.9,
+    -0.6
+   ],
+   "mau": [
+    0.3,
+    1,
+    0.45
+   ],
+   "r": 0.09
+  },
+  {
+   "loai": "kim-giao",
+   "tam": [
+    1.0,
+    0.9,
+    -0.6
+   ],
+   "r": 0.5,
+   "toc": 1.2,
+   "pha": 0
+  },
+  {
+   "loai": "kim-giao",
+   "tam": [
+    1.0,
+    0.9,
+    -0.6
+   ],
+   "r": 0.75,
+   "toc": 0.8999999999999999,
+   "pha": 2
+  },
+  {
+   "loai": "kim-giao",
+   "tam": [
+    1.0,
+    0.9,
+    -0.6
+   ],
+   "r": 1.0,
+   "toc": 0.6,
+   "pha": 4
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    5.5,
+    1.18,
+    0.9
+   ],
+   "tu": 0.2,
+   "mau": "do",
+   "co": 0.06
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.5,
+      0.8
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": -20,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.75) hue-rotate(-10deg) brightness(1.35)"
+ },
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Lục đan? Không ngờ trong tu chân quốc cấp ba lại có kẻ tu lục đan đại pháp của ma đạo cấp bốn!",
+   "to": 1.1,
+   "at": 0.2
+  },
+  {
+   "vai": "vl4",
+   "text": "Lục đan là gì?",
+   "nv": "vl"
+  }
+ ],
+ "ma": "s22"
+}

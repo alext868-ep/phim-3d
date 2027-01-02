@@ -284,9 +284,9 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 36: **SẴN ĐỂ MAC RENDER (nháp)** — 57 shot, giọng ~5'10" (thu-3d/shot/tap-36/, chương 78–79 "Khoai nướng"). Cầu lửa quét hắc y (suong-den), huyết châu nuốt, hoá thần thuật (mắt lam), đỉnh núi rạng đông + khoai nướng.
 - Tập 37: **SẴN ĐỂ MAC RENDER (nháp)** — 68 shot (thu-3d/shot/tap-37/, chương 79–80 "Huyết luyện") · hết lô chương 71–80. Mới: cổng Đằng gia thành (`cho-huyen` cong: tường đá, biển 滕家城, bia 禁鬥, cờ vàng), `kim-giao` (kim quang lượn như giao long, có `doi` lao tới điểm), tế luyện phi kiếm thuấn di cửa → cửa sổ đổi màu, sương máu + phù máu, nhả kiếm từ miệng. de-tu-dang-gia, tu-si-truc-co-dang.
 - Tập 38: **SẴN ĐỂ MAC RENDER (nháp)** — 73 shot, giọng ~7'55" (thu-3d/shot/tap-38/, chương 81–82 "Đoạt cơ"). Mới: bối cảnh `hoang-mac` (rung_xa: bìa rừng sương tím), `man-hoang` (ngoai: nhìn từ bìa), `cu-kiem` (cự kiếm Nguyên Anh + lôi cầu tím + biển điện), `day-lam` (lam tuyến đằng: keo/quat/sang); Đằng Lệ nội giáp vàng = tô màu `mau`; dang-le, dang-giap-at, chu-sap-sach; giọng dl/dga/css/ddg.
-- Tập 39: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-39.md, chương 83 – giữa 84 "Thi mị")
-- Tập 40: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-40.md, cuối chương 84 – 85 – đầu 86 "Lời nguyền")
-- Tập 41: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-41.md, cuối chương 86 – 87 "Phế tích")
+- Tập 39: **SẴN ĐỂ MAC RENDER (nháp)** — 79 shot, giọng ~7'37" (thu-3d/shot/tap-39/, chương 83 – giữa 84 "Thi mị"). Mới: hiệu ứng `qua-cau` (lục đan xanh), `man-hoang` trong (bãi trống giữa rừng, khúc gỗ nằm ngang vòng ngoài). Thi mị tạm dùng hac-y-nhan nhuộm — Mac có mẫu riêng thì thay.
+- Tập 40: **SẴN ĐỂ MAC RENDER (nháp)** — 84 shot, giọng ~7'58" (thu-3d/shot/tap-40/, cuối chương 84 – 86 "Lời nguyền"). Hốc cây = hang-da tô nâu (tạm).
+- Tập 41: **SẴN ĐỂ MAC RENDER (nháp)** — 66 shot, giọng ~7'25" (thu-3d/shot/tap-41/, cuối chương 86 – 87 "Phế tích"). Mới: bối cảnh `phe-tich` (tháp đổ, 2 tượng, thạch châu, o.cot cột sáng chữa thương, o.han sương lạnh, o.tuong vách đá), `man-hoang` song (suối).
 - Tập 42: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-42.md, chương 88 – giữa 89 "Quái nhân da lam")
 - Tập 43: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-43.md, cuối chương 89 – 90 "Hàn đan") · **hết lô chương 81–90**
 - Tập 44: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-44.md, chương 91 "Cực âm linh lực") · bắt đầu lô chương 91–100 (tóm tắt: truyen/tom-tat-chuong-91-100.md)

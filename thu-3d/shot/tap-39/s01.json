@@ -1,0 +1,99 @@
+{
+ "dai": 3.2,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "day-lam",
+   "diem": [
+    [
+     0.6,
+     0.05,
+     0.6
+    ],
+    [
+     1.4,
+     0.05,
+     0.2
+    ],
+    [
+     2.4,
+     0.05,
+     0.4
+    ],
+    [
+     6.4,
+     0.05,
+     0.1
+    ]
+   ],
+   "sang": 0.4
+  }
+ ],
+ "nv": {
+  "dl": {
+   "ma": "dang-le",
+   "mau": [
+    1.0,
+    0.86,
+    0.45
+   ],
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       7.6,
+       0.3,
+       0.2
+      ],
+      [
+       3.2,
+       5.4,
+       0.3,
+       0.2
+      ]
+     ],
+     "lech": -90
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    6.6,
+    0.6,
+    1.8
+   ],
+   "nhin": [
+    5.8,
+    0.2,
+    0.2
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Thiếu chủ Đằng gia — Đằng Lệ, Trúc Cơ hậu kỳ — đuổi giết Vương Lâm vào Man Hoang tùng lâm. Vương Lâm để lại một cái bẫy: lam tuyến đằng.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

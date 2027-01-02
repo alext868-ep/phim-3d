@@ -1,0 +1,141 @@
+{
+ "dai": 9.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0,
+    2,
+    -3
+   ],
+   "r": 4,
+   "cao": 3,
+   "n": 200,
+   "mau": "xanh"
+  },
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    3,
+    -6
+   ],
+   "r": 2.4,
+   "tu": 0,
+   "noi": [
+    [
+     0.2,
+     9
+    ]
+   ]
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    2.5,
+    -3
+   ],
+   "tu": 7.6,
+   "mau": "trang",
+   "co": 6
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "tam-to",
+   "mau": [
+    0.3,
+    0.35,
+    0.3
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -3
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ]
+  },
+  "b": {
+   "ma": "phac-nam-tu",
+   "mau": [
+    0.3,
+    0.3,
+    0.35
+   ],
+   "co": 1.3,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      4,
+      -7
+     ],
+     "huong": -30,
+     "tay": "buong"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      4,
+      -7
+     ],
+     "den": [
+      6,
+      -10
+     ],
+     "t0": 3,
+     "t1": 5
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.0,
+    5
+   ],
+   "nhin": [
+    0,
+    2.2,
+    -3
+   ],
+   "fov": 56
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.3) brightness(0.9)"
+ },
+ "chu": [
+  {
+   "text": "Lục đan (tạc đan)",
+   "kieu": "goc",
+   "tu": 0.6,
+   "den": 3.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Cách kết đan riêng của ma đạo nước cấp bốn — còn gọi là tạc đan. Nó khác kim đan chính thống: kim đan chỉ có một, còn lục đan không giới hạn số lượng. Ta nhớ có một tên điên ở nước cấp bốn có mấy vạn viên — tuy chỉ là Kết Đan, mà ngay Anh biến nước cấp năm cũng không muốn chọc. Lục đan ngoài tăng tu vi — tác dụng lớn nhất là tự bạo. Vạn viên cùng nổ — hắc hắc, uy lực ấy không phải chuyện đùa.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s23"
+}

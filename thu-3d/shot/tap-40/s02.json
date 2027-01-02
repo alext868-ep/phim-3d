@@ -1,0 +1,51 @@
+{
+ "dai": 2.6,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.2,
+    1.5
+   ],
+   "nhin": [
+    0,
+    1.1,
+    0
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0)"
+ },
+ "chu": [
+  {
+   "text": "TIÊN NGHỊCH",
+   "phu": "Tập 40: Lời nguyền",
+   "kieu": "tieu-de",
+   "tu": 0.2,
+   "den": 2.4
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "trong",
+    0.2,
+    0.6
+   ],
+   [
+    "chuong",
+    0.3,
+    0.3,
+    2.5
+   ]
+  ],
+  "nhac": "im"
+ },
+ "ma": "s02"
+}

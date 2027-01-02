@@ -1,0 +1,100 @@
+{
+ "dai": 3.0,
+ "boicanh": "man-hoang",
+ "gio": "trang-dem",
+ "bc": {
+  "trong": true
+ },
+ "hu": [
+  {
+   "loai": "cu-kiem",
+   "vi": [
+    3.5,
+    12,
+    -0.5
+   ],
+   "dai": 16,
+   "dich": [
+    7.5,
+    3.5
+   ],
+   "bien": 6,
+   "tu": -3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    7.5,
+    1.2,
+    3.6
+   ],
+   "tu": 1.6,
+   "mau": "lam2",
+   "co": 0.2
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7.5,
+      3.5
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.75) hue-rotate(-10deg) brightness(1.35)"
+ },
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Điên rồi — thằng nhóc này điên thật rồi!",
+   "to": 1.2,
+   "at": 0.2
+  }
+ ],
+ "ma": "s62"
+}

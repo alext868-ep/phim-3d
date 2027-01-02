@@ -1,0 +1,99 @@
+{
+ "dai": 3.4,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 1.0
+ },
+ "hu": [
+  {
+   "loai": "hut-tui",
+   "nv": "vl",
+   "tay": "nguc",
+   "tu_vi": [
+    0,
+    1.0,
+    0.2
+   ],
+   "r": 4,
+   "tu": 0
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0,
+    1.2,
+    0
+   ],
+   "r": 1.6,
+   "cao": 1.4,
+   "n": 120,
+   "mau": "lam2"
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 180
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "cham": [
+  [
+   0.3,
+   3.0,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 1.6,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.25) saturate(0.8) hue-rotate(-12deg)"
+ },
+ "ma": "s59"
+}

@@ -690,3 +690,15 @@ export function chayTan(k, ctx, o) {
     const a = clamp(d / 0.25, 0.05, 1) * clamp((het - t) / 0.9, 0.05, 1); g.scale.set(0.75 + 0.25 * a, a, 0.75 + 0.25 * a); if (d >= chay) nv.vrm.scene.visible = false;
     if (d >= chay * 0.6) for (let i = 0; i < 110; i++) { const e = d - chay * 0.6 - hash(i, 3) * 0.5; if (e < 0 || e > 2.2) continue; const f = 1 - e / 2.2; const c = hash(i, 9) < 0.3 && e < 0.9 ? [1, 0.42, 0.1] : [0.1, 0.09, 0.09]; k.DUST.emit(V(q.x + (hash(i, 4) - 0.5) * 0.7 + Math.sin(e * 3 + i) * 0.15, q.y + hash(i, 5) * 1.6 + e * (0.5 + hash(i, 6) * 0.7), q.z + (hash(i, 7) - 0.5) * 0.7), 0.02 + hash(i, 8) * 0.045, c, 0.9 * f); } });
 }
+
+// ===== chương 83–86 =====
+// quả cầu sáng (lục đan thi mị; huyết/nhục/cốt/hồn cầu của đoạt cơ; hình thoi nguyền rủa): o {vi [x,y,z] | duong [[t,x,y,z]...], mau [r,g,b], r, hinh 'cau'|'thoi', tu, den, vao [t, x,y,z] (bay vào điểm rồi tan), co [[t, hệ số]] (co giãn)}
+export function quaCau(k, o) {
+  const c = o.mau || [0.3, 1, 0.45]; const R = o.r ?? 0.12; const mat = new THREE.MeshBasicMaterial({ color: new THREE.Color(c[0], c[1], c[2]), transparent: true, opacity: 0.9 });
+  const geo = o.hinh === 'thoi' ? new THREE.OctahedronGeometry(R, 0) : new THREE.SphereGeometry(R, 20, 14); const m = new THREE.Mesh(geo, mat); if (o.hinh === 'thoi') m.scale.set(0.6, 1, 0.15); k.scene.add(m);
+  k.capNhat.push(t => { const an = t < (o.tu ?? 0) || t > (o.den ?? 1e9); m.visible = !an; if (an) return; let P = o.duong ? noiDuong(o.duong, t) : V3(o.vi || [0, 1.5, 0]); let s = Math.min(1, (t - (o.tu ?? 0)) / 0.4);
+    for (const [tt, v] of (o.co || [])) if (t >= tt) s *= v;
+    if (o.vao && t >= o.vao[0]) { const u = clamp((t - o.vao[0]) / 0.6, 0, 1); P = P.lerp(V(o.vao[1], o.vao[2], o.vao[3]), u); s *= 1 - u; }
+    m.position.copy(P); m.scale.setScalar(Math.max(0.001, s)); if (o.hinh === 'thoi') m.scale.set(0.6 * s, s, 0.15 * s); m.rotation.y = t * 0.8;
+    k.FX.emit(P, R * 2.2 * s, c, 0.45); for (let i = 0; i < 10; i++) { const a = i / 10 * 6.283 + t * 2; k.FX.emit(P.clone().add(V(Math.cos(a) * R * 1.6 * s, Math.sin(a * 1.3) * R * s, Math.sin(a) * R * 1.6 * s)), R * 0.4 * s, c, 0.7); } });
+}

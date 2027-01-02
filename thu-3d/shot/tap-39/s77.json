@@ -1,0 +1,61 @@
+{
+ "dai": 7.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    4.6,
+    -6
+   ],
+   "r": 2.6,
+   "tu": 0,
+   "noi": [
+    [
+     2.4,
+     7
+    ]
+   ]
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.6,
+    2.0,
+    0.5
+   ],
+   "nhin": [
+    0,
+    4.6,
+    -6
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Tư Đồ Nam im lặng — như lần đầu quen biết Vương Lâm.",
+   "at": 0.3
+  },
+  {
+   "vai": "tdn",
+   "text": "Ngươi đã đạt rồi. Tâm thái thế này — đủ đứng vững ở giới tu chân.",
+   "to": 0.85
+  },
+  {
+   "vai": "dan",
+   "text": "Với Vương Lâm — lần đầu tiên, lão kính phục. Lão tự hỏi: nếu là mình — lúc ấy nhất định không dám cược."
+  }
+ ],
+ "ma": "s77"
+}

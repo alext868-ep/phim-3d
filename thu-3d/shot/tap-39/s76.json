@@ -1,0 +1,74 @@
+{
+ "dai": 8.0,
+ "boicanh": "man-hoang",
+ "gio": "trang-dem",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -1,
+      0.5
+     ],
+     "huong": 60
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.3,
+    "relaxed": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.75) hue-rotate(-10deg) brightness(1.35)"
+ },
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Cơ hội giết Đằng Lệ chỉ có một lần. Lỡ lúc ấy — linh lực hắn hồi lại thì không còn cơ hội nữa. Người này đuổi giết ta nhiều ngày — để hắn đi, sau này ắt là đại hoạ. Chi bằng cược một lần. Hơn nữa — tốc độ cự kiếm chém xuống tuỳ linh lực trong người hắn; lúc ấy hắn đã dầu cạn đèn tắt — nhất định không nhanh bằng phi kiếm của ta.",
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s76"
+}

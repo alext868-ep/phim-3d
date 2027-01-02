@@ -1,0 +1,193 @@
+{
+ "dai": 7.0,
+ "boicanh": "trong-nha",
+ "gio": "chieu",
+ "bc": {
+  "cuaSang": "#f0d8a8",
+  "den": false,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "ban",
+   "vi": [
+    0.4,
+    0,
+    0.6
+   ],
+   "w": 1.2,
+   "d": 0.7,
+   "h": 0.72
+  },
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    0.2,
+    0.75,
+    0.6
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    0.4,
+    0.75,
+    0.6
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    0.6000000000000001,
+    0.75,
+    0.6
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "bat",
+   "vi": [
+    0.8,
+    0.75,
+    0.6
+   ]
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.4,
+    1.4,
+    0.6
+   ],
+   "tu": 4.0,
+   "mau": "trang",
+   "co": 4
+  }
+ ],
+ "nv": {
+  "n0": {
+   "ma": "dan-lang-1",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      -0.29999999999999993,
+      0.42,
+      0.6
+     ],
+     "huong": 90,
+     "tay": "an"
+    }
+   ],
+   "bieucam": [
+    [
+     4.0,
+     {
+      "surprised": 0.6
+     }
+    ]
+   ]
+  },
+  "n1": {
+   "ma": "dan-lang-2",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.1,
+      0.42,
+      0.6
+     ],
+     "huong": -90,
+     "tay": "an"
+    }
+   ],
+   "bieucam": [
+    [
+     4.0,
+     {
+      "surprised": 0.6
+     }
+    ]
+   ]
+  },
+  "n2": {
+   "ma": "dan-lang-3",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.4,
+      0.42,
+      0.0
+     ],
+     "huong": 0,
+     "tay": "an"
+    }
+   ],
+   "bieucam": [
+    [
+     4.0,
+     {
+      "surprised": 0.6
+     }
+    ]
+   ]
+  },
+  "n3": {
+   "ma": "dan-lang-4",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0.4,
+      0.42,
+      1.2
+     ],
+     "huong": 180,
+     "tay": "an"
+    }
+   ],
+   "bieucam": [
+    [
+     4.0,
+     {
+      "surprised": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.8,
+    1.5,
+    2.2
+   ],
+   "nhin": [
+    0.4,
+    0.9,
+    0.6
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.8,
+  "loc": "sepia(0.4) saturate(0.5)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Trong đầu Vương Lâm nảy ra một suy đoán táo bạo: một ngày nọ, rất nhiều người đang ngồi trước mâm cơm — tai hoạ đột ngột ập xuống; không ai hay biết gì — cả toà thành đã thành một phế tích chết lặng.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s31"
+}

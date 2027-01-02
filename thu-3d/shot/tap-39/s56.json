@@ -1,0 +1,67 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "trang-dem",
+ "bc": {
+  "trong": true
+ },
+ "nv": {
+  "dlt": {
+   "ma": "dang-le-tham-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -7.0,
+      -0.5
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "surprised": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dlt",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dlt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.75) hue-rotate(-10deg) brightness(1.35)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Lục đan của thi mị tự bạo — tuy không bằng một đòn toàn lực của Kết Đan, cũng có một nửa uy lực ấy. Nếu không có vô số pháp bảo, đổi người khác đã mất mạng tại chỗ.",
+   "at": 0.2
+  },
+  {
+   "vai": "dl",
+   "text": "Lỡ cái xác thối kia ném thêm một viên nữa… hôm nay ta chết ở đây.",
+   "nghi": true,
+   "nv": "dlt"
+  }
+ ],
+ "ma": "s56"
+}

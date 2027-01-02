@@ -1,0 +1,93 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "trua",
+ "bc": {
+  "song": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      3.3,
+      0.5,
+      0.5
+     ],
+     "huong": 90,
+     "tay": "dui"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.4
+   }
+  }
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    3.3,
+    0,
+    0.5
+   ],
+   "cao": 0.5
+  }
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 1.4,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "suoi",
+    0.4
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Trương Hổ… không biết giờ còn sống hay đã chết.",
+   "nghi": true,
+   "at": 0.4,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s79"
+}

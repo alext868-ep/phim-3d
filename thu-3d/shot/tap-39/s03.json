@@ -1,0 +1,139 @@
+{
+ "dai": 4.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {
+  "song": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      3.3,
+      0.5
+     ],
+     "huong": 90,
+     "p": {
+      "spine": [
+       0.6,
+       0,
+       0
+      ],
+      "handR": [
+       -0.05,
+       0.5,
+       0.5
+      ],
+      "fingR": "cam"
+     }
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      3.3,
+      0.5
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "t0": 2.4
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      3.3,
+      0.5
+     ],
+     "huong": -90,
+     "p": {
+      "head": [
+       0,
+       0.5,
+       0
+      ]
+     },
+     "t0": 2.8
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "ho-lo",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.03
+      ]
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     2.8,
+     {
+      "angry": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -40,
+    "xa": 1.6,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "suoi",
+    0.4
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Hai ngày sau.",
+   "at": 0.3
+  },
+  {
+   "vai": "vl4",
+   "text": "Đúng là âm hồn bất tán.",
+   "to": 0.85,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s03"
+}

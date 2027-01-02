@@ -1,0 +1,113 @@
+{
+ "dai": 3.6,
+ "boicanh": "man-hoang",
+ "gio": "trang-dem",
+ "bc": {
+  "trong": true
+ },
+ "hu": [
+  {
+   "loai": "cu-kiem",
+   "vi": [
+    7.0,
+    4.5,
+    3.5
+   ],
+   "dai": 10,
+   "dich": [
+    7.5,
+    3.5
+   ],
+   "bien": 6,
+   "tu": -3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    7.45,
+    1.8,
+    3.6
+   ],
+   "tu": 0.4,
+   "mau": "do",
+   "co": 0.04
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7.5,
+      3.5
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 1.0,
+    "happy": 0.4
+   }
+  }
+ },
+ "cham": [
+  [
+   0,
+   3.6,
+   0.55
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.75) hue-rotate(-10deg) brightness(1.35)"
+ },
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Chết đi!",
+   "to": 0.9,
+   "at": 1.6,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s65"
+}

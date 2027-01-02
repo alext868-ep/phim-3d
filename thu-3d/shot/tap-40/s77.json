@@ -1,0 +1,83 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "may-xam",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co-den",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.02,
+       1.25,
+       0.18
+      ],
+      "fingR": "palm",
+      "head": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Tư Đồ… ba năm trước tốn quá nhiều nguyên anh tinh hoa; nhất là lúc ta bế quan lại thi pháp che giấu nguyền rủa — càng suy yếu. Đã ngủ say hơn hai năm, không biết bao giờ tỉnh. May mà tâm pháp Hoàng Tuyền Thăng Khiếu Quyết ta đã nhớ hết. Việc quan trọng nhất bây giờ — là tìm đất cực âm, tu luyện Hoàng Tuyền Thăng Khiếu Quyết.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s77"
+}

@@ -1,0 +1,67 @@
+{
+ "dai": 4.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {
+  "song": true
+ },
+ "hu": [
+  {
+   "loai": "kim-giao",
+   "nv": "dlt",
+   "r": 0.9,
+   "toc": 0.8,
+   "tu": -2
+  }
+ ],
+ "nv": {
+  "dlt": {
+   "ma": "dang-le-tham-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.0,
+      0.4
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 1.0
+   },
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dlt",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dlt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Lòng hận Vương Lâm của y đã vượt trên tất cả. Từ nhỏ đến lớn — là thiên chi kiêu tử — y chưa bao giờ nhục nhã, thảm hại đến thế. Tất cả — là nhờ Vương Lâm ban cho.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s06"
+}

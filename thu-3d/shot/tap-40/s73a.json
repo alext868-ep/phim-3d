@@ -1,0 +1,41 @@
+{
+ "dai": 1.7,
+ "boicanh": "man-hoang",
+ "gio": "sang",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "la-bay",
+   "n": 30,
+   "tu": 0
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    1.0,
+    2.2
+   ],
+   "nhin": [
+    0,
+    0.1,
+    0
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "loc": "saturate(1.1)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Thời gian vội vã, năm tháng như ca — thoắt cái, ba năm trôi qua.",
+   "at": 0.1
+  }
+ ],
+ "ma": "s73a"
+}

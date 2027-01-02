@@ -1,0 +1,103 @@
+{
+ "dai": 4.6,
+ "boicanh": "dinh-nui",
+ "gio": "hoang-hon",
+ "bc": {
+  "r": 4.5
+ },
+ "hu": [
+  {
+   "loai": "qua-cau",
+   "duong": [
+    [
+     0,
+     0,
+     6,
+     0
+    ],
+    [
+     1.6,
+     0,
+     3.15,
+     0.02
+    ],
+    [
+     9,
+     0,
+     3.15,
+     0.02
+    ]
+   ],
+   "hinh": "thoi",
+   "r": 0.06,
+   "mau": [
+    0.9,
+    0.15,
+    0.2
+   ]
+  }
+ ],
+ "nv": {
+  "na": {
+   "ma": "dang-hoa-nguyen",
+   "co": 0.22,
+   "mau": [
+    0.75,
+    0.45,
+    1.0
+   ],
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": -90,
+     "cao": 2.8
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.7
+   },
+   "bieucam": [
+    [
+     1.8,
+     {
+      "happy": 0.5,
+      "angry": 0.8
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.9,
+    3.0,
+    0.5
+   ],
+   "nhin": [
+    0,
+    3.1,
+    0
+   ],
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "hue-rotate(40deg) saturate(1.3) brightness(0.75)"
+ },
+ "thoai": [
+  {
+   "vai": "na",
+   "text": "Giết người Đằng gia — tất chịu Đằng Hoá Nguyên ta nguyền rủa!",
+   "to": 1.1,
+   "at": 2.0,
+   "nv": "na"
+  }
+ ],
+ "ma": "s54"
+}

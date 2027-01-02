@@ -1,0 +1,170 @@
+{
+ "dai": 4.0,
+ "boicanh": "man-hoang",
+ "gio": "trang-dem",
+ "bc": {
+  "trong": true
+ },
+ "hu": [
+  {
+   "loai": "qua-cau",
+   "vi": [
+    1.0,
+    0.9,
+    -0.6
+   ],
+   "mau": [
+    0.3,
+    1,
+    0.45
+   ],
+   "r": 0.09
+  },
+  {
+   "loai": "phi-kiem-la",
+   "duong": [
+    [
+     0.4,
+     4.7,
+     1.3,
+     0.5
+    ],
+    [
+     2.4,
+     2.7,
+     1.4,
+     0.5
+    ]
+   ],
+   "mau": [
+    [
+     0,
+     "luc"
+    ]
+   ],
+   "co": 0.7,
+   "tu": 0.4
+  },
+  {
+   "loai": "ngoc-phu-9",
+   "vi": [
+    4.4,
+    1.9,
+    0.5
+   ],
+   "tu": 2.0,
+   "hang": 2.4
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      5.2,
+      0.5
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.1,
+       1.4,
+       0.5
+      ],
+      "fingR": "chi"
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      5.2,
+      0.5
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.1,
+       1.35,
+       0.4
+      ],
+      "handL": [
+       0.1,
+       1.35,
+       0.4
+      ],
+      "fingR": "chi",
+      "fingL": "chi"
+     },
+     "t0": 1.4
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  },
+  "dlt": {
+   "ma": "dang-le-tham-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5.2,
+      0.5
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.8,
+    "sad": 0.3
+   }
+  }
+ },
+ "cham": [
+  [
+   0.6,
+   3.0,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -40,
+    "xa": 1.5,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.75) hue-rotate(-10deg) brightness(1.35)"
+ },
+ "ma": "s33"
+}

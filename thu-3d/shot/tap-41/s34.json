@@ -1,0 +1,115 @@
+{
+ "dai": 9.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    4.6,
+    -6
+   ],
+   "r": 2.0,
+   "tu": 0
+  },
+  {
+   "loai": "qua-cau",
+   "r": 0.4,
+   "mau": [
+    1,
+    0.25,
+    0.2
+   ],
+   "vi": [
+    -3,
+    2,
+    -3
+   ]
+  },
+  {
+   "loai": "qua-cau",
+   "r": 0.4,
+   "mau": [
+    0.8,
+    0.85,
+    0.95
+   ],
+   "vi": [
+    -1,
+    2,
+    -3
+   ]
+  },
+  {
+   "loai": "qua-cau",
+   "r": 0.4,
+   "mau": [
+    0.3,
+    0.5,
+    1.0
+   ],
+   "vi": [
+    1,
+    2,
+    -3
+   ]
+  },
+  {
+   "loai": "qua-cau",
+   "r": 0.4,
+   "mau": [
+    0.7,
+    0.3,
+    1.0
+   ],
+   "vi": [
+    3,
+    2,
+    -3
+   ]
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2,
+    4
+   ],
+   "nhin": [
+    0,
+    2.6,
+    -3
+   ],
+   "fov": 52
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "brightness(1)"
+ },
+ "chu": [
+  {
+   "text": "Thiên âm · Địa âm · Huyền âm · Hoàng âm",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 8.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Tư Đồ Nam từng giảng kỹ lúc cậu bế quan: đất cực âm có bốn loại — thiên âm, địa âm, huyền âm, hoàng âm. Hoàng âm đơn giản nhất: nơi chết nhiều sinh linh — chết càng nhiều càng tốt. Huyền âm khó hơn, phần lớn ở nơi cực lạnh. Địa âm càng khó — là khí toả ra từ vực sâu dưới đất, cần cơ duyên cực lớn. Còn thiên âm — gần như không thể có: phải đủ cả địa, huyền, hoàng cùng lúc mới biến hoá được. Phẩm càng cao — càng có lợi cho người tu.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s34"
+}

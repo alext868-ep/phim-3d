@@ -1,0 +1,130 @@
+{
+ "dai": 4.6,
+ "boicanh": "man-hoang",
+ "gio": "trang-dem",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -6,
+      0.5
+     ],
+     "den": [
+      -1,
+      0.5
+     ],
+     "t0": 0,
+     "t1": 1.6
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1,
+      0.5
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.05,
+       1.5,
+       0.15
+      ],
+      "fingR": "cam",
+      "head": [
+       -0.35,
+       0,
+       0
+      ]
+     },
+     "t0": 1.8
+    },
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -1,
+      0.5
+     ],
+     "huong": 60,
+     "t0": 3.2
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "ho-lo",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.03
+      ]
+     }
+    ]
+   ],
+   "mau": [
+    0.9,
+    0.9,
+    0.95
+   ]
+  },
+  "dlt": {
+   "ma": "dang-le-tham-hai",
+   "mau": [
+    0.62,
+    0.82,
+    1.0
+   ],
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      0.6,
+      -0.4
+     ],
+     "huong": -90
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 1,
+    "sad": 0.8
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -2.4,
+    1.6,
+    3.4
+   ],
+   "nhin": [
+    -0.4,
+    0.9,
+    0
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.75) hue-rotate(-10deg) brightness(1.35)"
+ },
+ "ma": "s74"
+}

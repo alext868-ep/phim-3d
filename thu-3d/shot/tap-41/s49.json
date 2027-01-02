@@ -1,0 +1,95 @@
+{
+ "dai": 4.6,
+ "boicanh": "phe-tich",
+ "gio": "sang",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.1,
+       0.95,
+       0.35
+      ],
+      "handL": [
+       0.1,
+       0.95,
+       0.35
+      ],
+      "fingR": "cam",
+      "fingL": "cam",
+      "head": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "sach",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.04
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "tayP",
+    "goc": -35,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "tayP",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Chính là cuốn trận pháp cậu dùng trung phẩm linh thạch đổi được ở Đằng gia thành hai năm trước. Trong sách vẽ tỉ mỉ mấy trận pháp, có trận đồ, cách bày đặt giới thiệu rất đầy đủ.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s49"
+}

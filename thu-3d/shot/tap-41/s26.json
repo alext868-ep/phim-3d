@@ -1,0 +1,82 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "chieu",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3,
+      -9
+     ],
+     "huong": -160,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "nhin": [
+    [
+     0,
+     [
+      -11.5,
+      9.6,
+      -11.8
+     ]
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.2,
+    "relaxed": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Thứ này quá lớn — nhìn là biết không mang đi được. Nguyên lý chữa thương của nó ta còn chưa hiểu thấu — cưỡng ép tháo xuống, không biết có mất tác dụng không…",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s26"
+}

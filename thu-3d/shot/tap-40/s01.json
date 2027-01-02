@@ -1,0 +1,72 @@
+{
+ "dai": 3.2,
+ "boicanh": "man-hoang",
+ "gio": "trang-dem",
+ "bc": {},
+ "nv": {
+  "dlt": {
+   "ma": "dang-le-tham-hai",
+   "mau": [
+    0.62,
+    0.82,
+    1.0
+   ],
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      0.6,
+      -0.4
+     ],
+     "huong": -90
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 1,
+    "sad": 0.8
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dlt",
+    "bo": "dau",
+    "goc": 10,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dlt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Lâm liều mạng đánh cược — giết được Đằng Lệ, đóng băng y. Tư Đồ Nam nói: dùng y làm lô đỉnh cho đoạt cơ đại pháp — đáng.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

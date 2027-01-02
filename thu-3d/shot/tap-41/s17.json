@@ -1,0 +1,75 @@
+{
+ "dai": 6.0,
+ "boicanh": "phe-tich",
+ "gio": "chieu",
+ "bc": {},
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      8
+     ],
+     "huong": 200,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "relaxed": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.75,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Cột sáng này hiện ra — chắc chắn liên quan tới ánh mặt trời. Nơi này dù đã thành phế tích — vẫn còn vài thứ giống pháp khí chưa mất tác dụng, hấp thụ nắng mà hiện ra cảnh thần kỳ này.",
+   "nghi": true,
+   "at": 0.3,
+   "nv": "vl"
+  },
+  {
+   "vai": "dan",
+   "text": "Thú biết chỗ này chữa được thương rất nhiều — chỉ một ngày, Vương Lâm đã thấy không dưới hai mươi con thú bị thương tìm tới."
+  }
+ ],
+ "ma": "s17"
+}

@@ -1,0 +1,116 @@
+{
+ "dai": 3.2,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "qua-cau",
+   "duong": [
+    [
+     0,
+     2,
+     1.6,
+     0
+    ],
+    [
+     2.0,
+     14,
+     1.6,
+     0
+    ]
+   ],
+   "r": 0.07,
+   "mau": [
+    0.15,
+    0.15,
+    0.15
+   ],
+   "den": 2.0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung-kiem",
+     "duong": [
+      [
+       0,
+       -2,
+       0.3,
+       0
+      ],
+      [
+       2.2,
+       12,
+       0.3,
+       0
+      ]
+     ],
+     "lech": 0
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      12,
+      0
+     ],
+     "huong": 90,
+     "tay": "buong",
+     "t0": 2.3
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    4,
+    1.6,
+    4
+   ],
+   "nhin": [
+    8,
+    1.2,
+    0
+   ],
+   "fov": 50
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Bằng đoạt cơ đại pháp, sau ba năm chôn mình dưới đất, Vương Lâm đã Trúc Cơ. Cậu đi tìm đất cực âm — luồng sáng dẫn đường đen hẳn, rồi tan.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

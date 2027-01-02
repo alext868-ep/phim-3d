@@ -1,0 +1,88 @@
+{
+ "dai": 4.6,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 1.0
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5,
+      -6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      -5,
+      -6
+     ],
+     "den": [
+      0,
+      0
+     ],
+     "t0": 0.4,
+     "t1": 3.6
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 180,
+     "tay": "buong",
+     "t0": 3.6
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    3,
+    2.2,
+    4
+   ],
+   "nhin": [
+    -2,
+    1.2,
+    -2
+   ],
+   "fov": 52
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.25) saturate(0.8) hue-rotate(-12deg)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vị trí này — phân tích xong, cậu thấy hợp với thân thể mình nhất. Hoàng Tuyền Thăng Khiếu Quyết đòi hỏi đất cực âm phải tuần tự tiệm tiến — điều Tư Đồ Nam dặn đi dặn lại trước khi ngủ say.",
+   "at": 0.4
+  }
+ ],
+ "ma": "s43"
+}

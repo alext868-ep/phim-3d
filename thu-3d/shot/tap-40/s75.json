@@ -1,0 +1,88 @@
+{
+ "dai": 4.6,
+ "boicanh": "man-hoang",
+ "gio": "may-xam",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "hao-quang",
+   "nv": "vl",
+   "tu": 0.3,
+   "mau": "lam"
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co-den",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.3,
+    "happy": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "chu": [
+  {
+   "text": "Trúc Cơ",
+   "kieu": "goc",
+   "tu": 1.6,
+   "den": 4.2
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Đoạt cơ đại pháp — quả nhiên thần kỳ. Cuối cùng… đã tới Trúc Cơ kỳ.",
+   "at": 0.6,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s75"
+}

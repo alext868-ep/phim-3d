@@ -1,0 +1,89 @@
+{
+ "dai": 5.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {
+  "song": true
+ },
+ "hu": [
+  {
+   "loai": "kim-giao",
+   "nv": "dlt",
+   "r": 0.9,
+   "toc": 0.8,
+   "tu": -2
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    1.8,
+    1.7,
+    0.6
+   ],
+   "r": 0.2,
+   "cao": 0.6,
+   "n": 8,
+   "mau": "xam"
+  }
+ ],
+ "nv": {
+  "dlt": {
+   "ma": "dang-le-tham-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.8,
+      0.4
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 1.0,
+    "aa": 0.6
+   },
+   "khong_chop": true
+  }
+ },
+ "cham": [
+  [
+   0,
+   1.2,
+   0.4
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dlt",
+    "bo": "dau",
+    "goc": -15,
+    "xa": 0.6,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dlt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dl",
+   "text": "Chết tiệt! Để ta bắt được ngươi — ta sẽ cho ngươi nếm hết cực hình thế gian, rồi rút hồn phách ngươi luyện sống! Đằng Lệ ta thề ở đây!",
+   "to": 1.2,
+   "at": 1.2,
+   "nv": "dlt"
+  }
+ ],
+ "ma": "s16"
+}

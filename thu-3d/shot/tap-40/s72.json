@@ -1,0 +1,89 @@
+{
+ "dai": 4.0,
+ "boicanh": "hang-da",
+ "gio": "dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "tho-nap",
+   "nv": "vl",
+   "tu": 0.3
+  },
+  {
+   "loai": "hao-quang",
+   "nv": "vl",
+   "tu": 0.6,
+   "mau": "lam"
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "mau": [
+    0.55,
+    0.5,
+    0.45
+   ],
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.35)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Nơi sâu dưới đất tĩnh lặng không ai quấy — Vương Lâm bắt đầu lần bế quan thứ ba.",
+   "at": 0.4
+  }
+ ],
+ "ma": "s72"
+}

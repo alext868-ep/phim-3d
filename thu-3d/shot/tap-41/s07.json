@@ -1,0 +1,38 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "may-xam",
+ "bc": {},
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -10,
+    4,
+    6
+   ],
+   "nhin": [
+    -12,
+    3,
+    -20
+   ],
+   "fov": 56,
+   "den": {
+    "nhin": [
+     8,
+     3,
+     -24
+    ]
+   }
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Một cảnh tận thế — khiến người nhìn kinh hồn.",
+   "at": 0.6
+  }
+ ],
+ "ma": "s07"
+}

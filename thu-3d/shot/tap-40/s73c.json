@@ -1,0 +1,35 @@
+{
+ "dai": 1.7,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "la-bay",
+   "n": 30,
+   "tu": 0
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.6,
+    1.0,
+    2.2
+   ],
+   "nhin": [
+    0,
+    0.1,
+    0
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.4) saturate(1.2)"
+ },
+ "thoai": [],
+ "ma": "s73c"
+}

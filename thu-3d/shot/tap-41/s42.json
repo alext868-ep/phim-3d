@@ -1,0 +1,75 @@
+{
+ "dai": 5.0,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 1.0
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -5,
+      -6
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "mau": [
+    0.85,
+    0.9,
+    1.0
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    8,
+    10,
+    14
+   ],
+   "nhin": [
+    -4,
+    2,
+    -10
+   ],
+   "fov": 60
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.25) saturate(0.8) hue-rotate(-12deg)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Theo lần dò ban ngày, Vương Lâm biết phế tích này cực lớn — chỗ cậu đứng e chưa tới một phần vạn. Và càng vào sâu — hàn khí càng đặc.",
+   "at": 0.3
+  },
+  {
+   "vai": "vl4",
+   "text": "Đây tuyệt đối là — chỗ tu luyện tốt nhất!",
+   "nv": "vl"
+  }
+ ],
+ "ma": "s42"
+}

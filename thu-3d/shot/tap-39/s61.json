@@ -1,0 +1,152 @@
+{
+ "dai": 6.0,
+ "boicanh": "man-hoang",
+ "gio": "trang-dem",
+ "bc": {
+  "trong": true
+ },
+ "hu": [
+  {
+   "loai": "khien-sang",
+   "vi": [
+    -9.200000000000001,
+    1.3,
+    -1.0
+   ],
+   "huong": 90,
+   "r": 1.0,
+   "tu": 0.5
+  },
+  {
+   "loai": "khien-sang",
+   "vi": [
+    -9.4,
+    1.3,
+    -1.0
+   ],
+   "huong": 90,
+   "r": 1.15,
+   "tu": 0.7
+  },
+  {
+   "loai": "khien-sang",
+   "vi": [
+    -9.600000000000001,
+    1.3,
+    -1.0
+   ],
+   "huong": 90,
+   "r": 1.3,
+   "tu": 0.9
+  },
+  {
+   "loai": "cu-kiem",
+   "vi": [
+    3.5,
+    12,
+    -0.5
+   ],
+   "dai": 16,
+   "dich": [
+    7.5,
+    3.5
+   ],
+   "bien": 6,
+   "tu": 1.6
+  }
+ ],
+ "nv": {
+  "dlt": {
+   "ma": "dang-le-tham-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -8.3,
+      -1.0
+     ],
+     "huong": 90,
+     "tay": "buong"
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      -8.3,
+      -1.0
+     ],
+     "huong": -90,
+     "tay": "buong",
+     "t0": 0.2,
+     "tu_huong": 90,
+     "xoay": 0.3
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -8.3,
+      -1.0
+     ],
+     "huong": -90,
+     "p": {
+      "handL": [
+       0.2,
+       1.6,
+       0.55
+      ],
+      "fingL": "chi"
+     },
+     "t0": 1.2
+    }
+   ],
+   "bieucam_co": {
+    "angry": 1.0
+   }
+  }
+ },
+ "cham": [
+  [
+   0.4,
+   3.0,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dlt",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dlt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.75) hue-rotate(-10deg) brightness(1.35)"
+ },
+ "thoai": [
+  {
+   "vai": "dl",
+   "text": "Cược! Xem kiếm ngươi đâm trúng ta trước — hay cự kiếm ta chém trúng ngươi trước! Ngươi mà thuấn di — lúc ấy không điều khiển nổi kiếm — ta nhân cơ chạy!",
+   "nghi": true,
+   "at": 0.4,
+   "nv": "dlt"
+  },
+  {
+   "vai": "dan",
+   "text": "Y đã gần như dầu cạn đèn tắt — ở lại thêm là tự tìm đường chết."
+  }
+ ],
+ "ma": "s61"
+}

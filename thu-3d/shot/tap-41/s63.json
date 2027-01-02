@@ -1,0 +1,98 @@
+{
+ "dai": 4.0,
+ "boicanh": "phe-tich",
+ "gio": "sang-suong",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0,
+    1.7,
+    0
+   ],
+   "r": 0.25,
+   "cao": 0.15,
+   "n": 15,
+   "mau": "trang"
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    0,
+    1.6,
+    -0.3
+   ],
+   "cao": 0.4,
+   "n": 6,
+   "co": 0.05,
+   "a": 0.3
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 180
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "mau": [
+    0.85,
+    0.9,
+    1.0
+   ],
+   "bieucam": [
+    [
+     0.6,
+     {
+      "blink": 0,
+      "relaxed": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "ma": "s63"
+}

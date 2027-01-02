@@ -1,0 +1,71 @@
+{
+ "dai": 5.0,
+ "boicanh": "mong-canh",
+ "gio": "sang",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    30,
+    -20
+   ],
+   "tu": 1.6,
+   "mau": "trang",
+   "co": 12
+  },
+  {
+   "loai": "vat-bay",
+   "ten": "tang-da",
+   "duong": [
+    [
+     2.0,
+     0,
+     30,
+     -20
+    ],
+    [
+     4.6,
+     -10,
+     6,
+     -14
+    ]
+   ],
+   "co": 6
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    6,
+    20
+   ],
+   "nhin": [
+    0,
+    14,
+    -20
+   ],
+   "fov": 60
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.3) hue-rotate(160deg) saturate(0.5)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Trong đầu Vương Lâm bất giác hiện ra một cảnh tượng……",
+   "at": 0.3
+  }
+ ],
+ "ma": "s24"
+}

@@ -1,0 +1,88 @@
+{
+ "dai": 3.0,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {
+  "song": true
+ },
+ "hu": [
+  {
+   "loai": "kim-giao",
+   "nv": "dlt",
+   "r": 0.9,
+   "toc": 0.8,
+   "tu": -2
+  }
+ ],
+ "nv": {
+  "dlt": {
+   "ma": "dang-le-tham-hai",
+   "hd": [
+    {
+     "hd": "ngoi-xom",
+     "vi": [
+      3.4,
+      0.2
+     ],
+     "huong": 90,
+     "p": {
+      "handL": [
+       0.05,
+       1.3,
+       0.2
+      ],
+      "fingL": "cam",
+      "head": [
+       -0.1,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.8,
+    "sad": 0.3
+   },
+   "bieucam": [
+    [
+     0.6,
+     {
+      "relaxed": 0.5
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dlt",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dlt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "am": {
+  "nen": [
+   [
+    "suoi",
+    0.4
+   ]
+  ]
+ },
+ "ma": "s13"
+}

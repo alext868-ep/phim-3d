@@ -1,0 +1,94 @@
+{
+ "dai": 8.0,
+ "boicanh": "man-hoang",
+ "gio": "trang-dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0.6,
+    1.0,
+    -0.4
+   ],
+   "r": 0.6,
+   "cao": 1.0,
+   "n": 20,
+   "mau": "lam2"
+  }
+ ],
+ "nv": {
+  "dlt": {
+   "ma": "dang-le-tham-hai",
+   "mau": [
+    0.62,
+    0.82,
+    1.0
+   ],
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      0.6,
+      -0.4
+     ],
+     "huong": -90
+    }
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "surprised": 1,
+    "sad": 0.8
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dlt",
+    "bo": "dau",
+    "goc": 10,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dlt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28,
+   "den": {
+    "fov": 26.3
+   }
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.75) hue-rotate(-10deg) brightness(1.35)",
+  "fade_ra": 0.5
+ },
+ "chu": [
+  {
+   "text": "Tập sau: Lời nguyền",
+   "kieu": "giua",
+   "tu": 6.6,
+   "den": 8.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Hoàn toàn được. Hắn là Trúc Cơ hậu kỳ — dùng làm lô đỉnh cho đoạt cơ đại pháp, ngươi thành công rồi thì tu trong cảnh giới Trúc Cơ nhanh hơn người khác; lại ít nhiều lấy được một phần linh căn của hắn — thế thì tư chất ngươi cũng đổi. Thằng nhóc này trẻ thế mà tu vi thế — tư chất ắt kinh người. Ha ha — Vương Lâm, lần này ngươi cược mạng đổi về — đáng!",
+   "at": 0.2
+  }
+ ],
+ "am": {
+  "nhac": "tram",
+  "nhac_to": 0.35
+ },
+ "ma": "s79"
+}

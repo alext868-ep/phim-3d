@@ -1,0 +1,95 @@
+{
+ "dai": 7.0,
+ "boicanh": "phe-tich",
+ "gio": "dem",
+ "bc": {
+  "han": 1.0
+ },
+ "hu": [
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0,
+    1.6,
+    -0.6
+   ],
+   "r": 0.6,
+   "cao": 0.5,
+   "n": 30,
+   "mau": "do"
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-27t-truc-co",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 180
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "blink": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.3,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.25) saturate(0.8) hue-rotate(-12deg)"
+ },
+ "chu": [
+  {
+   "text": "Hoàng Tuyền Thăng Khiếu Quyết",
+   "kieu": "goc",
+   "tu": 1.0,
+   "den": 4.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Hoàng Tuyền Thăng Khiếu Quyết chia chín tầng — cứ tu xong ba tầng là ngưng trong người một viên hàn đan. Khi đủ chín tầng, ba viên hàn đan hoà vào nhau — có tỉ lệ thẳng lên Kết Đan.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s44"
+}

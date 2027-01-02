@@ -1,0 +1,67 @@
+{
+ "dai": 4.6,
+ "boicanh": "man-hoang",
+ "gio": "chieu",
+ "bc": {
+  "song": true
+ },
+ "hu": [
+  {
+   "loai": "kim-giao",
+   "nv": "dlt",
+   "r": 0.9,
+   "toc": 0.8,
+   "tu": -2
+  }
+ ],
+ "nv": {
+  "dlt": {
+   "ma": "dang-le-tham-hai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.0,
+      0.4
+     ],
+     "huong": 90,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.6,
+    "surprised": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dlt",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dlt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Lâm lại không bao giờ đánh chính diện — chỉ đánh lén; thanh kiếm quỷ dị kia phòng không xuể. Bất đắc dĩ, y liều tốn linh lực — thả phi kiếm lượn quanh người cả ngày để phòng thân.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s11"
+}

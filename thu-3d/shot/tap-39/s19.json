@@ -1,0 +1,86 @@
+{
+ "dai": 4.6,
+ "boicanh": "man-hoang",
+ "gio": "trang-dem",
+ "bc": {},
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -1,
+    1.18,
+    0.1
+   ],
+   "tu": 0.2,
+   "mau": "do",
+   "co": 0.06
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1,
+      0
+     ],
+     "huong": 60,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 15,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "saturate(0.75) hue-rotate(-10deg) brightness(1.35)"
+ },
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Tiểu tử — cảm thấy không? Hướng tây bắc có dao động linh lực dày đặc — đi xem.",
+   "at": 0.2
+  },
+  {
+   "vai": "dan",
+   "text": "Những ngày qua, Tư Đồ Nam ngày nào cũng căng đủ mười hai phần tinh thần — nhờ kiến thức của lão mà Vương Lâm tránh được hết hiểm nguy này tới hiểm nguy khác trong rừng."
+  }
+ ],
+ "ma": "s19"
+}

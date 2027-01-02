@@ -1,0 +1,63 @@
+{
+ "dai": 4.0,
+ "boicanh": "dinh-nui",
+ "gio": "hoang-hon",
+ "bc": {
+  "r": 4.5
+ },
+ "nv": {
+  "dhn": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": -90,
+     "tay": "sau"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.8,
+    "sad": 0.4
+   },
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "dhn",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "dhn",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "hue-rotate(40deg) saturate(1.3) brightness(0.75)"
+ },
+ "thoai": [
+  {
+   "vai": "dhn",
+   "text": "Lệ nhi — thái gia gia thề: lên tận trời xanh, xuống tận hoàng tuyền — nhất định báo thù cho con!",
+   "at": 0.3,
+   "nv": "dhn"
+  }
+ ],
+ "ma": "s47"
+}
