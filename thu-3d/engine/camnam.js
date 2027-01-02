@@ -104,7 +104,8 @@ export function capNhatCam(nv) {
     c.obj.parent.updateMatrixWorld(true); c.obj.parent.getWorldQuaternion(_qP);
     const up = c.long.clone().applyQuaternion(_qP); // pháp tuyến lòng bàn tay trong thế giới
     if (c.kieu === 'sach' && up.y < 0.2) { c.obj.quaternion.copy(c.q0); c.obj.position.copy(c.P).sub(c.diem.clone().applyQuaternion(c.q0)); continue; } // sách: tay buông/ úp → kẹp dọc theo bàn tay như cặp sách
-    _qY.setFromAxisAngle(_Y, nv.root.rotation.y + (c.g.yaw || 0)); const loc = _qP.clone().invert().multiply(_qY);
+    _qY.setFromAxisAngle(_Y, nv.root.rotation.y + (c.g.yaw || 0)); if (nv._nghieng && nv._nghieng[0] === c.ten && nv._nghieng[1]) { const h = nv.root.rotation.y; _qY.premultiply(new THREE.Quaternion().setFromAxisAngle(V(Math.cos(h), 0, -Math.sin(h)), nv._nghieng[1])); } // hành động 'rot-tra' (hanhdong.js): đồ thẳng đứng được nghiêng đổ về trước
+    const loc = _qP.clone().invert().multiply(_qY);
     const diem = (c.kieu === 'do' && up.y < -0.2) ? c.vanh : c.diem; // lòng tay úp: cầm miệng/ vành, đồ treo dưới tay; lòng tay ngửa: đáy đặt lên lòng tay
     c.obj.quaternion.copy(loc); c.obj.position.copy(c.P).sub(diem.clone().applyQuaternion(loc)); c.obj.updateMatrixWorld(true); }
 }

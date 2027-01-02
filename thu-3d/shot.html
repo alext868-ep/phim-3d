@@ -41,6 +41,7 @@ import { capNhatCam } from './engine/camnam.js';
 import { moRongDau, danDoanBay, tachNga } from './engine/congthuc.js';
 import { bangThoiGian, mauKhung, nangTran, chenMayDanh, laDanhThat } from './engine/trandau.js';
 import { apAn, chongCuongThi, theoDoiGiu, kiemCuongThi, anQuyetFx } from './engine/anquyet.js';
+import { kiemDienXuat } from './engine/dienxuat.js'; // diễn xuất tự động + kiểm đứng đơ/ trượt chân/ mắt (phim-dien-xuat)
 
 const P = new URLSearchParams(location.search);
 const W = +(P.get('w') || 1920), H = +(P.get('h') || 1080), FPS = +(P.get('fps') || 24);
@@ -252,10 +253,13 @@ if (!DA && (DEM || k.gio === 'chang-vang')) {
     vien.position.copy(c.position).addScaledVector(f, 12).add(V(0, 5, 0)).addScaledVector(r, -3); vien.target.position.copy(c.position).addScaledVector(f, 3); });
 }
 ctx.vis = (id, t0) => { const t = ctx.tt ?? t0; for (const l of LINES) if (l.nv === id && l.vis && t >= l.at && t < l.at + (l.dur || 0)) { const f = Math.floor((t - l.at) * FPS); return [l.vis[f], l.vis[f - 1]]; } return null; }; // hình miệng theo âm tiết (giong.json 'vis', de-xuat/viseme_vi.py)
-ctx.cauNoi = (id, t0) => { const t = ctx.tt ?? t0; for (let i = 0; i < LINES.length; i++) { const l = LINES[i]; if (!(l.nv === id && t >= l.at && t < l.at + (l.dur || 0))) continue; // V2: tách câu theo dấu, ước giờ theo số chữ
+ctx.cauNoi = (id, t0) => { const t = ctx.tt ?? t0; for (let i = 0; i < LINES.length; i++) { const l = LINES[i]; if (!(l.nv === id && !l.nghi && t >= l.at && t < l.at + (l.dur || 0))) continue; /* độc thoại nội tâm: không cử chỉ */ // V2: tách câu theo dấu, ước giờ theo số chữ
     const cs = (l._cau ||= (() => { const ps = (l.text || '').split(/(?<=[.?!…;])\s+/).filter(Boolean); const tong = ps.reduce((a, x) => a + x.length, 0) || 1; let a0 = l.at; return ps.map((x, k) => { const d = (l.dur || 0) * x.length / tong; const o = { i: i * 20 + k, at: a0, dur: d, text: x }; a0 += d; return o; }); })());
     return cs.find(c => t >= c.at && t < c.at + c.dur) || { i: i * 20, at: l.at, dur: l.dur || 0, text: l.text || '' }; } return null; }; // V2 diễn hội thoại
-ctx.cauNguoiKhac = (id, t0) => { const t = ctx.tt ?? t0; for (let i = 0; i < LINES.length; i++) { const l = LINES[i]; if (l.nv && l.nv !== id && l.nv !== 'dan' && t >= l.at && t < l.at + (l.dur || 0)) return { i, at: l.at, dur: l.dur || 0, nv: l.nv }; } return null; };
+ctx.cauNguoiKhac = (id, t0) => { const t = ctx.tt ?? t0; for (let i = 0; i < LINES.length; i++) { const l = LINES[i]; if (l.nv && l.nv !== id && l.nv !== 'dan' && !l.nghi && t >= l.at && t < l.at + (l.dur || 0)) return { i, at: l.at, dur: l.dur || 0, nv: l.nv }; } return null; };
+for (const l of LINES) if (!l.cam) { const q = (S.thoai || []).find(x => x.cam && x.text === l.text); if (q) l.cam = q.cam; } // cảm xúc ghi trong shot (giong.json cũ chưa có)
+ctx.nghi = (id, t0) => { const t = ctx.tt ?? t0; return LINES.some(l => l.nv === id && l.nghi && t >= l.at && t < l.at + (l.dur || 0)); }; // độc thoại nội tâm: miệng khép, người khác không nghe thấy
+ctx.thoai = LINES; ctx.fps = FPS; ctx.tieng = S.tieng; ctx.dienXuat = S.dien_xuat; // dienxuat.js: câu thoại (at/dur/env/text/cam), tiếng động để quay đầu về nguồn, tắt cả shot "dien_xuat": false
 ctx.dangNoi = (id, t0) => { const t = ctx.tt ?? t0; return LINES.some(l => l.nv === id && t >= l.at && t < l.at + (l.dur || 0)); };
 ctx.mieng = (id, t0) => { const t = ctx.tt ?? t0;
   for (const l of LINES) if (l.nv === id && t >= l.at && t < l.at + (l.dur || 0)) { const e = l.env || []; return e[Math.floor((t - l.at) * FPS)] ?? 0.3; }
@@ -396,6 +400,7 @@ window.renderFrame = (frame) => {
     const nv = NV[id]; if (!nv) continue; if (d.da) { if (lastFrame < 0) for (let i = 0; i < 40; i++) nv.vrm.update(1 / 24); else { nv.vrm.humanoid.update(); nv.vrm.nodeConstraintManager?.update?.(); } continue; } if (nv.vrm.lookAt) { const lk = giaTri(d.mat, t) ?? giaTri(d.nhin, t); if (lk === 'may') { nv.vrm.lookAt.target = k.camera; nv.vrm.lookAt.autoUpdate = true; } else if (nv._lookTgt && d.mat_theo !== false) { nv._mt = nv._mt || new THREE.Object3D(); nv._mt.position.copy(nv._lookTgt); nv._mt.updateMatrixWorld(true); nv.vrm.lookAt.target = nv._mt; nv.vrm.lookAt.autoUpdate = true; } else { nv.vrm.lookAt.target = null; nv.vrm.lookAt.autoUpdate = false; } } // mắt nhìn theo mục tiêu
     if (lastFrame < 0) { for (let i = 0; i < 72; i++) nv.vrm.update(1 / FPS / 2); } else { nv.vrm.update(dt / 2); nv.vrm.update(dt / 2); } capNhatDeo(nv, lastFrame < 0 ? 0 : dt);
   }
+  try { kiemDienXuat(NV, defs, ctx, tt, frame, FPS, S); } catch (e) { } // KIEM diễn xuất: đứng đơ > 3 s khi thoại, trượt chân, không nhìn người nói
   k.FX.begin(); k.DUST.begin();
   for (const f of k.capNhat) f(t, frame);
   k.FX.end(); k.DUST.end();

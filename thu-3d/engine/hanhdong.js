@@ -4,6 +4,7 @@ import { THREE, V, V3, clamp, sm, seg, lin, lerp, eOut, deg, hash } from './core
 import { coDongTac, tocTuNhien, tenClip } from './dongtac.js';
 import { tgKhop } from './trandau.js'; // cảnh đánh: clip có `khop` → đỉnh đòn rơi đúng lúc va chạm (chuẩn bị – bật – quán tính)
 import { NANG } from './camnam.js';
+import { batDX, nhinDX, thanDX } from './dienxuat.js'; // diễn xuất tự động theo thoại + cảm xúc + tính cách (phim-dien-xuat)
 
 const F = 0.076; // cổ chân khi đứng (đơn vị Seed-san)
 const W = (x, z, y = 0) => V(x, y, z);
@@ -90,7 +91,8 @@ export const HD = {
     const s = Ld * g(x), v = Ld / D * (1 - (a.em ?? 1) * Math.cos(2 * Math.PI * x));
     const p = coBan({ ...a, vi: [0, 0] }); p._quang = s; p._toc = Ld / Math.max(D, 1e-3); p.pos = A.clone().addScaledVector(dir, s); const nguoc = a.lui ? -1 : 1; p.heading = Math.atan2(dir.x * nguoc, dir.z * nguoc); // lui: true = bước giật lùi, mặt vẫn hướng trước
     const vu = v / k; // tốc độ theo đơn vị Seed-san
-    const T = a.chuky || 1.0, S = clamp(vu * T, 0.02, 1.2), ph = u / T + (a.pha || 0), amp = clamp(vu / 0.8);
+    const vDinh = Ld / Math.max(D, 1e-3) / k * (1 + Math.abs(a.em ?? 1)); // tốc độ đỉnh (đơn vị Seed-san/s): nhịp bước tự nhanh lên để sải không vượt 1,1 → chân không trượt khi đi nhanh/ chạy (dự phòng khi không có clip)
+    const T = Math.max(0.32, Math.min(a.chuky || 1.0, 1.1 / Math.max(vDinh, 1e-3))), S = clamp(vu * T, 0.02, 1.2), ph = u / T + (a.pha || 0), amp = clamp(vu / 0.8);
     const Lf = footRel(ph, S), Rf = footRel(ph + 0.5, S); if (a.lui) { Lf.z *= -1; Rf.z *= -1; }
     p.drop = 0.035 * amp - 0.018 * amp * Math.cos(4 * Math.PI * (ph - 0.3)) + 0.01;
     p.hipPitch = 0.04 * amp; p.hipYaw = 0.08 * amp * Math.sin(2 * Math.PI * ph);
@@ -159,6 +161,7 @@ export const HD = {
   },
   'tay-vai'(nv, u, a, ctx) {
     const p = coBan(a); const o = ctx.nv[a.nv]; if (!o) return p; const T = o.diem(a.vai === 'trai' ? 'vaiT' : 'vaiP'); T.y += 0.05 * unitK(o); T.isWorld = true;
+    if (a.vo) T.y += 0.035 * unitK(o) * Math.max(0, Math.sin((u - 0.4) * Math.PI * 2 * a.vo)) * (u > 0.4 ? 1 : 0); // vỗ vai: a.vo = số cái/ giây
     if (seg(u, 0, 0.4) > 0.5) { p.handL = T; p.elbowL = V(0.6, -0.4, -0.2); p.fingL = 'palm'; } tayPose(p, a.tay); return p;
   },
   'nhay-xuong'(nv, u, a) { // từ độ cao a.tu_cao nhảy xuống đất, khuỵu gối đáp
@@ -306,6 +309,35 @@ export const HD = {
     p.handL = V(0.25, 0.95 + 0.35 * bay, 0.1); p.handR = V(-0.25, 0.95 + 0.35 * bay, 0.1); p.fingL = p.fingR = 'fist'; return p;
   },
   'nhin-xa'(nv, u, a) { const p = coBan(a); tayPose(p, a.tay); p.head = [-0.15, 0, 0]; return p; },
+  // ---- hành động đời thường có ngữ cảnh (phim-dien-xuat 02/01/2027) — a.ghe [x, cao, z] = làm khi đang ngồi ----
+  'thi-le'(nv, u, a) { // vái chào cổ trang: đưa tay bão quyền lên (0,35 s) → cúi a.cui rad (0,45) giữ a.giu s (0,9) → ngẩng → hạ tay; a.lay giây bắt đầu
+    const p = coBan(a); const l0 = a.lay ?? 0.1, c = a.cui ?? 0.45, g = a.giu ?? 0.9, hip = nv.hipJ.y / nv.s;
+    const kt = seg(u, l0, l0 + 0.35) * (1 - seg(u, l0 + 1.05 + g, l0 + 1.45 + g)), kc = seg(u, l0 + 0.25, l0 + 0.6) * (1 - seg(u, l0 + 0.6 + g, l0 + 1.05 + g));
+    const q = TAY['om-quyen'](); const th = c * kc; const xoay = v => V(v.x, hip + (v.y - hip) * Math.cos(th), v.z + (v.y - hip) * Math.sin(th)); // tay đi theo thân khi cúi
+    p.handL = p.handL.clone().lerp(xoay(q.handL), kt); p.handR = p.handR.clone().lerp(xoay(q.handR), kt); if (kt > 0.4) Object.assign(p, { elbowL: q.elbowL, elbowR: q.elbowR, fingL: q.fingL, fingR: q.fingR, wristL: q.wristL, wristR: q.wristR });
+    p.spine[0] += th * 0.75; p.hipPitch = th * 0.25; p.head[0] += th * 0.3; p.expr = { relaxed: 0.3 * kc }; return p; },
+  uong(nv, u, a) { // uống: đồ uống ở tay phải ("cam": [["chen"|"ho-lo"|"bat", "rightHand"]]); a.tu giây đưa lên (0,3), a.hop thời gian nhấp (1,0); đứng hoặc ngồi (a.ghe)
+    const p = a.ghe ? HD.ngoi(nv, u, a) : coBan(a); const dy = a.ghe ? 0.02 - (p.drop || 0) : 0; const t0 = a.tu ?? 0.3, h = a.hop ?? 1.0;
+    const k = seg(u, t0, t0 + 0.5) * (1 - seg(u, t0 + 0.5 + h, t0 + 0.9 + h)), ng = seg(u, t0 + 0.35, t0 + 0.6) * (1 - seg(u, t0 + 0.4 + h, t0 + 0.7 + h));
+    p.handR = V(-0.12, 1.0 + dy, 0.26).lerp(V(-0.03, 1.33 + dy, 0.15), k); p.elbowR = V(-0.7, -0.6, 0); p.fingR = 'cam'; p.wristR = [0, 0, 0.2 + 0.5 * ng];
+    p.head[0] -= 0.16 * ng; p.neck[0] -= 0.06 * ng; p.expr = { blink: 0.5 * ng }; return p; },
+  'rot-tra'(nv, u, a) { // rót trà: ấm/ bình ở tay phải ("cam": [["binh-su", "rightHand"]]) nghiêng rót vào chén tại a.chen [x,y,z] (thế giới; thiếu = trước mặt), tay trái đỡ ống tay áo; a.tu (0,2), a.rot thời gian rót (1,4)
+    const p = a.ghe ? HD.ngoi(nv, u, a) : coBan(a); const dy = a.ghe ? 0.02 - (p.drop || 0) : 0, k0 = unitK(nv); let C = V(-0.05, 0.9 + dy, 0.42);
+    if (a.chen) { const dx = a.chen[0] - p.pos.x, dz = a.chen[2] - p.pos.z, hh = p.heading; C = V((dx * Math.cos(hh) - dz * Math.sin(hh)) / k0, (a.chen[1] - p.pos.y) / k0, (dx * Math.sin(hh) + dz * Math.cos(hh)) / k0); }
+    const t0 = a.tu ?? 0.2, r = a.rot ?? 1.4; const k = seg(u, t0, t0 + 0.5) * (1 - seg(u, t0 + 0.6 + r, t0 + 1.1 + r)), ng = seg(u, t0 + 0.45, t0 + 0.8) * (1 - seg(u, t0 + 0.5 + r, t0 + 0.8 + r));
+    p.handR = p.handR.clone().lerp(C.clone().add(V(-0.1, 0.22, -0.03)), k); p.elbowR = V(-0.8, -0.3, -0.1); p.fingR = 'cam';
+    p.handL = p.handL.clone().lerp(V(-0.02, 1.0 + dy, 0.3), 0.8 * k); if (k > 0.5) { p.fingL = 'palm'; p.elbowL = V(0.6, -0.5, 0); }
+    p.spine[0] += 0.12 * k; p._nghieng = ['binh-su', 1.1 * ng]; if (k > 0.3) p._nhin = C.clone(); return p; },
+  'doc-sach'(nv, u, a) { // cầm sách đọc ("cam": [["sach", "leftHand"]]): hai tay đỡ sách mở trước ngực, mắt nhìn trang, lật trang mỗi a.lat s (4; 0 = không lật); đứng hoặc ngồi (a.ghe)
+    const p = a.ghe ? HD.ngoi(nv, u, a) : coBan(a); const dy = a.ghe ? 0.02 - (p.drop || 0) : 0; const S0 = V(0, 1.0 + dy, 0.3);
+    Object.assign(p, { handL: V(0.1, S0.y, S0.z), handR: V(-0.1, S0.y, S0.z), elbowL: V(0.6, -0.5, 0), elbowR: V(-0.6, -0.5, 0), fingL: 'om', fingR: 'om', wristL: [0, 0, -0.5], wristR: [0, 0, -0.5] });
+    const lat = a.lat ?? 4; if (lat > 0) { const x = u % lat, kk = x > lat - 0.9 ? Math.sin(Math.PI * (x - lat + 0.9) / 0.7) * (x < lat - 0.2 ? 1 : 0) : 0; p.handR = p.handR.clone().add(V(0.13 * kk, 0.05 * kk, 0.02 * kk)); }
+    p.spine[0] += 0.05; p._nhin = S0.clone().add(V(0, 0.02, 0.04)); return p; },
+  'day-cua'(nv, u, a) { // đẩy cửa: hai tay áp cánh cửa (a.tu giây chạm, 0,3) rồi đẩy a.day s (0,8), người đổ tới, chân sau trụ; a.xa độ đẩy (0,22)
+    const p = coBan(a); const t0 = a.tu ?? 0.3, D = a.day ?? 0.8; const k = seg(u, 0, t0), kd = seg(u, t0, t0 + D), kr = seg(u, t0 + D + 0.2, t0 + D + 0.6), w = k * (1 - kr);
+    const z = 0.34 + (a.xa ?? 0.22) * kd; p.handL = p.handL.clone().lerp(V(0.16, 1.1, z), w); p.handR = p.handR.clone().lerp(V(-0.16, 1.1, z), w);
+    if (w > 0.4) Object.assign(p, { fingL: 'palm', fingR: 'palm', wristL: [0.9, 0, 0], wristR: [0.9, 0, 0], elbowL: V(0.8, -0.5, 0), elbowR: V(-0.8, -0.5, 0) });
+    p.spine[0] += 0.12 * kd * (1 - kr); p.footR = V(-0.1, F, -0.03 - 0.1 * kd * (1 - kr)); return p; },
 };
 
 
@@ -361,7 +393,10 @@ export function tuThe(nv, d, t, ctx) {
     const kia = sd === 'right' ? 'left' : 'right'; if (n >= 2.5 && !nv.camTay?.[kia]?.obj.visible && !(p[ok]?.isWorld) && d.do_ho !== false) { c.obj.updateMatrixWorld(true); const W2 = c.obj.localToWorld(V(0, 0, 0)).add(V(0, -0.04, 0)); W2.isWorld = true; p[ok] = W2; p[ok === 'handL' ? 'elbowL' : 'elbowR'] = V(ok === 'handL' ? 0.7 : -0.7, -0.6, 0); p[ok === 'handL' ? 'fingL' : 'fingR'] = 'om'; } }
   // quay đầu nhìn
   let look = giaTri(d.nhin, t); if (!d.nhin && nhinDo) look = [nhinDo.x, nhinDo.y, nhinDo.z];
-  if (!d.nhin && !d.nen && d.tu_nhin !== false && ctx.defs) { // không ghi nhin: người nghe nhìn người đang nói; người nói nhìn người gần nhất
+  if (!d.nhin && !nhinDo && p._nhin?.isVector3) { nv.root.updateMatrixWorld(true); const w = nv.root.localToWorld(p._nhin.clone().multiplyScalar(nv.s)); look = [w.x, w.y, w.z]; } // hành động tự nhìn (đọc sách, rót trà…)
+  const DX = !d.nhin && !nhinDo && !p._nhin && d.tu_nhin !== false && ctx.defs && batDX(d, ctx) ? nhinDX(nv, d, t, ctx) : null; // ánh mắt tự động: nhìn người mình đáp lời, nghe thì quay về người nói trễ 0,3–0,8 s, liếc, cụp mắt
+  if (DX) look = [DX.dau.x, DX.dau.y, DX.dau.z];
+  else if (!d.nhin && !p._nhin && !d.nen && d.tu_nhin !== false && ctx.defs) { // không ghi nhin: người nghe nhìn người đang nói; người nói nhìn người gần nhất
     const chinh = Object.keys(ctx.defs).filter(id => id !== nv.id && !ctx.defs[id].nen && ctx.nv[id]);
     const noi = chinh.find(id => LINE_ON(ctx, id, t)); if (noi) look = 'nv:' + noi;
     else if (LINE_ON(ctx, nv.id, t) && chinh.length) { const me = nv.root.position; look = 'nv:' + chinh.reduce((a, b) => ctx.nv[a].root.position.distanceTo(me) <= ctx.nv[b].root.position.distanceTo(me) ? a : b); }
@@ -374,7 +409,7 @@ export function tuThe(nv, d, t, ctx) {
       yaw = clamp(yaw, -1.2, 1.2); pitch = clamp(pitch, -0.6, 0.5);
       const kk = d._lookK ?? 1; // mượt do khung trước
       p.neck[1] += yaw * 0.4; p.head[1] += yaw * 0.5; p.chest[1] += yaw * 0.12; p.neck[0] += pitch * 0.4; p.head[0] += pitch * 0.5;
-      nv._lookTgt = tgt;
+      nv._lookTgt = DX ? DX.mat : tgt; // mắt đi trước đầu + liếc nhỏ
     }
   } else nv._lookTgt = null;
   // biểu cảm theo mốc
@@ -382,8 +417,9 @@ export function tuThe(nv, d, t, ctx) {
   let daNham = false; for (const [tt, e0] of (d.bieucam || [])) { const e = moBieuCam(e0); const k = seg(t, tt, tt + (daNham && e.blink == null ? 0.12 : 0.3)); if (k > 0) { for (const key of Object.keys(e)) ex[key] = lerp(ex[key] || 0, e[key], k); if (daNham && e.blink == null) ex.blink = lerp(ex.blink || 0, 0, k); } if (e.blink != null) daNham = e.blink > 0.3; } // mốc trước nhắm mắt, mốc sau không nhắc tới → mở mắt lại (trước đây nhắm luôn tới hết cảnh)
   if (d.bieucam_co) Object.assign(ex, moBieuCam(d.bieucam_co));
   // nhép miệng
-  const m = ctx.mieng?.(nv.id, t) || 0;
-  if (!d.khong_dien) {
+  const m = (ctx.nghi?.(nv.id, t) ? 0 : ctx.mieng?.(nv.id, t)) || 0; let dxChop = false; // độc thoại nội tâm (nghi): không nhép miệng
+  if (!d.khong_dien && batDX(d, ctx)) dxChop = thanDX(nv, d, t, ctx, p, ex, { cur, TAY }); // cử chỉ theo nhịp câu, biểu cảm theo cảm xúc, phản ứng người nghe, chớp theo nhịp nói
+  else if (!d.khong_dien) {
     const sd = hash(nv.ma.length, 13) * 6;
     if (m > 0 || (ctx.mieng && LINE_ON(ctx, nv.id, t))) { // đang nói cả câu (kể cả khoảng lặng giữa câu) p.dangNoi = 1;
       p.head[0] += 0.045 * Math.sin(t * 4.3 + sd) + 0.03 * Math.sin(t * 1.7); p.spine[1] = (p.spine[1] || 0) + 0.05 * Math.sin(t * 0.9 + sd); p.head[2] = (p.head[2] || 0) + 0.04 * Math.sin(t * 0.7 + sd);
@@ -398,10 +434,10 @@ export function tuThe(nv, d, t, ctx) {
   } else if (m > 0) { const vw = Math.sin(t * 24 * 1.7 + nv.ma.length) * 0.5 + 0.5; ex.aa = Math.max(ex.aa || 0, clamp(m * 1.1 * (0.55 + 0.45 * vw))); ex.oh = Math.max(ex.oh || 0, clamp(m * 0.5 * (1 - vw))); ex.ih = Math.max(ex.ih || 0, clamp(m * 0.3 * vw)); }
   for (const [tg, q] of (d.gat || [])) { const x = (t - tg) / 0.4; if (x > 0 && x < 1) p.head[0] += q * Math.sin(Math.PI * x); }
   // chớp mắt tự nhiên
-  if (!ex.blink && !d.khong_chop) { const per = 3.1 + hash(nv.ma.length, 7) * 1.8; const ph = (t + hash(nv.ma.length, 9) * per) % per; if (ph < 0.15) ex.blink = Math.sin(Math.PI * ph / 0.15); }
+  if (!ex.blink && !d.khong_chop && !dxChop) { const per = 3.1 + hash(nv.ma.length, 7) * 1.8; const ph = (t + hash(nv.ma.length, 9) * per) % per; if (ph < 0.15) ex.blink = Math.sin(Math.PI * ph / 0.15); }
   // mí khép quá 0,8 (hoặc cộng dồn với relaxed/happy/sad cũng khép mi) làm hàng mi mỏng dần rồi mất → chặn lại
   if (ex.blink > 0) ex.blink = Math.min(ex.blink, Math.max(0, 0.84 - 0.55 * (ex.relaxed || 0) - 0.7 * (ex.happy || 0) - 0.2 * (ex.sad || 0)));
-  p.expr = ex;
+  p.expr = ex; nv._nghieng = p._nghieng || null; // rót trà: đồ cầm nghiêng (camnam.js)
   if (d.gio_toc) { const g = giaTri(d.gio_toc, t); if (g) p.wind = V3(g); }
   // động tác clip (dongtac.js): hành động hiện tại + hành động trước để trộn mềm (tính từ dòng thời gian → render chia đoạn không giật)
   if (d.dong_tac !== false && ctx.dongTac !== false) { p.clip = chonClip({ ...d, ...cur }, t - (cur.t0 ?? 0), nv, p);
@@ -413,7 +449,7 @@ export function tuThe(nv, d, t, ctx) {
     if (cau && tay) { const x = cau.text.toLowerCase(); const id = /đa tạ|cảm ơn|tạ ơn/.test(x) ? 'thankful' : /\?/.test(x) ? 'shrugging' : /(^|\s)(không|đừng|chớ|thôi)(\s|[,.!])/.test(x) ? 'dismissing_gesture'
         : /!/.test(x) ? (/(giết|chết|cút|to gan|láo|hỗn|dám)/.test(x) ? 'angry_gesture' : /!!|quát|gầm/.test(x) ? 'yelling' : 'pointing_forward') : null;
       if (id && coDongTac(id)) { g = id; t0g = cau.at; dai = Math.min(cau.dur, 3.2); } }
-    else if (!cau) { const kh = ctx.cauNguoiKhac?.(nv.id, t); if (kh && (d.phan_ung ?? true)) { const id = kh.i % 2 ? 'head_nod_yes' : 'acknowledging'; if (coDongTac(id)) { g = id; t0g = kh.at + 0.5; dai = Math.min(kh.dur - 0.5, 2.4); bo = 'dau'; w = 0.55; } } }
+    else if (!cau && !batDX(d, ctx)) { /* người nghe: dienxuat.js đã lo (gật/ phản ứng giữ hướng nhìn) — clip gật chỉ chạy khi tắt diễn xuất */ const kh = ctx.cauNguoiKhac?.(nv.id, t); if (kh && (d.phan_ung ?? true)) { const id = kh.i % 2 ? 'head_nod_yes' : 'acknowledging'; if (coDongTac(id)) { g = id; t0g = kh.at + 0.5; dai = Math.min(kh.dur - 0.5, 2.4); bo = 'dau'; w = 0.55; } } }
     if (g && t >= t0g && t < t0g + dai) { const u = t - t0g, k = Math.min(sm(u / 0.35), sm((t0g + dai - t) / 0.4)); const cg = { id: g, t: u, w, bo, tay: bo === 'tren', lap: false };
       if (k >= 1) { p.clip = cg; delete p.clip0; } else { if (p.clip) { p.clip0 = p.clip; } p.clip = cg; p.clipK = k; if (!p.clip0) { p.clip = { ...cg, w: w * k }; delete p.clipK; } } } }
   return p;

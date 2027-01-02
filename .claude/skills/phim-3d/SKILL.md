@@ -25,6 +25,7 @@ description: Quy trình DUY NHẤT làm phim Tiên Nghịch 3D toon (three.js + 
 - `anh-sang.md` — ánh sáng toon kể chuyện, bóng đổ three.js (bias, hộp bóng), AO N8AO, thứ tự hậu kỳ.
 - `vrm.md` — tham số MToon tường minh, lò xo tóc, biểu cảm, nhép miệng theo âm tiết tiếng Việt, VRMA.
 - `kien-truc.md` — kiến trúc tông môn/ cung điện (02/01/2027): tỉ lệ cột/ mái/ bậc, màu ngói theo cấp bậc, bố cục trục + nhiều tầng sân; thư viện `engine/kientruc.js`. Tông môn KHÔNG dùng nhà vách đất `nha()`.
+- `dien-xuat.md` — **DIỄN XUẤT ngoài cảnh đánh** (phim-dien-xuat 02/01/2027): luật viết shot để `engine/dienxuat.js` tự diễn (không ghi `nhin`, `huong: "nv:…"`, tay để trống khi thoại dài, `cam` theo câu, `nghi` độc thoại), hồ sơ tính cách, hành động đời thường, **mốc chấm mặt 4** (a–f) cho phim-review, soát `shot/soat_dien_xuat.py`.
 - `am-thanh.md` — đạo diễn âm thanh: giọng phân vai + cảm xúc, foley tự động, nền, nhạc chủ đề, trộn stereo/ vang/ ducking, mốc chấm mặt 12.
 - `hau-ky.md` — ghép ffmpeg an toàn, CRF, chuẩn âm -14 LUFS, kiểm khung lạc (Mac).
 - `dung-phim.md` — công thức DỰNG (phim-dung-phim): độ dài cú theo loại cảnh, phá đều, phản ứng/ insert, J/L-cut, thiết lập, chuyển cảnh có ý, đường cong tập, móc câu + thẻ tiêu đề/ "Tập sau", mốc chấm mặt 10. Đo: `node thu-3d/dungphim.mjs tap-NN`.
