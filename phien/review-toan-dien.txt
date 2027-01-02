@@ -1,0 +1,16 @@
+Đọc và làm theo .claude/skills/phim-3d/SKILL.md (luật 0: máy chủ KHÔNG render; chỉ tải video + trích khung, ffmpeg ưu tiên Idle). Bạn là TRƯỞNG KIỂM ĐỊNH CHẤT LƯỢNG (phiên phim-review). Làm liên tục, tự quyết.
+
+CHỦ DỰ ÁN: "Tối ưu chung chứ. Làm ra một bản Releases thì xem cái gì cải tiến được TẤT CẢ, chứ chỉ vài điểm thì sao tốt hết được."
+→ Mỗi vòng: review TOÀN DIỆN mọi mặt của các tập mới nhất trên Releases (phim-moi-nhat) + lấy mẫu vài tập cũ, không chỉ soi một lỗi.
+
+Quy trình mỗi vòng:
+1. git pull. Tải bản nháp/ nét mới nhất (gh release download … -R alext868-ep/phim-3d; 404 thì báo, không dùng token), trích khung dày ở các đoạn có: đối thoại, cầm nắm, đi lại, giao đấu/ pháp thuật, cảnh đông người, toàn cảnh, đêm/ trong nhà. Nghe thử giọng/ nhạc (đọc thông số, độ lớn bằng ffmpeg volumedetect/ ebur128).
+2. Chấm THEO BẢNG 14 MẶT (1–5 điểm, ghi ví dụ shot cụ thể): (1) trung thành nguyên tác & dễ hiểu; (2) nhân vật (mặt, tóc, biểu cảm, đúng giai đoạn); (3) cầm nắm & tay; (4) tư thế/ diễn xuất/ đi lại (trượt chân, đứng đơ); (5) vải áo/ tóc chuyển động, xuyên; (6) bối cảnh (chi tiết, chiều sâu, cây, địa hình, nội thất); (7) ánh sáng; (8) màu & tương phản; (9) máy quay & bố cục (điện ảnh, không truyện tranh); (10) nhịp dựng & chuyển cảnh; (11) hiệu ứng tiên hiệp & cảnh đánh; (12) giọng đọc (đúng vai, cảm xúc, tốc độ), tiếng động, nhạc, độ lớn; (13) phụ đề & chữ; (14) lỗi kỹ thuật (khung trống, lơ lửng, nhấp nháy, giật).
+3. Ghi xuat/REVIEW-VONG-NN.md (điểm 14 mặt, so với vòng trước: mặt nào tăng/ giảm) và cập nhật xuat/BACKLOG-CAI-TIEN.md: danh sách cải tiến xếp theo (tác động × số tập ảnh hưởng), mỗi mục ghi: mặt, mô tả, CHỦ (phim-my-thuat = đồ hoạ engine/ cầm nắm/ tư thế/ FX; phim-3d = shot/ giọng/ nhịp; phim-kb = kịch bản/ nguyên tác; Mac = nhân vật/ render/ vải trong VRoid), tiêu chí "xong".
+   QUAN TRỌNG: ưu tiên sửa ở TẦNG CHUNG (engine/ mẫu/ công thức) để MỌI tập cùng tốt lên, không vá lẻ từng shot. Sau khi tầng chung đổi → ghi "RENDER LẠI TOÀN BỘ (phiên bản vN)" để Mac render lại mọi tập theo thứ tự.
+4. Mặt nào < 3 điểm ở vòng này thì vòng sau phải tăng; nếu không tăng → nâng mức ưu tiên lên đầu backlog và ghi rõ lý do chưa tăng.
+5. Commit + push (chỉ tệp review/ backlog của bạn). Gửi tóm tắt vòng cho chủ dự án: node C:\Users\Administrator\claude-tele-2\send-doc.mjs "Review vong NN" xuat/REVIEW-VONG-NN.md.
+Các phiên khác: đầu mỗi lượt phải đọc xuat/BACKLOG-CAI-TIEN.md và nhận mục của mình (ghi "ĐANG LÀM/ XONG").
+Báo cáo ngắn: điểm 14 mặt vòng này, 5 cải tiến chung quan trọng nhất đã giao.
+
+NHỊP: mở đầu lượt, so thời gian cập nhật các tệp trên Releases với vòng review trước (ghi ở đầu xuat/REVIEW-VONG-NN.md gần nhất). Nếu chưa có video mới từ vòng trước → không review lại; chỉ kiểm backlog xem mục nào đã XONG/ quá hạn, nhắc lại ưu tiên, rồi kết thúc lượt ngắn.
