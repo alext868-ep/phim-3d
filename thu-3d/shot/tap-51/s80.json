@@ -1,8 +1,10 @@
 {
  "dai": 4.0,
- "boicanh": "cho-huyen",
+ "boicanh": "tran-vuong",
  "gio": "sang",
- "bc": {},
+ "bc": {
+  "bien": true
+ },
  "hu": [
   {
    "loai": "loe-diem",

@@ -58,3 +58,4 @@ s60: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
 s60: đèn quá mạnh ở mặt → đã hạ đèn còn 25%
 s09: máy mốc 0 bị vật chắn → tiến qua  (lln, t=0.0)
 s27: máy mốc 0 cắt đầu → ngóc máy (ds, t=5.3)
+s31: máy mốc 1 bị vật chắn → tiến qua  (vl, t=6.6)

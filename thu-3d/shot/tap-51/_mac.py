@@ -101,3 +101,4 @@ def mac(S):
     for ma in ('s47', 's48', 's49', 's50', 's51', 's54', 's56', 's57', 's58', 's59'): s[ma].update(may_danh=False, tran_tu_dong=False)
     for x in S:  # ngoài rừng: nền đen kịt → trời sương, cùng nơi với bãi Quyết Minh cốc
         if 63 <= int(''.join(c for c in x['ma'] if c.isdigit())) <= 78: x['gio'] = 'sang-suong'
+    for ma in ('s79', 's80', 's81', 's82', 's83', 's84'): s[ma].update(boicanh='tran-vuong', bc=dict(bien=True))  # trấn biên thuỳ phía bắc (kiến trúc lượt 5)
