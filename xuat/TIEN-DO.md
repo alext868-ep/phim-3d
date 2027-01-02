@@ -9,6 +9,8 @@ node dung_tap.mjs tap-NN --song 3     # render mọi shot + am_tap.py + ghép �
 node ghep_tong.mjs                     # khi đủ 6 tập → xuat/tien-nghich-chuong-1-10.mp4 (+ bản nén 720p)
 ```
 
+## Backlog B2 XONG (phim-my-thuat 02/01/2027): Cự Phú đeo lưng VL thu nhỏ, sát lưng — mọi tập T20+ có VL đeo (T20–T28…) gộp vào đợt render lại v2.
+
 ## RENDER LẠI VÌ CẦM NẮM (phim-my-thuat 02/01/2027) — ƯU TIÊN
 Hệ cầm nắm mới (`engine/camnam.js`, `xuat/LOI-CAM-NAM.md`) đổi cách cầm MỌI đạo cụ trong tay → các tập có cảnh cầm đồ đều phải render lại.
 1. **Trước hết** nháp shot mẫu: `node dung_tap.mjs mau-chuan --w 854 --h 480 --chi m05` → soát theo `xuat/LOI-CAM-NAM.md` (mục Cách soát). Đạt mới làm bước 2.

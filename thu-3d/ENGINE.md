@@ -165,3 +165,4 @@ Sinh lại: `python shot/mau-chuan/_viet.py && python giong.py mau-chuan`; Mac: 
 - **`tay_toi`** (IK đưa tay tới đích): trong nhân vật `"tay_toi": [[t0, t1, đích, "R"|"L", cao]]`, đích `[x,y,z]` | `"nv:id:bo"` | `"vat:id:ten"` (đạo cụ người khác đang cầm, vd `"vat:vl:bat"`). Vào/ ra mềm 0,4 s. `nhin` cũng nhận `"vat:id:ten"`.
 - Đạo cụ mới: thêm một dòng vào `GRIP` (kiểu, trục y/z theo 'ngon'/'cai'/'long', điểm cầm trong hệ đạo cụ). Thiếu → `KIEM cầm nắm: ... chưa có điểm cầm`.
 - Mẫu: `shot/mau-chuan/m05` (bữa cơm: gắp vào bát con, hút tẩu). Lỗi đã soát: `xuat/LOI-CAM-NAM.md`.
+- **Đeo lưng** (backlog B2): `cam` đồ dài (`cu-phu`, `vo-kiem`) vào `upperChest`/`chest`/`spine` → engine tự đặt cỡ + vị trí sau lưng (chuôi sau vai phải, thân chéo xuống), bỏ qua pos/rot của shot. Giữ kiểu cũ `{"cu": true}`.
