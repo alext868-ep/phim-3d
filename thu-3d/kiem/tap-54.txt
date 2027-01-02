@@ -440,3 +440,4 @@ s82: diễn xuất — q4 (de-tu-vo-phong) không nhìn người nói t (t≈8.0
 s82: diễn xuất — q5 (de-tu-vo-phong) không nhìn người nói t (t≈8.0, shot ghi nhin chỗ khác)
 s40: dựng — bỏ cú tự chèn tu+doi-co can vl t=0 (bị vật chắn, đã thử góc khác)
 s40: dựng — bỏ cú tự chèn tu+doi-co can vl t=0 (bị vật chắn, đã thử góc khác)
+s40: tay vl phải "cương thi" (ngang mặt đất + duỗi thẳng > 1 s) t=1.4 — dùng ấn/ tay tự nhiên, khuỷu gập
