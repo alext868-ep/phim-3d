@@ -1,3 +1,8 @@
+## 💸 TIẾT KIỆM TOKEN MAC (chủ dự án 02/01/2027 — Mac dùng gói thường)
+Render KHÔNG cần Claude: mở Terminal (không mở Claude), chạy 1 lần:
+`cd <repo> && nohup bash thu-3d/mac_tu_chay.sh > /tmp/mac_tu_chay.log 2>&1 &`
+Script tự git pull, đọc xuat/HANG-RENDER.txt (máy chủ ghi), render nháp/ nét, upload Releases, ghi xuat/DA-RENDER.txt, lặp lại. Review + sửa lỗi do MÁY CHỦ làm. Claude trên Mac CHỈ dùng khi cần thao tác VRoid (nhân vật mới/ nâng khung xương) — làm theo lô rồi tắt.
+
 > 📌 02/01/2027: Chủ dự án KHÔNG nhắn trực tiếp cho Mac nữa — mọi việc giao qua git (tệp này + xuat/TIEN-DO.md + skill). Mac chạy vòng lặp liên tục: git pull mỗi khi xong một việc, làm việc mới nhất theo thứ tự ưu tiên (nhân vật tập sắp render → render nháp → tự review thẩm mỹ + TRUNG THÀNH NGUYÊN TÁC (skill luật 1a, 1c) → sửa → bản nét → upload Releases). Không dừng để hỏi.
 
 # Hàng đợi việc cho Mac — tạo nhân vật VRoid (.vrm)
