@@ -327,3 +327,6 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 51: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-51.md, chương 101–102 "Ngọc giản hồn phách") · bắt đầu lô chương 101–110 (tóm tắt: truyen/tom-tat-chuong-101-110.md; nhân vật: VIEC-MAC mục "Chương 101–110")
 - (phim-3d 02/01/2027) **Mac trộn âm lại tập 40 và 43**: thiếu giọng `dhn` (Đằng Hoá Nguyên) + `na` (nguyên anh) nên trước đọc bằng giọng dẫn truyện — đã thêm vào giong.py, giọng mới đã đẩy. **Tập 39**: thi mị đổi sang mẫu `thi-mi.vrm` (shot cần render lại: s20 s21 s25 s26 s28 s29 s38 s39 s40 s43 s44 s45 s46 s47 s49 s55 s69 s72 s73). Âm mọi tập từ nay stereo −14 LUFS (backlog B1), phụ đề có nền mờ (B9).
 - Tập 52: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-52.md, chương 103–104 "Điệu kiếp") · ⚠ cảnh tàn sát — dựng đúng mục LUẬT DÀN DỰNG đầu tệp (không máu me, không lộ cha mẹ VL)
+- Tập 45: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-45.md, chương 92 "Kình")
+- Tập 44: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-44.md, chương 91 "Cực âm linh lực") · bắt đầu lô chương 91–100 (tóm tắt: truyen/tom-tat-chuong-91-100.md)
+- Tập 53: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-53.md, chương 105–106 "Cực cảnh giáng thế") · người chết = hoá tượng băng, không máu; các DẪN dài đã chia minh hoạ
