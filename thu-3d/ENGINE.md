@@ -259,7 +259,7 @@ Quy tắc tỉ lệ/ màu: `.claude/skills/phim-3d/kien-truc.md`. Import: `impor
   |---|---|---|
   | Vương Lâm | `hat-chau-la` (Thiên Nghịch Châu, mặt dây ngực) | ch.1 (nhặt hạt châu) |
   | Vương Lâm | `tui` túi trữ vật (trước phải); `the-bai` thẻ đệ tử (trước trái) | vào Hằng Nhạc phái (tạp dịch → đệ tử); túi của Tôn Đại Trụ sau ch.30 |
-  | Vương Lâm 20t+ | `tui`, `hat-chau-la`; `ho-lo` (hồ lô đựng linh dịch) khi truyện có | — |
+  | Vương Lâm 20t+ | `tui` (**engine tự đeo**, shot không cần ghi; muốn bỏ: `"deo": []`), `hat-chau-la`; `ho-lo` (hồ lô đựng linh dịch) khi truyện có | — |
   | Trương Hổ, đệ tử Hằng Nhạc | `the-bai` (trước phải), `tui` | khi là đệ tử |
   | Tôn Đại Trụ, lão nhân/ thầy thuốc | `ho-lo` (hông phải), `tui` | — |
   | kiếm tu (Bạch Triển, Lữ Tùng, đệ tử Kiếm Linh Các…) | `vo-kiem` hông trái (hoặc lưng: cam upperChest) | — |
