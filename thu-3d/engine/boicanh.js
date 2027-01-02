@@ -1,5 +1,5 @@
 // BoiCanh: dựng bối cảnh theo tên + giờ trong ngày. Mỗi hàm dựng trả về { capNhat(t), diem: {...} }
-import { THREE, V, V3, clamp, lerp, sm, rnd, hash, toon, addOutline, mesh, box, canvasTex, woodTex, noiseTex, deg } from './core.js';
+import { THREE, V, V3, clamp, lerp, sm, rnd, hash, toon, addOutline, mesh, box, canvasTex, woodTex, noiseTex, deg, laTam, datPhuLaKhoi } from './core.js';
 import { nhieu, vanDa, daMat, daKhoi, nhuDa, baiXuong, tiaSang } from './chatlieu.js';
 import * as KT from './kientruc.js'; // kiến trúc tông môn (điện, lầu, tháp, bài lâu, quần thể núi)
 import { mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
@@ -197,8 +197,6 @@ export function khoi(k, pos, o = {}) { // cột khói bếp/ khói tẩu
 // cây tán (phim-my-thuat): thân cong + 3 cành, tán gồm nhiều cụm lá gồ ghề (nhiễu), màu loang tối dưới/ sáng trên theo đỉnh, viền lá răng cưa → bóng dáng tự nhiên, không còn khối tròn
 const _laCay = toon(0xffffff, null, { vertexColors: true });
 // V3 (phim-my-thuat 03/01/2027): chùm lá thật phủ mép tán — tấm lá cắt hình (canvas, alphaTest) mọc ra từ bề mặt khối tán theo pháp tuyến → viền tán lởm chởm lá, hết dáng "súp lơ" trơn
-let _laTam = null; const laTam = () => _laTam ||= (() => { const t = canvasTex(256, 256, (g, w, h) => { g.clearRect(0, 0, w, h); const r = rnd(5); for (let i = 0; i < 9; i++) { const x = 40 + r() * 176, y = 40 + r() * 176, L = 34 + r() * 26, a = r() * 6.283; g.save(); g.translate(x, y); g.rotate(a); g.fillStyle = `rgb(${210 + r() * 45 | 0},${210 + r() * 45 | 0},${200 + r() * 40 | 0})`; g.beginPath(); g.moveTo(0, -L); g.quadraticCurveTo(L * 0.5, -L * 0.2, 0, L * 0.55); g.quadraticCurveTo(-L * 0.5, -L * 0.2, 0, -L); g.fill(); g.strokeStyle = 'rgba(120,120,110,0.6)'; g.lineWidth = 2; g.beginPath(); g.moveTo(0, -L * 0.9); g.lineTo(0, L * 0.5); g.stroke(); g.restore(); } });
-  const m = toon(0xffffff, t, { side: THREE.DoubleSide, alphaTest: 0.5, transparent: false }); return m; })();
 function phuLa(g, khoi, s, seed) { // khoi: [{geo, pos}] → một InstancedMesh tấm lá bám quanh bề mặt
   const L = []; for (const { geo, pos } of khoi) { const P = geo.attributes.position, N = geo.attributes.normal, C = geo.attributes.color, n = Math.min(P.count, 70); for (let j = 0; j < n; j++) { const i = Math.floor(hash(j, seed + L.length) * P.count); L.push([P.getX(i) + pos[0], P.getY(i) + pos[1], P.getZ(i) + pos[2], N.getX(i), N.getY(i), N.getZ(i), C.getX(i), C.getY(i), C.getZ(i)]); } }
   const quad = new THREE.PlaneGeometry(1, 1); const im = new THREE.InstancedMesh(quad, laTam(), L.length); const o = new THREE.Object3D(), c = new THREE.Color(), n = new THREE.Vector3();
@@ -212,7 +210,7 @@ function cumLa(r, seed, c0, c1) {
     P.setXYZ(i, x * n, y * n * 0.8, z * n); const h = THREE.MathUtils.clamp((y / r + 1) / 2, 0, 1); const c = A.clone().lerp(B, h * h * (0.85 + 0.3 * hash(i, seed + 5))); col.push(c.r, c.g, c.b); }
   g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); g.computeVertexNormals(); return g;
 }
-let _phuLaBat = true; export const batPhuLa = v => { _phuLaBat = v !== false; }; // shot "phu_la": false → tán khối như cũ (nhẹ máy)
+let _phuLaBat = true; export const batPhuLa = v => { _phuLaBat = v !== false; datPhuLaKhoi(_phuLaBat); }; // shot "phu_la": false → tán khối như cũ (nhẹ máy)
 function cay(parent, pos, s = 1, seed = 1) {
   const m = M(); const g = new THREE.Group(); g.position.set(...pos); g.rotation.y = hash(seed, 9) * 6.28; parent.add(g);
   const nghieng = (hash(seed, 11) - 0.5) * 0.18;

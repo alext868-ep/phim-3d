@@ -37,11 +37,21 @@ export function addOutline(mesh, w = 0.012) {
   o.scale.set(1 + 2 * w / Math.max(s.x, 1e-3), 1 + 2 * w / Math.max(s.y, 1e-3), 1 + 2 * w / Math.max(s.z, 1e-3));
   o.raycast = () => { }; mesh.add(o); return o;
 }
+let _laTam = null; export const laTam = () => _laTam ||= (() => { const t = canvasTex(256, 256, (g, w, h) => { g.clearRect(0, 0, w, h); const r = rnd(5); for (let i = 0; i < 9; i++) { const x = 40 + r() * 176, y = 40 + r() * 176, L = 34 + r() * 26, a = r() * 6.283; g.save(); g.translate(x, y); g.rotate(a); g.fillStyle = `rgb(${210 + r() * 45 | 0},${210 + r() * 45 | 0},${200 + r() * 40 | 0})`; g.beginPath(); g.moveTo(0, -L); g.quadraticCurveTo(L * 0.5, -L * 0.2, 0, L * 0.55); g.quadraticCurveTo(-L * 0.5, -L * 0.2, 0, -L); g.fill(); g.strokeStyle = 'rgba(120,120,110,0.6)'; g.lineWidth = 2; g.beginPath(); g.moveTo(0, -L * 0.9); g.lineTo(0, L * 0.5); g.stroke(); g.restore(); } });
+  const m = toon(0xffffff, t, { side: THREE.DoubleSide, alphaTest: 0.5, transparent: false }); return m; })();
+// V3 (phim-my-thuat 03/01/2027): khối lá dựng bằng IcosahedronGeometry + vật liệu xanh lá (bụi cây, tán cây đơn giản ở mọi bối cảnh) tự mọc tấm lá theo pháp tuyến → viền lởm chởm lá. Tắt: mesh(..., { la: false }) / shot "phu_la": false
+let _phuLaKhoi = true; export const datPhuLaKhoi = v => { _phuLaKhoi = v !== false; };
+const _cX = new THREE.Color(), _hsl = {};
+function laXanh(mat) { if (!mat || Array.isArray(mat) || mat.transparent || !mat.color || mat.map) return false; mat.color.getHSL(_hsl); return _hsl.h > 0.17 && _hsl.h < 0.42 && _hsl.s > 0.2 && _hsl.l < 0.6; }
+function phuLaKhoi(m) { const g = m.geometry, P = g.attributes.position, N = g.attributes.normal, r = g.parameters?.radius || 0.5; if (!N || r < 0.12) return;
+  const n = Math.min(90, Math.round(18 + r * 40)), im = new THREE.InstancedMesh(new THREE.PlaneGeometry(1, 1), laTam(), n), o = new THREE.Object3D(), v = new THREE.Vector3(), c = new THREE.Color();
+  for (let i = 0; i < n; i++) { const q = Math.floor(hash(i, r * 97) * P.count); v.fromBufferAttribute(N, q).normalize(); o.position.fromBufferAttribute(P, q).addScaledVector(v, r * 0.06); o.lookAt(o.position.clone().add(v)); o.rotateZ(hash(i, 3) * 6.283); o.rotateX((hash(i, 4) - 0.5) * 1.2); o.scale.setScalar(r * (0.55 + hash(i, 5) * 0.4)); o.updateMatrix(); im.setMatrixAt(i, o.matrix); im.setColorAt(i, c.copy(m.material.color).multiplyScalar(1.05 + hash(i, 6) * 0.4)); } // sáng hơn khối một chút: lá mép đón sáng, không thành chấm đen viền bụi
+  im.castShadow = true; im.receiveShadow = false; m.add(im); }
 export function mesh(geo, mat, parent, pos, o = {}) {
   const m = new THREE.Mesh(geo, mat); if (pos) m.position.set(...pos);
   if (o.rot) m.rotation.set(...o.rot); if (o.scale) (Array.isArray(o.scale) ? m.scale.set(...o.scale) : m.scale.setScalar(o.scale));
   m.castShadow = o.cast !== false; m.receiveShadow = o.receive !== false;
-  parent.add(m); if (o.outline) addOutline(m, o.outline === true ? 0.012 : o.outline); return m;
+  parent.add(m); if (o.outline) addOutline(m, o.outline === true ? 0.012 : o.outline); if (_phuLaKhoi && o.la !== false && geo.type === 'IcosahedronGeometry' && laXanh(mat)) phuLaKhoi(m); return m;
 }
 // V3 (phim-my-thuat 03/01/2027): khối đá tự nhiên — hộp vát tròn mép + gồ ghề nhẹ theo vị trí (không nứt mép), thay cạnh dao cắt của BoxGeometry. box() tự dùng khi vật liệu đá (daMat → userData.khoiDa); o.vuong: true giữ hộp vuông; o.gho (0..1, mặc định 1) độ gồ ghề
 const _boDa = {};
