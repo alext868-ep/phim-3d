@@ -1,0 +1,95 @@
+{
+ "dai": 4.0,
+ "boicanh": "trong-nha",
+ "gio": "sang-suong",
+ "bc": {
+  "cuaSang": "#cfe0f0",
+  "den": false,
+  "tuongTruoc": true
+ },
+ "nv": {
+  "hz": {
+   "ma": "truong-ho-28t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.8,
+      3.2
+     ],
+     "huong": 180,
+     "tay": "buong"
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.8,
+      3.2
+     ],
+     "huong": 180,
+     "p": {
+      "handR": [
+       -0.05,
+       1.5,
+       0.35
+      ],
+      "fingR": "fist"
+     },
+     "t0": 0.6
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0.8,
+      3.2
+     ],
+     "huong": 180,
+     "tay": "buong",
+     "t0": 1.4
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2.6,
+    1.5,
+    5.6
+   ],
+   "nhin": [
+    0.8,
+    1.4,
+    2.8
+   ],
+   "fov": 44
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "go",
+    0.7,
+    0.4
+   ],
+   [
+    "go",
+    1.0,
+    0.4
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "th28",
+   "text": "Vương Lâm — có muốn cùng ta đi tiệm khí cụ của Đằng gia thành không?",
+   "at": 1.4,
+   "nv": "hz"
+  }
+ ],
+ "ma": "s41"
+}

@@ -1,0 +1,103 @@
+{
+ "dai": 3.2,
+ "boicanh": "dinh-nui",
+ "gio": "sang",
+ "bc": {
+  "r": 4.5
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    1.0,
+    0,
+    0.2
+   ],
+   "cao": 0.4
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0,
+      0.45,
+      0
+     ],
+     "huong": 90,
+     "tay": "dui"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  },
+  "hz": {
+   "ma": "truong-ho-28t",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.0,
+      0.4,
+      0.2
+     ],
+     "huong": 90,
+     "tay": "an"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.8
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    3.2,
+    1.4,
+    -1.4
+   ],
+   "nhin": [
+    0.5,
+    1.0,
+    0.1
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Lâm xoá ký ức người tiêu cục, cùng Trương Hổ ôn chuyện mười năm bên củ khoai nướng — rồi xin theo Trương Hổ tới Đằng gia thành.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

@@ -1,0 +1,68 @@
+{
+ "dai": 5.0,
+ "boicanh": "mong-canh",
+ "gio": "sang",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "vo-kiem",
+   "vi": [
+    0,
+    1.5,
+    -1.5
+   ],
+   "rot": [
+    0,
+    0,
+    1.57
+   ],
+   "co": 3
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.5,
+    1.2
+   ],
+   "nhin": [
+    0,
+    1.5,
+    -1.5
+   ],
+   "fov": 40
+  }
+ ],
+ "chu": [
+  {
+   "text": "Tập sau: Đoạt cơ",
+   "kieu": "giua",
+   "tu": 3.8,
+   "den": 5.0
+  }
+ ],
+ "hk": {
+  "loc": "brightness(1.6) saturate(0.1)",
+  "fade_vao": 0.8,
+  "fade_ra": 0.5
+ },
+ "am": {
+  "sfx": [
+   [
+    "gio",
+    0.3,
+    0.3,
+    3.0
+   ]
+  ],
+  "nhac": "im"
+ },
+ "ma": "s66"
+}

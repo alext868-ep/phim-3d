@@ -1,0 +1,120 @@
+{
+ "dai": 4.6,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": true,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "ngoc-phu",
+   "vi": [
+    0.3,
+    1.9,
+    0.6
+   ],
+   "co": 1.2
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0.3,
+      0.3
+     ],
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.1,
+       1.05,
+       0.38
+      ],
+      "handL": [
+       0.1,
+       1.05,
+       0.38
+      ],
+      "fingR": "chi",
+      "fingL": "chi"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     0.6,
+     {
+      "surprised": 0.4
+     }
+    ],
+    [
+     2.0,
+     {
+      "relaxed": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.6,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "hk": {
+  "loe": [
+   [
+    0.6,
+    0.12
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Thuấn di — rõ ràng gắn với màu sắc. Không có chủ cấp linh lực điều khiển — mỗi lần thuấn di đều tiêu hao rất nhiều.",
+   "nghi": true,
+   "at": 0.4,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s32"
+}

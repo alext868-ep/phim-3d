@@ -1,0 +1,110 @@
+{
+ "dai": 3.6,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "cuaSang": "#f0d8a8",
+  "den": false,
+  "tuongTruoc": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.8,
+      2.2
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  },
+  "hz": {
+   "ma": "truong-ho-28t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.8,
+      3.4
+     ],
+     "huong": 180,
+     "tay": "buong"
+    },
+    {
+     "hd": "di",
+     "tu": [
+      0.8,
+      3.4
+     ],
+     "den": [
+      3.4,
+      5.4
+     ],
+     "t0": 0.8,
+     "t1": 2.6
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      3.4,
+      5.4
+     ],
+     "huong": -140,
+     "tay": "buong",
+     "t0": 2.6,
+     "tu_huong": 40,
+     "xoay": 0.5
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -0.6,
+    1.6,
+    5.4
+   ],
+   "nhin": [
+    1.6,
+    1.4,
+    3.6
+   ],
+   "fov": 48
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "th28",
+   "text": "Ba ngày nữa là giao dịch hội đầu tháng — ngươi chuẩn bị đi.",
+   "at": 2.6,
+   "nv": "hz"
+  }
+ ],
+ "ma": "s63"
+}

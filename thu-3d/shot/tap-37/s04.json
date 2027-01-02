@@ -1,0 +1,101 @@
+{
+ "dai": 7.0,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "suong-den",
+   "nv": "dhs",
+   "tu": -5,
+   "an": 99
+  },
+  {
+   "loai": "vet-sang",
+   "a": [
+    -20,
+    14,
+    -30
+   ],
+   "b": [
+    20,
+    18,
+    -30
+   ],
+   "tu": 1.0,
+   "mau": "vang"
+  },
+  {
+   "loai": "vet-sang",
+   "a": [
+    18,
+    12,
+    -32
+   ],
+   "b": [
+    -22,
+    16,
+    -30
+   ],
+   "tu": 2.2,
+   "mau": "tim"
+  }
+ ],
+ "nv": {
+  "dhs": {
+   "ma": "dang-hoa-nguyen",
+   "co": 1.2,
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "cao": 1.2
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.2,
+    6
+   ],
+   "nhin": [
+    0,
+    4,
+    -10
+   ],
+   "fov": 58
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.5) brightness(0.9)"
+ },
+ "chu": [
+  {
+   "text": "Đằng Hình Sâm — thuỷ tổ Nguyên Anh",
+   "kieu": "goc",
+   "tu": 0.6,
+   "den": 4.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Thuỷ tổ gia tộc — Đằng Hình Sâm — kết anh thành công trong vòng năm trăm năm gần đây, nên không tham gia trận chiến vực ngoại của các tu chân quốc cấp bốn trở lên. Ông còn là khách khanh của Vô Phong cốc — địa vị tôn quý, thân phận siêu nhiên.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s04"
+}

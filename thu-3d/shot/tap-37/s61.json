@@ -1,0 +1,91 @@
+{
+ "dai": 5.0,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "cuaSang": "#f0d8a8",
+  "den": false,
+  "tuongTruoc": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.8,
+      2.2
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "relaxed": 0.2
+   }
+  },
+  "hz": {
+   "ma": "truong-ho-28t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.8,
+      3.4
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Chuyện mùi máu tanh — Vương Lâm cũng khá bực: Tư Đồ Nam đợi huyết luyện xong mới chậm rãi nói — phàm pháp bảo huyết luyện đều toả mùi máu tanh nồng; và sau này giết người càng nhiều, mùi ấy càng nặng.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s61"
+}

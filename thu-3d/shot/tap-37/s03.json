@@ -1,0 +1,48 @@
+{
+ "dai": 5.0,
+ "boicanh": "cho-huyen",
+ "gio": "sang",
+ "bc": {
+  "cong": true
+ },
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    46,
+    22,
+    -24
+   ],
+   "nhin": [
+    10,
+    0,
+    0
+   ],
+   "fov": 50,
+   "den": {
+    "vi": [
+     42,
+     12,
+     -20
+    ]
+   }
+  }
+ ],
+ "chu": [
+  {
+   "text": "Đằng gia thành",
+   "kieu": "goc",
+   "tu": 0.6,
+   "den": 4.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Đằng gia thành — một gia tộc tu chân danh tiếng ở phương bắc Triệu quốc.",
+   "at": 0.4
+  }
+ ],
+ "ma": "s03"
+}

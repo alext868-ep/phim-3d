@@ -1,0 +1,88 @@
+{
+ "dai": 4.6,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "cuaSang": "#f0d8a8",
+  "den": false,
+  "tuongTruoc": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0.3,
+      0.3
+     ],
+     "huong": 0,
+     "p": {
+      "handL": [
+       0.1,
+       1.05,
+       0.38
+      ],
+      "fingL": "cam",
+      "head": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "vo-kiem",
+     "leftHand",
+     {
+      "pos": [
+       0,
+       0,
+       0.05
+      ],
+      "scale": 1.2
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.9,
+    1.35,
+    1.1
+   ],
+   "nhin": [
+    0.3,
+    1.05,
+    0.68
+   ],
+   "fov": 32
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vỏ kiếm này — ngay Tư Đồ Nam cũng tấm tắc lấy làm lạ, không biết là pháp bảo phẩm chất gì. Vương Lâm vốn tưởng vỏ và kiếm là một bộ — luyện xong kiếm nhìn kỹ mới thấy, hai thứ khác nhau.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s64"
+}

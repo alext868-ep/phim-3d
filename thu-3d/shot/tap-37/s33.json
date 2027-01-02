@@ -1,0 +1,106 @@
+{
+ "dai": 4.0,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#2a3048",
+  "den": true,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "ngoc-phu",
+   "vi": [
+    0.3,
+    1.9,
+    0.6
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.3,
+    1.2,
+    0.35
+   ],
+   "tu": 0.2,
+   "mau": "do",
+   "co": 0.08
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0.3,
+      0.3
+     ],
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.1,
+       1.05,
+       0.38
+      ],
+      "handL": [
+       0.1,
+       1.05,
+       0.38
+      ],
+      "fingR": "chi",
+      "fingL": "chi"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 15,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Pháp bảo càng có linh tính — càng khó tế luyện. Dù giết được chủ nó, cũng phải tốn rất nhiều sức mới luyện thành đồ của mình.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s33"
+}

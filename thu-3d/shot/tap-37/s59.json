@@ -1,0 +1,149 @@
+{
+ "dai": 4.6,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "cuaSang": "#f0d8a8",
+  "den": false,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "phi-kiem-la",
+   "duong": [
+    [
+     0,
+     0.8,
+     1.6,
+     2.35
+    ],
+    [
+     0.8,
+     0.8,
+     1.6,
+     2.35
+    ],
+    [
+     1.6,
+     0.8,
+     1.7,
+     2.9
+    ],
+    [
+     4.6,
+     0.8,
+     1.7,
+     2.9
+    ]
+   ],
+   "co": 0.6,
+   "mau": [
+    [
+     0,
+     "luc"
+    ]
+   ],
+   "tu": 0.8
+  },
+  {
+   "loai": "hat-linh",
+   "tam": [
+    0.8,
+    1.7,
+    2.9
+   ],
+   "r": 0.3,
+   "cao": 0.3,
+   "n": 30,
+   "mau": "do"
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.8,
+      2.2
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   },
+   "bieucam": [
+    [
+     0.6,
+     {
+      "aa": 1
+     }
+    ],
+    [
+     1.4,
+     {
+      "happy": 0.5
+     }
+    ]
+   ]
+  },
+  "hz": {
+   "ma": "truong-ho-28t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.8,
+      3.4
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.5
+   }
+  }
+ },
+ "cham": [
+  [
+   0.6,
+   3.2,
+   0.5
+  ]
+ ],
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.9,
+    1.7,
+    3.2
+   ],
+   "nhin": [
+    0.8,
+    1.65,
+    2.6
+   ],
+   "fov": 36
+  }
+ ],
+ "ma": "s59"
+}

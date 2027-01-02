@@ -1,0 +1,146 @@
+{
+ "dai": 7.0,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#1a2030",
+  "den": true,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -0.3,
+    0.05,
+    0.9
+   ],
+   "rot": [
+    0,
+    0.2,
+    1.57
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    0.9,
+    0.05,
+    0.6
+   ],
+   "rot": [
+    0,
+    1.3,
+    1.57
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -0.5,
+    0.05,
+    -0.1
+   ],
+   "rot": [
+    0,
+    2.5,
+    1.57
+   ]
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0.3,
+    1.2,
+    0.35
+   ],
+   "tu": 0.2,
+   "mau": "do",
+   "co": 0.08
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0.3,
+      0.3
+     ],
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.1,
+       1.05,
+       0.38
+      ],
+      "handL": [
+       0.1,
+       1.05,
+       0.38
+      ],
+      "fingR": "chi",
+      "fingL": "chi"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 15,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "chu": [
+  {
+   "text": "Huyết luyện chi thuật",
+   "kieu": "goc",
+   "tu": 2.4,
+   "den": 5.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Thôi — nói cho ngươi vậy. Kiếm này dùng cách luyện thường thì quá tốn thời gian. Ta dạy ngươi một cách — gọi là huyết luyện chi thuật. Cái lợi: thu ngay kiếm làm của mình. Cái hại: kiếm bị tổn hại thì ngươi cũng bị liên luỵ — nặng hơn cách luyện khác gấp mấy lần.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s50"
+}

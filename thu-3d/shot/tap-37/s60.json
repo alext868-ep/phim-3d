@@ -1,0 +1,126 @@
+{
+ "dai": 5.0,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "cuaSang": "#f0d8a8",
+  "den": false,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "phi-kiem-la",
+   "duong": [
+    [
+     0,
+     0.8,
+     1.7,
+     2.9
+    ],
+    [
+     3.0,
+     0.8,
+     1.7,
+     2.9
+    ],
+    [
+     3.6,
+     0.8,
+     1.6,
+     2.35
+    ]
+   ],
+   "co": 0.6,
+   "mau": [
+    [
+     0,
+     "luc"
+    ]
+   ],
+   "den": 3.6
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.8,
+      2.2
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  },
+  "hz": {
+   "ma": "truong-ho-28t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.8,
+      3.4
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 1
+   },
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "hz",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "hz",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "th28",
+   "text": "Đây… đây là phi kiếm của sư phụ ta? Ngươi luyện thành rồi? Ơ — sao lại có mùi máu tanh nặng thế này?",
+   "to": 1.1,
+   "at": 0.3,
+   "nv": "hz"
+  }
+ ],
+ "ma": "s60"
+}

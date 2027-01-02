@@ -1,0 +1,115 @@
+{
+ "dai": 6.0,
+ "boicanh": "cho-huyen",
+ "gio": "sang",
+ "bc": {
+  "cong": true
+ },
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -0.5,
+    1.4,
+    0
+   ],
+   "tu": 1.0,
+   "mau": "do",
+   "co": 0.4
+  },
+  {
+   "loai": "suong-den",
+   "nv": "ong",
+   "tu": -5,
+   "an": 99
+  }
+ ],
+ "nv": {
+  "a": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -1.2,
+      0
+     ],
+     "huong": 90,
+     "p": {
+      "handR": [
+       -0.1,
+       1.3,
+       0.5
+      ],
+      "fingR": "chi"
+     }
+    }
+   ]
+  },
+  "b": {
+   "ma": "tieu-su",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.2,
+      0
+     ],
+     "huong": -90,
+     "p": {
+      "handR": [
+       -0.1,
+       1.3,
+       0.5
+      ],
+      "fingR": "palm"
+     }
+    }
+   ]
+  },
+  "ong": {
+   "ma": "dang-hoa-nguyen",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      -2
+     ],
+     "huong": 0,
+     "tay": "sau",
+     "cao": 4
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.0,
+    6
+   ],
+   "nhin": [
+    0,
+    2.4,
+    0
+   ],
+   "fov": 54
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.5)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Người đông ắt sinh xích mích; kẻ có thù gặp nhau động thủ là khó tránh. Vì thế thuỷ tổ Đằng gia ra lệnh cấm đấu: phàm ở trong thành — nghiêm cấm tranh đấu.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s06"
+}

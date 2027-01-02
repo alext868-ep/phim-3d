@@ -1,0 +1,190 @@
+{
+ "dai": 3.0,
+ "boicanh": "trong-nha",
+ "gio": "dem",
+ "bc": {
+  "cuaSang": "#1a2030",
+  "den": true,
+  "tuongTruoc": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -0.3,
+    0.05,
+    0.9
+   ],
+   "rot": [
+    0,
+    0.2,
+    1.57
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    0.9,
+    0.05,
+    0.6
+   ],
+   "rot": [
+    0,
+    1.3,
+    1.57
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ho-lo",
+   "vi": [
+    -0.5,
+    0.05,
+    -0.1
+   ],
+   "rot": [
+    0,
+    2.5,
+    1.57
+   ]
+  },
+  {
+   "loai": "vat",
+   "ten": "ngoc-phu",
+   "vi": [
+    0.3,
+    1.9,
+    0.6
+   ],
+   "co": 1.2
+  },
+  {
+   "loai": "phi-kiem-la",
+   "duong": [
+    [
+     0,
+     0.55,
+     1.45,
+     0.9
+    ]
+   ],
+   "co": 0.7,
+   "mau": [
+    [
+     0,
+     "luc"
+    ]
+   ]
+  },
+  {
+   "loai": "kim-giao",
+   "nv": "vl",
+   "r": 0.5,
+   "toc": 0.9,
+   "tu": -3,
+   "doi": [
+    [
+     -3,
+     0.55,
+     1.45,
+     0.9
+    ]
+   ]
+  },
+  {
+   "loai": "kim-giao",
+   "nv": "vl",
+   "r": 0.5,
+   "toc": 0.9,
+   "tu": -2.8,
+   "pha": 3.1,
+   "doi": [
+    [
+     -2.8,
+     0.55,
+     1.45,
+     0.9
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0.3,
+      0.3
+     ],
+     "huong": 0,
+     "p": {
+      "handR": [
+       -0.1,
+       1.05,
+       0.38
+      ],
+      "handL": [
+       0.1,
+       1.05,
+       0.38
+      ],
+      "fingR": "chi",
+      "fingL": "chi"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.5,
+    "blink": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Không còn cách nào — Vương Lâm đành thỉnh giáo Tư Đồ Nam.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s45"
+}

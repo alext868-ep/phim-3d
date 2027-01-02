@@ -1,0 +1,95 @@
+{
+ "dai": 4.6,
+ "boicanh": "tren-may",
+ "gio": "may-xam",
+ "hu": [
+  {
+   "loai": "vet-sang",
+   "a": [
+    -30,
+    10,
+    -10
+   ],
+   "b": [
+    0,
+    12,
+    0
+   ],
+   "tu": 0,
+   "mau": "lam2"
+  },
+  {
+   "loai": "vet-sang",
+   "a": [
+    30,
+    11,
+    -12
+   ],
+   "b": [
+    2,
+    12,
+    0
+   ],
+   "tu": 0.2,
+   "mau": "tim"
+  },
+  {
+   "loai": "ban-tay-khi",
+   "dich": "x",
+   "troi": 14,
+   "lon": 6,
+   "tu": 1.2,
+   "chop": 2.2,
+   "tan": 3.4
+  }
+ ],
+ "nv": {
+  "x": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "tay": "buong",
+     "cao": 11
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    10,
+    22
+   ],
+   "nhin": [
+    0,
+    13,
+    0
+   ],
+   "fov": 54
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.5)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Lệnh vừa ban, cả thành nghiêm hẳn. Thêm mấy lần Đằng Hình Sâm ra tay diệt hai cao thủ Kết Đan — ai tới Đằng gia thành cũng tuân thủ nghiêm ngặt.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s07"
+}

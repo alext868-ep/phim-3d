@@ -1,0 +1,90 @@
+{
+ "dai": 4.0,
+ "boicanh": "trong-nha",
+ "gio": "sang",
+ "bc": {
+  "cuaSang": "#f0d8a8",
+  "den": false,
+  "tuongTruoc": true
+ },
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.8,
+      2.2
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.6
+   }
+  },
+  "hz": {
+   "ma": "truong-ho-28t",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0.8,
+      3.4
+     ],
+     "huong": 180,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2.4,
+    1.6,
+    4.6
+   ],
+   "nhin": [
+    0.8,
+    1.5,
+    2.6
+   ],
+   "fov": 42
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Trương Hổ — đa tạ.",
+   "at": 0.4,
+   "nv": "vl"
+  },
+  {
+   "vai": "th28",
+   "text": "Ngươi tu công pháp gì vậy? Sao lúc nãy ta nghe thấy kiếm minh?",
+   "nv": "hz"
+  }
+ ],
+ "ma": "s58"
+}
