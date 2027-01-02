@@ -1,0 +1,133 @@
+{
+ "dai": 5.0,
+ "boicanh": "dinh-nui",
+ "gio": "sang",
+ "bc": {
+  "r": 4.5
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    1.0,
+    0,
+    0.2
+   ],
+   "cao": 0.4
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0,
+      0.45,
+      0
+     ],
+     "huong": 90,
+     "tay": "dui"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.7
+   }
+  },
+  "hz": {
+   "ma": "truong-ho-28t",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.0,
+      0.4,
+      0.2
+     ],
+     "huong": 90,
+     "tay": "an"
+    }
+   ],
+   "cam": [],
+   "bieucam_co": {
+    "happy": 0.4
+   },
+   "bieucam": [
+    [
+     2.6,
+     {
+      "surprised": 0.5
+     }
+    ],
+    [
+     3.4,
+     {
+      "happy": 1
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    3.2,
+    1.4,
+    -1.4
+   ],
+   "nhin": [
+    0.5,
+    1.0,
+    0.1
+   ],
+   "fov": 40
+  }
+ ],
+ "chu": [
+  {
+   "text": "Tập sau: Đằng gia thành",
+   "kieu": "giua",
+   "tu": 3.8,
+   "den": 5.0
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.5
+ },
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Sao — không hoan nghênh ta đi cùng à? Ta không có mấy linh thạch — trông cả vào ngươi đấy.",
+   "at": 0.3,
+   "nv": "vl"
+  }
+ ],
+ "am": {
+  "sfx": [
+   [
+    "cuoi-xa",
+    3.4,
+    0.5
+   ]
+  ],
+  "nhac": "lang",
+  "nhac_to": 0.35
+ },
+ "ma": "s50"
+}

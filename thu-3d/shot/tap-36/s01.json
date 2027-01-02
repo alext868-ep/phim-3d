@@ -1,0 +1,103 @@
+{
+ "dai": 3.2,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "ngoc-phu-9",
+   "vi": [
+    2.0,
+    1.7,
+    9.8
+   ],
+   "tu": -3,
+   "hang": -2,
+   "long": [
+    -1,
+    3.1,
+    1.6,
+    11.0
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.1,
+      7.1
+     ],
+     "huong": 59,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "vo-kiem",
+     "leftHand",
+     {
+      "pos": [
+       0,
+       0,
+       0.05
+      ],
+      "scale": 1.2
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -1.0,
+    1.9,
+    13.5
+   ],
+   "nhin": [
+    2.6,
+    1.3,
+    10.4
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35) brightness(0.75)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Bằng ngọc phù đan bảo, Vương Lâm giết Bạch Triển — kẻ trước khi chết kịp xưng là đệ tử của Tức Mặc lão nhân.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

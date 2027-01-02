@@ -566,3 +566,68 @@ export function mayDen(k, o) {
   k.capNhat.push(t => { if (!trong(t, o)) return; const u = clamp((t - (o.tu ?? 0)) / (o.lau ?? 2), 0, 1), e = u * u * (3 - 2 * u), C = A.clone().lerp(B, e); const nhay = Math.max(0, Math.sin(t * 5.3) * Math.sin(t * 13.1 + 1) - 0.45) * 1.6;
     for (let i = 0; i < 190; i++) { const a = hash(i, 1) * 6.283 + t * (0.25 + 0.5 * (1 - hash(i, 2))), r = R * Math.sqrt(hash(i, 2)), day = 1 - r / R; const P = C.clone().add(V(Math.cos(a) * r, (hash(i, 3) - 0.5) * R * 0.3 * (0.4 + day) - day * R * 0.12, Math.sin(a) * r * 0.55)); const s = R * (0.13 + hash(i, 4) * 0.13), g = 0.1 + hash(i, 5) * 0.15 + (hash(i, 3) < 0.35 ? 0.1 : 0) + nhay * day * 0.5; k.DUST.emit(P, s, [g * 0.95, g * 0.88, g * 1.25], 0.55 * (0.3 + 0.7 * e)); } });
 }
+// ===== chương 76–77: trận pháp bảo đầu tiên =====
+const MAU_KIEM = { luc: [0.35, 1, 0.45], lam: [0.35, 0.6, 1], den: [0.35, 0.1, 0.5], do: [1, 0.2, 0.15], vang: [1, 0.85, 0.3] };
+const noiDuong = (D, t) => { let j = 0; while (j < D.length - 1 && t >= D[j + 1][0]) j++; const A = D[j], B = D[Math.min(j + 1, D.length - 1)]; if (t <= D[0][0]) return V(D[0][1], D[0][2], D[0][3]); if (B[0] <= A[0] || t >= B[0]) return V(B[1], B[2], B[3]); const u = (t - A[0]) / (B[0] - A[0]); return V(A[1] + (B[1] - A[1]) * u, A[2] + (B[2] - A[2]) * u, A[3] + (B[3] - A[3]) * u); };
+// phi kiếm kỳ quái: o.duong [[t,x,y,z]...] (hai mốc cùng t = thuấn di: tan điểm sáng chỗ cũ, hiện chỗ mới), o.mau [[t,'luc'|'lam'|'den']], o.hu_anh [[t0,t1]] hư ảnh đỏ phóng trước mũi kiếm, o.run [[t0,t1]] run bần bật, o.diem_vang t: chấm vàng + xoáy đen; o {tu, den, co}
+export function phiKiemLa(k, o) {
+  const g = new THREE.Group(); k.scene.add(g); const co = o.co ?? 1; const mat = new THREE.MeshBasicMaterial({ color: 0x66ff77 }); const luoi = new THREE.Mesh(new THREE.BoxGeometry(0.035 * co, 0.012 * co, 0.55 * co), mat); luoi.position.z = 0.2 * co; g.add(luoi);
+  const chuoi = new THREE.Mesh(new THREE.BoxGeometry(0.03 * co, 0.03 * co, 0.16 * co), new THREE.MeshToonMaterial({ color: 0x2a2a30 })); chuoi.position.z = -0.14 * co; g.add(chuoi); const ho = new THREE.Mesh(new THREE.BoxGeometry(0.14 * co, 0.025 * co, 0.03 * co), new THREE.MeshToonMaterial({ color: 0x3a3a44 })); ho.position.z = -0.05 * co; g.add(ho);
+  const D = o.duong || [[0, 0, 1.5, 0]]; let truoc = null, tTruoc = null;
+  k.capNhat.push(t => { const an = t < (o.tu ?? 0) || t > (o.den ?? 1e9); g.visible = !an; if (an) return;
+    let m = 'luc'; for (const [tt, v] of (o.mau || [])) if (t >= tt) m = v; const c = MAU_KIEM[m] || MAU_KIEM.luc; mat.color.setRGB(c[0], c[1], c[2]);
+    let P = noiDuong(D, t); for (const [r0, r1] of (o.run || [])) if (t >= r0 && t <= r1) P.add(V(Math.sin(t * 71) * 0.03, Math.sin(t * 53) * 0.03, Math.sin(t * 61) * 0.03));
+    const nhay = truoc && truoc.distanceTo(P) > 1.2 && t - tTruoc < 0.1; if (nhay) { for (let i = 0; i < 30; i++) { k.FX.emit(truoc.clone().add(V((hash(i, 1) - 0.5) * 0.5, (hash(i, 2) - 0.5) * 0.5, (hash(i, 3) - 0.5) * 0.5)), 0.05, c, 1); k.FX.emit(P.clone().add(V((hash(i, 4) - 0.5) * 0.3, (hash(i, 5) - 0.5) * 0.3, (hash(i, 6) - 0.5) * 0.3)), 0.05, c, 1); } }
+    const sau = noiDuong(D, t + 0.04); if (sau.distanceTo(P) > 0.005) g.lookAt(sau); g.position.copy(P); truoc = P.clone(); tTruoc = t;
+    k.FX.emit(P, 0.25 * co, c, 0.45); for (let i = 0; i < 10; i++) { const q = V(0, 0, (i / 10) * 0.55 * co).applyQuaternion(g.quaternion).add(P); k.FX.emit(q, 0.05 * co, c, 0.6); }
+    if (o.diem_vang != null && t >= o.diem_vang) for (let i = 0; i < 24; i++) { const a = i / 24 * 6.283 + t * 6, r = 0.18 + (i % 3) * 0.12; const q = V(Math.cos(a) * r, Math.sin(a) * r, (i % 5) * 0.1).applyQuaternion(g.quaternion).add(P); k.DUST.emit(q, 0.06, [0.05, 0.02, 0.08], 0.7); if (i % 4 === 0) k.FX.emit(q, 0.03, MAU_KIEM.vang, 1); }
+    for (const [h0, h1] of (o.hu_anh || [])) if (t >= h0 && t <= h1) { const u = (t - h0) / Math.max(0.01, h1 - h0); const ra = V(0, 0, 0.6 + u * 2.4).applyQuaternion(g.quaternion).add(P); for (let i = 0; i < 16; i++) { const q = V(0, 0, (i / 16) * 0.8 * co).applyQuaternion(g.quaternion).add(ra); k.FX.emit(q, 0.08 * co, MAU_KIEM.do, 0.85 * (1 - u * 0.5)); } k.FX.emit(ra, 0.35, MAU_KIEM.do, 0.5); } });
+  return g;
+}
+// tiên xà (roi rắn que gỗ đen): đầu rắn theo o.duong, thân là chuỗi đốt nối từ tay o.nv; o.ghep [t0,t1]: que gỗ bay tới nối thành thân; o.dut t: đứt đôi, các đốt rơi xuống đất; o {nv, duong, tu, den, n}
+export function tienXa(k, ctx, o) {
+  const N = o.n ?? 14; const go = new THREE.MeshToonMaterial({ color: 0x1e1812 }); const DOT = []; for (let i = 0; i < N; i++) { const m = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 0.2, 6), go); m.visible = false; k.scene.add(m); DOT.push({ m, roi: null }); }
+  const dau = new THREE.Mesh(new THREE.ConeGeometry(0.05, 0.14, 6), go); dau.visible = false; k.scene.add(dau);
+  k.capNhat.push(t => { const an = t < (o.tu ?? 0) || t > (o.den ?? 1e9); if (an) { for (const d of DOT) d.m.visible = false; dau.visible = false; return; } const nv = ctx.nv[o.nv]; const A = nv ? nv.diem('tayP') : V(0, 1, 0); const B = noiDuong(o.duong || [[0, A.x, A.y, A.z]], t);
+    const gh = o.ghep ? clamp((t - o.ghep[0]) / (o.ghep[1] - o.ghep[0]), 0, 1) : 1; const dut = o.dut != null && t >= o.dut;
+    for (let i = 0; i < N; i++) { const d = DOT[i]; const u = (i + 0.5) / N; let P = A.clone().lerp(B, u); P.y += Math.sin(u * Math.PI) * 0.2 + Math.sin(u * 9 + t * 8) * 0.06;
+      if (gh < 1) { const bay = clamp(gh * 1.6 - u * 0.6, 0, 1); P = P.clone().lerp(V(A.x + (hash(i, 1) - 0.5) * 1.2, A.y + hash(i, 2) * 0.6, A.z + (hash(i, 3) - 0.5) * 1.2), 1 - bay); }
+      if (dut) { if (!d.roi) d.roi = { p: P.clone(), t: t }; const dd = t - d.roi.t; P = d.roi.p.clone().add(V((hash(i, 4) - 0.5) * dd, 0, (hash(i, 5) - 0.5) * dd)); P.y = Math.max(0.03, d.roi.p.y - 4.9 * dd * dd); }
+      const Q = A.clone().lerp(B, Math.min(1, u + 0.05)); d.m.position.copy(P); d.m.lookAt(Q); d.m.rotateX(Math.PI / 2); d.m.visible = true; if (dut && P.y <= 0.04) d.m.rotation.set(Math.PI / 2, 0, hash(i, 6) * 3); }
+    dau.visible = !dut; dau.position.copy(B); dau.lookAt(B.clone().add(B.clone().sub(A))); dau.rotateX(Math.PI / 2); if (!dut) k.FX.emit(B, 0.12, [0.5, 0.35, 0.2], 0.25); });
+}
+// màn sáng ngọc giản (khiên tròn đứng trước người): o {vi, huong (độ), r, tu, den, nut t (nứt mạng nhện), va t (phun linh khí: lam→xanh đục, vết nứt liền)}
+export function khienSang(k, o) {
+  const R = o.r ?? 0.9; const mat = new THREE.MeshBasicMaterial({ color: 0x5aa0ff, transparent: true, opacity: 0.3, depthWrite: false, side: THREE.DoubleSide, blending: THREE.AdditiveBlending }); const m = new THREE.Mesh(new THREE.CircleGeometry(R, 40), mat); m.position.set(...o.vi); m.rotation.y = (o.huong ?? 0) * Math.PI / 180; m.visible = false; k.scene.add(m);
+  k.capNhat.push(t => { const d = t - (o.tu ?? 0); m.visible = d >= 0 && t <= (o.den ?? 1e9); if (!m.visible) return; const u = Math.min(1, d / 0.3); m.scale.setScalar(0.2 + 0.8 * u);
+    const va = o.va != null && t >= o.va ? Math.min(1, (t - o.va) / 0.8) : 0; mat.color.setRGB(0.35 - 0.1 * va, 0.62 + 0.3 * va, 1 - 0.55 * va); mat.opacity = (0.28 + 0.35 * va) * (0.9 + 0.1 * Math.sin(t * 20));
+    const C = m.position, X = V(1, 0, 0).applyQuaternion(m.quaternion), Y = V(0, 1, 0);
+    for (let i = 0; i < 36; i++) { const a = i / 36 * 6.283; k.FX.emit(C.clone().addScaledVector(X, Math.cos(a) * R * u).addScaledVector(Y, Math.sin(a) * R * u), 0.04, [0.6, 0.85, 1], 0.6); }
+    if (o.nut != null && t >= o.nut) { const dn = Math.min(1, (t - o.nut) / 0.4) * (1 - va); for (let n = 0; n < 9; n++) { const a = n / 9 * 6.283 + hash(n, 9); for (let st = 1; st < 12; st++) { const r = st / 12 * R * dn; const P = C.clone().addScaledVector(X, Math.cos(a + Math.sin(st + n) * 0.15) * r).addScaledVector(Y, Math.sin(a + Math.sin(st + n) * 0.15) * r); k.FX.emit(P, 0.025, [1, 1, 1], 0.9 * dn); } } } });
+}
+// ngọc phù đan bảo — chín ký hiệu vàng: o.vi (ngọc phù lơ lửng), o.tu (ký hiệu nổi), o.hang t (tách ra xếp hàng chín), o.long [t, x,y,z] (ba ký hiệu thành chữ phẩm, điện vàng nối thành lồng quanh điểm), o.ban [t, nv] (sáu ký hiệu lao tới nv; in lên người ở o.cham_t [t1,t2,t3] — mặc định t+0.6, +1.0, +1.5; cái thứ ba: thân nổ tan tro, ẩn người), o.ve t (ba ký hiệu còn lại về), o.thu t (ba ký hiệu ở lồng: hai tan, một về)
+export function ngocPhu9(k, ctx, o) {
+  const C = V3(o.vi); const glyph = canvasTex2(); const mats = []; const G = [];
+  for (let i = 0; i < 9; i++) { const mat = new THREE.SpriteMaterial({ map: glyph, color: 0xffd860, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }); const sp = new THREE.Sprite(mat); sp.scale.setScalar(0.28); sp.visible = false; k.scene.add(sp); G.push(sp); mats.push(mat); }
+  const nen = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.24, 0.03), new THREE.MeshToonMaterial({ color: 0xa89a6a })); nen.position.copy(C); k.scene.add(nen);
+  let noTro = null;
+  k.capNhat.push(t => { if (t < (o.tu ?? 0) - 0.5) { nen.visible = false; G.forEach(g => g.visible = false); return; } nen.visible = true; nen.rotation.y = t * 0.6; k.FX.emit(C, 0.5, [1, 0.85, 0.4], 0.25 + 0.1 * Math.sin(t * 4));
+    const nv = o.ban && ctx.nv[o.ban[1]]; const LC = o.long ? V(o.long[1], o.long[2], o.long[3]) : null;
+    for (let i = 0; i < 9; i++) { const g = G[i]; let P = C.clone().add(V(Math.cos(i * 0.7 + t) * 0.1, Math.sin(i * 1.3) * 0.1, 0.02)); let hien = t >= (o.tu ?? 0) + i * 0.05;
+      if (o.hang != null && t >= o.hang) { const u = clamp((t - o.hang) / 0.5, 0, 1); P = P.lerp(C.clone().add(V((i - 4) * 0.36, 0.45, 0)), u); }
+      if (i < 3 && LC && t >= o.long[0]) { const u = clamp((t - o.long[0]) / 0.3, 0, 1); const a = i / 3 * 6.283 + 1.57; P = P.lerp(LC.clone().add(V(Math.cos(a) * 0.7, Math.sin(a) * 0.7, 0)), u); if (o.thu != null && t >= o.thu) { const v = clamp((t - o.thu) / 0.8, 0, 1); if (i < 2) { hien = v < 0.6; g.scale.setScalar(0.28 * (1 - v)); } else P = P.lerp(C, v); } }
+      if (i >= 3 && nv && t >= o.ban[0]) { const j = i - 3; const HT = o.cham_t || [o.ban[0] + 0.6, o.ban[0] + 1.0, o.ban[0] + 1.5]; const tc = j < 3 ? HT[j] : 1e9; const u = clamp((t - o.ban[0]) / (tc - o.ban[0]), 0, 1); const dich = nv.diem('nguc'); if (j < 3) { P = P.lerp(dich, u); if (t >= tc) hien = false; } else { P = P.lerp(dich.clone().add(V(0, 0.6 + j * 0.2, -0.6)), Math.min(1, (t - o.ban[0]) / 0.8)); if (o.ve != null && t >= o.ve) P = P.lerp(C, clamp((t - o.ve) / 0.6, 0, 1)); } }
+      g.position.copy(P); g.visible = hien; }
+    if (LC && t >= o.long[0] && !(o.thu != null && t > o.thu + 0.6)) { const D = [0, 1, 2].map(i => G[i].position); for (let a = 0; a < 3; a++) { const A = D[a], B = D[(a + 1) % 3]; for (let s = 0; s < 14; s++) { const u = s / 13; const P = A.clone().lerp(B, u).add(V((hash(s, a + t * 30 | 0) - 0.5) * 0.08, (hash(s + 7, a + t * 30 | 0) - 0.5) * 0.08, 0)); k.FX.emit(P, 0.04, [1, 0.9, 0.4], 1); } } }
+    if (nv && t >= o.ban[0]) { const HT = o.cham_t || [o.ban[0] + 0.6, o.ban[0] + 1.0, o.ban[0] + 1.5]; const d3 = HT[2]; for (const tc of [HT[0], HT[1]]) if (t >= tc && t < tc + 0.3) { const P = nv.diem('nguc'); k.FX.emit(P, 0.6, [1, 0.85, 0.3], 1 - (t - tc) / 0.3); }
+      if (t >= d3) { if (!noTro) { noTro = nv.diem('nguc'); nv.root.visible = false; } const dd = t - d3; if (dd < 0.4) k.FX.emit(noTro, 1.4 * (1 - dd / 0.4), [1, 0.9, 0.5], 1); if (dd < 3) for (let i = 0; i < 60; i++) { const ph = (dd * 0.5 + hash(i, 11) * 0.5); k.DUST.emit(noTro.clone().add(V((hash(i, 12) - 0.5) * 1.2 + ph * 1.5, (hash(i, 13) - 0.6) * 1.4 + ph * 0.6, (hash(i, 14) - 0.5) * 1.2)), 0.06 + ph * 0.1, [0.35, 0.33, 0.3], 0.7 * (1 - dd / 3)); } } } });
+}
+function canvasTex2() { const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d'); g.strokeStyle = '#fff'; g.lineWidth = 5; g.beginPath(); g.moveTo(14, 14); g.lineTo(50, 14); g.moveTo(32, 14); g.lineTo(32, 52); g.moveTo(16, 34); g.lineTo(48, 34); g.moveTo(18, 52); g.lineTo(46, 52); g.stroke(); g.beginPath(); g.arc(32, 32, 27, 0, 6.283); g.lineWidth = 3; g.stroke(); const t = new THREE.CanvasTexture(c); return t; }
+
+// kim quang lượn như giao long (ch.79): dải sáng vàng đầu to đuôi nhỏ bay vòng quanh o.nv (ngực) hoặc o.tam [x,y,z]; o.r, o.toc (vòng/giây), o.pha; o.doi [[t, x,y,z]...]: rời vòng lao tới điểm; o {nv|tam, r, toc, pha, tu, den, doi}
+export function kimGiao(k, ctx, o) {
+  k.capNhat.push(t => { if (!trong(t, o)) return; const nv = o.nv && ctx.nv[o.nv]; const C = nv ? nv.diem('nguc') : V3(o.tam || [0, 1.5, 0]); const R = o.r ?? 0.9, w = (o.toc ?? 0.6) * 6.283, ph = o.pha ?? 0;
+    const viTri = tt => { let P = C.clone().add(V(Math.cos(tt * w + ph) * R, Math.sin(tt * w * 1.7 + ph) * 0.25, Math.sin(tt * w + ph) * R)); if (o.doi) { let j = -1; for (let i = 0; i < o.doi.length; i++) if (tt >= o.doi[i][0]) j = i; if (j >= 0) { const D = o.doi[j]; const u = clamp((tt - D[0]) / 0.35, 0, 1); P = P.lerp(V(D[1], D[2], D[3]).add(V(Math.cos(tt * 9 + ph) * 0.25, Math.sin(tt * 7) * 0.15, Math.sin(tt * 9 + ph) * 0.25)), u); } } return P; };
+    for (let i = 0; i < 40; i++) { const tt = t - i * 0.012; const P = viTri(tt); k.FX.emit(P, 0.07 * (1 - i / 40) + 0.015, [1, 0.82 + 0.1 * (1 - i / 40), 0.35], 0.95 * (1 - i / 44)); }
+    k.FX.emit(viTri(t), 0.22, [1, 0.8, 0.3], 0.5); });
+}

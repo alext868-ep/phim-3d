@@ -1,0 +1,199 @@
+{
+ "dai": 2.6,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "nv": {
+  "h0": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.25,
+      1.91
+     ],
+     "huong": -10,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.6
+   }
+  },
+  "h1": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.6,
+      2.76
+     ],
+     "huong": -30,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.6
+   }
+  },
+  "h2": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.52,
+      4.37
+     ],
+     "huong": -50,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.6
+   }
+  },
+  "h3": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.77,
+      6.54
+     ],
+     "huong": -70,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.6
+   }
+  },
+  "h4": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      7.2,
+      9.0
+     ],
+     "huong": -90,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.6
+   }
+  },
+  "h5": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      6.77,
+      11.46
+     ],
+     "huong": -110,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.6
+   }
+  },
+  "h6": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      5.52,
+      13.63
+     ],
+     "huong": -130,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.6
+   }
+  },
+  "h7": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.6,
+      15.24
+     ],
+     "huong": -150,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.6
+   }
+  },
+  "h8": {
+   "ma": "hac-y-nhan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.25,
+      16.09
+     ],
+     "huong": -170,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.6
+   }
+  },
+  "th": {
+   "ma": "tong-hanh",
+   "hd": [
+    {
+     "hd": "ngoi-bet",
+     "vi": [
+      -4.0,
+      7.4
+     ],
+     "huong": 60
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2.2,
+    1.6,
+    12.6
+   ],
+   "nhin": [
+    5.4,
+    1.2,
+    12
+   ],
+   "fov": 46
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.78)"
+ },
+ "ma": "s09"
+}

@@ -154,7 +154,7 @@ BOICANH['hoc-giau'] = (k, o) => {
   return { hoc: [0.4, 0, -0.9] };
 };
 
-// ---------- huyện thành phiên chợ: phố lát đá dọc x, hai dãy quán mái vải + hàng hoá, dây đèn lồng, quần chúng (chọn ≤6 trong khung) ----------
+// ---------- huyện thành phiên chợ (o.cong: thêm tường + cổng Đằng gia thành ở x=20): phố lát đá dọc x, hai dãy quán mái vải + hàng hoá, dây đèn lồng, quần chúng (chọn ≤6 trong khung) ----------
 BOICANH['cho-huyen'] = (k, o) => {
   const s = k.scene; mesh(new THREE.PlaneGeometry(120, 120), daMat('#8e887c', 0.05, 30), s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
   const vai = [0xb8402a, 0x3a6a9a, 0xd8b050, 0x5a8a4a, 0xa05a8a]; const hang = [0xc8a070, 0x8a5a3a, 0x6a9a5a, 0xd8c8a0, 0xb04030];
@@ -167,6 +167,16 @@ BOICANH['cho-huyen'] = (k, o) => {
     for (let q = 0; q < 2; q++) nguoiDonCho(s, x + (q - 0.5) * 1.4, sd * 1.9, sd > 0 ? 180 : 0); }
   for (let i = 0; i < 6; i++) { const x = -15 + i * 6; for (let q = 1; q < 6; q++) denLong(k, s, [x + q * 1.0, 3.1 - Math.sin(q / 6 * Math.PI) * 0.4, (q % 2 ? 0.4 : -0.4)], 0.7, 0.9); }
   for (const [x, z] of [[-18, -8], [-6, -9], [8, -8], [-12, 8], [4, 9]]) nha(s, { vi: [x, 0, z], huong: z > 0 ? 180 : 0, w: 6, d: 3.5 });
+  if (o.cong) { // Đằng gia thành (ch.79): tường đá xám thấp ngang x=20 (cổng giữa, z −1.8…1.8), cổng mái ngói, cờ vàng nhạt, bảng CẤM ĐẤU; ngoài cổng (x>20) đường đất
+    const da = daMat('#8a8680', 0.3, 4), ngoi = toon(0x4a4a52);
+    for (const [z0, z1] of [[-30, -1.8], [1.8, 30]]) { box(s, 1.0, 3.2, z1 - z0, da, [20, 1.6, (z0 + z1) / 2], { outline: 0.006 }); box(s, 1.3, 0.18, z1 - z0, ngoi, [20, 3.3, (z0 + z1) / 2], { outline: 0.004 }); }
+    for (const z of [-2.0, 2.0]) box(s, 0.6, 4.2, 0.6, toon(0x6a5030), [20, 2.1, z], { outline: 0.006 }); box(s, 1.6, 0.5, 4.8, toon(0x6a5030), [20, 4.3, 0], { outline: 0.006 }); box(s, 2.2, 0.16, 5.6, ngoi, [20, 4.65, 0], { outline: 0.006 });
+    const bang = canvasTex(512, 160, (g, w, h) => { g.fillStyle = '#2a2420'; g.fillRect(0, 0, w, h); g.strokeStyle = '#c8a040'; g.lineWidth = 8; g.strokeRect(6, 6, w - 12, h - 12); g.fillStyle = '#e8d08a'; g.font = 'bold 110px serif'; g.textAlign = 'center'; g.fillText('滕家城', w / 2, 118); });
+    const b = new THREE.Mesh(new THREE.PlaneGeometry(2.6, 0.8), toon(0xffffff, bang)); b.position.set(20.82, 3.6, 0); b.rotation.y = Math.PI / 2; s.add(b);
+    const cam = canvasTex(256, 384, (g, w, h) => { g.fillStyle = '#d8d4cc'; g.fillRect(0, 0, w, h); g.fillStyle = '#8a1a14'; g.font = 'bold 120px serif'; g.textAlign = 'center'; g.fillText('禁', w / 2, 150); g.fillText('鬥', w / 2, 300); });
+    const bc = new THREE.Mesh(new THREE.BoxGeometry(0.2, 1.8, 1.1), [toon(0xb8b4ac), toon(0xb8b4ac), toon(0xb8b4ac), toon(0xb8b4ac), toon(0xffffff, cam), toon(0xb8b4ac)]); bc.position.set(22.5, 0.9, -3.4); bc.rotation.y = Math.PI / 2; s.add(bc);
+    for (const z of [-6, 6]) { box(s, 0.08, 4.2, 0.08, toon(0x5a4a30), [21, 2.1, z], { outline: false }); const f = mesh(new THREE.PlaneGeometry(0.9, 1.6), toon(0xe0d080, null, { side: THREE.DoubleSide }), s, [21, 3.2, z + 0.5], { rot: [0, Math.PI / 2, 0], outline: 0.004 }); k.capNhat.push(t => { f.rotation.x = Math.sin(t * 2 + z) * 0.15; }); }
+    mesh(new THREE.PlaneGeometry(60, 5), toon(0xa89068), s, [50, 0.012, 0], { rot: [-Math.PI / 2, 0, 0], cast: false }); }
   nuiXa(k); return {};
 };
 import { CHO_NGUOI } from './boicanh.js';

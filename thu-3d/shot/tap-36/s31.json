@@ -1,0 +1,111 @@
+{
+ "dai": 5.0,
+ "boicanh": "dinh-nui",
+ "gio": "sang-suong",
+ "bc": {
+  "r": 4.5
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    1.0,
+    0,
+    0.2
+   ],
+   "cao": 0.4
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    0.35,
+    1.05,
+    0.05
+   ],
+   "cao": 0.35,
+   "n": 6,
+   "co": 0.02,
+   "a": 0.25
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0,
+      0.45,
+      0
+     ],
+     "huong": 90,
+     "tay": "dui",
+     "p": {
+      "handR": [
+       -0.05,
+       0.95,
+       0.35
+      ],
+      "fingR": "cam",
+      "head": [
+       0.3,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "khoai",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.04
+      ],
+      "scale": 0.7
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.95,
+    1.45,
+    -0.55
+   ],
+   "nhin": [
+    0.35,
+    1.0,
+    0.05
+   ],
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Khoảnh khắc ấy — như quay về mười năm trước: hai thiếu niên quen nhau trong gian phòng của ký danh đệ tử Hằng Nhạc.",
+   "at": 0.4
+  }
+ ],
+ "ma": "s31"
+}

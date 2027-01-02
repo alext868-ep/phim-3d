@@ -1,0 +1,140 @@
+{
+ "dai": 5.0,
+ "boicanh": "dinh-nui",
+ "gio": "sang-suong",
+ "bc": {
+  "r": 4.5
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    1.0,
+    0,
+    0.2
+   ],
+   "cao": 0.4
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0,
+      0.45,
+      0
+     ],
+     "huong": 90,
+     "tay": "dui"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "khoai",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.04
+      ],
+      "scale": 0.7
+     }
+    ]
+   ]
+  },
+  "hz": {
+   "ma": "truong-ho-28t",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.0,
+      0.4,
+      0.2
+     ],
+     "huong": 90,
+     "tay": "an"
+    }
+   ],
+   "cam": [
+    [
+     "khoai",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.04
+      ],
+      "scale": 0.7
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.4
+   },
+   "bieucam": [
+    [
+     0,
+     {
+      "sad": 0.5
+     }
+    ],
+    [
+     3.0,
+     {
+      "happy": 0.5,
+      "sad": 0.3
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "hz",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "hz",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "th28",
+   "text": "Lúc nãy ta không nhận ngươi — là vì hắn ở quanh đó. May mà ngươi giết hắn. Hắn chết — độc vật cũng chết theo. Ta… rốt cuộc cũng được giải thoát.",
+   "at": 0.3,
+   "nv": "hz"
+  }
+ ],
+ "ma": "s35"
+}

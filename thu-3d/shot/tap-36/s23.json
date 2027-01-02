@@ -1,0 +1,145 @@
+{
+ "dai": 4.0,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    -1.8,
+    0,
+    10.8
+   ],
+   "co": 0.6
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -2.1,
+    1.62,
+    7.1
+   ],
+   "tu": 0.6,
+   "mau": "xam2",
+   "co": 0.15
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -2.1,
+      7.1
+     ],
+     "huong": 220,
+     "p": {
+      "handR": [
+       -0.05,
+       1.62,
+       0.12
+      ],
+      "fingR": "cam",
+      "head": [
+       0.1,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "vo-kiem",
+     "leftHand",
+     {
+      "pos": [
+       0,
+       0,
+       0.05
+      ],
+      "scale": 1.2
+     }
+    ],
+    [
+     "ngoc-gian",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.04
+      ]
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     0.4,
+     {
+      "blink": 1
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.78)"
+ },
+ "chu": [
+  {
+   "text": "Hoá thần thuật",
+   "kieu": "goc",
+   "tu": 1.6,
+   "den": 3.8
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Cậu nhớ mang máng trong đó có một pháp thuật tên hoá thần thuật — có thể xoá đi ký ức người khác.",
+   "at": 0.4
+  }
+ ],
+ "ma": "s23"
+}

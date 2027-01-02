@@ -1,0 +1,81 @@
+{
+ "dai": 5.0,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "phi-kiem-la",
+   "duong": [
+    [
+     0,
+     -0.25,
+     1.8,
+     8.95
+    ]
+   ],
+   "mau": [
+    [
+     0,
+     "lam"
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "bt": {
+   "ma": "bach-trien",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      10.8
+     ],
+     "huong": -135,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.5,
+    "happy": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "bt",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "bt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7) saturate(0.85)"
+ },
+ "thoai": [
+  {
+   "vai": "bt",
+   "text": "Ồ? Xem ra — ngươi không phải tầng tám. Nhưng dù ngươi có là Trúc Cơ — dưới phi kiếm của ta, cũng đừng hòng chạy thoát.",
+   "at": 0.4,
+   "nv": "bt"
+  }
+ ],
+ "ma": "s31"
+}

@@ -1,0 +1,120 @@
+{
+ "dai": 7.0,
+ "boicanh": "dinh-nui",
+ "gio": "sang",
+ "bc": {
+  "r": 4.5
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    1.0,
+    0,
+    0.2
+   ],
+   "cao": 0.4
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0,
+      0.45,
+      0
+     ],
+     "huong": 90,
+     "tay": "dui"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "khoai",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.04
+      ],
+      "scale": 0.7
+     }
+    ]
+   ]
+  },
+  "hz": {
+   "ma": "truong-ho-28t",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.0,
+      0.4,
+      0.2
+     ],
+     "huong": 90,
+     "tay": "an"
+    }
+   ],
+   "cam": [],
+   "bieucam_co": {
+    "happy": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "hz",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "hz",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "chu": [
+  {
+   "text": "Đằng gia thành",
+   "kieu": "goc",
+   "tu": 0.6,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "th28",
+   "text": "Đằng gia thành — là một gia tộc tu chân khá lớn ở phương bắc, nghe nói có cao thủ Nguyên Anh. Tu sĩ muốn vào thành phải nộp một khối hạ phẩm linh thạch; ở lại thì mỗi tháng một khối trung phẩm linh thạch. Mấy năm nay ta ngầm vét được ít linh thạch — chắc đủ ở nửa năm.",
+   "at": 0.3,
+   "nv": "hz"
+  }
+ ],
+ "ma": "s47"
+}

@@ -1,0 +1,86 @@
+{
+ "dai": 4.0,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "nv": {
+  "bt": {
+   "ma": "bach-trien",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      3.8,
+      13.0
+     ],
+     "huong": -135,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "surprised": 0.8
+   },
+   "cam": [
+    [
+     "vo-kiem",
+     "leftHand",
+     {
+      "pos": [
+       0,
+       0,
+       0.1
+      ],
+      "scale": 1.2
+     }
+    ]
+   ],
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "bt",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.65,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "bt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7) saturate(0.85)"
+ },
+ "chu": [
+  {
+   "text": "Tức Mặc lão nhân",
+   "kieu": "goc",
+   "tu": 1.6,
+   "den": 3.8
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "bt",
+   "text": "Đạo hữu — tại hạ là đệ tử dưới trướng Tức Mặc lão nhân——",
+   "to": 1.15,
+   "at": 0.3,
+   "nv": "bt"
+  }
+ ],
+ "ma": "s47"
+}

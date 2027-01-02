@@ -1,0 +1,173 @@
+{
+ "dai": 4.0,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    -1.8,
+    0,
+    10.8
+   ],
+   "co": 0.6
+  },
+  {
+   "loai": "hoa-cau",
+   "nv": "hz",
+   "tay": "tayP",
+   "tu": 2.6
+  },
+  {
+   "loai": "hoa-cau",
+   "quanh": [
+    "hz",
+    0.7,
+    2.4,
+    0.0
+   ],
+   "tu": 2.6,
+   "co": 1.0
+  },
+  {
+   "loai": "hoa-cau",
+   "quanh": [
+    "hz",
+    0.7,
+    2.4,
+    2.09
+   ],
+   "tu": 2.7,
+   "co": 1.0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.1,
+      7.1
+     ],
+     "huong": 220,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "vo-kiem",
+     "leftHand",
+     {
+      "pos": [
+       0,
+       0,
+       0.05
+      ],
+      "scale": 1.2
+     }
+    ]
+   ]
+  },
+  "hz": {
+   "ma": "truong-ho-28t",
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -2.8,
+      6.0
+     ],
+     "den": [
+      0.4,
+      8.6
+     ],
+     "t0": 0,
+     "t1": 1.6
+    },
+    {
+     "hd": "dung",
+     "vi": [
+      0.4,
+      8.6
+     ],
+     "huong": 220,
+     "tay": "buong",
+     "t0": 1.6
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      0.4,
+      8.6
+     ],
+     "huong": 220,
+     "p": {
+      "handR": [
+       -0.15,
+       1.35,
+       0.4
+      ],
+      "fingR": "palm"
+     },
+     "t0": 2.4
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.4,
+    "happy": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "hz",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 1.2,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "hz",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.78)"
+ },
+ "thoai": [
+  {
+   "vai": "th28",
+   "text": "Vương Lâm — đây không phải chỗ nói chuyện. Đợi ta giải quyết hết bọn này — rồi chúng ta ôn chuyện.",
+   "at": 0.2,
+   "nv": "hz"
+  }
+ ],
+ "ma": "s07"
+}

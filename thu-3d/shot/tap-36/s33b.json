@@ -1,0 +1,75 @@
+{
+ "dai": 1.0,
+ "boicanh": "hnp-khu",
+ "gio": "chieu",
+ "bc": {
+  "nhaNam": false
+ },
+ "nv": {
+  "h": {
+   "ma": "hoang-thu-lang",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 30,
+     "p": {
+      "handR": [
+       -0.1,
+       1.1,
+       0.35
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "sach",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.04
+      ]
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "h",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "h",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 32
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.6) brightness(0.9)"
+ },
+ "ma": "s33b"
+}

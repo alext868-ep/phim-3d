@@ -1,0 +1,94 @@
+{
+ "dai": 6.0,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "phi-kiem-la",
+   "duong": [
+    [
+     0,
+     0.05,
+     1.8,
+     9.25
+    ]
+   ],
+   "mau": [
+    [
+     0,
+     "den"
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.1,
+      7.1
+     ],
+     "huong": 45,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam_co": {
+    "angry": 0.6
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.65,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7) saturate(0.85)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Đây là trận chiến đầu tiên kể từ khi Vương Lâm tu tiên. Đối phương cùng tu vi — mà pháp bảo quá quỷ dị; đánh chưa bao lâu, cậu đã rơi vào thế dưới, lúc nào cũng có thể mất mạng. Kiếm đã đen — uy lực còn tăng; ngọc giản phòng ngự lấy được từ Chu Bằng — chắc không chống nổi nữa.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s33"
+}

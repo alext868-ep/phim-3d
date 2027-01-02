@@ -1,0 +1,190 @@
+{
+ "dai": 4.0,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    -1.8,
+    0,
+    10.8
+   ],
+   "co": 0.6
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.0,
+      11.1
+     ],
+     "huong": 136,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.5
+   }
+  },
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.8,
+      11.9
+     ],
+     "huong": 136,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.5
+   }
+  },
+  "lln": {
+   "ma": "luu-lao-ngu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      12.3
+     ],
+     "huong": 152,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.5
+   }
+  },
+  "vts": {
+   "ma": "vuong-tien-sinh",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -3.2,
+      10.7
+     ],
+     "huong": 120,
+     "p": {
+      "tay": "om-quyen",
+      "spine": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.8,
+    "angry": 0.2
+   }
+  },
+  "t0": {
+   "ma": "tieu-su",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.4,
+      12.9
+     ],
+     "huong": 147,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.5
+   }
+  },
+  "t1": {
+   "ma": "tieu-su",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.6,
+      12.3
+     ],
+     "huong": 133,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.5
+   }
+  },
+  "t2": {
+   "ma": "tieu-su",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.2,
+      11.3
+     ],
+     "huong": 149,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.9,
+    "sad": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vts",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.1,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vts",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.78)"
+ },
+ "thoai": [
+  {
+   "vai": "vts",
+   "text": "Hai vị tiên trưởng — chúng tôi xin thề tuyệt đối không nói bậy, tôi……",
+   "to": 1.05,
+   "at": 0.3,
+   "nv": "vts"
+  }
+ ],
+ "ma": "s18"
+}

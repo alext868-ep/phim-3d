@@ -1,0 +1,61 @@
+{
+ "dai": 1.4,
+ "boicanh": "duong-lang",
+ "gio": "may-xam",
+ "hu": [
+  {
+   "loai": "mua",
+   "tu": 0
+  }
+ ],
+ "nv": {
+  "hz": {
+   "ma": "truong-ho",
+   "mau": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "hd": [
+    {
+     "hd": "di",
+     "tu": [
+      -3,
+      0
+     ],
+     "den": [
+      3,
+      0.4
+     ],
+     "t0": 0,
+     "t1": 1.4
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.8
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.4,
+    5
+   ],
+   "nhin": [
+    0,
+    1.0,
+    0
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.6) brightness(0.9)"
+ },
+ "ma": "s32b"
+}

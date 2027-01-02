@@ -1,0 +1,98 @@
+{
+ "dai": 5.0,
+ "boicanh": "hang",
+ "gio": "dem",
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0.4,
+    1.6,
+    -1.0
+   ],
+   "r": 0.5,
+   "tu": 0
+  },
+  {
+   "loai": "vat",
+   "ten": "day",
+   "vi": [
+    0,
+    0.05,
+    0
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.2,
+      0.2
+     ],
+     "huong": 60,
+     "p": {
+      "handR": [
+       -0.1,
+       0.8,
+       0.4
+      ],
+      "fingR": "cam"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 30,
+    "xa": 1.4,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 34
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.6) brightness(0.9)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Tiên xà — là đồ Vương Lâm lấy được từ Tôn Đại Trụ. Trong bốn năm bế quan, cậu nghiên cứu nó, theo chỉ dẫn của Tư Đồ Nam mà tế luyện thành của mình. Tôn Đại Trụ tu vi không cao — nhưng dù sao cũng là trưởng bối Hằng Nhạc, túi trữ vật có không ít đồ.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s17"
+}

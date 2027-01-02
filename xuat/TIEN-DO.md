@@ -260,12 +260,11 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 - Tập 32: **SẴN ĐỂ MAC RENDER (nháp)** — 81 shot, giọng ~8'45" (thu-3d/shot/tap-32/, chương 71–73 "Bốn năm"). Mới: bối cảnh `vach-reu` (núi trọc/ thung lũng, cửa hang đá bịt, bốn mùa `mua`, vách vỡ `vo`), thú `mac-tinh`, VL 24t tóc dài. Ghi chú: màu thú (soi/ mac-tinh) ra trắng như hổ trắng — có vẻ `mau` trong thuvat không ăn với tệp ho.glb hiện tại, Mac đã sửa 02/01: hai loài bị sáng làm nhạt (hạ màu), hổ mất sọc do dùng nhầm chương trình tô (dienanh.js).
 - Tập 33: **SẴN ĐỂ MAC RENDER (nháp)** — 63 shot, giọng ~6'40" (thu-3d/shot/tap-33/, chương 73–74 "Thiên Thuỷ thành"). Mới: bối cảnh `quan-dao` (+ `trai` bãi trại vòng xe), hd `cuoi-ngua` (cùng đường với thú ngua), lửa trại lo-suoi; lieu-tam, duong-sam, luu-lao-ngu, vuong-tien-sinh.
 - Tập 34: **SẴN ĐỂ MAC RENDER (nháp)** — 67 shot, giọng ~5'40" (thu-3d/shot/tap-34/, chương 75–76 "Gặp lại cố nhân"). Mới: `hoa-cau` lơ lửng tự do (vi) / xoay quanh người (quanh), `suong-mau` (người nổ sương máu → huyết châu vàng → bị nuốt), hắc y bò lên từ đất, hộp gấm bay ngược (vat-bay hop-ngoc). tong-hanh, truong-ho-28t, bach-trien; giọng th/th28/bt.
-- Tập 35: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-35.md, giữa chương 76 – 77 "Tức Mặc lão nhân")
-- Tập 36: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-36.md, chương 78 – đầu 79 "Khoai nướng")
+- Tập 35: **SẴN ĐỂ MAC RENDER (nháp)** — 59 shot, giọng ~4'35" (thu-3d/shot/tap-35/, chương 76–77 "Tức Mặc lão nhân"). Mới: `phi-kiem-la` (đổi màu lục/lam/đen, thuấn di = hai mốc cùng t, hư ảnh đỏ, chấm vàng xoáy đen), `tien-xa` (que gỗ ghép roi rắn, đứt rơi), `khien-sang` (màn sáng ngọc giản nứt/vá), `ngoc-phu-9` (chín ký hiệu vàng, lồng chữ phẩm, in ấn lên người + nổ tro), đạo cụ `vo-kiem`. Trận đánh dời vào trong vòng xe cho máy không bị thùng xe chắn.
+- Tập 36: **SẴN ĐỂ MAC RENDER (nháp)** — 57 shot, giọng ~5'10" (thu-3d/shot/tap-36/, chương 78–79 "Khoai nướng"). Cầu lửa quét hắc y (suong-den), huyết châu nuốt, hoá thần thuật (mắt lam), đỉnh núi rạng đông + khoai nướng.
 - Tập 37: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-37.md, phần còn lại chương 79 – 80 "Huyết luyện") · **hết lô chương 71–80**
 - Tập 38: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-38.md, chương 81–82 "Đoạt cơ") · bắt đầu lô chương 81–90 (tóm tắt: truyen/tom-tat-chuong-81-90.md)
 - Tập 39: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-39.md, chương 83 – giữa 84 "Thi mị")
-- Tập 34: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-34.md, chương 75 – giữa 76 "Gặp lại cố nhân")
 - Tập 40: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-40.md, cuối chương 84 – 85 – đầu 86 "Lời nguyền")
 - Tập 41: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-41.md, cuối chương 86 – 87 "Phế tích")
 - Tập 42: KỊCH BẢN XONG — chờ máy chủ viết shot (kich-ban/tap-42.md, chương 88 – giữa 89 "Quái nhân da lam")

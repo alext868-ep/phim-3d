@@ -1,0 +1,158 @@
+{
+ "dai": 4.0,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    -1.8,
+    0,
+    10.8
+   ],
+   "co": 0.6
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.1,
+      7.1
+     ],
+     "huong": 220,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "vo-kiem",
+     "leftHand",
+     {
+      "pos": [
+       0,
+       0,
+       0.05
+      ],
+      "scale": 1.2
+     }
+    ]
+   ]
+  },
+  "hz": {
+   "ma": "truong-ho-28t",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -2.8,
+      6.0
+     ],
+     "huong": 40,
+     "p": {
+      "handR": [
+       -0.05,
+       1.25,
+       0.15
+      ],
+      "fingR": "palm"
+     }
+    },
+    {
+     "hd": "tu-the",
+     "vi": [
+      -2.8,
+      6.0
+     ],
+     "huong": 40,
+     "p": {
+      "handR": [
+       -0.05,
+       1.25,
+       0.15
+      ],
+      "fingR": "palm",
+      "head": [
+       0.2,
+       0,
+       0
+      ]
+     },
+     "t0": 0.4
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.5
+   },
+   "bieucam": [
+    [
+     0.4,
+     {
+      "blink": 1
+     }
+    ],
+    [
+     2.4,
+     {
+      "happy": 1,
+      "surprised": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "hz",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "hz",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.78)"
+ },
+ "thoai": [
+  {
+   "vai": "th28",
+   "text": "Hắn chết thật rồi!",
+   "to": 1.15,
+   "at": 2.6,
+   "nv": "hz"
+  }
+ ],
+ "ma": "s06"
+}

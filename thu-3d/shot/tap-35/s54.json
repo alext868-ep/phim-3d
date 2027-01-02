@@ -1,0 +1,95 @@
+{
+ "dai": 5.0,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "ngoc-phu",
+   "vi": [
+    -1.8,
+    1.15,
+    7.4
+   ],
+   "co": 1.2
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -2.1,
+      7.1
+     ],
+     "huong": 45,
+     "p": {
+      "handR": [
+       -0.1,
+       1.15,
+       0.4
+      ],
+      "fingR": "cam",
+      "head": [
+       0.3,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -30,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7) saturate(0.85)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ngọc phù vốn chỉ đánh được một lần. Bốn năm bế quan, theo chỉ dẫn của Tư Đồ Nam, Vương Lâm đã chia một đòn ấy thành chín — uy lực kém trước, nhưng dùng được nhiều lần.",
+   "at": 0.3
+  }
+ ],
+ "ma": "s54"
+}

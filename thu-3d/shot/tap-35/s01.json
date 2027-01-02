@@ -1,0 +1,111 @@
+{
+ "dai": 3.2,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    -1.8,
+    0,
+    10.8
+   ],
+   "co": 0.6
+  }
+ ],
+ "nv": {
+  "bt": {
+   "ma": "bach-trien",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      10.8
+     ],
+     "huong": -135,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3,
+    "angry": 0.4
+   }
+  },
+  "hz": {
+   "ma": "truong-ho-28t",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      1.0,
+      10.0
+     ],
+     "huong": 40,
+     "p": {
+      "spine": [
+       0.4,
+       0,
+       0
+      ],
+      "handL": [
+       0.15,
+       1.5,
+       0.15
+      ],
+      "handR": [
+       -0.15,
+       1.5,
+       0.15
+      ],
+      "fingL": "fist",
+      "fingR": "fist"
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "aa": 0.5
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    2.2,
+    1.6,
+    9.4
+   ],
+   "nhin": [
+    4.3,
+    1.4,
+    12.0
+   ],
+   "fov": 42
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35) brightness(0.7)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.0
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Bạch Triển — sư phụ của Trương Hổ, Ngưng Khí tầng mười lăm đại viên mãn — hút máu người phàm, và muốn uống cả máu Vương Lâm.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

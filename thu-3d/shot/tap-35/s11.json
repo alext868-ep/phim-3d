@@ -1,0 +1,106 @@
+{
+ "dai": 3.6,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    -1.8,
+    0,
+    10.8
+   ],
+   "co": 0.6
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.2,
+      8.0
+     ],
+     "huong": 45,
+     "tay": "buong"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ],
+   "khong_chop": true,
+   "bieucam": [
+    [
+     0.4,
+     {
+      "surprised": 0.5
+     }
+    ],
+    [
+     2.8,
+     {
+      "angry": 0.7
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.6,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 26
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7) saturate(0.85)",
+  "loe": [
+   [
+    2.8,
+    0.12
+   ]
+  ]
+ },
+ "thoai": [
+  {
+   "vai": "vl4",
+   "text": "Lần đầu tiên — dẫn lực thuật mất tác dụng.",
+   "nghi": true,
+   "at": 0.6,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s11"
+}

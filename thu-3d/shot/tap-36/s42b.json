@@ -1,0 +1,71 @@
+{
+ "dai": 1.2,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "suong-den",
+   "nv": "tm",
+   "tu": -5,
+   "an": 99
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    0,
+    1.65,
+    0.1
+   ],
+   "tu": 0.5,
+   "mau": "do",
+   "co": 0.1
+  }
+ ],
+ "nv": {
+  "tm": {
+   "ma": "tam-to",
+   "mau": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.6,
+    3.2
+   ],
+   "nhin": [
+    0,
+    1.5,
+    0
+   ],
+   "fov": 40
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "brightness(0.7) saturate(0.3)"
+ },
+ "ma": "s42b"
+}

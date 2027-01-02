@@ -1,0 +1,106 @@
+{
+ "dai": 3.6,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "phi-kiem-la",
+   "duong": [
+    [
+     0,
+     0.05,
+     1.8,
+     9.25
+    ]
+   ],
+   "mau": [
+    [
+     0,
+     "den"
+    ]
+   ]
+  },
+  {
+   "loai": "phun-khi",
+   "nv": "bt",
+   "den_vi": [
+    0.05,
+    1.8,
+    9.25
+   ],
+   "tu": 1.2,
+   "den": 3.2,
+   "mau": [
+    1,
+    0.82,
+    0.3
+   ],
+   "day": 0.04,
+   "xoan": 4
+  }
+ ],
+ "nv": {
+  "bt": {
+   "ma": "bach-trien",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      1.6,
+      10.8
+     ],
+     "huong": -135,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3,
+    "angry": 0.4
+   },
+   "bieucam": [
+    [
+     0,
+     {
+      "surprised": 0.7
+     }
+    ],
+    [
+     0.9,
+     {
+      "angry": 1.0,
+      "aa": 0.7
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "bt",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "bt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7) saturate(0.85)"
+ },
+ "ma": "s37"
+}

@@ -1,0 +1,126 @@
+{
+ "dai": 7.0,
+ "boicanh": "dinh-nui",
+ "gio": "sang",
+ "bc": {
+  "r": 4.5
+ },
+ "hu": [
+  {
+   "loai": "ghe",
+   "vi": [
+    1.0,
+    0,
+    0.2
+   ],
+   "cao": 0.4
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      0,
+      0.45,
+      0
+     ],
+     "huong": 90,
+     "tay": "dui"
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "khoai",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.04
+      ],
+      "scale": 0.7
+     }
+    ]
+   ]
+  },
+  "hz": {
+   "ma": "truong-ho-28t",
+   "hd": [
+    {
+     "hd": "ngoi",
+     "ghe": [
+      1.0,
+      0.4,
+      0.2
+     ],
+     "huong": 90,
+     "tay": "an"
+    }
+   ],
+   "cam": [
+    [
+     "khoai",
+     "rightHand",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.04
+      ],
+      "scale": 0.7
+     }
+    ]
+   ],
+   "bieucam_co": {
+    "sad": 0.3,
+    "angry": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "hz",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "hz",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "th28",
+   "text": "Tức Mặc lão nhân là tán tu, nghe nói đã tới Kết Đan. Bênh đệ tử nhất. Lần này Bạch Triển chết — hắn nhất định truy xét. Ngươi tốt nhất về ngay Hằng Nhạc. Ta thì chẳng sao — cùng lắm tới Đằng gia thành trốn; Tức Mặc chắc cũng không dám làm càn ở đó — ta không ra ngoài là không nguy.",
+   "at": 0.3,
+   "nv": "hz"
+  }
+ ],
+ "ma": "s42"
+}

@@ -1,0 +1,130 @@
+{
+ "dai": 2.6,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "ngoc-phu-9",
+   "vi": [
+    -1.36,
+    1.7,
+    7.84
+   ],
+   "tu": -3,
+   "hang": -2,
+   "long": [
+    -1,
+    0.2,
+    1.6,
+    9.4
+   ],
+   "ban": [
+    -2,
+    "bt"
+   ],
+   "cham_t": [
+    -1,
+    0.2,
+    9
+   ]
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    3.8,
+    1.3,
+    13.0
+   ],
+   "tu": 0.1,
+   "mau": "vang",
+   "co": 0.3
+  },
+  {
+   "loai": "loe-diem",
+   "vi": [
+    3.8,
+    1.62,
+    13.0
+   ],
+   "tu": 0.2,
+   "mau": "do",
+   "co": 0.05
+  }
+ ],
+ "nv": {
+  "bt": {
+   "ma": "bach-trien",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      3.8,
+      13.0
+     ],
+     "huong": -135,
+     "p": {
+      "spine": [
+       0.3,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "sad": 1,
+    "blink": 0.7
+   },
+   "cam": [
+    [
+     "vo-kiem",
+     "leftHand",
+     {
+      "pos": [
+       0,
+       0,
+       0.1
+      ],
+      "scale": 1.2
+     }
+    ]
+   ],
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "bt",
+    "bo": "dau",
+    "goc": 25,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "bt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7) saturate(0.85)",
+  "va": [
+   [
+    0.1,
+    0.2
+   ]
+  ]
+ },
+ "ma": "s49"
+}

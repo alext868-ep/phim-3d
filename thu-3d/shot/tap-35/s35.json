@@ -1,0 +1,98 @@
+{
+ "dai": 6.0,
+ "boicanh": "hang",
+ "gio": "dem",
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0.4,
+    1.6,
+    -1.0
+   ],
+   "r": 0.5,
+   "tu": 0
+  },
+  {
+   "loai": "ngoc-phu-9",
+   "vi": [
+    0.1,
+    1.0,
+    0.7
+   ],
+   "tu": 0.6
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      -0.2,
+      0.2
+     ],
+     "huong": 30,
+     "p": {
+      "handR": [
+       -0.1,
+       0.9,
+       0.4
+      ],
+      "fingR": "chi"
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 40,
+    "xa": 1.6,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 36
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "sepia(0.6) brightness(0.9)"
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Ngọc phù này là vật uy lực nhất trong túi trữ vật của Tôn Đại Trụ. Hồi ở tay Tôn, nó chẳng có gì nổi bật. Nhưng theo chỉ dẫn của Tư Đồ Nam, Vương Lâm đã tế luyện thành công — và biết: đây là một đan bảo, mang một đòn của tu sĩ Kết Đan.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s35"
+}

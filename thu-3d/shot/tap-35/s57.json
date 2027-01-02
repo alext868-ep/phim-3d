@@ -1,0 +1,116 @@
+{
+ "dai": 6.0,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "loe-diem",
+   "vi": [
+    -2.1,
+    1.2,
+    7.1
+   ],
+   "tu": 0.2,
+   "mau": "do",
+   "co": 0.08
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-24t-toc-dai",
+   "hd": [
+    {
+     "hd": "tu-the",
+     "vi": [
+      -2.1,
+      7.1
+     ],
+     "huong": 45,
+     "p": {
+      "handL": [
+       0.1,
+       1.15,
+       0.38
+      ],
+      "fingL": "cam",
+      "head": [
+       0.3,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "cam": [
+    [
+     "hat-chau-la",
+     "upperChest",
+     {
+      "pos": [
+       0,
+       0.02,
+       0.1
+      ],
+      "scale": 0.6
+     }
+    ],
+    [
+     "vo-kiem",
+     "leftHand",
+     {
+      "pos": [
+       0,
+       0,
+       0.05
+      ],
+      "scale": 1.2
+     }
+    ]
+   ],
+   "bieucam": [
+    [
+     4.8,
+     {
+      "relaxed": 0.4
+     }
+    ]
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "nguc",
+    "goc": 20,
+    "xa": 0.9,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "nguc",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.7) saturate(0.85)"
+ },
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Vương Lâm — vừa rồi không phải lão phu không ra tay. Mà là nguyên anh tinh hoa có hạn, không thể tuỳ ý phí. Hơn nữa — sau này ngươi rốt cuộc phải tự mình lớn lên. Thêm vài trận sinh tử — với ngươi chỉ có lợi, không có hại.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s57"
+}

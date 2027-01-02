@@ -1,0 +1,44 @@
+{
+ "dai": 1.4,
+ "boicanh": "mong-canh",
+ "gio": "dem",
+ "bc": {
+  "tat": -10,
+  "tat_het": true
+ },
+ "hu": [
+  {
+   "loai": "ngoc-phu-9",
+   "vi": [
+    0,
+    1.4,
+    0
+   ],
+   "tu": 0,
+   "hang": 0.2
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    1.6,
+    3.4
+   ],
+   "nhin": [
+    0,
+    1.7,
+    0
+   ],
+   "fov": 44
+  }
+ ],
+ "hk": {
+  "fade_vao": 0.25,
+  "fade_ra": 0.25,
+  "loc": "brightness(1)"
+ },
+ "ma": "s54b"
+}

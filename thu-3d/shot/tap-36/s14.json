@@ -1,0 +1,187 @@
+{
+ "dai": 3.6,
+ "boicanh": "quan-dao",
+ "gio": "dem",
+ "bc": {
+  "trai": true
+ },
+ "hu": [
+  {
+   "loai": "vat",
+   "ten": "lo-suoi",
+   "vi": [
+    -1.8,
+    0,
+    10.8
+   ],
+   "co": 0.6
+  },
+  {
+   "loai": "khoi",
+   "vi": [
+    -2.4,
+    0.5,
+    11.8
+   ],
+   "cao": 1.6,
+   "n": 10,
+   "co": 0.1,
+   "a": 0.3
+  }
+ ],
+ "nv": {
+  "lt": {
+   "ma": "lieu-tam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.0,
+      11.1
+     ],
+     "huong": 136,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 1,
+    "sad": 0.8
+   },
+   "khong_chop": true
+  },
+  "ds": {
+   "ma": "duong-sam",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.8,
+      11.9
+     ],
+     "huong": 136,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 1,
+    "sad": 0.8
+   },
+   "khong_chop": true
+  },
+  "lln": {
+   "ma": "luu-lao-ngu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.6,
+      12.3
+     ],
+     "huong": 152,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 1,
+    "sad": 0.8
+   },
+   "khong_chop": true
+  },
+  "vts": {
+   "ma": "vuong-tien-sinh",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.2,
+      10.7
+     ],
+     "huong": 120,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 1,
+    "sad": 0.8
+   },
+   "khong_chop": true
+  },
+  "t0": {
+   "ma": "tieu-su",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -2.4,
+      12.9
+     ],
+     "huong": 147,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 1,
+    "sad": 0.8
+   },
+   "khong_chop": true
+  },
+  "t1": {
+   "ma": "tieu-su",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -3.6,
+      12.3
+     ],
+     "huong": 133,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 1,
+    "sad": 0.8
+   },
+   "khong_chop": true
+  },
+  "t2": {
+   "ma": "tieu-su",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -1.2,
+      11.3
+     ],
+     "huong": 149,
+     "tay": "buong"
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 1,
+    "sad": 0.8
+   },
+   "khong_chop": true
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.2,
+    1.7,
+    8.6
+   ],
+   "nhin": [
+    -2.4,
+    1.4,
+    11.8
+   ],
+   "fov": 42
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.78)"
+ },
+ "ma": "s14"
+}
