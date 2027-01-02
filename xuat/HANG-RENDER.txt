@@ -1,4 +1,4 @@
 # Hàng render cho Mac (máy chủ ghi, thu-3d/mac_tu_chay.sh đọc). Mỗi dòng: tap-NN nhap|net. Ưu tiên từ trên xuống.
-tran-t24 nhap  # phim-canh-danh: mẫu cảnh đánh/ ấn quyết — nháp 854x480 để review mặt 11
-mau-canh-danh nhap  # phim-canh-danh: mẫu cảnh đánh/ ấn quyết — nháp 854x480 để review mặt 11
-mau-an-quyet nhap  # phim-canh-danh: mẫu cảnh đánh/ ấn quyết — nháp 854x480 để review mặt 11
+tran-t24 nhap  # phim-canh-danh: khối đánh T24 viết lại (chưa render lần nào)
+mau-canh-danh nhap  # phim-canh-danh lượt 9: hết quần chúng che khung, tay ra đòn gập
+mau-an-quyet nhap  # phim-canh-danh lượt 9: đứng dậy qua ngồi xổm

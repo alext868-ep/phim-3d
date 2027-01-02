@@ -40,14 +40,14 @@ export function apNgon(nv, side, spec) {
 const T = (hR, hL, o = {}) => ({ hR, hL, ...o });
 export const AN = {
   'kiem-chi': T([-0.1, 1.2, 0.26], [0.05, 0.9, -0.15], { eR: [-0.75, -0.55, 0], eL: [0.6, 0, -0.3], wR: [0, 0, 1.35], nR: 'kiem-chi', nL: 'mem', fx: 'dau-ngon', ten: 'kiếm chỉ dựng trước ngực, tay kia chắp sau lưng' }),
-  'kiem-chi-chi': T([-0.18, 1.24, 0.38], [0.05, 0.9, -0.15], { eR: [-0.8, -0.6, -0.1], eL: [0.6, 0, -0.3], wR: [0, 0, 0.35], nR: 'kiem-chi', nL: 'mem', fx: 'dau-ngon', vach: true, ten: 'kiếm chỉ chỉ hướng — điều khiển phi kiếm (vạch theo `vach`)' }),
+  'kiem-chi-chi': T([-0.18, 1.2, 0.34], [0.05, 0.9, -0.15], { eR: [-0.8, -0.6, -0.1], eL: [0.6, 0, -0.3], wR: [0, 0, 0.35], nR: 'kiem-chi', nL: 'mem', fx: 'dau-ngon', vach: true, ten: 'kiếm chỉ chỉ hướng — điều khiển phi kiếm (vạch theo `vach`)' }),
   'ket-an': T([-0.025, 1.1, 0.21], [0.025, 1.1, 0.21], { eR: [-0.75, -0.5, 0], eL: [0.75, -0.5, 0], wR: [0, 0, 1.5], wL: [0, 0, 1.5], nR: 'sen', nL: 'sen', fx: 'xung', ten: 'liên hoa ấn trước ngực' }),
   'kiem-quyet': T([-0.02, 1.14, 0.24], [0.03, 1.07, 0.22], { eR: [-0.7, -0.5, 0], eL: [0.7, -0.5, 0], wR: [0, 0, 1.5], wL: [0, 0, 1.3], nR: 'kiem-chi', nL: 'nam-quyet', fx: 'xung', ten: 'kiếm quyết hai tay: kiếm chỉ phải dựng, tay trái nắm bọc' }),
   'ti-ngo': T([-0.03, 0.98, 0.19], [0.03, 1.0, 0.2], { eR: [-0.7, -0.4, 0], eL: [0.7, -0.4, 0], wR: [0, 0, 1.1], wL: [0, 0, 1.1], nR: 'nam-quyet', nL: 'bam-quyet', fx: 'xung', ten: 'tí ngọ quyết trước bụng' }),
   'thai-cuc': T([-0.06, 0.95, 0.2], [0.06, 0.97, 0.21], { eR: [-0.8, -0.3, 0], eL: [0.8, -0.3, 0], wR: [-1.0, 0, 0.4], wL: [-1.0, 0, 0.4], nR: 'om-cau', nL: 'om-cau', fx: 'cau', ten: 'thái cực ấn: hai tay vòng tròn trước đan điền' }),
-  'chuong': T([-0.14, 1.18, 0.4], [0.2, 0.9, 0.06], { eR: [-0.85, -0.5, -0.1], eL: [0.6, 0, -0.4], wR: [0, 0, -1.25], nR: 'chuong', nL: 'mem', fx: 'long-tay', ten: 'chưởng: mở bàn đẩy ra (khuỷu vẫn hơi gập)' }),
-  'song-chuong': T([-0.1, 1.15, 0.38], [0.1, 1.15, 0.38], { eR: [-0.85, -0.5, -0.1], eL: [0.85, -0.5, -0.1], wR: [0, 0, -1.25], wL: [0, 0, -1.25], nR: 'chuong', nL: 'chuong', fx: 'long-tay', ten: 'song chưởng' }),
-  'trao': T([-0.16, 1.22, 0.34], [0.2, 0.95, 0.08], { eR: [-0.8, -0.5, 0], eL: [0.6, 0, -0.4], wR: [0.35, 0, -0.9], nR: 'trao', nL: 'mem', fx: 'long-tay', ten: 'trảo: móng vuốt' }),
+  'chuong': T([-0.14, 1.12, 0.38], [0.2, 0.9, 0.06], { eR: [-0.85, -0.5, -0.1], eL: [0.6, 0, -0.4], wR: [0, 0, -1.25], nR: 'chuong', nL: 'mem', fx: 'long-tay', ten: 'chưởng: mở bàn đẩy ra (khuỷu vẫn hơi gập)' }),
+  'song-chuong': T([-0.1, 1.1, 0.36], [0.1, 1.1, 0.36], { eR: [-0.85, -0.5, -0.1], eL: [0.85, -0.5, -0.1], wR: [0, 0, -1.25], wL: [0, 0, -1.25], nR: 'chuong', nL: 'chuong', fx: 'long-tay', ten: 'song chưởng' }),
+  'trao': T([-0.16, 1.16, 0.32], [0.2, 0.95, 0.08], { eR: [-0.8, -0.5, 0], eL: [0.6, 0, -0.4], wR: [0.35, 0, -0.9], nR: 'trao', nL: 'mem', fx: 'long-tay', ten: 'trảo: móng vuốt' }),
   'tu-linh': T([-0.07, 0.98, 0.25], [0.06, 1.14, 0.23], { eR: [-0.8, -0.4, 0], eL: [0.8, -0.3, 0.1], wR: [-1.2, 0, 0.3], wL: [1.3, 0, 0.3], nR: 'om-cau', nL: 'om-cau', fx: 'tu-linh', ten: 'tụ linh: hai tay ôm khối cầu trước bụng/ ngực (dưới ngửa, trên úp)' }),
   'dan-luc': T([-0.3, 1.02, 0.2], [0.28, 1.08, 0.18], { eR: [-0.8, -0.5, 0], eL: [0.8, -0.5, 0], wR: [0, 0, -0.6], wL: [0, 0, -0.6], nR: 'mem', nL: 'mem', fx: 'vet', dan: true, ten: 'dẫn lực: hai tay lướt theo đường cong dẫn luồng linh khí' }),
   'thu-cong': T([-0.05, 0.93, 0.17], [0.05, 0.95, 0.18], { eR: [-0.7, -0.3, 0], eL: [0.7, -0.3, 0], wR: [-0.6, 0, 0.5], wL: [-0.6, 0, 0.5], nR: 'mem', nL: 'mem', fx: 'thu', tu: [[-0.09, 1.22, 0.22], [0.09, 1.22, 0.22]], ten: 'thu công: hai tay từ ngực hạ xuống đan điền' }),

@@ -289,7 +289,13 @@ const nguoiChe = (c) => { // người khác (không phải chủ thể) gần m�
   const dC = nvC.diem('nguc').distanceTo(cam.position);
   for (const [id, o] of Object.entries(ctx.nv)) { if (id === c.nv || defs[id]?.nen || !o.vrm.scene.visible) continue;
     for (const bo of ['nguc', 'hong', 'tayP', 'tayT']) { const q = o.diem(bo); const d = q.distanceTo(cam.position); if (d > 1.6 || d > dC * 0.75) continue; const sc = q.clone().project(cam); if (sc.z < 1 && Math.abs(sc.x) < 0.85 && Math.abs(sc.y) < 0.9) return 1.5; } }
+  // quần chúng/ đám đông (không nằm trong ctx.nv): bắn tia từ máy qua giữa khung + 4 điểm lệch, trúng mesh người (không phải chủ thể) trong 1,6 m → che
+  if (!_meshNguoi) { _meshNguoi = []; k.scene.traverse(o => { if (o.isMesh && (o.isSkinnedMesh || /nguoi/i.test(o.name || ''))) _meshNguoi.push(o); }); }
+  const cuaCT = new Set(); nvC.vrm.scene.traverse(o => cuaCT.add(o)); const L = _meshNguoi.filter(o => !cuaCT.has(o) && o.visible);
+  for (const [x, y] of [[0, 0], [-0.45, 0], [0.45, 0], [0, -0.45], [0, 0.35]]) { rayNg.setFromCamera(new THREE.Vector2(x, y), cam); rayNg.far = Math.min(1.6, dC * 0.75);
+    if (rayNg.intersectObjects(L, false).length) return 1.5; }
   return 0; };
+let _meshNguoi = null; const rayNg = new THREE.Raycaster();
 const xauMay = c => (thongDen(c) < 0.98 ? 1 : 0) + (trongKhoi(k.camera.position) ? 2 : 0) + nguoiChe(c);
 const neVach = (i, t) => {
   const c = (S.may || [])[i]; if (!c || !c.kieu || c.kieu === 'duong' || c.xuyen_vach) return; const cam = k.camera;

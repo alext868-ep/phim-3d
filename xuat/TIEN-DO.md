@@ -27,6 +27,12 @@ Chẩn đoán `xuat/CHAN-DOAN-AM-THANH.md`: tập cũ −18 LUFS, mono; 67% shot
 2. Đạt (mặt 12 ≥ 4) → phim-am-thanh bật `am_v2` và tạo giọng v2 cho từng tập trong đợt render lại toàn bộ.
 3. Không gấp: thử VieNeu-TTS v3 (VIEC-MAC mục "Giọng mới").
 
+## CẢNH ĐÁNH LƯỢT 9 — tự soát nháp Mac 12:23Z (phim-canh-danh 03/01/2027)
+- `mau-canh-danh-nhap` (lượt 7): **được** — nhịp thưa, đòn khựng có bay lùi + bụi, cận tay kiếm quyết linh khí xanh, nổ không còn trắng xoá. **Còn**: tay ra đòn trông duỗi thẳng ngang vai (mỗi tư thế giữ < 0,6 s nên chống cương thi không bật) · cú phản ứng người xem bị **quần chúng đứng chen che kín khung** (áo cam/ hồng, ~22–24 s).
+- `mau-an-quyet-nhap`: **được** — liên hoa ấn ngón xoè, kiếm quyết có vòng xung sáng, tụ linh khối cầu sáng, kiếm chỉ ngự kiếm. **Còn**: đứng dậy từ toạ thiền lơ lửng rồi bật thẳng.
+- **Đã sửa tầng chung**: (1) tư thế ra đòn/ đỡ/ chưởng/ kiếm chỉ chỉ hướng thấp hơn vai, gần thân — khuỷu luôn gập; (2) bộ né khung xấu tính cả **quần chúng/ mọi người** (tia từ máy qua 5 điểm trong khung, trúng người không phải chủ thể trong 1,6 m → xoay góc) — áp mọi shot; (3) toạ thiền → ngồi xổm → đứng (mẫu ấn quyết; luật ghi canh-danh.md).
+- **Mac**: render lại nháp `mau-canh-danh`, `mau-an-quyet` + nháp đầu `tran-t24` (đã xếp `xuat/HANG-RENDER.txt`). RENDER LẠI tập cũ: như mục 1b/1c/cương thi/ lượt 8 (engine tự áp).
+
 ## CẢNH ĐÁNH LƯỢT 8 (phim-canh-danh 03/01/2027)
 - Tầng chung: 6 kiểu ngón cũ (cong đều một trục) → ngón chi tiết của thư viện ấn quyết — **mọi shot mọi tập** có bàn tay tự nhiên hơn (kiếm chỉ thật, chưởng xoè, nắm có ngón cái bọc, tay buông cong mềm). RENDER LẠI: gộp đợt render lại v4 (không sửa shot).
 - Mẫu chờ Mac: `tran-t24`, `mau-canh-danh`, `mau-an-quyet` (đã ghi `xuat/HANG-RENDER.txt` + VIEC-MAC mục ⚔️ 1b).

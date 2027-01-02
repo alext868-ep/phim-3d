@@ -21,7 +21,7 @@ shot('a1', dai=5.0, **NEN, nv=dict(vl=dict(ma=VL, hd=[dict(hd='toa-thien', vi=V0
      am=dict(nen=[['gio', 0.35]], nhac='huyen', nhac_to=0.4, sfx=[['huyen-ao', 1.7, 0.5, 3.0]]))
 
 # 2 — đứng dậy, liên hoa ấn (xung sáng) → kiếm quyết, cận tay
-shot('a2', dai=4.2, **NEN, nv=dict(vl=dict(ma=VL, hd=[dict(hd='toa-thien', vi=V0, huong=H, cao=CAO), dict(hd='dung', t0=0.35, vi=V0, huong=H, cao=CAO, tron=1.0, trong_tam=0)],
+shot('a2', dai=4.2, **NEN, nv=dict(vl=dict(ma=VL, hd=[dict(hd='toa-thien', vi=V0, huong=H, cao=CAO), dict(hd='ngoi-xom', t0=0.3, vi=V0, huong=H, cao=CAO, tron=0.55), dict(hd='dung', t0=0.95, vi=V0, huong=H, cao=CAO, tron=0.6, trong_tam=0)],
         quyet=[[0, 'tu-linh', dict(mau='lam', tu_dai=0.1)], [1.5, 'ket-an', dict(mau='lam', chuyen=0.35)], [2.75, 'kiem-quyet', dict(mau='lam', chuyen=0.3)]])),
      hu=[dict(loai='hat-linh', tam=[0, CAO + 0.8, 0], r=3.0, n=70, mau='lam', cao=2.5)],
      may=[dict(t=0, kieu='toan-than', nv='vl', goc=40, ong=35, den=dict(cao=0.5), em='mem'),
