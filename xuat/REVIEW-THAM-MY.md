@@ -58,6 +58,7 @@ Thêm: T5 s02 hổ rình nên quay góc nghiêng qua bụi (mặt thẳng mẫu 
 | 21 Ngô công | 3 | 3 | 4 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt sau 2 vòng (rết nghìn chân rõ hình; rồng s01 sẽ thay mẫu mới). Thêm: 10 tương phản 3 · 11 chiều sâu 3 · 12 máy quay 3 · 13 tư thế 3. |
 | 22 Độc rết | 3 | 3 | 4 | 3 | 3 | 3 | 4 | 3 | 4 | Đạt sau 2 vòng (sẽ thay s33, s56: bom nổ rõ hơn, kiếm bớt loé). Thêm: 10 tương phản 3 · 11 chiều sâu 3 · 12 máy quay 3 · 13 tư thế 3. |
 | 23 Thiên Nghịch | 3 | 4 | 4 | 3 | 3 | 4 | 3 | 3 | 4 | Đạt sau 2 vòng (mây hồn Tư Đồ Nam đỏ rực). Thêm: 10 tương phản 4 · 11 chiều sâu 3 · 12 máy quay 3 · 13 tư thế 3. |
+| 24 Thương Tùng phong | 3 | 3 | 4 | 3 | 3 | 3 | 3 | 3 | 4 | Đạt sau 2 vòng (s01, s03–s05 render lại vì vạch ngang quầng đỏ). Thêm: 10 tương phản 3 · 11 chiều sâu 4 · 12 máy quay 3 · 13 tư thế 3. |
 
 (Mac chấm 02/01/2027 trên nháp 480p; mọi mục ≥ 3 → cho render 1080p.)
 
