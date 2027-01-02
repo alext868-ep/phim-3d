@@ -128,3 +128,9 @@ s14: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
 s18: t1 lọt vào đồ vật → đẩy ra 0.40m
 s18: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
 s17: tay hz che mặt t=4.1 → engine hạ tay (sửa shot cho gọn)
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 27%
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 26%
+s20: đèn quá mạnh ở mặt → đã hạ đèn còn 24%
+s22b: tc lọt vào đồ vật → đẩy ra 0.21m
+s30: vl lọt vào đồ vật → đẩy ra 0.58m

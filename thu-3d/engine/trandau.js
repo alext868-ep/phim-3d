@@ -80,7 +80,7 @@ export function vaTuFx(S, DAI) {
   L.sort((a, b) => a[0] - b[0]); const out = []; for (const v of L) { const p = out[out.length - 1]; if (p && v[0] - p[0] < 0.35) { p[1] = Math.max(p[1], v[1]); continue; } out.push(v); }
   if (out.length) { S.hk = S.hk || {}; S.hk.va = out.slice(0, 4); S._va_tu_fx = 1; }
 }
-export function laShotDanhCu(S) { return !!(S.hk?.va?.length) && S.tran_tu_dong !== false && !S.toc_do && !S._cat_that; }
+export function laShotDanhCu(S) { return !!(S.hk?.va?.length) && S.tran_tu_dong !== false && !S.toc_do && !S._cat_that && (!!S._va_tu_fx || laDanhThat(S)); }
 export function nangTran(S, DAI, FPS = FPS0) {
   vaTuFx(S, DAI); if (!laShotDanhCu(S)) return null;
   const kiem = (S.hu || []).some(h => KIEM_FX.has(h.loai));
@@ -96,8 +96,12 @@ export function nangTran(S, DAI, FPS = FPS0) {
   return vaMax;
 }
 const viNV = d => { const h = (d?.hd || [])[0] || {}; const v = h.vi || h.tu || h.den; return v ? [v[0], v.length > 2 ? v[2] : v[1]] : null; };
+// hk.va cũng dùng cho rung đất/ đặt trận/ đáp mây/ nứt vật… → chỉ coi là ĐÁNH khi có ≥ 2 người chính VÀ (có chiêu thức hoặc có người bị hất/ ngã). Ép bật: "may_danh": true. (Mac: T09 s55 đặt trận bị chèn góc thấp cắt mất đầu)
+const FX_DANH = new Set(['va-cham', 'kiem-khi', 'vet-chem', 'vong-chem', 'cu-kiem', 'phi-kiem', 'phi-kiem-la', 'song-khi', 'khien-sang', 'tan-cong', 'ban-tay-khi', 'vet-mau', 'sen-kiem', 'dan-luc']);
+export function laDanhThat(S) { if (S.may_danh === true) return true; const C = Object.values(S.nv || {}).filter(d => !d.nen && viNV(d)); return C.length >= 2 && ((S.hu || []).some(h => FX_DANH.has(h.loai)) || C.some(d => (d.hd || []).some(h => ['bi-day', 'nga'].includes(h.hd)))); }
 export function chenMayDanh(S, TG, DAI, vaMax) {
   if (!vaMax || S.may_danh === false) return;
+  if (!laDanhThat(S)) return;
   const chinh = Object.entries(S.nv || {}).filter(([, d]) => !d.nen && viNV(d)); if (chinh.length < 1) return;
   // người nhận: có hd bị hất/ ngã; không thì gần điểm va chạm nhất; người ra đòn: người chính còn lại gần nhất
   const tc = x => (TG ? TG(x)[0] : x); const tva = tc(vaMax[0]);
