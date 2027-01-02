@@ -335,6 +335,7 @@ Luật + công thức: `.claude/skills/phim-3d/dung-phim.md`. Chẩn đoán: `xu
 - **Lượt 5**: chuỗi ≥ 3 cú do phuThoai/ phuMay tự chèn được đặt lại theo mẫu độ dài lệch nhau (`MAU_NHIP`), xen cú toàn thân/ đặc tả/ theo lưng; cảnh không người dẫn truyện > 8 s tách bằng tele + trôi máy (`canhVang`); shot.html: cú chèn bị chắn thử góc ngược/ phía trục kia/ lùi/ toàn thân 24 mm trước khi bỏ.
 - **Lượt 6**: thẻ tiêu đề v2 THẾ chỗ shot tiêu đề cũ (chữ `tieu-de` trong 90 s đầu, `dung.json` `the_td`), không chuyển cảnh kề nó; nền thẻ = giữa shot sáng có người (`nen_td`/ `nen_ts`); phông đậm dự phòng DejaVuSans-Bold.
 - **Lượt 7**: móc câu chỉ lấy cảnh sáng có người (trừ đêm/ hang/ `brightness` ≤ 0,7/ `may-xam`/ khói dày/ shot mờ vào-ra; K6); bối cảnh hẹp (`HEP`: hang, trong-*, hốc, phòng, kho…) cú chèn dùng máy gần ống ngắn; shot.html thêm 2 phương án lại gần khi cú chèn bị chắn.
+- **Lượt 8**: cú do dựng tự chèn/ tự chia: cận ≤ 70 mm, đặc tả ≤ 100 mm, `dof` ~½ mặc định (chủ dự án chê T52 xoá phông quá đà); cú người viết giữ nguyên.
 - Trong shot: `"dung": false` (tắt cả shot) · mốc `"giu": true` hoặc `"ly_do": "…"` (cố ý giữ lâu) · `"loai_canh": "thoai-lang"` (ép loại) · `"chuyen": "den" | "mo-cheo" | "trang" | "lia" | {"kieu", "dai"}` (chuyển vào shot này).
 - Đo (máy chủ, không render): `node dungphim.mjs tap-NN` · `--truoc` (dựng cũ) · `--ghi`. `engine/package.json` `{"type":"module"}` để node import được engine.
 

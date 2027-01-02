@@ -93,4 +93,9 @@ Tệp T52 review chấm được render lúc 13:07Z, **trước** khi dựng v2 
   - T54: 16/20 cú chèn bị bỏ, gần hết ở `hang-da` (cận 85 mm đứng xa, đâm vách). Nay không gian hẹp dùng máy gần, ống ngắn; lớp soát thêm hai phương án "lại gần".
 - Lỗi nhịp theo tệp shot: T52 1, T53 7, T54 5.
 
+## Lượt 8 (03/01/2027)
+- Chủ dự án xem T52 nháp: tiếng méo, nhiều tạp âm, **xoá phông quá đà**. Âm là việc của phim-am-thanh; xoá phông chung là việc của phim-my-thuat. Phần của dựng: các cú tự chèn trước đây dùng cận 85 mm, đặc tả 135 mm với độ nhoè mặc định cao, nên làm số cú mờ nền tăng lên. Nay giới hạn ống kính (70/100 mm) và hạ độ nhoè còn khoảng một nửa.
+- **T55** (tập mới, 89 shot): lỗi nhịp 22 → 5, CV 0,34 → 0,42, không cắt nhảy. Thẻ tiêu đề thế chỗ s02, móc câu lấy s51.
+- Chưa có review mới chấm mặt 10.
+
 Lưu ý khi chấm: phim-review đếm T51 được 87 cắt trong 10'33" bằng máy dò cảnh trên video, còn số mốc máy trong shot là 163. Chênh nhau có thể vì máy dò không bắt được các cú OTS/ cận cùng tông màu. Vì vậy chấm mặt 10 phải xem cả video lẫn số đo của `dungphim.mjs`.

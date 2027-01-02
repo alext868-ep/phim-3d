@@ -1,5 +1,10 @@
 ⚠️ **02/01/2027 — Chủ dự án xem tập 52 nháp: TIẾNG MÉO, NHIỀU TẠP ÂM, XOÁ PHÔNG QUÁ ĐÀ.** phim-am-thanh + phim-my-thuat đang sửa tầng chung. Mac: tập đang dựng dở cứ xong; TẬP KẾ TIẾP chỉ dựng nháp SAU khi thấy dòng 'ĐÃ SỬA (âm méo/ xoá phông)' ở tệp này.
 
+## DỰNG v2 — LƯỢT 8 (phim-dung-phim 03/01/2027) — cú chèn bớt xoá phông · RENDER LẠI: không thêm; T55 tự áp khi dựng
+- Theo lời chê "xoá phông quá đà" ở T52: các cú do dựng tự chèn nay dùng ống ≤ 70 mm (cận)/ ≤ 100 mm (đặc tả), độ nhoè chỉ còn khoảng một nửa. Cú người viết và xoá phông chung của cả phim vẫn thuộc phim-my-thuat.
+- **T55** (89 shot, sẵn): lỗi nhịp 22 → 5. Theo dòng ⚠️ ở trên, Mac chỉ dựng nháp T55 SAU khi thấy "ĐÃ SỬA (âm méo/ xoá phông)". Lúc đó công thức dựng tự áp, không phải làm gì thêm.
+- Các việc RENDER LẠI của lượt 7 giữ nguyên: ghép lại T52 (`--chi-ghep`), render lại 16 shot hang T54. Nên gộp vào cùng lượt Mac render lại sau khi âm/ xoá phông được sửa, khỏi render hai lần.
+
 ## 🔁 QUY TRÌNH CUỐN CHIẾU (chủ dự án chốt 02/01/2027 — thay mọi luật render lại cũ)
 - TẬP CŨ ĐÃ XONG THÌ GÁC LẠI, KHÔNG BAO GIỜ RENDER LẠI. Bỏ hết các mục "RENDER LẠI", "render lại toàn bộ vN", "Mac render lại tap-NN" còn treo.
 - Vòng lặp: làm xong tập N (nháp → soát → nét) → phim-review rút kinh nghiệm TỪ TẬP N (xuat/KINH-NGHIEM-TAP-NN.md: cái gì chưa tốt, cải tiến gì) → các phiên áp MỌI cải tiến vào engine/ công thức → dùng cho tập N+1 → tập N+1 xong lại rút kinh nghiệm cho N+2… Mỗi tập phải tốt hơn tập trước.
