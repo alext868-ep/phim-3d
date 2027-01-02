@@ -108,9 +108,10 @@
   },
   {
    "t": 6.8,
-   "kieu": "trung",
+   "kieu": "can",
    "nv": "vl",
-   "doi": "cha"
+   "doi": "cha",
+   "goc": 35
   },
   {
    "t": 10.2,

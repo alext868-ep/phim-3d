@@ -28,7 +28,7 @@ S['d1'] = {**CHUNG, 'dai': 6.2, 'nv': {'vl': nv(VL, [dung([9.6, 1.5], 'nv:c6', l
 # 2) Cha ngạc nhiên, lo con bỏ phái — VL bình thản trấn an; họ hàng nghe phía sau
 S['d2'] = {**CHUNG, 'dai': 13.6, 'nv': {'vl': nv(VL, [dung([9.6, 1.5], 'nv:cha')]), 'cha': nv('cha', [dung([8.9, 1.45], 'nv:vl')]), **HO(1.1)},
   'may': [{'t': 0, 'kieu': 'hai-nguoi', 'nv': 'vl', 'doi': 'cha'}, {'t': 2.4, 'kieu': 'can', 'nv': 'cha', 'doi': 'vl'}, {'t': 4.6, 'kieu': 'can', 'nv': 'vl', 'doi': 'cha'},
-          {'t': 6.8, 'kieu': 'trung', 'nv': 'vl', 'doi': 'cha'}, {'t': 10.2, 'kieu': 'can', 'nv': 'cha', 'doi': 'vl'}, {'t': 12.2, 'kieu': 'hai-nguoi', 'nv': 'cha', 'doi': 'vl'}],  # máy tay: không cú qua vai nào để lưng người che nửa khung (Mac soát nháp 1)
+          {'t': 6.8, 'kieu': 'can', 'nv': 'vl', 'doi': 'cha', 'goc': 35}, {'t': 10.2, 'kieu': 'can', 'nv': 'cha', 'doi': 'vl'}, {'t': 12.2, 'kieu': 'hai-nguoi', 'nv': 'cha', 'doi': 'vl'}],  # máy tay: không cú qua vai nào để lưng người che nửa khung (Mac soát nháp 1)
   'thoai': [cau('s31', 0, 0.3, 'ngac'), cau('s32', 0, 6.9, 'thuong')]}
 # 3) Cha mừng rỡ quay vào nhà gọi — Mẹ chạy ra (chạy 2 m/s: thử bước không trượt)
 S['d3'] = {**CHUNG, 'dai': 5.4, 'nv': {
@@ -40,7 +40,7 @@ S['d3'] = {**CHUNG, 'dai': 5.4, 'nv': {
 # 4) Mẹ đặt tay lên vai con, xót xa — VL nghẹn lòng (độc thoại), Cha đứng cạnh mỉm cười
 S['d4'] = {**CHUNG, 'dai': 10.2, 'nv': {'me': nv('me', [{'hd': 'om', 'vi': [6.38, 1.29], 'nv': 'vl', 'huong': 'nv:vl'}]), 'vl': nv(VL, [dung([6.95, 1.5], 'nv:me')]),
     'cha': nv('cha', [dung([7.3, 0.65], 'nv:vl', lech_huong=20)]), **HO(1.1)},
-  'may': [{'t': 0, 'kieu': 'hai-nguoi', 'nv': 'vl', 'doi': 'me'}, {'t': 2.6, 'kieu': 'ots', 'nv': 'me', 'doi': 'vl'}, {'t': 4.4, 'kieu': 'can', 'nv': 'me', 'doi': 'vl'}, {'t': 6.1, 'kieu': 'trung', 'nv': 'vl', 'doi': 'me'}, {'t': 8.7, 'kieu': 'hai-nguoi', 'nv': 'me', 'doi': 'vl'}],  # hai người đứng sát (đặt tay vai) → máy tay, tránh cận quá gần
+  'may': [{'t': 0, 'kieu': 'hai-nguoi', 'nv': 'vl', 'doi': 'me'}, {'t': 2.6, 'kieu': 'ots', 'nv': 'me', 'doi': 'vl'}, {'t': 6.1, 'kieu': 'trung', 'nv': 'vl', 'doi': 'me'}, {'t': 8.7, 'kieu': 'hai-nguoi', 'nv': 'me', 'doi': 'vl'}],  # hai người đứng sát (đặt tay vai) → máy tay, tránh cận quá gần
   'thoai': [cau('s34', 0, 0.5, 'buon'), cau('s35', 0, 6.4, 'nghen')]}
 G = {}
 for ma, s in S.items():

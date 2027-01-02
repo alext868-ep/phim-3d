@@ -291,6 +291,9 @@ export function thanDX(nv, d, t, ctx, p, ex, o) {
     }
     // nhịp sống khi nghe/ im lặng: đầu trôi chậm, thân lắc rất nhẹ (chu kỳ riêng mỗi người) — hết "tượng" giữa hai phản ứng
     { const f = 1 / Math.max(0.85, hs.toc), ph = 7 * hash(id.length * 3 + (nv.ma || '').length, 29); p.head[0] += 0.022 * Math.sin(T * 0.83 / f + ph) + 0.016 * Math.sin(T * 1.9 + ph * 2.3); p.head[1] += 0.05 * Math.sin(T * 0.68 / f + ph * 1.7); p.head[2] += 0.018 * Math.sin(T * 0.37 / f + ph * 0.6); p.spine[2] = (p.spine[2] || 0) + 0.012 * Math.sin(T * 0.29 + ph); }
+    // VẬN CÔNG khi toạ thiền im lặng (review T54: tu luyện dài một người): mỗi 6–8 s hít sâu, ngực nâng, đầu ngẩng nhẹ, mày nhíu (gắng sức), thở ra chậm
+    if (hd === 'toa-thien' && !L) { const per = 6 + 2 * hash(id.length, 81), n = Math.floor(T / per), x = T - n * per; const kh = xung(x - 0.3, 2.2), kth = xung(x - 2.3, 2.6); const gs = hash(n + id.length, 83) < 0.6 ? 1 : 0.3;
+      p.chest[0] -= 0.035 * kh; p.spine[0] -= 0.015 * kh; p.head[0] -= 0.03 * kh; p.chest[0] += 0.02 * kth; addM({ 'nhiu-may': 0.4 * gs, angry: 0.12 * gs }, xung(x - 0.8, 2.4)); }
     // lóng ngóng (đệ tử nhỏ): nhích chân, tay táy máy
     if (hs.loay && dung && tuDo) { const x = T + 2 * hash(id.length, 31); p.hipX = (p.hipX || 0) + 0.012 * Math.sin(x * 1.3); if (rR && p.handR && !p.handR.isWorld) p.handR = p.handR.clone().add(V(0.02 * Math.sin(x * 2.1), 0.015 * Math.sin(x * 1.7), 0.02 * Math.sin(x * 2.9))); if (rL && p.handL && !p.handL.isWorld) p.handL = p.handL.clone().add(V(0.015 * Math.sin(x * 1.9 + 1), 0, 0.015 * Math.sin(x * 2.3))); }
     // tay khi nghe theo tính cách (kiêu: chắp sau lưng; lão: một tay sau lưng) — chỉ thay tay buông

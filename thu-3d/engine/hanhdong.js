@@ -258,7 +258,7 @@ export const HD = {
     o.root.updateMatrixWorld(true); const op = o.root.getWorldPosition(V()); const d = V(p.pos.x - op.x, 0, p.pos.z - op.z); const L = d.length() || 1;
     const MIN = (a.quy ? 0.62 : 0.6) * unitK(nv); if (L < MIN) p.pos.add(d.multiplyScalar((MIN - L) / L)); // không đứng lọt vào người kia
     p.heading = Math.atan2(op.x - p.pos.x, op.z - p.pos.z) + deg(a.lech_huong ?? 25); // hơi chéo người cho tay phải với tới vai
-    const bt = (u1, u2) => { const A = o.B(u1).getWorldPosition(V()), Bq = o.B(u2).getWorldPosition(V()); const T = A.lerp(Bq, 0.3); T.y += 0.01; T.isWorld = true; return T; }; // tay đặt xuống bắp tay trên (không phải đỉnh vai) → khuỷu gập, hết duỗi thẳng ngang vai khi người thấp đặt tay lên người cao
+    const bt = (u1, u2) => { const A = o.B(u1).getWorldPosition(V()), Bq = o.B(u2).getWorldPosition(V()); const T = A.lerp(Bq, 0.62); T.y += 0.01; T.isWorld = true; return T; }; // tay đặt xuống bắp tay trên (không phải đỉnh vai) → khuỷu gập, hết duỗi thẳng ngang vai khi người thấp đặt tay lên người cao
     const TL = bt('leftUpperArm', 'leftLowerArm'), TR = bt('rightUpperArm', 'rightLowerArm'); const T = TR.distanceTo(p.pos) < TL.distanceTo(p.pos) ? TR : TL; // đặt tay lên vai phía gần
     const hL = o.B('leftHand').getWorldPosition(V()), hR = o.B('rightHand').getWorldPosition(V()); const chap = hL.distanceTo(hR) < 0.22 && hL.distanceTo(p.pos) < 0.75 * unitK(nv) + 0.3;
     if (k > 0.2 && chap) { const c = hL.clone().lerp(hR, 0.5); const ph = V(Math.cos(p.heading), 0, -Math.sin(p.heading)); const A = c.clone().addScaledVector(ph, 0.07), B = c.clone().addScaledVector(ph, -0.07); A.y -= 0.03; B.y += 0.03; A.isWorld = B.isWorld = true;
