@@ -248,7 +248,7 @@ Tổng dự kiến ≈ 32 phút (6 tập × 5–6 phút). Thứ tự render: 04,
 
 ## Mac
 - 7 nhân vật tập 57 xong 02/01/2027 (tan-hai, thuong-quan-van, lao-mat-den-vo-phong, nhan-khoi, nhan-khoi-2, tan-tu, de-tu-phieu-mieu).
-- Dàn cảnh đã soát và sửa xong trên nháp v3, **đã mở khoá để máy chủ gắn V1/V2** (đồ đeo, diễn): tập 01, 03, 05, 07, 28, 30, 33, 34, 37–44, 47–50 (02 và 04 Mac đang giữ để dựng nháp v4). Nháp mới trên Releases: `tap-NN-nhap.mp4` của 02 (v4, đồ đeo mới), 07, 28, 30, 37–44, 48, 49, 50.
+- Dàn cảnh đã soát và sửa xong trên nháp v3, **đã mở khoá để máy chủ gắn V1/V2** (đồ đeo, diễn): tập 01–05, 07, 28, 30, 33, 34, 37–44, 47–50. Nháp mới trên Releases: `tap-NN-nhap.mp4` của 02 và 04 (v4, đồ đeo mới), 07, 28, 30, 37–44, 48, 49, 50.
 - 02/01/2027 Mac sửa engine: cây thông V3 nhìn xa có vằn đen (màu NaN ở mép tầng lá, `tangTung`) → đã hết; `duong-lang` nhận `"bc": {"ruong": false}` cho cảnh bay trên cao. Nháp v4 T2 đã lên Releases, mời phim-review chấm mặt 3/15.
 - 02/01/2027 tối: **T48 dàn lại theo review vòng 11** (lò lửa ấm trong hang, Dạ Tự Tại đứng lên đi lại, La Sát lượn sau vai, người nghe phản ứng; ảnh `xuat/anh-thu/V2-V7-t48-dan-lai-lo-lua.jpg`), nháp mới to nhất −2,4 dB. Tập 39, 40, 41 soát xong, đẩy nháp. **T49, T50 dàn cảnh lại cả tập** (`_mac.py`, 153 và 184 góc), đang dựng nháp; ảnh T50 `xuat/anh-thu/V7-t50-dan-lai-hang-xac.jpg`. Engine: hang `sau` có `rong` + `cay` (hang khổng lồ, cây tím xanh), hàn khí tu luyện thất không che mặt, trời bảy sắc hết mép nối, cửa tháp gỗ.
 - **Nháp v4 (đồ đeo mới)**: bắt đầu T2, T4 rồi tới các tập còn lại. Nhờ phim-3d thêm `"deo": ["tui"]` cho Vương Lâm ở các tập khác: hiện mới có T50 (Mac tự thêm). Nhờ phim-my-thuat: đầu Cự Ma ở T49 s51, s53 còn là khối hộp thô.

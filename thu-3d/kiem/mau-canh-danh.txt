@@ -19,3 +19,16 @@ ke: máy mốc 0 cắt đầu → ngóc máy (tl, t=5.0)
 ke: khung trống (không thấy nhân vật nào) t=5.0
 kf: máy quay nằm trong khối (-10.1,2.6)…(-8.3,5.1) t=2.0
 kf: máy quay nằm trong khối (-10.1,2.6)…(-8.3,5.1) t=2.5
+kb: qc0 chìm 0.30m → bù; qc6 chìm 0.30m → bù
+kb: tay tl che mặt t=1.4 → engine hạ tay (sửa shot cho gọn)
+kc: qc2 chìm 0.30m → bù; qc1 chìm 0.30m → bù
+kc: tay tl che mặt t=0.2 → engine hạ tay (sửa shot cho gọn)
+kc: tay lp che mặt t=1.3 → engine hạ tay (sửa shot cho gọn)
+ka: qc4 chìm 0.30m → bù; qc1 chìm 0.30m → bù; qc0 chìm 0.30m → bù
+ka: tay lp che mặt t=3.8 → engine hạ tay (sửa shot cho gọn)
+ke: qc1 chìm 0.30m → bù; qc4 chìm 0.30m → bù
+ke: tay tl che mặt t=0.2 → engine hạ tay (sửa shot cho gọn)
+ke: máy quay nằm trong khối (-10.1,-5.0)…(-8.4,-2.6) t=4.0
+ke: máy quay nằm trong khối (-10.1,-5.0)…(-8.4,-2.6) t=4.5
+ke: máy quay nằm trong khối (-10.1,-5.0)…(-8.4,-2.6) t=5.0
+kf: qc7 chìm 0.30m → bù
