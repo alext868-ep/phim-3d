@@ -21,6 +21,7 @@ export const DO_DEO = {
   'ngoc-boi': { diem: ['truoc-trai', 'truoc-phai', 'truoc'], kieu: 'treo', treo: [0, -0.008, 0.02], day: 0.02, thap: 0.0 }, 'lenh-bai': { diem: ['truoc-phai', 'truoc-trai', 'hong-trai'], kieu: 'treo', treo: [0, 0.11, 0], day: 0.01, thap: 0.03 },
   'the-bai': { diem: ['truoc-phai', 'truoc-trai'], kieu: 'treo', treo: [0, 0.042, 0], day: 0.008, thap: 0.02 }, 'dao-gam': { diem: ['sau-phai', 'hong-phai', 'hong-trai'], kieu: 'ap', treo: [0, 0.1, 0], day: 0.02 },
   'hat-chau-la': { diem: ['co'], kieu: 'ap', treo: [0, 0.08, 0], day: 0.05, thap: 0 }, 'hat-chau': { diem: ['co'], kieu: 'ap', treo: [0, 0.05, 0], day: 0.04, thap: 0 }, 'hat-chau-do': { diem: ['co'], kieu: 'ap', treo: [0, 0.05, 0], day: 0.04, thap: 0 }, 'hat-chau-so': { diem: ['co'], kieu: 'ap', treo: [0, 0.05, 0], day: 0.04, thap: 0 },
+  'quan-tai-nho': { diem: ['lung'], kieu: 'ap', treo: [0, 0.05, -0.243], day: 0, dai: [0.3, -0.25], than_rong: 0.72 }, // quan tài đeo lưng bằng hai đai (T47: trước lơ lửng cạnh người) — mặt quan tài áp lưng, đỉnh cao hơn đầu
   'bua-vang': { diem: ['nguc-trai', 'nguc-phai'], kieu: 'ap', treo: [0, 0, 0], day: 0.004, quay: [Math.PI / 2, 0, 0] }, // bùa dán/ giắt vạt áo ngực
 };
 
@@ -62,6 +63,9 @@ export function ganDeo(nv, ten, obj, o = {}) {
   const treo = V(...(Dd.treo || [0, 0, 0])).multiplyScalar(sc); const lech = o.lech || [0, 0];
   const Ptreo = K.P.clone().addScaledVector(n, (Dd.day ?? 0.02) * sc * 0.5 + 0.006).addScaledVector(up, -(Dd.thap ?? 0) + (lech[1] || 0)).addScaledVector(ngang, lech[0] || 0);
   grp.position.copy(Ptreo); obj.position.copy(treo.clone().negate()); if (Dd.quay) obj.rotation.set(...Dd.quay); grp.add(obj);
+  if (Dd.dai) { const bb = new THREE.Box3().setFromObject(obj); const sz = bb.getSize(V()), c = bb.getCenter(V()); const mD = new THREE.MeshToonMaterial({ color: 0x5a4030 }); // đai buộc quanh đồ mang lưng + quai vắt vai
+    for (const y of Dd.dai) { const d = new THREE.Mesh(new THREE.BoxGeometry(sz.x + 0.02, 0.045, sz.z + 0.02), mD); d.position.set(c.x, c.y + y * sz.y * 0.5 * 2 / 1.86, c.z); obj.add(d); d.position.applyMatrix4(new THREE.Matrix4().copy(obj.matrix).invert()); }
+    for (const sd of [1, -1]) { const q = new THREE.Mesh(new THREE.BoxGeometry(0.04, 0.5, 0.012), mD); q.position.set(sd * 0.11, 0.08, 0.02); q.rotation.x = -0.35; grp.add(q); } }
   nv.vrm.scene.add(grp); grp.updateMatrixWorld(true); const xb = nv.B(K.xuong); xb.attach(grp); // gắn xương, giữ đúng chỗ đã đo
   grp.userData.q0 = grp.quaternion.clone(); grp.userData.p0 = grp.position.clone(); grp.userData.xb = xb;
   (nv._deo ||= []).push(grp); nv.props[ten + K.xuong] = obj; obj.userData.deoGrp = grp; return true;

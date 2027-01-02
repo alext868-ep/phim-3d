@@ -259,3 +259,4 @@ Quy tắc tỉ lệ/ màu: `.claude/skills/phim-3d/kien-truc.md`. Import: `impor
   | kiếm tu (Bạch Triển, Lữ Tùng, đệ tử Kiếm Linh Các…) | `vo-kiem` hông trái (hoặc lưng: cam upperChest) | — |
   | nhà giàu/ trưởng bối (Vương Trác, Vương Hạo…) | `ngoc-boi` (trước trái) | — |
   | người mang bùa (đạo sĩ, Thi Âm Tông) | `bua-vang` (ngực trái), `lenh-bai` | — |
+- Đồ mang lớn: `quan-tai-nho` (cam "spine" cũ hoặc `"deo": ["quan-tai-nho"]`) → đeo lưng bằng hai đai + quai vai, mặt quan tài áp lưng, đỉnh cao hơn đầu ~0,3 m (T47 trước lơ lửng cạnh người). Thêm đồ mang lưng khác: mục DO_DEO với `diem: ['lung']`, `treo` = điểm áp trên mặt đồ, `dai: [y…]` vị trí đai.
