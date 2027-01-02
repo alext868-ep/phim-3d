@@ -52,3 +52,7 @@ def mac(S):
     # soát bản nét 02/01/2027: cằm bị cắt khi cúi đầu, cột quét qua mặt
     for ma, nv, goc in (('s36', 'vl', -22), ('s37', 'me', 22), ('s40', 'me', -24), ('s42', 'vl', -24), ('s21', 'cha', 24)):
         s[ma]['may'] = [dict(t=0, vi=dict(nv=nv, bo='dau', goc=goc, xa=0.95 if ma != 's21' else 0.8, cao=0), nhin=dict(nv=nv, bo='dau', lech=[0, -0.07, 0]), fov=29 if ma != 's21' else 32)]
+    # v3 (02/01/2027): hai cha con ôm nhau không duỗi tay qua mặt; quỳ rồi hãy vào cảnh
+    a = {x['ma']: x for x in S}
+    a['s13']['nv']['cha']['hd'][0]['p'] = dict(handL=[0.2, 1.06, 0.3], handR=[-0.2, 1.02, 0.3], fingL='relax', fingR='relax', head=[0.15, 0, 0])
+    a['s13']['nv']['vl']['hd'][0]['p'] = dict(handL=[0.2, 1.0, 0.3], handR=[-0.2, 1.04, 0.3], fingL='relax', fingR='relax', head=[0.12, 0, 0])

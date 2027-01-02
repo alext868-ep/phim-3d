@@ -32,3 +32,6 @@ def mac(S):
     can('s55', 'lh', 26, 1.3, 32)
     s['s69'].update(boicanh='ban-do', gio='trua', bc=dict(tu=0.8, lau=4.0), hk=dict(loc='brightness(0.95)'))
     may('s69', (0, [-1.2, 0.5, 8.2], [-0.8, 0.3, 0], 52), (6, [1.0, -0.4, 7.4], [1.2, -0.5, 0], 52))
+    # v3 (02/01/2027): bay trên kiếm buông tay, không chạm thái dương
+    for x in S:
+        if x['ma'] == 's12': x['nv']['vl']['hd'][0]['p'] = dict(handR=[-0.22, 0.86, 0.02], handL=[0.22, 0.86, 0.02], fingR='relax', fingL='relax'); x['nv']['vl'].pop('nhin', None); x['may'] = [dict(t=0, vi=dict(nv='vl', bo='dau', goc=-24, xa=1.25, cao=0), nhin=dict(nv='vl', bo='dau', lech=[0, -0.05, 0]), fov=32)]

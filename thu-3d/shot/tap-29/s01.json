@@ -177,7 +177,7 @@
   }
  ],
  "hk": {
-  "loc": "sepia(0.35)"
+  "loc": "sepia(0.35) brightness(1.25)"
  },
  "chu": [
   {

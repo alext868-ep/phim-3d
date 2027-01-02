@@ -171,3 +171,23 @@ s35: lln lọt vào đồ vật → đẩy ra 0.16m
 s35: đèn quá mạnh ở mặt → đã hạ đèn còn 38%
 s35: đèn quá mạnh ở mặt → đã hạ đèn còn 37%
 s37: máy mốc 0 cắt đầu → ngóc máy (hz, t=4.9)
+s38: lln lọt vào đồ vật → đẩy ra 0.16m
+s39: lln lọt vào đồ vật → đẩy ra 0.16m
+s40: lln lọt vào đồ vật → đẩy ra 0.16m
+s41: lln lọt vào đồ vật → đẩy ra 0.16m
+s42: lln lọt vào đồ vật → đẩy ra 0.16m
+s43: lln lọt vào đồ vật → đẩy ra 0.16m
+s45: khung trống (không thấy nhân vật nào) t=0.0
+s45: khung trống (không thấy nhân vật nào) t=0.5
+s45: khung trống (không thấy nhân vật nào) t=1.0
+s45: khung trống (không thấy nhân vật nào) t=1.5
+s45: khung trống (không thấy nhân vật nào) t=2.0
+s45: khung trống (không thấy nhân vật nào) t=2.5
+s45: khung trống (không thấy nhân vật nào) t=3.0
+s45: khung trống (không thấy nhân vật nào) t=3.5
+s46: lln lọt vào đồ vật → đẩy ra 0.16m
+s46: đèn quá mạnh ở mặt → đã hạ đèn còn 28%
+s46: đèn quá mạnh ở mặt → đã hạ đèn còn 23%
+s46: tay th che mặt t=2.9 → engine hạ tay (sửa shot cho gọn)
+s47: lln lọt vào đồ vật → đẩy ra 0.16m
+s48: lln lọt vào đồ vật → đẩy ra 0.16m

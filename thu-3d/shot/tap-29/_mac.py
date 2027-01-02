@@ -39,3 +39,10 @@ def mac(S):
     may('s14', (0, [14.0, 8.5, 0], [9.2, 7.5, 0], 74))
     for h in s['s53']['hu']:
         if h['loai'] == 'vat-bay': h['den'] = 1.0
+    # v3 (02/01/2027): núi đen nổi khối, hai trưởng lão đã quỳ sẵn, núi nham thạch trùm kín trời
+    for ma in ('s44', 's51'):
+        for d in s[ma]['nv'].values():
+            if d['hd'][0]['hd'] == 'quy': d['hd'][0]['t0'] = -3
+    for h in s['s37']['hu']:
+        if h['loai'] == 'nui-den': h['duong'] = [[0, 6, 292, 0, 260], [3.6, 6, 286, 0, 260]]
+    for ma in ('s01', 's04', 's09', 's10'): s[ma]['hk']['loc'] = s[ma]['hk'].get('loc', '') + ' brightness(1.25)'
