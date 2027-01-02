@@ -410,3 +410,11 @@ s53: người đang nói (tam) mất đầu khỏi khung t=8.0
 s53: người đang nói (tam) mất đầu khỏi khung t=8.5
 s53: người đang nói (tam) mất đầu khỏi khung t=9.0
 s53: người đang nói (tam) mất đầu khỏi khung t=9.5
+s07: máy mốc 0 bị vật chắn → tiến qua  (ct, t=0.0)
+s12b: ct chìm 0.20m → bù; vl chìm 0.20m → bù
+s13: vt lọt vào đồ vật → đẩy ra 0.21m
+s14: vt lọt vào đồ vật → đẩy ra 0.21m
+s16: tay vh che mặt t=0.7 → engine hạ tay (sửa shot cho gọn)
+s18b: tay vh che mặt t=1.0 → engine hạ tay (sửa shot cho gọn)
+s18b: tay vl che mặt t=1.2 → engine hạ tay (sửa shot cho gọn)
+s19: vt lọt vào đồ vật → đẩy ra 0.21m

@@ -475,3 +475,9 @@ s39: vl lọt vào đồ vật → đẩy ra 0.15m
 s47: vl chìm 0.16m → bù
 s48: vl chìm 0.16m → bù
 s50: vl chìm 0.16m → bù
+s49: vl chìm 0.16m → bù
+s52: vl chìm 0.16m → bù
+s52: tay vl che mặt t=4.1 → engine hạ tay (sửa shot cho gọn)
+s51: vl chìm 0.16m → bù
+s54: máy mốc 0 bị vật chắn → tiến qua  (vl, t=0.0)
+s53: vl lọt vào đồ vật → đẩy ra 0.21m
