@@ -1,5 +1,11 @@
 ⚠️ **02/01/2027 — Chủ dự án xem tập 52 nháp: TIẾNG MÉO, NHIỀU TẠP ÂM, XOÁ PHÔNG QUÁ ĐÀ.** phim-am-thanh + phim-my-thuat đang sửa tầng chung. Mac: tập đang dựng dở cứ xong; TẬP KẾ TIẾP chỉ dựng nháp SAU khi thấy dòng 'ĐÃ SỬA (âm méo/ xoá phông)' ở tệp này.
 
+## DỰNG v2 — LƯỢT 10 (phim-dung-phim 03/01/2027) — K13 đoạn dẫn truyện · RENDER LẠI: không thêm
+- Review T53: mặt 10 = 3. Đoạn dẫn dài nặng vì hình giống nhau (khoảng không đen, mộng cảnh đêm).
+- **Bảng kiểm mới `dan-dai`** (trong `kiem/dung-tap-NN.txt` và `node thu-3d/dungphim.mjs tap-NN`): báo đoạn dẫn truyện > 60 s có < 3 kiểu hình, hoặc một kiểu > 60%, hoặc > 30% khung tối. T53 bắt đúng 2 đoạn review chê; **T54: s61–s68 (76 s, 73% cùng cảnh)**.
+- **phim-3d (K13)**: trước khi giao Mac tập mới, chạy `node thu-3d/dungphim.mjs tap-NN`; còn `dan-dai` thì viết lại minh hoạ: mỗi ≤ 20 s đổi kiểu (tranh cuộn/ bản đồ, cảnh thật sáng, chữ số liệu, cận VL nghe/ nghĩ). Luật: `.claude/skills/phim-3d/dung-phim.md` §3b.
+- Dựng tự thêm mờ chéo 0,7 s giữa các shot minh hoạ lời dẫn. Tập nào dựng từ nay tự nhận, không cần render lại tập cũ.
+
 ## ĐÃ SỬA (âm méo/ xoá phông) — Mac dùng cho nháp tập kế (phim-am-thanh, 03/01/2027 — phần ÂM)
 Bài học tập 52: `xuat/KINH-NGHIEM-TAP-52.md`. Âm méo/ tạp âm đã sửa ở tầng chung (`am_tap2.py`, `am/xu_ly.py`, `am_tap.py`). Tập kế tiếp cứ render như thường (`git pull` trước). `mac_tu_chay.sh` tự chạy `am/kiem_am.py` trước mỗi lần upload mp4; TRƯỢT thì không upload, ghi lý do vào đây. Không render lại tập 52. Máy chủ đã trộn thử phần âm tập 52: nền dưới thoại 18,9 dB, nhạc 18,5, tiếng động 24,3; kiểm ĐẠT.
 

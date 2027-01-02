@@ -45,6 +45,11 @@ Lỗi chính của phim hiện nay không phải shot dài mà là **ĐỀU**: c
 | cùng cảnh | cắt thẳng | — |
 Ghi tay trong shot: `"chuyen": "den"` hoặc `{"kieu": "khop", "dai": 0.6}` (khớp hình). Shot đã có `hk.fade_vao/fade_ra` thì giữ nguyên, không thêm.
 
+## 3b. Đoạn DẪN TRUYỆN (K13, lượt 10 — review T53: khoảng không đen + bokeh 0:20–2:10, 7:30–10:30, "đoạn dẫn dài vẫn nặng vì hình giống nhau")
+- Đoạn dẫn là chuỗi shot chỉ có lời dẫn (vai `dan`, không ai nói trên hình). Đoạn dài > 60 s phải có ≥ 3 kiểu hình (bối cảnh/ giờ). Không kiểu nào chiếm > 60% thời lượng, không quá 30% khung tối. Mỗi ≤ 20 s đổi kiểu: tranh cuộn/ bản đồ (`ban-do`), cảnh thật có ánh sáng, chữ số liệu, xen cận VL nghe/ nghĩ.
+- Bảng kiểm báo `dan-dai` kèm số đo. **phim-3d chạy `node thu-3d/dungphim.mjs tap-NN` trước khi giao Mac; còn `dan-dai` thì viết lại phần minh hoạ.**
+- Dựng tự làm: giữa hai shot minh hoạ (đều chỉ có lời dẫn, ≥ 3 s) dùng mờ chéo 0,7 s kiểu tranh kể chuyện, không cắt cứng.
+
 ## 4. Đường cong cả tập (engine tự gán nhịp cho từng CẢNH; cảnh dài > 100 s được chia thành ĐOẠN 50–70 s để có dồn/ lắng ngay trong cảnh thoại dài)
 mở móc câu (15% đầu: dồn) → kể (thường) → lắng (các cảnh êm nhất, 1/3 dưới) → cao trào (cảnh căng nhất ở 50–92%: dồn) → dư âm (cảnh ngay sau cao trào: lắng) → kết treo.
 - **Móc câu**: 3–5 s căng nhất ở 25–85% tập (đòn, câu hỏi, câu thét) chiếu lên trước, mờ ra. Lượt 7 (K6 — review T52 v2 chê mở tập khung gần đen): móc câu phải SÁNG và có người. Các cảnh sau bị trừ điểm nặng:

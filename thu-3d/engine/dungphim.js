@@ -12,7 +12,10 @@ const MUC = { 'thoai': 3.4, 'thoai-cang': 2.3, 'thoai-lang': 4.6, 'thiet-lap': 4
 
 // mẫu độ dài (giây) khi đặt lại chuỗi cú tự chèn — cố ý lệch nhau, có cú ngắn chen, có cú giữ dài
 const MAU_NHIP = { 'thoai': [3.8, 2.2, 4.6, 2.8, 5.2, 1.8], 'thoai-cang': [2.2, 1.4, 3.0, 1.8, 2.6, 1.2], 'thoai-lang': [5.4, 2.6, 4.4, 6.2, 3.2], 'lang': [6.0, 3.4, 5.2], 'canh': [4.6, 2.8, 5.4], 'hanh-dong': [2.6, 1.6, 3.4, 2.0], 'cang': [1.8, 1.1, 2.4, 1.4], 'thiet-lap': [4.2, 3.0] };
-export const HEP = /^hang|hang-|^trong|hoc-|thach-phu|phong|kho|tang-kinh|mat-that|dong-phu|lao/; // bối cảnh hẹp
+// shot chỉ có lời dẫn (vai "dan"/ không người nói) — đoạn minh hoạ; shot tối (đêm/ hang/ mộng cảnh đêm/ lọc tối)
+export const laDan = s => { const L = (s.LINES || []).filter(l => l.text); return L.length > 0 && L.every(l => !l.nv || l.vai === 'dan'); };
+export const laToi = s => /dem|toi/.test(s.S.gio || '') || /^hang|hang-/.test(s.S.boicanh || '') || /brightness\(0(\.[0-7]\d*)?\)/.test(s.S.hk?.loc || '');
+export const HEP =/^hang|hang-|^trong|hoc-|thach-phu|phong|kho|tang-kinh|mat-that|dong-phu|lao/; // bối cảnh hẹp
 const hashMa = s => [...String(s || 'x')].reduce((a, c) => a * 31 + c.charCodeAt(0) >>> 0, 7) % 97;
 // cảnh không người (dẫn truyện trên núi/ trời/ thành): cú tĩnh > 8 s tách bằng biến thể của chính cú đó — tele vào giữa khung, rồi trôi máy chậm về điểm nhìn (không thêm vật, không đổi hướng nên không chui vào địa hình)
 function canhVang(M, DAI, S) {
@@ -246,6 +249,12 @@ export function kiemNhip(cuts, shots, tong) {
   // hội thoại dài toàn cận
   let run = []; const xet = () => { const d = run.reduce((a, c) => a + c.dur, 0); if (d > 30 && run.every(c => c.co === 'can' || c.co === 'dac-ta')) add('toan-can', run[0], `${Math.round(d)} s hội thoại chỉ có cận`); run = []; };
   for (const c of cuts) { if (c.thoai) run.push(c); else xet(); } xet();
+  // K13 — đoạn DẪN TRUYỆN dài (lời dẫn "dan" suốt > 60 s): người mới dễ lạc nếu hình cùng một kiểu/ tối (review T53: khoảng không đen 0:20–2:10, 7:30–10:30)
+  { let a = -1; const xetDan = (i0, i1) => { const ss = shots.slice(i0, i1); const d = ss.reduce((x, s) => x + s.DAI, 0); if (d <= 60) return;
+      const kieu = {}; for (const s of ss) { const k = s.S.boicanh + '/' + s.S.gio; kieu[k] = (kieu[k] || 0) + s.DAI; } const [kMax, dMax] = Object.entries(kieu).sort((x, y) => y[1] - x[1])[0];
+      const toi = ss.filter(laToi).reduce((x, s) => x + s.DAI, 0), soKieu = Object.keys(kieu).length; const nghe = ss.filter(s => /vuong-lam|^vl$/.test(Object.keys(s.S.nv || {}).join(' ') + ' ' + Object.values(s.S.nv || {}).map(x => x.ma).join(' '))).length;
+      if (dMax / d > 0.6 || toi / d > 0.3 || soKieu < 3) add('dan-dai', cuts.find(c => c.iS === i0), `đoạn dẫn ${Math.round(d)} s (${ss[0].ma}–${ss[ss.length - 1].ma}): ${soKieu} kiểu hình, ${Math.round(100 * dMax / d)}% là ${kMax}, ${Math.round(100 * toi / d)}% tối, ${nghe} shot có VL nghe/ nghĩ → K13: ≤ 20 s cùng kiểu, xen tranh cuộn/ bản đồ/ cảnh sáng/ chữ số liệu + cận VL nghe`); };
+    shots.forEach((s, i) => { const dan = laDan(s); if (dan && a < 0) a = i; if (!dan && a >= 0) { xetDan(a, i); a = -1; } }); if (a >= 0) xetDan(a, shots.length); }
   // mở đầu + kết
   const dau = cuts.filter(c => c.t < 15); const moc = dau.some(c => c.dur < 2.2 || /cang|danh/.test(c.loai)) || shots.slice(0, 3).some(s => s.LINES.some(l => /\?/.test(l.text || '')));
   if (!moc) add('moc', dau[0], '15 s đầu không có móc câu (cú nhanh/ căng/ câu hỏi)');
@@ -276,7 +285,8 @@ export function keHoachTap(shots, cuts, tong) {
     if (doiGio) { chuyen[s.ma] = { kieu: 'mo-cheo', dai: 0.8, ly_do: 'thời gian trôi' }; return; }
     const bay = x => Object.values(x.S.nv || {}).some(d => (d.hd || []).some(a => /dung-kiem|bay|ngu-kiem/.test(a.hd || '')));
     if (doiNoi && (bay(p) || bay(s))) { chuyen[s.ma] = { kieu: 'lia', dai: 0.35, ly_do: 'di chuyển nhanh → lia' }; return; }
-    if (doiNoi) chuyen[s.ma] = { kieu: 'mo-cheo', dai: 0.5, ly_do: 'đổi nơi' };
+    if (doiNoi) { chuyen[s.ma] = { kieu: 'mo-cheo', dai: 0.5, ly_do: 'đổi nơi' }; return; }
+    if (laDan(p) && laDan(s) && s.DAI >= 3 && p.DAI >= 3) chuyen[s.ma] = { kieu: 'mo-cheo', dai: 0.7, ly_do: 'minh hoạ lời dẫn (K13)' }; // đoạn dẫn truyện: hoà hình như tranh kể chuyện, không cắt cứng
   });
   // móc câu: đoạn 4–6 s căng nhất ở 25–85% tập (đòn đánh/ câu hỏi/ câu thét), chiếu trước tiêu đề
   let tot = null, toiNhat = null; for (const s of shots) { if (s.t0 < tong * 0.25 || s.t0 > tong * 0.85) continue;

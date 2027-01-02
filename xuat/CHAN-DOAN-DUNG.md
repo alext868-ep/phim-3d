@@ -103,4 +103,12 @@ Tệp T52 review chấm được render lúc 13:07Z, **trước** khi dựng v2 
 - Mac phát hiện T54 s40 hết máy: cú toàn cảnh tự chèn đã thay cú đầu của người viết, rồi bị lớp soát bỏ. Mac vá tạm bằng cách dùng máy gốc của cả shot. Sửa gốc: cú thay mang `_thay`, bị bỏ thì trả lại đúng cú đó; các cú chèn khác vẫn giữ.
 - Lỗi nhịp theo tệp shot: T54 5, T55 5. Chưa có review mới chấm mặt 10.
 
+## Lượt 10 (03/01/2027) — review T53 (KINH-NGHIEM-TAP-53)
+- **Mặt 10 = 3** (4,5 s/shot trên video). TB 15 mặt 2,87; tụt vì **đoạn minh hoạ lời dẫn**, không phải vì engine. K6 tiêu đề đạt.
+- **K13 (phim-3d + phim-dung-phim):**
+  - Bảng kiểm mới `dan-dai` bắt đúng hai đoạn review chê ở T53: s03–s16 dài 223 s, 65% mộng cảnh đêm, 76% tối; s51–s67 dài 296 s, 59% tối.
+  - T54 có một đoạn 76 s (73% cùng một cảnh).
+  - Dựng tự thêm mờ chéo giữa các shot minh hoạ: T53 2 chỗ, T55 3 chỗ; nhiều shot T53 đã có mờ sẵn.
+  - Phần hình (thay khoảng không đen bằng tranh cuộn/ cảnh sáng/ cận VL) là việc viết shot của phim-3d.
+
 Lưu ý khi chấm: phim-review đếm T51 được 87 cắt trong 10'33" bằng máy dò cảnh trên video, còn số mốc máy trong shot là 163. Chênh nhau có thể vì máy dò không bắt được các cú OTS/ cận cùng tông màu. Vì vậy chấm mặt 10 phải xem cả video lẫn số đo của `dungphim.mjs`.
