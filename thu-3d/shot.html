@@ -36,6 +36,7 @@ import { tiaSang } from './engine/chatlieu.js';
 import { raiDat, nenRai } from './engine/moitruong.js';
 import { capNhatCam } from './engine/camnam.js';
 import { moRongDau, danDoanBay, tachNga } from './engine/congthuc.js';
+import { bangThoiGian, mauKhung } from './engine/trandau.js';
 
 const P = new URLSearchParams(location.search);
 const W = +(P.get('w') || 1920), H = +(P.get('h') || 1080), FPS = +(P.get('fps') || 24);
@@ -46,6 +47,7 @@ const tapDir = shotUrl.replace(/\/[^/]+$/, '');
 let G = {}; try { const r = await fetch(tapDir + '/giong.json'); if (r.ok) G = (await r.json())[S.ma] || {}; } catch { }
 const DAI = G.dai || S.dai || 4;
 const LINES = G.thoai || S.thoai || [];
+const TG = bangThoiGian(S, DAI, FPS); // cảnh đánh: speed ramp `toc_do` + khựng (hit-stop) ở va chạm (engine/trandau.js)
 if (S.may && !Array.isArray(S.may) && S.may.tu_dong) S.may = S.may.tu_dong === 'giao-dau' ? phuMayDanh(S.may, S, DAI) : phuMay(S.may, LINES, DAI); // tự chia góc máy cảnh thoại
 
 const k = taoKhung(W, H); k.fps = FPS; k.gio = S.gio || 'chieu'; k.capNhat = []; k.tatDen = S.tat_den;
@@ -295,8 +297,8 @@ window._meshInfo = []; window.setEnv = () => { };
 window.renderFrame = (frame) => {
   const tt = frame / FPS; // thời gian thật (phụ đề, hậu kỳ, âm thanh)
   // quay chậm: S.cham = [[tu, den, tocDo], ...] — trong khoảng đó thời gian cảnh chạy chậm lại
-  const tAt = (tt) => { let t = tt, rate = 1; if (S.cham) { t = 0; let p0 = 0; for (const [a, b, r] of S.cham) { if (tt <= a) break; t += a - p0; const e = Math.min(tt, b); t += (e - a) * r; p0 = b; if (tt < b) { rate = r; p0 = tt; break; } } if (tt > p0) t += tt - p0; } if (S.dong_bang != null) { t = S.dong_bang; rate = 0; } return [t, rate]; };
-  let t = tt, rate = 1; if (S.cham) { t = 0; let p0 = 0; for (const [a, b, r] of S.cham) { if (tt <= a) break; t += a - p0; const e = Math.min(tt, b); t += (e - a) * r; p0 = b; if (tt < b) { rate = r; p0 = tt; break; } } if (tt > p0) t += tt - p0; }
+  const tAt = (tt) => { let t = tt, rate = 1; if (TG) [t, rate] = TG(tt); else if (S.cham) { t = 0; let p0 = 0; for (const [a, b, r] of S.cham) { if (tt <= a) break; t += a - p0; const e = Math.min(tt, b); t += (e - a) * r; p0 = b; if (tt < b) { rate = r; p0 = tt; break; } } if (tt > p0) t += tt - p0; } if (S.dong_bang != null) { t = S.dong_bang; rate = 0; } return [t, rate]; };
+  let t = tt, rate = 1; if (TG) [t, rate] = TG(tt); else if (S.cham) { t = 0; let p0 = 0; for (const [a, b, r] of S.cham) { if (tt <= a) break; t += a - p0; const e = Math.min(tt, b); t += (e - a) * r; p0 = b; if (tt < b) { rate = r; p0 = tt; break; } } if (tt > p0) t += tt - p0; }
   if (S.dong_bang != null) { t = S.dong_bang; rate = 0; }
   const dt = rate / FPS;
   for (const [id, d] of Object.entries(defs)) {
@@ -358,6 +360,7 @@ window.renderFrame = (frame) => {
   for (const [ti, s] of S.hk?.rung || []) if (tt >= ti) o.shake = (o.shake || 0) + s * 28 * Math.exp(-(tt - ti) * 9);
   for (const [ti, s] of S.hk?.loe || []) if (tt >= ti) o.flash = Math.max(o.flash || 0, s * Math.exp(-(tt - ti) * 6));
   if (S.hk?.tint) o.tint = S.hk.tint;
+  if (S.hk?.doi_mau) { const mk = mauKhung(S, tt); if (mk) o.tint = mk; } // đổi màu toàn khung khi đại chiêu (trandau.js)
   if (S.hk?.toc) { const [a, b, x, y] = S.hk.toc; if (tt >= a && tt <= b) o.speed = [x ?? 0.5, y ?? 0.5, 1 - lin(tt, a, b)]; }
   // khung va chạm: S.hk.va = [[giây, mạnh], ...] → 2 khung trắng đen + rung + loé
   for (const [ti, m] of S.hk?.va || []) { const f0 = Math.round(ti * FPS); if (frame === f0) o.impact = 1; else if (frame === f0 + 1) o.impact = 2; if (tt >= ti) { o.shake = (o.shake || 0) + (m ?? 1) * 30 * Math.exp(-(tt - ti) * 8); o.flash = Math.max(o.flash || 0, (m ?? 1) * 0.5 * Math.exp(-(tt - ti - 2 / FPS) * 9) * (tt > ti + 1.5 / FPS ? 1 : 0)); } }

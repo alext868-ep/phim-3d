@@ -2,6 +2,7 @@
 // Lớp phủ: nhìn (quay đầu), nói (nhép miệng theo tệp giọng), chớp mắt, thở, biểu cảm.
 import { THREE, V, V3, clamp, sm, seg, lin, lerp, eOut, deg, hash } from './core.js';
 import { coDongTac, tocTuNhien, tenClip } from './dongtac.js';
+import { tgKhop } from './trandau.js'; // cảnh đánh: clip có `khop` → đỉnh đòn rơi đúng lúc va chạm (chuẩn bị – bật – quán tính)
 
 const F = 0.076; // cổ chân khi đứng (đơn vị Seed-san)
 const W = (x, z, y = 0) => V(x, y, z);
@@ -404,7 +405,7 @@ export function tuThe(nv, d, t, ctx) {
 const IDLE = ['breathing_idle', 'neutral_idle', 'standing_idle'];
 export function chonClip(a, u, nv, p) {
   const ex = a.clip; if (ex) { const o0 = typeof ex === 'string' ? { id: ex } : ex, o = { ...o0, id: tenClip(o0.id) }; if (!coDongTac(o.id)) return null; // "clip": "formal_bow" | {id, tu, toc, w, bo, tay, dich, lap, tu0}
-    return { id: o.id, t: (u - (o.tu0 ?? 0)) * (o.toc ?? 1) + (o.tu ?? 0), w: o.w ?? 1, bo: o.bo || 'than', tay: o.tay ?? true, giu_tay: o.giu_tay, dich: o.dich, lap: o.lap }; }
+    return { id: o.id, t: o.khop != null ? tgKhop(u, o) : (u - (o.tu0 ?? 0)) * (o.toc ?? 1) + (o.tu ?? 0), w: o.w ?? 1, bo: o.bo || 'than', tay: o.tay ?? true, giu_tay: o.giu_tay, dich: o.dich, lap: o.lap }; }
   if (a.tu_dong_tac === false) return null;
   const hH = (nv.restHips?.y || 0.9) * (nv.root?.scale.x || 1);
   if (a.hd === 'di') { const v = p?._toc ?? (Math.hypot((a.den?.[0] ?? 0) - (a.tu?.[0] ?? 0), (a.den?.[1] ?? 0) - (a.tu?.[1] ?? 0)) / Math.max((a.t1 ?? 3) - (a.t0 ?? 0), 1e-3));

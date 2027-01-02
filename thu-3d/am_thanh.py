@@ -180,6 +180,7 @@ AM = [(-24, -12, -9, -5), (-28, -16, -12, -9), (-21, -9, -5, -2), (-26, -14, -10
 
 def nhac(kieu, d):
     n = int(d * SR); out = np.zeros(n)
+    if kieu.startswith('tran-'): return nhac_tran(kieu, d)
     if kieu == 'huyen':
         out += nen([hz(-33), hz(-26)], d, 0.18); mix_into(out, chuong(hz(3), min(d, 3.5), 0.15), 0.2)
     elif kieu == 'em':
@@ -206,4 +207,74 @@ def nhac(kieu, d):
         out += giai_dieu(d, 7, (0.25, 0.5), (4, 11), 0.18, 0.05)
     elif kieu == 'tram':
         t = t_(d); out += nen([hz(-31), hz(-24), hz(-19)], d, 0.12) * (0.8 + 0.2 * np.sin(2 * np.pi * 0.3 * t))
+    return out
+
+
+# ---------- CẢNH ĐÁNH (phim-canh-danh 02/01/2027) — dùng với shot/tran_dau.py ----------
+def whoosh(d=0.35, to=0.8):  # vút theo tốc độ: đòn nhanh → ngắn, sắc, cao; đòn chậm/ nặng → dài, trầm, dày
+    d = max(0.08, d); k = min(1.0, 0.35 / d); x = nhieu(d, 120 + 700 * k, 2500 + 5000 * k); n = len(x); u = np.linspace(0, 1, n)
+    e = (u ** 1.6) * np.exp(-((u - 0.7) / 0.25) ** 2) + 0.05; return to * x * e / e.max()
+
+
+def kiem_rung(d=1.6, to=0.5):  # tiếng kiếm ngân (kim loại rung, hơi lệch tần → rung)
+    t = t_(d); s = sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t * dc) for f, a, dc in ((hz(26), 1, 1.8), (hz(26) * 1.006, .7, 1.9), (hz(33) * 2.41, .35, 3.2), (hz(38) * 3.9, .2, 5)))
+    return to * s * (0.75 + 0.25 * np.sin(2 * np.pi * 7 * t)) * env(len(t), 0.004, 0.2)
+
+
+def tu_luc(d=2.5, to=0.6):  # tụ lực: âm dâng (cao dần + dày dần), kết bằng hụt hơi ngắn
+    t = t_(d); u = t / d; f = hz(-30) * (1 + 3 * u ** 2); s = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.5 * np.sin(2 * np.pi * np.cumsum(f * 1.5) / SR)
+    s = s * (0.2 + 0.8 * u ** 1.5) + 0.6 * nhieu(d, 800, 8000) * u ** 3; return to * s * env(len(t), 0.2, 0.05)
+
+
+def hut(d=0.5, to=0.6):  # hút khí ngược trước đòn quyết định (nhiễu phồng rồi tắt phụt)
+    u = np.linspace(0, 1, int(d * SR)); return to * nhieu(d, 300, 6000) * u ** 3
+
+
+def song_xung(to=1.0):  # sóng xung kích: ầm trầm + gió quét
+    d = 2.2; return to * (trong(48, 22, d, 1) + 0.7 * vut(d, 1, 40, 900) + 0.35 * vut(d, 1, 900, 5000))
+
+
+def da_vo(d=1.4, to=0.5):  # đá vụn rơi lộp độp
+    out = np.zeros(int(d * SR)); r = np.random.default_rng(7)
+    for i in range(int(14 * d)): at = r.uniform(0, d - 0.1) ** 1.3 / max(d, 0.1) ** 0.3; mix_into(out, cong(tach(0.3 + 0.5 * r.random()), 0.4 * cop(0.3 * r.random())), at)
+    return to * out
+
+
+def tho_doc(d=2.0, to=0.35):  # thở dốc (nhịp hơi ngắn)
+    out = np.zeros(int(d * SR)); b = 0.0
+    while b < d - 0.3: x = nhieu(0.28, 300, 2600); mix_into(out, x * env(len(x), 0.05, 0.18), b); b += 0.42
+    return to * out
+
+
+def cong(*xs):  # cộng các tín hiệu dài ngắn khác nhau (căn đầu)
+    out = np.zeros(max(len(x) for x in xs))
+    for x in xs: out[:len(x)] += x
+    return out
+
+
+def va(kieu='nang', m=1.0):  # tiếng va chạm theo loại đòn (hk.va[3]): nhẹ gọn · nặng trầm dày · kiếm chạm ngân · nổ lớn kèm đá vụn
+    if kieu == 'nhe': return m * cong(0.45 * cop(1), 0.5 * tach(1), 0.25 * vut(0.12, 1, 1500, 7000))
+    if kieu == 'kiem': return m * cong(0.55 * chuong(hz(22), 1.1, 1), 0.3 * chuong(hz(27) * 1.03, 0.8, 1), 0.6 * tach(1), 0.25 * cop(1))
+    if kieu == 'no': return m * cong(trong(55, 24, 2.6, 1), 0.7 * vut(2.2, 1, 50, 1400), da_vo(1.6, 0.5))
+    return m * cong(trong(72, 30, 1.3, 1), 0.6 * cop(1), 0.5 * nhieu(0.25, 30, 500) * np.exp(-t_(0.25) * 14), tach(0.6))
+
+
+def nhac_tran(kieu, d):  # nhạc trận theo pha: dao (dạo đầu) · don (dồn dập) · dai (đại chiêu dâng) · du (dư âm)
+    n = int(d * SR); out = np.zeros(n); t = t_(d)
+    if kieu == 'tran-dao':  # trầm căng + trống nhịp tim thưa
+        out += 0.12 * (np.sin(2 * np.pi * hz(-38) * t) + 0.4 * np.sin(2 * np.pi * hz(-31) * t)) * env(n, 0.8, 0.4); out += nen([hz(-14), hz(-13)], d, 0.025)
+        b = 0.4
+        while b < d - 0.2: mix_into(out, trong(70, 38, 0.6, 0.35), b); mix_into(out, trong(70, 38, 0.5, 0.22), b + 0.24); b += 1.5
+    elif kieu == 'tran-don':  # trống dồn 150 nhịp/ phút + dây gảy ngũ cung gấp
+        st = 0.2; b = 0.0; i = 0
+        while b < d - 0.05:
+            mix_into(out, trong(120 if i % 4 else 90, 55, 0.35, 0.5 if i % 4 == 0 else 0.28), b)
+            if i % 2: mix_into(out, go(1100, 0.07), b)
+            b += st; i += 1
+        out += giai_dieu(d, 5, (0.2, 0.4), (2, 11), 0.13, 0.02, dan_tranh) + 0.05 * np.sin(2 * np.pi * hz(-29) * t)
+    elif kieu == 'tran-dai':  # dâng: trống dày dần, hợp âm lên cao
+        out += hop_am(d, [(-26, -14, -7), (-24, -12, -5), (-21, -9, -2)], 0.1, max(0.8, d / 3)); b = 0.0; st = 0.5
+        while b < d - 0.1: mix_into(out, trong(100, 45, 0.5, 0.25 + 0.45 * b / d), b); b += st; st = max(0.1, st * 0.86)
+    elif kieu == 'tran-du':  # dư âm: nền thấp, một tiếng chuông xa
+        out += nen([hz(-31), hz(-24), hz(-19)], d, 0.09); mix_into(out, chuong(hz(3), min(d, 3.0), 0.12), 0.3)
     return out

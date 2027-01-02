@@ -3,6 +3,7 @@ import { ganCam } from './camnam.js';
 import { THREE, V, V3, clamp, lerp, sm, lin, eIn, eOut, hash, toon, addOutline, mesh, box, woodTex, deg, canvasTex } from './core.js';
 import { laThu } from './chatlieu.js';
 import { khoi } from './boicanh.js';
+import { nhipTim } from './trandau.js';
 
 export const MAU = { luc: [0.4, 1.0, 0.6], lam: [0.3, 0.65, 1.0], lam2: [0.6, 0.9, 1.0], vang: [1.0, 0.78, 0.3], vang2: [1.0, 0.95, 0.7], trang: [1, 1, 1], tim: [0.45, 0.2, 0.7], tim2: [0.75, 0.55, 1.0], xam: [0.8, 0.82, 0.86], xam2: [1, 1, 1], do: [1.0, 0.25, 0.12], do2: [1.0, 0.6, 0.45] };
 
@@ -267,7 +268,7 @@ export function vetChem(k, o) { const C = V3(o.tam), n = V3(o.truc || [0, 0, 1])
     for (let j = 0; j < 40; j++) { const g = head - j * 0.04 * (g1 - g0); if ((g - g0) * (g1 - g0) < 0) break; const p = C.clone().addScaledVector(a1, Math.cos(g) * (o.r || 0.8)).addScaledVector(a2, Math.sin(g) * (o.r || 0.8)); k.FX.emit(p, (o.co || 0.12) * (1 - j / 40), j < 3 ? MAU.trang : col, fade * (1 - j / 40)); } }); }
 // hào quang linh áp quanh nhân vật (hạt bốc lên + quầng sáng), o.nv, o.tu, o.den, o.mau, o.manh
 export function haoQuang(k, ctx, o) { const c1 = MAU[o.mau || 'lam'], c2 = MAU[(o.mau || 'lam') + '2'] || MAU.trang;
-  k.capNhat.push(t => { if (t < (o.tu ?? 0) || t > (o.den ?? 1e9)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const m = (o.manh || 1) * Math.min(1, (t - (o.tu ?? 0)) / 0.4);
+  k.capNhat.push(t => { if (t < (o.tu ?? 0) || t > (o.den ?? 1e9)) return; const nv = ctx.nv[o.nv]; if (!nv) return; const m = (o.manh || 1) * Math.min(1, (t - (o.tu ?? 0)) / 0.4) * (o.xung ? 0.55 + 0.9 * nhipTim(t, o.xung) : 1); // xung: linh lực bùng theo nhịp tim (trandau.js)
     const hip = nv.diem('hong'); const y0 = nv.root.position.y;
     for (let i = 0; i < 90; i++) { const ph = ((t * 0.9 + hash(i, 1)) % 1), a = hash(i, 2) * 6.283, r = 0.3 + 0.2 * hash(i, 3) + 0.15 * ph; k.FX.emit(V(hip.x + Math.cos(a) * r, y0 + ph * 2.0, hip.z + Math.sin(a) * r), 0.05 + 0.08 * m * (1 - ph), i % 3 ? c1 : c2, m * 0.6 * Math.sin(Math.PI * ph)); }
     k.FX.emit(hip.clone().add(V(0, 0.35, 0)), 1.6 * m, c1, 0.12 * m); }); }
