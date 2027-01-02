@@ -137,6 +137,10 @@ export class HauKy {
       const fs = H * 0.13; cx.font = `bold ${fs}px "Microsoft YaHei", "Times New Roman", serif`; cx.textAlign = 'center';
       cx.shadowColor = 'rgba(120,200,255,0.9)'; cx.shadowBlur = fs * 0.35; cx.fillStyle = '#f4f8ff'; cx.fillText(c.text, W / 2, H * 0.47);
       if (c.phu) { cx.shadowBlur = 8; cx.font = `bold ${H * 0.045}px Arial, sans-serif`; cx.fillStyle = '#ffe9c0'; cx.fillText(c.phu, W / 2, H * 0.58); }
+    } else if (/^Tập sau/.test(c.text || '')) { // B13: "Tập sau: …" luôn ở dải trên cùng — không đè mặt, không chồng phụ đề dưới
+      const fs = H * 0.045; cx.font = `bold ${fs}px Arial, sans-serif`; cx.textAlign = 'center'; const w = cx.measureText(c.text).width + fs * 1.4, y = H * 0.1;
+      cx.fillStyle = 'rgba(0,0,0,0.5)'; cx.beginPath(); if (cx.roundRect) cx.roundRect(W / 2 - w / 2, y - fs * 1.05, w, fs * 1.5, fs * 0.35); else cx.rect(W / 2 - w / 2, y - fs * 1.05, w, fs * 1.5); cx.fill();
+      cx.lineWidth = fs * 0.12; cx.strokeStyle = 'rgba(0,0,0,0.85)'; cx.strokeText(c.text, W / 2, y); cx.fillStyle = '#ffe9c0'; cx.fillText(c.text, W / 2, y);
     } else if (c.kieu === 'goc') {
       const fs = H * 0.036; cx.font = `bold ${fs}px Arial, sans-serif`; cx.textAlign = 'left';
       const w = cx.measureText(c.text).width; cx.fillStyle = 'rgba(0,0,0,0.45)'; cx.fillRect(W * 0.05 - fs * 0.5, H * 0.1, w + fs, fs * 1.6);
