@@ -1,0 +1,290 @@
+{
+ "dai": 3.0,
+ "boicanh": "thuong-tung",
+ "gio": "may-xam",
+ "bc": {
+  "cau": true
+ },
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "lvc": {
+   "ma": "luu-van-cu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -8,
+      0
+     ],
+     "huong": 70,
+     "tay": "sau",
+     "cao": 10
+    }
+   ]
+  },
+  "lpn": {
+   "ma": "lao-phu-nhan-ket-dan",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -8,
+      2.0
+     ],
+     "huong": 70,
+     "tay": "sau",
+     "cao": 10
+    }
+   ]
+  },
+  "t0": {
+   "ma": "cam-bao-lao",
+   "mau": null,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -10.5,
+      -2.0
+     ],
+     "huong": 70,
+     "tay": "sau",
+     "cao": 9.6
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.7
+   }
+  },
+  "t1": {
+   "ma": "cam-bao-lao",
+   "mau": [
+    0.8,
+    0.8,
+    0.85
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -11.4,
+      -2.0
+     ],
+     "huong": 70,
+     "tay": "sau",
+     "cao": 9.6
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.7
+   }
+  },
+  "t2": {
+   "ma": "cam-bao-lao",
+   "mau": [
+    0.55,
+    0.5,
+    0.45
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -12.3,
+      -2.0
+     ],
+     "huong": 70,
+     "tay": "sau",
+     "cao": 9.6
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.7
+   }
+  },
+  "t3": {
+   "ma": "cam-bao-lao",
+   "mau": [
+    0.6,
+    0.65,
+    0.75
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -13.2,
+      -2.0
+     ],
+     "huong": 70,
+     "tay": "sau",
+     "cao": 9.6
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.7
+   }
+  },
+  "t4": {
+   "ma": "cam-bao-lao",
+   "mau": [
+    0.7,
+    0.6,
+    0.5
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -14.1,
+      -2.0
+     ],
+     "huong": 70,
+     "tay": "sau",
+     "cao": 9.6
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.7
+   }
+  },
+  "t5": {
+   "ma": "cam-bao-lao",
+   "mau": [
+    0.5,
+    0.55,
+    0.5
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -10.5,
+      2.4000000000000004
+     ],
+     "huong": 70,
+     "tay": "sau",
+     "cao": 9.6
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.7
+   }
+  },
+  "t6": {
+   "ma": "cam-bao-lao",
+   "mau": null,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -11.4,
+      2.4000000000000004
+     ],
+     "huong": 70,
+     "tay": "sau",
+     "cao": 9.6
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.7
+   }
+  },
+  "t7": {
+   "ma": "cam-bao-lao",
+   "mau": [
+    0.8,
+    0.8,
+    0.85
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -12.3,
+      2.4000000000000004
+     ],
+     "huong": 70,
+     "tay": "sau",
+     "cao": 9.6
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.7
+   }
+  },
+  "t8": {
+   "ma": "cam-bao-lao",
+   "mau": [
+    0.55,
+    0.5,
+    0.45
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -13.2,
+      2.4000000000000004
+     ],
+     "huong": 70,
+     "tay": "sau",
+     "cao": 9.6
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.7
+   }
+  },
+  "t9": {
+   "ma": "cam-bao-lao",
+   "mau": [
+    0.6,
+    0.65,
+    0.75
+   ],
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -14.1,
+      2.4000000000000004
+     ],
+     "huong": 70,
+     "tay": "sau",
+     "cao": 9.6
+    }
+   ],
+   "bieucam_co": {
+    "sad": 0.7
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -2,
+    11.5,
+    7
+   ],
+   "nhin": [
+    -10,
+    10.8,
+    0.5
+   ],
+   "fov": 48
+  }
+ ],
+ "ma": "s25"
+}

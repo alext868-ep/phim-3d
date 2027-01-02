@@ -1,0 +1,62 @@
+{
+ "dai": 2.4,
+ "boicanh": "mong-canh",
+ "gio": "sang",
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    5,
+    -6
+   ],
+   "r": 3,
+   "tu": -5
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": {
+      "head": [
+       0.35,
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "ma": "s06"
+}

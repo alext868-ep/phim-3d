@@ -1,0 +1,62 @@
+{
+ "dai": 7.0,
+ "boicanh": "mong-canh",
+ "gio": "sang",
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    5,
+    -6
+   ],
+   "r": 2.4,
+   "tu": -5,
+   "noi": [
+    [
+     1.2,
+     7
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.8,
+    0.9,
+    3.0
+   ],
+   "nhin": [
+    0,
+    1.5,
+    -3
+   ],
+   "fov": 52
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Tư chất ngươi vốn kém. Mấy chục năm nay ta tốn nguyên anh tinh hoa cải tạo cho ngươi — chuyện nghịch thiên thế này, nếu nhục thân ta còn thì miễn cưỡng làm được; giờ thì chỉ khiến tư chất ngươi khá hơn một chút — không viên mãn được.",
+   "at": 0.4
+  }
+ ],
+ "ma": "s05"
+}

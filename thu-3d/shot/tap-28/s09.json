@@ -1,0 +1,74 @@
+{
+ "dai": 2.2,
+ "boicanh": "mong-canh",
+ "gio": "sang",
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    5,
+    -6
+   ],
+   "r": 3,
+   "tu": -5
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "p": {
+      "head": [
+       -0.25,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "bieucam_co": {
+    "surprised": 0.5,
+    "happy": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "vl",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 0.7,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "vl",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "vl",
+   "text": "Hoàng Tuyền… Thăng Khiếu Quyết?",
+   "at": 0.2,
+   "nv": "vl"
+  }
+ ],
+ "ma": "s09"
+}

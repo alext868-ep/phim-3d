@@ -1,0 +1,72 @@
+{
+ "dai": 7.0,
+ "boicanh": "thuong-tung",
+ "gio": "may-xam",
+ "bc": {
+  "cau": true
+ },
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "pnt": {
+   "ma": "phac-nam-tu",
+   "co": 1.35,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      26,
+      0
+     ],
+     "huong": -90,
+     "tay": "sau",
+     "cao": 24
+    }
+   ],
+   "bieucam_co": {
+    "happy": 0.3,
+    "angry": 0.4
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "pnt",
+    "bo": "dau",
+    "goc": -20,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "pnt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "pnt",
+   "text": "Biết rồi còn hỏi! Hộ sơn đại trận của Hằng Nhạc các ngươi — nếu là năm trăm năm trước, lão phu còn kiêng dè mấy phần; giờ nhìn lại — chẳng qua thế này! Đợi lão phu phá xong rồi hãy nói chuyện với đám tiểu bối các ngươi!",
+   "at": 0.3,
+   "nv": "pnt"
+  }
+ ],
+ "ma": "s29"
+}

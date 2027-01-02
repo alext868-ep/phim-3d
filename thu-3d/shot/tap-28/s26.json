@@ -1,0 +1,66 @@
+{
+ "dai": 5.0,
+ "boicanh": "thuong-tung",
+ "gio": "may-xam",
+ "bc": {
+  "cau": true
+ },
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "lvc": {
+   "ma": "luu-van-cu",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      -8,
+      0
+     ],
+     "huong": 70,
+     "tay": "sau",
+     "cao": 10
+    }
+   ],
+   "tay": "om-quyen",
+   "bieucam_co": {
+    "angry": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    -9.2,
+    11.2,
+    -1.2
+   ],
+   "nhin": [
+    -8,
+    11.7,
+    0
+   ],
+   "fov": 34
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "lvc",
+   "text": "Phác Nam Tử tiền bối — tới Hằng Nhạc có việc gì, xin tiền bối nói rõ.",
+   "to": 1.15,
+   "at": 0.3,
+   "nv": "lvc"
+  }
+ ],
+ "ma": "s26"
+}

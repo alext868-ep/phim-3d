@@ -1,0 +1,70 @@
+{
+ "dai": 3.6,
+ "boicanh": "mong-canh",
+ "gio": "sang",
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    5,
+    -6
+   ],
+   "r": 3,
+   "tu": -5,
+   "noi": [
+    [
+     0.2,
+     3.6
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.8,
+    0.9,
+    3.0
+   ],
+   "nhin": [
+    0,
+    1.5,
+    -3
+   ],
+   "fov": 52
+  }
+ ],
+ "chu": [
+  {
+   "text": "Hoàng Tuyền Thăng Khiếu Quyết",
+   "kieu": "goc",
+   "tu": 1.2,
+   "den": 3.4
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Mau mau Trúc Cơ đi — ta truyền cho ngươi Hoàng Tuyền Thăng Khiếu Quyết.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s08"
+}

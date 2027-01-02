@@ -1,0 +1,91 @@
+{
+ "dai": 5.6,
+ "boicanh": "thuong-tung",
+ "gio": "may-xam",
+ "bc": {
+  "cau": true,
+  "ngoc_sang": -5
+ },
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "cot-sang",
+   "a": [
+    9.23,
+    6.6,
+    -3.85
+   ],
+   "b": [
+    2.3075,
+    29,
+    -0.9625
+   ],
+   "r0": 0.35,
+   "r1": 0.7
+  }
+ ],
+ "nv": {
+  "lpn": {
+   "ma": "lao-phu-nhan-ket-dan",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      9.23,
+      -3.85
+     ],
+     "cao": 6.5,
+     "huong": -60
+    }
+   ],
+   "bieucam_co": {
+    "angry": 1.0
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "lpn",
+    "bo": "dau",
+    "goc": -25,
+    "xa": 0.8,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "lpn",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 28
+  }
+ ],
+ "hk": {
+  "loc": "brightness(0.75)"
+ },
+ "thoai": [
+  {
+   "vai": "lpn",
+   "text": "Hoàng Long — mau gọi toàn bộ nội môn đệ tử tới đây! Đại kiếp năm trăm năm của Hằng Nhạc — chính là hôm nay!",
+   "to": 1.25,
+   "at": 0.3,
+   "nv": "lpn"
+  }
+ ],
+ "ma": "s42"
+}

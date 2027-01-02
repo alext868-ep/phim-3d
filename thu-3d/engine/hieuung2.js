@@ -460,7 +460,7 @@ export function mangXa(k, ctx, o) { // mãng xà đen: thân ống liền có v�
 // ===== chương 62 =====
 // núi nhỏ đen hoá núi ngút trời (Phác Nam Tử): o.duong [[t, x, y, z, co]...] (nội suy), o.xoay [[t0, t1, vòng/giây]], o.phinh [t0, t1, hệ số] (nguyên anh chi khí thổi phình); o.lua t: lửa đỏ sẫm bọc núi (hồ lô đỏ tía); hắc khí lượn quanh: o {duong, xoay, phinh, lua, tu, den}
 export function nuiDen(k, o) {
-  const g = new THREE.Group(); k.scene.add(g); const da = new THREE.MeshToonMaterial({ color: 0x1c1a22 }), da2 = new THREE.MeshToonMaterial({ color: 0x2c2834 });
+  const g = new THREE.Group(); k.scene.add(g); const da = new THREE.MeshToonMaterial({ color: 0x1c1a22, fog: false }), da2 = new THREE.MeshToonMaterial({ color: 0x2c2834, fog: false }); // không ăn sương xa: núi đen phải đen
   const geo = new THREE.ConeGeometry(0.6, 1.3, 9, 4); const pa = geo.attributes.position; for (let i = 0; i < pa.count; i++) { const y = pa.getY(i); if (y < 0.64) { const f = 1 + (hash(i, 3) - 0.5) * 0.35; pa.setX(i, pa.getX(i) * f); pa.setZ(i, pa.getZ(i) * f); pa.setY(i, y + (hash(i, 4) - 0.5) * 0.08); } } geo.computeVertexNormals();
   const chinh = new THREE.Mesh(geo, da); chinh.castShadow = true; g.add(chinh);
   for (let i = 0; i < 5; i++) { const a = i * 1.26 + 0.4; const m = new THREE.Mesh(new THREE.ConeGeometry(0.28, 0.6 + hash(i, 1) * 0.3, 7, 2), da2); m.position.set(Math.cos(a) * 0.42, -0.3, Math.sin(a) * 0.42); m.rotation.z = (hash(i, 2) - 0.5) * 0.5; g.add(m); }
@@ -471,7 +471,7 @@ export function nuiDen(k, o) {
     let co = A[4] + (B[4] - A[4]) * u; if (o.phinh) co *= 1 + (o.phinh[2] - 1) * sm(clamp((t - o.phinh[0]) / (o.phinh[1] - o.phinh[0]), 0, 1));
     g.position.set(A[1] + (B[1] - A[1]) * u, A[2] + (B[2] - A[2]) * u, A[3] + (B[3] - A[3]) * u); g.scale.setScalar(co);
     let w = 0.05; for (const [x0, x1, v] of (o.xoay || [])) if (t >= x0 && t <= x1) w = v; if (tp != null) goc += w * 6.283 * (t - tp); tp = t; g.rotation.y = goc;
-    for (let i = 0; i < 50; i++) { const a = hash(i, 11) * 6.283 + t * (0.6 + w), r = co * (0.55 + hash(i, 12) * 0.35), y = co * ((hash(i, 13) - 0.5) * 1.4); k.DUST.emit(g.position.clone().add(V(Math.cos(a) * r, y, Math.sin(a) * r)), co * 0.18, [0.08, 0.06, 0.1], 0.5); }
+    for (let i = 0; i < 50; i++) { const a = hash(i, 11) * 6.283 + t * (0.6 + w), r = co * (0.55 + hash(i, 12) * 0.35), y = co * ((hash(i, 13) - 0.5) * 1.4); k.DUST.emit(g.position.clone().add(V(Math.cos(a) * r, y, Math.sin(a) * r)), co * 0.12, [0.08, 0.06, 0.1], 0.3); }
     if (o.lua != null && t >= o.lua) { const dl = Math.min(1, (t - o.lua) / 1.5); for (let i = 0; i < 90; i++) { const a = hash(i, 71) * 6.283 + t * 0.4, hh = hash(i, 72), ph = (t * 0.7 + hash(i, 73)) % 1; if (hh > dl) continue; const r = co * 0.62 * (1 - (hh - 0.5) * 0.6) * (1 - hh * 0.5); k.FX.emit(g.position.clone().add(V(Math.cos(a) * r, co * (hh * 1.3 - 0.75) + ph * co * 0.3, Math.sin(a) * r)), co * (0.12 + 0.1 * (1 - ph)), ph < 0.5 ? [1, 0.35, 0.08] : [0.9, 0.15, 0.05], 0.85 * (1 - ph)); if (i % 3 === 0) k.DUST.emit(g.position.clone().add(V(Math.cos(a) * r, co * (0.6 + ph), Math.sin(a) * r)), co * 0.2, [0.1, 0.08, 0.08], 0.4 * (1 - ph)); } }
     if (w > 0.5) for (let i = 0; i < 16; i++) { const a = hash(i, 21) * 6.283 + t * 3, r = co * (0.7 + ((t * 2 + hash(i, 22)) % 1) * 0.8); k.DUST.emit(g.position.clone().add(V(Math.cos(a) * r, co * (hash(i, 23) - 0.6), Math.sin(a) * r)), co * 0.05, [0.25, 0.22, 0.2], 0.8); } });
   return g;

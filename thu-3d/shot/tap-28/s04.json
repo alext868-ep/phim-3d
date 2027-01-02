@@ -1,0 +1,48 @@
+{
+ "dai": 5.0,
+ "boicanh": "mong-canh",
+ "gio": "sang",
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    5,
+    -6
+   ],
+   "r": 3,
+   "tu": -5,
+   "noi": [
+    [
+     0.2,
+     5
+    ]
+   ]
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.6,
+    2.0,
+    0.5
+   ],
+   "nhin": [
+    0,
+    4.6,
+    -6
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Giờ ngươi đã có thể xung kích Trúc Cơ. Nhưng ta khuyên — tốt nhất tới tầng mười lăm rồi hãy Trúc Cơ.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s04"
+}

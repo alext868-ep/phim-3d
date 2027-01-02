@@ -1,0 +1,101 @@
+{
+ "dai": 6.0,
+ "boicanh": "thuong-tung",
+ "gio": "may-xam",
+ "bc": {
+  "cau": true
+ },
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "hu": [
+  {
+   "loai": "nui-den",
+   "duong": [
+    [
+     0,
+     4,
+     56,
+     0,
+     26
+    ],
+    [
+     6,
+     10,
+     72,
+     0,
+     26
+    ]
+   ]
+  }
+ ],
+ "nv": {
+  "pnt": {
+   "ma": "phac-nam-tu",
+   "co": 1.35,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      26,
+      0
+     ],
+     "huong": -90,
+     "tay": "sau",
+     "cao": 24
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.3,
+    "relaxed": 0.3
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": {
+    "nv": "pnt",
+    "bo": "dau",
+    "goc": 20,
+    "xa": 1.0,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "pnt",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.04,
+     0
+    ]
+   },
+   "fov": 30
+  }
+ ],
+ "chu": [
+  {
+   "text": "Vô Hình Hoá Hư Đại Trận — hộ sơn đại trận Hằng Nhạc",
+   "kieu": "goc",
+   "tu": 0.6,
+   "den": 5.6
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "pnt",
+   "text": "Không hổ là đại phái năm trăm năm trước — Vô Hình Hoá Hư Đại Trận quả có môn đạo, phân tán được mọi đòn tấn công. Nhưng để xem — trận không có Nguyên Anh trấn giữ — chịu được mấy đòn của lão phu!",
+   "at": 0.3,
+   "nv": "pnt"
+  }
+ ],
+ "ma": "s36"
+}

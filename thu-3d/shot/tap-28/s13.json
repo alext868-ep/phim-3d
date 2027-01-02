@@ -1,0 +1,59 @@
+{
+ "dai": 3.0,
+ "boicanh": "mong-canh",
+ "gio": "sang",
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    5,
+    -6
+   ],
+   "r": 3,
+   "tu": -5
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "toa-thien",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0,
+    2.2,
+    6
+   ],
+   "nhin": [
+    0,
+    2.5,
+    -3
+   ],
+   "fov": 58
+  }
+ ],
+ "hk": {
+  "fade_ra": 0.4
+ },
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Hai ngày trong mộng trôi qua — Tư Đồ Nam giảng giải không ngớt.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s13"
+}

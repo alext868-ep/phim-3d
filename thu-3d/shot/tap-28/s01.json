@@ -1,0 +1,68 @@
+{
+ "dai": 3.4,
+ "boicanh": "mong-canh",
+ "gio": "sang",
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    5,
+    -6
+   ],
+   "r": 3,
+   "tu": 0
+  }
+ ],
+ "nv": {
+  "vl": {
+   "ma": "vuong-lam-20t-ao-do",
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      0,
+      0
+     ],
+     "huong": 0,
+     "tay": "buong"
+    }
+   ]
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    1.8,
+    0.9,
+    3.0
+   ],
+   "nhin": [
+    0,
+    1.5,
+    -3
+   ],
+   "fov": 52
+  }
+ ],
+ "hk": {
+  "loc": "sepia(0.35)"
+ },
+ "chu": [
+  {
+   "text": "Tập trước",
+   "kieu": "goc",
+   "tu": 0.2,
+   "den": 3.2
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "dan",
+   "text": "Vương Lâm lật ngược chén trà của sư phụ, tra ra hết âm mưu — rồi một chưởng giết Tôn Đại Trụ. Tư Đồ Nam dặn: muốn Trúc Cơ, phải chuẩn bị thật nhiều sương.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s01"
+}

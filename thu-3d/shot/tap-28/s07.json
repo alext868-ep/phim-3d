@@ -1,0 +1,48 @@
+{
+ "dai": 5.6,
+ "boicanh": "mong-canh",
+ "gio": "sang",
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    5,
+    -6
+   ],
+   "r": 3,
+   "tu": -5,
+   "noi": [
+    [
+     0.2,
+     5.6
+    ]
+   ]
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.6,
+    2.0,
+    0.5
+   ],
+   "nhin": [
+    0,
+    4.6,
+    -6
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Còn nữa — thủ đoạn công kích của ngươi quá đơn điệu. Ngoài dẫn lực thuật, chẳng có gì. Công pháp của ta thì phải Trúc Cơ mới tu được.",
+   "at": 0.2
+  }
+ ],
+ "ma": "s07"
+}

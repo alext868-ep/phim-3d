@@ -1,0 +1,49 @@
+{
+ "dai": 6.0,
+ "boicanh": "mong-canh",
+ "gio": "sang",
+ "hu": [
+  {
+   "loai": "quang-do",
+   "vi": [
+    0,
+    5,
+    -6
+   ],
+   "r": 4.2,
+   "tu": -5,
+   "noi": [
+    [
+     0.1,
+     6
+    ]
+   ]
+  }
+ ],
+ "nv": {},
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    0.6,
+    2.0,
+    0.5
+   ],
+   "nhin": [
+    0,
+    4.6,
+    -6
+   ],
+   "fov": 44
+  }
+ ],
+ "thoai": [
+  {
+   "vai": "tdn",
+   "text": "Hắc hắc — ngay ở tu chân quốc cấp sáu, nó cũng thuộc hàng tuyệt đỉnh! Tiếc là lúc tu phải tìm đất cực âm — không thì tiến rất chậm.",
+   "to": 1.15,
+   "at": 0.2
+  }
+ ],
+ "ma": "s10"
+}

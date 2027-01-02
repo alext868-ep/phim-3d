@@ -1,0 +1,66 @@
+{
+ "dai": 3.6,
+ "boicanh": "thuong-tung",
+ "gio": "may-xam",
+ "bc": {
+  "cau": true
+ },
+ "dienanh": {
+  "tm": "agx",
+  "tp": 1.17,
+  "bh": 1.35,
+  "fill": 1.25,
+  "mat_max": 0.72,
+  "den": 0.018,
+  "bloom": {
+   "manh": 0.25
+  }
+ },
+ "nv": {
+  "pnt": {
+   "ma": "phac-nam-tu",
+   "co": 1.35,
+   "hd": [
+    {
+     "hd": "dung",
+     "vi": [
+      26,
+      0
+     ],
+     "huong": -90,
+     "tay": "sau",
+     "cao": 24
+    }
+   ],
+   "bieucam_co": {
+    "angry": 0.35,
+    "relaxed": 0.2
+   }
+  }
+ },
+ "may": [
+  {
+   "t": 0,
+   "vi": [
+    22.4,
+    25.2,
+    1.2
+   ],
+   "nhin": [
+    26,
+    26.0,
+    0
+   ],
+   "fov": 36
+  }
+ ],
+ "chu": [
+  {
+   "text": "Phác Nam Tử — thuỷ tổ Nguyên Anh Huyền Đạo Tông",
+   "kieu": "goc",
+   "tu": 0.4,
+   "den": 3.4
+  }
+ ],
+ "ma": "s28"
+}
