@@ -27,7 +27,12 @@ const MAC = { // mặc định theo kiểu
   'theo-lung': { ong: 35, co: 'trung', goc: 165, xa: 2.6, cao: 0.15, dof: 0 },
   'quay-vong': { ong: 35, co: 'toan', goc: 0, xa: 4.5, cao: 0.4, dof: 0 },
 };
-const heading = nv => nv.root.rotation.y;
+// XOAY VÒNG (phim-my-thuat 03/01/2027): máy đặt theo hướng người được tính lại MỖI KHUNG → người xoay (dù do lỗi diễn xuất) là cả cảnh quay tít theo (mau-dung T46 s30).
+// Máy chỉ bám hướng người qua "hướng máy": lấy đúng hướng thật ở đầu mỗi mốc máy, sau đó đuổi theo đường ngắn nhất tối đa HMAY rad/s; nhảy thời gian/ đổi mốc → lấy lại hướng thật.
+const HMAY = 0.6; let _T = 0, _moc = null;
+const heading = nv => { const h = nv.root.rotation.y, s = nv._hMay;
+  if (!s || s.moc !== _moc || _T < s.t || _T - s.t > 0.25) { nv._hMay = { h, t: _T, moc: _moc }; return h; }
+  if (_T > s.t) { const d = Math.atan2(Math.sin(h - s.h), Math.cos(h - s.h)), b = HMAY * (_T - s.t); s.h += clamp(d, -b, b); s.t = _T; } return s.h; };
 const truoc = h => V(Math.sin(h), 0, Math.cos(h));
 
 // phía trục 180° của một cặp nhân vật: cố định theo thứ tự tên → cú ngược chiều vẫn cùng phía
@@ -89,7 +94,7 @@ function khungTuDong(cam, c, ctx) {
   if (gan.length !== 1 && !(gan.length > 1 && gan.filter(g => Math.abs(g.q.x) < 0.45).length === 1)) return; // hai người trở lên trong khung: giữ nguyên bố cục người viết
   const g = gan.length === 1 ? gan[0] : gan.find(x => Math.abs(x.q.x) < 0.45); if (g.d > 4.2 || Math.abs(g.q.x) > 0.2) return; // toàn cảnh hoặc đã lệch sẵn: để nguyên
   const vt = Math.tan(deg(cam.fov) / 2), ht = vt * (cam.aspect || 16 / 9); const caoKhung = 2 * vt * g.d; // chiều cao khung tại chủ thể (m)
-  const f = truoc(g.nv.root.rotation.y); const ph = V(1, 0, 0).applyQuaternion(cam.quaternion); const sgn = f.dot(ph);
+  const f = truoc(heading(g.nv)); const ph = V(1, 0, 0).applyQuaternion(cam.quaternion); const sgn = f.dot(ph);
   const xs = Math.abs(sgn) < 0.2 ? 0 : -Math.sign(sgn) * (caoKhung < 1.4 ? 0.3 : 0.22); const muc = caoKhung < 0.9 ? 0.2 : caoKhung < 1.6 ? 0.3 : 0.38; // mắt ở ~1/3 trên
   const dx = xs - g.q.x, dy = muc - g.q.y;
   if (Math.abs(dx) > 0.02) cam.rotateOnWorldAxis(V(0, 1, 0), Math.atan(dx * ht) * 0.9);
@@ -103,7 +108,7 @@ function viTri(v, ctx) {
   if (Array.isArray(v)) return V3(v);
   if (v && v.nv) {
     const nv = ctx.nv[v.nv]; if (!nv) return V(0, 1.5, 5);
-    const c = nv.diem(v.bo || 'dau'); const h = (v.huong_giu ?? nv.root.rotation.y) + deg(v.goc || 0); // huong_giu: người xoay mạnh giữa góc máy → máy giữ hướng (shot.html tự tính)
+    const c = nv.diem(v.bo || 'dau'); const h = (v.huong_giu ?? heading(nv)) + deg(v.goc || 0); // huong_giu: người xoay mạnh giữa góc máy → máy giữ hướng (shot.html tự tính)
     return c.add(V(Math.sin(h) * (v.xa || 1.2), v.cao || 0, Math.cos(h) * (v.xa || 1.2)));
   }
   return V(0, 1.5, 5);
@@ -118,6 +123,7 @@ function catmull(pts, u) { // spline qua các điểm
 export function datMay(cam, list, t, ctx, dai) {
   let i = 0; for (let k = 0; k < list.length; k++) if ((list[k].t ?? 0) <= t) i = k;
   let c = list[i]; const t0 = c.t ?? 0, t1 = list[i + 1]?.t ?? dai;
+  _T = t; _moc = i + ":" + t0; // hướng máy (xem heading); theo chỉ số mốc, bản thử (M = S.may.slice()) không làm mất đà
   if (c.vi?.nv && c.vi.bo === 'nguc' && c.nhin?.bo === 'nguc' && (c.vi.xa ?? 9) < 1 && (c.fov ?? 40) <= 34 && !c.can_vat) c = { ...c, vi: { ...c.vi, xa: 1.2, goc: Math.abs(c.vi.goc || 0) < 12 ? 18 : c.vi.goc, cao: 0.16 }, nhin: { ...c.nhin, lech: [0, 0.13, 0] }, fov: 32 }; // cận ngực không đầu (ngọc bội nói): lùi để có cả mặt lẫn hạt châu; muốn cận vật thật thì ghi can_vat: true
   const x = (t - t0) / Math.max(t1 - t0, 1e-3);
   const u = c.tuyen ? clamp(x) : (EM[c.em] || EM.sm)(x);

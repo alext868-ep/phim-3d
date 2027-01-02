@@ -21,6 +21,11 @@
   - Không có `theo_nv` nên khả năng thấp, nhưng render sau 21:17 nên cần soát bằng `kiem_xoay` (hoặc dựng lại sẽ tự kiểm): T53, T54, T55 (shot render 14:54–15:23Z), `mau-dien-xuat`, `mau-trieu-hoi`, `mau-an-quyet`, `mau-canh-danh`, `tran-t24`.
   - Tập có `theo_nv` nhưng nháp render TRƯỚC 21:17 thì không bị: T02–T05, T09, T46. Khi nào dựng lại thì bản này tự xử lý.
 - **Mac:** xem lại `mac_tu_chay.sh`, đảm bảo `dung_tap` trả mã khác 0 thì không gọi `tai_len`.
+- **ĐÃ SỬA (xoay vòng) — phần phim-my-thuat (03/01/2027):**
+  - ⚠️ **Bản sửa gốc a4069a4 đã bị MẤT**: commit e40a3e9 (diễn xuất lượt 10, 23:41) ghi đè `dienxuat.js` bằng bản cũ, nên origin/main lúc 23:47 vẫn cho người nghe xoay về người ngồi trên vai mình. Giới hạn 240°/s chỉ biến vòng lặp thành quay đều, và KIEM sẽ chặn upload. Đã khôi phục chặn: người nghe không xoay khi một trong hai đang `theo_nv` hoặc cách < 0,6 m. Đo lại `mau-dung` s30 bằng `kiem_xoay`: **ổn** (trước đó hông cộng dồn 9.360°, máy chủ đo trên origin/main trước khi khôi phục vẫn ra 9.358°). **phim-dien-xuat: khi sửa `dienxuat.js` nhớ pull trước, đừng ghi đè dòng `xoay_nghe`.**
+  - Máy quay (`mayquay.js`): góc máy bám hướng người lấy hướng ở đầu mỗi mốc, sau đó đuổi theo tối đa ~34°/s. Người có xoay thì cảnh cũng không quay tít theo ("CẢNH CŨNG VẬY"). Máy `quay-vong`/ `duong` vẫn chạy theo góc ghi trong shot (đã có giới hạn goc→den).
+  - `kiem_xoay.mjs`: thêm luật máy > 90° trong 1 s mà shot không ghi `quay-vong`/ `duong`/ `xoay_may`; thoát mã 1 khi có lỗi.
+  - Đã kiểm: dongtac (chỉ chồng nửa trên/ đầu, không đụng hướng thân), máy `quay-vong` (goc nội suy có giới hạn), máy gắn `vi.nv` (đã có `huong_giu`). **Mac: mau-dung dựng nháp lại bằng bản này.** T46 (40 shot có `theo_nv`, chưa có nháp) phải dựng bằng bản này.
 
 ## DỰNG v2 — LƯỢT 14 (phim-dung-phim 03/01/2027) — J/L-cut qua biên shot · RENDER LẠI: chỉ GHÉP lại T52–T55 (gộp với lượt 13)
 - Mới: J-cut qua biên shot. Khi shot sau mở bằng câu của người khác, hình shot trước đứng thêm khoảng 0,4–0,75 s trong lúc tiếng người mới đã vào. Chỉ đổi lúc ghép, không render lại hình, tiếng vẫn khớp.
