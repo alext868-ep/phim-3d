@@ -351,3 +351,8 @@ Tự chạy cho mọi nhân vật chính khi shot có thoại (không cần sử
 - **Đám đông dạt** (phim-canh-danh lượt 11): `dam-nguoi` nhận `tranh: [[x, z, R]]`; mọi shot đám đông tự chừa chỗ nhân vật chính (vi/ den/ tu của hd, 0,9 m); tran_dau/ tran_kich_ban tự thêm chỗ người bị hất đáp (1,6 m).
 - Trời bảy sắc `troi7` (boicanh2.js, mọi cảnh dùng `may7`): ánh ngũ sắc nhạt trên mây xám (màu kéo 30% về xám + lớp mây xám), độ phủ 0,8 (`o.dac`), tắt `troi_giu` cho cảnh có vòm này (hậu kỳ tăng bão hoà pixel trời từng làm nó thành cầu vồng gắt). Ảnh `xuat/anh-thu/V11-troi-bay-sac-T49.jpg`. Cờ chung: `k.khongGiuTroi = true` → DienAnh bỏ `troi_giu` (trừ khi shot ghi rõ).
 - **Cẩu máy khi cú rộng bị che** (phim-canh-danh lượt 12, shot.html `neVach`): toàn cảnh/ góc cao/ toàn thân/ hai người còn bị khối hoặc người che sau khi xoay góc → nâng máy 1,2–3,6 m nhìn xuống chủ thể; không kéo máy sát chủ thể (kéo sát chỉ còn cho cú trung/ cận).
+
+### Khối mặt: giảm ánh môi trường cho da + pháp tuyến mặt (phim-my-thuat 03/01/2027, bước nhảy mục 2a) — ảnh `xuat/anh-thu/khoi-mat-truoc-sau.jpg` (cũ | GI | GI + pháp tuyến)
+- dienanh.js: da nhân vật (SKIN/ FACE) `col = trực tiếp × 1,45 + gián tiếp × 0,55` (chèn shader MToon) → đèn chính chếch tạo khối (má khuất tối, hàm tách cổ); trước đây ánh môi trường tô phẳng cả mặt. Chỉnh `"dienanh": {"da_gi": [0.55, 1.45]}` ([1, 1] = cũ).
+- nhanvat.js `lamKhoiMat(vrm, k)`: trộn k = 0,5 pháp tuyến hình học (gộp đỉnh trùng, chỉ đỉnh da mặt) vào pháp tuyến VRoid đã làm đều → gò má, sống mũi nhận bóng. Shot/ nv `"khoi_mat": 0..1` (0 tắt).
+- Da vẫn MỜ (toony 0,78, không matcap/ bóng) theo phản hồi chủ dự án 03/01.

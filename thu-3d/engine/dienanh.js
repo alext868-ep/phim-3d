@@ -267,6 +267,10 @@ export class DienAnh {
         else x.shadeColorFactor.multiply(new THREE.Color(...p.bong));
         // BƯỚC NHẢY 1a (phim-my-thuat 02/01/2027): da bán tả thực — chuyển sáng-tối mềm (toony thấp), bóng da đỏ ấm (tán xạ dưới da giả). Chỉnh: "dienanh": {"da_mem": 0.78} (1 = toon gắt cũ)
         // 03/01 chủ dự án: bản toony 0,42 làm da "bóng như đánh bóng/ mài" → giữ độ gắt gần cũ (2 tầng rõ, giữ chi tiết mặt), chỉ thêm chút ấm ở vùng tối; da MỜ: viền sáng da giảm còn 0,25, không cộng ánh
+        // BƯỚC NHẢY mục 2a (phim-my-thuat 03/01): da nhân vật bị ánh môi trường (indirect) tô gần hết → mặt phẳng. Giảm ánh gián tiếp, tăng ánh trực tiếp cho da → đèn chính chếch tạo khối. "da_gi": [gián tiếp, trực tiếp] (mặc định [0.55, 1.45]; [1,1] = cũ)
+        if (da && x.isShaderMaterial && !x.userData._daGi && (p.da_gi?.[0] ?? 0.55) !== 1) { x.userData._daGi = 1; const [ki, kd] = p.da_gi || [0.55, 1.45]; const cu = x.onBeforeCompile, ck = x.customProgramCacheKey?.bind(x);
+          x.onBeforeCompile = (sh, r) => { cu?.call(x, sh, r); sh.fragmentShader = sh.fragmentShader.replace('vec3 col = reflectedLight.directDiffuse + reflectedLight.indirectDiffuse;', `vec3 col = reflectedLight.directDiffuse * ${kd.toFixed(3)} + reflectedLight.indirectDiffuse * ${ki.toFixed(3)};`); };
+          x.customProgramCacheKey = () => (ck ? ck() : '') + 'dagi' + ki + kd; x.needsUpdate = true; }
         if (da && x.shadingToonyFactor != null) { x.shadingToonyFactor = Math.min(x.shadingToonyFactor, p.da_mem ?? 0.78); x.shadeColorFactor.lerp(new THREE.Color(0.9, 0.58, 0.52).multiply(x.color || new THREE.Color(1, 1, 1)), 0.12); if (x.parametricRimColorFactor) x.parametricRimColorFactor.multiplyScalar(0.42); if (x.matcapFactor) x.matcapFactor.setRGB(0, 0, 0); }
         if (x.shadingShiftFactor != null) x.shadingShiftFactor = Math.min(x.shadingShiftFactor, -0.05); }
     } });

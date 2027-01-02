@@ -86,7 +86,7 @@ export class NhanVat {
     if (!o.batTam && !(await coTep(url)) && MUON[ma]) for (const m2 of MUON[ma]) { const u2 = `/nhan-vat/${m2}.vrm`; if (await coTep(u2)) { url = u2; break; } }
     nv.muon = url !== `/nhan-vat/${ma}.vrm`;
     if (o.batTam || !(await coTep(url))) { url = GOC[cfg.goc]; nv.tam = true; nv.muon = false; daDungTam.add(ma); }
-    const gltf = await loader.loadAsync(url); const vrm = gltf.userData.vrm; VRMUtils.removeUnnecessaryVertices(gltf.scene);
+    const gltf = await loader.loadAsync(url); const vrm = gltf.userData.vrm; lamKhoiMat(vrm, o.khoiMat ?? 0.5); VRMUtils.removeUnnecessaryVertices(gltf.scene);
     nv.vrm = vrm; nv.root = new THREE.Group(); nv.root.add(vrm.scene); scene.add(nv.root);
     const trong = [];
     vrm.scene.traverse(m => {
@@ -218,6 +218,22 @@ export function datTuThe(nv, p) {
   const wind = p.wind || V(0, 0, 0);
   const wdir = wind.clone().add(V(0, -0.35, 0)); const wpow = wdir.length(); wdir.normalize();
   for (const j of nv.joints) { j.settings.gravityDir.copy(wdir); j.settings.gravityPower = Math.min(j._g0 + wpow * (j.mai ? 0.12 : j.tayAo ? 0.35 : j.vai ? 0.7 : 0.9), 2.6); }
+}
+
+// KHỐI MẶT (phim-my-thuat 03/01/2027, bước nhảy lớn mục 1–2): mặt VRoid có pháp tuyến bị làm đều (kiểu anime) → đèn chếch không tạo khối. Trộn k phần pháp tuyến HÌNH HỌC
+// (tính theo chỉ số của da mặt, gộp đỉnh trùng vị trí để không lộ đường nối UV) vào pháp tuyến gốc, CHỈ trên đỉnh thuộc da mặt (mắt/ mày/ mi không đụng). k = 0 tắt; shot "khoi_mat": 0..1 (mặc định 0,5)
+export function lamKhoiMat(vrm, k = 0.5) {
+  if (!(k > 0)) return 0; let n = 0;
+  vrm.scene.traverse(m => { if (!m.isMesh || !m.geometry?.index) return; const mats = [].concat(m.material); if (!mats.some(x => /Face_00_SKIN|FACE_SKIN|_Face_.*SKIN/i.test(x.name || ''))) return;
+    const g = m.geometry, P = g.attributes.position, N = g.attributes.normal, I = g.index.array; if (!N || g.userData._khoiMat) return; g.userData._khoiMat = 1;
+    const key = i => Math.round(P.getX(i) * 2e4) + ',' + Math.round(P.getY(i) * 2e4) + ',' + Math.round(P.getZ(i) * 2e4);
+    const acc = new Map(), a = new THREE.Vector3(), b = new THREE.Vector3(), c = new THREE.Vector3(), f = new THREE.Vector3(), dung = new Set();
+    for (let t = 0; t < I.length; t += 3) { const i0 = I[t], i1 = I[t + 1], i2 = I[t + 2]; a.fromBufferAttribute(P, i0); b.fromBufferAttribute(P, i1); c.fromBufferAttribute(P, i2);
+      f.subVectors(c, b).cross(a.clone().sub(b)); for (const i of [i0, i1, i2]) { const kk = key(i); (acc.get(kk) || acc.set(kk, new THREE.Vector3()).get(kk)).add(f); dung.add(i); } }
+    const v = new THREE.Vector3(), o = new THREE.Vector3();
+    for (const i of dung) { v.copy(acc.get(key(i))).normalize(); o.fromBufferAttribute(N, i); if (v.dot(o) < 0) v.negate(); o.lerp(v, k).normalize(); N.setXYZ(i, o.x, o.y, o.z); n++; }
+    N.needsUpdate = true; });
+  return n;
 }
 
 // ---------- vải áo ----------
