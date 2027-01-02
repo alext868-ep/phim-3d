@@ -97,7 +97,7 @@ uniform sampler2D tMau; varying vec2 vUv; void main(){ vec3 c = vec3(0.); for (i
 const FS_CHAM = `// chấm màu cuối
 uniform sampler2D tMau, tSau, tTia, tVet; uniform float vetManh; uniform vec3 vetMau; uniform vec2 res; uniform float near, far, phoi, tp, bh, tmKieu, gian, khung, tiaManh;
 uniform vec3 tachBong, tachSang, suongMau, tiaMau; uniform float tachCan, suongDac, suongTu, suongMax, nenLanh, nenNhat, nenToi, nenTu;
-uniform float denDiem, troiToi, bhSang, troiGiu; uniform mat4 invProj, invView; uniform float mayBong, mayT; uniform float dofTieu, dofMo, dofBat; uniform vec4 song[4]; uniform float songN; varying vec2 vUv;
+uniform float denDiem, troiToi, bhSang, troiGiu, daGiu; uniform mat4 invProj, invView; uniform float mayBong, mayT; uniform float dofTieu, dofMo, dofBat; uniform vec4 song[4]; uniform float songN; varying vec2 vUv;
 float sauTuyen(float z){ float n = z*2.-1.; return 2.*near*far/(far+near-n*(far-near)); }
 float h12(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)))*43758.5453); }
 float vn(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.-2.*f); return mix(mix(h12(i), h12(i+vec2(1.,0.)), f.x), mix(h12(i+vec2(0.,1.)), h12(i+vec2(1.,1.)), f.x), f.y); }
@@ -117,6 +117,8 @@ void main(){
     float band = exp(-pow((r - s.z)/ (0.045 + s.z*.12), 2.)); uv -= normalize(q + 1e-5)*vec2(res.y/res.x, 1.)*band*s.w*.035; }
   float z = texture2D(tSau, uv).r; float d = sauTuyen(z); bool troi = z > .9999;
   vec3 c = texture2D(tMau, uv).rgb; if (!(dot(c, vec3(1.)) < 1e4)) c = texture2D(tMau, uv + 2./res).rgb;
+  // V7 mặt nạ da (phim-my-thuat 03/01): điểm ảnh gần máy có màu gốc kiểu da (R > G > B rõ, đủ sáng) → bớt nhuộm lạnh ở bước tách tông + ấm nhẹ. "da_giu"
+  float Lc = dot(c, vec3(.2126,.7152,.0722)); float daMask = troi ? 0. : smoothstep(.015, .07, c.r - c.b) * smoothstep(-.01, .03, c.g - c.b) * (1. - smoothstep(1.0, 1.12, c.g / max(c.r, 1e-4))) * smoothstep(.02, .1, Lc) * (1. - smoothstep(nenTu * 1.3, nenTu * 2.6 + 2., d)) * daGiu;
   // bokeh theo độ sâu (gom mẫu đĩa vàng, trọng số theo CoC từng mẫu để chủ thể không lem ra nền)
   if (dofBat > .5) {
     float coc = clamp(abs(d - dofTieu)/max(d, .1) * dofMo * 18., 0., 14.); if (troi) coc = 14.*min(dofMo, 1.2);
@@ -147,7 +149,7 @@ void main(){
   c = toSRGB(c);
   // tách màu: bóng lạnh, sáng ấm
   float L = dot(c, vec3(.2126,.7152,.0722)); float wb = 1. - smoothstep(0., tachCan, L), wh = smoothstep(tachCan, 1., L);
-  c += tachBong*wb + tachSang*wh;
+  c += tachBong*wb*(1. - daMask*0.8) + tachSang*wh; c = mix(c, c*vec3(1.05, 1.0, 0.93), daMask*0.6);
   // tương phản đường cong S quanh 0.42
   c = clamp((c - denDiem)/(1. - denDiem), 0., 1.); vec3 s = c - .42; c = .42 + s*tp; c = mix(c, smoothstep(0., 1., c), (tp - 1.)*.6);
   L = dot(c, vec3(.2126,.7152,.0722)); c = mix(vec3(L), c, bh);
@@ -201,7 +203,7 @@ export class DienAnh {
     const s = p.suong, n = p.nen, t = p.tach;
     this.mCham = new THREE.ShaderMaterial({ vertexShader: VS, fragmentShader: FS_CHAM, depthTest: false, depthWrite: false,
       uniforms: { tMau: { value: null }, tSau: { value: dt }, tTia: { value: this.rtTia.texture }, tVet: { value: null }, vetManh: { value: 0 }, vetMau: { value: new THREE.Vector3(0.55, 0.7, 1.0) }, res: { value: new THREE.Vector2(W, H) }, near: { value: 0.05 }, far: { value: 400 },
-        phoi: { value: p.phoi }, tp: { value: p.tp }, bh: { value: p.bh }, tmKieu: { value: p.tm === 'aces' ? 1 : 0 }, gian: { value: p.gian ?? 0.03 }, denDiem: { value: p.den ?? 0.025 }, troiToi: { value: p.troi_toi ?? 0.12 }, troiGiu: { value: k.khongGiuTroi && p.troi_giu == null ? 0 : p.troi_giu ?? (/dem|hang|trong-nha/.test(ten) ? 0 : 0.6) }, bhSang: { value: p.bh_sang ?? 0.9 }, invProj: { value: new THREE.Matrix4() }, invView: { value: new THREE.Matrix4() }, mayBong: { value: p.may_bong ?? 0 }, mayT: { value: 0 }, khung: { value: 0 },
+        phoi: { value: p.phoi }, tp: { value: p.tp }, bh: { value: p.bh }, tmKieu: { value: p.tm === 'aces' ? 1 : 0 }, gian: { value: p.gian ?? 0.03 }, denDiem: { value: p.den ?? 0.025 }, troiToi: { value: p.troi_toi ?? 0.12 }, daGiu: { value: p.da_giu ?? (/dem|hang/.test(ten) ? 0.6 : 0.25) }, troiGiu: { value: k.khongGiuTroi && p.troi_giu == null ? 0 : p.troi_giu ?? (/dem|hang|trong-nha/.test(ten) ? 0 : 0.6) }, bhSang: { value: p.bh_sang ?? 0.9 }, invProj: { value: new THREE.Matrix4() }, invView: { value: new THREE.Matrix4() }, mayBong: { value: p.may_bong ?? 0 }, mayT: { value: 0 }, khung: { value: 0 },
         tiaManh: { value: 0 }, tiaMau: { value: new THREE.Vector3(1, 0.85, 0.65) },
         tachBong: { value: new THREE.Vector3(...t.bong) }, tachSang: { value: new THREE.Vector3(...t.sang) }, tachCan: { value: t.can },
         suongMau: { value: new THREE.Vector3(...s.mau) }, suongDac: { value: s.dac }, suongTu: { value: s.tu }, suongMax: { value: s.max },
