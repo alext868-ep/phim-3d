@@ -1,5 +1,5 @@
 # Hàng render cho Mac (máy chủ ghi, thu-3d/mac_tu_chay.sh đọc). Mỗi dòng: tap-NN nhap|net. Ưu tiên từ trên xuống.
 tran-t24 nhap  # phim-canh-danh lượt 12: dư âm cẩu máy qua đám đông, cận tay tụ lực thấy tay
 mau-an-quyet nhap  # phim-canh-danh lượt 9: đứng dậy qua ngồi xổm
-mau-dien-xuat nhap  # phim-dien-xuat: 35 s Vương Lâm về nhà (3 người, cảm xúc đổi chiều) — diễn xuất tự động, so với nháp tập 8 168–204 s
+mau-dien-xuat nhap  # phim-dien-xuat lượt 2: giữ mặt về máy khi cận, họ hàng hết che khung, thêm cận Mẹ, tay đặt vai gập khuỷu
 mau-dung nhap  # phim-dung-phim lượt 2+3: hết cú trống s29, thẻ tiêu đề sáng (K10), ghép không tràn RAM; đã render lượt 2 thì chỉ --chi-ghep; nghe cả tiếng

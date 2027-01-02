@@ -41,7 +41,7 @@ import { capNhatCam } from './engine/camnam.js';
 import { moRongDau, danDoanBay, tachNga } from './engine/congthuc.js';
 import { bangThoiGian, mauKhung, nangTran, chenMayDanh, laDanhThat } from './engine/trandau.js';
 import { apAn, chongCuongThi, theoDoiGiu, kiemCuongThi, anQuyetFx, tuAnQuyet } from './engine/anquyet.js';
-import { kiemDienXuat } from './engine/dienxuat.js'; // diễn xuất tự động + kiểm đứng đơ/ trượt chân/ mắt (phim-dien-xuat)
+import { kiemDienXuat, giuMatMay } from './engine/dienxuat.js'; // diễn xuất tự động + kiểm đứng đơ/ trượt chân/ mắt (phim-dien-xuat)
 
 const P = new URLSearchParams(location.search);
 const W = +(P.get('w') || 1920), H = +(P.get('h') || 1080), FPS = +(P.get('fps') || 24);
@@ -397,6 +397,7 @@ window.renderFrame = (frame) => {
   if (S.cuu_khung !== false && !(S.may?.[cam]?.cuu === false)) { if (!NV_MESH.size) for (const nv of Object.values(NV)) nv.vrm.scene.traverse(m => { if (m.isMesh) NV_MESH.add(m); });
     const ct0 = k.camera.userData.chuThe || chuThe(k.camera, NV, defs, LINES, tt)?.id; if (ct0) { const sk = cuuKhung(k.camera, k, ctx, ct0); if (sk && !window._daCuu?.[cam + sk]) { (window._daCuu ||= {})[cam + sk] = 1; console.warn('KIEM ' + S.ma + ': máy mốc ' + cam + ' ' + (sk.includes('chan') ? 'bị vật chắn → tiến qua ' : '') + (sk.includes('dau') ? 'cắt đầu → ngóc máy' : '') + ' (' + ct0 + ', t=' + tt.toFixed(1) + ')'); } } }
   TC(cam, k.camera);
+  try { giuMatMay(NV, defs, k.camera, window._tuThe, datTuThe, S); } catch (e) { } // cận/ trung: người nhìn ra sau lưng máy → xoay mặt về máy, hết khung chỉ thấy gáy (phim-dien-xuat)
   // chống tay che mặt (lỗi lặp nhiều nhất khi viết shot): bàn tay nằm trước mặt trên màn hình, gần máy hơn mặt → hạ tay xuống trước ngực/ sang bên
   if (S.chong_che !== false) { const TAYCO = new Set(['lau-mat', 'tay-cam', 'vuot-rau', 'gai-dau', 'tay-nai']);
     for (const [id, d] of Object.entries(defs)) { if (d.nen || d.che_mat) continue; const nv = NV[id], p = window._tuThe?.[id]; if (!nv || !p || !nv.vrm.scene.visible) continue;

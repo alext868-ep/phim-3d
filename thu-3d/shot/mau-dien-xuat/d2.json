@@ -38,8 +38,8 @@
     {
      "hd": "dung",
      "vi": [
-      10.5,
-      0.8
+      11.6,
+      -0.30000000000000004
      ],
      "huong": "nv:vl"
     }
@@ -57,8 +57,8 @@
     {
      "hd": "dung",
      "vi": [
-      11.0,
-      1.95
+      12.1,
+      2.61
      ],
      "huong": "nv:vl",
      "tay": "chap"
@@ -71,8 +71,8 @@
     {
      "hd": "dung",
      "vi": [
-      10.6,
-      2.85
+      11.7,
+      3.95
      ],
      "huong": "nv:vl",
      "tay": "cam",
@@ -87,15 +87,44 @@
    ]
   }
  },
- "may": {
-  "tu_dong": "doi-thoai",
-  "nv": [
-   "cha",
-   "vl"
-  ],
-  "mo": "hai-nguoi",
-  "ben": -1
- },
+ "may": [
+  {
+   "t": 0,
+   "kieu": "hai-nguoi",
+   "nv": "vl",
+   "doi": "cha"
+  },
+  {
+   "t": 2.4,
+   "kieu": "can",
+   "nv": "cha",
+   "doi": "vl"
+  },
+  {
+   "t": 4.6,
+   "kieu": "can",
+   "nv": "vl",
+   "doi": "cha"
+  },
+  {
+   "t": 6.8,
+   "kieu": "trung",
+   "nv": "vl",
+   "doi": "cha"
+  },
+  {
+   "t": 10.2,
+   "kieu": "can",
+   "nv": "cha",
+   "doi": "vl"
+  },
+  {
+   "t": 12.2,
+   "kieu": "hai-nguoi",
+   "nv": "cha",
+   "doi": "vl"
+  }
+ ],
  "thoai": [
   {
    "at": 0.3,

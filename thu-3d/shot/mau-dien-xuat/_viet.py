@@ -12,10 +12,11 @@ VL = 'vuong-lam-15t-ao-xam'
 CHUNG = {'boicanh': 'nha-vuong', 'gio': 'trua', 'bc': {'tho': True}}
 def nv(ma, hd, **k): return {'ma': ma, 'hd': hd, **k}
 def dung(vi, huong, **k): return {'hd': 'dung', 'vi': vi, 'huong': huong, **k}
-HO = lambda: {  # họ hàng đứng chéo nhau theo chiều sâu (không dàn hàng ngang)
-    'c6': nv('chu-sau', [dung([10.5, 0.8], 'nv:vl')], cam=[['chen', 'rightHand']]),
-    'nt': nv('ngu-thuc', [dung([11.0, 1.95], 'nv:vl', tay='chap')]),
-    'tt': nv('tam-to', [dung([10.6, 2.85], 'nv:vl', tay='cam', lech_huong=15)], cam=[['gay', 'rightHand']]),
+HO = lambda xa=0: {  # xa: lùi họ hàng ra sau (cảnh Cha–VL, Mẹ–VL) để không che trục máy
+  # họ hàng đứng chéo nhau theo chiều sâu (không dàn hàng ngang)
+    'c6': nv('chu-sau', [dung([10.5 + xa, 0.8 - xa], 'nv:vl')], cam=[['chen', 'rightHand']]),
+    'nt': nv('ngu-thuc', [dung([11.0 + xa, 1.95 + 0.6 * xa], 'nv:vl', tay='chap')]),
+    'tt': nv('tam-to', [dung([10.6 + xa, 2.85 + xa], 'nv:vl', tay='cam', lech_huong=15)], cam=[['gay', 'rightHand']]),
 }
 S = {}
 # 1) họ hàng nịnh — VL lạnh nhạt; Cha từ cổng bước vào (tiếng bước chân: mọi người quay về phía ông)
@@ -25,8 +26,9 @@ S['d1'] = {**CHUNG, 'dai': 6.2, 'nv': {'vl': nv(VL, [dung([9.6, 1.5], 'nv:c6', l
   'may': [{'t': 0, 'kieu': 'hai-nguoi', 'nv': 'vl', 'doi': 'c6'}, {'t': 2.5, 'kieu': 'can', 'nv': 'vl', 'doi': 'c6'}, {'t': 4.0, 'kieu': 'ots', 'nv': 'cha', 'doi': 'vl'}],
   'thoai': [cau('s29', 1, 0.5, 'vui'), cau('s30', 0, 2.9, 'lanh')]}
 # 2) Cha ngạc nhiên, lo con bỏ phái — VL bình thản trấn an; họ hàng nghe phía sau
-S['d2'] = {**CHUNG, 'dai': 13.6, 'nv': {'vl': nv(VL, [dung([9.6, 1.5], 'nv:cha')]), 'cha': nv('cha', [dung([8.9, 1.45], 'nv:vl')]), **HO()},
-  'may': {'tu_dong': 'doi-thoai', 'nv': ['cha', 'vl'], 'mo': 'hai-nguoi', 'ben': -1},
+S['d2'] = {**CHUNG, 'dai': 13.6, 'nv': {'vl': nv(VL, [dung([9.6, 1.5], 'nv:cha')]), 'cha': nv('cha', [dung([8.9, 1.45], 'nv:vl')]), **HO(1.1)},
+  'may': [{'t': 0, 'kieu': 'hai-nguoi', 'nv': 'vl', 'doi': 'cha'}, {'t': 2.4, 'kieu': 'can', 'nv': 'cha', 'doi': 'vl'}, {'t': 4.6, 'kieu': 'can', 'nv': 'vl', 'doi': 'cha'},
+          {'t': 6.8, 'kieu': 'trung', 'nv': 'vl', 'doi': 'cha'}, {'t': 10.2, 'kieu': 'can', 'nv': 'cha', 'doi': 'vl'}, {'t': 12.2, 'kieu': 'hai-nguoi', 'nv': 'cha', 'doi': 'vl'}],  # máy tay: không cú qua vai nào để lưng người che nửa khung (Mac soát nháp 1)
   'thoai': [cau('s31', 0, 0.3, 'ngac'), cau('s32', 0, 6.9, 'thuong')]}
 # 3) Cha mừng rỡ quay vào nhà gọi — Mẹ chạy ra (chạy 2 m/s: thử bước không trượt)
 S['d3'] = {**CHUNG, 'dai': 5.4, 'nv': {
@@ -37,8 +39,8 @@ S['d3'] = {**CHUNG, 'dai': 5.4, 'nv': {
   'thoai': [cau('s33', 0, 0.4, 'vui')]}
 # 4) Mẹ đặt tay lên vai con, xót xa — VL nghẹn lòng (độc thoại), Cha đứng cạnh mỉm cười
 S['d4'] = {**CHUNG, 'dai': 10.2, 'nv': {'me': nv('me', [{'hd': 'om', 'vi': [6.38, 1.29], 'nv': 'vl', 'huong': 'nv:vl'}]), 'vl': nv(VL, [dung([6.95, 1.5], 'nv:me')]),
-    'cha': nv('cha', [dung([7.3, 0.65], 'nv:vl', lech_huong=20)]), **HO()},
-  'may': [{'t': 0, 'kieu': 'hai-nguoi', 'nv': 'vl', 'doi': 'me'}, {'t': 3.0, 'kieu': 'ots', 'nv': 'vl', 'doi': 'me', 'xa': 1.6}, {'t': 6.1, 'kieu': 'trung', 'nv': 'vl', 'doi': 'me'}, {'t': 8.7, 'kieu': 'hai-nguoi', 'nv': 'me', 'doi': 'vl'}],  # hai người đứng sát (đặt tay vai) → máy tay, tránh cận quá gần
+    'cha': nv('cha', [dung([7.3, 0.65], 'nv:vl', lech_huong=20)]), **HO(1.1)},
+  'may': [{'t': 0, 'kieu': 'hai-nguoi', 'nv': 'vl', 'doi': 'me'}, {'t': 2.6, 'kieu': 'ots', 'nv': 'me', 'doi': 'vl'}, {'t': 4.4, 'kieu': 'can', 'nv': 'me', 'doi': 'vl'}, {'t': 6.1, 'kieu': 'trung', 'nv': 'vl', 'doi': 'me'}, {'t': 8.7, 'kieu': 'hai-nguoi', 'nv': 'me', 'doi': 'vl'}],  # hai người đứng sát (đặt tay vai) → máy tay, tránh cận quá gần
   'thoai': [cau('s34', 0, 0.5, 'buon'), cau('s35', 0, 6.4, 'nghen')]}
 G = {}
 for ma, s in S.items():

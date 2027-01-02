@@ -285,14 +285,16 @@ export function kiemDienXuat(NV, defs, ctx, tt, frame, fps, S) {
   if (S.dien_xuat === false || S.kiem_dien_xuat === false) return;
   const bao = (key, s) => { if (KD.bao.has(key)) return; KD.bao.add(key); const m = 'KIEM ' + (S.ma || '') + ': diễn xuất — ' + s; console.warn(m); (window._kiemDX ||= []).push(m); };
   const coThoai = (ctx.thoai || []).some(l => !l.nghi && tt >= l.at - 0.2 && tt < l.at + (l.dur || 0) + 0.5); // độc thoại nội tâm không tính (không ai nghe)
+  const BAY = new Set(['dung-kiem', 'cuoi-ngua', 'bi-kep', 'roi', 'bi-day', 'nga', 'lan', 'nhay', 'nhay-xuong', 'treo', 'tut-day', 'nam', 'nam-ngat', 'bo']); // không xét trượt chân (bay, cưỡi, ngã, nằm)
   for (const [id, d] of Object.entries(defs)) { const nv = NV[id]; if (!nv || d.nen || d.da || !nv.vrm?.scene?.visible) continue;
+    const hdNay = (() => { let c = (d.hd || [])[0]; for (const x of d.hd || []) if ((x.t0 ?? 0) <= tt) c = x; return c?.hd || 'dung'; })();
     // 1) đứng đơ: lấy mẫu 4 lần/ s, cửa sổ 3 s, đầu xoay < 0,03 rad và hai tay nhích < 2 cm trong lúc có thoại
     if (frame % Math.max(1, Math.round(fps / 4)) === 0) { const q = nv.B('head')?.getWorldQuaternion(new THREE.Quaternion()); const hR = nv.B('rightHand')?.getWorldPosition(V()), hL = nv.B('leftHand')?.getWorldPosition(V());
       const r = (KD.im[id] ||= []); if (!coThoai) r.length = 0; else if (q && hR && hL) { r.push([q, hR, hL, tt]); while (r.length && tt - r[0][3] > 3.0) r.shift();
         if (r.length >= 11 && tt - r[0][3] >= 2.9) { let gq = 0, gh = 0; for (const x of r) { gq = Math.max(gq, x[0].angleTo(r[0][0])); gh = Math.max(gh, x[1].distanceTo(r[0][1]), x[2].distanceTo(r[0][2])); }
           if (gq < 0.03 && gh < 0.02) bao('im' + id, `${id} (${nv.ma}) đứng đơ > 3 s lúc có thoại (t≈${tt.toFixed(1)}) — thêm hành động/ bỏ "khong_dien"`); } } }
     // 2) trượt chân: bàn chân sát đất mà trượt ngang > 0,45 m/s cộng dồn > 0,5 s
-    for (const bo of ['leftFoot', 'rightFoot']) { const f = nv.B(bo)?.getWorldPosition(V()); if (!f) continue; const y0 = nv.root.position.y; const k = id + bo; const tr = KD.truot[k];
+    if (!BAY.has(hdNay) && !d.theo && !d.theo_nv) for (const bo of ['leftFoot', 'rightFoot']) { const f = nv.B(bo)?.getWorldPosition(V()); if (!f) continue; const y0 = nv.root.position.y; const k = id + bo; const tr = KD.truot[k];
       const sat = f.y - y0 < 0.11 * (nv.root.scale.x || 1); if (tr && tr.f === frame - 1 && sat && tr.sat) { const v = Math.hypot(f.x - tr.x, f.z - tr.z) * fps; if (v > 0.45 && v < 6) { tr.n = (tr.n || 0) + 1; tr.vmax = Math.max(tr.vmax || 0, v); }
         if (tr.n > fps * 0.5) bao('tr' + id, `${id} (${nv.ma}) trượt chân (${tr.vmax.toFixed(2)} m/s, t≈${tt.toFixed(1)}) — sửa tốc độ/ nhịp bước (hd di: t0/t1, chuky)`); }
       KD.truot[k] = { f: frame, x: f.x, z: f.z, sat, n: tr?.n || 0, vmax: tr?.vmax || 0 }; }
@@ -301,4 +303,20 @@ export function kiemDienXuat(NV, defs, ctx, tt, frame, fps, S) {
     const m = (KD.mat[id] ||= { n: 0 }); if (L && !nv._dxCoY && !(ctx.thoai || []).some(l => l.nv === id && tt >= l.at && tt < l.at + (l.dur || 0))) { const H = nv.diem('dau'), S2 = NV[L.nv].diem('dau'), tg = nv._lookTgt;
       let lech = Math.PI; if (tg) lech = tg.clone().sub(H).angleTo(S2.clone().sub(H)); const loc = S2.clone().sub(H).applyQuaternion(nv.root.getWorldQuaternion(new THREE.Quaternion()).invert()); const yaw = Math.abs(Math.atan2(loc.x, loc.z));
       if (lech > 0.6 || yaw > 1.35) m.n++; else m.n = 0; if (m.n > fps * 1.5) bao('mat' + id + L.nv, `${id} (${nv.ma}) không nhìn người nói ${L.nv} (t≈${tt.toFixed(1)}${yaw > 1.35 ? ', người nói ở sau lưng — xoay người "huong": "nv:' + L.nv + '"' : ', shot ghi nhin chỗ khác'})`); } else m.n = 0; }
+}
+
+// ---------- GIỮ MẶT VỀ MÁY khi đang cận/ trung (Mac T52: người nghe quay đầu về người nói ở sau lưng máy → cận chỉ còn tóc/ gáy) ----------
+// gọi sau khi đặt máy (shot.html): người trong khung, cách máy < 3,2 m, phần quay đầu do NHÌN làm mặt lệch máy > 85° → hoàn bớt phần quay đó (không vặn thêm quá tư thế gốc).
+// Tắt: shot "giu_mat_may": false · một người "giu_mat_may": false.
+export function giuMatMay(NV, defs, camera, TUTHE, datTuThe, S) {
+  if (S.giu_mat_may === false || !TUTHE) return;
+  for (const [id, d] of Object.entries(defs)) { const nv = NV[id], p = TUTHE[id]; if (!nv || !p || d.nen || d.da || d.giu_mat_may === false || !nv.vrm?.scene?.visible || !p.head || !p.neck) continue;
+    const H = nv.diem('dau'); if (!H) continue; const dist = camera.position.distanceTo(H); if (dist > 3.2) continue;
+    const s = H.clone().project(camera); if (s.z > 1 || Math.abs(s.x) > 0.8 || Math.abs(s.y) > 0.95) continue;
+    const loc = camera.position.clone().sub(H).applyQuaternion(nv.root.getWorldQuaternion(new THREE.Quaternion()).invert()); const camYaw = Math.atan2(loc.x, loc.z);
+    const F = (p.neck[1] || 0) + (p.head[1] || 0) + (p.chest?.[1] || 0); let gap = F - camYaw; gap = Math.atan2(Math.sin(gap), Math.cos(gap));
+    const LIM = 1.48; if (Math.abs(gap) <= LIM || Math.abs(F) < 0.15) continue;
+    let bot = Math.min(Math.abs(gap) - LIM, Math.abs(F), 0.9); if (Math.sign(gap) !== Math.sign(F)) continue; bot *= Math.sign(F);
+    p.neck = [...p.neck]; p.head = [...p.head]; p.neck[1] -= bot * 0.42; p.head[1] -= bot * 0.5; if (p.chest) { p.chest = [...p.chest]; p.chest[1] -= bot * 0.08; }
+    datTuThe(nv, p); if (!window._daGiuMat?.[id]) { (window._daGiuMat ||= {})[id] = 1; console.warn('KIEM ' + (S.ma || '') + ': diễn xuất — ' + id + ' quay đầu khỏi máy cận (' + (Math.abs(gap) * 57.3).toFixed(0) + '°) → engine xoay mặt về máy ' + (Math.abs(bot) * 57.3).toFixed(0) + '°'); } }
 }
