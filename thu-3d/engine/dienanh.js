@@ -301,7 +301,7 @@ float nV(vec3 x){ vec3 i = floor(x), f = fract(x); f = f*f*(3.-2.*f); return mix
     if (p.do_sang !== false) { this.mDo.uniforms.tMau.value = mau.texture; this.quad.material = this.mDo; r.setRenderTarget(this.rtDo); r.render(this.sc2, this.cam2); r.readRenderTargetPixels(this.rtDo, 0, 0, 32, 18, this.bufDo);
       const Ls = []; let sum = 0, ws = 0; for (let y = 0; y < 18; y++) for (let x = 0; x < 32; x++) { const v = this.bufDo[(y * 32 + x) * 4] / 255 * 14 - 10; const w = 1 - 0.6 * Math.hypot((x - 15.5) / 16, (y - 8.5) / 9); sum += v * w; ws += w; Ls.push(v); }
       Ls.sort((a, b) => a - b); const tb = Math.pow(2, sum / ws), p95 = Math.pow(2, Ls[Math.floor(Ls.length * 0.95)]);
-      let kp = Math.pow((p.muc_xam ?? 0.2) / Math.max(tb, 1e-3), p.do_manh ?? 0.35); if (p95 * kp > 2.5) kp *= Math.pow(2.5 / (p95 * kp), 0.5);
+      const mx = p.muc_xam ?? 0.2; let kp = Math.pow(mx / Math.max(tb, 1e-3), (p.do_manh ?? 0.35) * (tb > mx ? (p.do_ha ?? 0.35) : 1)); // bất đối xứng: cảnh sáng (tuyết, bia trắng, trời mây) chỉ hạ nhẹ → không xám bạc if (p95 * kp > 2.5) kp *= Math.pow(2.5 / (p95 * kp), 0.5);
       // ưu tiên mặt chủ thể (như đo sáng điểm vào mặt): mặt không vượt ngưỡng → da còn khối sáng-tối, không trắng bệch
       if (this._tamMat) { const q = this._tamMat.clone().add(V(0, 0.05, 0)).project(cam); if (q.z < 1 && Math.abs(q.x) < 1 && Math.abs(q.y) < 1) { const cx = Math.round((q.x * 0.5 + 0.5) * 31), cy = Math.round((q.y * 0.5 + 0.5) * 17); let lm = 0, nm = 0;
         for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) { const x = cx + dx, y = cy + dy; if (x < 0 || y < 0 || x > 31 || y > 17) continue; lm = Math.max(lm, Math.pow(2, this.bufDo[(y * 32 + x) * 4] / 255 * 14 - 10)); nm++; }

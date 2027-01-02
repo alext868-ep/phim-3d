@@ -55,6 +55,10 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 25 (phim-my-thuat 02/01/2027) — sau khi xem bản nét tập 24
+- Thương Tùng phong xám bạc (bia trắng + trời trắng bị đo sáng kéo về xám) → đo sáng bất đối xứng. Thử tập 24 s20: sáng trong hơn. Mac: tập đang mở dùng luôn.
+- Ghi chú phim-3d: đoạn giao đấu tập 24 (Liễu Phong/ Triệu Long) toàn cú rộng đứng yên, hai người nhỏ giữa khung → nên dùng `goc-thap`, `quay-vong`, `theo-lung`, cận ra chiêu + `va-cham`/`kiem-khi` (xem shot mẫu m04).
+
 ## Engine lượt 24 (phim-my-thuat 02/01/2027) — sau khi xem bản nét tập 23
 - LỖI HIỂN THỊ tập 23 (mộng cảnh, quầng đỏ Tư Đồ Nam hạ thấp): mặt nước cắt quầng thành vạch ngang, nửa dưới khung phủ mờ hồng (s30–s35, s38, s43, s44). Đã sửa (mặt nước mộng cảnh không ghi độ sâu). Thử s32: liền mạch.
 - Mac: **render lại tập 23** các shot trên (hoặc cả tập) rồi thay bản trên Releases.
