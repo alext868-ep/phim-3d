@@ -55,6 +55,9 @@ node dung_tap.mjs tap-06 --chi s05,s06,s07,s08,s09,s12,s25,s31,s32,s33,s45,s46,s
 ```
 tap-04: không có lỗi mới.
 
+## Engine lượt 29 (phim-my-thuat 02/01/2027) — sau khi xem bản nét tập 26
+- Trời mây xám (Thương Tùng phong, 38 shot tập 26) xám đục → preset `may-xam` mới: lam thép lạnh, tương phản, da ấm. Thử tập 26 s09. Mac: tập 24, 26 (Thương Tùng phong) nên render lại khi rảnh; tập tới dùng luôn.
+
 ## Engine lượt 28 (phim-my-thuat 02/01/2027) — sau khi xem tập 5–6 bản engine mới
 - Không gian kín còn "chết" → bụi lơ lửng tự động trong nhà/ đại điện/ hang. Thử tập 6 s45. Mac: tập đang mở dùng luôn.
 

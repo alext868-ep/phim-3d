@@ -50,9 +50,9 @@ export const PRESET = {
   'tran-dau': { da_am: 0.04, vet: 0.4, keyNv: 0.45, phoi: 1.0, tm: 'aces', tp: 1.32, bh: 1.05, key: 1.4, fill: 0.55, rim: [0xa8c8ff, 2.0], vien: [0.35, 0.45, 0.75, 3.0], bong: [0.5, 0.55, 0.85],
     suong: { mau: [0.25, 0.3, 0.45], dac: 0.02, tu: 8, max: 0.55 }, nen: { lanh: 0.3, nhat: 0.35, toi: 0.18 }, tach: { bong: [0, 0.018, 0.06], sang: [0.06, 0.024, -0.012], can: 0.5 },
     bloom: { manh: 0.7, nguong: 1.3, rong: 0.6 }, tia: 0.4, gian: 0.035, vignette: 0.55 },
-  'may-xam': { phoi: 1.05, tm: 'agx', tp: 1.2, bh: 0.9, key: 1.2, fill: 0.8, rim: [0xdde6ff, 1.3], vien: [0.38, 0.42, 0.5, 3.2], bong: [0.6, 0.66, 0.85],
-    suong: { mau: [0.55, 0.6, 0.68], dac: 0.02, tu: 8, max: 0.6 }, nen: { lanh: 0.2, nhat: 0.25, toi: 0.05 }, tach: { bong: [0, 0.018, 0.042], sang: [0.036, 0.024, 0], can: 0.5 },
-    bloom: { manh: 0.45, nguong: 1.3, rong: 0.5 }, tia: 0.2, gian: 0.035, vignette: 0.45 },
+  'may-xam': { phoi: 1.0, tm: 'agx', tp: 1.28, den: 0.035, bh: 1.05, key: 1.2, fill: 0.75, troi_toi: 0.35, mat_max: 0.7, troi: [0.55, 0.62, 0.8], rim: [0xdde6ff, 1.4], vien: [0.38, 0.44, 0.55, 3.2], bong: [0.55, 0.62, 0.85],
+    suong: { mau: [0.5, 0.58, 0.7], dac: 0.018, tu: 9, max: 0.45 }, nen: { lanh: 0.3, nhat: 0.15, toi: 0.1 }, tach: { bong: [-0.02, 0.03, 0.09], sang: [0.045, 0.022, -0.012], can: 0.5 },
+    bloom: { manh: 0.35, nguong: 1.3, rong: 0.5 }, tia: 0.15, gian: 0.035, vignette: 0.5 }, // trời âm u kiểu điện ảnh: lam thép lạnh, tương phản, da ấm (lượt 29)
 };
 // chọn preset theo giờ + bối cảnh khi shot không ghi
 export function tuChonPreset(gio, boicanh = '', tuyet = false) {
