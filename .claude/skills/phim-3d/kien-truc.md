@@ -44,3 +44,8 @@ Tham số chung: `ngoi` (`luc` `vang` `lam` `xam` `do` `den`), `cu`, `reu`, `xa`
 
 ## Tư liệu 3D ngoài
 Chưa dùng: tự dựng thủ tục đủ đẹp + nhẹ cho SwiftShader, không vướng giấy phép. Nếu cần (tượng rồng, sư tử đá chi tiết): chỉ CC0/ CC-BY (Poly Haven, Kenney, Sketchfab lọc CC), ghi `thu-3d/GIAY-PHEP.md`.
+
+## Nội thất đại điện & phế tích (lượt 2)
+- **Đại điện**: trục giữa = thảm đỏ từ cửa tới bậc ngai; ngai trên bậc 2–3 cấp có lan can; sau ngai: bích hoạ sơn thuỷ + tượng tổ sư lớn có hào quang + biển tên điện; hai bên: hàng cột son (hai cột rồng cạnh ngai), dãy tượng tiên hiền, dãy ghế trưởng lão có bàn trà; trần tảo tỉnh lục-lam-vàng; ánh sáng: tia nắng xiên qua cửa sổ song cao (ngày), đèn đồng + lư hương khói (đêm).
+- **Phế tích**: không để khối hộp trơn. Mỗi đống đổ nát phải đọc ra "từng là nhà": nền đá, chân cột, cột gãy/ đổ nằm, tường gạch đầu răng cưa, mảng mái còn ngói sập nghiêng, ngói vỡ rải, dây leo/ cỏ mọc. Chân trời có tường thành đổ, tháp gãy ngọn, điện sập — cho quy mô "thành nghìn vạn người".
+- **Thành trì tu chân (Đằng gia)**: tường đá xám mũ ngói, cổng có lầu canh, phố nhà ngói thấp + lầu hai tầng, nhiều lớp mái phía sau.

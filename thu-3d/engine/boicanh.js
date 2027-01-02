@@ -726,25 +726,7 @@ export const BOICANH = {
     k.capNhat.push(t => { for (let i = 0; i < 40; i++) { const p = V(-1.5 + hash(i, 61) * 4, 0.3 + ((t * 0.05 + hash(i, 62)) % 1) * 2, (hash(i, 63) - 0.5) * 3); k.DUST.emit(p, 0.02, [0.9, 0.85, 0.75], 0.25); } });
     return {};
   },
-  'dai-dien'(k, o) { // B25 đại điện: cột đỏ, 4 ghế trưởng lão nửa vòng (Lý trưởng lão giữa-cao), lư hương khói, nến
-    const m = M(); const s = k.scene; const son = toon(0x8a2a1e);
-    mesh(new THREE.PlaneGeometry(30, 30), m.da, s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
-    box(s, 20, 7, 0.3, toon(0x5a3a2a), [0, 3.5, -6], { outline: false }); for (const x of [-9, 9]) box(s, 0.3, 7, 14, toon(0x5a3a2a), [x, 3.5, 0], { outline: false });
-    mesh(new THREE.PlaneGeometry(20, 14), toon(0x3a2418), s, [0, 7, 0], { rot: [Math.PI / 2, 0, 0], cast: false });
-    for (const x of [-6, -3, 3, 6]) for (const z of [-4, 2]) box(s, 0.45, 7, 0.45, son, [x, 3.5, z]);
-    if (o.tuongTruoc) { // vách trước có cửa son, cho góc máy nhìn từ ghế trưởng lão ra (không có thì hở trời trắng)
-      box(s, 20, 7, 0.3, toon(0x5a3a2a), [0, 3.5, 7], { outline: false }); for (const x of [-7.5, -4.5, -1.6, 1.6, 4.5, 7.5]) box(s, 0.4, 7, 0.4, son, [x, 3.5, 6.75]); box(s, 20, 0.4, 0.35, son, [0, 3.9, 6.75]);
-      const giay = new THREE.MeshBasicMaterial({ color: 0xc9a878 }), nep = toon(0x4a2014); for (const x of [-6, -3.05, -0.72, 0.72, 3.05, 6]) { const w = Math.abs(x) < 1 ? 1.3 : 2.3; box(s, w, 1.1, 0.08, nep, [x, 0.55, 6.8], { outline: false }); box(s, w, 2.4, 0.04, giay, [x, 2.4, 6.82], { outline: false }); const n = Math.round(w / 0.33); for (let i = 0; i <= n; i++) box(s, 0.045, 2.4, 0.06, nep, [x - w / 2 + i * w / n, 2.4, 6.78], { outline: false }); for (const y of [1.2, 1.8, 2.4, 3.0, 3.6]) box(s, w, 0.045, 0.06, nep, [x, y, 6.78], { outline: false }); }
-    }
-    box(s, 6, 0.4, 2.4, m.da, [0, 0.2, -3.6]); // bậc ghế Lý trưởng lão
-    const ghe = (x, y, z, r) => { const g = new THREE.Group(); g.position.set(x, y, z); g.rotation.y = r; s.add(g); box(g, 0.7, 0.08, 0.6, toon(0x6a2a1a), [0, 0.5, 0]); box(g, 0.7, 0.8, 0.08, toon(0x6a2a1a), [0, 0.9, -0.28]); for (const [a, b] of [[-0.3, -0.25], [0.3, -0.25], [-0.3, 0.25], [0.3, 0.25]]) box(g, 0.06, 0.5, 0.06, toon(0x4a1a10), [a, 0.25, b], { outline: false }); };
-    ghe(-3.2, 0, -1.2, 0.6); ghe(-1.2, 0, -2.2, 0.25); ghe(1.4, 0, -2.2, -0.25); ghe(0.1, 0.4, -3.8, 0);
-    const tuong = new THREE.Mesh(new THREE.CylinderGeometry(0.9, 1.1, 4.5, 12), toon(0x8a7a50)); tuong.position.set(0, 2.6, -5.5); s.add(tuong); mesh(new THREE.SphereGeometry(0.7, 12, 10), toon(0x8a7a50), s, [0, 5.3, -5.5]);
-    mesh(new THREE.CylinderGeometry(0.35, 0.28, 0.5, 14), toon(0x6a5a30), s, [0, 0.25, -1.2], { outline: true });
-    khoi(k, [0, 0.55, -1.2], { cao: 3, n: 30, co: 0.2, a: 0.3, gio: 0.1, toc: 0.25 });
-    for (const [x, z] of [[-4.5, -3], [4.5, -3], [-2.5, -4.6], [2.5, -4.6]]) { box(s, 0.1, 1.2, 0.1, toon(0x3a2a1a), [x, 0.6, z], { outline: false }); const pl = new THREE.PointLight(0xff9a50, 1.8, 6, 1.6); pl.position.set(x, 1.35, z); s.add(pl); const w = V(x, 1.32, z); k.capNhat.push(t => { k.FX.emit(w, 0.05, [1, 0.75, 0.35], 0.9); k.FX.emit(w, 0.5, [1, 0.5, 0.2], 0.25 + 0.03 * Math.sin(t * 13 + x)); }); }
-    return {};
-  },
+  // 'dai-dien' (B25/ B47 đại điện): chuyển sang engine/boicanh3.js (kiến trúc tông môn)
   'hnp-khu'(k, o) { // B26–B28 khu nhà Hằng Nhạc: lối đá giữa các nhà ngói (dọc trục x, "bắc" = +x = PHẢI), Tạp Vụ Xứ (-6, -4), dãy chum (-6..-2, -1.8), dãy nhà ký danh thấp (6..16, -4)
     const m = M(); const s = k.scene;
     biaRung(s, 0, 360, 46, 30, 51, [0, 0]);
