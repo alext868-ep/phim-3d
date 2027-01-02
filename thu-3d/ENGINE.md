@@ -139,3 +139,6 @@ Sinh lại: `python shot/mau-chuan/_viet.py && python giong.py mau-chuan`; Mac: 
 - Sân `tam_hop`: trống trong x −8…8, z 0,6…3,0 — dãy nhà đông choán x 4,5…7,5, z −3,4…0,6: đừng đặt người/máy vào đó. `duong-nui`: mặt đường ở |z|<1,4, đi chéo ra ngoài sẽ lún.
 - `khoi` nhận `tu`/`den` (giờ bắt đầu/thôi bốc) — trước đây khói luôn có từ đầu shot.
 - `vat` `lo-suoi` nay có ngọn lửa toon thật (`luaChay`: `to` cao lửa, `sang` độ hắt). Trại `quan-dao` `trai:true` ban đêm: lửa là nguồn sáng chính trên mặt, trăng tự yếu đi.
+- `hoa-cau` nay là cầu lửa có thân (lõi vàng, lưỡi lửa cuộn, đuôi khi bay). `may-den` {vi,r,tu,lau,tu_vi}: mây đen kéo tới che trời. `suong-mau` dày hơn.
+- Vật mới: `nhan-sam`, `hop-sam` (hộp gấm mở nắp, xoay y=180° so với mặt người cầm để nắp nằm phía trong), `dau-toc`. `quan-dao` `cayTo:[x,z]`: cây lớn có cành ngồi được tại [x−1.6, 3.2, z−0.62].
+- Trại `quan-dao`: thùng xe r=5 ở góc 0,36,72…: đứng trong r<4,2 hoặc đi qua khe 18°,54°,198°… kẻo lọt vào/đứng trên thùng xe. Danh sách `hu` dùng chung (LUA…): đừng `+=`, phải tạo list mới.

@@ -254,11 +254,17 @@ export function rongTuyet(k, o) {
     for (let i = 0; i < 40; i++) { const ph = (t * 0.7 + hash(i, 4)) % 1; const x = lerp(vg[0], vg[1], hash(i, 5)), z = lerp(vg[2], vg[3], hash(i, 6)); k.DUST.emit(V(x, 0.05 + ph * 0.8, z), 0.12 + ph * 0.2, [0.95, 0.96, 1], 0.5 * (1 - ph)); } });
 }
 // quả cầu lửa cỡ nắm tay trên lòng bàn tay (o.nv, o.tay) từ o.tu; o.nem [t, x,y,z]: bay tới điểm rồi tắt: o {nv, tay, tu, den, nem}; o.vi [x,y,z]: lơ lửng tự do (không cần người); o.quanh [nv, r, tốc, pha]: xoay quanh người; o.co: cỡ
-export function hoaCau(k, ctx, o) {
-  k.capNhat.push(t => { if (!trong(t, o)) return; const nv = o.nv && ctx.nv[o.nv]; let P; if (o.quanh) { const Q = ctx.nv[o.quanh[0]]; if (!Q) return; const an = t * (o.quanh[2] ?? 2) + (o.quanh[3] ?? 0); P = Q.root.position.clone().add(V(Math.cos(an) * o.quanh[1], 1.5 + Math.sin(an * 2) * 0.1, Math.sin(an) * o.quanh[1])); } else if (o.vi) P = V3(o.vi); else if (nv) P = nv.diem(o.tay || 'tayP').add(V(0, 0.08, 0)); else return; const a = Math.min(1, (t - (o.tu ?? 0)) / 0.3) * (o.co ?? 1);
+export function hoaCau(k, ctx, o) { // o {vi | nv+tay | quanh, tu, den, nem:[t,x,y,z], co, to}
+  const uni = { t: { value: 0 }, s: { value: (o.tu ?? 0) * 3.1 + (o.quanh?.[3] ?? 0) } }; const m = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: uni, vertexShader: 'varying vec2 u; void main(){ u = uv * 2.0 - 1.0; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+    fragmentShader: `varying vec2 u; uniform float t, s; float h(vec2 p){ return fract(sin(dot(p, vec2(41.3, 289.1))) * 4375.5); } float n(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f); return mix(mix(h(i), h(i + vec2(1, 0)), f.x), mix(h(i + vec2(0, 1)), h(i + vec2(1, 1)), f.x), f.y); }
+      void main(){ float r = length(u), g = n(u * 3.2 + vec2(s, -t * 3.2)) * 0.6 + n(u * 7.0 + vec2(-s, -t * 5.0)) * 0.4; float d = 0.5 + (g - 0.4) * 0.55 + max(0.0, u.y) * 0.18 * g - r; if (d < 0.0) discard; vec3 c = d > 0.36 ? vec3(1.0, 0.96, 0.72) : d > 0.2 ? vec3(1.0, 0.74, 0.22) : d > 0.07 ? vec3(1.0, 0.44, 0.08) : vec3(0.82, 0.16, 0.04); gl_FragColor = vec4(c, 0.96); }` })); m.renderOrder = 6; m.userData.khongTinh = 1; k.scene.add(m); let anh = false, truocP = null; const huongBay = V(0, 0, 0);
+  k.capNhat.push(() => { m.visible = anh; anh = false; });
+  k.capNhat.unshift(t => { if (!trong(t, o)) return; const nv = o.nv && ctx.nv[o.nv]; let P; if (o.quanh) { const Q = ctx.nv[o.quanh[0]]; if (!Q) return; const an = t * (o.quanh[2] ?? 2) + (o.quanh[3] ?? 0); P = Q.root.position.clone().add(V(Math.cos(an) * o.quanh[1], 1.5 + Math.sin(an * 2) * 0.1, Math.sin(an) * o.quanh[1])); } else if (o.vi) P = V3(o.vi); else if (nv) P = nv.diem(o.tay || 'tayP').add(V(0, 0.08, 0)); else return; const a = Math.min(1, (t - (o.tu ?? 0)) / 0.3) * (o.co ?? 1);
     if (o.nem && t >= o.nem[0]) { const u = clamp((t - o.nem[0]) / 0.5, 0, 1); P = P.lerp(V(o.nem[1], o.nem[2], o.nem[3]), u); P.y += Math.sin(Math.PI * u) * 0.3; if (u >= 1) return; }
-    for (let i = 0; i < 30; i++) { const ph = (t * 2 + hash(i, 1)) % 1; k.FX.emit(P.clone().add(V((hash(i, 2) - 0.5) * 0.08 * (1 - ph), ph * 0.14, (hash(i, 3) - 0.5) * 0.08 * (1 - ph))), (0.05 + 0.03 * (1 - ph)) * a, [1, 0.45 + 0.4 * (1 - ph), 0.12], 0.9 * (1 - ph)); }
-    k.FX.emit(P, 0.1 * a, [1, 0.9, 0.6], 1); k.FX.emit(P, 0.6 * a, [1, 0.5, 0.15], 0.35); });
+    anh = true; m.position.copy(P); m.scale.setScalar(0.34 * a * (o.to ?? 1)); m.quaternion.copy(k.camera.quaternion); uni.t.value = t; // thân cầu lửa: mặt phẳng hướng máy, lõi vàng + lưỡi lửa cuộn
+    if (truocP) { const v = P.clone().sub(truocP); if (v.length() > 0.02) huongBay.copy(v.normalize()); else huongBay.multiplyScalar(0.9); } truocP = P.clone(); const nhanh = huongBay.length() > 0.5;
+    for (let i = 0; i < 26; i++) { const ph = (t * 1.6 + hash(i, 1)) % 1; const q = P.clone().add(V((hash(i, 2) - 0.5) * 0.16 * a, 0, (hash(i, 3) - 0.5) * 0.16 * a)); if (nhanh) q.addScaledVector(huongBay, -ph * 1.3 * a); q.y += ph * (nhanh ? 0.15 : 0.45) * a; k.FX.emit(q, (0.07 * (1 - ph) + 0.01) * a, [1, 0.35 + 0.4 * (1 - ph), 0.1], 0.55 * (1 - ph)); }
+    k.FX.emit(P, 0.55 * a, [1, 0.42, 0.1], 0.22); });
 }
 // hơi nước bốc mù mịt (chum tuyết tan): o {vi, tu, den, r}
 export function hoiNuoc(k, o) {
@@ -534,7 +540,8 @@ export function suongMau(k, ctx, o) {
   const C = V3(o.chau || [0, 2, 0]);
   k.capNhat.push(t => { if (t > (o.den ?? 1e9)) return; const tc = o.tu_chau ?? 1e9; const nu = o.nuot && ctx.nv[o.nuot[1]];
     for (const [t0, x, y, z] of (o.diem || [])) { const d = t - t0; if (d < 0) continue; const tu = clamp((t - tc) / 1.2, 0, 1); if (tu >= 1) continue;
-      for (let i = 0; i < 70; i++) { const a = hash(i, t0 * 10) * 6.283, e = (hash(i, 7) - 0.3) * 1.6, r = Math.min(1, d / 0.35) * (0.6 + hash(i, 8) * 0.9); const P = V(x + Math.cos(a) * Math.cos(e) * r, y + Math.sin(e) * r * 0.8 + Math.sin(t * 3 + i) * 0.08, z + Math.sin(a) * Math.cos(e) * r).lerp(C, tu * tu); k.DUST.emit(P, (0.14 + hash(i, 9) * 0.12) * (1 - tu * 0.7), [0.5, 0.03, 0.04], 0.55 * (1 - tu * 0.5)); } }
+      for (let i = 0; i < 26; i++) { const a = hash(i, 21) * 6.283, r = Math.min(1, d / 0.45) * (0.25 + hash(i, 22) * 0.75); k.DUST.emit(V(x + Math.cos(a) * r, y + (hash(i, 23) - 0.4) * 1.3 * Math.min(1, d / 0.45), z + Math.sin(a) * r).lerp(C, tu * tu), (0.5 + hash(i, 24) * 0.4) * (1 - tu * 0.8), [0.42, 0.02, 0.035], 0.3 * (1 - tu * 0.6)); } // màn sương đỏ
+      for (let i = 0; i < 150; i++) { const a = hash(i, t0 * 10) * 6.283, e = (hash(i, 7) - 0.3) * 1.6, r = Math.min(1, d / 0.35) * (0.6 + hash(i, 8) * 0.9); const P = V(x + Math.cos(a) * Math.cos(e) * r, y + Math.sin(e) * r * 0.8 + Math.sin(t * 3 + i) * 0.08, z + Math.sin(a) * Math.cos(e) * r).lerp(C, tu * tu); k.DUST.emit(P, (0.05 + hash(i, 9) * 0.1) * (1 - tu * 0.5), [0.55, 0.03, 0.04], 0.55 * (1 - tu * 0.5)); } }
     if (t >= tc) { let P = C.clone(); const a = Math.min(1, (t - tc) / 1.0); if (nu && t >= o.nuot[0]) { const u = clamp((t - o.nuot[0]) / 0.5, 0, 1); P = P.lerp(nu.diem('dau').add(V(0, -0.08, 0.05)), u * u); if (u >= 1) return; } k.FX.emit(P, 0.09 * a, [1, 0.85, 0.3], 1); k.FX.emit(P, 0.35 * a, [0.9, 0.2, 0.1], 0.5); for (let i = 0; i < 12; i++) { const an = t * 4 + i * 0.52; k.FX.emit(P.clone().add(V(Math.cos(an) * 0.14, Math.sin(an * 1.3) * 0.1, Math.sin(an) * 0.14)), 0.025, [1, 0.8, 0.3], 0.8 * a); } } });
 }
 // lửa trại / lò lửa: ngọn lửa toon nhiều lớp (cam → vàng → lõi sáng) uốn theo nhiễu, tàn lửa bay, đèn hắt cam bập bùng. goc = vật chứa (lò), o {to: cao ngọn lửa (m), sang: độ hắt sáng}
@@ -552,4 +559,10 @@ export function luaChay(k, goc, o = {}) {
     const P = C.clone().add(V(0, 0.3, 0)); k.FX.emit(P.clone().add(V(0, H * 0.35, 0)), H * 1.5 * ba, [1, 0.45, 0.12], 0.16);
     for (let i = 0; i < 14; i++) { const ph = (t * (0.35 + hash(i, 1) * 0.3) + hash(i, 2)) % 1; k.FX.emit(P.clone().add(V(Math.sin(i * 2.3 + ph * 5) * 0.16 * (1 + ph), H * 0.5 + ph * H * 2.4, Math.cos(i * 1.7 + ph * 4) * 0.16 * (1 + ph))), 0.018, [1, 0.6, 0.2], 0.95 * (1 - ph)); }
     for (let i = 0; i < 10; i++) { const ph = (t * 0.28 + i / 10) % 1; k.DUST.emit(P.clone().add(V(Math.sin(i + ph * 3) * 0.15 + ph * 0.4, H + ph * H * 3, 0)), H * (0.25 + ph * 0.7), [0.3, 0.28, 0.3], 0.1 * Math.sin(Math.PI * ph)); } });
+}
+// mây đen cuồn cuộn kéo tới che trời, chớp tím lập loè bên trong: o {vi: tâm, r: bán kính, tu, tu_vi: nơi kéo tới từ đó, lau}
+export function mayDen(k, o) {
+  const B = V3(o.vi), A = V3(o.tu_vi || [B.x + 14, B.y + 6, B.z + 12]), R = o.r ?? 9;
+  k.capNhat.push(t => { if (!trong(t, o)) return; const u = clamp((t - (o.tu ?? 0)) / (o.lau ?? 2), 0, 1), e = u * u * (3 - 2 * u), C = A.clone().lerp(B, e); const nhay = Math.max(0, Math.sin(t * 5.3) * Math.sin(t * 13.1 + 1) - 0.45) * 1.6;
+    for (let i = 0; i < 190; i++) { const a = hash(i, 1) * 6.283 + t * (0.25 + 0.5 * (1 - hash(i, 2))), r = R * Math.sqrt(hash(i, 2)), day = 1 - r / R; const P = C.clone().add(V(Math.cos(a) * r, (hash(i, 3) - 0.5) * R * 0.3 * (0.4 + day) - day * R * 0.12, Math.sin(a) * r * 0.55)); const s = R * (0.13 + hash(i, 4) * 0.13), g = 0.1 + hash(i, 5) * 0.15 + (hash(i, 3) < 0.35 ? 0.1 : 0) + nhay * day * 0.5; k.DUST.emit(P, s, [g * 0.95, g * 0.88, g * 1.25], 0.55 * (0.3 + 0.7 * e)); } });
 }

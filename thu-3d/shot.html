@@ -24,7 +24,7 @@ import { DienAnh, chuThe } from './engine/dienanh.js';
 import { phapTran, kiemKhi, vongChem, vetTay, vaCham, hatLinh } from './engine/hieuung3.js';
 import { taoHo, nguaXe, taoThu } from './engine/thucanh.js';
 import './engine/boicanh2.js'; // bối cảnh chương 11–20 (tự đăng ký vào BOICANH)
-import { thoNap, mayBay, phuChan, camChe, hutNuoc, suongGia, thanThuc, phuBay, mua, muaHut, toLinhKhi, noiCong, linhDich, tanCong, ganXanh, ranKinh, kienBo, tapChat, quangBac, luaNgon, luaChay, vetNut, danLuc, banTayKhi, nuocDen, soiKhi, vatBay, hutTui, tuyet, rongTuyet, hoaCau, hoiNuoc, suongDen, maTroi, ngocGian, damBong, manSang, manChan, retKhong, rongTim, songCamChe, khiDen, quangDo, nguHanh, daoTang, senKiem, thuyMac, mangXa, nuiDen, phunKhi, suongMau } from './engine/hieuung2.js';
+import { thoNap, mayBay, phuChan, camChe, hutNuoc, suongGia, thanThuc, phuBay, mua, muaHut, toLinhKhi, noiCong, linhDich, tanCong, ganXanh, ranKinh, kienBo, tapChat, quangBac, luaNgon, luaChay, mayDen, vetNut, danLuc, banTayKhi, nuocDen, soiKhi, vatBay, hutTui, tuyet, rongTuyet, hoaCau, hoiNuoc, suongDen, maTroi, ngocGian, damBong, manSang, manChan, retKhong, rongTim, songCamChe, khiDen, quangDo, nguHanh, daoTang, senKiem, thuyMac, mangXa, nuiDen, phunKhi, suongMau } from './engine/hieuung2.js';
 import { gianHoLo, bongNguoi } from './engine/boicanh2.js';
 import { chiaPhuDe } from './engine/phude.js';
 import * as kiemTra from './engine/kiemtra.js';
@@ -56,6 +56,7 @@ for (const [i, h] of (S.hu || []).entries()) {
   else if (h.loai === 'bui-nang') buiNang(k, h);
   else if (h.loai === 'dom-sang') domSang(k, h);
   else if (h.loai === 'khoi') khoi(k, h.vi, h);
+  else if (h.loai === 'may-den') mayDen(k, h);
   else if (h.loai === 'ghe') ghe(k.scene, h.vi, h.cao || 0.42, deg(h.huong || 0));
   else if (h.loai === 'ban') banGhe(k.scene, h.vi, deg(h.huong || 0), h);
   else if (h.loai === 'den-dau') denDau(k, k.scene, h.vi);

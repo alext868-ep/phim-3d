@@ -24,8 +24,8 @@
     {
      "hd": "dung",
      "vi": [
-      -2.8,
-      8.6
+      -2.3,
+      8.7
      ],
      "huong": -90,
      "tay": "buong"
@@ -38,8 +38,8 @@
     {
      "hd": "dung",
      "vi": [
-      1.98,
-      9.98
+      2.8,
+      10.0
      ],
      "huong": 40,
      "tay": "buong"
@@ -52,8 +52,8 @@
     {
      "hd": "dung",
      "vi": [
-      2.48,
-      10.58
+      3.7,
+      10.7
      ],
      "huong": 160,
      "tay": "buong"
@@ -63,7 +63,17 @@
    "bieucam_co": {
     "surprised": 0.9,
     "sad": 0.7
-   }
+   },
+   "nhin": [
+    [
+     0,
+     [
+      5.515961998958188,
+      1.45,
+      7.135973903246528
+     ]
+    ]
+   ]
   },
   "ds": {
    "ma": "duong-sam",
@@ -113,8 +123,8 @@
     {
      "hd": "quy",
      "vi": [
-      -5.6,
-      8.6
+      -4.1,
+      7.5
      ],
      "huong": 60
     }
@@ -327,7 +337,7 @@
     "nv": "lln",
     "bo": "dau",
     "goc": -20,
-    "xa": 0.7,
+    "xa": 1.0,
     "cao": 0
    },
    "nhin": {
@@ -335,11 +345,11 @@
     "bo": "dau",
     "lech": [
      0,
-     -0.04,
+     -0.05,
      0
     ]
    },
-   "fov": 26
+   "fov": 28
   }
  ],
  "thoai": [
@@ -355,5 +365,6 @@
    "text": "Hồi nhỏ, Lưu Lão Ngũ từng dự khảo hạch của môn phái tu tiên; bị loại, mới bước vào giang hồ. Ký ức ấy ám ảnh y rất sâu."
   }
  ],
- "ma": "s31"
+ "ma": "s31",
+ "cuu_khung": false
 }
