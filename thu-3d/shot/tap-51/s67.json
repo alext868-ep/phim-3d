@@ -1,7 +1,7 @@
 {
  "dai": 4.0,
  "boicanh": "man-hoang",
- "gio": "sang",
+ "gio": "sang-suong",
  "bc": {},
  "nv": {
   "vl": {
@@ -101,5 +101,7 @@
    "nv": "tn"
   }
  ],
- "ma": "s67"
+ "ma": "s67",
+ "hk": {},
+ "hu": []
 }

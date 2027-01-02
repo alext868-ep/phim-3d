@@ -1,7 +1,7 @@
 {
  "dai": 4.0,
  "boicanh": "man-hoang",
- "gio": "sang",
+ "gio": "sang-suong",
  "bc": {},
  "hu": [
   {
@@ -170,5 +170,6 @@
    "fov": 58
   }
  ],
- "ma": "s77"
+ "ma": "s77",
+ "hk": {}
 }

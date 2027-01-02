@@ -81,28 +81,50 @@
  },
  "may": [
   {
-   "t": 0,
    "vi": {
     "nv": "km",
     "bo": "nguc",
-    "goc": -25,
-    "xa": 1.1,
-    "cao": 0
+    "goc": -24,
+    "xa": 1.9,
+    "cao": 0.1
    },
    "nhin": {
     "nv": "km",
     "bo": "nguc",
     "lech": [
      0,
-     -0.04,
+     -0.12,
      0
     ]
    },
-   "fov": 30
+   "fov": 42,
+   "t": 0
+  },
+  {
+   "vi": {
+    "nv": "km",
+    "bo": "dau",
+    "goc": 22,
+    "xa": 1.05,
+    "cao": 0
+   },
+   "nhin": {
+    "nv": "km",
+    "bo": "dau",
+    "lech": [
+     0,
+     -0.06,
+     0
+    ]
+   },
+   "fov": 31,
+   "t": 2.0
   }
  ],
  "hk": {
   "loc": "sepia(0.35) saturate(0.8) brightness(1.05)"
  },
- "ma": "s80"
+ "ma": "s80",
+ "cuu_khung": false,
+ "phu_thoai": false
 }

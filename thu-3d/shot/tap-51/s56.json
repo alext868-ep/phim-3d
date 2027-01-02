@@ -549,5 +549,8 @@
    "fov": 46
   }
  ],
- "ma": "s56"
+ "ma": "s56",
+ "hk": {},
+ "may_danh": false,
+ "tran_tu_dong": false
 }

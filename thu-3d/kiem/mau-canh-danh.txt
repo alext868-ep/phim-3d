@@ -43,3 +43,15 @@ ke: qc4 chìm 0.30m → bù; qc1 chìm 0.30m → bù
 ke: tay tl che mặt t=0.2 → engine hạ tay (sửa shot cho gọn)
 ke: máy mốc 5 (toan-canh) vướng khối → xoay 15°
 kf: qc7 chìm 0.30m → bù
+kb: qc0 chìm 0.30m → bù
+kb: tay tl che mặt t=0.8 → engine hạ tay (sửa shot cho gọn)
+ka: qc5 chìm 0.30m → bù; qc0 chìm 0.30m → bù; qc1 chìm 0.30m → bù
+ka: tay lp che mặt t=3.0 → engine hạ tay (sửa shot cho gọn)
+kc: qc1 chìm 0.30m → bù
+kc: tay tl che mặt t=0.2 → engine hạ tay (sửa shot cho gọn)
+kc: tay lp che mặt t=2.3 → engine hạ tay (sửa shot cho gọn)
+kd: tay lp che mặt t=0.4 → engine hạ tay (sửa shot cho gọn)
+ke: qc0 chìm 0.30m → bù
+ke: tay tl che mặt t=0.2 → engine hạ tay (sửa shot cho gọn)
+ke: máy mốc 1 cắt đầu → ngóc máy (tl, t=1.5)
+ke: máy mốc 4 (toan-canh) vướng khối → xoay 15°
