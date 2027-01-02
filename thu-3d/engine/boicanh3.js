@@ -1,8 +1,8 @@
 // Bối cảnh kiến trúc tông môn (phiên phim-kien-truc, 02/01/2027): dùng thư viện engine/kientruc.js. Đăng ký thẳng vào BOICANH.
-import { THREE, V, hash, toon, mesh, box, deg, canvasTex } from './core.js';
+import { THREE, V, hash, rnd, toon, mesh, box, deg, canvasTex } from './core.js';
 import { tiaSang, daMat, nhieu } from './chatlieu.js';
 import { BOICANH, nuiXa, tungDep, manSuong, khoi, cay } from './boicanh.js';
-import { dien, phong, lauCac, thap, dinh, baiLau, hanhLang, cauVom, bacDa, nenDai, lanCan, luHuong, denDa, coPhuon, quanTheNui, texLat, bienHieu, texTaoTinh, texBichHoa, tuongTienHien, cotDien, gheTL, denDong, maiCong, suTuDa, nhaDo, phoXa as KT_phoXa } from './kientruc.js';
+import { dien, phong, lauCac, thap, dinh, baiLau, hanhLang, cauVom, bacDa, nenDai, lanCan, luHuong, denDa, coPhuon, quanTheNui, texLat, bienHieu, texTaoTinh, texBichHoa, tuongTienHien, cotDien, gheTL, denDong, maiCong, suTuDa, nhaDo, phoXa as KT_phoXa, nuiDa, phoiCanhXa, mT as KT_mT } from './kientruc.js';
 const _c = {}; const giaM2 = (k, f) => _c[k] || (_c[k] = f());
 
 // bàn thử thư viện (không dùng trong phim): hàng mẫu điện/ lầu/ tháp/ đình/ bài lâu/ cầu trên sân lát đá
@@ -40,7 +40,7 @@ BOICANH['dai-dien'] = (k, o) => {
   for (const x of [-6, -3, 3, 6]) for (const z of [-4, 2]) cotDien(s, [x, 0, z], 7, 0.28, { rong: Math.abs(x) === 3 && z === -4 });
   // mặt sau: bích hoạ sơn thuỷ, biển lớn, tượng tổ sư trên bệ cao
   mesh(new THREE.PlaneGeometry(11, 4.2), toon(0xffffff, texBichHoa(5)), s, [0, 3.4, -5.98], { cast: false });
-  bienHieu(s, '恒岳殿', [0, 6.15, -5.9], { w: 3.6, h: 1.0 });
+  bienHieu(s, o.bien || '恒岳殿', [0, 6.15, -5.9], { w: 3.6, h: 1.0 }); // bc.bien: tên điện (vd '玄道殿' đại điện Huyền Đạo Tông)
   tuongTienHien(s, [0, 0.4, -5.2], { co: 1.35, seed: 1, haoQuang: true });
   // hai dãy tượng tiên hiền dọc vách (mặt quay vào lòng điện)
   for (const sx of [-1, 1]) for (let i = 0; i < 6; i++) tuongTienHien(s, [sx * 8.1, 0, -4.6 + i * 2.2], { rot: -sx * Math.PI / 2, co: 1.05, seed: i * 2 + (sx > 0 ? 1 : 0), mau: i % 2 ? 0x9a7a44 : 0xb08a40 });
@@ -143,4 +143,61 @@ BOICANH['tang-kinh'] = (k, o) => {
   k.capNhat.push(t => { for (let i = 0; i < 80; i++) k.DUST.emit(V((hash(i, 1) - 0.5) * 12, 1 + hash(i, 2) * 9 + Math.sin(t * 0.3 + i) * 0.2, -22 + hash(i, 3) * 26), 0.05, [1, 0.95, 0.82], 0.5); });
   const pl = new THREE.PointLight(0xffc880, 2.2, 20, 1.5); pl.position.set(0, 6, -12); s.add(pl); if (/dem|chang/.test(k.gio || '')) { s.add(new THREE.AmbientLight(0x7a5a40, 0.9)); for (const z of [-15, -5]) { const l = new THREE.PointLight(0xffb070, 3, 14, 1.4); l.position.set(0, 4, z); s.add(l); } } // đêm: đèn lồng trong lầu sách
   return {};
+};
+
+// ---------- B86 ngoài Quyết Minh cốc (T57–60) ----------
+// Trục: miệng cốc ở −z. Hai núi cao tâm x ±19 z −42 kẹp lối nhỏ |x| < 3 chạy z −22 → −58; cuối lối trận bát giác khắc đá tâm (0, 0.05, −62) bán kính 7.
+// Đồi thấp trống cho người đứng: z −18 … 18, |x| < 30. Thị trấn lều sạp: z 28 … 60 (phố chính dọc z, |x| < 3 để trống). Quyết Minh cốc (vành núi hình hồ lô, sương trong lòng) sau miệng: tâm z −100 và −160.
+// bc.tran: [[t, mức 0..1], …] trận sáng; bc.pho:false bỏ thị trấn; bc.nguoi: số bóng tu sĩ đứng rải trên đồi (quần chúng qua CHO_NGUOI do shot tự thêm)
+BOICANH['ngoai-coc'] = (k, o) => {
+  const s = k.scene;
+  { const g = new THREE.PlaneGeometry(260, 260, 90, 90), P = g.attributes.position; for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i), z = -y; let h = 1.6 * Math.sin(x * 0.045 + 1.3) * Math.cos(z * 0.05) + 0.8 * Math.sin(x * 0.11 + z * 0.07); h *= Math.min(1, Math.max(0, (Math.hypot(x, z - 0) - 14) / 25)); if (Math.abs(x) < 4 && z < -18) h = 0; P.setZ(i, h); } g.computeVertexNormals();
+    const co = canvasTex(512, 512, (c, w, h) => { c.fillStyle = '#6a7a48'; c.fillRect(0, 0, w, h); const r = rnd(41); for (let i = 0; i < 3200; i++) { c.fillStyle = `rgba(${[[88, 104, 58], [120, 122, 78], [70, 84, 48], [138, 124, 88]][i % 4].join(',')},${0.2 + r() * 0.3})`; c.fillRect(r() * w, r() * h, 2 + r() * 6, 1 + r() * 3); } }); co.wrapS = co.wrapT = THREE.RepeatWrapping; co.repeat.set(40, 40);
+    mesh(g, toon(0xffffff, co), s, [0, 0, 0], { rot: [-Math.PI / 2, 0, 0], cast: false }); }
+  { const t = texLat('#b8b0a0', 1).clone(); t.needsUpdate = true; t.repeat.set(1.5, 14); mesh(new THREE.PlaneGeometry(5.5, 42), toon(0xffffff, t), s, [0, 0.03, -40], { rot: [-Math.PI / 2, 0, 0], cast: false }); } // lối nhỏ lát đá
+  // hai núi canh miệng cốc + vành núi hồ lô
+  for (const sx of [-1, 1]) nuiDa(s, [sx * 19, 0, -42], { r: 10, h: 62, seed: 30 + sx, mau: 0x6e7466, co: 0x56704a, n: 6, tung: 3 }).userData.tung?.forEach(([x, y, z, c]) => tungDep(s, x, z, c, Math.round(x + z)).position.y = y);
+  const hoLo = [[0, -100, 30], [0, -165, 46]]; for (const [cx, cz, R] of hoLo) for (let i = 0; i < 14; i++) { const a = i / 14 * Math.PI * 2; if (cz === -100 && Math.abs(Math.sin(a)) > 0.92 && Math.cos(a) > -0.2 && a > Math.PI) continue; const x = cx + Math.cos(a) * R, z = cz + Math.sin(a) * R; if (z > -70 && Math.abs(x) < 20) continue; phoiCanhXa(k, nuiDa(s, [x, 0, z], { r: 9 + hash(i, cz) * 5, h: 40 + hash(i, cz + 1) * 30, seed: i + cz, mau: 0x6a7266, co: 0x526c48, n: 5, xa: true }), 0.3); }
+  if (k.DUST) { const mau = /dem/.test(k.gio || '') ? [0.3, 0.35, 0.5] : [0.9, 0.92, 0.95]; const M = []; for (const [cx, cz, R] of hoLo) for (let i = 0; i < 40; i++) { const a = hash(i, cz) * 6.283, r = Math.sqrt(hash(i, cz + 2)) * R * 0.85; M.push([cx + Math.cos(a) * r, 6 + hash(i, cz + 3) * 14, cz + Math.sin(a) * r, 14 + hash(i, cz + 4) * 10]); } k.capNhat.push(t => { for (const [x, y, z, c] of M) k.DUST.emit(V(x + Math.sin(t * 0.07 + z) * 3, y, z), c, mau, 0.42); }); } // sương phủ lòng cốc
+  // trận bát giác khắc đá cuối lối
+  const TT = V(0, 0.05, -62), RT = 7;
+  const texTran = (sang) => canvasTex(1024, 1024, (c, w, h) => { const cx = w / 2, cy = h / 2; if (!sang) { c.fillStyle = '#7e786c'; c.fillRect(0, 0, w, h); } else c.clearRect(0, 0, w, h);
+    const net = sang ? 'rgba(160,255,220,0.95)' : 'rgba(40,36,30,0.85)'; c.strokeStyle = net; c.fillStyle = net;
+    const bat = (r, lw) => { c.lineWidth = lw; c.beginPath(); for (let i = 0; i <= 8; i++) { const a = i / 8 * Math.PI * 2 + Math.PI / 8; const x = cx + Math.cos(a) * r, y = cy + Math.sin(a) * r; i ? c.lineTo(x, y) : c.moveTo(x, y); } c.stroke(); };
+    bat(500, 14); bat(470, 4); bat(330, 8); bat(300, 3); bat(150, 6); c.lineWidth = 5; c.beginPath(); c.arc(cx, cy, 90, 0, 7); c.stroke();
+    c.font = 'bold 86px serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; const QUE = '☰☱☲☳☴☵☶☷'; for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2; c.save(); c.translate(cx + Math.cos(a) * 400, cy + Math.sin(a) * 400); c.rotate(a + Math.PI / 2); c.fillText(QUE[i], 0, 0); c.restore(); c.save(); c.translate(cx + Math.cos(a) * 225, cy + Math.sin(a) * 225); c.rotate(a + Math.PI / 2); c.font = 'bold 54px serif'; c.fillText('封禁鎮守乾坤'[i % 6], 0, 0); c.restore(); c.font = 'bold 86px serif'; c.lineWidth = 3; c.beginPath(); c.moveTo(cx + Math.cos(a) * 150, cy + Math.sin(a) * 150); c.lineTo(cx + Math.cos(a) * 300, cy + Math.sin(a) * 300); c.stroke(); }
+    c.beginPath(); c.arc(cx, cy, 90, -Math.PI / 2, Math.PI / 2); c.arc(cx, cy + 45, 45, Math.PI / 2, -Math.PI / 2, true); c.arc(cx, cy - 45, 45, Math.PI / 2, -Math.PI / 2); c.fill(); });
+  { const g = new THREE.CylinderGeometry(RT, RT + 0.3, 0.35, 8); g.rotateY(Math.PI / 8); const mats = [KT_mT(0x9a9486, 'da'), toon(0xffffff, texTran(false)), KT_mT(0x9a9486, 'da')]; const m = new THREE.Mesh(g, mats); m.position.set(TT.x, 0.17, TT.z); m.receiveShadow = true; s.add(m); }
+  const sang = new THREE.Mesh(new THREE.CircleGeometry(RT * 1.02, 8), new THREE.MeshBasicMaterial({ map: texTran(true), transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, fog: false })); sang.rotation.x = -Math.PI / 2; sang.rotation.z = Math.PI / 8; sang.position.set(TT.x, 0.37, TT.z); s.add(sang);
+  const denT = new THREE.PointLight(0x9fffd8, 0, 30, 1.3); denT.position.set(TT.x, 3, TT.z); s.add(denT);
+  k.capNhat.push(t => { let m0 = 0; for (const [tt, v] of (o.tran || [])) if (t >= tt) m0 = v; const f = m0 * (0.85 + 0.15 * Math.sin(t * 3)); sang.material.opacity = f; denT.intensity = 14 * f; if (f > 0.05) for (let i = 0; i < 30; i++) { const a = hash(i, 5) * 6.283, r = hash(i, 6) * RT, ph = (t * 0.4 + hash(i, 7)) % 1; k.FX.emit(V(TT.x + Math.cos(a) * r, 0.4 + ph * 6 * f, TT.z + Math.sin(a) * r), 0.12, [0.6, 1, 0.85], 0.6 * f * (1 - ph)); } });
+  // rừng thưa trên đồi (chừa đồi trước mặt cốc cho người đứng)
+  for (let i = 0; i < 46; i++) { const x = (hash(i, 51) - 0.5) * 160, z = (hash(i, 52) - 0.5) * 120 + 10; if (Math.abs(x) < 32 && z > -22 && z < 22) continue; if (Math.abs(x) < 24 && z < -20) continue; if (Math.abs(x) < 18 && z > 24 && z < 64) continue; (i % 3 ? tungDep(s, x, z, 1.3 + hash(i, 53), i + 900) : cay(s, [x, 0, z], 1.4 + hash(i, 54), i + 900)); }
+  // thị trấn giao dịch: phố chính dọc z (|x| < 3 trống), sạp gỗ mái vải hai bên, lều, cờ hiệu các phái, vài nhà gỗ phía sau
+  if (o.pho !== false) { const vai = [0xb8402a, 0x3a6a9a, 0xd8b050, 0x5a8a4a, 0x8a4a9a, 0x2a5a5a], goS = toon(0x7a5434), goT = toon(0x4a3220);
+    for (let i = 0; i < 16; i++) { const sd = i % 2 ? 1 : -1, z = 30 + Math.floor(i / 2) * 4, g = new THREE.Group(); g.position.set(sd * 4.6, 0, z); g.rotation.y = sd > 0 ? -Math.PI / 2 : Math.PI / 2; s.add(g);
+      box(g, 3.0, 0.08, 1.1, goS, [0, 0.82, 0], { outline: 0.005 }); for (const [a, b] of [[-1.4, -0.5], [1.4, -0.5], [-1.4, 0.5], [1.4, 0.5]]) box(g, 0.08, 0.82, 0.08, goT, [a, 0.41, b], { outline: false }); for (const a of [-1.5, 1.5]) box(g, 0.08, 2.5, 0.08, goT, [a, 1.25, -0.75], { outline: false });
+      mesh(new THREE.BoxGeometry(3.3, 1.7, 0.03), toon(vai[i % 6]), g, [0, 2.25, -0.1], { rot: [-1.1, 0, 0], outline: 0.006 }).receiveShadow = false;
+      for (let q = 0; q < 6; q++) { const loai = (i + q) % 3; mesh(loai === 0 ? new THREE.OctahedronGeometry(0.12) : loai === 1 ? new THREE.CylinderGeometry(0.07, 0.09, 0.22, 8) : new THREE.BoxGeometry(0.3, 0.06, 0.2), loai === 0 ? new THREE.MeshBasicMaterial({ color: [0x9affd8, 0xffd070, 0xc09aff][q % 3] }) : toon([0x6a8aa0, 0xc8b070, 0x8a5a3a][q % 3]), g, [-1.2 + q * 0.45, 0.95, (q % 2) * 0.2 - 0.1], { outline: loai === 0 ? false : 0.003 }); } } // quặng sáng, bình đan, pháp bảo
+    for (let i = 0; i < 8; i++) { const sd = i % 2 ? 1 : -1, z = 32 + Math.floor(i / 2) * 8, g = new THREE.Group(); g.position.set(sd * (10 + hash(i, 61) * 3), 0, z); s.add(g); mesh(new THREE.ConeGeometry(2.0, 1.4, 6, 1, true), toon([0xe8e0d0, 0xd8d0c0, 0xc8b89a][i % 3], null, { side: THREE.DoubleSide }), g, [0, 2.7, 0], { outline: 0.008 }); mesh(new THREE.CylinderGeometry(2.0, 2.0, 2.0, 6, 1, true), toon([0xe8e0d0, 0xd8d0c0, 0xc8b89a][i % 3], null, { side: THREE.DoubleSide }), g, [0, 1.0, 0], { outline: false }); box(g, 1.2, 1.8, 0.05, toon(0x2a2018), [0, 0.9, 2.0], { outline: false, rot: [0, 0, 0] }); } // lều tu sĩ
+    const coMau = ['#2a4a8a', '#8a2a2a', '#d8b040', '#2a6a4a', '#5a2a6a', '#222']; for (let i = 0; i < 10; i++) { const sd = i % 2 ? 1 : -1; coPhuon(s, [sd * 7.2, 0, 29 + i * 3.2], { cao: 6, mau: coMau[i % 6], chu: ['玄道', '天道', '合歡', '無風', '縹緲', '滕'][i % 6] }); }
+    for (let i = 0; i < 10; i++) { const sd = i % 2 ? 1 : -1; phong(s, { vi: [sd * 17, 0, 30 + Math.floor(i / 2) * 7], huong: -sd * 90, w: 6, d: 4, h: 2.6, ngoi: 'xam', xa: true, nen: 0.3 }); }
+    k.capNhat.push(t => { for (let i = 0; i < 4; i++) { const ph = (t * 0.15 + i / 4) % 1; k.DUST.emit(V(-10 + i * 6 + ph, 2 + ph * 6, 44 + i * 3), 1 + ph * 2, [0.8, 0.78, 0.74], 0.3 * (1 - ph)); } }); }
+  nuiXa(k, { lop: [[150, 35, '#7a8aa0', 3], [210, 55, '#98a8bc', 5]] });
+  return { tran: [TT.x, TT.y, TT.z], loi: [0, 0, -30], doi: [0, 0, 0], pho: [0, 0, 44] };
+};
+
+// ---------- Huyền Đạo Tông (T60): sân đá trước đại điện ngói lam 玄道殿, hai dãy phòng ngói lam, lư hương, đèn đá, cờ lam; hậu cảnh quần thể núi ngói lam ----------
+// Trục: đại điện ở −z (bậc tới z ≈ −9,6), sân lát đá |x| < 14, z −9 … 12 trống cho người; dãy phòng x ±16 quay vào sân. Bên trong điện: dùng `dai-dien` với bc { bien: '玄道殿' }.
+BOICANH['huyen-dao'] = (k, o) => {
+  const s = k.scene, dem = /dem|chang/.test(k.gio || '');
+  mesh(new THREE.PlaneGeometry(200, 200), toon(0x7a7a6a), s, [0, -0.02, 0], { rot: [-Math.PI / 2, 0, 0], cast: false });
+  { const t = texLat('#c8c2b4', 1).clone(); t.needsUpdate = true; t.repeat.set(9, 7); mesh(new THREE.PlaneGeometry(34, 28), toon(0xffffff, t), s, [0, 0.01, 0], { rot: [-Math.PI / 2, 0, 0], cast: false }); }
+  dien(s, { vi: [0, 0, -17], gian: 7, rg: 3.2, sau: 3, cot: 4.2, nen: 2.0, kep: true, kieu: 'vu', ngoi: 'lam', bien: '玄道殿', den: dem, sang: dem });
+  for (const sx of [-1, 1]) { phong(s, { vi: [sx * 17.5, 0, 0], huong: -sx * 90, w: 18, d: 4.5, h: 3.2, ngoi: 'lam', hien: true, nen: 0.45, sangDen: dem }); coPhuon(s, [sx * 6, 0, -6], { cao: 8, mau: '#2a4a8a', chu: '玄道' }); luHuong(s, [sx * 3.5, 0, -4], 1.1); denDa(s, [sx * 9, 0, 6], 1.2, { sang: dem }); }
+  baiLau(s, { vi: [0, 0, 14], rong: 12, cao: 8, chu: '玄道宗', ngoi: 'lam' });
+  for (const sx of [-1, 1]) for (let i = 0; i < 3; i++) tungDep(s, sx * (24 + i * 4), -10 + i * 9, 1.6, i * 7 + sx);
+  quanTheNui(k, { vi: [0, 0, -175], cao: 115, tang: 5, ten: '玄道', sonMon: '玄道宗', ngoi: 'lam', ngoiDinh: 'lam', suong: 0.45 });
+  nuiXa(k, { lop: [[150, 35, '#7a8aa0', 3], [210, 55, '#98a8bc', 5]] });
+  return { dien: [0, 2.0, -9.6], san: [0, 0, 2], cong: [0, 0, 14] };
 };

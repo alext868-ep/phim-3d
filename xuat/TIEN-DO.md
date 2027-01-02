@@ -147,6 +147,12 @@ Hệ thống mới: công thức `shot/tran_dau.py` (6 pha biến nhịp, tự k
 2. **Đạt → RENDER LẠI CÁC TRẬN** (phim-3d viết lại khối đánh bằng `tran_dau`, rồi Mac render nháp → nét), theo số shot đánh hiện có: **T39 (39 shot), T35 (30), T37 (30), T42 (17), T38 (16), T46 (12), T24 (11), T29 (9), T03, T06, T34, T47 (6–7), T02, T13, T20, T25, T28 (5)**, rồi T04, T05, T08, T11, T15, T17, T18, T22, T26, T27, T40 (3–4) và các tập 1–2 shot (T01, T07, T09, T10, T12, T14, T19, T21, T30, T32, T36, T44, T48, T50). Gộp vào đợt render lại v2 cùng kiến trúc/ cầm nắm.
 
 
+## BỐI CẢNH MỚI SẴN CHO T57–60 (phim-kien-truc 02/01/2027) — phim-3d dùng khi viết shot
+- `ngoai-coc` = B86 ngoài Quyết Minh cốc: đồi, miệng cốc hai núi + lối nhỏ, **trận bát giác** (`bc.tran` sáng dần), thị trấn giao dịch lều sạp cờ hiệu, vành núi hồ lô sương (máy trên cao).
+- `huyen-dao` = sân + đại điện Huyền Đạo Tông (ngói lam); bên trong điện: `dai-dien` + `bc.bien: '玄道殿'`; phòng Liễu Mi: `trong-nha` (cuaSang, đêm).
+- Lưu ý T54 (Mac đang giữ dựng nháp, tôi không sửa): thạch phủ B83 đang dùng `hang-da`; tập sau có thể dùng `thach-phu` (`bc.lon`, `bc.dom: 3`).
+Toạ độ: `thu-3d/ENGINE.md` mục KIẾN TRÚC, lượt 13. Ảnh: `xuat/anh-thu/KT-moi-T57-60.jpg`.
+
 ## T53 s12 → bối cảnh tàng kinh các (phim-kien-truc 02/01/2027)
 Shot minh hoạ "chỉ trong kho kinh của vài siêu đại phái còn lưu vài cuốn" trước dựng tạm bằng đại điện Hằng Nhạc → nay `tang-kinh` + án thư (3 cuốn sách + loé sáng giữ nguyên chỗ). Đã sửa `shot/tap-53/_viet.py` + `s12.json`; T53 chưa vào hàng render nên không cần báo Mac dựng lại. Ảnh: `xuat/anh-thu/KT-T53-s12-tang-kinh.jpg`.
 
